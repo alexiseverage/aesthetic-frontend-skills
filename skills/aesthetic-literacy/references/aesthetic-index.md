@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 345
+- Full entries: 352
 - Redirect entries: 1
 - Families: 8
 
@@ -133,6 +133,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | --- | --- | --- |
 | `1990s-minimalism` | 1990s Minimalism | 90s minimalism, CK minimalism, fashion minimalism, Calvin Klein aesthetic |
 | `aesthetic-movement` | Aesthetic Movement | Aestheticism, Art for art’s sake, Aesthetic style |
+| `africobra` | AfriCOBRA | African Commune of Bad Relevant Artists |
 | `amsterdam-school` | Amsterdam School | Amsterdamse School, Amsterdam School Design |
 | `art-deco` | Art Deco | le style moderne, Jazz Moderne, Style Moderne |
 | `art-nouveau` | Art Nouveau | Jugendstil, Stile Liberty, Modernisme, Modern Style |
@@ -149,9 +150,11 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `classic-film-noir` | Classic Film Noir | Classic noir, 1940s film noir, Golden-age film noir |
 | `constructivism` | Russian Constructivism | Constructivist, Soviet Constructivism, Russian avant-garde |
 | `corporate-grunge` | Corporate Grunge / Grunge™ | Grunge™, corporate grunge, commercial grunge, alternative branding |
+| `czech-cubism` | Czech Cubism | Czech Cubist design, Czech Cubist architecture, Český kubismus |
 | `de-stijl` | De Stijl / Neo-Plasticism | De Stijl, Neo-Plasticism, Mondrian style, The Style |
 | `deconstructivist-architecture` | Deconstructivist Architecture | Architectural deconstructivism, Deconstructivist architectural design |
 | `die-neue-typographie` | Die Neue Typographie | The New Typography, Tschichold's New Typography, Early Modernist Typography |
+| `festival-of-britain-style` | Festival of Britain Style | Festival Style, 1951 Festival of Britain graphics, Festival of Britain exhibition graphics |
 | `futurism` | Italian Futurism | Futurismo, Futurist movement |
 | `german-expressionist-horror` | German Expressionist Horror | expressionist horror, caligari expressionism |
 | `german-romanticism` | German Romanticism | German Romantic Art, Deutsche Romantik |
@@ -197,6 +200,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `swiss-international` | Swiss / International Typographic Style | Swiss Style, International Typographic Style, Schweizer Typografie, Swiss / International Style |
 | `taisho-roman` | Taishō Roman | Taisho Roman, Taishō Romanticism, Taisho Romanticism |
 | `thrash-metal` | Thrash / Crossover Metal | Thrash Metal Graphics, Crossover Thrash Graphics |
+| `tropical-modernism` | Tropical Modernism | Tropical Modernist architecture, Tropical Modernist design |
 | `ulm-school` | Ulm School / HfG Ulm | HfG Ulm, Ulm School of Design, Hochschule für Gestaltung Ulm |
 | `upa-graphic-modernism` | UPA Graphic Modernism | UPA modern cartoon graphics, United Productions of America graphic style |
 | `vienna-secession` | Vienna Secession | Wiener Secession, Wiener Werkstätte, Secession Style |
@@ -240,6 +244,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `harm-reduction-zine` | Harm Reduction Zine | mutual aid health zine, safer use zine, community care handout |
 | `historic-dinosaur-paleoart` | Historic Dinosaur Paleoart | vintage dinosaur illustration, historical dinosaur reconstruction, classic dinosaur paleoart |
 | `japanese-tattoo-composition` | Japanese Tattoo Composition | Japanese bodysuit composition, horimono composition, wabori composition |
+| `jogakbo` | Jogakbo | jogak bo, 조각보, Korean patchwork wrapping cloth |
 | `klecksography-inkblot` | Klecksography / Inkblot Graphics | Klecksography, Folded inkblot graphics, Kleksographie, Klecksographie, Inkblot graphics |
 | `lava-flow-cartography` | Lava Flow Cartography | Volcanic flow map design, Lava extent atlas |
 | `mechanical-magic-lantern-slides` | Mechanical Magic Lantern Slides | Magic lantern movement slides, Chromatrope slide design |
@@ -308,6 +313,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `chladni-resonance-patterns` | Chladni Resonance Patterns | Chladni figures, Chladni plate patterns |
 | `corn-maze-wayfinding` | Corn Maze Wayfinding | corn maze map, harvest maze signage |
 | `cubicle-era-groupware` | Cubicle-Era Groupware | classic office groupware, legacy corporate groupware UI |
+| `early-2000s-mall-directories` | Early-2000s Mall Directories | turn-of-the-millennium mall directories, early 2000s shopping mall maps, mall directory wayfinding |
 | `engraved-celestial-atlas` | Engraved Celestial Atlas | Engraved star atlas |
 | `entomological-specimen-drawers` | Entomological Specimen Drawers | Pinned insect collection drawers, Entomological collection trays |
 | `european-heraldic-design` | European Heraldic Design | European armorial design |
@@ -316,6 +322,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `interstellar-message-diagrams` | Interstellar Message Diagrams | Interstellar pictograms, Extraterrestrial message graphics |
 | `makeup-face-chart-studio` | Makeup Face-Chart Studio | makeup planning sheets, facechart studio |
 | `materia-medica-collections` | Materia Medica Collections | Materia medica cabinets, Pharmacognosy teaching collections, Materia medica teaching collections, Raw drug specimen collections |
+| `mexico-1968-olympic-graphics` | Mexico 1968 Olympic Graphics | Mexico 68 graphic identity, México 68 Olympic design, Mexico 1968 Olympic wayfinding |
 | `multisensory-room-design` | Multisensory Room Design | Multisensory environments, Sensory room interiors |
 | `neuroanatomical-ink-drawing` | Neuroanatomical Ink Drawing | Neurohistological ink studies, Neural ink illustration, Neural ink drawing, Cajal-school neural drawing |
 | `painted-ski-trail-cartography` | Painted Ski Trail Cartography | painted piste maps, winter resort panorama maps |
