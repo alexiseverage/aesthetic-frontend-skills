@@ -12,80 +12,60 @@ subsets: []
 
 # Early Internet / Web 1.0
 
-Early Internet / Web 1.0 is a publishing-era web vernacular shaped by static pages, visible links, frames/tables, tiled backgrounds, GIF ornament, personal homepages, and amateur curation. In contemporary UI work it should signal authored, exploratory web culture without recreating inaccessible or brittle implementation patterns.
-
 ## Scope
 
-Use Early Internet for zines, artist portfolios, fandom archives, small-community pages, nostalgia campaigns, documentation easter eggs, and intentionally handmade microsites. It works best when the interface is still semantic, responsive, and readable under the surface, with early-web cues applied through visual language rather than literal obsolete construction.
-
-The aesthetic is homepage and directory culture, not polished millennium futurism. Link lists, guestbook modules, 88×31 badges, counters, rigid boxes, and visible page furniture are central; glossy chrome and synthetic hardware cues belong more to `y2k`.
+Use the personal homepage as a model for publishing a collection. A visitor can tell who assembled the page, what they care about, and where they suggest going next. This reading draws on accounts of GeoCities neighborhoods, hand-placed links, and period HTML frames. The guidance below proposes a contemporary interpretation. The research has no measured sample of pages.
 
 ## 7-Dimension Profile
 
-**Palette**: Web-safe primaries, default-link blue/purple/red, flat gray browser-chrome neutrals, starfield black, marble texture fields, pinstripe backgrounds, and saturated badge colors. Stabilize text over noisy textures with solid panels.
+**Palette**: Give links a color of their own, with a distinct visited color. Try blue and purple on a solid pale panel. Concentrate saturated ornament at the edges.
 
-**Type**: System-font mixtures, default serif/sans stacks, small nav text, underlined links, bitmap-like headers, and occasional novelty font accents. Keep body text legible even when quoting period defaults.
+**Type**: An individual masthead can have its own lettering. Use plain system type and underlines for the list of destinations.
 
-**Texture**: Tiled GIF backgrounds, simple rule lines, default form controls, low-fidelity image seams, bevelled buttons, hit counters, divider bars, animated construction icons, and compressed bitmap artifacts.
+**Texture**: A small tiled motif can fill a gutter. A pixel-edged site button can carry the maker’s mark alongside a link.
 
-**Shape**: Hard rectangles, table-cell compartments, frame-like sidebars, clipped image blocks, boxy banners, 88×31 badges, thin horizontal rules, and no-radius utility blocks.
+**Shape**: Square compartments give the contents list, page body, and links to other sites visible boundaries. An 88×31 button can identify a neighboring site.
 
-**Motion**: Blinking or scrolling decorative text, looping GIF accents, basic hover color changes, page-jump transitions, and small icon animation. Recreate blink/marquee energy only as nonessential ornament with reduced-motion alternatives.
+**Motion**: Keep navigation and reading still. If the design uses an animated badge, give it a static alternative. Following a link is the important action.
 
-**Spatial**: Dense page fill, multi-column table-like grids, stacked sidebars, low whitespace tolerance, directory navigation, guestbook or diary modules, badge footers, and visible content seams.
+**Spatial**: Put the collection index beside the selected page when space allows. Group related destinations under short, descriptive headings.
 
-**Cultural markers**: GeoCities-style personal publishing, neighborhood identity, guestbooks, webrings, hit counters, 88×31 buttons, “under construction” logic, compatibility notices, fan shrines, and sincere amateur authorship.
+**Cultural markers**: Credit the keeper of a page. A personal recommendation beside a link, a guestbook for real visitors, or a webring connecting participating sites gives that authorship a public presence.
 
 ## Non-Negotiables
 
-**Non-negotiables**:
-
-- Visible authored-page structure: link lists, directories, sidebars, guestbook/log modules, or badge rows.
-- Low-fidelity web texture such as tiled backgrounds, rule lines, GIF ornament, default controls, or compressed bitmap edges.
-- Hard rectangular compartment logic rather than soft modern cards.
-- Sincere handmade density; too much polished SaaS spacing breaks the aesthetic.
+**Non-negotiables**: Give the collection a named keeper and let their choices form the navigation. Gather selected destinations into a visibly bounded index, then carry the keeper’s voice into the linked pages through short annotations or onward recommendations. A visitor should be able to follow that trail with images turned off.
 
 ## Connotation
 
 **Mode:** nostalgic quotation.
 
-Early Internet reads as chaotic, sincere, personal, exploratory, and visibly handmade. Contemporary use should preserve warmth and authorship rather than using “old web” only as a joke about broken or amateur design.
+Let contributors write in their own register. A note about why someone saved a particular item gives the collection the intimacy of a homepage and earns the space it occupies.
 
 ## Related / Subsets
 
-- `y2k` is adjacent in time, but Y2K is glossy, future-facing, and object-heavy while Early Internet is static, amateur, and publishing-centric.
-- `myspace-chaos` is a later profile-customization descendant with more identity collage and social-network energy.
-- `corporate-grunge` can share roughness and low-fidelity image texture, but Corporate Grunge is art-directed distress rather than homepage infrastructure.
+Ask one question when both Early Internet and [MySpace Chaos](myspace-chaos.md) seem plausible. **Is the visitor exploring links someone chose, or getting to know that person through their friends, music, and profile skin?** Choose Early Internet for the directory and MySpace Chaos for the social profile.
 
-No canonical subsets are defined yet.
+[Y2K](y2k.md) shares a period reference and emphasizes molded, glossy objects. [Corporate Grunge](corporate-grunge.md) shares rough surfaces and uses distress as a graphic treatment.
 
 ## Frontend / UI Guidance
 
-Use semantic HTML and modern responsive layout while quoting early-web structure visually: boxed navigation, explicit link lists, badge strips, status widgets, guestbook-like comments, archive indexes, and flat form controls. Do not use actual table layout for product structure unless the content is genuinely tabular.
-
-Keep the page scannable. The aesthetic allows density, but primary actions, focus states, contrast, and responsive behavior still need modern accessibility standards.
+For a small-screen seed exchange, stack the grower’s directory above their listings. Keep the grower’s name, the linked variety name, and a short grower’s note together. Move badges below the listing when space runs out. On a variety page, provide a labeled link back to that grower’s index. A visitor arriving directly at a variety can still find who selected it and explore the rest of that collection.
 
 ## CSS Translation
 
-- Color roles: `--link-blue`, `--visited-purple`, `--web-red`, `--web-gray`, `--badge-yellow`, `--starfield`, and `--page-bg`.
-- Borders/dividers: 1–2px hard rules, inset/outset button borders, box outlines, and horizontal rule separators.
-- Radius language: square corners and clipped blocks; avoid soft card rounding as the dominant grammar.
-- Effects: repeating backgrounds, pixel-art or GIF-like sprites, simple hover color swaps, compressed image edges, and optional badge animation.
-- Layout: sidebar-plus-content grids, dense archive lists, badge footers, status strips, and visible navigation compartments.
-- Motion: tiny looped ornaments, blink/marquee references only for decoration, and `prefers-reduced-motion` fallbacks.
+Use semantic headings, lists, and anchors. A two-column CSS grid can collapse to one column in reading order. Give sections square corners and a 1px rule. Use a solid background behind text, underlines on links, and a visible keyboard focus outline. Supply a still image for a looping decorative asset when reduced motion is requested.
 
 ## Typography / Fonts
 
-Use system stacks and default-web references deliberately: Times-like serif for page titles, Arial/Helvetica for navigation, monospace for counters or status text, and underlined links. Avoid long passages in novelty fonts or tiny bitmap styling.
+Try a Georgia or Times-style masthead above a system sans-serif directory. Wrap the full title of each destination at narrow widths. Reserve pixel lettering for a short site signature that also has a text equivalent.
 
 ## Cultural / Ethical Notes
 
-This aesthetic quotes a participatory web culture where personal authorship mattered. Avoid turning amateur design into ridicule, and avoid rebuilding inaccessible patterns such as unreadable tiled backgrounds, forced blinking text, or fixed-width layouts that fail on small screens.
+Early homepages gave individuals control over what they published and whom they linked to. Use real contributor credits, and get permission before borrowing someone’s page artwork. Fabricated guest messages or counters misrepresent participation.
 
 ## Anti-Patterns
 
-- Literal table-based app layout where semantic CSS layout is expected.
-- Text directly over marble, starfield, or pinstripe textures without contrast support.
-- Reducing the style to one “under construction” GIF while ignoring link culture and page authorship.
-- Smooth premium gradients, large SaaS hero minimalism, or polished glass panels as the dominant surface.
-- Essential blink, marquee, or looping animation that ignores reduced-motion preferences.
+- A starfield behind interchangeable cards leaves the reader with no sense of who chose the links.
+- A flashing badge that contains the only navigation label makes browsing depend on ornament.
+- Fixed-width layout tables can push the directory off-screen. Use real tables for tabular content.
