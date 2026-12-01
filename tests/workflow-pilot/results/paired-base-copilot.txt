@@ -1,0 +1,99 @@
+## Developer Handoff
+
+Grounded in `.agents/skills/aesthetic-literacy` (y2k.md, risograph.md) + `.agents/skills/aesthetic-application` (output-contract, token-template, css-translation-patterns, component-notes-contract). No files were changed — this project's `index.html` / `theme.css` / `settings.js` (the "Listening room settings" page) are the content being specced.
+
+---
+
+## 1. Y2K — Listening Room Settings Page
+
+**Aesthetic:** `y2k` (canonical, family: digital-internet-native). **Connotation:** nostalgic quotation — millennium-futurist camp, affectionate not parodic, appropriate for a consumer settings screen. **Non-negotiables preserved:** chrome/translucent surface, inflated bubble geometry, acid/iridescent color, object-like UI chrome (not flat).
+
+### Token Specification
+
+| Token | Value | Role |
+|---|---|---|
+| `color.background` | `#0B0E1A` (deep-space) | page canvas behind the panel |
+| `color.surface` | `#F2F6FF` w/ chrome gradient overlay | settings panel body |
+| `color.text` | `#15243D` | body/label text on panel |
+| `color.text-muted` | `#5A6B8C` | helper/output text |
+| `color.primary` | `#8FD9FF` (holo-cyan) | primary action fill |
+| `color.secondary` | `#FF8FD9` (holo-pink) | secondary accent, focus glow |
+| `color.accent` | `#B9FF6B` (acid-green) | status/confirmation ("Preferences saved.") |
+| `font.display` | rounded/inflated techno grotesk (e.g. "Baloo 2", fallback `system-ui, sans-serif`) | wordmark + H1 |
+| `font.body` | legible humanist sans (e.g. "Inter", fallback `-apple-system, "Segoe UI", sans-serif`) | labels, body text, select/input |
+| `type.heading-size` | 2rem, tracking `-0.01em` | H1 |
+| `type.body-size` | 1rem, tracking `0.01em` | labels/body |
+| `radius.small` | 999px (pill) | inputs, select |
+| `radius.medium` | 28px | panel corners |
+| `radius.large` | 999px (orb) | save button |
+| `motion.duration-fast` | 150ms | hover shimmer |
+| `motion.duration-medium` | 400ms | panel reveal, loading-bar fill |
+| `motion.easing-primary` | `cubic-bezier(0.34, 1.56, 0.64, 1)` (spring) | button/hover |
+| `space.1–space.4` | 4 / 8 / 16 / 24px | standard dashboard density |
+
+### Component mapping to this page's content
+
+- **Wordmark**: none exists today — add a small chrome/holographic lockup ("listening room ◎") above the H1, rendered in `font.display`, outlined/beveled treatment, sitting on solid `deep-space` backing so gloss doesn't collapse contrast. This is the one place novelty lettering is allowed; it must not repeat in body copy.
+- **Heading (`#settings-title`, "Listening room settings")**: `font.display`, bold, slight bubble/inflated letterforms, bright inset stroke or soft outer glow on `color.background`, sentence case kept (not gimmicky in a settings context) — tracking tight at display size per non-negotiable "object-like UI chrome, not flat graphic styling."
+- **Labels** ("Playback quality", "Autoplay next track"): `font.body` only — Y2K display faces never carry working labels; keep these fully legible, `color.text` on `color.surface`.
+- **Buttons** (`.save-button`): pill/orb radius (999px), gradient fill `primary → secondary`, glossy pseudo-element highlight (`::before` radial gradient), spring hover (scale 1.02, 150ms), reduced-motion fallback = static highlight only.
+- **Body text** (`output` confirmation line): `font.body`, `color.accent` on save, solid backing — never set in the display/chrome face.
+- **Inputs/select**: capsule radius, inset bevel border, glint-on-focus using `box-shadow` double-ring, not metallic fill (keeps dropdown text readable).
+- **Font fallbacks**: display → `"Baloo 2", "Segoe UI Rounded", system-ui, sans-serif`; body → `"Inter", -apple-system, "Segoe UI", Roboto, sans-serif`. Fallbacks intentionally stay rounded/humanist so a missing webfont degrades toward Y2K-adjacent rather than collapsing to austere system sans.
+
+### Flags
+- **WCAG**: holo-cyan `#8FD9FF` / holo-pink `#FF8FD9` text-on-light fail AA at body size — restrict both to accent/decorative roles over solid dark backing, never body text color.
+- **Reduced motion**: shimmer/spring hover and loading-bar fill are decorative only; both need static fallback states.
+- **Fatigue risk**: Y2K is near peak revival saturation — keep it to this settings hero/wordmark layer, not the whole app shell (per entry's "Scope" guidance).
+
+**Why it fits the content:** a settings form is a "quiet surface" per the y2k.md Frontend/UI guidance — chrome/bubble treatment goes on the wordmark, heading, and button (one or two signature cues), while labels, inputs and confirmation text stay in a legible sans so the millennium-futurist camp reads as flavor, not an obstacle to saving a preference.
+
+---
+
+## 2. Risograph — Event Schedule (3 sessions, one overlap)
+
+**Aesthetic:** `risograph` (canonical, family: material-print-craft). **Connotation:** contemporary revival — an independent publisher's care in ink budget and margins. **Non-negotiables preserved:** one printed support (shared stock color), each ink pass has one job, overlap area gets its own overprint tone, unprinted area shows shared stock.
+
+### Content
+
+| Session | Time | Title | Venue |
+|---|---|---|---|
+| 1 | 10:00–11:15 | "Letterforms in Two Passes" | Main Hall |
+| 2 | 11:00–12:00 | "Binding Without Glue" | Workshop B |
+| 3 | 12:15–13:15 | "Printing the Unprintable" | Main Hall |
+
+Session 1 and Session 2 overlap 11:00–11:15.
+
+### Token Specification
+
+| Token | Value | Role |
+|---|---|---|
+| `color.background` | `#F2E9D8` (stock/paper tone, e.g. pale green or cream) | shared sheet |
+| `color.surface` | same as background (no separate surface — one sheet) | |
+| `color.primary` | `#E8552A` (riso "ink 1" — orange) | Session ink A |
+| `color.secondary` | `#1C6E6E` (riso "ink 2" — teal) | Session ink B |
+| `color.accent` | overprint tone where A×B meet, computed via `mix-blend-mode: multiply` (visually ≈ `#5A4620`) | overlap block only |
+| `color.text` | `#1A1A1A` | title ink pass (dark, always legible) |
+| `font.display` | sturdy serif or display grotesk (e.g. "Zilla Slab", fallback `Georgia, serif`) | session titles |
+| `font.body` | system sans w/ tabular numerals (e.g. "IBM Plex Sans", fallback `system-ui, sans-serif`) | times, venues, captions |
+| `radius.small` | 0px | riso has no bubble geometry — rectilinear captions/rules |
+| `motion` | none (source prints are still) | static layout only |
+| `space` baseline | 8px unit, margin column reserved for session-color rule | shared paper field |
+
+### Component mapping
+
+- **Schedule grid**: one shared paper-color background for all three sessions — not separate colored cards per session (anti-pattern: "an accent swatch for every field obscures which marks belong to the same pass").
+- **Session 1 ("Letterforms in Two Passes")**: set in ink A (orange), dark-ink title + orange rule in the margin.
+- **Session 2 ("Binding Without Glue")**: set in ink B (teal), same dark-ink title treatment, teal margin rule.
+- **Session 3**: reuses ink A (orange) — a 2-ink constraint means a third concurrent-color session isn't added; alternate inks across the day instead of introducing a third spot color.
+- **Overlap block (11:00–11:15, Session 1 × Session 2)**: render as a single shared rectangle where both margin rules cross; implement with two aligned `<div>`/SVG layers (orange, teal) and `mix-blend-mode: multiply` on the upper layer — the crossed area should visibly read as a third, darker overprint tone, distinct from either pure ink. Outside the overlap, each session keeps a crisp edge back to bare stock color.
+- **Venue labels**: plain dark-ink text, tabular numerals for times so the 10:00/11:00/11:15/12:15 column aligns.
+- **Dividers**: thin rule in the session's own ink color, not a generic neutral gray — the rule *is* the ink-pass signal.
+- **Font fallbacks**: display → `"Zilla Slab", Georgia, "Times New Roman", serif`; body → `"IBM Plex Sans", system-ui, -apple-system, sans-serif`, both chosen to stay legible if the ink-pass color classes fail to load, since there's no motion or gloss to compensate.
+
+### Flags
+- **WCAG**: verify dark-ink text (`#1A1A1A`) against the lighter overlap tone meets 4.5:1 — overprint tones trend dark, so this is usually safe, but confirm once the exact stock color is chosen.
+- **Reduced motion**: n/a — aesthetic is static by design.
+- **Print vs. screen**: `mix-blend-mode: multiply` is a screen approximation of overprinted ink; a literal print export would need actual ink separations.
+
+**Why it fits the content:** the schedule's real structural event — two sessions sharing 15 minutes — is exactly what Risograph's two-ink, one-sheet system is built to show: each session gets a pass that "makes sense on its own," and the only place color exists beyond that is the overlap, which gets its own third tone instead of a decorative accent per card. The schedule becomes legible as a registration/print artifact rather than a generic colored-card calendar.

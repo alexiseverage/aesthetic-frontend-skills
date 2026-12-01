@@ -16,16 +16,15 @@ Use this installed-user template when producing a system-agnostic token specific
 
 ## Typography tokens
 
-| Token | Value | Notes |
-| --- | --- | --- |
-| `font.display` | family or category |  |
-| `font.body` | family or category |  |
-| `font.mono` | family or category | optional |
-| `font.weight-regular` | numeric weight |  |
-| `font.weight-bold` | numeric weight |  |
-| `type.heading-size` | px/rem |  |
-| `type.body-size` | px/rem |  |
-| `type.tracking` | em/px |  |
+For each text role the surface uses, name its component or copy and specify the family stack in fallback order. Reuse a stack across roles where appropriate. A settings handoff might use the following rows.
+
+| Text role | Family stack | Weight | Size / line height | Tracking | Casing |
+| --- | --- | --- | --- | --- | --- |
+| Display or wordmark | Preferred display family, local alternative, generic | | | | |
+| Task or section heading | | | | | |
+| Body and feedback | | | | | |
+| Field label | | | | | |
+| Control value or action | | | | | |
 
 ## Shape, motion, spacing
 

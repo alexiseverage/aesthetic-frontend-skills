@@ -1,0 +1,80 @@
+# Developer Handoff: Y2K Settings Page & Risograph Event Schedule
+
+Sourced from `.agents/skills/aesthetic-literacy/aesthetics/y2k.md` and `.../risograph.md`, applying the `aesthetic-application` output contract (Token Spec → Cultural Markers → Component Notes → Flags).
+
+---
+
+## 1. Y2K Settings Page
+
+**Confirmed aesthetic:** Y2K (slug `y2k`) · **Connotation:** nostalgic quotation (per canonical entry — "revived memory of millennium futurism," affectionate, self-aware, not parody).
+
+### Token Specification — Typography (the canonical entry ships this exact settings-page example)
+
+| Role | Stack | Weight | Size / line height | Tracking | Casing |
+|---|---|---|---|---|---|
+| Wordmark, "Listening Room" | `"Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif` | 700 | 2rem / 1.05 | -0.02em | Brand spelling |
+| Task heading, "Listening room settings" | `system-ui, "Segoe UI", Arial, sans-serif` | 700 | 1.5rem / 1.2 | -0.01em | Sentence case |
+| Body / save confirmation | same UI stack | 400 | 1rem / 1.5 | normal | Sentence case |
+| Field label, "Playback quality" | same UI stack | 600 | 1rem / 1.4 | normal | Sentence case |
+| Select value / action, "Save preferences" | same UI stack | 400 / 600 | 1rem / 1.25 | normal | Preserve option spelling / sentence case |
+
+Color roles: `--chrome`, `--holo-cyan`, `--holo-pink`, `--acid-green`, `--ice-white`, `--deep-space`, `--panel-glass`. Shape: extreme pills/orbs/rounded panels for chrome objects only. Motion: shimmer, glint, spring hover, loading-bar fill — all with `prefers-reduced-motion` fallbacks.
+
+### Why this works with the content
+- **Wordmark** gets the one rounded/inflated display stack. A short brand string ("Listening Room") has few characters, so the curved counters of a bold rounded face have room to read as *molded plastic* rather than mush together — this is the single place the Y2K signal is "loud."
+- **Heading, body, labels, controls** all drop to one plain UI sans. The canonical guidance is explicit: repeating the inflated face at small sizes (a field label, a settings heading) fills the counters and gives routine chrome the same visual weight as the brand — it stops reading special and starts reading illegible. Keeping these roles quiet is what lets the wordmark stay the hero.
+- **Buttons** ("Save preferences") get a glossy capsule treatment (radius-extreme pill, inset highlight, spring hover) because this is a UI object users act on — chrome/bevel cues reinforce "pressable rendered hardware," but the label text itself stays in the plain UI stack so the action is still legible at a glance.
+- **Fallback stack logic**: if `Arial Rounded MT Bold` isn't installed (it's not shipped on most systems), `ui-rounded` degrades gracefully on Apple platforms, `Trebuchet MS` recovers some rounded character on Windows, and plain `sans-serif` is the hard floor. The entry also sanctions substituting a glossy capsule *around* a plain wordmark if no rounded face is available at all — the geometry (pill/bevel/shine) can carry the Y2K signal even when the typeface can't.
+
+### Component Notes
+| Component | Note |
+|---|---|
+| Buttons | Full pill radius, beveled gloss fill, spring/elastic hover with reduced-motion fallback to a plain state-change |
+| Cards/panels | `--panel-glass` translucent shell, soft outer glow, rounded panel geometry |
+| Inputs/selects | Rounded capsule border, bright inset focus ring, no metallic text inside the control |
+| Headings | Plain UI sans, sentence case, no chrome — reserved for the wordmark only |
+| Dividers | Thin bright inset stroke or capsule outline, not a flat rule |
+| Links | Solid holo-cyan/pink, underline on hover, no gradient text |
+
+### Flags
+- **WCAG**: chrome/holographic gradients behind the wordmark can collapse contrast — back text with `--deep-space` or a solid panel, don't rely on the gradient alone (per entry's palette guidance).
+- **Reduced motion**: shimmer/glint/loading-bar are decorative only; settings must remain fully functional with them off.
+- **Anti-pattern risk**: don't let the rounded/chrome treatment spread into the form fields or save-confirmation text — the entry explicitly calls this out as weakening task clarity.
+
+---
+
+## 2. Risograph Event Schedule (3 sessions, one overlap)
+
+**Confirmed aesthetic:** Risograph (slug `risograph`) · **Connotation:** contemporary revival.
+
+### Content: three sessions
+| Time | Title | Venue |
+|---|---|---|
+| 10:00–11:00 | Opening Keynote | Main Hall |
+| 11:30–12:30 | Letterpress Workshop | Studio A |
+| 12:00–13:00 | Sound & Print Listening Session | Studio A (overlaps Letterpress Workshop, 12:00–12:30) |
+
+### Token Specification
+Color roles: two spot inks only (e.g. `--ink-a` dark/black, `--ink-b` one accent such as blue or orange) plus `--stock` as the page background — the canonical entry treats the uncoated paper color as a real palette value, not an afterthought. Type: display grotesk or sturdy serif for session titles; system sans with tabular numerals for times. Shape: each session is a flat-edged rectangle/card; no drop shadows (process is flat ink on paper, not elevation).
+
+### Why this works with the content
+- **Each ink gets a job**: `--ink-a` sets all running text — times, titles, venue labels, the structural grid lines. `--ink-b` is reserved for one thing: the colored margin tag/section marker next to each session block (per the entry's form guidance: "put the section names in a colored margin... carry its accent along as a short rule"). This stops the accent from becoming decorative noise.
+- **Tabular numerals on times**: a schedule is scanned vertically by time; tabular figures keep `10:00`, `11:30`, `12:00` aligned in a column the way a printed program would set them, so the reader's eye can track down the time column independent of title length.
+- **The overlapping session is the one place `mix-blend-mode: multiply` earns its keep.** Render the Letterpress Workshop block in `--ink-a` and the Listening Session block in `--ink-b` as two aligned, semi-transparent shapes positioned by their real time ranges on a shared timeline grid (like two Riso separations on one sheet). Where 12:00–12:30 overlaps, `multiply` produces a third, darker overprint tone automatically — exactly the physical behavior the canonical entry describes ("where two translucent spot inks cross, the intersection can yield another tone"). This makes the time conflict *visually self-evident* without needing a warning icon or extra copy: the overlap literally looks like ink has stacked.
+- **Non-overlapping stretches of each block stay in their single flat ink** so a reader can still identify "whose session is whose" at a glance — only the contested time range gets the composite tone, mirroring the entry's rule that "where both stop, the same paper shows through."
+- **Margin**: keep a true stock-colored margin running down the page carrying venue/folio info, consistent with "a margin can carry a folio or item number while the main column carries the work" — Studio A's repetition across two overlapping sessions reads cleanly because venue stays in the quiet margin, not competing with the overprint.
+
+### Component Notes
+| Component | Note |
+|---|---|
+| Schedule row/card | Flat rectangle, crisp edge, `--stock` background, no shadow/elevation |
+| Overlap indicator | Two aligned translucent SVG rects with `mix-blend-mode: multiply`, isolated in their own stacking container; text rendered outside the blend group so it never gets multiplied/darkened |
+| Session title | Display grotesk/serif, one ink, high contrast against stock |
+| Time column | System sans, tabular numerals, `--ink-a` only |
+| Venue tag | Small caps or plain label in the colored margin, `--ink-b` short rule as accent |
+| Dividers | Thin rule in `--ink-b`, not a full-bleed line — marks section change, doesn't fill the page |
+
+### Flags
+- **WCAG**: verify `--ink-a`/`--ink-b` against `--stock` meet 4.5:1; the overprint/multiply tone (darkest) should still pass contrast for any text that sits inside it — move time/title text for the overlapping range outside the blended shape if contrast fails.
+- **Reduced motion**: N/A — entry states the aesthetic is inherently static; no motion tokens needed, no flag required.
+- **Scope discipline**: don't add a grain/noise texture across the whole schedule — the entry explicitly flags this as an anti-pattern ("detaches the grain from the image that produced it"); texture stays confined to the artwork/diagram area, not the data rows.

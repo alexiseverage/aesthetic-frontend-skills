@@ -1,0 +1,88 @@
+## 1. Y2K settings page
+
+Use **nostalgic quotation** for the Listening Room web settings page. Add a glossy, inflated “Listening Room” wordmark above the existing panel and give “Save preferences” the shape of a molded hardware button. Keep the panel’s reading surface solid so the heading, playback options, checkbox label, and save confirmation stay easy to scan. This applies the [canonical Y2K entry](<project>/.agents/skills/aesthetic-literacy/aesthetics/y2k.md) to the existing [HTML](<project>/index.html), [CSS](<project>/theme.css), and [save behavior](<project>/settings.js).
+
+### Tokens
+
+| Role | Value |
+|---|---|
+| Canvas, panel | `#D9E9FF`, `#F7FAFF` |
+| Primary text, secondary text | `#15243D`, `#305788` |
+| Primary action | `#305788` with `#FFFFFF` text |
+| Control edge | `#7288A8` |
+| Iridescent accent | `#A6F4FF` |
+| Radii | `8px` controls, `24px` panel, `999px` wordmark and save button |
+| Spacing | `4, 8, 12, 16, 24, 32px`. Keep the existing `28rem` panel max-width, `24px` panel padding, and `16px` form gap. |
+| Texture | Wordmark capsule `linear-gradient(155deg, #FFFFFF 0%, #C0C0C0 42%, #A6F4FF 72%, #E5D5FF 100%)`. Set the wordmark in solid ink. Use `inset 0 1px 0 #FFFFFF` for the panel’s top bevel. |
+| Motion | `120ms ease-out` button press and `180ms ease-out` single hover glint. Use a static highlight under reduced motion. |
+
+**Display stack** `"Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif`
+**UI stack** `system-ui, "Segoe UI", Arial, sans-serif`
+
+| Text role | Stack | Weight | Size / line height | Tracking | Case |
+|---|---|---:|---|---|---|
+| Wordmark, “Listening Room” | Display | 700 | `2rem / 1.05` | `-0.02em` | Brand spelling |
+| Page `h1`, “Listening room settings” | UI | 700 | `1.5rem / 1.2` | `-0.01em` | Sentence case |
+| Future section headings, if needed | UI | 700 | `1.125rem / 1.3` | `normal` | Sentence case |
+| Field labels, “Playback quality” and “Autoplay next track” | UI | 600 | `1rem / 1.4` | `normal` | Sentence case |
+| Select values, “Standard” and “High” | UI | 400 | `1rem / 1.25` | `normal` | Preserve option spelling |
+| Button, “Save preferences” | UI | 600 | `1rem / 1.25` | `normal` | Sentence case |
+| Body, helper copy, and “Preferences saved.” | UI | 400 | `1rem / 1.5` | `normal` | Sentence case |
+
+The wordmark is a short brand element. Its capsule keeps the rounded silhouette when the display stack lands on a less rounded face. The `h1` stays the panel’s accessible name and tells users what they can do here. The UI stack keeps labels, native controls, and feedback legible at the same base size. The live output remains the place for the save confirmation, and the existing form continues to store playback quality and autoplay under `listening-room`.
+
+### Component notes and checks
+
+- **Header, headings, panel, and dividers.** Let the wordmark capsule overlap the panel’s top edge visually, with room for the `h1` below it. Use the panel’s inset highlight for depth and the `16px` form gap to separate rows. If a divider becomes necessary, use a single `1px` edge rule.
+- **Inputs, button, feedback, and icons.** Keep the native select and checkbox, allow label rows to wrap at narrow widths, and use a visible `2px` dark-blue focus outline with a `2px` offset. Give the save button a solid blue face, a light top bevel, and a `1px` downward press. Keep the native caret and checkmark. Render the existing polite status in dark ink on the panel.
+- **Patterns if the page grows.** Use underlined dark-blue links and compact navigation with a visible active underline. Use a bordered capsule for a short tag. A dialog can reuse the solid rounded panel on a dim blue backdrop with a `180ms` fade.
+- **Cultural markers.** Use a clear-plastic capsule, reflective silver, an icy cyan highlight, and a molded button. Avoid chrome-on-chrome lettering, tiled homepage graphics, and looping shimmer on save.
+- **Flags.** Dark ink on the panel is **14.85:1** and white on the action blue is **7.38:1**. Icy cyan on the panel is **1.18:1**, so cyan is decorative. Check focus visibility against the rendered bevels. This is a light-mode handoff, with static treatments specified for reduced motion.
+
+## 2. Risograph event schedule
+
+Use **contemporary revival** for a web schedule. The three sessions below are sample content. Put the title, timetable, and session list on one cream sheet. Use the dark pass for all reading text and one set of timeline shapes, and the pink pass for the second timeline shape. The darker intersection shows exactly when two sessions run at once. This adapts the [canonical Risograph entry](<project>/.agents/skills/aesthetic-literacy/aesthetics/risograph.md).
+
+### Schedule content
+
+| Time | Session | Venue |
+|---|---|---|
+| 10:00–10:45 AM | Making a Two-Color Print | Print Studio |
+| 10:30–11:15 AM | Small Editions, Big Ideas | Reading Room |
+| 11:30 AM–12:15 PM | Fold a Mini-Zine | Workshop Loft |
+
+Show a visible note beneath the timeline: **Making a Two-Color Print and Small Editions, Big Ideas overlap from 10:30 to 10:45 AM.** The 11:15–11:30 AM gap shows exposed stock. On narrow screens, stack time, title, and venue in chronological order and keep the same overlap note.
+
+### Tokens
+
+| Role | Value |
+|---|---|
+| Canvas, sheet | `#EFE3CC`, `#FFF6E2`. The canvas frames the single sheet. |
+| Text, secondary text, dark ink | `#252238` for all three roles, using type weight and spacing for hierarchy |
+| Second ink | `#B93767` |
+| Overprint | Approximately `#1B0717` for dark and pink at full opacity with multiply. Derived from the two inks. |
+| Radii | `0px` for timeline bars, session rows, and sheet |
+| Spacing | `4, 8, 12, 16, 24, 32px`. Use `32px` sheet padding, `16px` on narrow screens, and a `52rem` max-width. |
+| Texture | Keep type crisp. In the header artwork, use a `radial-gradient(circle, currentColor 0.5px, transparent 0.6px)` at `4px 4px` inside an ink shape for a halftone. |
+| Motion | `0ms` fast and medium durations with `linear` easing. The schedule is static. |
+
+**Title stack** `"Arial Black", "Arial Bold", Arial, sans-serif`
+**Schedule stack** `system-ui, "Segoe UI", Arial, sans-serif`
+
+| Text role | Stack | Weight | Size / line height | Tracking | Case |
+|---|---|---:|---|---|---|
+| Page title, “Print Open House” | Title | 900 | `clamp(2rem, 5vw, 3.5rem) / 1.05` | `-0.025em` | Preserve supplied title |
+| Schedule heading | Schedule | 700 | `1.25rem / 1.25` | `-0.01em` | Sentence case |
+| Session titles | Schedule | 700 | `1.125rem / 1.3` | `normal` | Preserve supplied titles |
+| Time ranges and axis labels | Schedule | 600 | `1rem / 1.4` | `normal` | Uppercase AM/PM, `font-variant-numeric: tabular-nums` |
+| Venues and overlap note | Schedule | 400 | `1rem / 1.5` | `normal` | Preserve venue spelling, sentence case for note |
+
+### Component notes and checks
+
+- **Header, sheet, and time diagram.** Left-align the title and use two intersecting ink shapes beside it. On a 135-minute axis beginning at 10:00 AM, draw dark spans at minutes `0–45` and `90–135`, and a pink span at `30–75`. In an isolated container on the sheet color, multiply the pink layer over the dark layer. Minutes `30–45` form the overprint. Keep axis text and session details outside the blend group. Use one list on the shared sheet, with `1px` dark rules and `12px` of vertical row padding.
+- **Session details and feedback.** Use semantic time values and put each venue directly below its session title when the row stacks. Keep the timeline decorative for assistive technology when the list and overlap note convey the same timing. The overlap note carries meaning in text even when the ink tones are hard to distinguish.
+- **Patterns if the schedule grows.** Use underlined dark-ink venue links, compact anchor navigation with a dark active rule, and square outlined tags. Keep any future button or field rectangular with a visible dark focus outline. A session dialog can repeat the sheet surface with static presentation. Draw any icon as a simple one-ink silhouette.
+- **Cultural markers.** Show exposed stock, distinct ink passes, a visible overprint, and a small clipped halftone. Add a printer or artist credit if there is a contributor. Avoid page-wide grain, registration drift on type, and a separate color for every session.
+- **Flags.** Dark ink on stock is **14.31:1**. The multiply color is a screen approximation and would need a physical proof for print. The handoff assumes a light paper field and static rendering.
+
+I used the visible project copy for Listening Room and supplied example event copy for Risograph. No files were changed.
