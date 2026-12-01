@@ -1,0 +1,140 @@
+# Developer Handoff — Y2K Settings Page + Risograph Event Schedule
+
+**Sources**: `aesthetic-literacy/aesthetics/y2k.md`, `aesthetic-literacy/aesthetics/risograph.md`, applied via `aesthetic-application`'s output contract. No files changed — read-only.
+
+---
+
+## 1. Y2K — "Listening Room" Settings Page
+
+**Grounded in this project's files**: `index.html`, `theme.css`, `settings.js` (title "Listening room settings," quality select, autoplay checkbox, Save preferences button, `<output>` confirmation). Current theme is a plain cool-blue admin skin with no wordmark element — this is the gap Y2K fills.
+
+**Aesthetic**: `y2k` · **Connotation**: nostalgic quotation (per the entry's default mode — affectionate, not parody) · **Platform**: web · **Constraint note**: current page is a dense functional form, so per Y2K's Scope guidance, keep the wordmark/chrome as a bounded accent and leave the form itself legible.
+
+### Token Specification
+
+| Token | Value | Notes |
+|---|---|---|
+| `color.background` | `#0E0E1A` | Deep-space backing so chrome/gradients hold contrast |
+| `color.surface` | `#E8E8F0` | Metallic silver panel (replaces flat `--panel`) |
+| `color.text` | `#1A1A2A` | Near-black on chrome |
+| `color.text-muted` | `#606080` | Muted metallic grey for help text |
+| `color.primary` | `#C0C0C0` | Chrome/silver |
+| `color.secondary` | `#A0A0C0` | Iridescent blue-silver |
+| `color.accent` | `#00FFCC` | Acid-green/cyber teal for focus + confirmation |
+
+| Text role | Family stack | Weight | Size / line-height | Tracking | Casing |
+|---|---|---|---|---|---|
+| Wordmark, "Listening Room" | `"Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif` | 700 | 2rem / 1.05 | -0.02em | Brand spelling |
+| `<h1>` task heading, "Listening room settings" | `system-ui, "Segoe UI", Arial, sans-serif` | 700 | 1.5rem / 1.2 | -0.01em | Sentence case |
+| Body / `<output>`, "Preferences saved." | same UI stack | 400 | 1rem / 1.5 | normal | Sentence case |
+| Field labels, "Playback quality" / "Autoplay next track" | same UI stack | 600 | 1rem / 1.4 | normal | Sentence case |
+| Select value, "Standard"/"High" | same UI stack | 400 | 1rem / 1.25 | normal | Preserve option spelling |
+| Button, "Save preferences" | same UI stack | 600 | 1rem / 1.25 | normal | Sentence case |
+
+**Font-fallback rationale**: the display stack's rounded terminals supply the one Y2K cue the wordmark needs; if `Arial Rounded MT Bold` and `ui-rounded` both fail to resolve, the fallback collapses to plain `Trebuchet MS`/sans-serif — a glossy capsule background (see Cards/Buttons below) is what preserves the inflated silhouette when the font itself can't. The UI stack intentionally stays a plain system sans everywhere else so the one display face stays special and the heading/labels/button/body remain fully legible.
+
+| Token | Value |
+|---|---|
+| `radius.small` | `2px` (near-sharp, beveled inputs) |
+| `radius.medium` | `8px` (chamfered rectangle, cards) |
+| `radius.large` | `9999px` (full pill — buttons, wordmark badge) |
+| `motion.duration-fast` | `120ms` |
+| `motion.duration-medium` | `300ms` |
+| `motion.easing-primary` | `cubic-bezier(0.0, 0.0, 0.2, 1.0)` |
+| `space.1–6` | `4 / 8 / 12 / 16 / 32 / 64px` |
+
+### Cultural Markers
+**Include**: chrome/metallic gradient on the Save button; inflated rounded wordmark badge above the `<h1>`; holographic edge on the panel border; pill-shaped button against the panel's sharper 8px corners (contrast pairing); subtle star/glint mark near the wordmark.
+**Avoid**: flat minimalism carried into the wordmark (contradicts Y2K); outlined/metallic type on the field labels or selected values (kills legibility); treating the whole settings panel as the hero surface — keep chrome on the wordmark/button only.
+
+### Component Notes
+| Component | Note |
+|---|---|
+| Buttons | `radius.large` pill, metallic gradient fill `#C0C0C0 → #F5F5F5 → #808080`, `duration-fast` hover flash |
+| Cards (`.settings-panel`) | `radius.medium`, soft outer glow border, translucent surface over `color.background` |
+| Inputs (select/checkbox) | inset bevel, `1px solid #808080` outer / `1px solid #FFFFFF` inner, no radius |
+| Navigation | n/a on this single-page form — nearest pattern: breadcrumb-free, wordmark doubles as home anchor |
+| Hero/header | wordmark badge + `<h1>` stacked, wordmark in pill/chrome, heading in solid ink |
+| Headings | UI stack, bold, sentence case, tight tracking |
+| Dividers | thin inset highlight line between wordmark and form, not a rule |
+| Links | n/a (no links in current markup) |
+| Badges/tags | n/a — nearest pattern: reuse pill shape for any future status tag |
+| Modals/overlays | n/a currently — if added, dark backdrop + chrome-edged panel |
+| Alerts/notifications (`<output>`) | acid-green text flash on save, fades to `color.text-muted` |
+| Icons | n/a in current markup — if added, rounded/bubble geometry, no hard edges |
+
+### Flags
+- ⚠️ WCAG: `#C0C0C0` on `#FFFFFF`/`#E8E8F0` fails AA for text (~1.4:1) — reserve chrome for fills/borders, keep text in `#1A1A2A`.
+- ⚠️ Reduced motion: hover shine/shimmer needs a static gradient fallback under `prefers-reduced-motion`.
+- ℹ️ Dark mode: spec above assumes a dark `--canvas`; current theme.css uses light `#d9e9ff` — reconcile before shipping or keep Y2K scoped to the wordmark/button only, per the entry's Scope guidance (don't skin the whole form).
+
+---
+
+## 2. Risograph — Event Schedule (3 sessions, one overlap)
+
+No existing schedule file in this project — built as a proposed new surface, following `risograph.md`'s own worked example (two-ink program, time-axis overlap band) exactly.
+
+**Aesthetic**: `risograph` · **Connotation**: contemporary revival · **Platform**: web, print-adjacent.
+
+### Token Specification
+| Token | Value | Role |
+|---|---|---|
+| `color.background` (stock) | `#F2EFE4` | Exposed paper color carries as a visible ink itself |
+| `color.ink-primary` | `#1E3A8A` (riso blue) | Time, title, venue, duration bar |
+| `color.ink-secondary` | `#E85D9C` (riso pink) | Overlap band only |
+| `color.overprint` | `#5A3E8A` (blue × pink multiply approximation) | Computed, not hand-picked |
+| `color.text` | `#1E3A8A` | On stock, same as ink-primary |
+| `color.text-muted` | n/a | Risograph doesn't use a muted-grey role — use ink opacity instead |
+| `color.accent` | `#E85D9C` | Reused as overlap/accent, no third color |
+
+| Text role | Family stack | Weight | Size/line-height | Tracking | Casing |
+|---|---|---|---|---|---|
+| Program title | `"Haas Grotesk Display", "Helvetica Neue", Arial, sans-serif` (display grotesk) | 700 | 1.75rem / 1.1 | -0.01em | Sentence case |
+| Session title | same stack | 600 | 1.125rem / 1.3 | normal | Sentence case |
+| Time range (tabular) | `ui-monospace, "SFMono-Regular", Menlo, monospace` | 500 | 0.95rem / 1.3 | 0.01em | Numerals, 24h or h:mm am/pm consistent |
+| Venue | `"Helvetica Neue", Arial, sans-serif` | 400 | 0.9rem / 1.4 | normal | Sentence case |
+
+| Token | Value | Notes |
+|---|---|---|
+| `radius.small/medium/large` | `0 / 0 / 0` | Risograph is crisp-edged; no rounding |
+| `motion.duration` | `0ms` (static) | Source prints are still — no animated reveal |
+| `space.1–6` | `4 / 8 / 16 / 24 / 32 / 48px` | Margin carries the folio/section number |
+
+### Schedule content (3 sessions, one overlap)
+
+| Session | Time | Venue | Ink pass |
+|---|---|---|---|
+| A — "Letterpress & Loss" | 10:00–11:30 | Main Hall | Blue bar, full length |
+| B — "Spot Color Clinic" | 11:00–12:15 | Workshop Room | Blue bar, full length |
+| C — "Binding Demo" | 13:00–14:00 | Main Hall | Blue bar, full length |
+
+Sessions A and B overlap 11:00–11:30. Lay a pink band across only that 30-minute slice on both bars; outside the overlap, each bar stays single-ink blue on exposed stock.
+
+### CSS Translation
+Group each session row as `.session { position: relative }` with the duration bar as an absolutely-positioned blue `div`. Render the overlap as a second absolutely-positioned pink `div` spanning only the shared time range, with `mix-blend-mode: multiply` so it reads as an overprint rather than a flat third color. Keep time/title/venue text outside the blend group so it stays crisp ink-blue, never multiplied.
+
+### Cultural Markers
+**Include**: visible paper-stock background behind every bar (never pure white if stock color ≠ white); tabular numerals on times; one overprint tone only where bars actually intersect; small-press/printer credit line in the margin.
+**Avoid**: a distinct accent color per session (muddies which marks share a pass); grain/noise applied to the whole page (detaches texture from the one image it belongs to); rounded corners or soft shadows (contradicts the crisp single-support printed look).
+
+### Component Notes
+| Component | Note |
+|---|---|
+| Buttons (e.g., "Add to calendar") | Square corners, 1px solid ink-primary border, no fill — looks like a printed form field |
+| Cards | None — sessions live directly on shared stock background, not boxed cards |
+| Inputs | n/a for a static schedule; if filtering is added, inset bevel-free square border |
+| Navigation | Dense modular grid, time-axis anchored, no hierarchy beyond session order |
+| Hero/header | Program title in display grotesk over exposed stock, no image treatment |
+| Headings | Display grotesk, sentence case, tight tracking |
+| Dividers | Thin blue rule, doubles as the duration-bar baseline |
+| Links | Ink-blue, underline on hover only (no color change — single ink family) |
+| Badges/tags | Square, outlined in ink-primary, used for venue tag only |
+| Modals/overlays | Avoid — risograph is a flat-sheet metaphor; use inline expand instead |
+| Alerts/notifications | Overlap warning text rendered in pink ink, matching the overlap band color |
+| Icons | Line-only, single-ink, no fill — treat as a third "drawable shape" per the entry |
+
+### Flags
+- ⚠️ WCAG: `#E85D9C` pink on `#F2EFE4` stock is decorative/overlap-indicator only — do not use pink as body text color (check contrast if it ever carries text).
+- ℹ️ Reduced-motion: n/a — this aesthetic is static by design, no motion risk.
+- ℹ️ Dark mode: not natural to risograph (paper-stock dependent); note as a gap if dark mode is required.
+- ℹ️ Fatigue: risograph is in active revival, not peak-saturation — low fatigue risk currently.

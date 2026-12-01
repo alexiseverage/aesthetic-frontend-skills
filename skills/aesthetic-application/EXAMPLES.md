@@ -33,15 +33,8 @@ Then produces all 4 output sections:
 | `accent` | Color | `#00FFCC` | Acid green / cyber teal |
 | `text-primary` | Color | `#1A1A2A` | Near-black on chrome |
 | `text-secondary` | Color | `#606080` | Muted metallic grey |
-| `font-primary` | Typography | `Arial Black, Impact, sans-serif` | Heavy grotesque; wide tracking |
-| `font-secondary` | Typography | `VT323, Courier New, monospace` | Pixel / terminal accent face |
-| `weight-display` | Typography | `900` | Maximum weight for display |
-| `weight-body` | Typography | `400` | Regular body |
-| `tracking-display` | Typography | `0.12em` | Wide tracking on display headings |
-| `size-display` | Typography | `56px` | Hero display |
-| `size-heading` | Typography | `32px` | Section heading |
-| `size-body` | Typography | `15px` | Body text |
-| `line-height-body` | Typography | `1.6` | Generous line-height |
+| `font-display` | Typography | `"Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif` | Short brand wordmark |
+| `font-body` | Typography | `system-ui, "Segoe UI", Arial, sans-serif` | Settings heading, reading text, labels and controls |
 | `radius-sm` | Shape | `2px` | Near-sharp (beveled feel) |
 | `radius-md` | Shape | `8px` | Chamfered rectangle |
 | `radius-lg` | Shape | `9999px` | Full pill shape |
@@ -55,21 +48,36 @@ Then produces all 4 output sections:
 | `spacing-lg` | Spacing | `32px` | Section padding |
 | `spacing-xl` | Spacing | `64px` | Page-level section spacing |
 
-**Optional: DTCG JSON format** (produce this block only when the developer explicitly requests JSON):
+**Typography on a settings page**
+
+These values are a proposed web implementation. The inflated wordmark supplies the period cue. Its glossy capsule retains the silhouette when only a plain sans is available. Render the task heading in solid ink so the user can distinguish the page title from the brand.
+
+| Text role | Stack | Weight | Size / line height | Tracking | Casing |
+|---|---|---|---|---|---|
+| “Listening Room” wordmark | `font-display` | 700 | 2rem / 1.05 | -0.02em | Brand spelling |
+| “Listening room settings” heading | `font-body` | 700 | 1.5rem / 1.2 | -0.01em | Sentence case |
+| Help and “Preferences saved.” | `font-body` | 400 | 1rem / 1.5 | normal | Sentence case |
+| “Playback quality” and “Autoplay next track” labels | `font-body` | 600 | 1rem / 1.4 | normal | Sentence case |
+| “Standard” or “High” selected value | `font-body` | 400 | 1rem / 1.25 | normal | Preserve option spelling |
+| “Save preferences” button | `font-body` | 600 | 1rem / 1.25 | normal | Sentence case |
+
+**DTCG 2025.10 JSON export**
+
+This excerpt encodes the palette, typography, dimensions and motion from the handoff above.
 
 ```json
 {
-  "background": { "$value": "#FFFFFF", "$type": "color" },
-  "surface": { "$value": "#E8E8F0", "$type": "color" },
-  "primary": { "$value": "#C0C0C0", "$type": "color" },
-  "accent": { "$value": "#00FFCC", "$type": "color" },
-  "text-primary": { "$value": "#1A1A2A", "$type": "color" },
-  "font-primary": { "$value": "Arial Black, Impact, sans-serif", "$type": "fontFamily" },
-  "weight-display": { "$value": 900, "$type": "fontWeight" },
-  "radius-lg": { "$value": "9999px", "$type": "dimension" },
-  "duration-base": { "$value": "300ms", "$type": "duration" },
-  "easing-standard": { "$value": "cubic-bezier(0.0, 0.0, 0.2, 1.0)", "$type": "cubicBezier" },
-  "spacing-unit": { "$value": "8px", "$type": "dimension" }
+  "background": {"$value": {"colorSpace": "srgb", "components": [1, 1, 1]}, "$type": "color"},
+  "surface": {"$value": {"colorSpace": "srgb", "components": [0.90980392, 0.90980392, 0.94117647]}, "$type": "color"},
+  "primary": {"$value": {"colorSpace": "srgb", "components": [0.75294118, 0.75294118, 0.75294118]}, "$type": "color"},
+  "accent": {"$value": {"colorSpace": "srgb", "components": [0, 1, 0.8]}, "$type": "color"},
+  "text-primary": {"$value": {"colorSpace": "srgb", "components": [0.10196078, 0.10196078, 0.16470588]}, "$type": "color"},
+  "font-body": {"$value": ["system-ui", "Segoe UI", "Arial", "sans-serif"], "$type": "fontFamily"},
+  "weight-display": {"$value": 700, "$type": "fontWeight"},
+  "radius-lg": {"$value": {"value": 9999, "unit": "px"}, "$type": "dimension"},
+  "duration-base": {"$value": {"value": 300, "unit": "ms"}, "$type": "duration"},
+  "easing-standard": {"$value": [0, 0, 0.2, 1], "$type": "cubicBezier"},
+  "spacing-unit": {"$value": {"value": 8, "unit": "px"}, "$type": "dimension"}
 }
 ```
 
@@ -77,7 +85,7 @@ Then produces all 4 output sections:
 
 Include:
 - Chrome/metallic gradients on interactive elements
-- Pixel fonts or bold display type with wide tracking
+- Inflated lettering on the short brand wordmark
 - Holographic or iridescent surface treatment on hero elements
 - Rounded pill shapes alongside sharp corners (contrast pairing)
 - Star/burst decorative marks
@@ -85,7 +93,7 @@ Include:
 Avoid:
 - Flat minimalism (zero visual dimension — directly contradicts Y2K)
 - Neutral greige / quiet luxury color stories
-- Clean, contemporary sans-serif body type without stylistic treatment
+- Outlined or metallic type in setting names and selected values
 
 **Component Notes excerpt:**
 

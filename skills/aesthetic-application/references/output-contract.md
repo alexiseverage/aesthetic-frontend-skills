@@ -1,6 +1,6 @@
 # Aesthetic Application Output Contract
 
-This contract is the installed-user handoff shape for `aesthetic-application`. It keeps token/spec output predictable when a user asks to apply a named aesthetic to a product surface.
+This contract is the installed-user handoff shape for `aesthetic-application`. It keeps token/spec output predictable when a user asks for a developer handoff. For project edits, use the edit workflow in SKILL.md.
 
 ## Inputs to resolve first
 
@@ -16,7 +16,7 @@ Do not load root research logs for routine app design. Use root `knowledge/aesth
 
 1. Token Specification
    - Color roles with hex values.
-   - Typography roles with family/category, weight, size, line-height, and tracking.
+   - Typography for the actual text roles, including family and fallback stack, weight, size, line height, tracking and casing.
    - Shape, motion, spacing, and optional layout tokens.
 2. Cultural Markers
    - Include 3–5 concrete signals.

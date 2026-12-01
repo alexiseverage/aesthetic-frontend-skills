@@ -11,15 +11,6 @@ A flat, system-agnostic table of all token values. Translate into your project's
 | `accent` | Color | `#XXXXXX` | Highlight, call-to-action |
 | `text-primary` | Color | `#XXXXXX` | Body and heading text |
 | `text-secondary` | Color | `#XXXXXX` | Muted / supporting text |
-| `font-primary` | Typography | `[font name or type category]` | Primary typeface; include fallback stack |
-| `font-secondary` | Typography | `[font name or null]` | Display or accent typeface if needed |
-| `weight-display` | Typography | `700` | Display heading weight |
-| `weight-body` | Typography | `400` | Body text weight |
-| `tracking-display` | Typography | `0.05em` | Letter-spacing for display headings |
-| `size-display` | Typography | `48px` | Largest display size |
-| `size-heading` | Typography | `32px` | Section heading size |
-| `size-body` | Typography | `16px` | Body text size |
-| `line-height-body` | Typography | `1.5` | Body line-height multiplier |
 | `radius-sm` | Shape | `Xpx` | Small corner radius (e.g. badges, inputs) |
 | `radius-md` | Shape | `Xpx` | Medium corner radius (e.g. cards) |
 | `radius-lg` | Shape | `Xpx` | Large corner radius (e.g. modals, panels) |
@@ -37,6 +28,8 @@ A flat, system-agnostic table of all token values. Translate into your project's
 | `layout-content-max` | Layout | `Xpx` | Max content container width |
 | `layout-min-width` | Layout | `Xpx` | Minimum layout width before breakpoint |
 
+Complete the [typography rows](../references/token-template.md#typography-tokens) for each text role on the surface.
+
 _Layout tokens are populated only when supplied reference analysis includes layout values from UI screenshots. Omit this section if no layout data is available._
 
-> **Output format note**: The token table above is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate the table into the requested format. A DTCG JSON example is in EXAMPLES.md.
+> **Output format note**: The token table above is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate the table into the requested format. For DTCG JSON, use the [2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) and the [Y2K export](../EXAMPLES.md).

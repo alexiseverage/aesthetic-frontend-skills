@@ -2,13 +2,11 @@
 name: aesthetic-application
 license: MIT
 description: >
-  Use this skill when you need a complete developer-ready design specification for a named
-  aesthetic: W3C DTCG design tokens, CSS custom properties, cultural marker lists,
-  component-level notes, and accessibility flags. Translates aesthetic understanding into
-  implementable values across all 7 dimensions. Use when the user asks to 'make it look
-  like X', requests design tokens or CSS variables, or needs a developer handoff spec
-  grounded in an aesthetic. Depends on aesthetic-literacy.
-  Do not use before an aesthetic is confirmed; do not use for accessibility resolution or component architecture.
+  Apply a chosen aesthetic to a specific interface. Use when the user asks to 'make it
+  look like X' or restyle an existing page, or asks for a developer handoff with design
+  tokens, CSS variables, cultural markers, component notes, and flags. Use the installed
+  aesthetic-literacy entry for the named direction. Apply also implements specific
+  numbered findings from an aesthetic-audit report.
 metadata:
   version: "1.0.0"
   layer: applied
@@ -26,6 +24,7 @@ metadata:
       - dtcg
     related_skills:
       - aesthetic-literacy
+      - aesthetic-audit
     activation_keywords:
       - make it look
       - apply this aesthetic
@@ -49,7 +48,12 @@ metadata:
 
 ## Summary
 
-Translates a named aesthetic into a complete, developer-ready design specification: a structured token specification table, cultural marker lists, component-level notes, and a flags section for conflicts. All decisions are concrete and implementable — never abstract mood descriptions. Covers all 7 dimensions of the aesthetic framework.
+Use the named aesthetic directly or carry forward the canonical slug, variant or emphasis, and project scope from Choose. Translate the entry into decisions about the requested surface.
+
+- **Project edit.** For “make this page look Y2K” with write access, inspect the page, its components and theme conventions. Apply the defining cues within that scope, reuse existing components and tokens, and preserve working controls and content. Check the diff and exercise the affected behavior. Inspect a render when available. Summarize the actual edits and checks, including any visual uncertainty.
+- **Selected audit fixes.** Match the requested numbers to the original report. If the report is missing, ask for the relevant findings. Carry forward its aesthetic, emphasis and scope. Edit only what the selected findings call for, check the affected components and their controls, and cite the original numbers in your summary. A requested repeat review goes to Audit with the original report and the updated surface.
+- **Developer handoff.** For an explicit spec, token or component-note request, deliver the handoff in the requested format and leave project files untouched unless the user asks to save it. Use any available project context to make the specification concrete.
+- **Limited project access.** State which files or screenshots you could inspect. With read-only access, suggest changes tied to the observed surface. With no project material, ask for the relevant component, theme or screenshot, or provide a clearly labeled proposal. Distinguish suggested changes from edits and checks you performed.
 
 ## Compatibility / Tooling
 
@@ -65,7 +69,7 @@ Apply when:
 
 Do NOT apply when:
 - No aesthetic has been identified (run `aesthetic-literacy` disambiguation first)
-- The user wants implementation advice on components, accessibility resolution, or performance (out of scope)
+- The user wants component architecture, accessibility remediation, or performance work unrelated to applying the chosen aesthetic
 
 ## Dependencies
 
@@ -73,7 +77,7 @@ Requires: `aesthetic-literacy` (7-dimension framework, dictionary, non-negotiabl
 Works with user-supplied grounded values from reference images when available; prefer explicit supplied values over dictionary approximations.
 
 Skill-local references for installed users:
-- `references/output-contract.md` — required response shape and quality bar
+- `references/output-contract.md` — developer handoff shape and quality bar
 - `references/token-template.md` — complete token table scaffold
 - `references/css-translation-patterns.md` — CSS implementation patterns by aesthetic dimension
 - `references/component-notes-contract.md` — required component-note coverage
@@ -116,7 +120,7 @@ If the user has not specified, infer from context and state your inference expli
 
 ### Step 3 — Gather constraints
 
-Collect and note the following before producing output:
+Use the brief and available project evidence to establish relevant constraints:
 
 - **WCAG AA**: Note any contrast conflicts. Flag them — do NOT resolve them. The developer decides how to handle aesthetics that conflict with accessibility requirements.
 - **Dark mode**: Does the aesthetic have a natural dark mode variant? Or does dark mode fundamentally alter the aesthetic?
@@ -130,7 +134,7 @@ Work through all 7 dimensions. Every decision must be an implementable value:
 | Dimension | Required output |
 |---|---|
 | **Palette** | Hex values with role assignment (background, surface, primary, secondary, accent) |
-| **Typography** | Font family names (or type category if font is not specified), weights, sizes, tracking, line-height |
+| **Typography** | Family and fallback stack, weight, size, line height, tracking and casing for each text role the surface uses |
 | **Texture** | CSS property + value (or "none") |
 | **Shape** | Border-radius values (px), geometry style note |
 | **Motion** | Duration range (ms), easing (named or cubic-bezier), preferred animation type |
@@ -150,21 +154,21 @@ If the aesthetic blend creates conflicts, resolve them explicitly:
 
 Do not produce an unresolved blend. Unresolved blends produce incoherent output.
 
-### Step 6 — Produce output
+### Step 6 — Deliver the requested result
 
-Produce all 4 output sections below.
+For an edit, implement the decisions on the requested surface and report the result as described above. For a developer handoff, use the four sections below, adapting the format to the request.
 
 ---
 
-## Output Formats
+## Developer Handoff Format
 
 ### 1. Token Specification
 
-A flat, system-agnostic table of all token values covering Color (7 tokens), Typography (8 tokens), Shape (3), Motion (3), Spacing (6), and Layout (4 optional). Translate into your project's token system (CSS custom properties, Tailwind config, DTCG JSON, Sass variables, Swift/Android tokens, etc.).
+A flat, system-agnostic table of all token values covering Color (7 tokens), Typography (by text role), Shape (3), Motion (3), Spacing (6), and Layout (4 optional). Translate into your project's token system (CSS custom properties, Tailwind config, DTCG JSON, Sass variables, Swift/Android tokens, etc.).
 
 Load [references/token-template.md](references/token-template.md) for the full blank template with all token names, categories, and notes.
 
-> **Output format note**: The token table is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate into the requested format. A DTCG JSON example is in EXAMPLES.md.
+> **Output format note**: The token table is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate into the requested format. For DTCG JSON, use the [2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) and the [Y2K export](EXAMPLES.md).
 
 ### 2. Cultural Markers
 
@@ -202,7 +206,7 @@ Load [EXAMPLES.md](EXAMPLES.md) when uncertain about output format, token table 
 - **Never output prose descriptions instead of tokens.** The developer needs `#C0C0C0`, not "metallic surfaces". Every output must be an implementable value.
 - **Don't declare an aesthetic incompatible with WCAG AA without checking.** Raw brutalism (black on white, white on black) trivially meets AA. Identify the actual conflicting color pairs — don't make blanket incompatibility claims.
 - **Never leave a blend unresolved.** "Combining the elegance of X with the clean lines of Y" is a brief, not a spec. Name the conflict dimension and produce explicit per-dimension decisions.
-- **Always include Cultural Markers.** Tokens without the include/avoid cultural signal lists produce a generic spec that could be anything. Cultural markers are non-negotiable output.
+- **Always include Cultural Markers in the handoff.** Tokens without the include/avoid cultural signal lists produce a generic spec that could be anything. Cultural markers are non-negotiable output.
 
 ## References
 

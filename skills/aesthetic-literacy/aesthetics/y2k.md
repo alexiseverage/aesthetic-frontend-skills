@@ -77,7 +77,17 @@ Use one or two signature cues per component cluster: a chrome capsule button, a 
 
 ## Typography / Fonts
 
-Use a rounded display sans, techno grotesk, or inflated logo treatment for hero headings and badges. Pair it with a legible modern sans for body copy, controls, form labels, and navigation; do not set long text in novelty, outlined, or overly rounded display faces.
+Rounded, inflated lettering echoes the molded curves of clear-tech hardware. Give that silhouette room in a short wordmark. Repeating its outlines on a field label fills the counters at small sizes and gives a routine setting the same emphasis as the brand.
+
+For a listening-room settings page, one proposed display stack is `"Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif`. If the rounded face is unavailable, a glossy capsule around the wordmark can carry the inflated shape. Use `system-ui, "Segoe UI", Arial, sans-serif` for the task heading, body, field labels and controls. These families and measurements are implementation choices for this example.
+
+| Role | Stack | Weight | Size / line height | Tracking | Casing |
+|---|---|---|---|---|---|
+| Wordmark, “Listening Room” | Display | 700 | 2rem / 1.05 | -0.02em | Brand spelling |
+| Task heading, “Listening room settings” | UI | 700 | 1.5rem / 1.2 | -0.01em | Sentence case |
+| Body and save confirmation | UI | 400 | 1rem / 1.5 | normal | Sentence case |
+| Field label, “Playback quality” | UI | 600 | 1rem / 1.4 | normal | Sentence case |
+| Select value / action, “Save preferences” | UI | 400 / 600 | 1rem / 1.25 | normal | Preserve option spelling / sentence case |
 
 ## Cultural / Ethical Notes
 

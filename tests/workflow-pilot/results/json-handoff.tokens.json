@@ -1,0 +1,22 @@
+{
+  "accent": {
+    "$type": "color",
+    "$value": { "colorSpace": "srgb", "components": [0, 0.8, 1] }
+  },
+  "panel-radius": {
+    "$type": "dimension",
+    "$value": { "value": 12, "unit": "px" }
+  },
+  "row-gap": {
+    "$type": "dimension",
+    "$value": { "value": 0.5, "unit": "rem" }
+  },
+  "control-duration": {
+    "$type": "duration",
+    "$value": { "value": 180, "unit": "ms" }
+  },
+  "control-easing": {
+    "$type": "cubicBezier",
+    "$value": [0.25, 0.1, 0.25, 1]
+  }
+}

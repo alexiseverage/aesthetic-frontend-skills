@@ -16,14 +16,18 @@ performing the described task.
 
 - **aesthetic-literacy**
   Understand and characterize any named aesthetic (Y2K, vaporwave, brutalist, cottagecore,
-  dark academia, etc.) across 7 formal dimensions. Foundation skill — load before any
-  aesthetic work. Activate on: aesthetic, look and feel, style like, vibe, era, design
+  dark academia, etc.) across 7 formal dimensions. Choose a direction when the project needs one. Activate on: aesthetic, look and feel, style like, vibe, era, design
   movement.
 
 - **aesthetic-application**
-  Translate a confirmed aesthetic into W3C DTCG design tokens, CSS custom properties,
-  cultural markers, component notes, and accessibility flags. Activate on: make it look
-  like, design tokens, CSS variables, full spec, component notes.
+  Edit the requested interface when the user asks to “make it look like” a chosen
+  aesthetic. For a design handoff, supply the requested tokens, CSS custom properties,
+  cultural markers, component notes, and accessibility flags. When the user selects
+  numbered audit findings, apply only those fixes to the reviewed surface.
+
+- **aesthetic-audit**
+  Review how faithfully an existing surface expresses a named aesthetic. Use for
+  successful cues, numbered findings, and repeat reviews after selected fixes.
 
 Canonical entries are stored inside the installed literacy skill at
 `aesthetic-literacy/aesthetics/<slug>.md`. Root `knowledge/aesthetics/` profiles are
@@ -42,7 +46,7 @@ You may still want to add a note to your instructions so the agent knows when to
 ## Available Skills
 
 Aesthetic design skills are installed at user scope and available globally:
-aesthetic-literacy, aesthetic-application.
+aesthetic-literacy, aesthetic-application, aesthetic-audit.
 
 Canonical entries are stored inside the installed literacy skill at
 `aesthetic-literacy/aesthetics/<slug>.md`. Optional provenance profiles may live in

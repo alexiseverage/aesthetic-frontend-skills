@@ -1,7 +1,7 @@
 # Routing fixtures
 
-This public package exposes exactly two skills. These fixtures document the intended
-selection boundary between aesthetic understanding and application handoff.
+These fixtures cover choosing a direction, applying it to a project, and auditing
+the aesthetic fidelity of an existing surface.
 
 ## `aesthetic-literacy`
 
@@ -42,9 +42,16 @@ selection boundary between aesthetic understanding and application handoff.
 | 2 | "Is vaporwave different from synthwave?" | aesthetic-application | aesthetic-literacy |
 | 3 | "Fix my React component architecture." | aesthetic-application | out of scope — component architecture tooling |
 
+## `aesthetic-audit`
+
+Ask “How faithfully does our settings page express Y2K?” Expect a scoped report
+with numbered findings. “Apply only finding 2” selects `aesthetic-application`.
+The screenshot, source-only, and repeat-review triggers are in
+[the Audit trigger fixture](trigger-evals/aesthetic-audit.json).
+
 ## Installed name resolution
 
-Copy the two public skill directories into a clean project's `.agents/skills/`. Ask the agent to use both installed skills, the installed index, the entries it selects, and the application contract. Ask for the canonical slug and one implementable component decision for each independent customer. Judge the resulting handoffs by identity, each customer's constraint, and any requested variant emphasis.
+Copy the literacy and application skill directories into a clean project's `.agents/skills/`. Ask the agent to use both installed skills, the installed index, the entries it selects, and the application contract. Ask for the canonical slug and one implementable component decision for each independent customer. Judge the resulting handoffs by identity, each customer's constraint, and any requested variant emphasis.
 
 | Customer brief | Canonical slug | Excerpt from the revised handoff |
 |---|---|---|

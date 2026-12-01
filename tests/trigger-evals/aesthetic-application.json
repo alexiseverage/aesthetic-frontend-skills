@@ -1,6 +1,14 @@
 {
   "skill": "aesthetic-application",
   "should_trigger": [
+    {
+      "request": "Fix only finding 2 from the settings page review. Keep the other finding for later.",
+      "reason": "Requests a scoped edit identified by an existing audit finding."
+    },
+    {
+      "request": "Make my listening room settings page look Y2K. Keep its controls working.",
+      "reason": "Requests an edit to a specific interface in a chosen aesthetic."
+    },
 	{
 	  "request": "Give me Pichwai-inspired gallery tokens, CSS guidance and accessible component notes, separating observed traits from proposed values.",
 	  "reason": "Requests a developer-ready application handoff for a newly cataloged aesthetic rather than research or historical characterization alone."

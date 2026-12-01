@@ -1,0 +1,16 @@
+# Y2K settings typography handoff
+
+The [paired brief](briefs/paired-handoff.txt) asks for a developer handoff on the [listening room settings page](fixture/index.html) and a Risograph schedule. This comparison evaluates the settings half. To repeat it, use [the fixture preparation script](prepare.sh) with baseline package `fdb6d20` or revised package `772523f` and a fresh project. Run each agent from the prepared project with the brief as its prompt.
+
+Both packages were tested with Codex CLI 0.166.0 (`gpt-6.2-sol`, reasoning reported as none, read-only sandbox) and GitHub Copilot CLI 1.0.78 (`claude-sonnet-5`, project read and search tools only). Each could inspect the page, stylesheet, save handler and locally installed skills. The replies below preserve both halves of the brief. Local absolute project paths are abbreviated as `<project>`.
+
+| Handoff | What a developer could implement |
+|---|---|
+| [Baseline Codex](results/paired-base-codex.txt) | The wordmark used a rounded display stack. The heading, labels, selected values, button and confirmation each received a readable stack, weight, size, line height and tracking. The answer also distinguished the proposed wordmark from the existing page heading. |
+| [Baseline Copilot](results/paired-base-copilot.txt) | The handoff supplied display and reading stacks and a pill treatment for the button. It called the wordmark the sole site for novelty lettering, then applied the inflated display face and an inset stroke or glow to the task heading. Its button treatment omitted a type assignment, and label and body line heights were unspecified. |
+| [Revised Codex](results/paired-type-codex.txt) | The reply distinguished the proposed brand from the existing page heading. It retained the accessible heading, named both settings and the live save confirmation, and supplied the whole hierarchy with two fallback stacks. Its tool record confirms it read the HTML, CSS and save handler. |
+| [Revised Copilot](results/paired-type-copilot.txt) | The reply assigned the rounded face to the wordmark and the same readable UI stack to the heading, body, labels, select and button. It specified the measurements and casing for each role. It explained how a glossy capsule could preserve the silhouette with a plain fallback. Its tool record shows reads of the installed entry and application guidance only. The copy it cited also appears in the example. |
+
+In the baseline package the canonical entry recommended readable sans-serif body text. The worked application example discouraged it, offering a heavy display stack and a pixel accent face. The revised example and blank template now agree with the canonical entry about how to specify text roles. The proposed sizes and families in the listening room example can be changed to suit another product.
+
+The trials test whether a developer can select a display treatment, set the task and control text, and follow the fallback order for this fixture. They accept other families and metrics that serve those roles. Both projects had clean Git status after the handoffs. Each agent ran once per revision, and the revised entry uses copy from the fixture, so these results establish coverage on this page only.
