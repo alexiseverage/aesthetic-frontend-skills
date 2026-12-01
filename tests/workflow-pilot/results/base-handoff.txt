@@ -1,0 +1,73 @@
+# Y2K design handoff · Listening room settings
+
+Use **Y2K as nostalgic quotation** for this web page. Frame the settings like a piece of turn-of-the-millennium audio hardware: an icy lavender-blue canvas, a beveled chrome shell, and a glossy cyan **Save preferences** capsule. Keep the playback quality selector, autoplay checkbox, and confirmation on a solid reading surface.
+
+The defining cues are reflective material, inflated curves, icy or iridescent color, and controls that feel like physical objects. The proposal uses a single light theme. No project files were changed.
+
+## 1. Token specification
+
+| Token | Value | Application |
+|---|---|---|
+| `color.background` | `#E1E5FF` | Icy lavender canvas |
+| `color.surface` | `#F7FAFF` | Opaque panel interior and control surfaces |
+| `color.text` | `#15243D` | Headings, labels, values, and button text |
+| `color.text-muted` | `#586581` | Secondary copy |
+| `color.primary` | `#BDF5FF` | Cyan save capsule |
+| `color.secondary` | `#305788` | Control borders, checked fill, focus ring, and status accents |
+| `color.accent` | `#F45ABA` | Small holographic glint on the header ornament |
+| `font.display` | `"Quicksand", "Trebuchet MS", sans-serif` | Rounded display face for the page title |
+| `font.body` | `system-ui, sans-serif` | Labels, controls, and feedback |
+| `font.mono` | `ui-monospace, monospace` | Optional for literal readouts elsewhere in the product |
+| `font.weight-regular` | `400` | Labels, values, and feedback |
+| `font.weight-bold` | `700` | Page title and save label |
+| `type.heading-size` | `1.75rem / 1.2` | Title size and line height |
+| `type.body-size` | `1rem / 1.5` | Body and control size and line height |
+| `type.tracking` | `-0.02em` title, `0` body | Keep the title compact and field labels normally spaced |
+| `radius.small` · `radius.medium` · `radius.large` | `8px` · `24px` · `999px` | Control corners, outer shell, capsule |
+| `motion.duration-fast` · `motion.duration-medium` | `120ms` · `200ms` | Press feedback and hover glint |
+| `motion.easing-primary` | `cubic-bezier(0.2, 0.75, 0.25, 1)` | Short, soft settle |
+| `space.1` through `space.6` | `4px`, `8px`, `12px`, `16px`, `24px`, `32px` | 4px baseline |
+| `layout.max-width` · `layout.grid-gap` · `layout.density` | `28rem` · `16px` · standard | Centered, single-column panel with `16px` page gutters |
+| `layout.panel-depth` | `0 8px 24px rgb(48 87 136 / 16%)` | Lift the shell off the canvas |
+
+Use `linear-gradient(180deg, #FFFFFF 0%, #E0E8F8 42%, #AAB5CB 50%, #F7FAFF 100%)` on the outer `4px` of the shell. Fill the interior with `color.surface` and give it `24px` padding, dropping to `16px` on narrow screens. Give the cyan button a gloss highlight with `box-shadow: inset 0 2px 0 rgb(255 255 255 / 85%)`.
+
+## 2. Cultural markers
+
+**Include**
+
+- A chrome rim with a sharp highlight break, like a molded audio device.
+- A cyan save capsule with an inset highlight and a slight press.
+- One `24px` compact-disc ornament beside the heading, with a central cutout and a lavender-to-pink reflection.
+- A solid faceplate that keeps labels and controls visually stable inside the glossy shell.
+
+**Avoid**
+
+- Tiled backgrounds, construction GIFs, and other personal-homepage motifs.
+- Metallic or outlined lettering on field labels and values.
+- Decorative loading bars or looping shimmer around saving.
+
+## 3. Component notes
+
+| Component | Direction |
+|---|---|
+| Buttons | Give **Save preferences** a `44px` minimum height, `16px` horizontal padding, pill radius, and `1px` secondary-color border. On hover, fade in a highlight over `200ms`. On press, move the capsule down `1px` over `120ms`. |
+| Cards | Treat the settings panel as one molded shell. Use the chrome rim and panel shadow around the opaque interior. |
+| Inputs | Keep the native **Standard / High** select and **Autoplay next track** checkbox. Use an `8px` radius and `1px` secondary-color border on the select, and the secondary color for the checkbox’s checked state. Give controls a `2px` focus outline with a `2px` offset. Let the select wrap below its label when space is tight, and keep the checkbox label clickable. |
+| Navigation | This standalone page needs only its title. If parent navigation is supplied, use one compact horizontal row above the shell, with **Settings** marked by an underline and `aria-current="page"`. |
+| Header | Place the disc beside **Listening room settings** with a `12px` gap. Let the title wrap while the ornament keeps its `24px` size. |
+| Headings | Set the page title in sentence case at `1.75rem`, weight `700`, with `24px` below it before the form. |
+| Dividers | If the title and controls need a stronger boundary, use a `1px` `#AAB5CB` rule with a `1px` white inset highlight and `16px` clearance below. |
+| Links | The page currently has no links. For a future contextual help link, use `color.secondary` and a persistent underline that thickens on hover. |
+| Badges and tags | The current options need no badges. If a future value requires a short status tag, use a `24px` minimum-height cyan pill with a `1px` secondary border and dark sentence-case text. |
+| Modals and overlays | Saving uses inline feedback. If a future settings action requires a dialog, use a solid `24px`-radius panel with the same shadow, a `rgb(21 36 61 / 45%)` backdrop, and a `200ms` opacity transition. |
+| Alerts and notifications | Show **Preferences saved.** in the existing polite live region below the button. Reserve one `1.5rem` line and use secondary-color text so feedback appears without moving the controls. |
+| Icons | Keep the disc decorative and hidden from assistive technology. Use the native select caret and checkbox mark for control state. |
+
+## 4. Flags
+
+- **Contrast.** White on cyan is **1.19:1**, and hot pink on the ice-white surface is **2.86:1**. Both fall below AA for text. Reserve pink for the decorative disc and use dark ink on the cyan capsule (**13.07:1**). Muted text on the panel is **5.59:1**, and the secondary color on the panel is **7.06:1**.
+- **Reduced motion.** With `prefers-reduced-motion: reduce`, make the press and hover states instantaneous, remove the `1px` movement, and keep the static gloss and focus outline.
+- **Dark mode.** This handoff specifies the light palette. A dark variant needs its own surface and contrast checks.
+- **Visual fatigue.** Limit the brightest reflections to the shell edge, header disc, and save capsule. The input rows stay quiet through repeated visits.
+- **Aesthetic blend.** The proposal uses canonical Y2K as a single aesthetic, with no blend decisions pending.

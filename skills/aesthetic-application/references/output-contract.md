@@ -1,6 +1,6 @@
 # Aesthetic Application Output Contract
 
-This contract is the installed-user handoff shape for `aesthetic-application`. It keeps token/spec output predictable when a user asks to apply a named aesthetic to a product surface.
+This contract is the installed-user handoff shape for `aesthetic-application`. It keeps token/spec output predictable when a user asks for a developer handoff. For project edits, use the edit workflow in SKILL.md.
 
 ## Inputs to resolve first
 
