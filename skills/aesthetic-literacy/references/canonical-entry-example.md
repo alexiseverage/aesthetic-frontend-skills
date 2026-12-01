@@ -53,6 +53,14 @@ Name related slugs, subset emphases, and boundaries so agents avoid flattening n
 
 Translate the aesthetic into practical product-surface guidance: components, states, hierarchy, density, and interaction tone.
 
+## Image-Making / Art Direction
+
+Omit this section when image treatment adds little to the brief.
+
+**Source observation**: Describe the source work's image process or framing and its relationship to the lettering or page.
+
+**Proposed adaptation**: Specify an image treatment an art director can commission and where its caption or other functional text belongs.
+
 ## CSS Translation
 
 Provide implementation-friendly patterns such as gradients, borders, filters, shadows, blend modes, and safe fallback notes.

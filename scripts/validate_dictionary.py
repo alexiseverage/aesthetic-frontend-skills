@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from collections import defaultdict
 from dataclasses import dataclass
@@ -45,6 +46,7 @@ TARGET_BODY_SECTIONS = (
     ("## Cultural / Ethical Notes", ("## Cultural / Ethical Notes",)),
     ("## Anti-Patterns", ("## Anti-Patterns",)),
 )
+OPTIONAL_GUIDANCE_SECTIONS = {"Image-Making / Art Direction"}
 
 
 @dataclass(frozen=True)
@@ -212,6 +214,12 @@ def target_schema_warnings(frontmatter: dict[str, object], body: str, known_slug
 
     for section in missing_body_markers(body, TARGET_BODY_SECTIONS):
         warnings.append(f"Missing target body section: '{section}'")
+    sections = re.split(r"^##[ \t]+(.+?)[ \t]*$", body, flags=re.MULTILINE)
+    for heading, content in zip(sections[1::2], sections[2::2]):
+        if heading in OPTIONAL_GUIDANCE_SECTIONS:
+            for field in ("Source observation", "Proposed adaptation"):
+                if not re.search(rf"^\*\*{field}\*\*:[ \t]*\S", content, re.MULTILINE):
+                    warnings.append(f"Section '{heading}' requires a non-empty '{field}'")
     return warnings
 
 

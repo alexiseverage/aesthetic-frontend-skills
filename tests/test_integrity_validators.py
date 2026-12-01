@@ -309,6 +309,36 @@ def test_validate_dictionary_strict_mode_rejects_unknown_evidence_level(tmp_path
     assert "Field 'evidence_level' must be one of: limited, standard" in result.stdout
 
 
+@pytest.mark.parametrize(
+    ("section", "missing"),
+    [
+        ("", None),
+        ("## Image-Making / Art Direction\n**Source observation**: Ink on stock.\n"
+         "**Proposed adaptation**: Crop the print above its caption.\n", None),
+        ("## Image-Making / Art Direction\n**Source observation**: Ink on stock.\n"
+         "**Proposed adaptation**:  \n", "Proposed adaptation"),
+        ("## Image-Making / Art Direction\n**Proposed adaptation**: Crop the print.\n"
+         "## Other notes\n**Source observation**: An unrelated note.\n", "Source observation"),
+    ],
+)
+def test_optional_image_guidance_in_strict_dictionary(tmp_path: Path, section: str, missing: str | None):
+    path = write_dictionary_entry(
+        tmp_path, "print-study.md",
+        "slug: print-study\nlabel: Print Study\nfamily: test\nera: modern\naliases: []\n"
+        "status: canonical\nevidence_level: standard\nrelated: []\nsubsets: []\n",
+        VALID_DICTIONARY_BODY + "\n## Scope\n## 7-Dimension Profile\n## Related / Subsets\n"
+        "## Frontend / UI Guidance\n## CSS Translation\n## Typography / Fonts\n"
+        "## Cultural / Ethical Notes\n## Anti-Patterns\n" + section,
+    )
+
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(path))
+    if missing is None:
+        assert result.returncode == 0, result.stdout
+    else:
+        assert result.returncode == 1, result.stdout
+        assert "Image-Making / Art Direction" in result.stdout and missing in result.stdout
+
+
 def test_validate_dictionary_rejects_redirect_target_that_does_not_exist(tmp_path: Path):
     write_dictionary_entry(
         tmp_path,
