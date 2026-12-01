@@ -14,6 +14,7 @@ from validation_common import split_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DICTIONARY_DIR = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
+SKILL_PATH = DICTIONARY_DIR.parent / "SKILL.md"
 INDEX_PATH = REPO_ROOT / "skills" / "aesthetic-literacy" / "references" / "aesthetic-index.md"
 MANIFEST_PATH = (
     REPO_ROOT / "skills" / "aesthetic-literacy" / "references" / "aesthetic-manifest.json"
@@ -59,6 +60,61 @@ def load_entries(dictionary_dir: Path = DICTIONARY_DIR) -> list[Entry]:
             )
         )
     return entries
+
+
+FAMILY_LABELS = {
+    "contemporary-lifestyle": "Contemporary Lifestyle",
+    "digital-internet-native": "Digital / Internet-Native",
+    "emerging-hybrid": "Emerging / Hybrid",
+    "historical-design-movements": "Historical Design Movements",
+    "material-print-craft": "Material / Print Craft",
+    "speculative-robotics": "Speculative / Robotics",
+    "technical-institutional": "Technical / Institutional",
+    "vernacular-commercial": "Vernacular / Commercial",
+}
+
+# Prefer familiar examples while taking their family membership from the dictionary.
+REPRESENTATIVES = {
+    "airline-timetable-modernism", "balletcore", "bauhaus", "bloomberg-terminal-monochrome",
+    "brazilian-cordel-woodcut", "cassette-futurism", "chicano-lowrider-art", "cottagecore",
+    "cyberpunk", "cyanotype", "dark-academia", "desktop-publishing", "early-internet",
+    "glassmorphism", "harm-reduction-zine", "high-performance-hmi", "konbini-utility",
+    "lotto", "memphis", "neubrutalism", "organic-digital", "risograph", "solarpunk",
+    "space-western", "sports-scorebug", "steampunk", "swiss-international", "vaporwave",
+    "warm-minimalism", "y2k",
+}
+
+
+def render_skill(entries: list[Entry], skill: str) -> str:
+    by_family: dict[str, list[str]] = defaultdict(list)
+    redirects = []
+    for entry in entries:
+        if entry.redirect is None:
+            by_family[entry.family].append(entry.slug)
+        else:
+            redirects.append(entry)
+
+    lines = [
+        "| Family | Full Entries | Representative Slugs |",
+        "|---|---|---|",
+    ]
+    for family, slugs in sorted(by_family.items()):
+        label = FAMILY_LABELS.get(family, family)
+        examples = sorted(REPRESENTATIVES.intersection(slugs)) or sorted(slugs)[:4]
+        lines.append(f"| **{label}** | {len(slugs)} | {', '.join(examples)} |")
+
+    lines.extend(["", f"{len(entries) - len(redirects)} full entries across {len(by_family)} families."])
+    if redirects:
+        lines.extend(["", f"**Compatibility redirects ({len(redirects)})**", ""])
+        lines.extend(f"- `{entry.slug}` → `{entry.redirect}`" for entry in redirects)
+
+    begin = "<!-- BEGIN generated family summary -->"
+    end = "<!-- END generated family summary -->"
+    before, found_begin, rest = skill.partition(begin)
+    _, found_end, after = rest.partition(end)
+    if not found_begin or not found_end or begin in rest or end in after:
+        raise ValueError("SKILL.md must contain one marked family summary")
+    return before + "\n".join([begin, *lines, end]) + after
 
 
 def render_index(entries: list[Entry]) -> str:
@@ -147,14 +203,16 @@ def _display_path(path: Path) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--check", action="store_true", help="fail if either generated artifact is stale"
+        "--check", action="store_true", help="fail if any generated artifact is stale"
     )
+    parser.add_argument("--skill-path", type=Path, default=SKILL_PATH, help=argparse.SUPPRESS)
     parser.add_argument("--index-path", type=Path, default=INDEX_PATH, help=argparse.SUPPRESS)
     parser.add_argument("--manifest-path", type=Path, default=MANIFEST_PATH, help=argparse.SUPPRESS)
     args = parser.parse_args()
 
     entries = load_entries()
     artifacts = {
+        args.skill_path: render_skill(entries, args.skill_path.read_text(encoding="utf-8")),
         args.index_path: render_index(entries),
         args.manifest_path: render_manifest(entries),
     }
