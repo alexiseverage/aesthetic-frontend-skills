@@ -5,6 +5,7 @@ family: material-print-craft
 era: 1980s–present; contemporary revival 2010s–present
 aliases: [risography, "riso print", riso-print, "riso aesthetic", "spot-color print"]
 status: canonical
+source_forms: ["Print process"]
 evidence_level: standard
 related: ["punk-zine", "desktop-publishing", "grunge-typography"]
 subsets: []

@@ -28,12 +28,29 @@ class Entry:
     family: str
     aliases: tuple[str, ...]
     redirect: str | None
+    source_forms: tuple[str, ...]
+    interface_tasks: tuple[str, ...]
 
 
 def _string_list(value: object) -> tuple[str, ...]:
     if not isinstance(value, list):
         return ()
     return tuple(str(item) for item in value if isinstance(item, str) and item.strip())
+
+
+SOURCE_FORMS = {"Personal homepage", "Print process", "Printed publication", "Software interface"}
+INTERFACE_TASKS = {"Compare values", "Find a service", "Invite sign-up", "Organize a collection"}
+
+
+def read_facet(record: dict, field: str, vocabulary: set[str], path: Path) -> tuple[str, ...]:
+    if field not in record:
+        return ()
+    values = record[field]
+    if not isinstance(values, list) or not all(isinstance(v, str) and v in vocabulary for v in values):
+        raise ValueError(f"{path}: {field} must list reviewed terms from {sorted(vocabulary)}")
+    if len(values) != len(set(values)):
+        raise ValueError(f"{path}: duplicate term in {field}")
+    return tuple(values)
 
 
 def load_entries(dictionary_dir: Path = DICTIONARY_DIR) -> list[Entry]:
@@ -57,6 +74,8 @@ def load_entries(dictionary_dir: Path = DICTIONARY_DIR) -> list[Entry]:
                 family=family,
                 aliases=_string_list(frontmatter.get("aliases")),
                 redirect=redirect,
+                source_forms=read_facet(frontmatter, "source_forms", SOURCE_FORMS, path),
+                interface_tasks=read_facet(frontmatter, "interface_tasks", INTERFACE_TASKS, path),
             )
         )
     return entries
@@ -154,6 +173,24 @@ def render_index(entries: list[Entry]) -> str:
             lines.append(f"| `{entry.slug}` | {entry.label} | {aliases} |")
         lines.append("")
 
+    lines.extend([
+        "## Browse by source form or interface task", "",
+        "These optional pilot assignments cover reviewed entries. For the full catalog, browse the families above.", "",
+    ])
+    for heading, field in (("Source form", "source_forms"), ("Interface task", "interface_tasks")):
+        by_term: dict[str, list[Entry]] = defaultdict(list)
+        for entry in full_entries:
+            for term in getattr(entry, field):
+                by_term[term].append(entry)
+        lines.extend([f"| {heading} | Reviewed entries |", "| --- | --- |"])
+        for term, matches in sorted(by_term.items()):
+            links = ", ".join(
+                f"[{entry.label}](../aesthetics/{entry.slug}.md)"
+                for entry in sorted(matches, key=lambda entry: entry.label.casefold())
+            )
+            lines.append(f"| {term} | {links} |")
+        lines.append("")
+
     if redirects:
         lines.extend(["## Redirects / Superseded Entries", ""])
         lines.append("| Slug | Label | Target |")
@@ -181,6 +218,10 @@ def render_manifest(entries: list[Entry]) -> str:
         }
         if entry.redirect is not None:
             record["redirect"] = entry.redirect
+        if entry.source_forms:
+            record["sourceForms"] = list(entry.source_forms)
+        if entry.interface_tasks:
+            record["interfaceTasks"] = list(entry.interface_tasks)
         records.append(record)
 
     manifest = {

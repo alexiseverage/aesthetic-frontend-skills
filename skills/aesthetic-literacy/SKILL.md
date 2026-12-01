@@ -110,12 +110,12 @@ Dictionary entries are co-located with this skill in the `aesthetics/` subdirect
 
 **Lookup by slug**: `aesthetics/<slug>.md` (relative to this SKILL.md)
 
-For installed users, start with the skill-local index at `references/aesthetic-index.md` when you need to discover a slug, alias, or family. Then load `aesthetics/<slug>.md` for the canonical production entry.
+For installed users, start with the skill-local index at `references/aesthetic-index.md` when you need to discover a slug, alias, family, source form, or interface task. Then load `aesthetics/<slug>.md` for the canonical production entry.
 
 Do not load root research logs for normal app-design workflows. Root `knowledge/aesthetics/` resources are provenance, maintenance, or research materials; use them only when the user explicitly asks for provenance, maintenance, or research detail, or when a canonical entry flags uncertainty that must be source-checked.
 
 Skill-local references for installed users:
-- `references/aesthetic-index.md` — generated slug/family/alias lookup
+- `references/aesthetic-index.md` — generated catalog lookup, including reviewed source forms and interface tasks
 - `references/artifact-schema.md` — compact artifact model and canonical-entry schema
 - `references/canonical-entry-example.md` — copyable canonical-entry shape
 

@@ -5,6 +5,8 @@ family: technical-institutional
 era: Digital logic analysis and simulation to the present
 aliases: ["Digital timing waveform viewers"]
 status: canonical
+source_forms: ["Software interface"]
+interface_tasks: ["Compare values"]
 evidence_level: standard
 related: ["analog-test-instruments", "cpu-flame-graphs"]
 subsets: []

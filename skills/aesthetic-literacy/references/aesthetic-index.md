@@ -427,6 +427,24 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `varsity-lettering-chenille` | Varsity Lettering & Chenille | letterman graphics, collegiate chenille lettering |
 | `wacky-pomo` | Wacky Pomo | Wonka Pomo |
 
+## Browse by source form or interface task
+
+These optional pilot assignments cover reviewed entries. For the full catalog, browse the families above.
+
+| Source form | Reviewed entries |
+| --- | --- |
+| Personal homepage | [Early Internet / Web 1.0](../aesthetics/early-internet.md) |
+| Print process | [Risograph](../aesthetics/risograph.md) |
+| Printed publication | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md) |
+| Software interface | [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
+
+| Interface task | Reviewed entries |
+| --- | --- |
+| Compare values | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md) |
+| Find a service | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md) |
+| Invite sign-up | [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
+| Organize a collection | [Early Internet / Web 1.0](../aesthetics/early-internet.md), [Entomological Specimen Drawers](../aesthetics/entomological-specimen-drawers.md) |
+
 ## Redirects / Superseded Entries
 
 | Slug | Label | Target |

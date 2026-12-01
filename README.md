@@ -166,7 +166,7 @@ Each canonical aesthetic entry is designed to be small enough for routine agent 
 
 Public identity validation normalizes case, whitespace, and punctuation across slugs, labels, and aliases. A name may appear more than once only when every occurrence resolves through redirects to the same canonical entry; collisions across different canonical owners fail validation. Redirect chains must terminate at a canonical entry and cannot contain self-redirects or cycles.
 
-The versioned `aesthetic-manifest.json` is the public machine-readable integration contract. Its top-level counts and sorted `entries` expose only stable catalog fields: slug, label, family, status, aliases, and redirect target when applicable. Consumers should use `schemaVersion` when adapting to future contract changes. Research notes, source logs, and maintainer environment state are intentionally excluded.
+The versioned `aesthetic-manifest.json` is the public machine-readable integration contract. Its top-level counts and sorted `entries` expose slug, label, family, status, aliases, and redirect target when applicable. In version 1, reviewed entries can also include optional arrays of display terms in `sourceForms` and `interfaceTasks`. A missing facet has no reviewed assignments. Consumers should use `schemaVersion` when adapting to future contract changes. Research notes, source logs, and maintainer environment state are intentionally excluded.
 
 See [`skills/aesthetic-literacy/references/artifact-schema.md`](skills/aesthetic-literacy/references/artifact-schema.md) for the compact installed-user schema reference.
 

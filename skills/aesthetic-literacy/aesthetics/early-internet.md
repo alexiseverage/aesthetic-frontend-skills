@@ -5,6 +5,8 @@ family: digital-internet-native
 era: 1996–2002
 aliases: ["webcore"]
 status: canonical
+source_forms: ["Personal homepage"]
+interface_tasks: ["Organize a collection"]
 evidence_level: limited
 related: ["y2k", "myspace-chaos", "corporate-grunge"]
 subsets: []

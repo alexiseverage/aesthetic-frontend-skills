@@ -5,6 +5,8 @@ family: technical-institutional
 era: 1950s–1970s core; adjacent later systems
 aliases: ["Mid-century airline timetables", "Modernist airline schedules"]
 status: canonical
+source_forms: ["Printed publication"]
+interface_tasks: ["Compare values", "Find a service"]
 evidence_level: standard
 related: ["swiss-international", "mid-century-modern", "isotype", "alpine-winter-travel-posters"]
 subsets: []
