@@ -2,12 +2,11 @@
 name: aesthetic-literacy
 license: MIT
 description: >
-  Use this skill when a user names or describes a visual aesthetic (Y2K, vaporwave, brutalist,
-  cottagecore, dark academia, etc.), wants to compare or disambiguate aesthetics, or needs
-  formal characterization before producing design tokens or assets. Provides the 7-dimension
-  framework (palette, type, texture, shape, motion, spatial conventions, cultural markers)
-  and a curated dictionary of aesthetics. Foundation for aesthetic-application.
-  Do not use for component implementation, layout, or accessibility decisions.
+  Choose a design direction from a loose brief, compare nearby aesthetics, or explain
+  a named aesthetic such as Y2K, vaporwave, brutalism, cottagecore, or dark academia.
+  Use the catalog and its seven dimensions to identify the defining cues. For a
+  requested interface edit or design handoff use aesthetic-application. For a
+  fidelity review of an existing design use aesthetic-audit.
 metadata:
   version: "1.0.0"
   layer: foundation
@@ -26,6 +25,7 @@ metadata:
       - connotation
     related_skills:
       - aesthetic-application
+      - aesthetic-audit
     activation_keywords:
       - aesthetic
       - look and feel
@@ -53,7 +53,11 @@ metadata:
 
 Gives an agent a structured framework for understanding named aesthetic movements as semiotic systems — not just visual preferences. Provides a 7-dimension decomposition model (palette, type, texture, shape, motion, spatial conventions, cultural markers) and a curated dictionary of aesthetics organized by family. Enables identification, characterization, disambiguation, and connotation-aware application of any named visual aesthetic.
 
-Used as the foundation for `aesthetic-application`.
+When the user settles on a direction, name the canonical label and slug, their
+chosen variant or emphasis, and the surface they asked about. If they also asked
+for an edit or specification, carry those choices into Apply
+(`aesthetic-application`). If they asked to review existing work, carry them into
+Audit (`aesthetic-audit`). A request for a choice or comparison can end here.
 
 ## Compatibility / Tooling
 
