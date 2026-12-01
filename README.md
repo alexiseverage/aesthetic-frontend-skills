@@ -196,6 +196,8 @@ Trigger-selection fixtures live in `tests/trigger-evals/`. Each public skill lis
 
 ## Maintainer workflow
 
+The catalog pilot records which changes helped a designer choose between neighboring aesthetics, carry a layout onto a phone, or commission artwork for a new product. [Paired briefs and rollout decisions](docs/catalog-pilot/README.md)
+
 1. Keep the public skill surface limited to `aesthetic-literacy` and `aesthetic-application` unless the project explicitly changes its positioning.
 2. Before authoring a canonical entry, load [`docs/templates/canonical-aesthetic-entry.md`](docs/templates/canonical-aesthetic-entry.md) and preserve its current frontmatter and section contract. Do not maintain a second copied schema in prompts or contributor notes.
 3. Before creating or updating a research profile, load [`docs/schemas/aesthetic-profile.schema.json`](docs/schemas/aesthetic-profile.schema.json); the JSON schema is the source of truth for profile frontmatter.
