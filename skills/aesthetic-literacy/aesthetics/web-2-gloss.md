@@ -38,22 +38,23 @@ Use Web 2.0 Gloss for nostalgic startup launches, beta microsites, community pla
 
 ## Non-Negotiables
 
-**Non-negotiables**: glossy reflection gradient; rounded controls; cheerful saturated palette; selected dimensional chrome; and friendly consumer-web information hierarchy. Gloss without rounded startup-interface friendliness is not Web 2.0 Gloss.
+**Non-negotiables**: set a rounded, raised control against a quiet reading surface so the reflection catches the eye where someone can act. A short verb on a saturated button can turn a plain list of other people's contributions into an invitation to add your own. A beta badge or mascot is optional.
 
 ## Connotation
 
-Web 2.0 Gloss reads today as warm nostalgic quotation of 2004–2009 consumer-web optimism. It is earnest rather than cynical: beta badges, mascots, and rounded shiny buttons should feel like friendly trust-building, not luxury polish.
+Web 2.0 Gloss treats the visitor as a potential participant. For a community launch, use plain, welcoming verbs and show what a new member can contribute. A beta label makes sense when there is a genuine work in progress and a way for members to give feedback.
 
 ## Related / Subsets
 
-- `frutiger-aero` shares gloss and mid-2000s optimism but adds watery nature imagery, glass atmosphere, and eco-tech wonder.
+The closest confusion is `frutiger-aero`. Raised controls and rounded highlights link their appearance in mid-2000s interfaces. Ask **“Should the shine make the interface feel like a sunlit place to enter, or draw people to something they can join or contribute to?”** Choose Frutiger Aero for the setting, Web 2.0 Gloss for the invitation.
+
 - `y2k` is a predecessor with chrome, futurism, and synthetic millennium materials; Web 2.0 Gloss is friendlier and more standardized around app chrome.
 - `skeuomorphism` overlaps in shine and material cues, but Web 2.0 Gloss is lighter, flatter, and more badge/button-driven.
 - `flat-design` later rejected Web 2.0 gloss by removing reflections, depth, and ornament.
 
 ## Frontend / UI Guidance
 
-Use the aesthetic for landing pages, signup sections, promotional banners, nostalgic app skins, community homepage modules, and CTA clusters. Keep actual form fields, password flows, payment details, and account settings clearer than the badge-heavy hero. Let nostalgia support friendliness without weakening trust.
+On a narrow photo-club page, stack the invitation, upload field and file requirements in reading order. Keep the reflection band and saturated fill on “Share a photo.” Give filenames, upload errors and privacy terms ordinary dark text on white. Drop a promotional starburst before giving up space for the file requirements or shrinking the action label.
 
 ## CSS Translation
 
@@ -65,7 +66,7 @@ Use the aesthetic for landing pages, signup sections, promotional banners, nosta
 
 ## Typography / Fonts
 
-Use rounded, friendly sans-serif families such as Nunito, Varela Round, Quicksand, Comfortaa, Lucida Grande, Trebuchet-like system faces, or similar high-x-height fonts. Avoid sharp serifs, condensed authority faces, or modern neutral minimalism that erases the consumer-web warmth.
+Try Trebuchet MS or Lucida Grande with a system sans fallback. Set a welcoming headline in a larger bold face and use sentence case for short action labels. Place the label below the strongest reflection so its letterforms remain distinct. Compact regular text can carry instructions beside the control.
 
 ## Cultural / Ethical Notes
 
