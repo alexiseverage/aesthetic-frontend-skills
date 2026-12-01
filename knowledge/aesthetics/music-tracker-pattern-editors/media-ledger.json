@@ -1,0 +1,357 @@
+{
+  "media": [
+    {
+      "record_id": "openmpt-pattern-editor",
+      "artifact_id": "openmpt-pattern-editor",
+      "title": "OpenMPT pattern editor",
+      "creator": "openmpt.org",
+      "source_url": "https://openmpt.org/img/shots/pattern_tab.png",
+      "media_url": "https://openmpt.org/img/shots/pattern_tab.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The song order sits above an independently selected pattern cell. Row numbers cross all channel columns at the same tick."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "b2955a302bd6346b93d68dc7c86d8cfc9fddf8cb31199b51a39fff0f38940c5a",
+      "resolution": "1451×992"
+    },
+    {
+      "record_id": "fasttracker-ii-clone",
+      "artifact_id": "fasttracker-ii-clone",
+      "title": "Fasttracker II clone",
+      "creator": "16-bits.org",
+      "source_url": "https://16-bits.org/ft2-clone.png",
+      "media_url": "https://16-bits.org/ft2-clone.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "An eight-channel scope bank mirrors the eight note fields below it. A continuous blue row crosses even the empty dot fields."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "9ada1300a3234faac0b0d901f7416a5bed4bf6afdcf2b6e0bc30979ab5f39279",
+      "resolution": "1266×832"
+    },
+    {
+      "record_id": "protracker-2-clone",
+      "artifact_id": "protracker-2-clone",
+      "title": "ProTracker 2 clone",
+      "creator": "16-bits.org",
+      "source_url": "https://16-bits.org/pt2-clone.png",
+      "media_url": "https://16-bits.org/pt2-clone.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Four quads each use a compact string of note and parameter positions. A pink cell frame sits inside the grey play line."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "3b12232809272cc7d1f1d08f81f1e410826f8ecced47633f4bfa8420812ed152",
+      "resolution": "642×542"
+    },
+    {
+      "record_id": "milkytracker",
+      "artifact_id": "milkytracker",
+      "title": "MilkyTracker",
+      "creator": "milkytracker.org",
+      "source_url": "https://milkytracker.org/screenshots/desktop/raina-Default.png",
+      "media_url": "https://milkytracker.org/screenshots/desktop/raina-Default.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The purple pattern line bridges the channel dividers. Order controls, transport and instrument list each occupy a smaller upper rectangle."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "1eec6034ff03081d570c0969d4fbeec11a53f667429169b808d226dc788a97a0",
+      "resolution": "640×480"
+    },
+    {
+      "record_id": "furnace",
+      "artifact_id": "furnace",
+      "title": "Furnace",
+      "creator": "raw.githubusercontent.com",
+      "source_url": "https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png",
+      "media_url": "https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "The per-channel order matrix occupies the upper left. Effects share the note grid with the instruments in contrasting green, cyan and yellow notation."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a5b51ca4a4cc39a2c1fefa76910a8b35660b4d4f07cbc707e8ea5c18d0761b7e",
+      "resolution": "2560×1600"
+    },
+    {
+      "record_id": "klystrack-diver",
+      "artifact_id": "klystrack-diver",
+      "title": "klystrack Diver",
+      "creator": "kometbomb.github.io",
+      "source_url": "https://kometbomb.github.io/klystrack/screens/ktss%20(1).png",
+      "media_url": "https://kometbomb.github.io/klystrack/screens/ktss%20(1).png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The four active parts show different densities of short note commands. The current note field is framed independently within a shared horizontal highlight."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "172218a4874c78a93ec1bd5be6fedf254e36b1d42b87229191d5847057c56ef6",
+      "resolution": "640×480"
+    },
+    {
+      "record_id": "schism-tracker",
+      "artifact_id": "schism-tracker",
+      "title": "Schism Tracker",
+      "creator": "schismtracker.org",
+      "source_url": "https://schismtracker.org/screenie.png",
+      "media_url": "https://schismtracker.org/screenie.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Unevenly populated green character lanes share the same three-digit row numbers. Pattern, order and playback information appear outside the grid."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "09c643eb2be033d3dbd71bd7721ae6e76639714fca326f5f7accaac0c20b9237",
+      "resolution": "640×400"
+    },
+    {
+      "record_id": "renoise-pattern-editor",
+      "artifact_id": "renoise-pattern-editor",
+      "title": "Renoise pattern editor",
+      "creator": "tutorials.renoise.com",
+      "source_url": "https://tutorials.renoise.com/images/c/c7/3.5_patterneditor.png",
+      "media_url": "https://tutorials.renoise.com/images/c/c7/3.5_patterneditor.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "An orange perimeter and single orange note field identify the edit target. Four-row groups are distinguished in both row gutters."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "285dd70a89c02d65df95834c22545a48d18bd2028594b5be33b307f5e8141f36",
+      "resolution": "758×343"
+    },
+    {
+      "record_id": "little-sound-dj-tables",
+      "artifact_id": "little-sound-dj-tables",
+      "title": "Little Sound DJ tables",
+      "creator": "www.littlesounddj.com",
+      "source_url": "https://www.littlesounddj.com/lsd/latest/documentation/LSDj_6_1_5.pdf",
+      "media_url": "https://www.littlesounddj.com/lsd/latest/documentation/LSDj_6_1_5.pdf",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "In manual figures 2.6–2.7, hexadecimal row addresses and aligned VOL, TSP and CMD columns pack envelope and arpeggio events onto the handheld screen."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "dfd83ef26c8ba378b501a0b1eff8dfb0e6f99f064033d244356d7bb880044abb"
+    },
+    {
+      "record_id": "deflemask-control-and-pattern-manual",
+      "artifact_id": "deflemask-control-and-pattern-manual",
+      "title": "DefleMask control and pattern manual",
+      "creator": "www.deflemask.com",
+      "source_url": "https://www.deflemask.com/manual.pdf",
+      "media_url": "https://www.deflemask.com/manual.pdf",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The original transport separates the edit step, pattern length and two row highlight periods. Alternating row speeds have separate controls."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "f7f3f7961609082b392931890c0175da5e80c7d80e7e17a3f06d90e9887e7b9a"
+    },
+    {
+      "record_id": "sunvox-modular-workstation",
+      "artifact_id": "sunvox-modular-workstation",
+      "title": "SunVox modular workstation",
+      "creator": "warmplace.ru",
+      "source_url": "https://warmplace.ru/soft/sunvox/images/sunvox45.png",
+      "media_url": "https://warmplace.ru/soft/sunvox/images/sunvox45.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "The pattern occupies the upper-left strip. Numbered rows align short note and parameter fields in two lanes above a piano keyboard, separate from the module graph and sample editor."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "fbd6694a7c8e8025086ce8c70e789e7d4ecbf43d4c9b3d577afa3009933482bc",
+      "resolution": "1920×1080"
+    }
+  ],
+  "exclusions": [
+    "SunVox module-only overview excluded as a second view of the same application."
+  ]
+}

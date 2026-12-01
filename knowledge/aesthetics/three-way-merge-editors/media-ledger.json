@@ -1,0 +1,475 @@
+{
+  "media": [
+    {
+      "record_id": "araxis-merge",
+      "artifact_id": "araxis-merge",
+      "title": "Araxis Merge",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/araxis_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Diagonal hatching preserves the height of an absent block. Small gutter arrows line up with the block boundary across local, base and remote."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a22998a7a8badbc218312ca8fb8cb0b6d0acc5867f1b529e189e24824f2a361a",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "beyond-compare",
+      "artifact_id": "beyond-compare",
+      "title": "Beyond Compare",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/bc_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "Three file headers sit above a full-width merge destination. Cyan highlights individual words inside a region and lilac hatching marks absent text."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "45e9f4299e6dea1094744b60050043ea4b1f51035dde7ad7b25d51f99497eb57",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "code-compare",
+      "artifact_id": "code-compare",
+      "title": "Code Compare",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/codecompare_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Theirs, Result and Mine labels identify the middle destination. Narrow overview strips show changes far beyond the visible rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "17eb3e2ea0e05e8d329bc4894e1e53156fb368e27af1310572a2da196d1c0b29",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "deltawalker",
+      "artifact_id": "deltawalker",
+      "title": "DeltaWalker",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/deltawalker_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "An apricot base region connects through a curved gutter to a different-height remote range. Word changes have a second, stronger fill."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "dfd7051931af94974810e35b049f960e6087290b08987e5b3650406a1b16c9ee",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "ecmerge",
+      "artifact_id": "ecmerge",
+      "title": "ECMerge",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/ecmerge_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "A separate merge result occupies the lower half. The selected region has a thin red boundary across inputs, with green and pink fills."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "c0b921509c394bf68622d7950aea73eb743d07eb28f3e39bbb1ce7936758f3bb",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "examdiff-pro",
+      "artifact_id": "examdiff-pro",
+      "title": "ExamDiff Pro",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/examdiff_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "A conflict banner spans three source headers. A yellow output area, per-line comparison strip and explicit remaining count separate navigation from resolution."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "803c77f909dabeeacf2f64119fec89d51bb4e0f158902d2bbed5e725b8262c2e",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "fork",
+      "artifact_id": "fork",
+      "title": "Fork",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/fork_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Two branch choices have checkboxes, a fraction shows outstanding progress and a red conflict marker occupies the lower output pane. The common base is implicit in this view."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "db9010c0fe4642c5b6d5528ad89f6681e492422569fa187c9e9fc569c9a54c68",
+      "resolution": "1920×1080"
+    },
+    {
+      "record_id": "gitkraken-desktop",
+      "artifact_id": "gitkraken-desktop",
+      "title": "GitKraken Desktop",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/kraken_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "Two commit-labelled source panes use blue and ochre highlights. A purple range belongs to the separately titled Output panel."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "f8e388b8b1d59b6ec899764fab35b90b5c42dea03160b74b4ef1ac8da093b0bb",
+      "resolution": "1920×1080"
+    },
+    {
+      "record_id": "guiffy-suremerge",
+      "artifact_id": "guiffy-suremerge",
+      "title": "Guiffy SureMerge",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/guiffy_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "The result is at the top. Keep-left, Keep-both and Keep-right controls form a seam above the two numbered source panes."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "abf2b403b154c260e4959b982565d65d6bb68b79cd6e0cccdb21743f59606e97",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "intellij-idea",
+      "artifact_id": "intellij-idea",
+      "title": "IntelliJ IDEA",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/intellij_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "Locked source headers flank Result. Blue correspondence bands bend through the gutters and the top bar distinguishes change count from conflict count."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "88d4ba317967a6a1063e6c4664661570eb4b6029ffb451331c5c280c88c30333",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "meld",
+      "artifact_id": "meld",
+      "title": "Meld",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/meld_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Wide curved gutters contain directional arrows and removal controls. Local, working result and remote paths remain visible in the pane headers."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "717a4579b42d32dba36b89c7a17ffc26e9acd2ba9b6fa3b00d55eca07c523931",
+      "resolution": "1869×1029"
+    },
+    {
+      "record_id": "helix-p4merge",
+      "artifact_id": "helix-p4merge",
+      "title": "Helix P4Merge",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/p4merge_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A small source diagram identifies base, left and right using different shapes. The same shapes reappear next to candidate blocks in the lower result."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a31b11daf7534cae7bdcbcfd8de1d6fd2274e269dcc3377445c55ab52c2ae90d",
+      "resolution": "1906×1069"
+    },
+    {
+      "record_id": "vimdiff",
+      "artifact_id": "vimdiff",
+      "title": "Vimdiff",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/vimdiff_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Three terminal splits sit above the output buffer. Fold summaries and full-row magenta bands keep corresponding regions visible within a character grid."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "5eba4bdcaa4665772071b22ee99d4e89fabdedab47d7b19ebc6d1029b0a91e6f",
+      "resolution": "1908×1074"
+    },
+    {
+      "record_id": "visual-studio-code",
+      "artifact_id": "visual-studio-code",
+      "title": "Visual Studio Code",
+      "creator": "Mitch Capper, comparative capture",
+      "source_url": "https://github.com/mitchcapper/Merge-Tool-Comparison",
+      "media_url": "https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/vscode_initial.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "A full-width Base pane sits above remote, result and local. Each conflict carries an accept or ignore action and the result header reports outstanding work."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "1ab43db5e18994579a0550c26c7796cfe21462d32f6bb53ca911f2c62101290d",
+      "resolution": "1920×1080"
+    },
+    {
+      "record_id": "kdiff3",
+      "artifact_id": "kdiff3",
+      "title": "KDiff3",
+      "creator": "docs.kde.org",
+      "source_url": "https://docs.kde.org/stable_kf6/en/kdiff3/kdiff3/screenshots.html",
+      "media_url": "https://docs.kde.org/stable_kf6/en/kdiff3/kdiff3/screenshots.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Base A and alternatives B and C align over a fourth editable region. Missing source lines and unresolved conflicts appear as explicit text."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "49326c9b038246ea3364b8b72be783db7ff5c63abbaacdde1e2e66aa677a8497",
+      "resolution": "1099×781"
+    }
+  ],
+  "exclusions": [
+    "Alternate states and skins of the same merge tool excluded."
+  ]
+}

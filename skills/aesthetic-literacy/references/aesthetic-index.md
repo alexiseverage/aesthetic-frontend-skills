@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 362
+- Full entries: 372
 - Redirect entries: 1
 - Families: 8
 
@@ -59,6 +59,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `block-based-programming-editors` | Block-Based Programming Editors | Visual block coding editors, Visual programming block workspaces |
 | `browser-chrome-netscape` | Browser Chrome / Netscape-Era Browser UI | netscape chrome, 90s browser frame, browser chrome, throbber era |
 | `cd-rom-edutainment` | CD-ROM Edutainment Worlds | 1990s multimedia learning worlds, Illustrated CD-ROM learning interfaces |
+| `character-cell-spreadsheets` | Character-Cell Spreadsheets | Text-mode worksheets |
 | `classic-ray-traced-cgi` | Classic Ray-Traced CGI | classic raytracing, early ray-traced CGI, POV-Ray-era CGI |
 | `cloud-rap` | Cloud Rap | Cloud Rap Graphics, Cloud Rap Visuals |
 | `clowncore` | Clowncore | clown core, clowncore aesthetic |
@@ -80,6 +81,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `gacha-banner-interfaces` | Gacha Banner Interfaces | Summon banner interfaces, Recruitment campaign interfaces |
 | `gen-x-soft-club` | Gen X Soft Club | Gen-X Soft Club |
 | `glitch` | Glitch / Datamosh | — |
+| `gopher-directory-menus` | Gopher Directory Menus | Gopherspace selector menus |
 | `handheld-creature-encyclopedias` | Handheld Creature Encyclopedias | portable creature index UI, creature field-guide interfaces |
 | `hauntology` | Hauntology | cultural hauntology, lost-futures aesthetic, Ghost Box-adjacent |
 | `health-goth` | Health Goth | Healthgoth |
@@ -90,6 +92,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `liminal-space-backrooms` | Liminal Space / Backrooms | liminal spaces, Backrooms aesthetic, uncanny transitional architecture |
 | `material-design` | Material Design | Material, Material UI, MDL |
 | `metalheart` | Metalheart | — |
+| `music-tracker-pattern-editors` | Music Tracker Pattern Editors | Module tracker pattern grids |
 | `myspace-chaos` | MySpace Chaos | MySpace aesthetic, profile customization era |
 | `napster-era-p2p-clients` | Napster-Era P2P Clients | early peer-to-peer client UI, Napster-era file-sharing interfaces |
 | `palm-os-monochrome` | Palm OS Monochrome | PalmPilot monochrome UI, Classic Palm OS monochrome interface |
@@ -319,6 +322,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `cheminformatics-map-explorer` | Cheminformatics Map Explorer | chemical space explorer, cheminformatics explorer, molecule map UI |
 | `chladni-resonance-patterns` | Chladni Resonance Patterns | Chladni figures, Chladni plate patterns |
 | `corn-maze-wayfinding` | Corn Maze Wayfinding | corn maze map, harvest maze signage |
+| `cpu-flame-graphs` | CPU Flame Graphs | Sampled CPU flame graphs |
 | `cubicle-era-groupware` | Cubicle-Era Groupware | classic office groupware, legacy corporate groupware UI |
 | `early-2000s-mall-directories` | Early-2000s Mall Directories | turn-of-the-millennium mall directories, early 2000s shopping mall maps, mall directory wayfinding |
 | `engraved-celestial-atlas` | Engraved Celestial Atlas | Engraved star atlas |
@@ -327,18 +331,24 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `guilloche-security-printing` | Guilloché Security Printing | Guilloche security printing, Security-print guilloché, Banknote guilloché |
 | `high-performance-hmi` | High-performance HMI | HP HMI, High Performance SCADA, high-performance SCADA graphics, process-operator graphics, operator-centered industrial UI |
 | `interstellar-message-diagrams` | Interstellar Message Diagrams | Interstellar pictograms, Extraterrestrial message graphics |
+| `logic-waveform-viewers` | Logic Waveform Viewers | Digital timing waveform viewers |
 | `makeup-face-chart-studio` | Makeup Face-Chart Studio | makeup planning sheets, facechart studio |
 | `materia-medica-collections` | Materia Medica Collections | Materia medica cabinets, Pharmacognosy teaching collections, Materia medica teaching collections, Raw drug specimen collections |
 | `mexico-1968-olympic-graphics` | Mexico 1968 Olympic Graphics | Mexico 68 graphic identity, México 68 Olympic design, Mexico 1968 Olympic wayfinding |
+| `minicomputer-switch-consoles` | Minicomputer Switch Consoles | Minicomputer front panels |
 | `multisensory-room-design` | Multisensory Room Design | Multisensory environments, Sensory room interiors |
 | `neuroanatomical-ink-drawing` | Neuroanatomical Ink Drawing | Neurohistological ink studies, Neural ink illustration, Neural ink drawing, Cajal-school neural drawing |
 | `painted-ski-trail-cartography` | Painted Ski Trail Cartography | painted piste maps, winter resort panorama maps |
 | `polarized-crystal-photomicrography` | Polarized Crystal Photomicrography | Polarized-light crystal photography, Crystal interference photomicrography, Polarised crystal photomicrography, Birefringent crystal photography |
 | `prescription-label-clarity` | Prescription Label Clarity | ClearRx style, prescription label design, medication label clarity |
+| `railroad-syntax-diagrams` | Railroad Syntax Diagrams | Syntax railroad diagrams |
+| `rpn-stack-calculators` | RPN Stack Calculators | Visible-stack postfix calculators |
 | `snow-crystal-photomicrography` | Snow Crystal Photomicrography | snowflake photomicrography, snow crystal photographic plates |
 | `spooky-science-lab` | Spooky Science Lab | Halloween science lab, spooky STEM |
 | `sports-scorebug` | Sports Scorebug | score bug, broadcast score overlay, sports broadcast graphics |
 | `teletext` | Teletext | Broadcast teletext, Teletext design, Ceefax-style teletext |
+| `three-way-merge-editors` | Three-Way Merge Editors | Three-way file merge views |
+| `vlsi-mask-layout-editors` | VLSI Mask Layout Editors | Integrated circuit mask layout editors |
 | `winter-solstice-alignment-diagrams` | Winter Solstice Alignment Diagrams | Midwinter sun alignment diagrams, Solstice passage diagrams |
 | `wireframe-modeling-workbench` | Wireframe Modeling Workbench | 3D modeling workbench aesthetic, mesh editor interface aesthetic, wireframe modeling UI |
 | `zebra-stripe-identification` | Zebra Stripe Identification | Zebra flank matching, Zebra photo-identification |

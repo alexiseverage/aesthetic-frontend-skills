@@ -1,0 +1,343 @@
+{
+  "media": [
+    {
+      "record_id": "hp-48g-series-quick-start",
+      "artifact_id": "hp-48g-series-quick-start",
+      "title": "HP 48G series Quick Start",
+      "creator": "literature.hpcalc.org",
+      "source_url": "https://literature.hpcalc.org/official/hp48gseries-qsg-en.pdf#page=16",
+      "media_url": "https://literature.hpcalc.org/official/hp48gseries-qsg-en.pdf#page=16",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Page 16 shows how successive ENTER operations move earlier objects up the numbered display above a separate row of soft-key legends."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "9f723589dfaaaee972fa52f67af1df25e37679e9901bb71dcb8503a0116a2785"
+    },
+    {
+      "record_id": "hp-50g-vector-example",
+      "artifact_id": "hp-50g-vector-example",
+      "title": "HP 50g vector example",
+      "creator": "literature.hpcalc.org",
+      "source_url": "https://literature.hpcalc.org/official/hp50g-um-en.pdf",
+      "media_url": "https://literature.hpcalc.org/official/hp50g-um-en.pdf",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Page 8-1 gives adjacent screen states with numeric and symbolic vectors sharing aligned stack levels. One entry can occupy more than a single number."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "fbab42f5c2235ecf159734dfc0a7c17c03b9142b5dc10c43852c9af96d35ff08"
+    },
+    {
+      "record_id": "rpcalc-desktop",
+      "artifact_id": "rpcalc-desktop",
+      "title": "rpCalc desktop",
+      "creator": "rpcalc.bellz.org",
+      "source_url": "https://rpcalc.bellz.org/calc.png",
+      "media_url": "https://rpcalc.bellz.org/calc.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Four right-aligned LCD rows sit above the keys. The bottom value is enlarged and x<>y sits in the operation bank."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "5205d0e13d162b5e818bb9f9af21bad7e087de5a830ffc06da28e636caaa8a48",
+      "resolution": "381×624"
+    },
+    {
+      "record_id": "ebtcalc-stack-inspector",
+      "artifact_id": "ebtcalc-stack-inspector",
+      "title": "EBTCalc stack inspector",
+      "creator": "terrell.info",
+      "source_url": "https://terrell.info/artwork/ebtcalc_electron/right_click_stack.png",
+      "media_url": "https://terrell.info/artwork/ebtcalc_electron/right_click_stack.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Four decimal-aligned numbers appear in one column; the open context menu distinguishes copying the selected item from the entire stack."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "6efbf2e7e8943540919a612f8a65433600f7b464fde83a2f96f11bc7ba9137f3",
+      "resolution": "419×223"
+    },
+    {
+      "record_id": "calc98-arithmetic-stack",
+      "artifact_id": "calc98-arithmetic-stack",
+      "title": "Calc98 Arithmetic Stack",
+      "creator": "www.calculator.org",
+      "source_url": "https://www.calculator.org/images/calc/CalcHelp/stack.gif",
+      "media_url": "https://www.calculator.org/images/calc/CalcHelp/stack.gif",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A separate dialog indexes ten editable levels from 0 at the top. The stack can be managed independently of the ordinary keypad."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "454d32927c1be5ee12e4b8fea6d25d53f85e4658649a04ac15b6325a473b4c7b",
+      "resolution": "146×282"
+    },
+    {
+      "record_id": "util-farm-scientific-calculator",
+      "artifact_id": "util-farm-scientific-calculator",
+      "title": "util.farm scientific calculator",
+      "creator": "rpn.util.farm",
+      "source_url": "https://rpn.util.farm/",
+      "media_url": "https://rpn.util.farm/",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Keyboard entry of 7, ENTER, 3 puts 7 in Y above the larger active 3 in X. A second panel separates stored levels from live digit entry."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "87a92ae4417c92cfbce89d49018ea778defcf4121a2f70b5f0403f4ca642b8c8"
+    },
+    {
+      "record_id": "steven-li-rpn-toolbox",
+      "artifact_id": "steven-li-rpn-toolbox",
+      "title": "Steven Li RPN toolbox",
+      "creator": "stevenli-phoenix.github.io",
+      "source_url": "https://stevenli-phoenix.github.io/toolbox/rpn.html",
+      "media_url": "https://stevenli-phoenix.github.io/toolbox/rpn.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "An empty stack occupies the large pane above a separate digit entry line. Swap, dup, drop and a wide ENTER key form a shared row beside the numeric keypad."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "b5f38906fcf0916e870b47c38628fb5b9efb435289f9784173b253665ca8a184"
+    },
+    {
+      "record_id": "pcalc-rpn-mode",
+      "artifact_id": "pcalc-rpn-mode",
+      "title": "PCalc RPN mode",
+      "creator": "s3.amazonaws.com",
+      "source_url": "https://s3.amazonaws.com/tlasystems/PCalc-Manual.pdf",
+      "media_url": "https://s3.amazonaws.com/tlasystems/PCalc-Manual.pdf",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Manual figure 30 shows 1973 in Y and 42 in X. Depth appears on the left and a blue column groups the operators with ENTER."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "14dee6b01eae8b87c856dedb9e4f8d989eecd150bbe8fae527b560880d8ebefc"
+    },
+    {
+      "record_id": "calcucrvfit-scientific-calculator",
+      "artifact_id": "calcucrvfit-scientific-calculator",
+      "title": "CalcuCrvFit scientific calculator",
+      "creator": "johnsiosapp.support",
+      "source_url": "https://johnsiosapp.support/wp-content/uploads/2019/12/calcucrvfituserguide-v-4-1.pdf",
+      "media_url": "https://johnsiosapp.support/wp-content/uploads/2019/12/calcucrvfituserguide-v-4-1.pdf",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "Four strips labeled T Z Y X remain visible even when empty. Their pale cells sit above scientific keys and a wide red Enter key."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "9c41c8b30675b3a049f7c739876730fe4d4c882ee77b97c91a70846f152bb736"
+    },
+    {
+      "record_id": "gnu-emacs-calc-stack-tutorial",
+      "artifact_id": "gnu-emacs-calc-stack-tutorial",
+      "title": "GNU Emacs Calc stack tutorial",
+      "creator": "www.math.utah.edu",
+      "source_url": "https://www.math.utah.edu/docs/info/calc_3.html",
+      "media_url": "https://www.math.utah.edu/docs/info/calc_3.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "The documented buffer displays numbered levels with a period marking the active end below. Addition collapses two numbered rows to one."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": false
+    },
+    {
+      "record_id": "bsd-dc-full-stack-command",
+      "artifact_id": "bsd-dc-full-stack-command",
+      "title": "BSD dc full-stack command",
+      "creator": "man.freebsd.org",
+      "source_url": "https://man.freebsd.org/cgi/man.cgi?query=dc",
+      "media_url": "https://man.freebsd.org/cgi/man.cgi?query=dc",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Entering 500, 80 and 12 and printing the full stack emitted 12, 80, 500 on separate lines. Subtracting and printing emitted 68 and 500, newest first."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": false
+    }
+  ],
+  "exclusions": [
+    "Free42 and Plus42 captures showing program or plot screens and the single-result SigiCalc view excluded."
+  ]
+}

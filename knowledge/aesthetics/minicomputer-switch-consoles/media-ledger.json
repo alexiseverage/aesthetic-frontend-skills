@@ -1,0 +1,361 @@
+{
+  "media": [
+    {
+      "record_id": "data-general-supernova",
+      "artifact_id": "data-general-supernova",
+      "title": "Data General SuperNova",
+      "creator": "SIMH historical photographs collection",
+      "source_url": "https://simh.trailing-edge.com/photos.html",
+      "media_url": "https://simh.trailing-edge.com/photos/dgsn.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A narrow dark operator strip has a continuous row of projecting toggles, a separate lower group and a key toward the left. The surrounding case is largely blank."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "da248b2f2ab81f9f5bee210caf0b74e61222f0569cac404405ad2dd33df9b04a",
+      "resolution": "433×234"
+    },
+    {
+      "record_id": "data-general-eclipse-s-130",
+      "artifact_id": "data-general-eclipse-s-130",
+      "title": "Data General Eclipse S/130",
+      "creator": "SIMH historical photographs collection",
+      "source_url": "https://simh.trailing-edge.com/photos.html",
+      "media_url": "https://simh.trailing-edge.com/photos/eclipse-s130.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Teal strips break indicators into named groups above a blue paddle bank. A rotary and key sit apart at right, with command switches below them."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "71681f0ce75a99fdb411e53b9bbab0c5564057a5cb6b4ce6b3cddcc248904c39",
+      "resolution": "800×335"
+    },
+    {
+      "record_id": "hp-2112b",
+      "artifact_id": "hp-2112b",
+      "title": "HP 2112B",
+      "creator": "SIMH historical photographs collection",
+      "source_url": "https://simh.trailing-edge.com/photos.html",
+      "media_url": "https://simh.trailing-edge.com/photos/hp2112b.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Dark panel beneath an unmarked cream upper field. Red lamp lenses correspond to an aligned row of pale rectangular switches, with command controls grouped below."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "ec538210c43a3efe2e308c8b2c13ad427565e2a7a62ff4015cb8efdad15aae68",
+      "resolution": "545×385"
+    },
+    {
+      "record_id": "hp-2114",
+      "artifact_id": "hp-2114",
+      "title": "HP 2114",
+      "creator": "SIMH historical photographs collection",
+      "source_url": "https://simh.trailing-edge.com/photos.html",
+      "media_url": "https://simh.trailing-edge.com/photos/hp2114.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The two dark indicator strips are above narrow push keys on a light chassis. Spacing separates the lower command keys from the continuous bit row."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "86152c9f7714a2df0410da898c7162e623b0c4e08203be04cc9f508b82c1a5e0",
+      "resolution": "640×480"
+    },
+    {
+      "record_id": "dec-pdp-11-45",
+      "artifact_id": "dec-pdp-11-45",
+      "title": "DEC PDP-11/45",
+      "creator": "SIMH historical photographs collection",
+      "source_url": "https://simh.trailing-edge.com/photos.html",
+      "media_url": "https://simh.trailing-edge.com/photos/pdp11_45.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Two long register bands face the switch bank across the dark panel. Rotary controls share the right area above spaced groups of paddles."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "e7271a786995dfa9c106379936dbdbdde0a67e74c91e7d29bd8173d0c287a8a3",
+      "resolution": "300×240"
+    },
+    {
+      "record_id": "dec-pdp-11-70",
+      "artifact_id": "dec-pdp-11-70",
+      "title": "DEC PDP-11/70",
+      "creator": "SIMH historical photographs collection",
+      "source_url": "https://simh.trailing-edge.com/photos.html",
+      "media_url": "https://simh.trailing-edge.com/photos/pdp11_70.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "The rack panel remains distinct from its adjacent CRT keyboard. Red indicator groups and an isolated pale paddle articulate the operator row."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "7419563a6270b2c5867df108ff175eb1803729db21a6b8283b058251c39111af",
+      "resolution": "634×800"
+    },
+    {
+      "record_id": "interdata-model-70",
+      "artifact_id": "interdata-model-70",
+      "title": "Interdata Model 70",
+      "creator": "SIMH historical photographs collection",
+      "source_url": "https://simh.trailing-edge.com/photos.html",
+      "media_url": "https://simh.trailing-edge.com/photos/I70-frontpanel_sized.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Numbered bit positions 0–15 align above blue switches, with INT, EXE, SGL and RUN separated to the left. A rotary selects a register."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "3e789a3844ddeb847724560cfe29cd76f0085a5676a097612421ced45c977638",
+      "resolution": "768×512"
+    },
+    {
+      "record_id": "dec-pdp-8-i",
+      "artifact_id": "dec-pdp-8-i",
+      "title": "DEC PDP-8/I",
+      "creator": "www.pdp8online.com",
+      "source_url": "https://www.pdp8online.com/pdp8i/pics/pdp8i_frontpanel.shtml",
+      "media_url": "https://www.pdp8online.com/pdp8i/pics/pdp8i_frontpanel.shtml",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Program counter, memory address, memory buffer and accumulator lamps occupy aligned rows. Alternating groups of amber and cream switches sit under the printed legends. A loader list is taped beside them."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a215e1db0bfd1099d019508316163a6ad187146f7cd6dc9b3e6036fe5cfa6681",
+      "resolution": "1151×694"
+    },
+    {
+      "record_id": "dec-pdp-8-s",
+      "artifact_id": "dec-pdp-8-s",
+      "title": "DEC PDP-8/S",
+      "creator": "computermuseum.informatik.uni-stuttgart.de",
+      "source_url": "https://computermuseum.informatik.uni-stuttgart.de/pics/pdp8s/pdp8sf.jpg",
+      "media_url": "https://computermuseum.informatik.uni-stuttgart.de/pics/pdp8s/pdp8sf.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A full-width orange nameplate splits the painted register legends from the alternating cream and brown paddles. Separate fetch and execute lamps occupy the right edge."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "0515d4e827a4a6b6bf5f7370a3479c44119d2bcfdae3f53faf7db1d27b938478",
+      "resolution": "600×352"
+    },
+    {
+      "record_id": "dec-pdp-8-e",
+      "artifact_id": "dec-pdp-8-e",
+      "title": "DEC PDP-8/E",
+      "creator": "ub.fnwi.uva.nl",
+      "source_url": "https://ub.fnwi.uva.nl/computermuseum/pictures/pdp8eSciAm.gif",
+      "media_url": "https://ub.fnwi.uva.nl/computermuseum/pictures/pdp8eSciAm.gif",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A contemporary advertisement shows a projecting switch strip under the subdivided rectangular register indicators, with a separate isolated control on the left."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "6425191c05ccc7450b7f877b98a3f5a3558d28adeae59320df3eac384952b9d4",
+      "resolution": "331×359"
+    },
+    {
+      "record_id": "straight-pdp-8-in-a-typesetting-system",
+      "artifact_id": "straight-pdp-8-in-a-typesetting-system",
+      "title": "Straight PDP-8 in a typesetting system",
+      "creator": "www.pdp8online.com",
+      "source_url": "https://www.pdp8online.com/miscdocs/PDP-8.pdf",
+      "media_url": "https://www.pdp8online.com/miscdocs/PDP-8.pdf",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Page 5 shows the panel beneath the larger cabinet. A tall central lamp matrix aligns with the short bank of console switches in its own framed bay."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "2908443847852c017eb2205a99eebc82c673fe8868c6103630afbb4a03f6158a"
+    }
+  ],
+  "exclusions": [
+    "Room photographs with unreadable register banks excluded."
+  ]
+}
