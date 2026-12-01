@@ -37,3 +37,13 @@ The baseline was `fdb6d20d607171cd2f4810907c45c7293fe381c9`. The edit and handof
 - **Baseline handoff.** The answer specified colors and typography, include/avoid markers, component notes and flags. It proposed a reflective shell with an opaque editing area and restricted the disc accent to the heading. The checkout had no tracked or untracked changes.
 
 The baseline answers are preserved for comparison. Local project paths are abbreviated as `<project>`. The edit agent reported that its own Chrome process could not start. The independent Chromium check above ran after the agent finished editing. [Edit reply](results/base-edit.txt) · [Handoff reply](results/base-handoff.txt)
+
+The revised package was `b638edc`. All three sessions used the same CLI and model as the baseline and read the local installed skill and Y2K entry.
+
+| Revised brief | Reply and independent check |
+|---|---|
+| Edit | Reported a beveled chrome frame, an iridescent CD and glossy controls. The markup diff added a header around the original heading and a decorative disc. CSS reused the theme custom properties and existing panel, row and action classes. The original form and save handler remained intact. The 800 × 600 render showed a reflective rim, a rounded panel with opaque rows, and a cyan save capsule. The independent browser check passed. |
+| Handoff | Delivered a token table, include/avoid cues, component notes for the actual settings and flags covering contrast, motion and dark mode. It specified an opaque working panel inside an iridescent shell. The working tree was clean despite write access. |
+| Limited | Read the HTML, stylesheet and save handler, then supplied an unapplied stylesheet targeting existing selectors. It identified its source-only evidence and left rendering and interaction unverified. The read-only project stayed clean. |
+
+The edit agent verified form logic with a simulation and disclosed that its own browser launch failed. An independent Chromium session supplied the visual and interaction evidence. Each brief was run once per tested package and permission level. The baseline already followed both writable briefs. The change makes that choice explicit in the installed skill and adds instructions for responding to limited access.
