@@ -53,4 +53,5 @@ Leave the implementation untouched. If the user requests a Markdown copy, save t
 same report with its numbering at the requested path or a sensible project-local
 `aesthetic-audit.md`. If writing is unavailable, return copyable Markdown in chat.
 A follow-up request to implement selected findings belongs to `aesthetic-application`;
-carry their numbers, locations, target aesthetic, and original scope to Apply.
+carry their numbers, locations, target aesthetic, chosen variant or emphasis, and
+original scope to Apply. Use the original report as the reference on a repeat review.

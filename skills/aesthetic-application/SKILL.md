@@ -5,8 +5,8 @@ description: >
   Apply a chosen aesthetic to a specific interface. Use when the user asks to 'make it
   look like X' or restyle an existing page, or asks for a developer handoff with design
   tokens, CSS variables, cultural markers, component notes, and flags. Use the installed
-  aesthetic-literacy entry for the named direction. Choose with aesthetic-literacy when
-  the direction is still undecided.
+  aesthetic-literacy entry for the named direction. Apply also implements specific
+  numbered findings from an aesthetic-audit report.
 metadata:
   version: "1.0.0"
   layer: applied
@@ -24,6 +24,7 @@ metadata:
       - dtcg
     related_skills:
       - aesthetic-literacy
+      - aesthetic-audit
     activation_keywords:
       - make it look
       - apply this aesthetic
@@ -50,6 +51,7 @@ metadata:
 Use the named aesthetic directly or carry forward the canonical slug, variant or emphasis, and project scope from Choose. Translate the entry into decisions about the requested surface.
 
 - **Project edit.** For “make this page look Y2K” with write access, inspect the page, its components and theme conventions. Apply the defining cues within that scope, reuse existing components and tokens, and preserve working controls and content. Check the diff and exercise the affected behavior. Inspect a render when available. Summarize the actual edits and checks, including any visual uncertainty.
+- **Selected audit fixes.** Match the requested numbers to the original report. If the report is missing, ask for the relevant findings. Carry forward its aesthetic, emphasis and scope. Edit only what the selected findings call for, check the affected components and their controls, and cite the original numbers in your summary. A requested repeat review goes to Audit with the original report and the updated surface.
 - **Developer handoff.** For an explicit spec, token or component-note request, deliver the handoff in the requested format and leave project files untouched unless the user asks to save it. Use any available project context to make the specification concrete.
 - **Limited project access.** State which files or screenshots you could inspect. With read-only access, suggest changes tied to the observed surface. With no project material, ask for the relevant component, theme or screenshot, or provide a clearly labeled proposal. Distinguish suggested changes from edits and checks you performed.
 
