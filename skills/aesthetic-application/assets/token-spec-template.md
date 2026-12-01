@@ -32,4 +32,4 @@ Complete the [typography rows](../references/token-template.md#typography-tokens
 
 _Layout tokens are populated only when supplied reference analysis includes layout values from UI screenshots. Omit this section if no layout data is available._
 
-> **Output format note**: The token table above is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate the table into the requested format. A DTCG JSON example is in EXAMPLES.md.
+> **Output format note**: The token table above is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate the table into the requested format. For DTCG JSON, use the [2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) and the [Y2K export](../EXAMPLES.md).
