@@ -5,12 +5,11 @@ from __future__ import annotations
 
 import argparse
 import sys
-import unicodedata
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-from validation_common import is_string_list, missing_body_markers, split_frontmatter
+from validation_common import is_string_list, missing_body_markers, named_variants, normalize_identity, split_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DICTIONARY_DIR = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
@@ -63,15 +62,6 @@ def dictionary_paths(root: Path) -> list[Path]:
 
 def is_redirect(frontmatter: dict[str, object]) -> bool:
     return "redirect" in frontmatter or "superseded_by" in frontmatter
-
-
-def normalize_identity(value: str) -> str:
-    """Normalize public names across case, whitespace, and punctuation variants."""
-    normalized = unicodedata.normalize("NFKC", value).casefold()
-    words = "".join(
-        character if character.isalnum() else " " for character in normalized
-    ).split()
-    return " ".join(words)
 
 
 def redirect_target(frontmatter: dict[str, object]) -> tuple[str, str] | None:
@@ -165,20 +155,31 @@ def collection_errors(paths: list[Path]) -> dict[Path, list[str]]:
                 for index, alias in enumerate(aliases)
                 if isinstance(alias, str) and alias.strip()
             )
+        variants = frontmatter.get("variants")
+        if isinstance(variants, list):
+            for index, variant in enumerate(variants):
+                if isinstance(variant, dict) and isinstance(variant.get("name"), str):
+                    values.append((f"variants[{index}].name", variant["name"]))
         for field, value in values:
             identity = normalize_identity(value)
             if identity:
                 identities[identity].append(IdentityReference(path, field, owner))
 
     for identity, references in sorted(identities.items()):
-        if len({reference.canonical_owner for reference in references}) < 2:
+        has_variant = any(reference.field.startswith("variants[") for reference in references)
+        if len(references) < 2:
+            continue
+        if not has_variant and len({reference.canonical_owner for reference in references}) < 2:
             continue
         ordered = sorted(references, key=lambda reference: (reference.path.name, reference.field))
         details = "; ".join(
             f"{reference.path.name} field '{reference.field}' (resolves to '{reference.canonical_owner}')"
             for reference in ordered
         )
-        message = f"Identity '{identity}' conflicts across canonical owners: {details}"
+        if has_variant:
+            message = f"Ambiguous named variant '{identity}': {details}"
+        else:
+            message = f"Identity '{identity}' conflicts across canonical owners: {details}"
         for path in {reference.path for reference in ordered}:
             errors[path].append(message)
 
@@ -236,6 +237,11 @@ def validate_entry(path: Path, *, schema_mode: str = "legacy", known_slugs: set[
     aliases = frontmatter.get("aliases")
     if aliases is not None and not is_string_list(aliases):
         errors.append("Field 'aliases' must be an array of strings")
+
+    try:
+        named_variants(frontmatter)
+    except ValueError as error:
+        errors.append(str(error))
 
     redirect = is_redirect(frontmatter)
     if redirect:

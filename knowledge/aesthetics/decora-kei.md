@@ -2,7 +2,7 @@
 slug: decora-kei
 label: Decora Kei
 first_researched: "2026-06-16"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: subculture writing + academic fashion research
 image_count: 0
 evidence_level: limited
@@ -25,7 +25,9 @@ aliases: [decora, "Harajuku decora", "decora fashion", "kawaii accessory stackin
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | **Palette** | candy-bright rainbow, bubblegum/aqua/lemon/lilac/mint | pastel variants with white/pink anchors | muted minimal palettes are off-model |
 | **Type** | bubbly rounded sans, sticker captions, playful display | cleaner rounded sans for utility text | severe grotesks or formal serifs |

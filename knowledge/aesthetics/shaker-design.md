@@ -2,7 +2,7 @@
 slug: shaker-design
 label: Shaker Design
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,7 +21,9 @@ Evidence is limited because this Kanban pass synthesized authoritative text sour
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
 | Palette | milk paint, natural maple/cherry/pine, warm whites, muted ochre, barn red, slate blue, sage, charcoal hardware; colors are modest and material-derived. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | plain readable serif or humanist sans, small caps or sentence case, measured labels, recipe/bookkeeping clarity; no flamboyant display type. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |

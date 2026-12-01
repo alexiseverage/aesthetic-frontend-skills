@@ -31,6 +31,16 @@ subsets: []
 
 Redirect entries may use a smaller schema with `redirect` or `superseded_by` pointing to the canonical target.
 
+Canonical entries may declare `variants` for named directions that share the parent's entry and narrow its application. Each record supplies a lookup name and a short emphasis for the design brief.
+
+```yaml
+variants:
+  - name: Outrun
+    emphasis: Racing and night driving, with grid-road lines converging on a distant horizon and a stable foreground.
+```
+
+Use `aliases` for interchangeable names and `subsets` for narrower entries with their own canonical slugs. A variant name must have a single meaning across the installed index, including the parent's own aliases and compatibility redirects. Entries without named variants can omit the field.
+
 ## Optional discovery facets
 
 Use `source_forms` for the kind of artifact a designer wants to draw from and `interface_tasks` for what a visitor needs to do. Each field accepts a list of reviewed terms. Assign a term only when the entry explains the relationship. Either field may be omitted. The generated index groups entries by term across their primary families.

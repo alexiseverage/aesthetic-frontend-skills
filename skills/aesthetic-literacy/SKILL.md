@@ -110,12 +110,12 @@ Dictionary entries are co-located with this skill in the `aesthetics/` subdirect
 
 **Lookup by slug**: `aesthetics/<slug>.md` (relative to this SKILL.md)
 
-For installed users, start with the skill-local index at `references/aesthetic-index.md` when you need to discover a slug, alias, family, source form, or interface task. Then load `aesthetics/<slug>.md` for the canonical production entry.
+For installed users, start with the skill-local index at `references/aesthetic-index.md`. An exact canonical label or slug selects its own entry, including a subset with a canonical slug. An alias selects its owning entry, and a redirect points to its successor. A named variant selects its parent and supplies an emphasis to carry into the application brief. Load `aesthetics/<slug>.md` for the selected entry.
 
 Do not load root research logs for normal app-design workflows. Root `knowledge/aesthetics/` resources are provenance, maintenance, or research materials; use them only when the user explicitly asks for provenance, maintenance, or research detail, or when a canonical entry flags uncertainty that must be source-checked.
 
 Skill-local references for installed users:
-- `references/aesthetic-index.md` — generated catalog lookup, including reviewed source forms and interface tasks
+- `references/aesthetic-index.md` — generated lookup by slug, label, family, alias, redirect, or named variant. The discovery tables group reviewed entries by source form and interface task.
 - `references/artifact-schema.md` — compact artifact model and canonical-entry schema
 - `references/canonical-entry-example.md` — copyable canonical-entry shape
 
@@ -160,7 +160,7 @@ Load [EXAMPLES.md](EXAMPLES.md) when uncertain about output format, ideal respon
 
 - **Don't reduce an aesthetic to one dimension (usually palette).** A design with Y2K palette but flat surfaces and neutral sans-serif type will not read as Y2K. All 7 dimensions must be addressed, and non-negotiables (e.g., bubbly geometry + metallic surface for Y2K) are as important as palette.
 - **Don't conflate neighboring aesthetics.** Vaporwave and synthwave share palette adjacency but differ in origin, cultural loading, and formal properties. Conflating them produces a hybrid with neither aesthetic coherence nor cultural clarity.
-- **Don't conflate a subset with its parent aesthetic.** If a user requests a term that is a documented subset (e.g., "outrun" within synthwave, "datamoshing" within glitch, "old money" adjacent to quiet-luxury), name the canonical parent aesthetic, load the full dictionary entry, read the **Subsets / Related** section, and amplify the subset's specific properties rather than treating it as a synonym. The subset's distinct characteristics — palette emphasis, motifs, technique constraints — are the design signal.
+- **Keep the requested variant in the brief.** An Outrun request selects Synthwave with its racing and grid-road emphasis. A request for the broader Synthwave aesthetic leaves the choice of scene open. Use the entry's Related / Subsets section for comparison when the requested name has no indexed match.
 - **Don't skip disambiguation for vague descriptors.** "Retro" spans at least 5 distinct aesthetics. Ask one targeted question before producing any design decisions.
 - **Always run a connotation audit before confirming a historical aesthetic.** Art Deco may read as "timeless luxury" or "Gilded Age excess" depending on execution context. Surface the ambiguity first.
 

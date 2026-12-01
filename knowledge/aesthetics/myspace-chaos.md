@@ -2,7 +2,7 @@
 slug: myspace-chaos
 label: MySpace Chaos
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed
 image_count: 0
 evidence_level: limited
@@ -23,7 +23,9 @@ aliases: ["MySpace aesthetic", "profile customization era"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | clashing neon, black backgrounds, glitter pinks/blues/greens, user-chosen contrast extremes | scene/emo darks, zebra stripes, sparkly overlays, profile-skin color blasts | calm system palettes with enforced coherence |
 | Type | mixed system fonts, Impact/Comic-like display choices, glitter text, oversized/undersized hierarchy abuse | cursive display, pixel fonts, marquee-like labels | disciplined product typography as the dominant voice |

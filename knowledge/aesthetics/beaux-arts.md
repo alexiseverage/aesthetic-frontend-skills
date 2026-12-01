@@ -2,7 +2,7 @@
 slug: beaux-arts
 label: Beaux-Arts
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -22,7 +22,9 @@ Evidence is limited because this repository update synthesized authoritative tex
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
 | Palette | limestone, marble white, warm stone, bronze, charcoal, gilded accents, deep civic greens and reds; contrast is ceremonial and material rather than neon or flat. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | engraved Roman capitals, classical serif titling, inscriptional spacing, small caps, plaques, cartouches, and formal wayfinding type; body text should stay disciplined and archival. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
