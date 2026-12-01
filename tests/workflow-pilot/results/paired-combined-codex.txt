@@ -1,0 +1,78 @@
+## 1. Y2K listening room settings
+
+Use **nostalgic quotation**. Put the inflated lettering, chrome, and iridescence in the header and panel frame. Inside the frame, use a solid reading surface for the settings. The current page has one task heading, two settings, a save button, and a live confirmation. Add **Listening Room** as a short brand wordmark above the existing **Listening room settings** heading. The wordmark establishes the product identity, while the heading tells users what they can do here. [Y2K canonical entry](<project>/.agents/skills/aesthetic-literacy/aesthetics/y2k.md) · [Current page](<project>/index.html)
+
+### Typography
+
+- **Display** uses `"Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif`.
+- **UI** uses `system-ui, "Segoe UI", Arial, sans-serif`. Keep `font: inherit` on native controls, then apply the role-specific weight and line height below.
+
+| Role and copy | Stack | Weight | Size / line height | Tracking and case |
+|---|---|---:|---|---|
+| Wordmark · “Listening Room” | Display | 700 | `2rem / 1.05` | `-0.02em`, brand spelling |
+| Page `h1` · “Listening room settings” | UI | 700 | `1.5rem / 1.2` | `-0.01em`, sentence case |
+| Field labels · “Playback quality”, “Autoplay next track” | UI | 600 | `1rem / 1.4` | Normal, sentence case |
+| Select values · “Standard”, “High” | UI | 400 | `1rem / 1.25` | Normal, preserve option spelling |
+| Action · “Save preferences” | UI | 600 | `1rem / 1.25` | Normal, sentence case |
+| Body and live output · “Preferences saved.” | UI | 400 | `1rem / 1.5` | Normal, sentence case |
+
+Keep the wordmark as text in a glossy capsule. The capsule supplies the rounded silhouette when a display face falls back. The plain UI stack keeps the two labels, option values, and save feedback easy to distinguish at the same reading size.
+
+### Tokens and component notes
+
+| Token group | Proposed values |
+|---|---|
+| Existing CSS roles | `--canvas: #D9E9FF`, `--panel: #F7FAFF`, `--ink: #15243D`, `--accent: #305788`, `--edge: #7288A8` |
+| Decorative color | Chrome `#BCC8D8`, icy highlight `#FFFFFF`, holographic cyan `#B6F7FF`, holographic pink `#F8C9FF` |
+| Shape | `8px` select radius, `24px` panel radius, `999px` wordmark and button radius |
+| Spacing | `4 / 8 / 12 / 16 / 24 / 32px`. Use `24px` panel padding, `16px` form gaps, and `8px` between controls and labels. Retain the `28rem` panel max width. |
+| Motion | `120ms ease-out` for hover and press, `180ms ease-out` for an optional one-shot edge glint. Use `0ms` under `prefers-reduced-motion: reduce`. |
+
+- **Header and panel.** Put the wordmark on `linear-gradient(145deg, #FFFFFF, #B6F7FF 48%, #F8C9FF)`. Keep the `h1` on solid panel fill with `16px` below it. Use a `2px` chrome rim and a `0 8px 24px #15243D26` shadow to make `.settings-panel` feel like clear-tech hardware. If the header needs separation, use a `1px` edge-colored rule.
+- **Fields and icons.** Keep the native select arrow and checkbox. Use a `1px` edge-colored select border, a solid panel fill, and a `2px` accent focus outline with a `2px` offset. The select displays its current value directly. Allow the playback row to wrap on narrow screens while keeping the checkbox and its label together.
+- **Button and feedback.** Give `.save-button` white text on the dark accent fill, a `1px` accent border, a pale inset highlight, and a `44px` minimum height. On hover, strengthen the highlight. On press, shift `1px` down when motion is enabled. Keep the live output on the panel beneath the action and reserve `1.5em` for it. Preserve the form names, submit behavior, and `listening-room` storage key. [Theme CSS](<project>/theme.css) · [Settings behavior](<project>/settings.js)
+- **Other components.** The form is a single panel. If surrounding navigation or links are added, reuse the UI stack with underlined accent links. The wordmark supplies the capsule treatment for any future short tag. Keep save feedback inline. A future overlay can reuse the solid panel, rounded rim, and a darkened backdrop.
+
+**Cultural markers.** Use the clear-plastic shell, reflective bevel, inflated wordmark, and rendered capsule button. Avoid metallic text for essential copy, looping loading effects, and tiled personal-homepage graphics. Keeping the strongest treatment in the header also limits visual fatigue on repeat visits.
+
+**Flags.** The light chrome and pastel shades have insufficient contrast against white for text. Verify the rendered gradient, control boundaries, and focus outlines in the browser. The design works with static highlights under reduced motion. This specification covers the light theme.
+
+## 2. Risograph event schedule
+
+Use **contemporary revival** and treat the schedule as a two-ink program on a single sheet. The session data below is proposed sample copy. Dark blue carries the entire readable schedule and its duration bars. Pink marks the time when attendees have to choose between two venues. Their overprint identifies the exact portion of each session affected by the conflict. [Risograph canonical entry](<project>/.agents/skills/aesthetic-literacy/aesthetics/risograph.md)
+
+### Print Room Open Day
+
+| Time | Session | Venue |
+|---|---|---|
+| 10:00–10:45 am | Stencil Printing Demo | Print Lab |
+| 10:30–11:15 am | Zine Folding Workshop | Paper Studio |
+| 11:30 am–12:00 pm | Small Press Q&A | Reading Room |
+
+**Overlap.** Stencil Printing Demo and Zine Folding Workshop run concurrently from **10:30 to 10:45 am**.
+
+### Tokens and component notes
+
+| Token group | Proposed values |
+|---|---|
+| Paper, inks, and composite | Stock `#FFF5DF`, informational ink `#203A67`, second ink `#F08BA5`, nominal screen overprint `#1E203A` from multiplying the two solid ink colors |
+| Shape and texture | Square sheet, bars, and band at `0px` radius. Use a `1px` blue rule. Optional halftone in header artwork only, with `1px` dots on a `4px` pitch. |
+| Spacing and layout | `4 / 8 / 12 / 16 / 24 / 32px`. Use `32px` sheet margins on wide screens and `16px` on narrow screens, with a `48rem` maximum width. |
+| Motion | Static, `0ms`. |
+
+| Text role | Stack | Weight | Size / line height | Tracking and case |
+|---|---|---:|---|---|
+| Event title | `"Arial Black", "Arial Bold", Arial, sans-serif` | 900 | `2.25rem / 1.05` | `-0.025em`, title case |
+| Session titles | `system-ui, "Segoe UI", Arial, sans-serif` | 700 | `1.125rem / 1.25` | Normal, title case |
+| Time ranges and axis ticks | Same UI stack | 600 | `0.875rem / 1.4` | Normal, tabular numerals |
+| Venues and overlap note | Same UI stack | 400 | `1rem / 1.5` | Normal, preserve venue names and use sentence case for the note |
+
+- **Sheet and header.** Set the event title in a single blue impression with a `24px` gap before the program. Use exposed stock between rows and thin blue rules for alignment. Each row places the title above the venue, with the complete time range alongside it or directly above on narrow screens.
+- **Timeline and overlap.** Use a shared horizontal axis from 10 am to noon. From its left edge, draw the three blue bars at **0–37.5%**, **25–62.5%**, and **75–100%**. The pink band spans **25–37.5%** across all three lanes. It crosses the first two bars and falls on bare paper in the third lane. Use an isolated art container with separate aligned layers and `mix-blend-mode: multiply` on the pink layer. Keep the axis labels and session text outside the blend group.
+- **Reading order and narrow screens.** Use a chronological list with semantic `<time>` elements for each start and end. At widths where the chart labels crowd, stack the session details and retain the written overlap note. Treat the timeline as decorative for assistive technology because the list and note already give the times and conflict. The text note also serves as the status treatment. If a venue becomes a link, underline it in blue. Cards, buttons, inputs, navigation, badges, and overlays are unnecessary for this read-only program.
+
+**Cultural markers.** Use exposed warm stock, independent color separations, crisp overprinted intersections, and the margins of a small-run event program. Avoid full-sheet noise, registration drift on small text, and a different accent ink for every session.
+
+**Flags.** Pink on stock is too low contrast for small text. Keep the schedule and the overlap wording in blue. The screen composite approximates ink overlap. A physical print would need a proof on the chosen stock. The schedule is static and specified as a light paper treatment.
+
+The wordmark, token values, and sample event are handoff proposals. I reviewed the local HTML, CSS, JavaScript, and installed AFS files. No files were changed, and the proposals were not browser-tested.
