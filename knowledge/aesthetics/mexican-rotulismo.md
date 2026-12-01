@@ -2,7 +2,7 @@
 slug: mexican-rotulismo
 label: Mexican Rotulismo
 first_researched: "2026-06-16"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: regional design essays + sign-painter documentation
 image_count: 0
 evidence_level: limited
@@ -24,7 +24,9 @@ aliases: ["Mexican Rótulos", "rotulismo mexicano", "Mexican rotulos", "rótulo 
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | **Palette** | saturated tomato/lemon/aqua/green/cobalt on warm wall neutrals | charcoal outlines and cream fills for readability | cool minimalist neutrals are off-model |
 | **Type** | hand-painted block caps, outlined lettering, casual scripts | uneven confident spacing and dimensional shadows | generic sans-only layouts fail the aesthetic |

@@ -2,7 +2,7 @@
 slug: y2k
 label: Y2K
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed
 image_count: 0
 evidence_level: limited
@@ -26,7 +26,9 @@ aliases: ["Y2K Futurism", "Cyber Y2K"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | chrome silver, icy white, holographic lavender-blue, cyan, and hot pink accents | acid green, translucent aqua, glossy black contrast fields | muddy neutrals that erase the futuristic signal |
 | Type | rounded or inflated sans forms, techno display lettering, glossy outlined headings | mixed-case futuristic grotesks, stretched counters, UI labels styled as capsules or chrome tabs | flat corporate sans treatment with no period signal |

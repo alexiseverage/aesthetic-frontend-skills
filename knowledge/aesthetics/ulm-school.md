@@ -2,7 +2,7 @@
 slug: ulm-school
 label: Ulm School / HfG Ulm
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,7 +21,9 @@ Evidence is limited because this Kanban pass synthesized authoritative text sour
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
 | Palette | cool institutional neutrals, white, black, graphite, technical blue, safety red/yellow used as signal rather than decoration; high contrast with limited accent roles. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | clear grotesk or neo-grotesk sans-serif; lowercase-friendly, modular scale, tabular data, tight but readable information labels; type behaves as interface infrastructure. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |

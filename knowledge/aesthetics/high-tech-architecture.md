@@ -2,7 +2,7 @@
 slug: high-tech-architecture
 label: High-Tech Architecture / Structural Expressionism
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,7 +21,9 @@ Evidence is limited because this Kanban pass synthesized authoritative text sour
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
 | Palette | steel silver, glass blue, concrete grey, safety yellow/red, black rubber, white structural members, coded service colors; accents mark systems and circulation. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | engineered sans-serif, condensed technical labels, wayfinding numerals, stencil or DIN-like labeling; type supports infrastructure legibility. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |

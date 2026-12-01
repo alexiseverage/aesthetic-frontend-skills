@@ -2,7 +2,7 @@
 slug: fictional-user-interface-diegetic
 label: Fictional User Interface / Diegetic Screens
 first_researched: "2026-09-11"
-last_updated: "2026-09-11"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -66,13 +66,15 @@ aliases: ["FUI", "fantasy user interface", "diegetic UI", "screen graphics", "fi
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | high-contrast screen colors on dark or transparent backgrounds; cyan/amber/teal accents | monochrome data with single accent | flat consumer-app color scheme |
 | Type | technical monospace and data-register labels; small dense readouts | all-caps section labels, numeric telemetry | friendly marketing sans |
 | Texture | screen glow, scanlines, holographic translucency, particle fields | grid overlays, wireframe geometry | clean flat vector surfaces |
 | Shape | reticles, brackets, wireframe models, schematic diagrams, data panels | circular gauges, angular frames | rounded consumer cards |
-| Motion | animated screen graphics; data population, rotating wireframes, scan sweeps (inferred from static evidence) | — | — |
+| Motion | proposed animation for an in-world screen: data populating, a wireframe rotating or a scan sweeping | — | — |
 | Spatial | layered screen graphics over diegetic scene; in-world displays | full-screen HUD overlays | — |
 | Cultural markers | Territory Studio, FUI as a named discipline, film/game screen-graphics craft | sci-fi film/game worlds (Star Wars, Avengers, Ex Machina) | real operator HMI doctrine |
 
@@ -86,7 +88,7 @@ Fictional User Interface (FUI) is a named design discipline: the craft of design
 
 The distinction between "screen graphics" (any motion design on a screen that gives life to a set or explains a story beat) and "FUI" (a technology interface — navigation, engineering, weapons, communications) is a useful scoping rule. The aesthetic's signature is the fictional screen: high-contrast data readouts, technical typography, wireframe geometry, and screen glow, layered over or within a diegetic scene.
 
-For frontend translation, the useful rules are: technical monospace typography, dense data readouts, reticle/bracket/wireframe geometry, screen-glow and scanline texture, and a diegetic framing (the interface reads as an in-world screen). Motion claims are inferred from static evidence and must be inspected from motion artifacts before canonization.
+For frontend translation, the useful rules are: technical monospace typography, dense data readouts, reticle/bracket/wireframe geometry, screen-glow and scanline texture, and a diegetic framing (the interface reads as an in-world screen). The motion examples are proposals. Inspect time-based screen graphics to document their timing.
 
 ## Connections
 
@@ -96,4 +98,4 @@ For frontend translation, the useful rules are: technical monospace typography, 
 
 ## Research Updates
 
-- 2026-09-11: Initial limited-evidence profile created from textual sources (scifiinterfaces.com, Pushing Pixels, Domestika, Nasty Rodent, Built In). `new_aesthetic: true`. Motion/timing claims are inferred from static evidence; actual timing must be inspected from motion artifacts before any motion is canonized.
+- 2026-09-11: Initial limited-evidence profile created from textual sources (scifiinterfaces.com, Pushing Pixels, Domestika, Nasty Rodent, Built In). `new_aesthetic: true`. The pass proposed motion treatments. Timing needs direct inspection of motion artifacts.

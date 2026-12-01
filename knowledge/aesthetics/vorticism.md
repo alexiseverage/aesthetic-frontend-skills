@@ -2,7 +2,7 @@
 slug: vorticism
 label: Vorticism
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,14 +21,16 @@ Evidence is limited because this Kanban pass synthesized authoritative text sour
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Variations and limits |
 |---|---|---|---|
-| Palette | black, white, magenta, red, and industrial gray in hard, high-contrast blocks. | poster-like accent color and stark newsprint treatment are common. | softer palettes weaken the movement’s confrontational edge. |
-| Type | bold condensed all-caps, manifesto lists, and typography used as a structural blast rather than neutral labeling. | magazine-style hierarchy and polemical headings are common. | polite editorial refinement misses the aggressive avant-garde intent. |
-| Texture | hard-edged print, newsprint flatness, machine-cut geometry, and minimal painterly softness. | coarse paper and poster wear are common in archival contexts. | organic handmade warmth should remain secondary. |
-| Shape | jagged wedges, angular mechanical forms, fragmented cylinders, and hard-edged abstraction. | radial/rotational energy and explosive list structures are common. | lush organic curves push the work toward other modernist lineages. |
-| Motion | compressed machine-age thrust, rotational force, and confrontational visual impact rather than smooth speed. | sudden reveal and manifesto-flash sequencing are common. | relaxed cinematic easing drains the energy. |
-| Spatial | crowded polemical spreads, hard diagonals, and image/type layouts that feel like arguments or detonations. | magazine cover logic and poster compression are common. | digital implementations may regularize spacing, but the composition should still feel charged. |
+| Palette | black, white, magenta, red, and industrial gray in hard, high-contrast blocks. | Try a single poster-like accent against stark newsprint. | softer palettes weaken the movement’s confrontational edge. |
+| Type | bold condensed all-caps, manifesto lists, and typography used as a structural blast rather than neutral labeling. | A polemical heading can establish the magazine hierarchy. | polite editorial refinement misses the aggressive avant-garde intent. |
+| Texture | hard-edged print, newsprint flatness, machine-cut geometry, and minimal painterly softness. | For an archival treatment, distinguish paper texture from wear acquired after printing. | organic handmade warmth should remain secondary. |
+| Shape | jagged wedges, angular mechanical forms, fragmented cylinders, and hard-edged abstraction. | Angular lists can direct the eye around a center of rotation. | lush organic curves push the work toward other modernist lineages. |
+| Motion | compressed machine-age thrust, rotational force, and confrontational visual impact rather than smooth speed. | An abrupt reveal can give a heading the force of a manifesto. | relaxed cinematic easing drains the energy. |
+| Spatial | crowded polemical spreads, hard diagonals, and image/type layouts that feel like arguments or detonations. | A compressed magazine-cover layout can bring the heading into tension with the image. | digital implementations may regularize spacing, but the composition should still feel charged. |
 | Cultural markers | Wyndham Lewis, BLAST magazine, London 1914, British avant-garde, machine-age dynamism, short-lived prewar modernism. | English literary/art circles and manifesto culture are the main frame. | generic “angular modernism” loses the movement’s specific British polemical identity. |
 
 ## Image Descriptions

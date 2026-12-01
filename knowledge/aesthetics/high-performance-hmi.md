@@ -2,7 +2,7 @@
 slug: high-performance-hmi
 label: High-performance HMI
 first_researched: "2026-06-16"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: ISA-101 + industrial HMI literature
 image_count: 0
 evidence_level: limited
@@ -23,7 +23,9 @@ aliases: ["HP HMI", "High Performance SCADA", "high-performance SCADA graphics",
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Variations and limits |
 |---|---|---|---|
 | **Palette** | grayscale operating base; red/amber accents reserved for alarms/exceptions | muted blue selected states; green confirmed normal state | dark sub-panels for specialized traces only |
 | **Type** | neutral sans with tabular numerals; compact labels; heavy live values | monospace tag IDs and process codes | condensed industrial grotesk for dense modules |

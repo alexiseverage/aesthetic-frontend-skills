@@ -2,7 +2,7 @@
 slug: futurism
 label: Italian Futurism
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,13 +21,15 @@ Evidence is limited because this Kanban pass synthesized authoritative text sour
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Variations and limits |
 |---|---|---|---|
-| Palette | black, white, racing red, electric blue, metallic gray, and high-contrast color that amplifies motion and impact. | Divisionist shimmer and poster color clashes appear in many works. | muted nostalgic palettes weaken the movement’s aggressive modernity. |
-| Type | explosive scale shifts, angled words-in-freedom, condensed grotesk, and layout that treats language as velocity. | manifesto-style blocks and dynamic captions are common. | restrained classical typography undermines the movement’s anti-tradition stance. |
-| Texture | rough print, painted velocity marks, industrial smoke, metallic sheen, and collision-like visual noise. | halftone and poster surfaces are common in graphic translation. | plush material softness generally conflicts with the machine-age aggression. |
-| Shape | diagonals, shattered planes, repeated limbs/forms, speed lines, spirals, and machine silhouettes. | radial burst and thrusting wedge structures are common. | static orthogonal order is usually too calm unless used as contrast. |
-| Motion | acceleration, fragmentation, vibration, and repeated form meant to simulate movement and urban force. | kinetic reveal and directional sweep are common in digital translation. | leisurely transitions negate the movement’s raison d’être. |
+| Palette | black, white, racing red, electric blue, metallic gray, and high-contrast color that amplifies motion and impact. | Use Divisionist shimmer or clashing poster colors to convey vibration. | muted nostalgic palettes weaken the movement’s aggressive modernity. |
+| Type | explosive scale shifts, angled words-in-freedom, condensed grotesk, and layout that treats language as velocity. | Manifesto-style blocks and angled captions can give type a direction. | restrained classical typography undermines the movement’s anti-tradition stance. |
+| Texture | rough print, painted velocity marks, industrial smoke, metallic sheen, and collision-like visual noise. | Try halftone for a printed-poster surface. | plush material softness generally conflicts with the machine-age aggression. |
+| Shape | diagonals, shattered planes, repeated limbs/forms, speed lines, spirals, and machine silhouettes. | A radial burst or thrusting wedge can organize the composition. | Use a static orthogonal grid to contrast with the moving forms. |
+| Motion | acceleration, fragmentation, vibration, and repeated form meant to simulate movement and urban force. | A directional sweep can translate painted movement into a screen transition. | leisurely transitions negate the movement’s raison d’être. |
 | Spatial | compressed perspective, overlapping trajectories, and composition organized around speed and collision. | poster-like layering and montage can support the mode. | digital implementations may temper intensity but should retain directional force. |
 | Cultural markers | Marinetti, Boccioni, Balla, Severini, Russolo, industrial city, automobiles, airplanes, manifestos, glorification of modernity. | Italian origins and avant-garde manifesto culture are the core frame. | using Futurism as generic “sci-fi” erases its specific art-historical and political baggage. |
 

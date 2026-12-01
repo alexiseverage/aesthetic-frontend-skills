@@ -2,7 +2,7 @@
 slug: tactical-sci-fi-utility-ui
 label: Tactical Sci-Fi Utility UI
 first_researched: "2026-09-11"
-last_updated: "2026-09-11"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -46,13 +46,15 @@ aliases: ["tactical HUD", "sci-fi HUD", "military HUD", "game HUD overlay"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | cyan/teal/amber accents on dark or transparent backgrounds; high-contrast data | green phosphor, red alert states | full-color photographic UI |
 | Type | technical monospace and condensed sans for readouts; small dense labels | all-caps module headers, numeric telemetry | friendly marketing typography |
 | Texture | screen glow, scanlines, wireframe overlays, translucent panels | grid lines, particle fields | flat clean surfaces |
 | Shape | reticles, compasses, minimaps, hex frames, angular brackets | circular gauges, weapon/ammo modules | rounded consumer cards |
-| Motion | animated reticle states (aim start/wide), data population, scan sweeps (inferred from static evidence) | — | — |
+| Motion | suggested screen transitions between reticle states, data appearing or a scan sweeping | — | — |
 | Spatial | HUD overlay framing the viewport; corner-anchored modules | center reticle, edge-anchored panels | — |
 | Cultural markers | game/military HUD convention, first-person shooter and sci-fi game UI | military targeting/telemetry language | real safety-critical HMI |
 
@@ -66,7 +68,7 @@ Tactical sci-fi utility UI is a game/military HUD overlay system with a repeatab
 
 The aesthetic is scoped to the game/military tactical overlay — the utilitarian interface language of first-person shooters and sci-fi games — distinct from `high-performance-hmi` (real, safety-oriented, grayscale-first operator doctrine) and `fictional-user-interface-diegetic` (cinematic screen graphics). The signature is the HUD overlay framing the viewport with corner-anchored modules and a center reticle.
 
-For frontend translation, the useful rules are: cyan/teal/amber accents on dark or transparent backgrounds, technical monospace readouts, reticle/compass/minimap/hex-frame geometry, and screen-glow/wireframe texture. Motion claims are inferred from static evidence and must be inspected from motion artifacts before canonization.
+For frontend translation, the useful rules are: cyan/teal/amber accents on dark or transparent backgrounds, technical monospace readouts, reticle/compass/minimap/hex-frame geometry, and screen-glow/wireframe texture. The asset listings supply component vocabulary. The suggested transitions still need comparison with playable examples.
 
 ## Connections
 
@@ -76,4 +78,4 @@ For frontend translation, the useful rules are: cyan/teal/amber accents on dark 
 
 ## Research Updates
 
-- 2026-09-11: Initial limited-evidence profile created from textual sources (Synty Store, Shutterstock, Magnific). `new_aesthetic: true`. Must be scoped against `high-performance-hmi` and FUI to avoid collapse. Motion claims inferred from static evidence.
+- 2026-09-11: Initial limited-evidence profile created from textual sources (Synty Store, Shutterstock, Magnific). `new_aesthetic: true`. Must be scoped against `high-performance-hmi` and FUI to avoid collapse. Motion proposals await direct inspection of playable examples.

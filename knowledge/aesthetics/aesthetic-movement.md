@@ -2,7 +2,7 @@
 slug: aesthetic-movement
 label: Aesthetic Movement
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -22,7 +22,9 @@ Evidence is limited because this repository update synthesized authoritative tex
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
 | Palette | peacock blue/green, olive, aubergine, muted gold, cream, lacquer black, dusty rose, and warm wood; color is rich but softened by interiors and decorative arts materials. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | refined serif display, Arts-and-Crafts-adjacent book typography, etched labels, exhibition captions, and literary title treatments; avoid faux East Asian letterforms. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |

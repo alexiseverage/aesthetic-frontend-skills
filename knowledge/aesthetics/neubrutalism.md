@@ -2,7 +2,7 @@
 slug: neubrutalism
 label: Neubrutalism
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed
 image_count: 0
 evidence_level: limited
@@ -22,12 +22,14 @@ aliases: ["neo-brutalism", "neobrutalism", "new brutalism"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | bright, high-contrast accent colors framed by black, white, or grayscale structure | primary-like yellows, reds, blues, greens used in flat fills | muted tasteful palettes that undercut the rebellious signal |
 | Type | oversized bold sans-serif headings, unconventional grotesks used as graphic material | compact supporting sans text, tabular labels, loud button copy | elegant high-contrast editorial serif systems as the main voice |
 | Texture | raw component edges, exposed dividers, noisy or rough background treatments | low-definition or photocopy-like grit, visible grid seams | soft polish, blur-heavy refinement, or luxury glass surfaces |
-| Shape | thick-outlined boxes, hard-corner cards, simple blocks, assertive buttons | occasional exaggerated rounding kept subordinate to border weight | delicate hairlines and feathered shapes |
+| Shape | thick-outlined boxes, hard-corner cards, simple blocks, assertive buttons | exaggerated rounding kept subordinate to border weight | delicate hairlines and feathered shapes |
 | Motion | snap transitions, emphatic state changes, obvious hover offset or press feedback | short directional shifts, simple reveal moves | floaty ambient motion that softens the style’s edge |
 | Spatial | asymmetry, visible structure, compressed rhythm, stacked blocks with strong boundaries | hero zones that break grid expectations, loud promo cards | immaculate symmetrical whitespace minimalism |
 | Cultural markers | anti-polish stance, web-native rebellion against cookie-cutter SaaS sameness, thick borders and 45-degree black shadows | rough textures, expressive individuality, attention-demanding calls to action | generic brutalist naming with no actual component rawness |

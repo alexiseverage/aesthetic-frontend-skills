@@ -2,7 +2,7 @@
 slug: xlyk
 label: Xlyk
 first_researched: "2026-07-17"
-last_updated: "2026-07-17"
+last_updated: "2026-11-30"
 source: unknown
 image_count: 0
 evidence_level: limited
@@ -16,9 +16,9 @@ Origin, date, authorship, lineage, and source record are unknown.
 
 ## Dimension Synthesis
 
-_The tiers below express canonical intent rather than observed image frequency._
+This table describes the catalog’s proposed design. The source and authorship are unknown.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+| Dimension | Core design choice | Supporting choice | Optional variation |
 |---|---|---|---|
 | Palette | black and off-black ground; muted gray structure; alien green active channel; explicit semantic pairing | cyan, violet, orange, and red signal channels; analog neutrals | warm off-white exposed layer; temporary full-channel split |
 | Type | terminal or programming-style monospace; tabular figures; stable log columns | pixel, bitmap, LCD, dot-matrix, and seven-segment values | glitch, HUD, sci-fi interface, or digital-anime display identifier |
@@ -35,6 +35,8 @@ _No image corpus was collected. Origin and source record are unknown._
 ## Analysis
 
 _Analyzed: 2026-07-17 | Images reviewed: 0 | Analyst: canonical synthesis_
+
+The dimensions, timings, and percentages below are proposed implementation settings.
 
 ### Color
 
