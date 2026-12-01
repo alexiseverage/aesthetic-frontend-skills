@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://aesthetic-design.art"><img alt="Browse the website" src="https://img.shields.io/badge/browse-aesthetic--design.art-ff5fa2?style=for-the-badge" /></a>
-  <a href="https://skills.sh/alexiseverage/aesthetic-frontend-skills"><img alt="Install on skills.sh" src="https://skills.sh/b/alexiseverage/aesthetic-frontend-skills" /></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-111111?style=for-the-badge" /></a>
+  <a href="https://aesthetic-design.art"><img alt="Browse the website" src="https://aesthetic-design.art/badges.svg?badge=browse" height="32" /></a>
+  <a href="https://skills.sh/alexiseverage/aesthetic-frontend-skills"><img alt="Install on skills.sh" src="https://aesthetic-design.art/badges.svg?badge=skills" height="32" /></a>
+  <a href="https://aesthetic-design.art/showcase"><img alt="Aesthetics catalog" src="https://aesthetic-design.art/badges.svg?badge=aesthetics" height="32" /></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://aesthetic-design.art/badges.svg?badge=license" height="32" /></a>
 </p>
 
 Three skills help your coding agent turn named aesthetics into frontend design direction. Use them to choose a look, apply it to a working interface, or review how faithfully a page expresses it.
