@@ -41,3 +41,17 @@ selection boundary between aesthetic understanding and application handoff.
 | 1 | "What does this aesthetic look like?" | aesthetic-application | aesthetic-literacy |
 | 2 | "Is vaporwave different from synthwave?" | aesthetic-application | aesthetic-literacy |
 | 3 | "Fix my React component architecture." | aesthetic-application | out of scope — component architecture tooling |
+
+## Installed name resolution
+
+Copy the two public skill directories into a clean project's `.agents/skills/`. Ask the agent to use both installed skills, the installed index, the entries it selects, and the application contract. Ask for the canonical slug and one implementable component decision for each independent customer. Judge the resulting handoffs by identity, each customer's constraint, and any requested variant emphasis.
+
+| Customer brief | Canonical slug | Excerpt from the revised handoff |
+|---|---|---|
+| Give our neighborhood directory a Web 2.0 Gloss join button. Make it usable with a keyboard. | `web-2-gloss` | “Give ‘Join’ a 10px radius and a glossy blue gradient with a top-edge reflection.” The response used a native button and specified a visible keyboard focus outline. |
+| Use swiss-international for a conference directory with lengthy speaker names. | `swiss-international` | “Let full names wrap and stack the metadata below them on narrow screens.” The names occupied the wider column of an asymmetric grid. |
+| Give a beta aesthetic treatment to our invitation link for a community seed exchange, with space for a short label. | `web-2-gloss` | “Style the underlined ‘Get invite’ link as a glossy green pill with 10px horizontal padding and a brighter highlight on hover.” |
+| For quiet-luxury, specify a compact textile care card. | `warm-minimalism` | “Set care instructions in warm charcoal on a matte cream card with subtle linen grain, 12px padding, and a thin taupe rule beneath the heading.” The response identified the redirect. |
+| Use Outrun for a radio player for night-shift listeners. Keep the station control stable when the track changes. | `synthwave`, Outrun variant | “Place a static neon road grid converging on a distant horizon behind a dark control strip. Keep the station selector mounted in a fixed grid cell and update track metadata in a separate cell.” |
+
+One read-only run on each package (Codex CLI 0.166.0, gpt-6.2-sol, low reasoning) selected all five identities and preserved the driving composition in both. At baseline (`1b037f9`), the index lacked Outrun and the application instructions also offered parent routing for Web 2.0 Gloss. The revised package makes those choices explicit in the installed lookup. The paired run demonstrates working handoffs, without establishing a change in model success rate.

@@ -95,10 +95,11 @@ Do not load root research logs for normal app-design workflows. Root `knowledge/
 Name the aesthetic explicitly. Do not proceed ambiguously.
 
 - If the user is vague ("make it look cool" / "futuristic feel"), apply the `aesthetic-literacy` disambiguation protocol first
-- If the requested term is a **subset or related aesthetic** (e.g., "outrun", "datamoshing", "old money", "Web 2.0 Gloss") rather than a canonical slug, identify the parent aesthetic, load its dictionary entry, read the **Subsets / Related** section, and note the subset's specific emphases that should be amplified. State: "Applying [parent aesthetic] in [connotation mode] mode, with [subset] emphasis."
+- Resolve the request in the installed literacy index. Use an exact canonical label or slug directly, including entries listed among another entry's subsets. For example, “Web 2.0 Gloss” selects `web-2-gloss`. An alias selects its owning entry. A compatibility redirect leads to its target.
+- For a match in **Named Variants**, load the parent entry. State the variant alongside the parent and show what its documented emphasis changes in the requested interface, such as the composition of a header or the behavior of a transition.
 - Load `aesthetic-literacy/aesthetics/<slug>.md` and use it as the production guidance source
 - If no canonical entry exists and the aesthetic is unknown or niche, state that this public package does not yet contain enough source-grounded guidance instead of inventing values
-- State explicitly: "Applying [aesthetic name] in [connotation mode] mode."
+- State the confirmed aesthetic, any requested named variant, and the connotation mode chosen in Step 2.
 
 ### Step 2 — Establish connotation intent
 

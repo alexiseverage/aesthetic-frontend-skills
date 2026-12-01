@@ -10,7 +10,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-from validation_common import split_frontmatter
+from validation_common import named_variants, split_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DICTIONARY_DIR = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
@@ -28,6 +28,7 @@ class Entry:
     family: str
     aliases: tuple[str, ...]
     redirect: str | None
+    variants: tuple[tuple[str, str], ...]
 
 
 def _string_list(value: object) -> tuple[str, ...]:
@@ -57,6 +58,7 @@ def load_entries(dictionary_dir: Path = DICTIONARY_DIR) -> list[Entry]:
                 family=family,
                 aliases=_string_list(frontmatter.get("aliases")),
                 redirect=redirect,
+                variants=named_variants(frontmatter),
             )
         )
     return entries
@@ -118,6 +120,9 @@ def render_skill(entries: list[Entry], skill: str) -> str:
 
 
 def render_index(entries: list[Entry]) -> str:
+    def table_cell(text: str) -> str:
+        return " ".join(text.splitlines()).replace("|", r"\|")
+
     full_entries = [entry for entry in entries if entry.redirect is None]
     redirects = [entry for entry in entries if entry.redirect is not None]
     by_family: dict[str, list[Entry]] = defaultdict(list)
@@ -137,10 +142,11 @@ def render_index(entries: list[Entry]) -> str:
         "",
         "## Lookup rules",
         "",
-        "1. Match the user's named aesthetic or alias to a slug below.",
+        "1. Look for an exact canonical slug or label, then check aliases, redirects, and the named variants table. Related entries and canonical subsets have their own slugs.",
         "2. Load `aesthetics/<slug>.md` relative to `aesthetic-literacy/SKILL.md` before characterizing or applying that aesthetic.",
         "3. For redirects, follow the target slug and load the target entry instead.",
-        "4. Do not load root research logs for routine app design; use them only for provenance, maintenance, or research tasks.",
+        "4. For a named variant, load its parent's entry and carry the variant name and emphasis into the design brief.",
+        "5. Do not load root research logs for routine app design; use them only for provenance, maintenance, or research tasks.",
         "",
     ]
 
@@ -152,6 +158,17 @@ def render_index(entries: list[Entry]) -> str:
         for entry in family_entries:
             aliases = ", ".join(entry.aliases) if entry.aliases else "—"
             lines.append(f"| `{entry.slug}` | {entry.label} | {aliases} |")
+        lines.append("")
+
+    variants = sorted(
+        (name, entry.slug, emphasis)
+        for entry in full_entries
+        for name, emphasis in entry.variants
+    )
+    if variants:
+        lines.extend(["## Named Variants", "", "| Variant | Parent slug | Emphasis |", "| --- | --- | --- |"])
+        for name, parent, emphasis in variants:
+            lines.append(f"| {table_cell(name)} | `{parent}` | {table_cell(emphasis)} |")
         lines.append("")
 
     if redirects:

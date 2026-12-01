@@ -8,6 +8,9 @@ status: canonical
 evidence_level: standard
 related: ["vaporwave", "cyberpunk", "y2k"]
 subsets: []
+variants:
+  - name: Outrun
+    emphasis: Racing and night driving, with grid-road lines converging on a distant horizon and a stable foreground.
 ---
 
 # Synthwave / Retrowave

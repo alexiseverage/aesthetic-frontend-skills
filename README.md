@@ -146,7 +146,7 @@ skills add . -l --full-depth
 Installed users primarily need the skill-local files:
 
 - `skills/aesthetic-literacy/SKILL.md` — trigger rules, 7-dimension framework, disambiguation protocol, and dictionary lookup workflow.
-- `skills/aesthetic-literacy/references/aesthetic-index.md` — generated slug, family, redirect, and alias index.
+- `skills/aesthetic-literacy/references/aesthetic-index.md` — generated lookup for slugs, labels, families, aliases, redirects, and named variants with their design emphasis.
 - `skills/aesthetic-literacy/references/aesthetic-manifest.json` — generated public machine-readable integration contract for catalog consumers.
 - `skills/aesthetic-literacy/aesthetics/<slug>.md` — compact canonical production guidance for each supported aesthetic.
 - `skills/aesthetic-application/SKILL.md` — application workflow and output requirements.
@@ -158,13 +158,15 @@ Root `knowledge/aesthetics/` files are maintainer/provenance resources. They are
 
 Each canonical aesthetic entry is designed to be small enough for routine agent use while still carrying enough structure to prevent vague mood-board output.
 
-- Frontmatter identifies `slug`, `label`, `family`, `era`, `aliases`, `status`, `evidence_level`, related aesthetics, and subsets.
+- Frontmatter identifies `slug`, `label`, `family`, `era`, `aliases`, `status`, `evidence_level`, related aesthetics, and subsets. Optional `variants` records associate a searchable name and application emphasis with the parent entry.
 - The body covers the 7-dimension profile: palette, type, texture, shape, motion, spatial conventions, and cultural markers.
 - Entries include non-negotiables, connotation guidance, related/subset notes, frontend/UI guidance, CSS translation notes, typography/font guidance, cultural/ethical notes, and anti-patterns.
 - Redirect entries point older or superseded terms to the canonical slug.
 - `scripts/generate_aesthetic_index.py` renders both the installed-user Markdown index and the JSON manifest from the same dictionary frontmatter records. `python3 scripts/generate_aesthetic_index.py --check` verifies both artifacts and fails if either is missing or stale.
 
 Public identity validation normalizes case, whitespace, and punctuation across slugs, labels, and aliases. A name may appear more than once only when every occurrence resolves through redirects to the same canonical entry; collisions across different canonical owners fail validation. Redirect chains must terminate at a canonical entry and cannot contain self-redirects or cycles.
+
+A named variant must have a unique normalized name even within its own entry, so a request cannot select both a general alias and a narrower emphasis. Canonical subset links still select independent entries.
 
 The versioned `aesthetic-manifest.json` is the public machine-readable integration contract. Its top-level counts and sorted `entries` expose only stable catalog fields: slug, label, family, status, aliases, and redirect target when applicable. Consumers should use `schemaVersion` when adapting to future contract changes. Research notes, source logs, and maintainer environment state are intentionally excluded.
 

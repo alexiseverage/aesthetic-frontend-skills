@@ -109,6 +109,38 @@ def test_generated_aesthetic_index_is_current():
     assert "aesthetic-manifest.json is current" in result.stdout
 
 
+def test_installed_index_lists_outrun_with_its_parent_and_emphasis():
+    index = (AESTHETIC_LITERACY / "references" / "aesthetic-index.md").read_text()
+    rows = [
+        line for line in index.splitlines()
+        if line.startswith("| Outrun |")
+    ]
+    assert len(rows) == 1, "Outrun must be discoverable by its own name"
+    _, _, parent, emphasis, _ = rows[0].split("|")
+    assert parent.strip() == "`synthwave`"
+    assert "racing" in emphasis.lower() and "grid" in emphasis.lower()
+    assert "outrun" not in next(
+        line.lower() for line in index.splitlines() if line.startswith("| `synthwave` |")
+    ), "Outrun has a narrower meaning than an alias"
+
+
+def test_index_projects_a_new_variant_with_a_multiline_emphasis(tmp_path):
+    scripts = tmp_path / "scripts"
+    shutil.copytree(REPO_ROOT / "scripts", scripts)
+    skill = tmp_path / "skills" / "aesthetic-literacy"
+    dictionary = skill / "aesthetics"
+    dictionary.mkdir(parents=True)
+    shutil.copy(AESTHETIC_LITERACY / "SKILL.md", skill)
+    (dictionary / "test-style.md").write_text(
+        "---\nslug: test-style\nlabel: Test Style\nfamily: test\n"
+        "variants:\n  - name: Night Drive\n    emphasis: |\n"
+        "      Separate A | B.\n      Align to a fixed horizon.\n---\n"
+    )
+    subprocess.run([sys.executable, scripts / "generate_aesthetic_index.py"], check=True)
+    index = (skill / "references" / "aesthetic-index.md").read_text()
+    assert r"| Night Drive | `test-style` | Separate A \| B. Align to a fixed horizon. |" in index
+
+
 def test_generator_writes_public_manifest_and_detects_stale_output(tmp_path):
     index_path = tmp_path / "aesthetic-index.md"
     manifest_path = tmp_path / "aesthetic-manifest.json"

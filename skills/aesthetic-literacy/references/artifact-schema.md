@@ -31,6 +31,16 @@ subsets: []
 
 Redirect entries may use a smaller schema with `redirect` or `superseded_by` pointing to the canonical target.
 
+Canonical entries may declare `variants` for named directions that share the parent's entry and narrow its application. Each record supplies a lookup name and a short emphasis for the design brief.
+
+```yaml
+variants:
+  - name: Outrun
+    emphasis: Racing and night driving, with grid-road lines converging on a distant horizon and a stable foreground.
+```
+
+Use `aliases` for interchangeable names and `subsets` for narrower entries with their own canonical slugs. A variant name must have a single meaning across the installed index, including the parent's own aliases and compatibility redirects. Entries without named variants can omit the field.
+
 ## Canonical entry required body contract
 
 Canonical entries should include or preserve these sections/labels:

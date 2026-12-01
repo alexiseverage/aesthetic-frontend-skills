@@ -10,10 +10,11 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 
 ## Lookup rules
 
-1. Match the user's named aesthetic or alias to a slug below.
+1. Look for an exact canonical slug or label, then check aliases, redirects, and the named variants table. Related entries and canonical subsets have their own slugs.
 2. Load `aesthetics/<slug>.md` relative to `aesthetic-literacy/SKILL.md` before characterizing or applying that aesthetic.
 3. For redirects, follow the target slug and load the target entry instead.
-4. Do not load root research logs for routine app design; use them only for provenance, maintenance, or research tasks.
+4. For a named variant, load its parent's entry and carry the variant name and emphasis into the design brief.
+5. Do not load root research logs for routine app design; use them only for provenance, maintenance, or research tasks.
 
 ## contemporary-lifestyle
 
@@ -426,6 +427,12 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `utopian-scholastic` | Utopian Scholastic | — |
 | `varsity-lettering-chenille` | Varsity Lettering & Chenille | letterman graphics, collegiate chenille lettering |
 | `wacky-pomo` | Wacky Pomo | Wonka Pomo |
+
+## Named Variants
+
+| Variant | Parent slug | Emphasis |
+| --- | --- | --- |
+| Outrun | `synthwave` | Racing and night driving, with grid-road lines converging on a distant horizon and a stable foreground. |
 
 ## Redirects / Superseded Entries
 

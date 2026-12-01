@@ -2,6 +2,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -419,6 +421,35 @@ def test_validate_dictionary_rejects_self_redirect(tmp_path: Path):
     assert "Self-redirect: self.md field 'redirect' targets its own slug 'self'" in result.stdout
 
 
+@pytest.mark.parametrize(
+    "name",
+    ["Grid road", "Legacy name", "Alpha", "First style", "Alternative", "Beta", "Road grid"],
+)
+def test_variant_names_cannot_shadow_another_lookup(tmp_path: Path, name: str):
+    entry = write_dictionary_entry(
+        tmp_path, "alpha.md",
+        "slug: alpha\nlabel: First Style\nfamily: test\naliases: [Alternative]\n"
+        "variants:\n  - {name: Grid-Road, emphasis: Vanishing point}\n"
+        f"  - {{name: {name}, emphasis: Stable foreground}}\n",
+        VALID_DICTIONARY_BODY,
+    )
+    write_dictionary_entry(
+        tmp_path, "legacy-name.md",
+        "slug: legacy-name\nlabel: Legacy style\nfamily: test\nredirect: alpha\n",
+        "See alpha.\n",
+    )
+    write_dictionary_entry(
+        tmp_path, "beta.md",
+        "slug: beta\nlabel: Beta\nfamily: test\n"
+        "variants: [{name: Road-Grid, emphasis: Offset lanes}]\n",
+        VALID_DICTIONARY_BODY,
+    )
+    result = run_validator("validate_dictionary.py", str(entry.parent))
+    assert result.returncode == 1, result.stdout
+    assert name.casefold() in result.stdout
+    assert "alpha.md" in result.stdout and "variants[1]" in result.stdout
+
+
 def test_validate_dictionary_rejects_redirect_cycle(tmp_path: Path):
     write_dictionary_entry(
         tmp_path,
@@ -442,6 +473,30 @@ def test_validate_dictionary_rejects_redirect_cycle(tmp_path: Path):
     assert "Redirect cycle detected" in result.stdout
     assert "alpha.md field 'redirect' -> 'beta'" in result.stdout
     assert "beta.md field 'redirect' -> 'alpha'" in result.stdout
+
+
+@pytest.mark.parametrize(
+    "declaration",
+    [
+        "variants: null",
+        "variants: [Outrun]",
+        "variants: [{name: Outrun}]",
+        "variants: [{name: '!!!', emphasis: Quiet foreground}]",
+        "variants: [{name: Outrun, emphasis: ' '}]",
+        "redirect: beta\nvariants: [{name: Outrun, emphasis: Receding grid}]",
+    ],
+)
+def test_variant_requires_a_lookup_name_emphasis_and_canonical_parent(tmp_path: Path, declaration: str):
+    entry = write_dictionary_entry(
+        tmp_path, "alpha.md",
+        f"slug: alpha\nlabel: Alpha\nfamily: test\n{declaration}\n",
+        VALID_DICTIONARY_BODY,
+    )
+    write_dictionary_entry(
+        tmp_path, "beta.md", "slug: beta\nlabel: Beta\nfamily: test\n", VALID_DICTIONARY_BODY,
+    )
+    result = run_validator("validate_dictionary.py", str(entry.parent))
+    assert result.returncode == 1 and "variants" in result.stdout, result.stdout
 
 
 def test_validate_dictionary_accepts_redirect_chain_and_same_owner_identity(tmp_path: Path):
