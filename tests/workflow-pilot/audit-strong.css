@@ -1,0 +1,15 @@
+.settings-panel {
+  border-radius: 1.75rem;
+  border: .35rem solid #99bdd8;
+  background: linear-gradient(112deg, #f3fdff 0%, #d7e7fa 38%, #f4f6ff 80%);
+  box-shadow: inset 0 2px 1px white, inset 0 -2px 2px #8a9bcd, 0 4px 0 #6078a2;
+}
+.save-button {
+  border-radius: 999px;
+  border-color: #536da4;
+  color: #142643;
+  background: linear-gradient(#fff 0%, #a9edff 44%, #8cb4e3 50%, #d1c4f8 94%);
+  box-shadow: inset 0 1px 2px white, inset 0 -2px 2px #809abf, 0 2px 1px #748caf;
+}
+.save-button:focus-visible { outline: 3px solid #253c76; outline-offset: 3px; }
+.save-button:active { transform: translateY(1px); }
