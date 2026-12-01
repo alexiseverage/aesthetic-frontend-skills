@@ -1,0 +1,485 @@
+{
+  "media": [
+    {
+      "record_id": "klayout-hierarchical-cell-descent",
+      "artifact_id": "klayout-hierarchical-cell-descent",
+      "title": "KLayout hierarchical cell descent",
+      "creator": "www.klayout.de",
+      "source_url": "https://www.klayout.de/klayout_screenshot1_descend.png",
+      "media_url": "https://www.klayout.de/klayout_screenshot1_descend.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "The selected cell is bright in its original position within grey wiring. The left instance tree and right layer hatch samples refer to different aspects of that same field."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "9a56dfe80956b7b98e3cd35ad5898ddb9e4b77aca69770f8f2d005024564fb55",
+      "resolution": "1068×866"
+    },
+    {
+      "record_id": "magic-layout-editor",
+      "artifact_id": "magic-layout-editor",
+      "title": "Magic layout editor",
+      "creator": "woset-workshop.github.io",
+      "source_url": "https://woset-workshop.github.io/PDFs/2021/a04-slides.pdf#page=2",
+      "media_url": "https://woset-workshop.github.io/PDFs/2021/a04-slides.pdf#page=2",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "The editor places a palette of patterned materials next to a multicolored transistor layout. A smaller circuit instance shares the canvas but has a different scale."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "6d948d7454d34ef4835784a95353b21d02d24541efa6e19b8ce712fa8d34faa0",
+      "resolution": "1100×668"
+    },
+    {
+      "record_id": "mtia-style-compute-die",
+      "artifact_id": "mtia-style-compute-die",
+      "title": "MTIA-style compute die",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/fc-mtia4/gds.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Sixteen repeated rectangles contain a band of cyan blocks above dense orange circuitry. Larger divisions remain legible at die scale."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "70cb93402f1acc10a2ef817e94e3eef34fdf1c2e8ae76434834910a70716cc2b",
+      "resolution": "1280×1280"
+    },
+    {
+      "record_id": "dual-ram-layout",
+      "artifact_id": "dual-ram-layout",
+      "title": "Dual RAM layout",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/fc-dual-ram/gds.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "A fine network of orthogonal outlines sits beneath regularly spaced bright contacts. Lines alternate in orientation and continue beyond the denser field."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a0b4179e3bd6a039b9a33d98463115c6226b5f0bc2b9babe0801d3b13cb9f727",
+      "resolution": "1280×1280"
+    },
+    {
+      "record_id": "jpeg-encoder",
+      "artifact_id": "jpeg-encoder",
+      "title": "JPEG encoder",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/fc-jpeg-encoder/layout.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Cyan horizontal rails cross patterned magenta verticals. Repeated green outlines terminate at the margins."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "d2d744470fcea03e29050e70a741b31f0fb91d02c47db450d8845bf6515ab511",
+      "resolution": "1242×1216"
+    },
+    {
+      "record_id": "cortex-m0-layout",
+      "artifact_id": "cortex-m0-layout",
+      "title": "Cortex-M0 layout",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/fc-cortex-m0/layout.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "Concentric patterned rings enclose a core of intersecting lines. A distinct concentration of cyan appears near the lower edge."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "9b7351949b8a6497df6f9a99742d54f51a5061cf02856ea908b45e4d06512ba8",
+      "resolution": "1252×1214"
+    },
+    {
+      "record_id": "convolution-layer",
+      "artifact_id": "convolution-layer",
+      "title": "Convolution layer",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/ol-cnn-3x3/layout.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The white layout view gives magenta tracks emphasis. The scale bar and outer diagonal hatching place the colored geometry in a measured plane."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "5b1bb6e19febe860d5d29f7563cf38c90c73653b68959a8c1ab0dcd0268a11e3",
+      "resolution": "1280×1228"
+    },
+    {
+      "record_id": "ethernet-mac",
+      "artifact_id": "ethernet-mac",
+      "title": "Ethernet MAC",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/orfs-asap7-ethmac/gds.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "At whole-block scale individual cells merge into a green field. Sparse edge connections extend into a black margin, illustrating the need for magnification."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "8a8c5d511e7502680eba12ce8899cb1031c1a7dd56de787bbb9619a5aa582718",
+      "resolution": "1280×1280"
+    },
+    {
+      "record_id": "gcd-block",
+      "artifact_id": "gcd-block",
+      "title": "GCD block",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/orfs-asap7-gcd/gds.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Green rows fill the central rectangle while thin right-angle paths reach isolated locations at its outer edge. The die boundary stays distinct."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "eaf710221bcf746e67d003bb6dad8dc45cd2f5faf6ce438869e4c90d267d6a3b",
+      "resolution": "1280×1280"
+    },
+    {
+      "record_id": "mini-jalapeno-tiled-design",
+      "artifact_id": "mini-jalapeno-tiled-design",
+      "title": "Mini-Jalapeno tiled design",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/orfs-asap7-mini-jalapeno-4x4/final_routing.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The hierarchy is visible as sixteen near-identical pale squares. Tiny interconnect marks concentrate at the seams and at the left boundary."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a7c7387084febb7d85b13e72922d0d20a28a9a51892fa17a95720319310e8a4d",
+      "resolution": "1105×1099"
+    },
+    {
+      "record_id": "ibex-core",
+      "artifact_id": "ibex-core",
+      "title": "Ibex core",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/orfs-gf180-ibex/gds.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A continuous rectangular routing grid spans irregular dense pink islands. Open black regions reveal the grid beneath the denser net shapes."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "8a43cbf374444d59fc0397f51579e4e3150155f4610a7d5e91ff1c412602e552",
+      "resolution": "1280×1280"
+    },
+    {
+      "record_id": "uart-blocks",
+      "artifact_id": "uart-blocks",
+      "title": "UART blocks",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/orfs-gf180-uart-blocks/gds.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A framed sub-block sits within the larger layout. Two concentrations on the left meet a region of comparatively open horizontal tracks."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "b00885e80b3ee4aa2f64d942370ad73707c2d3784c6f3378dc42ed70e72b71e1",
+      "resolution": "1280×1280"
+    },
+    {
+      "record_id": "fir-filter",
+      "artifact_id": "fir-filter",
+      "title": "FIR filter",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/cdn-fir16/layout.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Vertical strips separate repeated regions. Yellow edge pins and a fine enclosing frame identify boundaries at the outer scale."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "ed362f6b2f31133a712e3b999b6b44c03bec96a4e6343cdbe2e03dad80ddd649",
+      "resolution": "1280×1280"
+    },
+    {
+      "record_id": "pm32-layout",
+      "artifact_id": "pm32-layout",
+      "title": "PM32 layout",
+      "creator": "UC Riverside VSCLAB",
+      "source_url": "https://sheldonucr.github.io/vsclab-chip-gallery/",
+      "media_url": "https://sheldonucr.github.io/vsclab-chip-gallery/assets/img/ol-pm32/layout.webp",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A pale hatched surround carries a scale. Violet vertical paths and dark blue horizontal tracks remain distinguishable where they overlap."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "4f162a1eecd9df01fc1fad224d37eb6c8f187d7ed0a011360ffc6c9e0ee586ae",
+      "resolution": "1280×1318"
+    },
+    {
+      "record_id": "jku-iq-modulator",
+      "artifact_id": "jku-iq-modulator",
+      "title": "JKU IQ modulator",
+      "creator": "raw.githubusercontent.com",
+      "source_url": "https://raw.githubusercontent.com/iic-jku/open-source-chip-gallery/main/sky130A-iqmod-ttsky25b/sky130A-iqmod-ttsky25b_white.png",
+      "media_url": "https://raw.githubusercontent.com/iic-jku/open-source-chip-gallery/main/sky130A-iqmod-ttsky25b/sky130A-iqmod-ttsky25b_white.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Banks of repeated small rectangles surround two closely matched horizontal structures. Wide translucent routes and patterned fills expose layers at their crossings."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "5683188939b9432e8b8ee9566182501feb4f0874d42a4b23b3667922ee90b78c",
+      "resolution": "2048×1679"
+    }
+  ],
+  "exclusions": [
+    "Technology variants of the same circuit excluded."
+  ]
+}

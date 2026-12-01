@@ -1,0 +1,371 @@
+{
+  "media": [
+    {
+      "record_id": "bash-shell-workload",
+      "artifact_id": "bash-shell-workload",
+      "title": "Bash shell workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-bash-flamegraph.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-bash-flamegraph.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The broad reader_loop foundation supports narrower execution blocks including execute_while. Repeated functions occupy distinct frames along different paths."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "f4dfc06383db8fb2b2c10cea943f44e6ef2163d3a474fe7a43ea7e6ac4cf8cf2"
+    },
+    {
+      "record_id": "java-tcp-workload",
+      "artifact_id": "java-tcp-workload",
+      "title": "Java TCP workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-java-ttcp.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-java-ttcp.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A very wide shallow branch follows the same thread before splitting; its flat roof is conspicuous beside the taller irregular clusters."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "b9851d30636ee7c544a65ce4dd11f0b84142ecf23818ea9504c0df0c7f101e16"
+    },
+    {
+      "record_id": "linux-exec-workload",
+      "artifact_id": "linux-exec-workload",
+      "title": "Linux exec workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-linux-execs.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-linux-execs.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Fork, exec and page-fault paths occupy neighboring regions. The grouping follows stack ancestry through the lower levels."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "878ce817d51331b77ba31ca75342bd0e1c99173b39bb7a05cf5c6c4f50a49d44"
+    },
+    {
+      "record_id": "linux-tar-workload",
+      "artifact_id": "linux-tar-workload",
+      "title": "Linux tar workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-linux-tar.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-linux-tar.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The readdir and status calls occupy different shelves. The widths of their higher-level callees fit inside the parent rectangles."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "d0a6874ebce8a7d40bfe2cddb8f4b76178678e20d2638366ff2cd28553b4eadf"
+    },
+    {
+      "record_id": "linux-tcp-send-workload",
+      "artifact_id": "linux-tcp-send-workload",
+      "title": "Linux TCP send workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-linux-tcpsend.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-linux-tcpsend.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A wide iowrite16 plateau contrasts with slender towers; there is no time ruler across the field."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "29eca569da8bd8b831e46859f7bba742d343e896434046005d17b4438c53f735"
+    },
+    {
+      "record_id": "mixed-mode-node-workload",
+      "artifact_id": "mixed-mode-node-workload",
+      "title": "Mixed-mode Node workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-mixedmode-node.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-mixedmode-node.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Aqua JavaScript builtin regions rise among warm-colored runtime frames. Names disappear where rectangles are too narrow."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "7f6288838a42b553f9b7681d61ac890aea32c96c9c70ee69af2fab8befe0db6c"
+    },
+    {
+      "record_id": "vert-x-mixed-mode-workload",
+      "artifact_id": "vert-x-mixed-mode-workload",
+      "title": "Vert.x mixed-mode workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-mixedmode-vertx.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-mixedmode-vertx.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Green Java bands form a tall common trunk below a narrower warm-colored kernel tower."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "e46fe9fd9afc50f9f0104efcb3ceb606072adb9efea2f331ffe895ab4a370333"
+    },
+    {
+      "record_id": "mysql-query-workload",
+      "artifact_id": "mysql-query-workload",
+      "title": "MySQL query workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-mysql-updated.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-mysql-updated.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The dispatch base splits into filesort and do_select branches. Their relative widths remain readable where labels clip."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "4d2689ba94893d14fd1fe6cc873e5d54314680de0910085b02ae98733414bdfd"
+    },
+    {
+      "record_id": "qemu-paired-workload",
+      "artifact_id": "qemu-paired-workload",
+      "title": "QEMU paired workload",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/FlameGraphs/cpu-qemu-both.svg",
+      "media_url": "https://www.brendangregg.com/FlameGraphs/cpu-qemu-both.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A wide vcpu_enter_guest shelf dominates one part of the sample area with smaller differently shaped adjacent paths."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "267026f9f58d3ea3fec7916aacec49df50a9639c05a1acf30c8137561cad4e59"
+    },
+    {
+      "record_id": "dtrace-workload",
+      "artifact_id": "dtrace-workload",
+      "title": "DTrace workload",
+      "creator": "raw.githubusercontent.com",
+      "source_url": "https://raw.githubusercontent.com/brendangregg/FlameGraph/master/example-dtrace.svg",
+      "media_url": "https://raw.githubusercontent.com/brendangregg/FlameGraph/master/example-dtrace.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Pathname lookup and open paths split into progressively narrower leaves above the wide common base."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "24a85056b16e5bdad705521d672b865ba8cc7bc73765989f0852fb13f15c815d"
+    },
+    {
+      "record_id": "clojure-evaluator-profile",
+      "artifact_id": "clojure-evaluator-profile",
+      "title": "Clojure evaluator profile",
+      "creator": "stepien.cc",
+      "source_url": "https://stepien.cc/~jan/flames-01.svg",
+      "media_url": "https://stepien.cc/~jan/flames-01.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "A deep sequence of evaluator calls forms a long common trunk. Compressed labels at the fringes preserve their frame widths."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "b1fb3bbaaaf9c8786549bab649edb795fc6856615940b28fd0ba54c6385ceb16"
+    },
+    {
+      "record_id": "gregg-search-demonstration",
+      "artifact_id": "gregg-search-demonstration",
+      "title": "Gregg search demonstration",
+      "creator": "www.brendangregg.com",
+      "source_url": "https://www.brendangregg.com/blog/images/2015/flamegraph_search.svg",
+      "media_url": "https://www.brendangregg.com/blog/images/2015/flamegraph_search.svg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "A search for tcp_send highlights matching frames in the original interactive SVG and reports 59.3 percent matched. The chart retains its total-width reference."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "d4763c09e05e85ee75122e179924c2217bafd8e1455af7458e08a0020531882c"
+    }
+  ],
+  "exclusions": [
+    "Alternate exports of the same sampling workload were excluded."
+  ]
+}

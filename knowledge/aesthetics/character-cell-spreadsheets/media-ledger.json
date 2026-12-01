@@ -1,0 +1,353 @@
+{
+  "media": [
+    {
+      "record_id": "boeing-calc-workpad",
+      "artifact_id": "boeing-calc-workpad",
+      "title": "Boeing Calc workpad",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/boeing-calc/300e",
+      "media_url": "https://winworldpc.com/res/img/screenshots/300e-7a17955676b4216e51545571b5a56c7d-Boeing%20Calc%20-%20Edit.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "Green headings run on both axes of a blue field. Cyan marks C7 and the top status gives its value 707. The second menu line belongs to Workpad."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "af8e1d2458416fdb7f19fcadee24e3b1cca598497660da7d9506cf73ddc74d3f",
+      "resolution": "720×400"
+    },
+    {
+      "record_id": "lotus-1-2-3-cost-worksheet",
+      "artifact_id": "lotus-1-2-3-cost-worksheet",
+      "title": "Lotus 1-2-3 cost worksheet",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/lotus-1-2-3/2x",
+      "media_url": "https://winworldpc.com/res/img/screenshots/2x-6c1d6498402cbadb949459bd5d815df1-Lotus%20123%202.01%20-%20Edit.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The work area starts at J, with K4 selected. Materials is echoed at the top and repeated equals characters separate two column groups."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "6e054a6582bb8a868bd35d20e33d5e7362dcd745546764fee7d4ebf4e348452c",
+      "resolution": "640×400"
+    },
+    {
+      "record_id": "lucid-3-d",
+      "artifact_id": "lucid-3-d",
+      "title": "Lucid 3-D",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/lucid-3-d/2x",
+      "media_url": "https://winworldpc.com/res/img/screenshots/Lucid%203D%20Version%202%20-%20Edit.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "An inverse black cell sits at B5 on a grey sheet. Cyan edges label the sheet axes while the top status reads READY."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "f2f7e87bf2b5f1577ec11bf6520a74858c6757f649de3ed727bcdb6f87022c8e",
+      "resolution": "720×400"
+    },
+    {
+      "record_id": "multiplan-business-start-up-analysis",
+      "artifact_id": "multiplan-business-start-up-analysis",
+      "title": "Multiplan business start-up analysis",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/multiplan/3x",
+      "media_url": "https://winworldpc.com/res/img/screenshots/3x-4658a272ca174c1713c690a370597744-Multiplan%203.0%20-%202.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "Both axes are numeric. R12C3 and 4500 appear at the bottom, separated from the two-line command menu. Character rules align under monetary totals."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "53ea06e2818d93b401cd4cf4df7a182be6cd0877a14d9b315ea97c8e7639d428",
+      "resolution": "640×400"
+    },
+    {
+      "record_id": "pc-calc-annual-interest",
+      "artifact_id": "pc-calc-annual-interest",
+      "title": "PC-Calc annual interest",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/pc-calc/30",
+      "media_url": "https://winworldpc.com/res/img/screenshots/30-c668ed6e7e2ab00c68d7f7cf15f63ccb-PC-Calc%203%20-%20Edit.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The blue top strip and left strip enclose a turquoise field. Year, balance and interest share rows; commands and a short input prompt stay at the bottom."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "7eaa9551fe88365d9c8b1eef2031ad7020ce33ab67b9667f5fd4b84c480419f7",
+      "resolution": "640×400"
+    },
+    {
+      "record_id": "perfect-calc-payroll-analysis",
+      "artifact_id": "perfect-calc-payroll-analysis",
+      "title": "Perfect Calc payroll analysis",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/perfect-calc/115",
+      "media_url": "https://winworldpc.com/res/img/screenshots/Perfect%20Calc.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Instructions occupy cells above a payroll table. Asterisks make a divider and the file itself explains its forward reference and manual recalculation."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "463eb802a16ebfcc16cdb0e13e7b6ae6a3bad9d54f98e4a38d8a9e40c66508b6",
+      "resolution": "640×400"
+    },
+    {
+      "record_id": "planperfect-flight-reservations",
+      "artifact_id": "planperfect-flight-reservations",
+      "title": "PlanPerfect flight reservations",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/planperfect/30",
+      "media_url": "https://winworldpc.com/res/img/screenshots/19ee1c10a10bb490809c0e6fa3ed68d381ce2b566e35e9bc94d0c14980a9fd68.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Grey row and column gutters frame a black sheet with amber headings and a text-rule separator. Multiple rows remain editable under one report title."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "fd06154de7a34e16044235ebb7f3cd36af97d08d61ec1c4fc639ed97435ff2e8",
+      "resolution": "720×400"
+    },
+    {
+      "record_id": "supercalc-laboratory-inventory",
+      "artifact_id": "supercalc-laboratory-inventory",
+      "title": "SuperCalc laboratory inventory",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/supercalc/51",
+      "media_url": "https://winworldpc.com/res/img/screenshots/51-c2b653e9f92dd340bd8374cbec9d14e5-SuperCalc%205.1%20-%20Edit.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Yellow coordinate strips frame a sheet scrolled down to row 30. An inverse Edit verb in the lower menu has a separate help sentence."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "3b18e1f567378c1879ed9fb0b9bd73279972d8882612e55d19de028db044a8ae",
+      "resolution": "720×400"
+    },
+    {
+      "record_id": "the-twin-engine-readings",
+      "artifact_id": "the-twin-engine-readings",
+      "title": "The Twin engine readings",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/the-twin/1x",
+      "media_url": "https://winworldpc.com/res/img/screenshots/The%20Twin%201.3%20-%20Edit.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "A cyan inverse selection on B10 is repeated as a coordinate and value beneath the function-key strip. The data itself sits in aligned units."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "86a87a2dc770cecc6841b2d79284611df8217c5d164317b194f6c13c8921a329",
+      "resolution": "640×400"
+    },
+    {
+      "record_id": "vp-planner-expense-report",
+      "artifact_id": "vp-planner-expense-report",
+      "title": "VP-Planner expense report",
+      "creator": "Preserved software, WinWorld collection",
+      "source_url": "https://winworldpc.com/product/vp-planner/1x",
+      "media_url": "https://winworldpc.com/res/img/screenshots/VP-Planner%201.00%20-%20Edit.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Cell D32 sits below two subtotals inside a sparse monochrome sheet. A one-line command mnemonic menu sits above status and available memory."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "bbb6fa632480883beb97a02c22949b0ebaa0af8fcbe2bccd816316a6591a78ff",
+      "resolution": "640×400"
+    },
+    {
+      "record_id": "visicalc-for-ibm-pc",
+      "artifact_id": "visicalc-for-ibm-pc",
+      "title": "VisiCalc for IBM PC",
+      "creator": "www.pcjs.org",
+      "source_url": "https://www.pcjs.org/software/pcx86/app/other/visicalc/1981/",
+      "media_url": "https://www.pcjs.org/software/pcx86/app/other/visicalc/1981/",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "The preserved program boots into a black work area. The active A1 cell, green column and row bars and separate status rows survive even in the empty worksheet."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "c9750a40562e16f9e9b675c6c4565c6a91f1b29601d9992d42ade4d741bcd805",
+      "resolution": "738×461"
+    }
+  ],
+  "exclusions": [
+    "The Quattro Pro graphical interface and program selection screens without a worksheet were excluded."
+  ]
+}

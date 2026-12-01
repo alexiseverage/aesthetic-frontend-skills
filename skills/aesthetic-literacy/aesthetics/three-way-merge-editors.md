@@ -1,0 +1,70 @@
+---
+slug: three-way-merge-editors
+label: Three-Way Merge Editors
+family: technical-institutional
+era: Version-control workstations to the present
+aliases: ["Three-way file merge views"]
+status: canonical
+evidence_level: standard
+related: ["desktop-publishing", "character-cell-spreadsheets"]
+subsets: []
+---
+
+# Three-Way Merge Editors
+
+## Scope
+
+A common ancestor and two revised versions explain the origin of each change. Independent changes can be retained together while divergent edits need a decision. [Research profile](../../../knowledge/aesthetics/three-way-merge-editors.md)
+
+## 7-Dimension Profile
+
+**Palette**: Use one cue per contributor and another for unresolved lines. Pair colors with source labels or glyphs.
+
+**Type**: Keep line numbers, source roles and text aligned. Reserve larger type for a readable result proof.
+
+**Texture**: Local colored bands and ruled gutters mark changes within otherwise quiet text surfaces.
+
+**Shape**: Rows share anchors across versions; a missing line still has an alignment position.
+
+**Motion**: Accepting a source changes the result and unresolved count together, while both original alternatives remain inspectable.
+
+**Spatial**: Keep ancestor, branches and assembled result identifiable through pane order or explicit labels.
+
+**Cultural markers**: A conflict represents two incompatible changes to the same ancestor, not an arbitrary difference between two documents.
+
+## Non-Negotiables
+
+**Non-negotiables**:
+
+- Rows share anchors across versions; a missing line still has an alignment position.
+- Keep ancestor, branches and assembled result identifiable through pane order or explicit labels.
+
+## Connotation
+
+**Mode:** contemporary revival.
+
+Publish a concert program by combining venue and running-order edits and choosing a headline.
+
+## Related / Subsets
+
+[Desktop Publishing](desktop-publishing.md) [Character Cell Spreadsheets](character-cell-spreadsheets.md) share aspects of the working surface. Two independent text panes lack the ancestor needed to explain a conflict; highlighting every line hides edit boundaries.
+
+## Frontend / UI Guidance
+
+Publish a concert program by combining venue and running-order edits and choosing a headline. Accepting a source changes the result and unresolved count together, while both original alternatives remain inspectable. On narrow screens preserve the relationship between labels and active values. Provide a keyboard path to the same operation.
+
+## CSS Translation
+
+Use one cue per contributor and another for unresolved lines. Pair colors with source labels or glyphs. Local colored bands and ruled gutters mark changes within otherwise quiet text surfaces. Use tabular figures for changing values and a visible focus outline independent of selection.
+
+## Typography / Fonts
+
+Keep line numbers, source roles and text aligned. Reserve larger type for a readable result proof.
+
+## Cultural / Ethical Notes
+
+A conflict represents two incompatible changes to the same ancestor, not an arbitrary difference between two documents. Identify invented data and use original names for the application.
+
+## Anti-Patterns
+
+Two independent text panes lack the ancestor needed to explain a conflict; highlighting every line hides edit boundaries.

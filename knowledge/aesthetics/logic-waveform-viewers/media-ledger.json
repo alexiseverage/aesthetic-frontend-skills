@@ -1,0 +1,382 @@
+{
+  "media": [
+    {
+      "record_id": "gtkwave-simulation",
+      "artifact_id": "gtkwave-simulation",
+      "title": "GTKWave simulation",
+      "creator": "gtkwave.github.io",
+      "source_url": "https://gtkwave.github.io/gtkwave/_images/wave.png",
+      "media_url": "https://gtkwave.github.io/gtkwave/_images/wave.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The digital lanes and named buses share vertical markers. A separate signal/value list supports reading simultaneous states."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "52dcee6ecfe9e4a51cfeeb2ab54d931872df6a325c22f1786ca7de652ab9ede4",
+      "resolution": "659×362"
+    },
+    {
+      "record_id": "surfer-axi-testbench",
+      "artifact_id": "surfer-axi-testbench",
+      "title": "Surfer AXI testbench",
+      "creator": "surfer-project.org",
+      "source_url": "https://surfer-project.org/surfer_main_screenshot.png",
+      "media_url": "https://surfer-project.org/surfer_main_screenshot.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Green signals surround red outlined unknown values. Two labeled cursors cross every lane while the name/value columns stay fixed."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "3b7c7e29b826d53fb7d491597842ded26e651f97cf0cdb59816519e1dfde3dbe",
+      "resolution": "2557×1393"
+    },
+    {
+      "record_id": "ds1307-real-time-clock-capture",
+      "artifact_id": "ds1307-real-time-clock-capture",
+      "title": "DS1307 real-time clock capture",
+      "creator": "sigrok.org",
+      "source_url": "https://sigrok.org/wimg/e/ee/PulseView_I2C_DS1307_Decode.png",
+      "media_url": "https://sigrok.org/wimg/e/ee/PulseView_I2C_DS1307_Decode.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Two clock and data lanes sit under three distinct levels of decoded time, bytes and bits; units run along the top."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "d9b58342380d32b19504c82745eea88b30b63ce4c7dd200f6a70cb04f6ade17d",
+      "resolution": "1336×438"
+    },
+    {
+      "record_id": "saleae-spi-transfer",
+      "artifact_id": "saleae-spi-transfer",
+      "title": "Saleae SPI transfer",
+      "creator": "www.saleae.com",
+      "source_url": "https://www.saleae.com/support-assets/SPI-Example.png",
+      "media_url": "https://www.saleae.com/support-assets/SPI-Example.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Four dark lanes split clock, enable and both data directions. Colored word labels span the precise groups of clocks that produce them."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "c6cd9c56d69e406fd79ead381b16e0c1b0ec1319c9629c19183b312cec74ca35",
+      "resolution": "1145×573"
+    },
+    {
+      "record_id": "sigrok-spi-byte-example",
+      "artifact_id": "sigrok-spi-byte-example",
+      "title": "sigrok SPI byte example",
+      "creator": "sigrok.org",
+      "source_url": "https://sigrok.org/wimg/6/6f/Pd_spi_example.png",
+      "media_url": "https://sigrok.org/wimg/6/6f/Pd_spi_example.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Two parallel chains of hex words sit over chip select, two data signals and a densely repeated clock. Long idle intervals remain visible."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "08b3ea494f36cd00337cd55ce737137676262730d8be5e99df72ef8fe94f48b1",
+      "resolution": "594×346"
+    },
+    {
+      "record_id": "modbus-transaction-example",
+      "artifact_id": "modbus-transaction-example",
+      "title": "Modbus transaction example",
+      "creator": "sigrok.org",
+      "source_url": "https://sigrok.org/wimg/b/bd/Pd_modbus.png",
+      "media_url": "https://sigrok.org/wimg/b/bd/Pd_modbus.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The intermittent edges on a single lane align vertically with framing bits, byte values and a semantic read command below."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "31c18fc9cafb79148cb4c93c27976fb846d31562cd79208a472c83285f423675",
+      "resolution": "961×251"
+    },
+    {
+      "record_id": "h55-lpc-i-o-write",
+      "artifact_id": "h55-lpc-i-o-write",
+      "title": "H55 LPC I/O write",
+      "creator": "sigrok.org",
+      "source_url": "https://sigrok.org/wimg/f/fd/Pd-lpc-h55-io-write.png",
+      "media_url": "https://sigrok.org/wimg/f/fd/Pd-lpc-h55-io-write.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Discrete sample dots mark six digital lanes. Aligned decode spans label a write to address 0x002e and the returned data."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "eda58353211467a56577d18021f459962b0f17fd91ebf050ebcd7e079d16edc8",
+      "resolution": "1023×288"
+    },
+    {
+      "record_id": "sony-infrared-repeat-command",
+      "artifact_id": "sony-infrared-repeat-command",
+      "title": "Sony infrared repeat command",
+      "creator": "sigrok.org",
+      "source_url": "https://sigrok.org/wimg/7/78/Ir_sirc_mugshot.png",
+      "media_url": "https://sigrok.org/wimg/7/78/Ir_sirc_mugshot.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Read the single pulse lane against a millisecond ruler. The lower interpretations expand one command from individual bits into a named playback action."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "b402a7d6f6d468871536a9d9fd63bb90ffa73b686cdb19741172b506a1119335",
+      "resolution": "785×144"
+    },
+    {
+      "record_id": "lps-logic-analyzer-capture",
+      "artifact_id": "lps-logic-analyzer-capture",
+      "title": "LPS logic analyzer capture",
+      "creator": "sigrok capture collection",
+      "source_url": "https://github.com/sigrokproject/sigrok-dumps/tree/master/spi/spiflash_read16",
+      "media_url": "https://raw.githubusercontent.com/sigrokproject/sigrok-dumps/master/spi/spiflash_read16/braintechnology_usb-lps/usb_lps_spiflash_read16_screenshot.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A narrow green ruler divides a nearly black field. Four labeled traces occupy its upper rows above the inactive inputs."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "9b2068996226f5f70303a3f33a52845c8aa4ecf20846fbe1ce40a7a49e2a2d47",
+      "resolution": "1680×1036"
+    },
+    {
+      "record_id": "chronovu-la16-acquisition",
+      "artifact_id": "chronovu-la16-acquisition",
+      "title": "ChronoVu LA16 acquisition",
+      "creator": "sigrok capture collection",
+      "source_url": "https://github.com/sigrokproject/sigrok-dumps/tree/master/spi/spiflash_read16",
+      "media_url": "https://raw.githubusercontent.com/sigrokproject/sigrok-dumps/master/spi/spiflash_read16/chronovu_la16/chronovu_la16_spiflash_read16_screenshot.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Sixteen equal-height rows retain their separate pastel legends even when idle. Timing ticks run below the clock burst."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "39767c5fe4f7785a912462d8cd14689e11e3a5ea8b63be61220362556191080a",
+      "resolution": "1680×1020"
+    },
+    {
+      "record_id": "scanastudio-acquisition",
+      "artifact_id": "scanastudio-acquisition",
+      "title": "ScanaStudio acquisition",
+      "creator": "sigrok capture collection",
+      "source_url": "https://github.com/sigrokproject/sigrok-dumps/tree/master/spi/spiflash_read16",
+      "media_url": "https://raw.githubusercontent.com/sigrokproject/sigrok-dumps/master/spi/spiflash_read16/scanalogic2_scanastudio2/scanalogic2_ss2_spiflash_read16_screenshot.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Four broad channel bands align with a marker labeled 25 ms. Instrument setup occupies a separate left control column."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "461b1fd6593e77e1600cf820dfc12cd490ffed019562d0443575223ca457131e",
+      "resolution": "1680×1020"
+    },
+    {
+      "record_id": "usbee-suite-acquisition",
+      "artifact_id": "usbee-suite-acquisition",
+      "title": "USBee Suite acquisition",
+      "creator": "sigrok capture collection",
+      "source_url": "https://github.com/sigrokproject/sigrok-dumps/tree/master/spi/spiflash_read16",
+      "media_url": "https://raw.githubusercontent.com/sigrokproject/sigrok-dumps/master/spi/spiflash_read16/usbee_sx_usbee_suite/usbee_sx_spiflash_read16_screenshot.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A time-stamped event list sits to the right of the same capture. Decoded byte boxes share the timing of the clock and chip-select signals."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "bf7125ccc5189cf4af54f9a51f9c710c05123a2c1842ad7425bb7c3bcbeec51a",
+      "resolution": "1920×1080"
+    }
+  ],
+  "exclusions": [
+    "Multiple ScanaStudio versions of the SPI acquisition are one viewer example. Different hardware front ends running that viewer are excluded."
+  ]
+}

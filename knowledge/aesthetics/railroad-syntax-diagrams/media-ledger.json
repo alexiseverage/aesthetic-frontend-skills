@@ -1,0 +1,908 @@
+{
+  "media": [
+    {
+      "record_id": "sqlite-alter-table-stmt",
+      "artifact_id": "sqlite-alter-table-stmt",
+      "title": "SQLite alter table stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/alter-table-stmt.html",
+      "media_url": "https://sqlite.org/syntax/alter-table-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The wrapped rail fans into RENAME, ADD, DROP and ALTER tracks with separate rejoin points."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "0e0f8cd694a644c10272c511227fe014dfcf29f05a4069e90008a6d082faf856"
+    },
+    {
+      "record_id": "sqlite-analyze-stmt",
+      "artifact_id": "sqlite-analyze-stmt",
+      "title": "SQLite analyze stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/analyze-stmt.html",
+      "media_url": "https://sqlite.org/syntax/analyze-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "ANALYZE reaches the exit directly or passes through three named alternatives below."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "09defda312b44184c198bef62fdb3dc446bf09169eb392d3e6f64569b8402ef0"
+    },
+    {
+      "record_id": "sqlite-attach-stmt",
+      "artifact_id": "sqlite-attach-stmt",
+      "title": "SQLite attach stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/attach-stmt.html",
+      "media_url": "https://sqlite.org/syntax/attach-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "DATABASE has a short bypass between ATTACH and the required expression block."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a2541e55fda48645a709000454672096182ca2e5faa0b33f4f31e9ef55da11e8"
+    },
+    {
+      "record_id": "sqlite-begin-stmt",
+      "artifact_id": "sqlite-begin-stmt",
+      "title": "SQLite begin stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/begin-stmt.html",
+      "media_url": "https://sqlite.org/syntax/begin-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Three transaction modes branch below BEGIN before an independent optional TRANSACTION."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "8cfc209408a34f7a3d39a6e81b1b0992c3a35880a2240e851c580a43cca71ffa"
+    },
+    {
+      "record_id": "sqlite-commit-stmt",
+      "artifact_id": "sqlite-commit-stmt",
+      "title": "SQLite commit stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/commit-stmt.html",
+      "media_url": "https://sqlite.org/syntax/commit-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "COMMIT and END share an exit into a separate optional TRANSACTION stage."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "ea531e386dde2448ca7d5bba480e0cc051d4d74055d42518e958008eed3e1bd0"
+    },
+    {
+      "record_id": "sqlite-common-table-expression",
+      "artifact_id": "sqlite-common-table-expression",
+      "title": "SQLite common table expression",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/common-table-expression.html",
+      "media_url": "https://sqlite.org/syntax/common-table-expression.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A comma loops back beneath column-name and a surrounding upper track skips the parenthesized list."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "5c17f5f94a136ac1e22042e0b5b19027d2e58d560dbf93f9647ba8b00b8b2a04"
+    },
+    {
+      "record_id": "sqlite-compound-select-stmt",
+      "artifact_id": "sqlite-compound-select-stmt",
+      "title": "SQLite compound select stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/compound-select-stmt.html",
+      "media_url": "https://sqlite.org/syntax/compound-select-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The UNION alternatives share a select-core return rail; ORDER and LIMIT sit on subsequent wrapped tracks."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "f0a2644d1fc335958f09c63f5671b7bbce3f11bd93bd46e3f238393145bf581e"
+    },
+    {
+      "record_id": "sqlite-create-index-stmt",
+      "artifact_id": "sqlite-create-index-stmt",
+      "title": "SQLite create index stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/create-index-stmt.html",
+      "media_url": "https://sqlite.org/syntax/create-index-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A comma returns to indexed-column and the WHERE branch may be bypassed at the exit."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a3a233995402a076f968185de512d63f10ddeee86f57b2ce1d6fa13c99d9fda3"
+    },
+    {
+      "record_id": "sqlite-create-table-stmt",
+      "artifact_id": "sqlite-create-table-stmt",
+      "title": "SQLite create table stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/create-table-stmt.html",
+      "media_url": "https://sqlite.org/syntax/create-table-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "CREATE TABLE splits into an AS query or a parenthesized field-definition loop with constraints."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "55a012a5a3b4c3fd25f780eac5b434d712f988fdfc94ddcb8c79e48d06921d8e"
+    },
+    {
+      "record_id": "sqlite-create-trigger-stmt",
+      "artifact_id": "sqlite-create-trigger-stmt",
+      "title": "SQLite create trigger stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/create-trigger-stmt.html",
+      "media_url": "https://sqlite.org/syntax/create-trigger-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The lower BEGIN body loops through a semicolon and one of four statement references."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "e55a2e7c928abdd7c71bf47c3154d669d15f649f7dcf5ad659d3209c1a40a1d2"
+    },
+    {
+      "record_id": "sqlite-create-view-stmt",
+      "artifact_id": "sqlite-create-view-stmt",
+      "title": "SQLite create view stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/create-view-stmt.html",
+      "media_url": "https://sqlite.org/syntax/create-view-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The view-name rail splits around a complete parenthesized list before AS."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "0727f7ed32d94e21963e317359b5617dffb1c12e426ed165b12693cd580f970d"
+    },
+    {
+      "record_id": "sqlite-create-virtual-table-stmt",
+      "artifact_id": "sqlite-create-virtual-table-stmt",
+      "title": "SQLite create virtual table stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/create-virtual-table-stmt.html",
+      "media_url": "https://sqlite.org/syntax/create-virtual-table-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "USING leads into a module name followed by an optional argument loop."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "4ee4293a75791f76e0b512cfbfbe7ee0a0a61f8781f1570e5aaf0c7e6f3e17d6"
+    },
+    {
+      "record_id": "sqlite-delete-stmt",
+      "artifact_id": "sqlite-delete-stmt",
+      "title": "SQLite delete stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/delete-stmt.html",
+      "media_url": "https://sqlite.org/syntax/delete-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "DELETE FROM leads to a required table box before independent WHERE and returning branches."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "4a740f6f2ffcefe26379c77f727b288308f3b3647bc7d55e46afe74b5c5dbacb"
+    },
+    {
+      "record_id": "sqlite-detach-stmt",
+      "artifact_id": "sqlite-detach-stmt",
+      "title": "SQLite detach stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/detach-stmt.html",
+      "media_url": "https://sqlite.org/syntax/detach-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The slim DETACH rail dips underneath DATABASE then rejoins at schema-name."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "83477575a2fd23bb312ea25dd65a59cac8d8523c3a51e601dbb4c4346be05bab"
+    },
+    {
+      "record_id": "sqlite-drop-index-stmt",
+      "artifact_id": "sqlite-drop-index-stmt",
+      "title": "SQLite drop index stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/drop-index-stmt.html",
+      "media_url": "https://sqlite.org/syntax/drop-index-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "IF EXISTS and the schema prefix each have a separate lower bypass."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "1a05c9e5022ab1d71baac2ba1eabcf80877dc0af580fc73a997485dadd37f9bb"
+    },
+    {
+      "record_id": "sqlite-expr",
+      "artifact_id": "sqlite-expr",
+      "title": "SQLite expr",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/expr.html",
+      "media_url": "https://sqlite.org/syntax/expr.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "A tall shared trunk offers expressions extending from literals to nested CASE paths."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "938d7662f07f03dcb9e15b69f742fb82a3696a0160a9d6b5b4668e0eba8ce8c5"
+    },
+    {
+      "record_id": "sqlite-foreign-key-clause",
+      "artifact_id": "sqlite-foreign-key-clause",
+      "title": "SQLite foreign key clause",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/foreign-key-clause.html",
+      "media_url": "https://sqlite.org/syntax/foreign-key-clause.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The column list has an upper comma return and the action stack distinguishes CASCADE from SET DEFAULT."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "8b43dd799c8f57351176b99a8cfdb68eaf8a0a25283fc0720223e1cd62bd439b"
+    },
+    {
+      "record_id": "sqlite-indexed-column",
+      "artifact_id": "sqlite-indexed-column",
+      "title": "SQLite indexed column",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/indexed-column.html",
+      "media_url": "https://sqlite.org/syntax/indexed-column.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "The opening column-name and expression alternatives meet before optional collation and ordering."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "0101d8372b13910d4239cc6b66dbf7dccf8f7668f7ada6641a0fb27e8ffc2a56"
+    },
+    {
+      "record_id": "sqlite-insert-stmt",
+      "artifact_id": "sqlite-insert-stmt",
+      "title": "SQLite insert stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/insert-stmt.html",
+      "media_url": "https://sqlite.org/syntax/insert-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Nested comma loops distinguish values in a tuple from repeated tuples."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "06105ad8c45917c489a7598da9c93e237adbf304ae747307cdafa0d54ed2db23"
+    },
+    {
+      "record_id": "sqlite-join-clause",
+      "artifact_id": "sqlite-join-clause",
+      "title": "SQLite join clause",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/join-clause.html",
+      "media_url": "https://sqlite.org/syntax/join-clause.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A compact lower return repeats an operator, table and join constraint as a unit."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "05c30c22d4a095b36e3a6f252b13f23d3dcfff7ac503e2c3d530223d6e717b7c"
+    },
+    {
+      "record_id": "sqlite-ordering-term",
+      "artifact_id": "sqlite-ordering-term",
+      "title": "SQLite ordering term",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/ordering-term.html",
+      "media_url": "https://sqlite.org/syntax/ordering-term.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "ASC and DESC form a choice before the separate NULLS FIRST and NULLS LAST alternatives."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "d756755694309d906fcc68b56bc02403c88594c4fde76f21e5044d37affb58f8"
+    },
+    {
+      "record_id": "sqlite-pragma-stmt",
+      "artifact_id": "sqlite-pragma-stmt",
+      "title": "SQLite pragma stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/pragma-stmt.html",
+      "media_url": "https://sqlite.org/syntax/pragma-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "An optional value can follow an equals sign or enter through parentheses."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "17c6295d9af97a60e0b47bedb1a685ef95537b179fbae045cacf29b9dcd3cbd5"
+    },
+    {
+      "record_id": "sqlite-raise-function",
+      "artifact_id": "sqlite-raise-function",
+      "title": "SQLite raise function",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/raise-function.html",
+      "media_url": "https://sqlite.org/syntax/raise-function.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "IGNORE goes directly to the closing parenthesis while the error branches require a comma and expression."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "6daa3a0bd974f68e91dccee4752ca349b764b19b86c26225f82db2231fe6d359"
+    },
+    {
+      "record_id": "sqlite-reindex-stmt",
+      "artifact_id": "sqlite-reindex-stmt",
+      "title": "SQLite reindex stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/reindex-stmt.html",
+      "media_url": "https://sqlite.org/syntax/reindex-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The top path skips every argument and the lower alternatives distinguish table and index names."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "7a4a4eacf4019c3c729d1f2b53ccf23fec6490f603e2e24eb46bbb8484a4710a"
+    },
+    {
+      "record_id": "sqlite-release-stmt",
+      "artifact_id": "sqlite-release-stmt",
+      "title": "SQLite release stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/release-stmt.html",
+      "media_url": "https://sqlite.org/syntax/release-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "SAVEPOINT can be skipped between the two mandatory endpoints."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "e64454667f40f71b507089cc174548c708208242235b3a5e0789c3edea059b44"
+    },
+    {
+      "record_id": "sqlite-rollback-stmt",
+      "artifact_id": "sqlite-rollback-stmt",
+      "title": "SQLite rollback stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/rollback-stmt.html",
+      "media_url": "https://sqlite.org/syntax/rollback-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The outer bypass skips the entire TO clause while the inner bypass skips just SAVEPOINT."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "a67e3898cf8630381d6ecc4d42830add27550533fb6423ffd872ff85066a24f5"
+    },
+    {
+      "record_id": "sqlite-select-stmt",
+      "artifact_id": "sqlite-select-stmt",
+      "title": "SQLite select stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/select-stmt.html",
+      "media_url": "https://sqlite.org/syntax/select-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The select-core enclosure groups the central paths apart from the final ORDER BY and LIMIT."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "d06485b85d7e3b0af467b226bdf138aefc1eea5eb077d4f293fc489288b7a0cd"
+    },
+    {
+      "record_id": "sqlite-update-stmt",
+      "artifact_id": "sqlite-update-stmt",
+      "title": "SQLite update stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/update-stmt.html",
+      "media_url": "https://sqlite.org/syntax/update-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "The SET loop encloses both the assignment target and its expression while the FROM route sits below."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "2fbee0303b23b7392ac37ebb20ec9e1a00a91f8d770e2ad91326ad8d779b6fd8"
+    },
+    {
+      "record_id": "sqlite-upsert-clause",
+      "artifact_id": "sqlite-upsert-clause",
+      "title": "SQLite upsert clause",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/upsert-clause.html",
+      "media_url": "https://sqlite.org/syntax/upsert-clause.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A pale enclosure identifies the conflict target; the return track outside the diagram repeats the clause."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "60cc82a337dc080c2f89fb87423e688e2144e76a46f2ec35c673f95d99963ae7"
+    },
+    {
+      "record_id": "sqlite-vacuum-stmt",
+      "artifact_id": "sqlite-vacuum-stmt",
+      "title": "SQLite vacuum stmt",
+      "creator": "sqlite.org",
+      "source_url": "https://sqlite.org/syntax/vacuum-stmt.html",
+      "media_url": "https://sqlite.org/syntax/vacuum-stmt.html",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Separate lower paths permit a schema name and an INTO filename in that order."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "sha256": "b7805d1c9feedd6f49b070c32538adfd7ae61f61aa0c63e888a620298222ce74"
+    }
+  ],
+  "exclusions": [
+    "Repeated renderings and references to a production inside other diagrams counted only under its own definition."
+  ]
+}

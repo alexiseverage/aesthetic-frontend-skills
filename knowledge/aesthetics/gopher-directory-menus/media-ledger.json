@@ -1,0 +1,565 @@
+{
+  "media": [
+    {
+      "record_id": "bitreich-org-root-menu",
+      "artifact_id": "bitreich-org-root-menu",
+      "title": "bitreich.org root menu",
+      "creator": "bitreich.org operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?bitreich.org",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?bitreich.org",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “~0 <3” and “Come and join us on IRC!” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 18 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://bitreich.org/1/",
+      "sha256": "ab9fefabbe1d2c32657dd74cd4db6056308ceea959fae2e1f51cc32a66c45087"
+    },
+    {
+      "record_id": "circumlunar-space-root-menu",
+      "artifact_id": "circumlunar-space-root-menu",
+      "title": "circumlunar.space root menu",
+      "creator": "circumlunar.space operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?circumlunar.space",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?circumlunar.space",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “Circumlunar Space FAQ” and “Mare Tranquillitatis People's Circumlunar Zaibatsu” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 10 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://circumlunar.space/1/",
+      "sha256": "38c40438f6ef4f858f2b7af0df7c5fda839447c2ebfdf77dec961d16622a4e4f"
+    },
+    {
+      "record_id": "cosmic-voyage-root-menu",
+      "artifact_id": "cosmic-voyage-root-menu",
+      "title": "cosmic.voyage root menu",
+      "creator": "cosmic.voyage operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?cosmic.voyage",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?cosmic.voyage",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “How to Join Cosmic Voyage” and “Complete Transmission Log” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 2 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://cosmic.voyage/1/",
+      "sha256": "f120cb75bee61a9b58e01660c5d5bebeb67892921ff3e785d951ed542fee137f"
+    },
+    {
+      "record_id": "gopher-black-root-menu",
+      "artifact_id": "gopher-black-root-menu",
+      "title": "gopher.black root menu",
+      "creator": "gopher.black operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.black",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.black",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “About” and “Phlog” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 13 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.black/1/",
+      "sha256": "0f9547bd40801bb90dd49cd1b55ce301fe252533dea3972deeb9de04a9bacb1f"
+    },
+    {
+      "record_id": "gopher-conman-org-root-menu",
+      "artifact_id": "gopher-conman-org-root-menu",
+      "title": "gopher.conman.org root menu",
+      "creator": "gopher.conman.org operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.conman.org",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.conman.org",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “THIS IS A WARNING” and “I REPEAT, THIS IS A WARNING” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 28 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.conman.org/1/",
+      "sha256": "5a1e286c2b47a7e7a47ddc8a471b7375e117f1b1b9262de1ea32e1b337723c43"
+    },
+    {
+      "record_id": "gopher-endangeredsoft-org-root-menu",
+      "artifact_id": "gopher-endangeredsoft-org-root-menu",
+      "title": "gopher.endangeredsoft.org root menu",
+      "creator": "gopher.endangeredsoft.org operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.endangeredsoft.org",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.endangeredsoft.org",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “About” and “Software Media Preservation” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 5 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.endangeredsoft.org/1/",
+      "sha256": "644a817df8277abb13f119735429614e0a713830f7088b6b9bc0fe9bc092c232"
+    },
+    {
+      "record_id": "gopher-floodgap-com-root-menu",
+      "artifact_id": "gopher-floodgap-com-root-menu",
+      "title": "gopher.floodgap.com root menu",
+      "creator": "gopher.floodgap.com operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.floodgap.com",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.floodgap.com",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “Does this gopher menu look correct?” and “Are you running a bot? Are we blocking you?” in the same reading column. A type 7 selector opens a search prompt. It contains 17 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.floodgap.com/1/",
+      "sha256": "3b5819c31cc119c8a82abe245031554633e1ab0b0ce8179ddf693281d87553dc"
+    },
+    {
+      "record_id": "gopher-icu-root-menu",
+      "artifact_id": "gopher-icu-root-menu",
+      "title": "gopher.icu root menu",
+      "creator": "gopher.icu operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.icu",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.icu",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “The enemy at the gate                                      2026-11-28” and “Re: electronic_rejection                                   2026-11-20” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 16 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.icu/1/",
+      "sha256": "79d8580eb3d749deef2483cf62d79c3f90c1c763bf0060723cf497c625ba1c78"
+    },
+    {
+      "record_id": "gopher-meulie-net-root-menu",
+      "artifact_id": "gopher-meulie-net-root-menu",
+      "title": "gopher.meulie.net root menu",
+      "creator": "gopher.meulie.net operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.meulie.net",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.meulie.net",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “2007GopherspaceMirror                                                  2024-Jan-02 09:47   --------” and “EFFector                                                               2012-May-16 15:42   --------” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 8 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.meulie.net/1/",
+      "sha256": "2ab2c76583ce4a197e5845c40ecc5548a6b760362f39a4beb987f386054a792e"
+    },
+    {
+      "record_id": "gopher-quux-org-root-menu",
+      "artifact_id": "gopher-quux-org-root-menu",
+      "title": "gopher.quux.org root menu",
+      "creator": "gopher.quux.org operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.quux.org",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.quux.org",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “About This Server” and “Archives” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 15 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.quux.org/1/",
+      "sha256": "64b2d777465aa8eff979f27a7fcfac779cc1d10cab37b38c328842089168feab"
+    },
+    {
+      "record_id": "gopher-r-36-net-root-menu",
+      "artifact_id": "gopher-r-36-net-root-menu",
+      "title": "gopher.r-36.net root menu",
+      "creator": "gopher.r-36.net operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.r-36.net",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.r-36.net",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “My projects” and “bitreich.org project” in the same reading column. A type 7 selector opens a search prompt. It contains 4 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.r-36.net/1/",
+      "sha256": "dbe38ab7be6a67b9c0ab56ed9b0c3915fc5a20c3233d2bfd739984e36dcbd093"
+    },
+    {
+      "record_id": "gopher-viste-fr-root-menu",
+      "artifact_id": "gopher-viste-fr-root-menu",
+      "title": "gopher.viste.fr root menu",
+      "creator": "gopher.viste.fr operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.viste.fr",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.viste.fr",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “The Observable Gopherspace Universe Project” and “My Guestbook (leave a note!)” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 13 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.viste.fr/1/",
+      "sha256": "0a77f51a74c49ff66ad9abfe2eb083ba8986d0ce9228de92e021ef1fc1bb4b61"
+    },
+    {
+      "record_id": "gopher-zcrayfish-soy-root-menu",
+      "artifact_id": "gopher-zcrayfish-soy-root-menu",
+      "title": "gopher.zcrayfish.soy root menu",
+      "creator": "gopher.zcrayfish.soy operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopher.zcrayfish.soy",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopher.zcrayfish.soy",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “My phlog (gopherlog)” and “Floodgap Systems” in the same reading column. A type 7 selector opens a search prompt. It contains 11 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopher.zcrayfish.soy/1/",
+      "sha256": "7a902d2d24999daddad18d9a6588d82157669da77227f16fd65094de4d9cf35f"
+    },
+    {
+      "record_id": "gopherpedia-com-root-menu",
+      "artifact_id": "gopherpedia-com-root-menu",
+      "title": "gopherpedia.com root menu",
+      "creator": "gopherpedia.com operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopherpedia.com",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopherpedia.com",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “German” and “English” in the same reading column. A type 7 selector opens a search prompt. It contains 3 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopherpedia.com/1/",
+      "sha256": "fc0d754e35067bdc7da6bf07c1508348c4371b4a6b715b0af5fb79f5a77c271a"
+    },
+    {
+      "record_id": "gopherproject-org-root-menu",
+      "artifact_id": "gopherproject-org-root-menu",
+      "title": "gopherproject.org root menu",
+      "creator": "gopherproject.org operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?gopherproject.org",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?gopherproject.org",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “Getting started with gopher. (floodgap)” and “The Gopherspace Story.” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 14 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://gopherproject.org/1/",
+      "sha256": "875e15f127095d4fd4bf8d6fd080d78234de578483546ee6c1491919c6b9bb81"
+    },
+    {
+      "record_id": "sdf-org-root-menu",
+      "artifact_id": "sdf-org-root-menu",
+      "title": "sdf.org root menu",
+      "creator": "sdf.org operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?sdf.org",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?sdf.org",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “SDF PHLOGOSPHERE (483 phlogs)” and “SDF GOPHERSPACE (1664 ACTIVE users)” in the same reading column. A type 7 selector opens a search prompt. It contains 9 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://sdf.org/1/",
+      "sha256": "0776946badc07354e8ffcaa0ba92d6aa69b0728ac8939e9dbc1971f5a3b9e118"
+    },
+    {
+      "record_id": "tilde-club-root-menu",
+      "artifact_id": "tilde-club-root-menu",
+      "title": "tilde.club root menu",
+      "creator": "tilde.club operators",
+      "source_url": "https://gopher.floodgap.com/gopher/gw?tilde.club",
+      "media_url": "https://gopher.floodgap.com/gopher/gw?tilde.club",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The root places “wiki” and “2026-10-30 2026-10-30 (by ~dustman)” in the same reading column. The selector fields preserve destination hosts independently of the visible labels. It contains 4 directory rows."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": true,
+      "selector_uri": "gopher://tilde.club/1/",
+      "sha256": "3b0605021e6441645f26ec7f3e22ceefd94fef36675a1c48e5ef2bb3376cbeb9"
+    },
+    {
+      "record_id": "earn-gopher-client-example",
+      "artifact_id": "earn-gopher-client-example",
+      "title": "EARN Gopher client example",
+      "creator": "www.rfc-editor.org",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc1580.html#section-2.4",
+      "media_url": "https://www.rfc-editor.org/rfc/rfc1580.html#section-2.4",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The period example numbers the rows and marks one with an arrow. Slash and search suffixes distinguish selectable types while help stays on a separate line."
+        }
+      ],
+      "handling": "Linked analytical reference. Rights remain with the respective creators.",
+      "generated": false,
+      "downloaded": false
+    }
+  ],
+  "exclusions": [
+    "gopher.club duplicates the SDF directory. The rawtext.club error menu was excluded."
+  ]
+}

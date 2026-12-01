@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 362,
+  "fullEntryCount": 372,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -596,6 +596,15 @@
       ]
     },
     {
+      "slug": "character-cell-spreadsheets",
+      "label": "Character-Cell Spreadsheets",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Text-mode worksheets"
+      ]
+    },
+    {
       "slug": "cheminformatics-map-explorer",
       "label": "Cheminformatics Map Explorer",
       "family": "technical-institutional",
@@ -870,6 +879,15 @@
       "aliases": [
         "cozy life simulation UI",
         "cozy inventory interfaces"
+      ]
+    },
+    {
+      "slug": "cpu-flame-graphs",
+      "label": "CPU Flame Graphs",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Sampled CPU flame graphs"
       ]
     },
     {
@@ -1528,6 +1546,15 @@
       ]
     },
     {
+      "slug": "gopher-directory-menus",
+      "label": "Gopher Directory Menus",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Gopherspace selector menus"
+      ]
+    },
+    {
       "slug": "gorpcore",
       "label": "Gorpcore",
       "family": "contemporary-lifestyle",
@@ -2038,6 +2065,15 @@
       ]
     },
     {
+      "slug": "logic-waveform-viewers",
+      "label": "Logic Waveform Viewers",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Digital timing waveform viewers"
+      ]
+    },
+    {
       "slug": "lomography",
       "label": "Lomography",
       "family": "vernacular-commercial",
@@ -2218,6 +2254,15 @@
       ]
     },
     {
+      "slug": "minicomputer-switch-consoles",
+      "label": "Minicomputer Switch Consoles",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Minicomputer front panels"
+      ]
+    },
+    {
       "slug": "model-comp-cards",
       "label": "Model Comp Cards",
       "family": "vernacular-commercial",
@@ -2247,6 +2292,15 @@
       "aliases": [
         "Multisensory environments",
         "Sensory room interiors"
+      ]
+    },
+    {
+      "slug": "music-tracker-pattern-editors",
+      "label": "Music Tracker Pattern Editors",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Module tracker pattern grids"
       ]
     },
     {
@@ -2849,6 +2903,15 @@
       "redirect": "warm-minimalism"
     },
     {
+      "slug": "railroad-syntax-diagrams",
+      "label": "Railroad Syntax Diagrams",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Syntax railroad diagrams"
+      ]
+    },
+    {
       "slug": "rainy-day",
       "label": "Rainy Day",
       "family": "contemporary-lifestyle",
@@ -2900,6 +2963,15 @@
       "status": "canonical",
       "aliases": [
         "Roller rink decals"
+      ]
+    },
+    {
+      "slug": "rpn-stack-calculators",
+      "label": "RPN Stack Calculators",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Visible-stack postfix calculators"
       ]
     },
     {
@@ -3363,6 +3435,15 @@
       ]
     },
     {
+      "slug": "three-way-merge-editors",
+      "label": "Three-Way Merge Editors",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Three-way file merge views"
+      ]
+    },
+    {
       "slug": "tiki-polynesian-pop",
       "label": "Tiki / Polynesian Pop",
       "family": "vernacular-commercial",
@@ -3607,6 +3688,15 @@
       "aliases": [
         "Halloween postcard",
         "antique Halloween postcard"
+      ]
+    },
+    {
+      "slug": "vlsi-mask-layout-editors",
+      "label": "VLSI Mask Layout Editors",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Integrated circuit mask layout editors"
       ]
     },
     {
