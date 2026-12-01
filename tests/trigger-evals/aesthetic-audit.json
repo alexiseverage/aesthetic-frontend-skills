@@ -1,0 +1,38 @@
+{
+  "skill": "aesthetic-audit",
+  "should_trigger": [
+    {
+      "request": "How faithfully does this settings page express Y2K?",
+      "reason": "Reviews an existing page against a chosen aesthetic."
+    },
+    {
+      "request": "Here is our dashboard screenshot. Which cues read as Swiss International and where does it drift?",
+      "reason": "Asks for fidelity judgments from visual evidence."
+    },
+    {
+      "request": "Review the Outrun treatment on our station selector from source and flag anything that needs a render.",
+      "reason": "Requests a scoped variant review with explicit evidence limits."
+    },
+    {
+      "request": "After the changes, does the checkout still have the problems listed in the previous Art Deco review?",
+      "reason": "Reassesses prior findings on the same surface."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "request": "Make the settings panel feel like Y2K.",
+      "better_fit": "aesthetic-application",
+      "reason": "Asks to edit a project."
+    },
+    {
+      "request": "Which aesthetic would suit a listening room?",
+      "better_fit": "aesthetic-literacy",
+      "reason": "Needs a direction before fidelity can be judged."
+    },
+    {
+      "request": "Apply just finding 2 to the save button.",
+      "better_fit": "aesthetic-application",
+      "reason": "Requests a selected implementation change."
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 #   1. knowledge/aesthetics/ exists at expected path(s)
 #   2. The directory is writable
 #   3. Lists discovered provenance profiles
-#   4. Verifies the two public skill files are present
+#   4. Verifies the public skill files are present
 
 set -euo pipefail
 
@@ -96,6 +96,7 @@ skills=(
   "aesthetic-literacy/REFERENCES.md"
   "aesthetic-application/SKILL.md"
   "aesthetic-application/REFERENCES.md"
+  "aesthetic-audit/SKILL.md"
 )
 
 skills_dir="$REPO_ROOT/skills"

@@ -3,10 +3,11 @@
   "groupings": [
     {
       "title": "Aesthetic Design",
-      "description": "Two core AI agent skills for understanding and applying visual aesthetics: literacy plus developer-ready design specifications.",
+      "description": "Choose a visual aesthetic, apply it to an interface or design specification, and audit an existing implementation.",
       "skills": [
         "aesthetic-literacy",
-        "aesthetic-application"
+        "aesthetic-application",
+        "aesthetic-audit"
       ]
     }
   ]
