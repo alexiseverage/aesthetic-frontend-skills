@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Listening room settings</title>
+  <link rel="stylesheet" href="theme.css">
+  <script src="settings.js" defer></script>
+</head>
+<body>
+  <main class="settings-panel" aria-labelledby="settings-title">
+    <h1 id="settings-title">Listening room settings</h1>
+    <form>
+      <label class="setting">
+        Playback quality
+        <select name="quality">
+          <option value="standard">Standard</option>
+          <option value="high">High</option>
+        </select>
+      </label>
+      <label class="setting">
+        <input type="checkbox" name="autoplay"> Autoplay next track
+      </label>
+      <button class="save-button" type="submit">Save preferences</button>
+      <output aria-live="polite"></output>
+    </form>
+  </main>
+</body>
+</html>
