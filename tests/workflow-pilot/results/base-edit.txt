@@ -1,0 +1,3 @@
+Restyled the listening room settings in Y2K nostalgic-quotation style. The page now has a beveled chrome frame, an iridescent CD, icy cyan and lavender surfaces, rounded display type, and a glossy Save button. The form uses solid reading surfaces, visible keyboard focus, and reduced-motion styling. [Page markup](<project>/index.html) · [Theme and design tokens](<project>/theme.css)
+
+A script test verified that both playback quality options and both autoplay states save, restore, and show “Preferences saved.” Headless Chrome failed to launch, so the rendered layout and keyboard navigation remain unverified.
