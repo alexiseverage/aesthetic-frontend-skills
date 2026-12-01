@@ -166,7 +166,7 @@ A flat, system-agnostic table of all token values covering Color (7 tokens), Typ
 
 Load [references/token-template.md](references/token-template.md) for the full blank template with all token names, categories, and notes.
 
-> **Output format note**: The token table is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate into the requested format. A DTCG JSON example is in EXAMPLES.md.
+> **Output format note**: The token table is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate into the requested format. For DTCG JSON, use the [2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) and the [Y2K export](EXAMPLES.md).
 
 ### 2. Cultural Markers
 
