@@ -1,0 +1,434 @@
+{
+  "media": [
+    {
+      "record_id": "gorenger-roll-call",
+      "artifact_id": "gorenger-roll-call",
+      "title": "Himitsu Sentai Gorenger, team call section",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=4s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "A run of matched outdoor views isolates yellow, green and red lead figures. Reused red V-shaped trim and highly separated helmet colors build family resemblance while individual arm cues change across cuts."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "00:04–00:15",
+      "timestamps": [
+        "00:04–00:15"
+      ]
+    },
+    {
+      "record_id": "jakq-roll-call",
+      "artifact_id": "jakq-roll-call",
+      "title": "J.A.K.Q. Dengekitai, roll call section",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=85s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "An individual pose uses a strong horizontal arm line. The color-coded suit works alongside a recurring playing-card shape on the small shoulder badge and the larger helmet. Pale environmental daylight leaves the outline clear."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "01:25–01:29",
+      "timestamps": [
+        "01:25–01:29"
+      ]
+    },
+    {
+      "record_id": "battle-fever-solo",
+      "artifact_id": "battle-fever-solo",
+      "title": "Battle Fever J, secondary identification cue",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=151s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "A frontal close shot holds the matte pink, silver face and paired cobalt visor points in the center. The industrial location remains visible and gives a different contrast from printed or composited effects."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "02:33–02:40",
+      "timestamps": [
+        "02:33–02:40"
+      ]
+    },
+    {
+      "record_id": "denziman-formation",
+      "artifact_id": "denziman-formation",
+      "title": "Denshi Sentai Denziman, final team beat",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=223s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "The camera opens to a wide view on a shore. Five blue, pink, yellow, green and red identities share a horizontal line, white repeated chest bars and a synchronized diagonal gesture. Red centers the group."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "03:45–03:52",
+      "timestamps": [
+        "03:45–03:52"
+      ]
+    },
+    {
+      "record_id": "goggle-v-pink",
+      "artifact_id": "goggle-v-pink",
+      "title": "Dai Sentai Goggle-V, colored introduction section",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=454s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "A crisp sky-blue field isolates a pink, black and silver profile. A clean cut and consistent size give a different emphasis from the wide team line. Small relief surface details hold up in a close visual cue."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "07:36–07:42",
+      "timestamps": [
+        "07:36–07:42"
+      ]
+    },
+    {
+      "record_id": "dynaman-role-sequence",
+      "artifact_id": "dynaman-role-sequence",
+      "title": "Kagaku Sentai Dynaman, individual roll-call cues",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=579s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "A frontal red performer holds a high V silhouette against smoke. In the following blue cue, open sky and a lower angular pose replace that silhouette. Bright white base forms preserve group coherence across the cut."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "09:41–09:47",
+      "timestamps": [
+        "09:41–09:47"
+      ]
+    },
+    {
+      "record_id": "changeman-reveal",
+      "artifact_id": "changeman-reveal",
+      "title": "Dengeki Sentai Changeman, episode 4 cues",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=744s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "Deep stage-black backgrounds turn separately colored smoke into a local stage light. The blue elongated stance gives way to pale smoke and an upright white cue. Some role markings stay legible only at the peak of a pose."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "12:26–12:36",
+      "timestamps": [
+        "12:26–12:36"
+      ]
+    },
+    {
+      "record_id": "liveman-sequence",
+      "artifact_id": "liveman-sequence",
+      "title": "Choujuu Sentai Liveman, episode 30 clip",
+      "creator": "Toei, footage carried by Tokusatsu BTS",
+      "source_url": "https://www.youtube.com/watch?v=xQN8teHm-28",
+      "media_url": "https://www.youtube.com/watch?v=xQN8teHm-28&t=892s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "The low angle puts a yellow and white role against pale sky, with dark blue-green trees at the margins. A wide clear silhouette makes an arm sweep readable against the setting."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "14:54–15:00",
+      "timestamps": [
+        "14:54–15:00"
+      ]
+    },
+    {
+      "record_id": "gokaiger-morph",
+      "artifact_id": "gokaiger-morph",
+      "title": "Kaizoku Sentai Gokaiger, opening cue sequence",
+      "creator": "Toei, footage carried by Dragon Zeckrai",
+      "source_url": "https://www.youtube.com/watch?v=AyQmP_WXerU",
+      "media_url": "https://www.youtube.com/watch?v=AyQmP_WXerU&t=12s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "Split-screen helmet reveals share a consistent light cue while role colors remain in separate frames. A later solo sequence moves from outdoor angle to close device and then to a badge-aligned graphic environment."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "00:12–00:19, 01:19–01:36",
+      "timestamps": [
+        "00:12–00:19",
+        "01:19–01:36"
+      ]
+    },
+    {
+      "record_id": "mighty-morphin-team-cue",
+      "artifact_id": "mighty-morphin-team-cue",
+      "title": "Mighty Morphin Power Rangers, team transition",
+      "creator": "Power Rangers Official",
+      "source_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY",
+      "media_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY&t=28s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "The staged group takes the full-width foreground. The following close role shot places a colored field and raised centered emblem within the shared graphic frame. The transition follows a synchronized cue rather than continuous idle animation."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "00:28–00:32",
+      "timestamps": [
+        "00:28–00:32"
+      ]
+    },
+    {
+      "record_id": "rpm-team-cue",
+      "artifact_id": "rpm-team-cue",
+      "title": "Power Rangers RPM, beach lineup and grid",
+      "creator": "Power Rangers Official",
+      "source_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY",
+      "media_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY&t=465s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "Dark shared team clothing gives way to separate saturated inserts. A wide central formation and offset close-up precede a matrix of single role cues with the same framing."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "07:48–07:55",
+      "timestamps": [
+        "07:48–07:55"
+      ]
+    },
+    {
+      "record_id": "dino-charge-formation",
+      "artifact_id": "dino-charge-formation",
+      "title": "Dino Charge team cue",
+      "creator": "Power Rangers Official",
+      "source_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY",
+      "media_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY&t=733s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "A grid of nine framed black cells fills with glows. Matching shoulder forms and differing costume colors hold their positions after the close-up resolves, before a cut to a full action field."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "12:22–12:31",
+      "timestamps": [
+        "12:22–12:31"
+      ]
+    },
+    {
+      "record_id": "beast-morphers-cue",
+      "artifact_id": "beast-morphers-cue",
+      "title": "Power Rangers Beast Morphers cue",
+      "creator": "Power Rangers Official",
+      "source_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY",
+      "media_url": "https://www.youtube.com/watch?v=a-pmgT9aKXY&t=775s",
+      "accessed_at": "2026-11-30",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "Five overlapping crops of hands and devices use a larger center cell. Color tint and a shared white outline unify the cues, while the separate pictures make simultaneous activation readable."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "12:56–13:04",
+      "timestamps": [
+        "12:56–13:04"
+      ]
+    }
+  ]
+}

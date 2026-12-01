@@ -1,0 +1,646 @@
+{
+  "media": [
+    {
+      "record_id": "scratch-drum-script",
+      "artifact_id": "scratch-drum-script",
+      "title": "Scratch drum script",
+      "creator": "Scratch team, Resnick and colleagues",
+      "source_url": "https://edpt200.mcgill.ca/newreadings/Scratch-CACM-final.pdf#page=3",
+      "media_url": "https://edpt200.mcgill.ca/newreadings/Scratch-CACM-final.pdf#page=3",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A short stack uses an event cap and several movement and sound shapes together. Rounded value wells and flat block port edges make each unit distinguishable."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete Figure 2 script in author PDF"
+    },
+    {
+      "record_id": "scratch-bee-story",
+      "artifact_id": "scratch-bee-story",
+      "title": "Scratch BeeStory project",
+      "creator": "Scratch team, Resnick and colleagues",
+      "source_url": "https://edpt200.mcgill.ca/newreadings/Scratch-CACM-final.pdf#page=4",
+      "media_url": "https://edpt200.mcgill.ca/newreadings/Scratch-CACM-final.pdf#page=4",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Palette, working script and output occupy clearly separate fields. The bright scene is set behind dedicated output controls while the stack stays readable on a neutral canvas."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete editor Figure 3"
+    },
+    {
+      "record_id": "scratch-dance-tutorial",
+      "artifact_id": "scratch-dance-tutorial",
+      "title": "Scratch 2 dance exercise",
+      "creator": "Scratch official guide",
+      "source_url": "https://cdn.scratch.mit.edu/scratchr2/static/__1383688738__/pdfs/help/Getting-Started-Guide-Scratch2.pdf#page=2",
+      "media_url": "https://cdn.scratch.mit.edu/scratchr2/static/__1383688738__/pdfs/help/Getting-Started-Guide-Scratch2.pdf#page=2",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A familiar motion and event stack gains a C-shaped loop with a distinct nesting channel. The editor keeps command families on the left."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Full-size original guide editor image"
+    },
+    {
+      "record_id": "scratch-spiral-byob",
+      "artifact_id": "scratch-spiral-byob",
+      "title": "Scratch spiral exercise in BYOB design paper",
+      "creator": "Brian Harvey and Jens Mönig",
+      "source_url": "https://snap.berkeley.edu/old_site/BYOB.pdf#page=2",
+      "media_url": "https://snap.berkeley.edu/old_site/BYOB.pdf#page=2",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A parameterized turn trace makes the visual effect of the loop visible next to the script. The top control groups the stack as an executable unit."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete Figure 1 on paper page"
+    },
+    {
+      "record_id": "byob-tree",
+      "artifact_id": "byob-tree",
+      "title": "Build Your Own Blocks tree procedure",
+      "creator": "Brian Harvey and Jens Mönig",
+      "source_url": "https://snap.berkeley.edu/old_site/BYOB.pdf#page=3",
+      "media_url": "https://snap.berkeley.edu/old_site/BYOB.pdf#page=3",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A self-referential block and indented control shapes produce a branching stage drawing. The stored script and the callable command are distinguished."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete author figure on page"
+    },
+    {
+      "record_id": "squeak-text-hybrid",
+      "artifact_id": "squeak-text-hybrid",
+      "title": "Squeak scripting panel comparison",
+      "creator": "Squeak Morphic programming paper",
+      "source_url": "https://wiki.squeak.org/squeak/uploads/programmingmorphic.pdf#page=9",
+      "media_url": "https://wiki.squeak.org/squeak/uploads/programmingmorphic.pdf#page=9",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. A text code area shares context with visible interface containers. It documents a nearby hybrid approach without the full block-stacking grammar."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete original diagram in PDF"
+    },
+    {
+      "record_id": "app-inventor-timed",
+      "artifact_id": "app-inventor-timed",
+      "title": "MIT App Inventor timed movement",
+      "creator": "MIT App Inventor",
+      "source_url": "https://www.appinventor.mit.edu/explore/sites/all/files/ConceptCards/ai2/AI2_ConceptCards.pdf#page=4",
+      "media_url": "https://www.appinventor.mit.edu/explore/sites/all/files/ConceptCards/ai2/AI2_ConceptCards.pdf#page=4",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Orange and green commands nest around event sockets. The project shows app output beside independently readable component and script instructions."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete code and phone output on concept card"
+    },
+    {
+      "record_id": "app-inventor-time-screen",
+      "artifact_id": "app-inventor-time-screen",
+      "title": "App Inventor SetTime screen",
+      "creator": "MIT App Inventor / AI Merger documentation",
+      "source_url": "https://appinventor.mit.edu/explore/sites/all/files/Resources/AIMergerDocumentation.pdf#page=16",
+      "media_url": "https://appinventor.mit.edu/explore/sites/all/files/Resources/AIMergerDocumentation.pdf#page=16",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A horizontal family strip opens to a pale green workspace. Independently assembled stacks use short rounded inputs, with positional grouping among separate event handlers."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete screen and script on appendix page"
+    },
+    {
+      "record_id": "app-inventor-ball-bounce",
+      "artifact_id": "app-inventor-ball-bounce",
+      "title": "App Inventor BallBounce event guide",
+      "creator": "MIT App Inventor",
+      "source_url": "https://appinventor.mit.edu/explore/sites/all/files/hourofcode/AppInventorTutorials.pdf#page=44",
+      "media_url": "https://appinventor.mit.edu/explore/sites/all/files/hourofcode/AppInventorTutorials.pdf#page=44",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A distinct orange event cap hosts an inset parameter and a separately colored call expression. The side browser exposes object properties for the same selection."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete source editor screenshot and final script on guide page"
+    },
+    {
+      "record_id": "scratch-basic-cat",
+      "artifact_id": "scratch-basic-cat",
+      "title": "Scratch cat sprite starter script",
+      "creator": "MIT Scratch team",
+      "source_url": "https://www.media.mit.edu/press/scratch/",
+      "media_url": "https://www.media.mit.edu/press/scratch/images/program-catsprite.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A short beginner sequence isolates one top event and a few small tactile command units. A terse two-column arrangement leaves room for an immediate status check."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "188×96",
+      "sha256": "376845127303980cd17d30f498df443dae0319bf9223948e8085993b1639d5c3"
+    },
+    {
+      "record_id": "scratch-drum-alt",
+      "artifact_id": "scratch-drum-alt",
+      "title": "Scratch drum script, high-resolution duplicate",
+      "creator": "MIT Scratch team",
+      "source_url": "https://www.media.mit.edu/press/scratch/",
+      "media_url": "https://www.media.mit.edu/press/scratch/images/program-drumscript.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. This is the same Scratch drum exercise reproduced in the Scratch paper. Counted once as an authored program."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "216×135",
+      "sha256": "e1f125e8ffd148ebf6626e0bd9928820a7f721e0396f4c99fe024c78062defd1"
+    },
+    {
+      "record_id": "snap-vee",
+      "artifact_id": "snap-vee",
+      "title": "Snap Vee custom block program",
+      "creator": "Snap! project, University of California Berkeley",
+      "source_url": "https://snap.berkeley.edu/about",
+      "media_url": "https://snap.berkeley.edu/static/img/snap-byob.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The visible white preview pairs with a geometric script and separate definition canvas. A custom command uses the same port grammar as the built-in categories."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2243×652",
+      "sha256": "4504609e9a45c1a9327ddacb80dd559df24e0ac817648e1cc095e33549f7f118"
+    },
+    {
+      "record_id": "snap-flower",
+      "artifact_id": "snap-flower",
+      "title": "Snap introductory flower stamping exercise",
+      "creator": "Snap! project, University of California Berkeley",
+      "source_url": "https://snap.berkeley.edu/about",
+      "media_url": "https://snap.berkeley.edu/static/img/lowfloor.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Compact anchor commands and curved sockets govern repeated pen marks. The gridded stage remains immediately readable next to editing tools."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2243×642",
+      "sha256": "a4954489fe816b438ce6194eba855aa053cf0c96a61f3ba5e64bf2c75a7a74c5"
+    },
+    {
+      "record_id": "snap-mic",
+      "artifact_id": "snap-mic",
+      "title": "Snap microphone waveform scattering example",
+      "creator": "Snap! project, University of California Berkeley",
+      "source_url": "https://snap.berkeley.edu/about",
+      "media_url": "https://snap.berkeley.edu/static/img/widewalls.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A signal graph occupies the output frame, with input operators and pen operations set apart by shape and color."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2243×645",
+      "sha256": "6b3c76ac0fc4fb6cfcc4d54d68a8c46dd8855a1476f80a78f4ab215464046b86"
+    },
+    {
+      "record_id": "snap-text-pipeline",
+      "artifact_id": "snap-text-pipeline",
+      "title": "Snap nested text pipeline",
+      "creator": "Snap! project, University of California Berkeley",
+      "source_url": "https://snap.berkeley.edu/about",
+      "media_url": "https://snap.berkeley.edu/static/img/noceiling.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Long rounded expressions and ruled operand boxes nest inside the same active stack. Narrow single blocks are set against the widest command."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2245×647",
+      "sha256": "c2bab52cafd4e757aabad117bb3c7796caede0ecd98c0373ccf33d30f3ecc0ae"
+    },
+    {
+      "record_id": "etoys-maze-move",
+      "artifact_id": "etoys-maze-move",
+      "title": "Etoys maze movement script",
+      "creator": "Squeak community, Etoys Maze Construction",
+      "source_url": "https://wiki.squeak.org/squeak/1174",
+      "media_url": "https://wiki.squeak.org/squeak/uploads/1174/Etoys_Maze_construction_Ellipse_moveAndTest_script.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Pale green utterance tiles, angular triangles and indented cream boxes distinguish commands and conditions without relying on a rounded jigsaw look."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "402×624",
+      "sha256": "51b82a5811f7c0bfdc409e235eeccd6af657accf2eeb0c982cb64c6a45f4adcf"
+    },
+    {
+      "record_id": "snap-pixel-animal",
+      "artifact_id": "snap-pixel-animal",
+      "title": "Snap community pixel-animal puzzle",
+      "creator": "Snap! forum contributor",
+      "source_url": "https://forum.snap.berkeley.edu/",
+      "media_url": "https://cdn.forum.snap.berkeley.edu/original/2X/2/2f51980e2ed7d57f4b6b851c2ada148e8a77973e.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A white gridded stage reads against a dark workspace and an icon-labeled palette, while category hue is concentrated in the functional blocks."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2596×1528",
+      "sha256": "a3991ae4136987b5b181f21850eb1e0eaf1ee54f740e5714a9cb531d0ff55552"
+    },
+    {
+      "record_id": "snap-control-switch",
+      "artifact_id": "snap-control-switch",
+      "title": "Snap community switch-case block work",
+      "creator": "Snap! forum contributor",
+      "source_url": "https://forum.snap.berkeley.edu/",
+      "media_url": "https://cdn.forum.snap.berkeley.edu/original/3X/3/a/3a6a9e02122f3fcf659ffb479d42b46bf881ed25.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Orange C shapes surround control branches, with green hexagonal tests. The alternate arrangements were grouped as one programming exercise."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "520×384",
+      "sha256": "7bda6fb4043eb17153a61dd36ae36d36072aabab16b0e6b85bda1516df45ad93"
+    },
+    {
+      "record_id": "snap-js-host",
+      "artifact_id": "snap-js-host",
+      "title": "Snap community host JavaScript block",
+      "creator": "Snap! forum contributor",
+      "source_url": "https://forum.snap.berkeley.edu/",
+      "media_url": "https://cdn.forum.snap.berkeley.edu/original/2X/d/d4755c068f6a0afa2d6d5a0d3329b867ec1b8d28.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The block’s inset multiline slot hosts plain text without merging with the surrounding shape-based expression."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "412×199",
+      "sha256": "7b18ac7e72c8d135b74b2f400f2e8b22a53353b5b9889baca7f4e72ebc09461b"
+    },
+    {
+      "record_id": "snap-list-delete",
+      "artifact_id": "snap-list-delete",
+      "title": "Snap community item-removal routine",
+      "creator": "Snap! forum contributor",
+      "source_url": "https://forum.snap.berkeley.edu/",
+      "media_url": "https://cdn.forum.snap.berkeley.edu/original/3X/4/9/49063cd6ffc16deed2c7719b3fb5e9ad52370dbc.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Indented loops and shape-matched inline expressions keep the iteration and removal logic readable. Multiple revisions of the task count once."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1432×618",
+      "sha256": "b7f33766b354b42e2a679ecbe3206346eb32b9ceb653fada7c8ad002a40004a4"
+    },
+    {
+      "record_id": "snap-category-def",
+      "artifact_id": "snap-category-def",
+      "title": "Snap custom category definitions",
+      "creator": "Snap! forum contributor",
+      "source_url": "https://forum.snap.berkeley.edu/t/custom-block-menu/5495",
+      "media_url": "https://cdn.forum.snap.berkeley.edu/original/2X/5/58dcc2700f73090f19702d8caaaeeff274a6ce31.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The custom map uses small labeled drop wells and numeric tuples to describe repeatable visual appearance at a different scale from the stage examples."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "495×85",
+      "sha256": "9fb02ff46ae6ea2869138ed99054a8beba9e9478901e7b1abcc617b667d4d762"
+    }
+  ]
+}

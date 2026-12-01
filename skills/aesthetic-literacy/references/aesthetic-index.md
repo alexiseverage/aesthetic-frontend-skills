@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 352
+- Full entries: 362
 - Redirect entries: 1
 - Families: 8
 
@@ -35,6 +35,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `magical-girl` | Magical Girl | mahou shoujo, magical heroine, transformation heroine aesthetic |
 | `maximalism` | Maximalism | more is more, decorative abundance, Eclectic Fashion-House Maximalism |
 | `mermaidcore` | Mermaidcore | Mermaid core, Mermaid aesthetic |
+| `modern-druid-seasonal-wheels` | Modern Druid Seasonal Wheels | Druid eightfold seasonal charts, Modern Druid Wheel of the Year diagrams |
 | `nu-goth-pastel-goth` | Nu-Goth / Pastel Goth | nu goth, pastel goth, modern goth fashion |
 | `palm-beach-prep` | Palm Beach Prep | Palm Beach preppy, print-led resort prep |
 | `piratecore` | Piratecore | pirate aesthetic, swashbuckler aesthetic |
@@ -55,6 +56,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `ai-slop-synthetic-corporate-art` | AI Slop / Synthetic Corporate Art | AI slop, synthetic corporate art, AI-generated corporate illustration |
 | `aim-classic-instant-messenger` | AIM / Classic Instant Messenger | Classic AIM, AOL Instant Messenger aesthetic |
 | `aol-channel-desktop` | AOL Channel Desktop | America Online channel aesthetic |
+| `block-based-programming-editors` | Block-Based Programming Editors | Visual block coding editors, Visual programming block workspaces |
 | `browser-chrome-netscape` | Browser Chrome / Netscape-Era Browser UI | netscape chrome, 90s browser frame, browser chrome, throbber era |
 | `cd-rom-edutainment` | CD-ROM Edutainment Worlds | 1990s multimedia learning worlds, Illustrated CD-ROM learning interfaces |
 | `classic-ray-traced-cgi` | Classic Ray-Traced CGI | classic raytracing, early ray-traced CGI, POV-Ray-era CGI |
@@ -68,6 +70,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `digicore` | Digicore | Digicore Graphics, Digicore Visuals |
 | `dreamcore-weirdcore` | Dreamcore / Weirdcore | dreamcore, weirdcore, liminal dream edit |
 | `dvd-menu` | DVD Menu | DVD menu screen, DVD menu interface, DVD menu design, DVD-Video menu, interactive DVD menu, disc menu |
+| `early-desktop-calling` | Early Desktop Calling | Early Internet phone interface, Desktop voice and webcam calling |
 | `early-internet` | Early Internet / Web 1.0 | webcore |
 | `early-video-sharing-channels` | Early Video-Sharing Channels | custom YouTube channel skins, early video channel vernacular |
 | `early-web-pet-portals` | Early Web Pet Portals | classic virtual-pet portals, web pet community interfaces, browser pet portals |
@@ -227,6 +230,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `color-infrared-landscape` | Color-Infrared Landscape | Colour-infrared landscape, False-color infrared landscape, Aerochrome landscape photography |
 | `cut-rock-candy-lettering` | Cut-Rock Candy Lettering | Seaside rock lettering, Cut-rock candy design |
 | `cyanotype` | Cyanotype | cyanotype print, sun print, cyanotype photogram |
+| `dalarna-painted-cabinetry` | Dalarna Painted Cabinetry | Dalarna kurbits cupboards, Dalmåleri cupboard decoration |
 | `dotwork-tattoo` | Dotwork Tattoo | dotwork tattoo graphics |
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |
 | `ebru` | Ebru | Turkish paper marbling, Turkish marbling, ebru art |
@@ -245,6 +249,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `historic-dinosaur-paleoart` | Historic Dinosaur Paleoart | vintage dinosaur illustration, historical dinosaur reconstruction, classic dinosaur paleoart |
 | `japanese-tattoo-composition` | Japanese Tattoo Composition | Japanese bodysuit composition, horimono composition, wabori composition |
 | `jogakbo` | Jogakbo | jogak bo, 조각보, Korean patchwork wrapping cloth |
+| `kigumi-timber-joinery` | Kigumi Timber Joinery | Japanese interlocking timber joinery, Kigumi construction studies |
 | `klecksography-inkblot` | Klecksography / Inkblot Graphics | Klecksography, Folded inkblot graphics, Kleksographie, Klecksographie, Inkblot graphics |
 | `lava-flow-cartography` | Lava Flow Cartography | Volcanic flow map design, Lava extent atlas |
 | `mechanical-magic-lantern-slides` | Mechanical Magic Lantern Slides | Magic lantern movement slides, Chromatrope slide design |
@@ -273,6 +278,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `ufo-sighting-bulletins` | UFO Sighting Bulletins | UFO association newsletter, Flying saucer investigation bulletin |
 | `vintage-costume-pattern` | Vintage Costume Pattern | costume pattern, vintage sewing pattern |
 | `vintage-halloween-postcard` | Vintage Halloween Postcard | Halloween postcard, antique Halloween postcard |
+| `wax-crayon-frottage` | Wax Crayon Frottage | Wax relief rubbings, Wax-crayon texture transfer |
 | `whole-earth-catalog-editorial` | Whole Earth Catalog Editorial | Whole Earth editorial vernacular, Whole Earth tool-catalog design |
 
 ## speculative-robotics
@@ -304,6 +310,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | Slug | Label | Aliases |
 | --- | --- | --- |
 | `airline-timetable-modernism` | Airline Timetable Modernism | Mid-century airline timetables, Modernist airline schedules |
+| `analog-computer-patchboards` | Analog Computer Patchboards | Analog computer plugboards, Analogue computer patch fields |
 | `analog-test-instruments` | Analog-Era Test Instruments | Vintage laboratory instrument panels, Analog-era test equipment panels |
 | `apple-orchard-educational` | Apple Orchard Educational | orchard education, apple picking guide |
 | `autumn-library-reading-challenge` | Autumn Library Reading Challenge | fall reading challenge, library autumn program |
@@ -350,6 +357,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `bootleg-streetwear-logo-remix` | Bootleg / Parody Streetwear Logo Remix | bootleg logo, parody streetwear, brand flip, subversive logo, logo remix |
 | `capsule-toy-display-walls` | Capsule Toy Display Walls | Capsule vending display walls, Gashapon display walls |
 | `casino` | Casino Neon Tableplay | vegas casino, casino signage, table-game casino, gaming floor |
+| `cel-era-neighborhood-backgrounds` | Cel-Era Neighborhood Backgrounds | Painted television cartoon neighborhoods, Cel-era residential background painting |
 | `chicano-lowrider-art` | Chicano Lowrider Art | lowrider art, Chicano lowrider culture, low-and-slow automotive art |
 | `chicha-poster-graphics` | Peruvian Chicha Poster Graphics | Cartel Chicha, Afiches Chicha, Gráfica Chicha, Peruvian Chicha Graphics |
 | `classroom-bulletin-board-halloween` | Classroom Bulletin Board Halloween | school Halloween bulletin board, classroom Halloween |
@@ -390,6 +398,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `roadside-mini-golf` | Roadside Mini Golf | Roadside miniature golf, Novelty miniature golf |
 | `roller-rink-graphics` | Roller Rink Graphics | Roller rink decals |
 | `school-fall-festival` | School Fall Festival | fall festival flyer, school carnival fall |
+| `sentai-roll-call-staging` | Sentai Roll-Call Staging | Super Sentai team cue staging, Color-coded tokusatsu roll calls |
 | `shanghai-calendar-posters` | Shanghai Calendar Posters | Shanghai yuefenpai, 上海月份牌, Shanghai advertising calendars |
 | `shibuya-kei-graphics` | Shibuya-kei Graphics | Shibuya kei graphic design |
 | `shokuhin-sanpuru-display` | Shokuhin Sanpuru Display | Japanese food-replica display, food sample display, shokuhin sampuru display |
@@ -399,6 +408,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `sticker-bomb-slap` | Sticker-Bomb / Slap Materiality | sticker bombing, sticker art, slaps, sticker graffiti, sticker slapping |
 | `surf-crush` | Surf Crush | — |
 | `tiki-polynesian-pop` | Tiki / Polynesian Pop | Polynesian Pop, tiki bar Americana, mid-century tiki |
+| `tokusatsu-miniature-set-design` | Tokusatsu Miniature Set Design | Tokusatsu practical model sets, Japanese miniature effects stages |
 | `toy-ooze-packaging` | Toy Ooze Packaging | Slime toy package design, Play gel packaging |
 | `trading-card-game-design` | Trading Card Game Design | TCG design, CCG frame design, collectible card UI |
 | `transparent-translucent-electronics` | Transparent / Translucent Electronics | clear electronics, see-through electronics, translucent hardware, clear-tech hardware |

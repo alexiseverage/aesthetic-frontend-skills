@@ -1,0 +1,434 @@
+{
+  "media": [
+    {
+      "record_id": "oakdale-obf-almanac",
+      "artifact_id": "oakdale-obf-almanac",
+      "title": "OBF learning module wheel",
+      "creator": "Oakdale Grove / Order of the Bradán Feasa",
+      "source_url": "https://oakdalegrove.org/files/OBF%20Unit%201%20Understanding%20Druidry.pdf#page=52",
+      "media_url": "https://oakdalegrove.org/files/OBF%20Unit%201%20Understanding%20Druidry.pdf#page=52",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Eight unequal alternating 41- and 51-day sections form a measured cycle, with summer solstice at the top and black-outlined labels."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete diagram on full-size teaching module page"
+    },
+    {
+      "record_id": "emma-restall-photo-wheel",
+      "artifact_id": "emma-restall-photo-wheel",
+      "title": "Seasonal wheel photo collage",
+      "creator": "Emma Restall Orr / The Druid Network",
+      "source_url": "https://druidnetwork.org/wp-content/uploads/2023/06/What-is-Druidry.pdf#page=74",
+      "media_url": "https://druidnetwork.org/wp-content/uploads/2023/06/What-is-Druidry.pdf#page=74",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Landscape photos and a sunset surround a circular yellow diagram with midwinter above and autumn equinox at left. Eight divisions remain legible through very different season cues."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete printed book diagram at readable page size"
+    },
+    {
+      "record_id": "serpentstar-2018-artist-wheel",
+      "artifact_id": "serpentstar-2018-artist-wheel",
+      "title": "SerpentStar 2018 illustrated calendar",
+      "creator": "Wyverne Ogma Ynyran, SerpentStar",
+      "source_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2018/08/SerpentStar-Imbolc-2018.pdf#page=29",
+      "media_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2018/08/SerpentStar-Imbolc-2018.pdf#page=29",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The heavier gray spokes and the smaller ochre spokes separate two date sets. Gray shading moves out from the center into a ring of bright green details."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustrated circle on page"
+    },
+    {
+      "record_id": "serpentstar-2013-current-season",
+      "artifact_id": "serpentstar-2013-current-season",
+      "title": "SerpentStar 2013 seasonal pointer",
+      "creator": "SerpentStar, field guide page",
+      "source_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2013/11/serpentstar-beltane-20131.pdf#page=44",
+      "media_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2013/11/serpentstar-beltane-20131.pdf#page=44",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The orange you-are-here pointer sits inside a green-blue wheel. Inverted wording by midwinter and midsummer fits the ring rather than following a page grid."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete original green and blue infographic on page"
+    },
+    {
+      "record_id": "serpentstar-2023-duplicate",
+      "artifact_id": "serpentstar-2023-duplicate",
+      "title": "SerpentStar 2023 wheel reprint",
+      "creator": "Wyverne Ogma Ynyran, SerpentStar",
+      "source_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2023/05/SerpentStar_Samhain2023.pdf#page=21",
+      "media_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2023/05/SerpentStar_Samhain2023.pdf#page=21",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. It repeats the 2018 illustrated calendar in a rotated page layout. The art is counted once."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete rotated artwork on page"
+    },
+    {
+      "record_id": "serpentstar-2022-hemispheres",
+      "artifact_id": "serpentstar-2022-hemispheres",
+      "title": "Liluri’s two-hemisphere wheel comparison",
+      "creator": "Liluri, SerpentStar",
+      "source_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2022/05/SerpentStar_Samhain2022-3.pdf#page=10",
+      "media_url": "https://serpentstar.druidryaustralia.org/wp-content/uploads/2022/05/SerpentStar_Samhain2022-3.pdf#page=10",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two roughly edged labeled rings compare reversed seasons and associated months. Yellow arrowheads and separate outer labels establish direction."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete comparative figure on page"
+    },
+    {
+      "record_id": "obod-meditation-wheel",
+      "artifact_id": "obod-meditation-wheel",
+      "title": "OBOD meditation correspondence diagram",
+      "creator": "Order of Bards, Ovates and Druids publication",
+      "source_url": "https://druidry.org/wp-content/uploads/2021/04/A-Druidic-take-on-a-Daoist-Meditation.pdf#page=3",
+      "media_url": "https://druidry.org/wp-content/uploads/2021/04/A-Druidic-take-on-a-Daoist-Meditation.pdf#page=3",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The centered figure and directions sit within a compact wheel of eight named points. This public hybrid variant uses the visual sequence as a correspondence chart."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete diagram with surrounding text on page"
+    },
+    {
+      "record_id": "cooper-druid-wheel",
+      "artifact_id": "cooper-druid-wheel",
+      "title": "Druid seasonal correspondence figure",
+      "creator": "Michael T. Cooper, CESNUR paper",
+      "source_url": "https://www.cesnur.org/2008/london_cooper.pdf#page=12",
+      "media_url": "https://www.cesnur.org/2008/london_cooper.pdf#page=12",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A black eight-section outer circle pairs seasons with life stages, with phases in an inner ring. Four equinox and solstice positions sit at the cardinal axes."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete author figure 2 on page"
+    },
+    {
+      "record_id": "gylden-reprinted-wheel",
+      "artifact_id": "gylden-reprinted-wheel",
+      "title": "Gylden newsletter wheel credited to Danaan.net",
+      "creator": "Danaan.net, credited in Gylden Magick November 2021",
+      "source_url": "https://img1.wsimg.com/blobby/go/1a33685f-ac05-4e1f-ac66-f7862627318d/downloads/Gylden%20Magick%20Nov%202021.pdf?ver=1701418578752#page=5",
+      "media_url": "https://img1.wsimg.com/blobby/go/1a33685f-ac05-4e1f-ac66-f7862627318d/downloads/Gylden%20Magick%20Nov%202021.pdf?ver=1701418578752#page=5",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Boundary example. The reported modern Druid newsletter uses the chart to explain the practices, but the original chart was published separately and is attributed to a different source."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Full figure at the bottom of page 5"
+    },
+    {
+      "record_id": "odriscoll-sun-wheel",
+      "artifact_id": "odriscoll-sun-wheel",
+      "title": "Wheel of the Sun",
+      "creator": "Dana O’Driscoll, The Druid’s Garden",
+      "source_url": "https://thedruidsgarden.com/",
+      "media_url": "https://thedruidsgarden.com/wp-content/uploads/2015/10/wheel_of_sun.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An illustrated calendar tracks hand-lettered seasons through a turning border of trees. Eight circled dates stay independently readable on the colored center field."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1257×1514",
+      "sha256": "5213d51e44da24510adc096aef2804915b92880d5bb3d2eae9055b47d8508acc"
+    },
+    {
+      "record_id": "odriscoll-holiday-summary",
+      "artifact_id": "odriscoll-holiday-summary",
+      "title": "Druidic holidays wheel",
+      "creator": "Dana O’Driscoll, The Druid’s Garden",
+      "source_url": "https://thedruidsgarden.com/2013/04/06/the-wheel-of-the-year-in-the-druid-tradition-description-of-druidic-holidays/",
+      "media_url": "https://thedruidsgarden.com/wp-content/uploads/2013/03/screen-shot-2013-03-27-at-10-19-07-pm.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An independently drawn digital green circle positions eight green date cards around a labeled hub. Arrows show clockwise order and a horizontal line separates light from dark halves."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "956×765",
+      "sha256": "d61b967f102b761c02c6b2da01dbee5f709f8dc199ed2b094670272ffb76fbd3"
+    },
+    {
+      "record_id": "arcane-druid-wheel",
+      "artifact_id": "arcane-druid-wheel",
+      "title": "The Arcane Druid seasonal wheel",
+      "creator": "The Arcane Druid",
+      "source_url": "https://arcanedruid.com/seasons/",
+      "media_url": "https://arcanedruid.com/wp-content/uploads/2025/10/wheel-of-the-year-1.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Concentric black rules on cream divide eight names, short date captions and seasonal labels. A large central symbol leaves the date bands independently readable."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "800×800",
+      "sha256": "7e7371334026c0abe04d09b78291894028c33a6c2aa4df31bbf10851d509f561"
+    },
+    {
+      "record_id": "morsoth-comparison",
+      "artifact_id": "morsoth-comparison",
+      "title": "Morsoth’s Pagan Wheel of the Year",
+      "creator": "Patrick Séguin / Morsoth, image credited on Druidcraft Blog",
+      "source_url": "https://druidcraftblog.wordpress.com/2016/09/14/wheel-of-the-year/",
+      "media_url": "https://druidcraftblog.wordpress.com/wp-content/uploads/2016/09/pagan_wheel_of_the_year__new__by_morsoth-dahnqwj.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Boundary example. Multiple black and white calendars occupy dense concentric bands. The artifact is a broad pagan comparison rather than an attributed Druid practice wheel."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "5100×5100",
+      "sha256": "3023afe0d72cd4b6c6530f61ef3b4f4c4c08fc5d9cd626f26a19352e8bd24a32"
+    },
+    {
+      "record_id": "druids-well-drum",
+      "artifact_id": "druids-well-drum",
+      "title": "Festival drum",
+      "creator": "The Druid’s Well",
+      "source_url": "https://thedruidswell.com/2011/06/30/festival-drum/",
+      "media_url": "https://thedruidswell.com/wp-content/uploads/2011/06/img_1155.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Boundary example. Carved and drawn rings and eight edge markers map multiple symbolic systems onto a circular surface. The maker describes festivals, and the working surface is not a simply labeled date diagram."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1114×1109",
+      "sha256": "9ca83e78652aa5f255b4dfa8daaf32b9a7de8f3744e026ad1e8a25ecde008a92"
+    }
+  ]
+}
