@@ -20,9 +20,10 @@ performing the described task.
   movement.
 
 - **aesthetic-application**
-  Translate a confirmed aesthetic into W3C DTCG design tokens, CSS custom properties,
-  cultural markers, component notes, and accessibility flags. Activate on: make it look
-  like, design tokens, CSS variables, full spec, component notes.
+  Edit the requested interface when the user asks to “make it look like” a chosen
+  aesthetic. For a design handoff, supply the requested tokens, CSS custom properties,
+  cultural markers, component notes, and accessibility flags. When the user selects
+  numbered audit findings, apply only those fixes to the reviewed surface.
 
 - **aesthetic-audit**
   Review how faithfully an existing surface expresses a named aesthetic. Use for
