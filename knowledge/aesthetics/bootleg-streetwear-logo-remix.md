@@ -2,7 +2,7 @@
 slug: bootleg-streetwear-logo-remix
 label: Bootleg / Parody Streetwear Logo Remix
 first_researched: "2026-09-11"
-last_updated: "2026-09-11"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -46,7 +46,9 @@ aliases: ["bootleg logo", "parody streetwear", "brand flip", "subversive logo", 
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | recognizable brand colors, remixed or inverted | high-contrast black/white, bold accent | original non-referential color |
 | Type | manipulated logotypes — flipped, respelled, reworded, distorted | bold display lettering, parody wordmarks | clean original branding |

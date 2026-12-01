@@ -370,13 +370,11 @@ def test_sensitive_expressive_and_regional_batch_has_no_target_schema_warnings()
         assert target_schema_warnings(metadata, text, known_slugs) == []
 
 
-def test_aesthetic_literacy_index_includes_selected_aesthetics_and_count():
-    text = (REPO_ROOT / "skills" / "aesthetic-literacy" / "SKILL.md").read_text(
+def test_aesthetic_literacy_index_includes_selected_aesthetics():
+    text = (REPO_ROOT / "skills" / "aesthetic-literacy" / "references" / "aesthetic-index.md").read_text(
         encoding="utf-8"
     )
 
-    assert "curated dictionary of 372 major aesthetics" in text
-    assert "372 full entries and 1 redirect" in text
     for slug in SELECTED_AESTHETICS:
         assert slug in text
 

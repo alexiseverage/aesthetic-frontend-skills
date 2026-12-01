@@ -1,7 +1,11 @@
 import json
+import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +31,75 @@ def test_skill_local_references_exist_for_installed_users():
         assert len(text.strip()) > 200, f"reference is unexpectedly thin: {path.relative_to(REPO_ROOT)}"
 
 
+def test_installed_family_summary_matches_the_public_catalog():
+    skill = (AESTHETIC_LITERACY / "SKILL.md").read_text(encoding="utf-8")
+    manifest = json.loads(
+        (AESTHETIC_LITERACY / "references" / "aesthetic-manifest.json").read_text()
+    )
+    families = {}
+    for entry in manifest["entries"]:
+        if entry["status"] == "canonical":
+            families.setdefault(entry["family"], set()).add(entry["slug"])
+
+    table = skill.split("| Family | Full Entries | Representative Slugs |\n")[1].split("\n\n")[0]
+    listed_families = []
+    for row in table.splitlines()[1:]:
+        label, count, examples = [cell.strip() for cell in row.strip("|").split("|")]
+        family = re.sub(r"[^a-z0-9]+", "-", label.strip("*").lower())
+        listed_families.append(family)
+        assert int(count) == len(families[family]), family
+        assert examples
+        for slug in examples.split(", "):
+            assert slug.strip("`") in families[family], (slug, family)
+    assert sorted(listed_families) == sorted(families)
+
+
+@pytest.fixture
+def miniature_catalog(tmp_path):
+    scripts = tmp_path / "scripts"
+    shutil.copytree(REPO_ROOT / "scripts", scripts)
+    skill_dir = tmp_path / "skills" / "aesthetic-literacy"
+    (skill_dir / "aesthetics").mkdir(parents=True)
+    shutil.copy(AESTHETIC_LITERACY / "SKILL.md", skill_dir)
+    return skill_dir, [sys.executable, scripts / "generate_aesthetic_index.py"]
+
+
+def test_family_summary_tracks_catalog_edits_and_regenerates_reproducibly(miniature_catalog):
+    skill_dir, command = miniature_catalog
+    dictionary = skill_dir / "aesthetics"
+    for slug in ("desktop-publishing", "warm-minimalism", "quiet-luxury"):
+        shutil.copy(AESTHETIC_LITERACY / "aesthetics" / f"{slug}.md", dictionary)
+    skill = skill_dir / "SKILL.md"
+
+    subprocess.run(command, check=True)
+    summary = skill.read_text(encoding="utf-8")
+    assert "| **Digital / Internet-Native** | 1 | desktop-publishing |" in summary
+    assert "2 full entries across 2 families" in summary
+    assert "`quiet-luxury` → `warm-minimalism`" in summary
+
+    desktop = dictionary / "desktop-publishing.md"
+    desktop.write_text(
+        desktop.read_text().replace("family: digital-internet-native", "family: material-print-craft")
+    )
+    checked = subprocess.run([*command, "--check"], text=True, capture_output=True)
+    assert checked.returncode == 1
+    assert "SKILL.md is stale" in checked.stdout
+    subprocess.run(command, check=True)
+    assert "| **Material / Print Craft** | 1 | desktop-publishing |" in skill.read_text()
+
+    shutil.copy(AESTHETIC_LITERACY / "aesthetics" / "risograph.md", dictionary)
+    checked = subprocess.run([*command, "--check"], text=True, capture_output=True)
+    assert checked.returncode == 1
+    assert "SKILL.md is stale" in checked.stdout
+    subprocess.run(command, check=True)
+    regenerated = skill.read_text()
+    assert "| **Material / Print Craft** | 2 | desktop-publishing, risograph |" in regenerated
+    assert "3 full entries across 2 families" in regenerated
+    subprocess.run(command, check=True)
+    assert skill.read_text() == regenerated
+    subprocess.run([*command, "--check"], check=True)
+
+
 def test_generated_aesthetic_index_is_current():
     result = subprocess.run(
         [sys.executable, "scripts/generate_aesthetic_index.py", "--check"],
@@ -37,16 +110,69 @@ def test_generated_aesthetic_index_is_current():
     )
 
     assert result.returncode == 0, result.stdout + result.stderr
+    assert "SKILL.md is current" in result.stdout
     assert "aesthetic-index.md is current" in result.stdout
     assert "aesthetic-manifest.json is current" in result.stdout
+
+
+def test_installed_index_lists_outrun_with_its_parent_and_emphasis():
+    index = (AESTHETIC_LITERACY / "references" / "aesthetic-index.md").read_text()
+    rows = [
+        line for line in index.splitlines()
+        if line.startswith("| Outrun |")
+    ]
+    assert len(rows) == 1, "Outrun must be discoverable by its own name"
+    _, _, parent, emphasis, _ = rows[0].split("|")
+    assert parent.strip() == "`synthwave`"
+    assert "racing" in emphasis.lower() and "grid" in emphasis.lower()
+    assert "outrun" not in next(
+        line.lower() for line in index.splitlines() if line.startswith("| `synthwave` |")
+    ), "Outrun has a narrower meaning than an alias"
+
+
+def test_index_projects_a_new_variant_with_a_multiline_emphasis(miniature_catalog):
+    skill, command = miniature_catalog
+    (skill / "aesthetics" / "test-style.md").write_text(
+        "---\nslug: test-style\nlabel: Test Style\nfamily: test\n"
+        "variants:\n  - name: Night Drive\n    emphasis: |\n"
+        "      Separate A | B.\n      Align to a fixed horizon.\n---\n"
+    )
+    subprocess.run(command, check=True)
+    index = (skill / "references" / "aesthetic-index.md").read_text()
+    assert r"| Night Drive | `test-style` | Separate A \| B. Align to a fixed horizon. |" in index
+
+
+def test_custom_index_and_manifest_export_leaves_installed_skill_untouched(miniature_catalog, tmp_path):
+    skill_dir, command = miniature_catalog
+    shutil.copy(AESTHETIC_LITERACY / "aesthetics" / "risograph.md", skill_dir / "aesthetics")
+    installed_skill = (skill_dir / "SKILL.md").read_bytes()
+    index = tmp_path / "export" / "index.md"
+    manifest = tmp_path / "export" / "manifest.json"
+    export = [*command, "--index-path", index, "--manifest-path", manifest]
+
+    subprocess.run(export, check=True)
+    assert "| `risograph` |" in index.read_text()
+    assert json.loads(manifest.read_text())["fullEntryCount"] == 1
+    assert (skill_dir / "SKILL.md").read_bytes() == installed_skill
+    subprocess.run([*export, "--check"], check=True)
+
+    exported_skill = index.parent / "SKILL.md"
+    exported_skill.write_bytes(installed_skill)
+    subprocess.run([*export, "--skill-path", exported_skill], check=True)
+    assert "| **Material / Print Craft** | 1 | risograph |" in exported_skill.read_text()
+    assert (skill_dir / "SKILL.md").read_bytes() == installed_skill
 
 
 def test_generator_writes_public_manifest_and_detects_stale_output(tmp_path):
     index_path = tmp_path / "aesthetic-index.md"
     manifest_path = tmp_path / "aesthetic-manifest.json"
+    skill_path = tmp_path / "SKILL.md"
+    skill_path.write_bytes((AESTHETIC_LITERACY / "SKILL.md").read_bytes())
     command = [
         sys.executable,
         "scripts/generate_aesthetic_index.py",
+        "--skill-path",
+        str(skill_path),
         "--index-path",
         str(index_path),
         "--manifest-path",
@@ -124,3 +250,26 @@ def test_skill_workflows_prefer_dictionary_entries_over_root_research_logs():
 
     assert "references/aesthetic-index.md" in literacy
     assert "references/output-contract.md" in application
+
+
+def test_installed_discovery_links_a_shared_task_across_families():
+    refs = AESTHETIC_LITERACY / "references"
+    index = (refs / "aesthetic-index.md").read_text()
+    row = next(line for line in index.splitlines() if line.startswith("| Organize a collection |"))
+    for slug in ("early-internet", "entomological-specimen-drawers"):
+        assert f"(../aesthetics/{slug}.md)" in row
+    catalog = json.loads((refs / "aesthetic-manifest.json").read_text())
+    by_slug = {record["slug"]: record for record in catalog["entries"]}
+    collection_entries = [
+        entry for entry in catalog["entries"]
+        if "Organize a collection" in entry.get("interfaceTasks", [])
+    ]
+    collection_families = {entry["family"] for entry in collection_entries}
+    assert {"technical-institutional", "digital-internet-native"} <= collection_families
+    assert {"early-internet", "entomological-specimen-drawers"} <= {
+        entry["slug"] for entry in collection_entries
+    }
+    assert set(by_slug["desktop-publishing"]["sourceForms"]) == {
+        "Software interface", "Printed publication",
+    }
+    assert "sourceForms" not in by_slug["bauhaus"] and "interfaceTasks" not in by_slug["bauhaus"]

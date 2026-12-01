@@ -192,3 +192,27 @@ An original two-drum proofing interface can make separation, overlap and registe
 ## Dictionary Promotion Notes
 
 Retain existing slug, aliases, family and identity. Raise evidence to standard; replace restrictive styling rules with source-grounded process guidance. No new catalog entry or redirect is introduced.
+
+## Installed-skill trial — dense form
+
+> Apply Risograph to a 360px-wide community tool-loan intake form. Volunteers must enter eight inventory lines, label missing quantities and see which entries need correction. Give the developer tokens, component decisions, and an art brief for a small header image.
+
+The same editor ran the brief against two separate local installations of the literacy and application skills, copied with the Skills CLI. The first used the pre-pilot entry at `ea0c0d5`; the second used the revised entry. Each lookup selected `risograph` from the installed index. The design inputs were the installed entry and the application workflow and references. These are proposed screen treatments.
+
+### Baseline handoff excerpt
+
+“Use a cream sheet (#fff8e8), navy (#203451) for labels, pink (#fc778b) for print accents, and a multiply overlap in a header showing a pink handle crossing a navy wrench head. Keep the field backgrounds cream. Use a system sans at 16px for inputs, a 24px bold Georgia headline, 1px square ink rules and a 4px spacing unit. Keep all states still. Set each loan line on a small poster card with a number in the margin. Stack name, quantity and an explicit ‘Quantity required’ message. Mark invalid rows with a pink edge and navy error text.”
+
+### Revised handoff
+
+**Tokens.** Use Risograph in contemporary revival mode. The background and surface share warm stock `#fff8e8`. Use navy `#203451` for text, supporting copy and primary actions. Use pink `#fc778b` for the secondary ink and accent. Leave a 16px margin on each side. Set the Georgia title at 24/28px bold and the system-sans labels and values at 16/24px, regular or bold, with normal tracking. Use tabular numerals for quantities. The spacing scale is 4, 8, 12, 16, 24 and 32px. Use square corners throughout and immediate state changes (0ms, linear).
+
+**Cultural markers and art brief.** Commission two drawings of the same pair of pliers on matching artboards. Use the navy layer for one arm and pink for the other. Cross them at the pivot and let the sheet show through inside the handles. Ask for both separations and their composite. Crop around the pivot if space gets tight. Set the title and artist credit on untouched stock alongside or below the picture. Omit all-over scuffs and double-impressed lettering.
+
+**Component notes.** Set all eight records on a single sheet with navy hairline dividers. Each record starts with a navy item number beside a short pink tab. Follow with the item name, the persistent “Quantity” label, and its input. Reserve pink for navigation tabs and the illustration. Use a navy focus outline around the active control. A correction summary links directly to the affected quantity using an underlined label such as “Item 3 — enter a quantity.” Repeat that message beside the field and associate it with the input. Give the submit button a solid navy face, stock lettering and immediate pressed feedback. Keep status tags square, icons in one ink, and confirmation messages inline on the sheet.
+
+**Flags.** Pink against stock has a contrast ratio of 2.43:1. The navy number and written correction carry the information if the decorative tab is hard to see. Navy against stock is 11.87:1. Check focus and error placement in the rendered form. This light-stock direction has no dark variant or moving effects.
+
+### Editorial assessment
+
+Both responses selected the canonical entry, assigned distinct jobs to the inks and preserved readable labels. The baseline already gave the header a deliberate overlap. The revised handoff added a practical way to check the commission: inspect each pliers arm independently, then inspect the pivot in the composite. One shared sheet and repeated item numbers also let a volunteer follow a correction link back to a particular entry without scanning eight poster cards. Neither handoff attributed its token choices to historical measurement. This was an editorial comparison of proposed handoffs; the form was not built or tested with volunteers.

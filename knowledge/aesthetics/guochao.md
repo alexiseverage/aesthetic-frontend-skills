@@ -2,7 +2,7 @@
 slug: guochao
 label: Guochao
 first_researched: "2026-06-16"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: marketing/design research sources
 image_count: 0
 evidence_level: limited
@@ -24,7 +24,9 @@ aliases: ["China-chic", "guochao branding", "guochao packaging", "国潮", "Chin
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | **Palette** | lacquer red, vermilion, gold, jade, ink black, porcelain white | deep indigo and paper neutrals | red/gold flood without hierarchy is off-model |
 | **Type** | refined support type plus calligraphic/seal accents | vertical labels and script-aware bilingual balance | decorative font swapping without structure |

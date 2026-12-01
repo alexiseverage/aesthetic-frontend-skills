@@ -52,6 +52,22 @@ Name related aesthetics, redirects, subsets, and neighboring systems. State the 
 
 Translate the aesthetic into stable interface guidance: layout patterns, component styling, navigation tone, information density, imagery, iconography, and interaction conventions.
 
+## Information Structure / Interaction
+
+Include this section when reading, comparing or acting on the information depends on a relationship specific to the aesthetic.
+
+**Source observation**: Identify a documented artifact and the relationship a reader can see in it. A still can show a selected state or alignment. Claims about how a control operates need evidence of its behavior.
+
+**Proposed adaptation**: Describe a reader's action on the new surface. Say which labels, scales or records stay together and which values or states change.
+
+## Image-Making / Art Direction
+
+Omit this optional section unless the way an image is made, framed or reproduced changes a design decision. Keep the seven dimensions. Start each account on the same line as its label.
+
+**Source observation**: Identify a documented work or process and describe what the maker did. Distinguish an intentional production choice from incidental wear where the evidence allows.
+
+**Proposed adaptation**: Give an art director a commission they can execute. Specify how to make or crop the image, where to place it relative to type, and what may be left out.
+
 ## CSS Translation
 
 Provide implementation-ready CSS/design-token implications: color variables, border/radius behavior, shadows, gradients, texture techniques, grid/density rules, and reduced-motion guidance.

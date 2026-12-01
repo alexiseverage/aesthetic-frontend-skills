@@ -2,6 +2,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -307,6 +309,42 @@ def test_validate_dictionary_strict_mode_rejects_unknown_evidence_level(tmp_path
     assert "Field 'evidence_level' must be one of: limited, standard" in result.stdout
 
 
+@pytest.mark.parametrize(
+    ("section", "missing"),
+    [
+        ("", None),
+        ("## Image-Making / Art Direction\n**Source observation**: Ink on stock.\n"
+         "**Proposed adaptation**: Crop the print above its caption.\n", None),
+        ("## Image-Making / Art Direction\n**Source observation**: Ink on stock.\n"
+         "**Proposed adaptation**:  \n", "Proposed adaptation"),
+        ("## Image-Making / Art Direction\n**Proposed adaptation**: Crop the print.\n"
+         "## Other notes\n**Source observation**: An unrelated note.\n", "Source observation"),
+        ("## Information Structure / Interaction\n**Source observation**: All lanes share a ruler.\n"
+         "**Proposed adaptation**: Step to the next edge on that ruler.\n", None),
+        ("## Information Structure / Interaction\n**Proposed adaptation**: Add a service filter.\n"
+         "## Image-Making / Art Direction\n**Source observation**: Ink on stock.\n"
+         "**Proposed adaptation**: Crop the print.\n", "Source observation"),
+    ],
+)
+def test_optional_guidance_in_strict_dictionary(tmp_path: Path, section: str, missing: str | None):
+    path = write_dictionary_entry(
+        tmp_path, "print-study.md",
+        "slug: print-study\nlabel: Print Study\nfamily: test\nera: modern\naliases: []\n"
+        "status: canonical\nevidence_level: standard\nrelated: []\nsubsets: []\n",
+        VALID_DICTIONARY_BODY + "\n## Scope\n## 7-Dimension Profile\n## Related / Subsets\n"
+        "## Frontend / UI Guidance\n## CSS Translation\n## Typography / Fonts\n"
+        "## Cultural / Ethical Notes\n## Anti-Patterns\n" + section,
+    )
+
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(path))
+    if missing is None:
+        assert result.returncode == 0, result.stdout
+    else:
+        assert result.returncode == 1, result.stdout
+        heading = section.splitlines()[0].removeprefix("## ")
+        assert f"Section '{heading}' requires a non-empty '{missing}'" in result.stdout
+
+
 def test_validate_dictionary_rejects_redirect_target_that_does_not_exist(tmp_path: Path):
     write_dictionary_entry(
         tmp_path,
@@ -419,6 +457,35 @@ def test_validate_dictionary_rejects_self_redirect(tmp_path: Path):
     assert "Self-redirect: self.md field 'redirect' targets its own slug 'self'" in result.stdout
 
 
+@pytest.mark.parametrize(
+    "name",
+    ["Grid road", "Legacy name", "Alpha", "First style", "Alternative", "Beta", "Road grid"],
+)
+def test_variant_names_cannot_shadow_another_lookup(tmp_path: Path, name: str):
+    entry = write_dictionary_entry(
+        tmp_path, "alpha.md",
+        "slug: alpha\nlabel: First Style\nfamily: test\naliases: [Alternative]\n"
+        "variants:\n  - {name: Grid-Road, emphasis: Vanishing point}\n"
+        f"  - {{name: {name}, emphasis: Stable foreground}}\n",
+        VALID_DICTIONARY_BODY,
+    )
+    write_dictionary_entry(
+        tmp_path, "legacy-name.md",
+        "slug: legacy-name\nlabel: Legacy style\nfamily: test\nredirect: alpha\n",
+        "See alpha.\n",
+    )
+    write_dictionary_entry(
+        tmp_path, "beta.md",
+        "slug: beta\nlabel: Beta\nfamily: test\n"
+        "variants: [{name: Road-Grid, emphasis: Offset lanes}]\n",
+        VALID_DICTIONARY_BODY,
+    )
+    result = run_validator("validate_dictionary.py", str(entry.parent))
+    assert result.returncode == 1, result.stdout
+    assert name.casefold() in result.stdout
+    assert "alpha.md" in result.stdout and "variants[1]" in result.stdout
+
+
 def test_validate_dictionary_rejects_redirect_cycle(tmp_path: Path):
     write_dictionary_entry(
         tmp_path,
@@ -442,6 +509,30 @@ def test_validate_dictionary_rejects_redirect_cycle(tmp_path: Path):
     assert "Redirect cycle detected" in result.stdout
     assert "alpha.md field 'redirect' -> 'beta'" in result.stdout
     assert "beta.md field 'redirect' -> 'alpha'" in result.stdout
+
+
+@pytest.mark.parametrize(
+    "declaration",
+    [
+        "variants: null",
+        "variants: [Outrun]",
+        "variants: [{name: Outrun}]",
+        "variants: [{name: '!!!', emphasis: Quiet foreground}]",
+        "variants: [{name: Outrun, emphasis: ' '}]",
+        "redirect: beta\nvariants: [{name: Outrun, emphasis: Receding grid}]",
+    ],
+)
+def test_variant_requires_a_lookup_name_emphasis_and_canonical_parent(tmp_path: Path, declaration: str):
+    entry = write_dictionary_entry(
+        tmp_path, "alpha.md",
+        f"slug: alpha\nlabel: Alpha\nfamily: test\n{declaration}\n",
+        VALID_DICTIONARY_BODY,
+    )
+    write_dictionary_entry(
+        tmp_path, "beta.md", "slug: beta\nlabel: Beta\nfamily: test\n", VALID_DICTIONARY_BODY,
+    )
+    result = run_validator("validate_dictionary.py", str(entry.parent))
+    assert result.returncode == 1 and "variants" in result.stdout, result.stdout
 
 
 def test_validate_dictionary_accepts_redirect_chain_and_same_owner_identity(tmp_path: Path):

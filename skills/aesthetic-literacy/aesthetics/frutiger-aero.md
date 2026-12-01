@@ -36,22 +36,23 @@ Use Frutiger Aero for nostalgic software campaigns, environmental-tech concepts,
 
 ## Non-Negotiables
 
-**Non-negotiables**: convincing polished/glassy material hierarchy; dimensional or atmospheric depth; approachable consumer-software shapes and readable humanist typography; and a sincere, frictionless technology tone. Ecological imagery is a strong recurring branch, not an obligation for every interface. An isolated shiny button remains insufficient to establish the broader aesthetic.
+**Non-negotiables**: give the interface a source of light and make its polished surfaces catch that light at different depths. A curved glass rim can pick up the blue of distant water while framing a crisp, opaque reading pane. In a utility window the same depth can come from a softly lit frame, inset work surface and raised controls. Humanist labels keep the technology approachable in either setting.
 
 ## Connotation
 
-Frutiger Aero connotes hopeful techno-natural consumer futurism. Contemporary use is usually nostalgic quotation, but the original tone was sincere: clean software, clean water, clean skies, and approachable digital life. Keep that distinction clear; do not turn every use into meme irony.
+The period promise was that everyday technology could feel as inviting as open sky or clean water. For a contemporary revival, carry that sincerity into the copy. A weather panel can welcome someone with the first light of the day and tell them when the rain will arrive. A retrospective can use the same scene to recall the pleasure of opening a new desktop.
 
 ## Related / Subsets
 
-- `web-2-gloss` is the interface-chrome subset/neighbor: it shares shine and rounded controls but centers startup trust badges and buttons rather than nature-tech atmosphere.
+The closest confusion is `web-2-gloss`. The catalog groups the two by their visual overlap in polished mid-2000s consumer interfaces. Ask **“Should the shine make the interface feel like a sunlit place to enter, or draw people to something they can join or contribute to?”** Choose Frutiger Aero for the setting, Web 2.0 Gloss for the invitation.
+
 - `skeuomorphism` overlaps in material richness, but Frutiger Aero is atmospheric and ecological rather than object-imitation driven.
 - `y2k` is a predecessor with chrome and millennium futurism; Frutiger Aero is softer, greener, and more naturalized.
 - `vaporwave` can quote the same era as memory, but Vaporwave is ironic and melancholic where Frutiger Aero is sincere and optimistic.
 
 ## Frontend / UI Guidance
 
-Use the aesthetic as a contained theme layer: hero backgrounds, nostalgic OS-style panels, media pages, app landing sections, and playful controls. Preserve modern legibility by putting text on solid or high-contrast glass panels, limiting lens flare behind content, and keeping navigation simpler than the atmospheric background.
+On a phone-sized weather panel, let the sky show through the top and side edges of the glass frame. Give each hour, condition and temperature a shared opaque row, with the selected hour inset into that same frame. When the forecast fills the screen, crop the scenery first. A sliver of sky and its reflection on the rim can still connect the readings to the world outside.
 
 ## CSS Translation
 
@@ -63,7 +64,7 @@ Use the aesthetic as a contained theme layer: hero backgrounds, nostalgic OS-sty
 
 ## Typography / Fonts
 
-Use humanist sans-serifs such as Frutiger-like system choices, Myriad-style families, Lucida Grande, Segoe UI, Source Sans, or Noto Sans. Avoid pixel fonts, distressed type, or sharp industrial display faces; the typographic voice should stay clean, bright, and service-oriented.
+Try Segoe UI or Source Sans for both window titles and utility labels. A light, spacious title can sit on the calm part of the sky. Switch to regular or semibold on solid panes for small labels and selected values. The retrospective name alone does not identify the typeface in a period interface.
 
 ## Cultural / Ethical Notes
 

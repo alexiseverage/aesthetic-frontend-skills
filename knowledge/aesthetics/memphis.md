@@ -2,7 +2,7 @@
 slug: memphis
 label: Memphis / Post-Modern
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -20,9 +20,11 @@ aliases: ["Memphis-Milano", "Memphis Design", "Memphis Group"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
-| Palette | pastel grounds with bright primaries, black-and-white pattern, teal, pink, lemon, cobalt, and acidic contrast pairings. | laminate-like flat fills and occasional earthy postmodern neutrals. | muted tasteful harmony that removes the anti-good-taste stance. |
+| Palette | pastel grounds with bright primaries, black-and-white pattern, teal, pink, lemon, cobalt, and acidic contrast pairings. | laminate-like flat fills with an optional earthy neutral. | muted tasteful harmony that removes the anti-good-taste stance. |
 | Type | bold slab or decorative sans used as graphic object rather than invisible support. | playful oversized labels and postmodern display treatment. | anonymous corporate sans systems that drain the theatrical quality. |
 | Texture | laminate, terrazzo-like speckle, squiggle pattern, dots, zigzags, and synthetic furniture-surface cues. | paper-collage pattern overlays. | photoreal luxury materiality or grunge distress. |
 | Shape | triangles, circles, squiggles, oblique cuts, totemic furniture silhouettes, and stacked geometric interruptions. | checkerboards and toy-like object forms. | organic hand-drawn curves without geometric tension. |

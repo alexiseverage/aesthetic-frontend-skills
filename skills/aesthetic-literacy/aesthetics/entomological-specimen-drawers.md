@@ -5,6 +5,7 @@ family: technical-institutional
 era: "Historical–present collection practice"
 aliases: ["Pinned insect collection drawers","Entomological collection trays"]
 status: canonical
+interface_tasks: ["Organize a collection"]
 evidence_level: standard
 related: ["autumn-field-guide-naturalism","photographic-contact-sheet","materia-medica-collections"]
 subsets: []

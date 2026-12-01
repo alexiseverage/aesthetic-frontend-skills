@@ -2,7 +2,7 @@
 slug: airline-timetable-modernism
 label: Airline Timetable Modernism
 first_researched: "2026-11-07"
-last_updated: "2026-11-07"
+last_updated: "2026-11-30"
 source: mixed primary creators, collections and direct media
 image_count: 30
 evidence_level: standard
@@ -176,3 +176,16 @@ Swiss International can explain grid discipline, but script/serif and illustrati
 ## Research Updates
 
 2026-11-07: Initial direct-media research, deduplication, classification and author self-review. Reviewed all seven dimensions, source concentration, counterexamples, cultural boundaries and proposed-vs-observed values. No independent reviewer or platform approval is claimed. Strict catalog/profile/link checks are required before publication.
+
+## Installed-skill trial — two sailings from one pier
+
+> Create the mobile handoff for a regional ferry cooperative using Airline Timetable Modernism. At 320px, two morning sailings leave the same pier at 08:10 for different islands on different days. One sailing has a seasonal exception. Show the records and what a traveler sees after selecting Saturday.
+
+Two fresh projects each received copies of both public skills via the Skills CLI. An ephemeral read-only Codex session (GPT-6.2-sol) answered the same briefs using each installation, first with the entries at `a3a242a`, then with the revised pair. The editorial check was whether a traveler could choose between departures and still interpret an exception after selecting a day. Both answers selected Airline Timetable Modernism in nostalgic quotation and labeled the services fictional.
+
+| Handoff | Two records at 08:10 from Mill Pier | After selecting Saturday |
+| --- | --- | --- |
+| Baseline | F12 to Alder Island, Monday–Friday. F18 to Gull Island, Saturday except September. | One ruled record retained Gull Island, the departure, pier and service ID. It repeated “No Saturday sailings in September.” The edition and local-time basis remained above the list. |
+| Revised | Alder Island on Tuesdays and Thursdays. Tern Island on Saturdays, with an asterisk on the departure time. | The Tern Island record repeated “Runs Saturdays” and the adjacent key “August 14 only: departs 08:40.” The edition and local-time key stayed visible. |
+
+Both designs kept the exception intelligible on a narrow screen. The baseline spelled it out. The revision demonstrated an additional solution for a compact printed convention: the marker traveled with the time it qualified, and its definition stayed inside the filtered record. Neither answer claimed its screen values or filtering came from historical timetables. These were design handoffs. One response per revision cannot establish how often a designer would preserve the relationship.

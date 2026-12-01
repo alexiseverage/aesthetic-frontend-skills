@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -28,6 +29,34 @@ def split_frontmatter(path: Path) -> tuple[dict[str, Any] | None, str]:
 
 def is_string_list(value: Any) -> bool:
     return isinstance(value, list) and all(isinstance(item, str) for item in value)
+
+
+def normalize_identity(value: str) -> str:
+    """Normalize public names across case, whitespace, and punctuation variants."""
+    normalized = unicodedata.normalize("NFKC", value).casefold()
+    words = "".join(
+        character if character.isalnum() else " " for character in normalized
+    ).split()
+    return " ".join(words)
+
+
+def named_variants(frontmatter: dict[str, Any]) -> tuple[tuple[str, str], ...]:
+    variants = frontmatter.get("variants", [])
+    if not isinstance(variants, list):
+        raise ValueError("Field 'variants' must be an array of name/emphasis records")
+    if variants and ("redirect" in frontmatter or "superseded_by" in frontmatter):
+        raise ValueError("Only canonical entries may declare named variants")
+    result = []
+    for index, variant in enumerate(variants):
+        if not isinstance(variant, dict):
+            raise ValueError(f"Field 'variants[{index}]' requires a name and emphasis")
+        name, emphasis = variant.get("name"), variant.get("emphasis")
+        if not isinstance(name, str) or not normalize_identity(name):
+            raise ValueError(f"Field 'variants[{index}].name' requires a searchable name")
+        if not isinstance(emphasis, str) or not emphasis.strip():
+            raise ValueError(f"Field 'variants[{index}].emphasis' requires a non-empty description")
+        result.append((name.strip(), emphasis.strip()))
+    return tuple(result)
 
 
 def missing_body_markers(body: str, markers: tuple[tuple[str, tuple[str, ...]], ...]) -> list[str]:

@@ -2,7 +2,7 @@
 slug: wartime-propaganda
 label: Wartime Propaganda Poster Design
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -20,7 +20,9 @@ aliases: ["WWII Propaganda", "Propaganda Poster", "War Poster Design"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | flat red, navy, black, cream, khaki, and high-contrast patriotic or mobilization color blocks with very limited gamut. | regional variants such as Soviet red-black-white or British khaki-paper systems. | multicolor decorative abundance with no urgency or printing economy. |
 | Type | imperative sans or serif headlines, poster-scale slogans, and commanding hierarchy readable at a distance. | hand-lettered script accents in recruitment or morale variants. | subtle low-contrast body-led typography. |
@@ -38,7 +40,7 @@ No image corpus was collected for this limited-evidence pass (`image_count: 0`).
 
 Wartime propaganda poster design is a historically heavy poster-scale communication system, not a neutral visual style. The archival sources consistently emphasize persuasion, public instruction, morale-building, and state messaging under wartime conditions.
 
-Representative visual evidence favors flat color, imperative slogans, emblematic figures, and direct hierarchy built for immediate comprehension. In digital contexts it works best as hero treatment, campaign poster logic, or archival-editorial framing rather than as an all-surface UI language.
+The profile’s reading of the linked poster collections emphasizes flat color, imperative slogans, emblematic figures, and a hierarchy built for immediate comprehension. In digital contexts it works best as hero treatment, campaign poster logic, or archival-editorial framing rather than as an all-surface UI language.
 
 Ethical and usage note: this aesthetic carries obvious political and militarized baggage. Reuse should avoid laundering coercive state rhetoric into bland 'bold vintage' decoration; if borrowed, the history of persuasion, sacrifice, and propaganda must remain legible.
 

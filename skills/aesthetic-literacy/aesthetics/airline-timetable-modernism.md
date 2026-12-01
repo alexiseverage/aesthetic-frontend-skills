@@ -5,6 +5,8 @@ family: technical-institutional
 era: 1950s–1970s core; adjacent later systems
 aliases: ["Mid-century airline timetables", "Modernist airline schedules"]
 status: canonical
+source_forms: ["Printed publication"]
+interface_tasks: ["Compare values", "Find a service"]
 evidence_level: standard
 related: ["swiss-international", "mid-century-modern", "isotype", "alpine-winter-travel-posters"]
 subsets: []
@@ -36,25 +38,27 @@ Evidence: 30 qualifying unique inspected artifacts. See the [research profile](.
 
 ## Non-Negotiables
 
-**Non-negotiables**:
-
-- Clear carrier/service identity and schedule-validity information.
-- Route/index/legend navigation supporting actual timetable content.
-- Disciplined alignment and limited graphic/color roles.
+**Non-negotiables**: Give the edition an identity and a validity window. Lead the reader from a destination or route index to the matching service. Times acquire their meaning at the intersection of a route, a service day and a key. Carry those connections into every layout.
 
 ## Connotation
 
 **Mode:** nostalgic quotation.
 
-A finite, carefully prepared journey and the clarity of a printed service system. It can feel optimistic without requiring glamour or promises of effortless global access.
+An edition feels prepared for a particular season of travel. Give the operator and effective dates a prominent place, then let the schedule speak in short, matter-of-fact labels. A revised edition should be easy to distinguish at a glance.
 
 ## Related / Subsets
 
-Swiss International can explain grid discipline, but script/serif and illustration are documented counterexamples. Destination posters foreground a place and promotional scene. Timetables foreground valid services and how to find/read them. Modern flipboards are another medium and should not replace the printed schedule grammar. No new child subset is asserted; the documented branches remain prose guidance within this entry.
+Ask “Is the reader looking up which service runs on a given day, or reading material arranged on a common grid?” A route index, validity window and service key point to Airline Timetable Modernism. For a publication whose argument comes from the scale and placement of type across a grid, consider [Swiss International](swiss-international.md). A destination poster invites the trip through an image of the place.
 
 ## Frontend / UI Guidance
 
-Build a fictional seasonal service brochure with destination/day filtering, a compact timetable, expandable service notes and an add/remove itinerary. Show units, dates and time basis. On mobile, preserve column labels or convert to labeled cards; support comparison without making the entire page scroll sideways.
+For a library bookmobile serving several branches, a wide matrix can align departure times and repeat the branch names just once. On a phone, make each run a ruled record with its own destination, labeled departure, operating days and any exception in words. Let long branch names wrap. A person reading two adjacent runs should be able to decide which one serves their branch today.
+
+## Information Structure / Interaction
+
+**Source observation**: In the January 1960 KLM timetable, an alphabetical town and airport index points to table numbers. The April 1961 Lufthansa matrix sets weekday labels beside time columns and uses symbols in the schedule. The index locates the service. The key helps interpret the entry once found.
+
+**Proposed adaptation**: Keep the edition dates and time basis with the results. A day selection narrows the runs shown. Keep each surviving run's days and exception marker attached to its departure and destination. Place the matching legend beside the list or link the marker to its definition and provide a way back to that run.
 
 ## CSS Translation
 
@@ -78,7 +82,7 @@ Use a responsive content grid with `minmax(0,1fr)` and `min-width:0` on reading/
 
 ## Typography / Fonts
 
-Use the categories in the profile before choosing a specific face. The proposed system stacks above require no additional font download; they are substitutions, not claims of historical font identity. Use a licensed face for closer reproduction, verify language coverage and retain a legible fallback. Keep body text at a readable size even where source artifacts contain microprint; large expressive display type must not carry field labels or errors.
+Reserve expressive lettering for the edition title. Use tabular figures for departure columns so the reader can follow the minutes straight down the page. Give place names a text face with distinct letterforms and room for accents or multiple languages. A service symbol and its legend should use the same glyph at a readable size.
 
 ## Cultural / Ethical Notes
 

@@ -5,6 +5,7 @@ This contract is the installed-user handoff shape for `aesthetic-application`. I
 ## Inputs to resolve first
 
 - Confirmed canonical slug from `aesthetic-literacy/references/aesthetic-index.md` or a direct `aesthetics/<slug>.md` load.
+- For a named variant, record the requested name and its documented emphasis alongside that slug. Show the effect of the emphasis in the component notes for the requested surface.
 - Canonical dictionary entry loaded from `aesthetic-literacy/aesthetics/<slug>.md`.
 - Connotation mode: authentic, nostalgic quotation, ironic pastiche, or contemporary revival.
 - Platform and constraints: web/native/print, dark mode, reduced motion, and known accessibility requirements.

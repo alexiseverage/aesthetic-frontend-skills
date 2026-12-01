@@ -2,7 +2,7 @@
 slug: skate-deck-screen-print
 label: Skate Deck Screen-Print Graphics
 first_researched: "2026-09-11"
-last_updated: "2026-09-11"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -59,16 +59,18 @@ aliases: ["skateboard deck art", "deck graphics", "spot-color deck print", "skat
   - **URL:** https://nhsskatedirect.com/blogs/nhs-skate-direct/who-is-jim-phillips-santa-cruz-graphic-artist
   - **Accessed:** 2026-09-11
   - **Source type:** practitioner / brand
-  - **Supports:** Jim Phillips as NHS art director, Screaming Hand and Classic Dot logos, thousands of decks/stickers
+  - **Supports:** Jim Phillips as NHS art director, Screaming Hand and Classic Dot logos, and his work across decks and stickers
   - **Evidence classification:** source-supported
   - **Rights / license:** all rights reserved
   - **Handling:** linked only
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
-| Palette | flat spot colors, one ink per screen; high-saturation primaries and secondaries; limited ink count (2–6) | halftone blends to fake gradients; simulated-process CMYK for photographic art | full continuous-tone photographic color without print separation |
+| Palette | flat spot colors, one ink per screen; high-saturation primaries and secondaries; try 2–6 inks for the interface palette | halftone blends to fake gradients; simulated-process CMYK for photographic art | full continuous-tone photographic color without print separation |
 | Type | bold custom logotypes, hand-drawn lettering, brand wordmarks as the graphic itself | outlined/contoured display lettering, comic/psychedelic letterforms | refined editorial serif body text |
 | Texture | screen-print ink on wood grain; visible halftone dot patterns; slight ink bleed and misregistration | underbase white layer under color; wood grain showing through | perfectly smooth digital vector finish |
 | Shape | the deck silhouette (popsicle / shaped) as the composition frame; centered or full-bleed graphic | skulls, monsters, hot-rod and surf motifs, brand marks | rounded friendly product-card geometry |
@@ -84,7 +86,7 @@ No image corpus was collected for this limited-evidence pass (`image_count: 0`).
 
 Skate deck screen-print graphics are best understood as a print-process system, not a subject-matter genre. The defining constraint is the screen-print method itself: each color is a separate screen, ink is mixed to match a spot color, and the graphic is built from a small number of flat, separated inks rather than continuous tone. This produces the aesthetic's signature look — flat saturated color, visible halftone dots where gradients are faked, and the wood grain of the deck showing through the ink.
 
-The composition grammar is the deck silhouette. Graphics are designed to fill a popsicle or shaped deck, with the brand logotype often functioning as the graphic itself (1970s logo decks) before illustration took over in the 1980s under artists like Jim Phillips (Santa Cruz) and Vernon Courtlandt Johnson (Powell Peralta). The iconography draws on punk/skate-punk culture — skulls, monsters, hot-rod and surf motifs — with a direct lineage to Ed Roth and 1960s psychedelic rock poster art.
+The composition grammar is the deck silhouette. The Daily Board describes 1970s decks where a logotype supplied the whole graphic and 1980s illustrated decks by artists including Jim Phillips (Santa Cruz) and Vernon Courtlandt Johnson (Powell Peralta). The iconography draws on punk/skate-punk culture — skulls, monsters, hot-rod and surf motifs — with a direct lineage to Ed Roth and 1960s psychedelic rock poster art.
 
 For frontend translation, the useful rules are: a limited spot-color palette (2–6 inks), flat fills with halftone texture for any gradient, a strong single dominant graphic, and a silhouette-shaped composition frame. The result should read as ink on a physical surface, not as a clean vector illustration.
 
