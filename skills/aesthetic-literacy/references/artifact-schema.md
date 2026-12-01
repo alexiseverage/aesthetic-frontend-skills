@@ -63,6 +63,10 @@ Canonical entries should include or preserve these sections/labels:
 - `## Cultural / Ethical Notes`
 - `## Anti-Patterns`
 
+## Optional application guidance
+
+Use `## Image-Making / Art Direction` when producing or placing an image matters to the aesthetic. Within it, give a concrete `**Source observation**:` and a separate `**Proposed adaptation**:`, each beginning on its labeled line. The first describes documented practice. The second gives a decision for the new product. Entries may omit the whole section.
+
 ## Hot-path rule
 
 For normal app-design work, load the canonical entry first and stay there unless the user explicitly asks for research depth. Do not load root research logs for routine token generation, CSS translation, or component styling. Root research resources are maintainer/provenance resources, not the default installed-user path.
