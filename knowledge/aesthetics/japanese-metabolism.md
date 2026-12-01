@@ -2,7 +2,7 @@
 slug: japanese-metabolism
 label: Japanese Metabolism
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,7 +21,9 @@ Evidence is limited because this repository update synthesized authoritative tex
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
 | Palette | concrete gray, off-white capsules, black shadow lines, steel, traffic orange, blueprint cyan, sea/sky blue, and technical warning accents; palettes should feel infrastructural, not neon sci-fi. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | technical sans-serif labels, architectural drawing annotations, Japanese/English bilingual context where appropriate, numbered capsules, module IDs, and planning diagrams; avoid fake Japanese styling. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |

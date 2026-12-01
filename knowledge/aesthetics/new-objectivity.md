@@ -2,7 +2,7 @@
 slug: new-objectivity
 label: New Objectivity / Neue Sachlichkeit
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -22,7 +22,9 @@ Evidence is limited because this repository update synthesized authoritative tex
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
 | Palette | muted urban neutrals, tobacco brown, newsprint gray, black ink, sickly green, brick red, cream paper, and low-saturation flesh tones; contrast is hard but not glamorous. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | functional serif or grotesk captions, newspaper columns, case-file labels, sober exhibition text, typewriter or bureaucratic forms where appropriate; avoid heroic propaganda lettering. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
@@ -38,11 +40,11 @@ No image corpus was collected for this limited-evidence pass. The source links i
 
 ## Historical / Origin Notes
 
-New Objectivity emerged in Germany after World War I as artists rejected Expressionism for sober, often satirical realism attentive to war trauma, social inequality, bureaucracy, and urban modernity.
+New Objectivity emerged in Germany after World War I as artists rejected Expressionism for sober realism. Artists used satire to address war trauma, social inequality, bureaucracy, and urban modernity.
 
 ## Notable practitioners, artifacts, regions, or institutions
 
-- Primary context: New Objectivity emerged in Germany after World War I as artists rejected Expressionism for sober, often satirical realism attentive to war trauma, social inequality, bureaucracy, and urban modernity.
+- Primary context: New Objectivity emerged in Germany after World War I as artists rejected Expressionism for sober realism. Artists used satire to address war trauma, social inequality, bureaucracy, and urban modernity.
 - UI translation should cite the movement by name and preserve its social, geographic, or institutional frame rather than generalizing it into a loose visual mood.
 - Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
 

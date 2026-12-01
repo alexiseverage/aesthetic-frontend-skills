@@ -2,7 +2,7 @@
 slug: personal-homepage-builder
 label: Personal Homepage Builder / Site-Builder Wizard
 first_researched: "2026-09-11"
-last_updated: "2026-09-11"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -46,7 +46,9 @@ aliases: ["site builder wizard", "GeoCities PageBuilder", "homepage builder UI",
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | system-gray wizard chrome, muted dialog colors | bright clip-art and background-picker swatches | flat modern UI |
 | Type | small system sans-serif for dialog labels and buttons | clip-art lettering, decorative fonts | large display typography |

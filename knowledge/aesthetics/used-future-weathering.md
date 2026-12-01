@@ -2,7 +2,7 @@
 slug: used-future-weathering
 label: Used-Future / Lived-In Sci-Fi Weathering
 first_researched: "2026-09-11"
-last_updated: "2026-09-11"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -46,7 +46,9 @@ aliases: ["used future", "lived-in sci-fi", "prop weathering", "weathered sci-fi
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | muted, desaturated earth and metal tones; grime-darkened surfaces; restrained accent color | warm rust, oil-stain browns, faded paint | clean saturated sci-fi primaries |
 | Type | utilitarian stencil and industrial marking; worn signage lettering | serial-number and hazard-label typography | polished futuristic display type |

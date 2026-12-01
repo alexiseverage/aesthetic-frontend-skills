@@ -2,7 +2,7 @@
 slug: browser-chrome-netscape
 label: Browser Chrome / Netscape-Era Browser UI
 first_researched: "2026-09-11"
-last_updated: "2026-09-11"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -19,7 +19,7 @@ aliases: ["netscape chrome", "90s browser frame", "browser chrome", "throbber er
   - **URL:** https://en.wikipedia.org/wiki/Netscape_Navigator
   - **Accessed:** 2026-09-11
   - **Source type:** institutional / tertiary
-  - **Supports:** Netscape Navigator as dominant 1990s browser (1994–late 1990s), flagship of Netscape Communications
+  - **Supports:** Netscape Navigator as the flagship browser of Netscape Communications in the 1990s
   - **Evidence classification:** source-supported
   - **Rights / license:** CC BY-SA
   - **Handling:** linked only
@@ -39,7 +39,7 @@ aliases: ["netscape chrome", "90s browser frame", "browser chrome", "throbber er
   - **URL:** https://www.slashgear.com/1353587/history-netscape-navigator-web-browser-explained
   - **Accessed:** 2026-09-11
   - **Source type:** secondary / journalism
-  - **Supports:** Netscape released December 1994; over 75% market share at 1996 height; early browsers were text-based with no images
+  - **Supports:** December 1994 release of Netscape Navigator and its role in the mid-1990s browser market
   - **Evidence classification:** source-supported
   - **Rights / license:** all rights reserved
   - **Handling:** linked only
@@ -56,7 +56,9 @@ aliases: ["netscape chrome", "90s browser frame", "browser chrome", "throbber er
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | gray chrome, beveled gray toolbars, muted system colors | purple/teal Netscape brand accents, blue hyperlink text | flat modern neutral UI |
 | Type | small system sans-serif for toolbar labels and status text | monospace in location/status fields | large display typography |

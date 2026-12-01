@@ -2,7 +2,7 @@
 slug: polish-poster-school
 label: Polish Poster School
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,9 +21,11 @@ Evidence is limited because this Kanban pass synthesized authoritative text sour
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
-| Palette | limited but theatrical: soot black, paper cream, blood red, bruised purple, mustard, cyan, or acidic single accents; color often behaves like ink or gouache rather than flat brand fill. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
+| Palette | limited but theatrical: soot black, paper cream, blood red, bruised purple, mustard, cyan, or acidic single accents; give the color the surface of ink or gouache. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | hand-rendered lettering, distorted serif/sans hybrids, uneven baseline, integrated title-image composition; type is part of the illustration, not a separate caption layer. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Texture | lithographic grain, brush drag, overprint, torn paper, scumbled paint, dry ink edges, and poster paste weathering. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Shape | symbolic figures, masks, eyes, hands, animals, silhouettes, theatrical props, and surreal juxtapositions; composition can be asymmetrical and psychologically charged. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |

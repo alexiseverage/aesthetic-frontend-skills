@@ -2,7 +2,7 @@
 slug: material-design
 label: Material Design
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed
 image_count: 0
 evidence_level: limited
@@ -23,7 +23,9 @@ aliases: ["Material", "Material UI", "MDL"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | structured theme colors, clear role-based accents, strong surface/content separation | tonal palettes, dynamic color variants, Android-system alignment | arbitrary decorative palettes that ignore component semantics |
 | Type | systematized UI hierarchy, legible sans labels, predictable scale ramps | tabular utility text, compact metadata, app-bar titles | highly expressive display type driving core app structure |
@@ -56,7 +58,7 @@ Anti-patterns for implementation: copying card shadows without adopting hierarch
 
 - `flat-design` — Flat Design helped normalize simplification, but Material reintroduces controlled depth, motion, and system doctrine.
 - `skeuomorphism` — Material avoids photoreal mimicry while still preserving affordance through elevation and state logic.
-- `neumorphism` — both use depth cues, but Material’s depth is standardized and scalable where Neumorphism’s is ambient and often fragile.
+- `neumorphism` — both use depth cues, but Material’s depth is standardized and scalable where Neumorphism’s ambient shading can lose definition at low contrast.
 
 ## Research Updates
 

@@ -2,7 +2,7 @@
 slug: suprematism
 label: Suprematism
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -21,13 +21,15 @@ Evidence is limited because this Kanban pass synthesized authoritative text sour
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Variations and limits |
 |---|---|---|---|
-| Palette | white ground with black, red, blue, and yellow in pure geometric blocks; color should read as absolute form, not atmosphere. | off-white and sparse secondary accents are common. | expanded palettes can appear in derivative works, but the movement’s authority comes from strict reduction. |
+| Palette | white ground with black, red, blue, and yellow in pure geometric blocks; color should read as absolute form, not atmosphere. | Off-white can preserve the open ground when a secondary accent is needed. | expanded palettes can appear in derivative works, but the movement’s authority comes from strict reduction. |
 | Type | minimal or absent; when present, typography should remain spare and subordinate to floating geometry. | clean sans labels may appear in didactic or exhibition contexts. | expressive lettering generally interrupts the intended abstraction. |
 | Texture | flat matte surface and minimal material cue; the pictorial field should feel conceptually weightless. | slight paper or paint evidence may appear but should not dominate. | tactile craft richness conflicts with the dematerialized ambition. |
-| Shape | squares, rectangles, circles, crosses, bars, and angled planar forms suspended in white space. | diagonal placement and spatial imbalance are common. | figurative imagery should remain absent or deeply suppressed. |
-| Motion | hovering, tilting, drifting planar movement rather than narrative action; motion should suggest pure relation and balance. | slow geometric reconfiguration is common in digital translation. | busy cinematic motion or literal object animation breaks the abstraction. |
+| Shape | squares, rectangles, circles, crosses, bars, and angled planar forms suspended in white space. | A diagonal or an off-center form can hold the composition in tension. | figurative imagery should remain absent or deeply suppressed. |
+| Motion | hovering, tilting, drifting planar movement rather than narrative action; motion should suggest pure relation and balance. | For a state change, try shifting the balance between two planes slowly. | busy cinematic motion or literal object animation breaks the abstraction. |
 | Spatial | white void, sparse composition, and object spacing that foreground relation between forms more than environment. | poster and interface applications may introduce gentle grid structure for readability. | digital implementations may borrow the geometry while preserving emptiness and tension. |
 | Cultural markers | Kazimir Malevich, Russian avant-garde, pure feeling, non-objective art, Black Square, post-1913 abstraction. | early twentieth-century radical abstraction remains the core frame. | calling any minimal geometric layout “suprematist” dilutes the philosophical specificity. |
 

@@ -2,7 +2,7 @@
 slug: italian-radical-design
 label: Italian Radical Design
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
@@ -22,9 +22,11 @@ Evidence is limited because this repository update synthesized authoritative tex
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+The table interprets the written sources and proposes ways to adapt their subject to an interface.
+
+| Dimension | Design interpretation | Optional variation | UI adaptation |
 |---|---|---|---|
-| Palette | acid laminates, plastic brights, black-and-white grids, chrome, primary red/yellow/blue, synthetic orange, fuchsia, and flat poster contrasts; color often behaves as critique rather than harmonious décor. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
+| Palette | acid laminates, plastic brights, black-and-white grids, chrome, primary red/yellow/blue, synthetic orange, fuchsia, and flat poster contrasts; a deliberately discordant palette can carry the design’s critique. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Type | bold sans-serif captions, manifesto typography, catalog labels, pop-store signage, and diagram annotations; type can be blunt, didactic, and exhibition-like. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Texture | plastic laminate, vinyl, inflatable PVC, mirrored foil, cheap synthetic upholstery, printed grids, collage cutouts, and showroom surfaces that expose their commodity status. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Shape | inflatable blobs, modular sofas, gridded megastructures, anti-ergonomic furniture, chunky primitives, arches used ironically, and domestic objects scaled into architectural propositions. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |

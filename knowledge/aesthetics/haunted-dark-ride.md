@@ -2,7 +2,7 @@
 slug: haunted-dark-ride
 label: Haunted Dark Ride
 first_researched: "2026-08-02"
-last_updated: "2026-08-02"
+last_updated: "2026-11-30"
 source: user-provided-candidate-list
 image_count: 0
 evidence_level: limited
@@ -14,9 +14,11 @@ aliases: ["haunted-house ride", "dark ride horror"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical | Common | Variant |
+The expansion brief and dictionary entry supply these design choices. The profile has no independent artifact sample.
+
+| Dimension | Starting point | Supporting treatment | Adaptation |
 |---|---|---|---|
-| Palette | Source-artifact colors and accessible seasonal contrast. | Accent colors reserved for stamps, labels, warnings, or route markers. | Simplified high-contrast UI themes. |
+| Palette | Choose colors for the material named in the brief and preserve readable contrast. | Accent colors reserved for stamps, labels, warnings, or route markers. | Simplified high-contrast UI themes. |
 | Type | Artifact-specific display lettering paired with readable body text. | Label, ticket, classroom, map, retail, or instruction-sheet captions. | System-font approximations when custom type licensing is unclear. |
 | Texture | Material traces from paper, chalk, plastic, photo, crate, ticket, or print process. | Low-opacity procedural texture that preserves readability. | Flat production variants for dense interfaces. |
 | Shape | Native artifact shapes such as tags, cards, maps, placards, cutouts, boards, labels, or ledgers. | Borders and dividers that echo the source medium. | Modern component radii when usability requires restraint. |

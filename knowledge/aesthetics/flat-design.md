@@ -2,7 +2,7 @@
 slug: flat-design
 label: Flat Design
 first_researched: "2026-07-15"
-last_updated: "2026-07-15"
+last_updated: "2026-11-30"
 source: mixed
 image_count: 0
 evidence_level: limited
@@ -12,7 +12,7 @@ aliases: ["flat UI", "metro-inspired", "Flat 2.0"]
 
 # Flat Design
 
-> Origin: A minimalist interface language that reduces ornament, surface simulation, and photoreal depth in favor of simple shapes, color fields, and legible hierarchy. Provenance is strong for flat design as a widely used GUI style; current product guidance should still distinguish disciplined reduction from oversimplified affordance loss.
+> Origin: A minimalist interface language that reduces ornament, surface simulation, and photoreal depth in favor of simple shapes, color fields, and legible hierarchy. Provenance is strong for flat design as a GUI style; current product guidance should still distinguish disciplined reduction from oversimplified affordance loss.
 
 ## Source / Evidence Links
 
@@ -23,7 +23,9 @@ aliases: ["flat UI", "metro-inspired", "Flat 2.0"]
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+The table brings together source context and proposed design treatments. The profile supplies no measured trait frequencies.
+
+| Dimension | Design interpretation | Supporting details | Treatments to avoid |
 |---|---|---|---|
 | Palette | clean solid color fields, reduced gradients, simple accent/background separation | Microsoft/Metro-like bright blocks, pastel brand systems, monochrome utility palettes | faux-material gloss or heavy texture simulating physical surfaces |
 | Type | clear sans-serif hierarchy, strong scale contrast, large labels replacing decorative chrome | icon-plus-label systems, bold section headers, tabular utility text | ornamental type carrying interaction cues by itself |
@@ -37,7 +39,7 @@ aliases: ["flat UI", "metro-inspired", "Flat 2.0"]
 
 No dedicated image corpus was collected during this pass. The profile is grounded in one encyclopedia summary, one design article, and accessibility references instead:
 
-1. [https://en.wikipedia.org/wiki/Flat_design] — concise overview identifying flat design as a minimalist language commonly used in GUIs.
+1. [https://en.wikipedia.org/wiki/Flat_design] — concise overview identifying flat design as a minimalist language used in GUIs.
 2. [https://blog.logrocket.com/ux-design/flat-design/] — directly frames flat design’s history, relevance, benefits, and drawbacks in current UX work.
 3. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline for preserving readability when ornament is removed and color takes on more communicative work.
 4. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — baseline for keeping motion functional rather than compensatory.
