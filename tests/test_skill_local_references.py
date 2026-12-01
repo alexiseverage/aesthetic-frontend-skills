@@ -228,3 +228,26 @@ def test_skill_workflows_prefer_dictionary_entries_over_root_research_logs():
 
     assert "references/aesthetic-index.md" in literacy
     assert "references/output-contract.md" in application
+
+
+def test_installed_discovery_links_a_shared_task_across_families():
+    refs = AESTHETIC_LITERACY / "references"
+    index = (refs / "aesthetic-index.md").read_text()
+    row = next(line for line in index.splitlines() if line.startswith("| Organize a collection |"))
+    for slug in ("early-internet", "entomological-specimen-drawers"):
+        assert f"(../aesthetics/{slug}.md)" in row
+    catalog = json.loads((refs / "aesthetic-manifest.json").read_text())
+    by_slug = {record["slug"]: record for record in catalog["entries"]}
+    collection_entries = [
+        entry for entry in catalog["entries"]
+        if "Organize a collection" in entry.get("interfaceTasks", [])
+    ]
+    collection_families = {entry["family"] for entry in collection_entries}
+    assert {"technical-institutional", "digital-internet-native"} <= collection_families
+    assert {"early-internet", "entomological-specimen-drawers"} <= {
+        entry["slug"] for entry in collection_entries
+    }
+    assert set(by_slug["desktop-publishing"]["sourceForms"]) == {
+        "Software interface", "Printed publication",
+    }
+    assert "sourceForms" not in by_slug["bauhaus"] and "interfaceTasks" not in by_slug["bauhaus"]

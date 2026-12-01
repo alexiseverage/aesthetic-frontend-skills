@@ -9,6 +9,7 @@ aliases:
   - early Mac aesthetic
   - PageMaker aesthetic
 status: canonical
+source_forms: ["Printed publication", "Software interface"]
 evidence_level: standard
 related:
   - 8-bit-pixel

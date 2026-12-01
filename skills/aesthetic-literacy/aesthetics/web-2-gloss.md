@@ -5,6 +5,8 @@ family: digital-internet-native
 era: 2004–2009
 aliases: ["Web 2.0 design", "beta aesthetic"]
 status: canonical
+source_forms: ["Software interface"]
+interface_tasks: ["Invite sign-up"]
 evidence_level: limited
 related: ["frutiger-aero", "y2k", "skeuomorphism", "flat-design"]
 subsets: []

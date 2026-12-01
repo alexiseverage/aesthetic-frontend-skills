@@ -115,7 +115,7 @@ For installed users, start with the skill-local index at `references/aesthetic-i
 Do not load root research logs for normal app-design workflows. Root `knowledge/aesthetics/` resources are provenance, maintenance, or research materials; use them only when the user explicitly asks for provenance, maintenance, or research detail, or when a canonical entry flags uncertainty that must be source-checked.
 
 Skill-local references for installed users:
-- `references/aesthetic-index.md` — generated lookup by slug, label, family, alias, redirect, or named variant
+- `references/aesthetic-index.md` — generated lookup by slug, label, family, alias, redirect, or named variant. The discovery tables group reviewed entries by source form and interface task.
 - `references/artifact-schema.md` — compact artifact model and canonical-entry schema
 - `references/canonical-entry-example.md` — copyable canonical-entry shape
 

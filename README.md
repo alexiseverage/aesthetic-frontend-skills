@@ -168,7 +168,7 @@ Public identity validation normalizes case, whitespace, and punctuation across s
 
 A named variant must have a unique normalized name even within its own entry, so a request cannot select both a general alias and a narrower emphasis. Canonical subset links still select independent entries.
 
-The versioned `aesthetic-manifest.json` is the public machine-readable integration contract. Its top-level counts and sorted `entries` expose only stable catalog fields: slug, label, family, status, aliases, and redirect target when applicable. Consumers should use `schemaVersion` when adapting to future contract changes. Research notes, source logs, and maintainer environment state are intentionally excluded.
+The versioned `aesthetic-manifest.json` is the public machine-readable integration contract. Its top-level counts and sorted `entries` expose slug, label, family, status, aliases, and redirect target when applicable. In version 1, reviewed entries can also include optional arrays of display terms in `sourceForms` and `interfaceTasks`. A missing facet has no reviewed assignments. Consumers should use `schemaVersion` when adapting to future contract changes. Research notes, source logs, and maintainer environment state are intentionally excluded.
 
 See [`skills/aesthetic-literacy/references/artifact-schema.md`](skills/aesthetic-literacy/references/artifact-schema.md) for the compact installed-user schema reference.
 

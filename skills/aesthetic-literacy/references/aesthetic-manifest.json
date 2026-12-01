@@ -121,6 +121,13 @@
       "aliases": [
         "Mid-century airline timetables",
         "Modernist airline schedules"
+      ],
+      "sourceForms": [
+        "Printed publication"
+      ],
+      "interfaceTasks": [
+        "Compare values",
+        "Find a service"
       ]
     },
     {
@@ -1070,6 +1077,10 @@
         "Macintosh Bitmap Era",
         "early Mac aesthetic",
         "PageMaker aesthetic"
+      ],
+      "sourceForms": [
+        "Printed publication",
+        "Software interface"
       ]
     },
     {
@@ -1195,6 +1206,12 @@
       "status": "canonical",
       "aliases": [
         "webcore"
+      ],
+      "sourceForms": [
+        "Personal homepage"
+      ],
+      "interfaceTasks": [
+        "Organize a collection"
       ]
     },
     {
@@ -1276,6 +1293,9 @@
       "aliases": [
         "Pinned insect collection drawers",
         "Entomological collection trays"
+      ],
+      "interfaceTasks": [
+        "Organize a collection"
       ]
     },
     {
@@ -2071,6 +2091,12 @@
       "status": "canonical",
       "aliases": [
         "Digital timing waveform viewers"
+      ],
+      "sourceForms": [
+        "Software interface"
+      ],
+      "interfaceTasks": [
+        "Compare values"
       ]
     },
     {
@@ -2944,6 +2970,9 @@
         "riso-print",
         "riso aesthetic",
         "spot-color print"
+      ],
+      "sourceForms": [
+        "Print process"
       ]
     },
     {
@@ -3772,6 +3801,12 @@
       "aliases": [
         "Web 2.0 design",
         "beta aesthetic"
+      ],
+      "sourceForms": [
+        "Software interface"
+      ],
+      "interfaceTasks": [
+        "Invite sign-up"
       ]
     },
     {
