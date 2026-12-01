@@ -130,7 +130,7 @@ Work through all 7 dimensions. Every decision must be an implementable value:
 | Dimension | Required output |
 |---|---|
 | **Palette** | Hex values with role assignment (background, surface, primary, secondary, accent) |
-| **Typography** | Font family names (or type category if font is not specified), weights, sizes, tracking, line-height |
+| **Typography** | Family and fallback stack, weight, size, line height, tracking and casing for each text role the surface uses |
 | **Texture** | CSS property + value (or "none") |
 | **Shape** | Border-radius values (px), geometry style note |
 | **Motion** | Duration range (ms), easing (named or cubic-bezier), preferred animation type |
@@ -160,7 +160,7 @@ Produce all 4 output sections below.
 
 ### 1. Token Specification
 
-A flat, system-agnostic table of all token values covering Color (7 tokens), Typography (8 tokens), Shape (3), Motion (3), Spacing (6), and Layout (4 optional). Translate into your project's token system (CSS custom properties, Tailwind config, DTCG JSON, Sass variables, Swift/Android tokens, etc.).
+A flat, system-agnostic table of all token values covering Color (7 tokens), Typography (by text role), Shape (3), Motion (3), Spacing (6), and Layout (4 optional). Translate into your project's token system (CSS custom properties, Tailwind config, DTCG JSON, Sass variables, Swift/Android tokens, etc.).
 
 Load [references/token-template.md](references/token-template.md) for the full blank template with all token names, categories, and notes.
 
