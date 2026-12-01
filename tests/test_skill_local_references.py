@@ -5,6 +5,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 AESTHETIC_LITERACY = REPO_ROOT / "skills" / "aesthetic-literacy"
@@ -52,19 +54,23 @@ def test_installed_family_summary_matches_the_public_catalog():
     assert sorted(listed_families) == sorted(families)
 
 
-def test_family_summary_tracks_catalog_edits_and_regenerates_reproducibly(tmp_path):
-    # Exercise the ordinary CLI inside an isolated miniature catalog.
+@pytest.fixture
+def miniature_catalog(tmp_path):
     scripts = tmp_path / "scripts"
     shutil.copytree(REPO_ROOT / "scripts", scripts)
     skill_dir = tmp_path / "skills" / "aesthetic-literacy"
+    (skill_dir / "aesthetics").mkdir(parents=True)
+    shutil.copy(AESTHETIC_LITERACY / "SKILL.md", skill_dir)
+    return skill_dir, [sys.executable, scripts / "generate_aesthetic_index.py"]
+
+
+def test_family_summary_tracks_catalog_edits_and_regenerates_reproducibly(miniature_catalog):
+    skill_dir, command = miniature_catalog
     dictionary = skill_dir / "aesthetics"
-    dictionary.mkdir(parents=True)
     for slug in ("desktop-publishing", "warm-minimalism", "quiet-luxury"):
         shutil.copy(AESTHETIC_LITERACY / "aesthetics" / f"{slug}.md", dictionary)
     skill = skill_dir / "SKILL.md"
-    shutil.copy(AESTHETIC_LITERACY / "SKILL.md", skill)
 
-    command = [sys.executable, scripts / "generate_aesthetic_index.py"]
     subprocess.run(command, check=True)
     summary = skill.read_text(encoding="utf-8")
     assert "| **Digital / Internet-Native** | 1 | desktop-publishing |" in summary
@@ -124,21 +130,37 @@ def test_installed_index_lists_outrun_with_its_parent_and_emphasis():
     ), "Outrun has a narrower meaning than an alias"
 
 
-def test_index_projects_a_new_variant_with_a_multiline_emphasis(tmp_path):
-    scripts = tmp_path / "scripts"
-    shutil.copytree(REPO_ROOT / "scripts", scripts)
-    skill = tmp_path / "skills" / "aesthetic-literacy"
-    dictionary = skill / "aesthetics"
-    dictionary.mkdir(parents=True)
-    shutil.copy(AESTHETIC_LITERACY / "SKILL.md", skill)
-    (dictionary / "test-style.md").write_text(
+def test_index_projects_a_new_variant_with_a_multiline_emphasis(miniature_catalog):
+    skill, command = miniature_catalog
+    (skill / "aesthetics" / "test-style.md").write_text(
         "---\nslug: test-style\nlabel: Test Style\nfamily: test\n"
         "variants:\n  - name: Night Drive\n    emphasis: |\n"
         "      Separate A | B.\n      Align to a fixed horizon.\n---\n"
     )
-    subprocess.run([sys.executable, scripts / "generate_aesthetic_index.py"], check=True)
+    subprocess.run(command, check=True)
     index = (skill / "references" / "aesthetic-index.md").read_text()
     assert r"| Night Drive | `test-style` | Separate A \| B. Align to a fixed horizon. |" in index
+
+
+def test_custom_index_and_manifest_export_leaves_installed_skill_untouched(miniature_catalog, tmp_path):
+    skill_dir, command = miniature_catalog
+    shutil.copy(AESTHETIC_LITERACY / "aesthetics" / "risograph.md", skill_dir / "aesthetics")
+    installed_skill = (skill_dir / "SKILL.md").read_bytes()
+    index = tmp_path / "export" / "index.md"
+    manifest = tmp_path / "export" / "manifest.json"
+    export = [*command, "--index-path", index, "--manifest-path", manifest]
+
+    subprocess.run(export, check=True)
+    assert "| `risograph` |" in index.read_text()
+    assert json.loads(manifest.read_text())["fullEntryCount"] == 1
+    assert (skill_dir / "SKILL.md").read_bytes() == installed_skill
+    subprocess.run([*export, "--check"], check=True)
+
+    exported_skill = index.parent / "SKILL.md"
+    exported_skill.write_bytes(installed_skill)
+    subprocess.run([*export, "--skill-path", exported_skill], check=True)
+    assert "| **Material / Print Craft** | 1 | risograph |" in exported_skill.read_text()
+    assert (skill_dir / "SKILL.md").read_bytes() == installed_skill
 
 
 def test_generator_writes_public_manifest_and_detects_stale_output(tmp_path):

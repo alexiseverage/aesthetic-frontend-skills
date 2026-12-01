@@ -162,7 +162,7 @@ Each canonical aesthetic entry is designed to be small enough for routine agent 
 - The body covers the 7-dimension profile: palette, type, texture, shape, motion, spatial conventions, and cultural markers.
 - Entries include non-negotiables, connotation guidance, related/subset notes, frontend/UI guidance, CSS translation notes, typography/font guidance, cultural/ethical notes, and anti-patterns.
 - Redirect entries point older or superseded terms to the canonical slug.
-- `scripts/generate_aesthetic_index.py` renders both the installed-user Markdown index and the JSON manifest from the same dictionary frontmatter records. `python3 scripts/generate_aesthetic_index.py --check` verifies both artifacts and fails if either is missing or stale.
+- `scripts/generate_aesthetic_index.py` reads dictionary frontmatter to update the family summary in `skills/aesthetic-literacy/SKILL.md`, the installed Markdown index, and the public JSON manifest. Run `python3 scripts/generate_aesthetic_index.py --check` to verify that all three are current. To export the index and manifest elsewhere, supply `--index-path` and `--manifest-path`. Include `--skill-path` to refresh the summary in a copy of the literacy skill as well.
 
 Public identity validation normalizes case, whitespace, and punctuation across slugs, labels, and aliases. A name may appear more than once only when every occurrence resolves through redirects to the same canonical entry; collisions across different canonical owners fail validation. Redirect chains must terminate at a canonical entry and cannot contain self-redirects or cycles.
 
@@ -189,7 +189,7 @@ npx skills add . -l --full-depth
 - `make doctor` for repository structure and executable-script checks.
 - `make validate` for strict profile and dictionary validation, plus skill metadata, trigger fixtures, generated index, and link validation.
 - `make audit` for strict dictionary/profile consistency and target-schema auditing.
-- `make generated` for Markdown index and JSON manifest freshness.
+- `make generated` for family summary, Markdown index, and JSON manifest freshness.
 - `make test` for the pytest regression suite.
 
 Trigger-selection fixtures live in `tests/trigger-evals/`. Each public skill listed in `skills.sh.json` must have one JSON fixture with positive and negative examples.
@@ -203,7 +203,7 @@ The catalog pilot records which changes helped a designer choose between neighbo
 3. Before creating or updating a research profile, load [`docs/schemas/aesthetic-profile.schema.json`](docs/schemas/aesthetic-profile.schema.json); the JSON schema is the source of truth for profile frontmatter.
 4. Add or update canonical entries under `skills/aesthetic-literacy/aesthetics/` and research profiles under `knowledge/aesthetics/`.
 5. Keep root `knowledge/aesthetics/` notes source-grounded and maintainer-focused; do not rely on them for routine installed-user workflows.
-6. Regenerate the installed-user index and public JSON manifest after dictionary changes:
+6. Regenerate the literacy skill’s family summary, the installed index, and the public JSON manifest after dictionary changes.
 
    ```bash
    python3 scripts/generate_aesthetic_index.py

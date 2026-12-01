@@ -263,17 +263,19 @@ def main() -> None:
     parser.add_argument(
         "--check", action="store_true", help="fail if any generated artifact is stale"
     )
-    parser.add_argument("--skill-path", type=Path, default=SKILL_PATH, help=argparse.SUPPRESS)
-    parser.add_argument("--index-path", type=Path, default=INDEX_PATH, help=argparse.SUPPRESS)
-    parser.add_argument("--manifest-path", type=Path, default=MANIFEST_PATH, help=argparse.SUPPRESS)
+    parser.add_argument("--skill-path", type=Path, help=argparse.SUPPRESS)
+    parser.add_argument("--index-path", type=Path, help=argparse.SUPPRESS)
+    parser.add_argument("--manifest-path", type=Path, help=argparse.SUPPRESS)
     args = parser.parse_args()
 
     entries = load_entries()
     artifacts = {
-        args.skill_path: render_skill(entries, args.skill_path.read_text(encoding="utf-8")),
-        args.index_path: render_index(entries),
-        args.manifest_path: render_manifest(entries),
+        args.index_path or INDEX_PATH: render_index(entries),
+        args.manifest_path or MANIFEST_PATH: render_manifest(entries),
     }
+    if args.skill_path is not None or (args.index_path is None and args.manifest_path is None):
+        skill_path = args.skill_path or SKILL_PATH
+        artifacts[skill_path] = render_skill(entries, skill_path.read_text(encoding="utf-8"))
     if args.check:
         stale = []
         for path, rendered in artifacts.items():
