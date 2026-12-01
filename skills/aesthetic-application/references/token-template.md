@@ -2,6 +2,14 @@
 
 Use this installed-user template when producing a system-agnostic token specification. Fill every required row with concrete values. If the project asks for CSS custom properties, DTCG JSON, Tailwind config, Sass, Swift, or Android resources, translate this table into that target format after the table is complete.
 
+For DTCG JSON, export the requested tokens using the [2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/). Use nested groups for dotted table paths, such as a `color` group with an `accent` token. Give each token its DTCG type and value.
+
+- Encode dimensions and durations as objects with a numeric `value` and a `unit`. Use `px` or `rem` for dimensions and `ms` or `s` for durations.
+- Encode easing as `cubicBezier` with four numeric coordinates in CSS order. Both x coordinates must be between 0 and 1 inclusive.
+- Convert hex colors to `color` objects with `colorSpace` set to `srgb` and three normalized components. Include `alpha` for opacity below 1.
+
+See the [worked JSON export](../EXAMPLES.md) for literal values and a font fallback stack.
+
 ## Color tokens
 
 | Token | Value | Role | Notes |

@@ -61,21 +61,23 @@ These values are a proposed web implementation. The inflated wordmark supplies t
 | “Standard” or “High” selected value | `font-body` | 400 | 1rem / 1.25 | normal | Preserve option spelling |
 | “Save preferences” button | `font-body` | 600 | 1rem / 1.25 | normal | Sentence case |
 
-**Optional: DTCG JSON format** (produce this block only when the developer explicitly requests JSON):
+**DTCG 2025.10 JSON export**
+
+This excerpt encodes the palette, typography, dimensions and motion from the handoff above.
 
 ```json
 {
-  "background": { "$value": "#FFFFFF", "$type": "color" },
-  "surface": { "$value": "#E8E8F0", "$type": "color" },
-  "primary": { "$value": "#C0C0C0", "$type": "color" },
-  "accent": { "$value": "#00FFCC", "$type": "color" },
-  "text-primary": { "$value": "#1A1A2A", "$type": "color" },
-  "font-body": { "$value": ["system-ui", "Segoe UI", "Arial", "sans-serif"], "$type": "fontFamily" },
-  "weight-display": { "$value": 700, "$type": "fontWeight" },
-  "radius-lg": { "$value": "9999px", "$type": "dimension" },
-  "duration-base": { "$value": "300ms", "$type": "duration" },
-  "easing-standard": { "$value": "cubic-bezier(0.0, 0.0, 0.2, 1.0)", "$type": "cubicBezier" },
-  "spacing-unit": { "$value": "8px", "$type": "dimension" }
+  "background": {"$value": {"colorSpace": "srgb", "components": [1, 1, 1]}, "$type": "color"},
+  "surface": {"$value": {"colorSpace": "srgb", "components": [0.90980392, 0.90980392, 0.94117647]}, "$type": "color"},
+  "primary": {"$value": {"colorSpace": "srgb", "components": [0.75294118, 0.75294118, 0.75294118]}, "$type": "color"},
+  "accent": {"$value": {"colorSpace": "srgb", "components": [0, 1, 0.8]}, "$type": "color"},
+  "text-primary": {"$value": {"colorSpace": "srgb", "components": [0.10196078, 0.10196078, 0.16470588]}, "$type": "color"},
+  "font-body": {"$value": ["system-ui", "Segoe UI", "Arial", "sans-serif"], "$type": "fontFamily"},
+  "weight-display": {"$value": 700, "$type": "fontWeight"},
+  "radius-lg": {"$value": {"value": 9999, "unit": "px"}, "$type": "dimension"},
+  "duration-base": {"$value": {"value": 300, "unit": "ms"}, "$type": "duration"},
+  "easing-standard": {"$value": [0, 0, 0.2, 1], "$type": "cubicBezier"},
+  "spacing-unit": {"$value": {"value": 8, "unit": "px"}, "$type": "dimension"}
 }
 ```
 
