@@ -1,0 +1,621 @@
+{
+  "media": [
+    {
+      "record_id": "toho-1954-tokyo",
+      "artifact_id": "toho-1954-tokyo",
+      "title": "Tokyo street model for Godzilla (1954)",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit02.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Thin repeated street poles and tall grouped openings stage a curved street facade. A pale upward view keeps the larger silhouette readable."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1276×1720",
+      "sha256": "f478001df9632b9e5a24254d1ed7ebd794e05dd1c76bf3c95018925e9b97c560"
+    },
+    {
+      "record_id": "toho-1956-iwataya",
+      "artifact_id": "toho-1956-iwataya",
+      "title": "Iwataya set for Rodan (1956)",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit03.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The archive image shows the tall repeated lodging windows and miniature room behind the crew. Low utility poles establish scale against the set gantry."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1276×1720",
+      "sha256": "16dadd81c1b00028520a174a37995a1126d216d3556dd3d157bb4fce6ff70515"
+    },
+    {
+      "record_id": "toho-1956-iwataya-alt",
+      "artifact_id": "toho-1956-iwataya-alt",
+      "title": "Iwataya and nearby streets, alternate angle",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit04.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. The same physical Rodan set shows a lower shed in front and a hazed skyline from a different angle. Grouped with the Iwataya original."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1204×903",
+      "sha256": "3c45953c54f0331166a28ff196d155c28ac9cb0804ec0e48eaec05cec1d366ae"
+    },
+    {
+      "record_id": "toho-1961-mothra",
+      "artifact_id": "toho-1961-mothra",
+      "title": "Tokyo streets for Mothra (1961)",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit05.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The near bus and tram lines converge among detailed street signs. At top, the overhead equipment makes it possible to see that this is a built and lit stage."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1885×1325",
+      "sha256": "8c0a46596483b1175bf83e1be88b0437660977fdd69bd35ca649fdf45a926ab8"
+    },
+    {
+      "record_id": "toho-1962-gorath",
+      "artifact_id": "toho-1962-gorath",
+      "title": "Snow station set for Gorath (1962)",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit06.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Layered rolling terrain separates pale domes and slender supports from the hazier and less detailed background. The pale material is differentiated by geometry and depth."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1893×1255",
+      "sha256": "44728f0413479197ee9e0c6cab475c61dda00bdca6f5202229e19fe729ec4b7e"
+    },
+    {
+      "record_id": "toho-1964-nagoya",
+      "artifact_id": "toho-1964-nagoya",
+      "title": "Nagoya miniature for Mothra vs. Godzilla (1964)",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit07.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The near shrub and clipped lattice tower frame a broad open zone and a low band of simpler skyline silhouettes. The objects each have their own depth placement."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1820×1328",
+      "sha256": "ce0d9bf5584e01a322ea6cbc0ad0a28609ebb95cb5ad2025e405df66c7789047"
+    },
+    {
+      "record_id": "toho-1965-village",
+      "artifact_id": "toho-1965-village",
+      "title": "Village miniature for Frankenstein Conquers the World (1965)",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit08.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Visible roof texture and foliage are coarsest in front. The quiet road tapers toward the sloping backing while thin cables carry details across the near plane."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1792×1164",
+      "sha256": "3985027119cb5f594e1e0a24d3975df6f3b19482e82d4817842adc653ece5112"
+    },
+    {
+      "record_id": "toho-hangar-draft",
+      "artifact_id": "toho-hangar-draft",
+      "title": "Inoue concept for the King Kong Escapes hangar",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit10.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A gridded production drawing shortens ceiling trusses and step widths toward a common vanishing point. The eye-level staging bay has very little foreground obstruction."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1933×1211",
+      "sha256": "d19af839c95a060d8b9c182b2bb7129e076ac16e1664c09d33325a424c988dd4"
+    },
+    {
+      "record_id": "toho-1984-industrial",
+      "artifact_id": "toho-1984-industrial",
+      "title": "Industrial set for The Return of Godzilla (1984)",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit15.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Concrete pads and smaller fixtures separate a clipped striped stack from the taller towers. Haze grades down the intensity of labeled utility details."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1833×1388",
+      "sha256": "373238c361d476863e7034fc4a00952291f4f47a2ef70d175d34868197d0f087"
+    },
+    {
+      "record_id": "miike-iwataya-replica",
+      "artifact_id": "miike-iwataya-replica",
+      "title": "Toshio Miike and Marbling Fine Arts Iwataya reconstruction",
+      "creator": "Toshio Miike and Marbling Fine Arts / Inoue exhibition",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit18a.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An independently built 1:20 exhibit replica uses narrow window rows, wrapped facade lines and raised roof equipment. Grouped with its alternate angle and Ferris wheel detail."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1958×1392",
+      "sha256": "1fe306511d10d4f62fa07fd3e5b6d0185e08018f0effd6aef6de5959b70f0a9c"
+    },
+    {
+      "record_id": "miike-iwataya-replica-alt",
+      "artifact_id": "miike-iwataya-replica-alt",
+      "title": "Iwataya replica alternate angle",
+      "creator": "Toho archive / Yasuyuki Inoue exhibition, via SciFi Japan",
+      "source_url": "https://www.scifijapan.com/godzilla-toho/inoue",
+      "media_url": "https://www.scifijapan.com/images/Godzilla/Inoue-Exhibit19.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. A second view of the 1:20 replica emphasizes the reduced roof joins. It documents the same model as the exhibit view."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2304×1536",
+      "sha256": "4b5279d5d4728eb6b0bce9697f93e9d4a0a01ee7ea572b4caec9f263ffbd5fba"
+    },
+    {
+      "record_id": "sukagawa-street-diorama",
+      "artifact_id": "sukagawa-street-diorama",
+      "title": "Sukagawa archive street diorama",
+      "creator": "Japan Ministry of Education, Culture, Sports, Science and Technology / Sukagawa",
+      "source_url": "https://mext-gov.note.jp/n/n6c24e863b04e",
+      "media_url": "https://assets.st-note.com/img/1782808710-EX5I4j1dsNUxAgylc3FevGfY.jpg?width=1200",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A large bus and separate ranks of smaller vehicles set depth across poles and lichen. A hazy mountain band and clouds supply a far backing surface."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1200×800",
+      "sha256": "0326c671da022822f41ea114d6580d7de84c3d4eed20806c656afe92e3738b10"
+    },
+    {
+      "record_id": "sukagawa-workshop-airport",
+      "artifact_id": "sukagawa-workshop-airport",
+      "title": "Workshop airport model",
+      "creator": "MEXT / Sukagawa tokusatsu workshop",
+      "source_url": "https://mext-gov.note.jp/n/n6c24e863b04e",
+      "media_url": "https://assets.st-note.com/img/1782808834-0Nduhpx2a6MbL1SQPiCvGfqw.jpg?width=1200",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The physical tabletop, scale tower and near structures sit before real trees. Camera placement determines how much of the backstage boundary is visible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1200×800",
+      "sha256": "f0eb5c840dec06d510c629b5306ca99e89858f4d971e1aa681e9b7f96397466b"
+    },
+    {
+      "record_id": "sukagawa-workshop-group",
+      "artifact_id": "sukagawa-workshop-group",
+      "title": "Workshop participants and set",
+      "creator": "MEXT / Sukagawa tokusatsu workshop",
+      "source_url": "https://mext-gov.note.jp/n/n6c24e863b04e",
+      "media_url": "https://assets.st-note.com/img/1782808807-X3zMhFn45xdusPyekgWrUcHN.jpg?width=1200",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. The group photograph documents access to the same workshop model, without adding another set."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1200×800",
+      "sha256": "6e7e363c94f4b46d8da10362f427e274b12704d37885d8d26a3c1c1740bad0a4"
+    },
+    {
+      "record_id": "tokusatsu-exhibit-street",
+      "artifact_id": "tokusatsu-exhibit-street",
+      "title": "Exhibition miniature street",
+      "creator": "Museum of Contemporary Art Tokyo, via Internet Museum",
+      "source_url": "https://www.museum.or.jp/report/184",
+      "media_url": "https://www.museum.or.jp/storage/old/topics/topics4ef50f3f9d576da786049205c1279ddb.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Rows of bright storefront apertures converge toward a crane and a simple sky backing. A low camera keeps the close street fixtures prominent."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "800×533",
+      "sha256": "8e9a087f6865038e48772277f8b8586b99f40b75479e1ece80823c2d476ee8ec"
+    },
+    {
+      "record_id": "tokusatsu-exhibit-fragments",
+      "artifact_id": "tokusatsu-exhibit-fragments",
+      "title": "Architectural fragments on exhibition plinth",
+      "creator": "Museum of Contemporary Art Tokyo, via Internet Museum",
+      "source_url": "https://www.museum.or.jp/report/184",
+      "media_url": "https://www.museum.or.jp/storage/old/topics/topics57a98879529cc40a9eab7ae218c780be.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. Broken facades and the plinth reveal object construction and scale. The group does not form an independent staging layout."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "800×533",
+      "sha256": "ed56e51fbe33b1895172d088ee94e419cf54d99b2ccc00ea9bfd1c09089bb387"
+    },
+    {
+      "record_id": "tokusatsu-exhibit-tower",
+      "artifact_id": "tokusatsu-exhibit-tower",
+      "title": "Exhibition miniature tower and model houses",
+      "creator": "Museum of Contemporary Art Tokyo, via Internet Museum",
+      "source_url": "https://www.museum.or.jp/report/184",
+      "media_url": "https://www.museum.or.jp/storage/old/topics/topics85b074446ffc7ee88b86fb0166c24a81.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A lit tower sits several layers beyond contrasting front roof and wall sections. A smaller palette of amber and charcoal keeps distant lights identifiable."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "800×533",
+      "sha256": "b4a453a23f7b1dd7bb4dee94380ed9af15647f9d01c6bd60f5170b5265a7526e"
+    },
+    {
+      "record_id": "tokusatsu-exhibit-cutaway",
+      "artifact_id": "tokusatsu-exhibit-cutaway",
+      "title": "Exhibition apartment cutaway and foreground models",
+      "creator": "Museum of Contemporary Art Tokyo, via Internet Museum",
+      "source_url": "https://www.museum.or.jp/report/184",
+      "media_url": "https://www.museum.or.jp/storage/old/topics/topics8dd76cb9a74356eb9dc36ae3ae1efc79.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Open walls expose furniture to a camera in a controlled direction. Separate foreground blocks and a photographic backing set the scale for the room."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "800×533",
+      "sha256": "231969f8166ac6dc007d81ef013aa5809fe4dbd6906b8a4b4e15fe92a769c067"
+    },
+    {
+      "record_id": "tokusatsu-exhibit-planetarium",
+      "artifact_id": "tokusatsu-exhibit-planetarium",
+      "title": "Exhibition planetarium scene",
+      "creator": "Museum of Contemporary Art Tokyo, via Internet Museum",
+      "source_url": "https://www.museum.or.jp/report/184",
+      "media_url": "https://www.museum.or.jp/storage/old/topics/topicseb7112b6572e485fdd327dc8bd7add2c.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Different sign, roof and round planetarium silhouettes overlap in a lit model composition. The smaller lettering and later planes give the front mass extra scale."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "800×533",
+      "sha256": "d58304fbab22f046b2172154101c1c5c49e2768bc4ba239b97b85cfe34cf11bf"
+    },
+    {
+      "record_id": "toho-2003-water-tank",
+      "artifact_id": "toho-2003-water-tank",
+      "title": "Tokyo SOS model pool and backing",
+      "creator": "Nagoya City Museum / Toho production archive",
+      "source_url": "https://www.museum.city.nagoya.jp/document/exhibition/special/past/tenji170715/pressrelease_godzilla.pdf#page=3",
+      "media_url": "https://www.museum.city.nagoya.jp/document/exhibition/special/past/tenji170715/pressrelease_godzilla.pdf#page=3",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The production view isolates a long pool, near physical geometry and a separated distant horizon. Water reflection joins the planes instead of hiding their offsets."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete photograph within full exhibition PDF page"
+    }
+  ]
+}

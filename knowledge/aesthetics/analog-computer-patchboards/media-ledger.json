@@ -1,0 +1,964 @@
+{
+  "media": [
+    {
+      "record_id": "donner-setup",
+      "artifact_id": "donner-setup",
+      "title": "Donner setup with Model 3400 and Model 3750",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/donner_setup.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "This monochrome photograph places the long patch field at lap height, with repeated upright plug housings and short curved leads. Function-generator bank above has straight labelled rows and a separated meter and readout zone."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1581×2048",
+      "sha256": "69cc10aa5763170ee913b214f8c2e722c974aba70711c47ac4398ace38806f53"
+    },
+    {
+      "record_id": "eai-231r-patchfeld",
+      "artifact_id": "eai-231r-patchfeld",
+      "title": "EAI 231R removable patchfield",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai_231r_patchfeld.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "An operator holds the rigid panel against a darker rectangular receptacle. Backplane pin density and grouped controls on adjacent vertical panels make the removable program surface distinct."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "952×574",
+      "sha256": "53809670d475f7c187d2bc04c7069bdc92b61807264be33efefe438be2ab415a"
+    },
+    {
+      "record_id": "eai-tr48",
+      "artifact_id": "eai-tr48",
+      "title": "EAI TR-48 desktop analogue computer",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai_tr48.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "The broad central matrix is split into rectangular repeating zones. Paired cords bridge row units. Left numerical and analog readouts and the right potentiometer bank are physically framed apart."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2115×1365",
+      "sha256": "66a8514614652533303c22a4d477035110c1c54ce436a1f5fe29d4562a2dbbec"
+    },
+    {
+      "record_id": "eai-380",
+      "artifact_id": "eai-380",
+      "title": "EAI 380 patch field and controls",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai_380.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A continuous yellow row sits over a porcelain-white and maroon/green socket field. Selector dials stretch across the silver rail above, while left power and metering controls occupy their own columns."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1199×799",
+      "sha256": "20c248418a4d6bbd63815c620d454d679e52c65ba81dd8c21d0b0c33362f2d7e"
+    },
+    {
+      "record_id": "eai-680",
+      "artifact_id": "eai-680",
+      "title": "EAI 680 Scientific Computing System",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai_680.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A blue instrument cabinet separates rectangular white command keys from a removable pale patch field. The red and ochre cords cluster unevenly while the same color-coded jack pattern recurs under them."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1199×799",
+      "sha256": "659aaddcef26ea349fca198bb4bcb80895287b3f730a7b206a96c92aa830b8e7"
+    },
+    {
+      "record_id": "eai-miniac-1",
+      "artifact_id": "eai-miniac-1",
+      "title": "EAI Miniac",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai_miniac_1.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "The bright patch field is inset at left, and white controls run over glossy black panels with a numeric readout. A separate small scope at right makes the output distinct under a warm trace."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1199×799",
+      "sha256": "7f1a78da4952279f5eaa8ec975df75568fa1d10c56a84d222668d9cf9431a335"
+    },
+    {
+      "record_id": "eai-pacer-1",
+      "artifact_id": "eai-pacer-1",
+      "title": "EAI Pacer console setup",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai_pacer_1.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Repeated small ochre and dark units occupy a bright rectangular upright opening between broad uncabled cabinet surfaces. The display stands outside the input matrix on a separate table."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1199×799",
+      "sha256": "c7f63a449e62e32efdbcb0712fea20fc543eb5c4ae3e601c01a85b86d481f382"
+    },
+    {
+      "record_id": "eai8800",
+      "artifact_id": "eai8800",
+      "title": "EAI 8800 console installation",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai8800.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Two large wired fields stack at working height, against adjacent big grids of identical isolated knobs. Long cords and dense connectors are confined within numbered rectangular areas, with output screens to the side."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "3072×2048",
+      "sha256": "117239cb0a901abe7fd6d0a294c07b8c38327c4e7f20a3d2c3c7d6f2eaeb994a"
+    },
+    {
+      "record_id": "solartron-minispace",
+      "artifact_id": "solartron-minispace",
+      "title": "Solartron Minispace analogue computer",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/solartron_minispace.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The upper meter and knobs are upright. On an inclined front shelf, short cords link small rows of repeated socket blocks. The diagonal surface divides patching from tuning and readout."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1425×2045",
+      "sha256": "7407f2acf7f4f17056d11d35a94b5545322d75d68c1ffef80a904e014b0c72db"
+    },
+    {
+      "record_id": "hsi-ss-100-patchfield",
+      "artifact_id": "hsi-ss-100-patchfield",
+      "title": "HSI SS 100 patchfield",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/hsi_ss_100_patchfield.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Thick blue plug bodies and orange or black cords form a nearly continuous top layer. The small repeated yellow sockets are still visible at the edge, and the rectangular plate is held between two handles."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "4896×2752",
+      "sha256": "3feafa868d5ca016a925ce2c45f2bd9b10ecd40f32f31f6db75de0375d197b6b"
+    },
+    {
+      "record_id": "eai-patchfields",
+      "artifact_id": "eai-patchfields",
+      "title": "EAI workbench with multiple wired program boards",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/eai_patchfields.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "At least five rigid frames sit flat on the work table, holding separate dense copper-colored cord assemblies. The upright consoles have matching rectangular patch bays, preserving a clear distinction between a stored wired program and host controls."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "900×709",
+      "sha256": "3160bb0c16a9ccdbb4b6b7c6e7be31ab7c51051abd28a1c948204cf339f8b013"
+    },
+    {
+      "record_id": "donner-3500-front-top",
+      "artifact_id": "donner-3500-front-top",
+      "title": "Donner Model 3500 analogue computer",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/donner_3500_front-top.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Small yellow, cream, and orange jacks line the horizontal upper face in white ruled blocks. White labels, a large meter and black knobs occupy the dark vertical face below."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2033×887",
+      "sha256": "14f5236cd0357245379b6c61358081955d3014d450540efa9017c61d5639e897"
+    },
+    {
+      "record_id": "beckman-cf-1",
+      "artifact_id": "beckman-cf-1",
+      "title": "Beckman EASE CF-1 console",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/beckman_cf_1.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Light repeated instrument bays are divided by black uprights. The central bay contains a dark rectangular patch insert, with a separate display beyond the rack. The two reproduced angles are one apparatus and one record."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "4488×3097",
+      "sha256": "00cba4af864da0e0a520b8ea560b08e8b2d3109fa0219408e77431dfa0d36f52"
+    },
+    {
+      "record_id": "dornier-240-karlsruhe",
+      "artifact_id": "dornier-240-karlsruhe",
+      "title": "Dornier 240 console at Karlsruhe",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/dornier_240_karlsruhe.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "An open matrix crosses the middle of the cabinet, with a few dark cords bridging the otherwise regular rows on the right. Two rows of knobs and an independent upper bank sit above it, and a wide model label separates it from the meter strip below."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1648×1201",
+      "sha256": "83ef5f87ca8d882cb8b4f7695293e12fa1dadbfd9cbfce00632cf0675f0a6d71"
+    },
+    {
+      "record_id": "dornier-hybrid-rz-do720",
+      "artifact_id": "dornier-hybrid-rz-do720",
+      "title": "Dornier 720 console at the hybrid computing center",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/dornier_hybrid_rz_do720.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Two rows of fine repeated terminal columns fill a broad right panel, and smaller partly wired panel occupies lower left. High-contrast front labels divide it from the separate central selector and display block."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1981×1425",
+      "sha256": "086c69768fc116f1d3a0b3a3cc0166afba9f64691f6ec973406292c83b118c00"
+    },
+    {
+      "record_id": "mvl-philbrick-analog-computer",
+      "artifact_id": "mvl-philbrick-analog-computer",
+      "title": "Philbrick analogue computer installation",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/mvl_philbrick_analog_computer.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Light metallic knobs repeat rigidly above plugs, with high-chroma cords dropping between separate equipment racks. Desktop cases remain visually distinct from the signal links."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "820×544",
+      "sha256": "076682c5240d90450c21bf15a56b5cacf6bc4164d208f59b4482efd02c960882"
+    },
+    {
+      "record_id": "telefunken-ra463-fs",
+      "artifact_id": "telefunken-ra463-fs",
+      "title": "Telefunken RA 463 on the 1958 cover of Funk-Technik",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/telefunken_ra463_fs.jpeg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Scanned trade cover shows pale, repeated upright equipment bays and a deep layer of long hanging cords across the central patch field. The blue label is print framing rather than device color evidence."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1172×1600",
+      "sha256": "044c4632adb0fe6728b9a6a91c2203b7daa04b2521309334a7b49971720311ff"
+    },
+    {
+      "record_id": "pek-analogrechner-prog-feld",
+      "artifact_id": "pek-analogrechner-prog-feld",
+      "title": "PEK 38500 programming panel",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/pek_analogrechner_prog_feld.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Muted green faceplate uses lettered white jacks, yellow grouped rows, black ground buses, and red and blue supply socket pairs. The handful of mostly black cables leaves the printed functions and vertical sections legible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2112×2280",
+      "sha256": "db8b8c5afd125b6fb5e8ad06673451a330a58f77e9966188f8414350aedfe1e8"
+    },
+    {
+      "record_id": "endim-2000",
+      "artifact_id": "endim-2000",
+      "title": "Endim 2000 console",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/endim_2000.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A pale metal face places one near-square wired block beside rotary controls and above a shallow sloping command shelf. Empty panel groups and programmed cords have strongly different visual densities."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1385×1280",
+      "sha256": "4e74c39964e53bcc90ed639f4a09deb1cf1682f914c61995874fac0b72ff05c0"
+    },
+    {
+      "record_id": "reac-auto",
+      "artifact_id": "reac-auto",
+      "title": "Automatic REAC arrangement",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/reac_auto.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A broad, framed terminal field is placed above an integrated shelf and adjacent to a separate typewriter-like console. Sparse square panels on the case contrast with the fine rows of the patch program."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2118×1908",
+      "sha256": "26a79c19935d1c2646eb89cf37fe256c9a5344e7fff94749cb328adceecee103"
+    },
+    {
+      "record_id": "solartron-tutor",
+      "artifact_id": "solartron-tutor",
+      "title": "Solartron Analogue Tutor",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/solartron_tutor.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Small front-board terminal clusters are marked by printed amplifier and connection diagrams. The patch region sits under six physically separate slices rather than filling a whole console bay."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1390×1325",
+      "sha256": "f5990af7266cd0fa26a777abc8f734fe309152c86ee5cd2447464b67df9db82b"
+    },
+    {
+      "record_id": "rat700-patch-field",
+      "artifact_id": "rat700-patch-field",
+      "title": "Telefunken RAT 700 removable patch field",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/rat700_patch_field.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Color accents cluster on plug bodies in front of a silver punched matrix. A detached field is shown near its cabinet opening, below two rows of grouped knobs and an upper metering bay."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1196×797",
+      "sha256": "27bd7286fa2899d854450948efa435295c07bcad0b37b98ce68dddc005472001"
+    },
+    {
+      "record_id": "tazu-ra742-promotion",
+      "artifact_id": "tazu-ra742-promotion",
+      "title": "Telefunken RA 742 promotion image",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/tazu_ra742_promotion.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "The unused field is an orderly rectangular grid split into successive modules. A mode selector stands to the right, while higher levels reserve space for meter, switches, and knob banks."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1666×1950",
+      "sha256": "f7968bafee6f18cedf56f7ed00abd2b4657fe0b3833afd765ca54ab2bd468893"
+    },
+    {
+      "record_id": "tz60-ra800-steckbrett",
+      "artifact_id": "tz60-ra800-steckbrett",
+      "title": "Telefunken RA 800 patchboard",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/tz60_ra800_steckbrett.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Edges of the perforated panel remain visible through dark cable loops. A narrow coordinate strip follows the upper and side edges and the opposite handle stands out from the dense socket grid."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1366×2377",
+      "sha256": "628dcd7cfaf1c138bd5d172cb7c11574de70807ec4b86afb40c546164aeaa2ed"
+    },
+    {
+      "record_id": "ra770-775",
+      "artifact_id": "ra770-775",
+      "title": "Telefunken RA 770/775 installation",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/ra770_775.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two bright frames delimit separate wired panels on the long workbench. Screen, meter, and orderly knobs occupy their own surface areas, and cabinet bays preserve a common horizontal top line."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "3808×2216",
+      "sha256": "24a6207c32354b63a400a710c78de1051bc6b266c2fdd49a3f471ccc5c1c7a66"
+    },
+    {
+      "record_id": "chm-102656694",
+      "artifact_id": "chm-102656694",
+      "title": "EAI 580 patch panel, object 102656694",
+      "creator": "Computer History Museum, photograph by Mark Richards",
+      "source_url": "https://www.computerhistory.org/revolution/analog-computers/3/152/433",
+      "media_url": "https://images.computerhistory.org/revonline/images/102656694p-03-01.jpg?w=600",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A bright metal rectangle and side handles enclose a fine regular array of yellow, green and pale groups. Loose black and warm-colored cord curves occupy a separate layer over the array."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "600×518",
+      "sha256": "f683213dbca956332a1511ea356053006fee26b93d6bf27b2d8d69e0d3ce8670"
+    },
+    {
+      "record_id": "endim-2100",
+      "artifact_id": "endim-2100",
+      "title": "Endim 2100 display/control unit",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/ENDIM_2100.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Boundary example. An inset hooded screen and short ranks of numbered keys create related equipment styling, with no visible program matrix in the photographed front."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2428×2496",
+      "sha256": "7f48c3ab6c49f9a8756151fce012d0d675fe725e0564ece71600a72dd61160b8"
+    },
+    {
+      "record_id": "hrs860-telefunken",
+      "artifact_id": "hrs860-telefunken",
+      "title": "HRS 860 promotion, installation with RA 770",
+      "creator": "Analog Computer Museum archive",
+      "source_url": "https://www.analogmuseum.org/english/impressions/index.html",
+      "media_url": "https://www.analogmuseum.org/english/impressions/hrs860_promotion_1.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. This wide installation view gives context for the terminal and separate storage racks, but the right-edge RA 770 board appears as a small secondary detail. It is not counted as another RA 770 artifact."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2655×2003",
+      "sha256": "df3f146b937984cb186bba3518234fa5612a015b57e9027501987fc15c8c86b1"
+    },
+    {
+      "record_id": "tnmoc-eai180",
+      "artifact_id": "tnmoc-eai180",
+      "title": "EAI 180 portable computer on display",
+      "creator": "The National Museum of Computing",
+      "source_url": "https://www.tnmoc.org/simulation",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/5bf28ad6b98a7888bf3cdce5/1593557938291-ZPL044REWONUZKHOGMB0/EAI-180.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Green and yellow module strips name terminals and group their circles into rows inside a wooden case. Most leads are green. Readouts, indicator lamps and adjustment knobs occupy a separate neutral column at right."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1219×1324",
+      "sha256": "5d1e453593b3f0675e4f5a67663d78829f107b95439e11c12c8a23619bb3b5dc"
+    },
+    {
+      "record_id": "tnmoc-eai-tr48",
+      "artifact_id": "tnmoc-eai-tr48",
+      "title": "EAI PACE TR-48 museum display",
+      "creator": "The National Museum of Computing",
+      "source_url": "https://www.tnmoc.org/simulation",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/5bf28ad6b98a7888bf3cdce5/1594414581550-FT0WYMJ3U6KAQ4N5PRO2/Pace+TR-28+Analogue+Computer+1.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. The pictured chassis is marked TR-48 despite the media filename. Colored EAI groups and several red leads are clearer here, but the TR-48 is conservatively counted once in the design corpus."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2500×1406",
+      "sha256": "ec609173bb8ec42ff00a4ff51a5d69806f3876e987001fb9383c505516968e7e"
+    },
+    {
+      "record_id": "tnmoc-eai-231-module",
+      "artifact_id": "tnmoc-eai-231-module",
+      "title": "EAI 231 tube amplifier module",
+      "creator": "The National Museum of Computing",
+      "source_url": "https://www.tnmoc.org/simulation",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/5bf28ad6b98a7888bf3cdce5/1593558123023-7RE7ML7S7FRLVPUZQ9J3/EAI-231+module.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Boundary example. The module shows the backs of the controls and a line of internal vacuum tubes. It is physical construction context without a patch matrix."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "816×280",
+      "sha256": "219802a4292290c22aaac39a94fb055425b0cad2aad5390a9a85c69c4ce8b8dc"
+    },
+    {
+      "record_id": "nasa-eai-680",
+      "artifact_id": "nasa-eai-680",
+      "title": "1973 NASA report, figure A.1, EAI 680",
+      "creator": "NASA Technical Reports Server",
+      "source_url": "https://ntrs.nasa.gov/api/citations/19730022415/downloads/19730022415.pdf#page=91",
+      "media_url": "https://ntrs.nasa.gov/api/citations/19730022415/downloads/19730022415.pdf#page=91",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. Independent test installation of the EAI 680 with a tape transport adjacent to the fields. Repeated rows are visible, and the 680 already qualifies from a clearer original."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Figure on 1054×1400 scan"
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "media": [
+    {
+      "record_id": "cornell-cu-seeme",
+      "artifact_id": "cornell-cu-seeme",
+      "title": "CU-SeeMe conference console and preferences",
+      "creator": "Cornell CU-SeeMe / Impress internet archive",
+      "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199601-194-sp2-av.pdf#page=7",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199601-194-sp2-av.pdf#page=7",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Preview, directory and audio are separately framed. Small level sliders and connection controls split the call into distinct operations."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete original interfaces within readable period page"
+    },
+    {
+      "record_id": "cornell-cu-seeme-older",
+      "artifact_id": "cornell-cu-seeme-older",
+      "title": "CU-SeeMe early conference windows",
+      "creator": "Cornell CU-SeeMe / Impress internet archive",
+      "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199410-042-sp1.pdf#page=10",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199410-042-sp1.pdf#page=10",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. Small independent grayscale video windows display names, data rates and timeout status. A second version of the Cornell product is grouped with its 1996 edition."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete original screenshot within readable period page"
+    },
+    {
+      "record_id": "net2phone-1997",
+      "artifact_id": "net2phone-1997",
+      "title": "Net2Phone desktop keypad",
+      "creator": "Net2Phone / Impress period product screenshot",
+      "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3&viewrect=38,92,206,154",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Gray keypad and a phone-shaped band make a call recognizable even before the user reads a directory label. The wide dark display is inset above the keypad."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete product screenshot within scan"
+    },
+    {
+      "record_id": "vocaltec-archive-duplicate",
+      "artifact_id": "vocaltec-archive-duplicate",
+      "title": "VocalTec Internet Phone, Impress review",
+      "creator": "VocalTec software / Impress internet archive",
+      "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3&viewrect=300,90,234,146",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. The gray metal-like casing, bottom messages and session lines are from the VocalTec product family logged using its desktop screenshot."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete product screen within scan"
+    },
+    {
+      "record_id": "netmeeting-1997",
+      "artifact_id": "netmeeting-1997",
+      "title": "Microsoft NetMeeting workspace",
+      "creator": "Microsoft NetMeeting / Impress internet archive",
+      "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3&viewrect=40,417,392,204",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The principal gray roster and separate small video windows retain each identity through a local title or border. Rich video is contained within limited areas."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete product screenshot within scan"
+    },
+    {
+      "record_id": "skype-stanford-versions",
+      "artifact_id": "skype-stanford-versions",
+      "title": "Skype 1.0 and beta comparison from Stanford lecture",
+      "creator": "Skype original desktop interfaces, photographed in Stanford HCI material",
+      "source_url": "https://hci.stanford.edu/courses/cs147/2009/lectures/12-SocialSoftware/CS147-2009-SocialSoftware.pdf#page=11",
+      "media_url": "https://hci.stanford.edu/courses/cs147/2009/lectures/12-SocialSoftware/CS147-2009-SocialSoftware.pdf#page=11",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. The neutral title chrome and lighter disabled controls of 1.0 differ from the view with denser tabs and separate saturated call buttons. The Skype family is counted once under the standalone 2.0 screenshot."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete paired screen figure on page"
+    },
+    {
+      "record_id": "televox-25",
+      "artifact_id": "televox-25",
+      "title": "Voxware TeleVox 2.5",
+      "creator": "Voxware / original PC World software test capture",
+      "source_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=174",
+      "media_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=174",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "White call, hang up and conference pills label their roles directly. A deep blue roster and small green listen and talk flags make both persons and audio state distinguishable."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete upper-column screenshot on readable printed page"
+    },
+    {
+      "record_id": "freetel-101",
+      "artifact_id": "freetel-101",
+      "title": "FreeTel Personal Edition",
+      "creator": "FreeTel / original PC World software test capture",
+      "source_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=178",
+      "media_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=178&viewrect=205,27,206,115",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Gray control panel has small squared buttons and horizontal audio zones beside two deep inset chat panes and a gold title strip."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete product screenshot at top of printed page"
+    },
+    {
+      "record_id": "netspeak-webphone",
+      "artifact_id": "netspeak-webphone",
+      "title": "NetSpeak WebPhone Full 3.0",
+      "creator": "NetSpeak / original PC World software test capture",
+      "source_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=178",
+      "media_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=178&viewrect=20,367,68,156",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A dark green tall case uses the familiar density of phone keys, a high tonal display, and separate audio bars in the lower module."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete product screenshot at left of printed page"
+    },
+    {
+      "record_id": "intel-video-phone",
+      "artifact_id": "intel-video-phone",
+      "title": "Intel Internet Video Phone 1.0 beta",
+      "creator": "Intel / original PC World software test capture",
+      "source_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=180",
+      "media_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=180&viewrect=203,92,211,58",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Three spaced oval controls, a small dark status display, and a thin window bar fit on one horizontal panel. This is a remarkably compact example."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete upper screenshot on printed page"
+    },
+    {
+      "record_id": "whitepine-enhanced-cu",
+      "artifact_id": "whitepine-enhanced-cu",
+      "title": "White Pine Enhanced CU-SeeMe",
+      "creator": "White Pine software / original PC World software test capture",
+      "source_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=184",
+      "media_url": "https://vintageapple.org/pcworld/pdf/PC_World_9706_June_1997.pdf#page=184",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two stacked color video windows use separate controls and transmission labels. A chat window and a smaller control panel retain separate window frames. The commercial version is visually different from early Cornell monochrome panels."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete montage screenshot on page"
+    },
+    {
+      "record_id": "thirdplanet-digiphone",
+      "artifact_id": "thirdplanet-digiphone",
+      "title": "Third Planet DigiPhone 1.0",
+      "creator": "Third Planet Publishing / original Macworld software test capture",
+      "source_url": "https://vintageapple.org/macworld/pdf/MacWorld_9701_January_1997.pdf#page=72",
+      "media_url": "https://vintageapple.org/macworld/pdf/MacWorld_9701_January_1997.pdf#page=72&viewrect=369,157,166,119",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The monitor surfaces separate a vertical level meter from a second call window. Status, elapsed time and boxed hold/hang up controls each have a fixed location."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete screenshot pair at upper right of printed page"
+    },
+    {
+      "record_id": "vocaltec-mac-context",
+      "artifact_id": "vocaltec-mac-context",
+      "title": "VocalTec Internet Phone 3.0.1 on Mac",
+      "creator": "VocalTec / original Macworld software test capture",
+      "source_url": "https://vintageapple.org/macworld/pdf/MacWorld_9701_January_1997.pdf#page=72",
+      "media_url": "https://vintageapple.org/macworld/pdf/MacWorld_9701_January_1997.pdf#page=72&viewrect=24,437,182,126",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. Several pane sizes, color call actors and granular status separate voice from the public directory browser. The VocalTec family is grouped once."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete workspace screenshot at left of page"
+    },
+    {
+      "record_id": "vocaltec-internet-phone",
+      "artifact_id": "vocaltec-internet-phone",
+      "title": "VocalTec Internet Phone 5.0",
+      "creator": "VocalTec software running on Windows, original UI captured by WinWorld",
+      "source_url": "https://winworldpc.com/product/internet-phone/5x",
+      "media_url": "https://winworldpc.com/res/img/screenshots/c39cf3afaceb4ebe5aaddfcc5bcf45236f4e15e3811454a8e8803e46e0870a41.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Waiting for call status separates the dial panel from sessions. The whiteboard and chat open as separate task windows."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "640×480",
+      "sha256": "df95e74838d37c55b2b39a0437d89aa2165994c70e2cd1d364434179ac1ea9cb"
+    },
+    {
+      "record_id": "msn-desktop-video",
+      "artifact_id": "msn-desktop-video",
+      "title": "MSN Messenger desktop webcam call",
+      "creator": "Scott Hanselman original call screenshot / MSN Messenger",
+      "source_url": "https://www.hanselman.com/blog/2006-is-the-year-of-video-chat",
+      "media_url": "https://images.hanselman.com/blog/chattingwithjohn.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Transcript and two amber-edged video frames share a blue window. The pending webcam invitation and acceptance are distinct readable conversation events."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "834×734",
+      "sha256": "e4b469beb71634bf029c14dfd36753f836e87a622d9fe42d6e04603cd8f5b31a"
+    },
+    {
+      "record_id": "skype-2-windows",
+      "artifact_id": "skype-2-windows",
+      "title": "Skype 2.0 video call",
+      "creator": "Tom Keating original TMC review screenshot / Skype",
+      "source_url": "https://blog.tmcnet.com/blog/tom-keating/skype/skype-20-review.asp",
+      "media_url": "https://blog.tmcnet.com/blog/tom-keating/images/skype-20-2.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Contact state, boxed call duration, and large separate green and red controls sit below an inset video field. Small desktop tabs and icon labels maintain the window hierarchy."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "310×650",
+      "sha256": "19230934a1f86a6b20ecfb2a6d6b6566537e1b32be6fae29425974085a92f023"
+    },
+    {
+      "record_id": "damien-sandras-ekiga",
+      "artifact_id": "damien-sandras-ekiga",
+      "title": "Ekiga live call client",
+      "creator": "Damien Sandras / Ekiga project",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ekiga_in_a_call.png",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ekiga_in_a_call.png",
+      "accessed_at": "2026-11-30",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Different presence dots and text accompany a roster beside the call image. The title appears above boxed call duration and small audio controls."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "436×498"
+    }
+  ]
+}

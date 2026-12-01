@@ -1,0 +1,810 @@
+{
+  "media": [
+    {
+      "record_id": "pelikan-lattice",
+      "artifact_id": "pelikan-lattice",
+      "title": "Blue metal lattice and submarine",
+      "creator": "Pelikan teaching guide",
+      "source_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26",
+      "media_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26&viewrect=359,113,203,169",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Diagonal blue grid texture repeats beneath a compact coarse black silhouette. The maker describes broad blue rubbing over lattice and strong black pressure over stone."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Page 50, complete 231×190 illustrated sample"
+    },
+    {
+      "record_id": "pelikan-gold",
+      "artifact_id": "pelikan-gold",
+      "title": "Gold bags and coins",
+      "creator": "Pelikan teaching guide",
+      "source_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26",
+      "media_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26&viewrect=359,286,203,175",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The light underlying cloth pattern remains porous. Denser background black shapes join yellow points. Source text identifies stronger pressure for the bags and the tip for the coins."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Page 50, complete 231×192 illustrated sample"
+    },
+    {
+      "record_id": "pelikan-leaves",
+      "artifact_id": "pelikan-leaves",
+      "title": "Layered leaves",
+      "creator": "Pelikan teaching guide",
+      "source_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26",
+      "media_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26&viewrect=43,506,309,175",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two scales of veins read through yellow, orange, green, blue, pink and gray. White paper remains visible between the fine branches. The guide calls for thin paper and gentle pressure."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Page 50, complete 349×194 illustrated sample"
+    },
+    {
+      "record_id": "pelikan-river",
+      "artifact_id": "pelikan-river",
+      "title": "River landscape with mixed substrates",
+      "creator": "Pelikan teaching guide",
+      "source_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26",
+      "media_url": "https://www.pelikan.com/images/PelikanMX/Descargables/teaching-art-in-practice.pdf#page=26&viewrect=359,505,204,174",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Separate blue, red, black and green rubbed marks define the river valley. Changing patterns from a crosshatch to irregular fine tooth separate areas without a smooth fill."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Page 50, complete 229×191 illustrated sample"
+    },
+    {
+      "record_id": "faber-relief-wordmark",
+      "artifact_id": "faber-relief-wordmark",
+      "title": "Warm frottage lettering sample",
+      "creator": "Faber-Castell product knowledge manual",
+      "source_url": "https://prod-media.coolaustralia.org/wp-content/uploads/2017/09/06163457/Faber-Castell-Product-Knowledge-Manual-V1.pdf#page=49",
+      "media_url": "https://prod-media.coolaustralia.org/wp-content/uploads/2017/09/06163457/Faber-Castell-Product-Knowledge-Manual-V1.pdf#page=49",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "A red-brown rubbed band renders serif characters through shifts in deposit. Pale, roughly feathered edges make the impression distinct from a flat logo."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete source image on page rendered at 991×1400"
+    },
+    {
+      "record_id": "cantor-material-study",
+      "artifact_id": "cantor-material-study",
+      "title": "Frottage activity material study",
+      "creator": "Cantor Arts Center, Stanford University",
+      "source_url": "https://museum.stanford.edu/sites/default/files/2020-09/September%20Second%20Sunday%20Frottage%20Activity%20Guide%20.pdf#page=1",
+      "media_url": "https://museum.stanford.edu/sites/default/files/2020-09/September%20Second%20Sunday%20Frottage%20Activity%20Guide%20.pdf#page=1",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same sheet appears under its source objects and alone. Fine comb teeth make pink bars, lace yields a dark floral mesh and the repeated outlines of a blue glass pattern overlap the brown strip."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete repeated view on 1082×1400 guide scan"
+    },
+    {
+      "record_id": "faber-pencil-boundary",
+      "artifact_id": "faber-pencil-boundary",
+      "title": "Goldfaber colored-pencil frottage guide",
+      "creator": "Faber-Castell",
+      "source_url": "https://www.faber-castell.com/-/media/Faber-Castell-new/PDF/en/Goldfaber-Online-brochure-A5-English.ashx?sc_lang=en-Glob#page=19",
+      "media_url": "https://www.faber-castell.com/-/media/Faber-Castell-new/PDF/en/Goldfaber-Online-brochure-A5-English.ashx?sc_lang=en-Glob#page=19",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Boundary example. Color pencil transferred the tile ridge into diagonal rows, with a motif similar to wax results. The material description explicitly identifies colored pencils."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete guide page at 987×1400"
+    },
+    {
+      "record_id": "crayola-oak",
+      "artifact_id": "crayola-oak",
+      "title": "Oak leaf transfer and foldout book",
+      "creator": "Crayola Education",
+      "source_url": "https://www.crayola.com/docs/default-source/canada/project-plans/final-fallacrosscanada-compressed-1.pdf#page=33",
+      "media_url": "https://www.crayola.com/docs/default-source/canada/project-plans/final-fallacrosscanada-compressed-1.pdf#page=33",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Orange side-of-crayon rubbing catches the central rib before the faint veins. The hand-cut leaf on the paper flap comes from the same rubbing and is grouped with the process view."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete same-work sequence on 1082×1400 guide page"
+    },
+    {
+      "record_id": "joans-20",
+      "artifact_id": "joans-20",
+      "title": "A long way from home base",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=20",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=20",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Bright green reversed numerals and a red edge band share coarse interrupted marks on cream paper. A darker patterned patch separates the collaged centre from the background."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-21",
+      "artifact_id": "joans-21",
+      "title": "Bad luck and trouble",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=21",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=21",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Black lettering transfer occupies the upper and side edges. Red radial marks and green ridges are distinct while pinholes of cream paper remain in both hues."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-22",
+      "artifact_id": "joans-22",
+      "title": "I can’t give you…",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=22",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=22",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "A blue impression includes thin linear folds and a low rectangular text band. Rough red strips cross its edges and reserve a substantial exposed paper field."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-23",
+      "artifact_id": "joans-23",
+      "title": "The Stars at night are big",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=23",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=23",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A coarse black relief letter field surrounds the blue crown. Broken blue transfers at the two bottom corners have less pigment than the close dark upper marks."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-24",
+      "artifact_id": "joans-24",
+      "title": "Nobody Knows",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=24",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=24",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A single dark rubbed band separates ragged folds and rays from a broad bare paper figure. The grained marks are distinct from the densely shaded collage."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-25",
+      "artifact_id": "joans-25",
+      "title": "Send the word over there",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=25",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=25",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Diagonally applied layers of red, orange and blue leave separate ribbons in the ridges. Broad cream margins and a light overall deposit leave the texture unusually exposed."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-26",
+      "artifact_id": "joans-26",
+      "title": "Come to me my maladjusted…",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=26",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=26",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Light blue and gray figures interrupt two darker green relief fields. Pale plus signs and bars stand inside the large grainy deposits."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-27",
+      "artifact_id": "joans-27",
+      "title": "Can’t go on Everything you’ve done is…",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=27",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=27",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "A reflected magenta letter field sits inside a dark drawn sign border. The red and violet wax around it shows a different grain direction from the drawing lines."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-31",
+      "artifact_id": "joans-31",
+      "title": "Unite we can",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=31",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=31",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A pink vertical ribbed patch overprints the teal torso. Regular black striations cross a turquoise transfer at the upper edge. The harder collage outlines remain visually distinct from the wax patches."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-34",
+      "artifact_id": "joans-34",
+      "title": "Sewing machine The land of your dreams",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=34",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=34",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Fine bright green ridges fade at the ends of wide swathes. A three-color rubbed transfer overlays modeling lines in the central scene."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-37",
+      "artifact_id": "joans-37",
+      "title": "Lawdy Miss Clawdy Enough for everybody",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=37",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=37",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Black relief numbers surround a violet field with narrower linear gaps. Cyan, pink and yellow catches create separate edges without a flat printed fill."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-38",
+      "artifact_id": "joans-38",
+      "title": "Do nothin’ til…",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=38",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=38",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A bird or leaf-shaped relief at upper left contrasts with reverse numerals on the broad mid-field and narrow teeth at right. Blue and red scumbles remain visibly porous."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-39",
+      "artifact_id": "joans-39",
+      "title": "Whats my line?",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=39",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=39",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Selected nose, crown, and sleeve folds have thick diagonal rubbing. Thin looping graphite constructs the remaining form, preserving a large area of open paper."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-50",
+      "artifact_id": "joans-50",
+      "title": "self portrait cold greek night",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=50",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=50",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Red rounded impressions hold lettering and stipple in sharply different densities. Light thin drawn outlines remain separate from the relief areas."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-51",
+      "artifact_id": "joans-51",
+      "title": "self portrait cold greek day",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=51",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=51",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Several round impressions and a horizontal comb strip sit among orange and red arcs. The relief patches give unfilled eyes and other objects different internal detail."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-54",
+      "artifact_id": "joans-54",
+      "title": "Mary had a little lamp",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=54",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=54",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Sparse black repeats and a single large magenta impression are distributed in stages across uncoated paper. Orange and yellow raking marks lift off from the dark base."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-55",
+      "artifact_id": "joans-55",
+      "title": "dont talk oasis norway",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=55",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=55",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Long black and red strips separate paired yellow tooth combs at both ends. The middle retains much more blank paper than the dense 1962 relief compositions."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-57",
+      "artifact_id": "joans-57",
+      "title": "Too long for the bed",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=57",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=57",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Repeated rib-like orange sections divide the landscape rectangle. The black accents keep their broken rubbed ends and isolated texture groups."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    },
+    {
+      "record_id": "joans-58",
+      "artifact_id": "joans-58",
+      "title": "Presidents of Sex",
+      "creator": "Ted Joans, Ted Joans Estate / Zürcher Gallery",
+      "source_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=58",
+      "media_url": "https://static1.squarespace.com/static/5db4974f6420426c488ba9ff/t/68c5f6c76957df1115c855e4/1757804231652/Ted%2BJoans%2C%2BLady%2BLiberty%2B1962-1964%2C%2BDigital%2BCatalogue%2C%2B2025.pdf#page=58",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Parallel green tracks and black tapered marks alternate with bounded geometric outlines. Bright red and orange pigment at centre fades toward the uncoated paper."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete illustration on 860×1350 gallery page"
+    }
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "media": [
+    {
+      "record_id": "catalog-juuji",
+      "artifact_id": "catalog-juuji",
+      "title": "Juuji Mechigai Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,148,148,49",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A cross-shaped projection and deep reverse pockets approach on a shared long axis."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-katasage",
+      "artifact_id": "catalog-katasage",
+      "title": "Katasage Ari",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,197,148,54",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A half dovetail slides sideways into an upright with a separately drawn pocket and fixing piece."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-kanawa",
+      "artifact_id": "catalog-kanawa",
+      "title": "Kanawa Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,251,148,48",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A stepped scarf extends lengthwise. The slim separated key has its own insertion direction."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-okkake",
+      "artifact_id": "catalog-okkake",
+      "title": "Okkake Daisen Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,299,148,48",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A raked diagonal and repeating cuts distribute the overlap along a long edge. The drawn key closes one crossing."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-shiho",
+      "artifact_id": "catalog-shiho",
+      "title": "Shiho Kama Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,347,148,66",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Different faces of the vertical gooseneck use negative and positive shoulders below the end-grain silhouette."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-ari",
+      "artifact_id": "catalog-ari",
+      "title": "Ari Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,412,148,45",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A centered half-lap dovetail interrupts an otherwise straight envelope. Separate lines reveal the flare within the cut."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-koshikake",
+      "artifact_id": "catalog-koshikake",
+      "title": "Koshikake Kama Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,458,148,43",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Deep stepped shoulders are paired with an angular hook. The exploded gap makes the otherwise hidden return visible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-shiribasami",
+      "artifact_id": "catalog-shiribasami",
+      "title": "Shiribasami Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,501,148,48",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A side projection and spaced diagonal rebate recede into the mating member. A plan view sets the shared length."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-daimochi",
+      "artifact_id": "catalog-daimochi",
+      "title": "Daimochi Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,549,148,48",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Scalloped seats and an oblique lap flank central stub geometry. The members preserve a common outer section."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-sumikiri",
+      "artifact_id": "catalog-sumikiri",
+      "title": "Sumikiri Isuka Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,597,148,49",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A long diagonal fixes the relative positions of flatter shorter projections. Multiple views make the through-plane cut visible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "catalog-kainokuchi",
+      "artifact_id": "catalog-kainokuchi",
+      "title": "Kai-no-kuchi Tsugi",
+      "creator": "Construction History proceedings, joint drawings credited in Table 1",
+      "source_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3",
+      "media_url": "https://www.proceedings.com/content/080/080513-0296open.pdf#page=3&viewrect=156,645,148,66",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two round rails use opposite end points and slender slots. The cylinder changes the profile around the same core meeting."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete identified row viewed within 1082×1400 diagram page"
+    },
+    {
+      "record_id": "museum-three-beam-corner",
+      "artifact_id": "museum-three-beam-corner",
+      "title": "Museum three-piece corner specimen",
+      "creator": "Takenaka Carpentry Tools Museum / National Museum of Nature and Science",
+      "source_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7",
+      "media_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7&viewrect=500,62,133,97",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two horizontal rails hold a receptive corner below the descending square upright. The dark amber grain leaves the meeting lines visible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete photo on exhibition flyer"
+    },
+    {
+      "record_id": "museum-t-joint",
+      "artifact_id": "museum-t-joint",
+      "title": "Museum perpendicular beam and locking pin",
+      "creator": "Takenaka Carpentry Tools Museum / National Museum of Nature and Science",
+      "source_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7",
+      "media_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7&viewrect=500,159,133,99",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The light beam separates from a rail with side mortise. A small cylindrical peg in front gives a third scale and placement."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete photo on exhibition flyer"
+    },
+    {
+      "record_id": "museum-double-rail",
+      "artifact_id": "museum-double-rail",
+      "title": "Museum post with paired rails",
+      "creator": "Takenaka Carpentry Tools Museum / National Museum of Nature and Science",
+      "source_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7",
+      "media_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7&viewrect=500,258,133,100",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Separately sized rails approach a deep post from opposite directions. The mortise, face grain and square right angle remain visible before they seat."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete photo on exhibition flyer"
+    },
+    {
+      "record_id": "museum-kintai-bridge",
+      "artifact_id": "museum-kintai-bridge",
+      "title": "Kintai bridge structural reproduction",
+      "creator": "Takenaka Carpentry Tools Museum / National Museum of Nature and Science",
+      "source_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7",
+      "media_url": "https://www.dougukan.jp/wp-content/uploads/2021/09/fin_kigumi_tokyoPR.pdf#page=7&viewrect=63,62,438,293",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Long repeats of short cross-bracing and rails trade height and width progressively. The outer silhouette comes from the layered assembly."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete inset behind the exhibition title"
+    },
+    {
+      "record_id": "lixil-minka-framing",
+      "artifact_id": "lixil-minka-framing",
+      "title": "LIXIL old minka framing and exposed beams exhibit",
+      "creator": "LIXIL Gallery",
+      "source_url": "https://livingculture.lixil.com/en/topics/assets/osaka_joinery_1.pdf#page=1",
+      "media_url": "https://livingculture.lixil.com/en/topics/assets/osaka_joinery_1.pdf#page=1",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The framing study aligns visibly separate structural members. Open sides make the depth of the crossbeam visible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete exhibition page and adjoining artifacts"
+    },
+    {
+      "record_id": "historic-mortise-plates",
+      "artifact_id": "historic-mortise-plates",
+      "title": "Historical architectural carpentry figures",
+      "creator": "Architectural Institute of Japan study archive",
+      "source_url": "https://www.jstage.jst.go.jp/article/aijax/360/0/360_KJ00004080468/_pdf/-char/ja#page=2",
+      "media_url": "https://www.jstage.jst.go.jp/article/aijax/360/0/360_KJ00004080468/_pdf/-char/ja#page=2",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Inset views separate the vertical mortise profile from nearby construction annotations. Fine grain or exact material color is not visible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "Complete page 2 figure plate"
+    },
+    {
+      "record_id": "lixil-original-member",
+      "artifact_id": "lixil-original-member",
+      "title": "Old minka mortised cross member",
+      "creator": "LIXIL Gallery",
+      "source_url": "https://livingculture.lixil.com/en/topics/gallery/gallery_osaka/g-1909/",
+      "media_url": "https://livingculture.lixil.com/en/topics/assets/201909_joinery_top.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Squared recessed seats and vertical weathered grain preserve the change from part to opening. The composition is one documented specimen with differently lit facets."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "2953×1608",
+      "sha256": "891a0206b4aa45514c2b474bfcd92c57301de88a23bb5b7a14a685370dc10825"
+    },
+    {
+      "record_id": "takenaka-frame-model",
+      "artifact_id": "takenaka-frame-model",
+      "title": "Sectioned framing model",
+      "creator": "Takenaka Carpentry Tools Museum",
+      "source_url": "https://plantsandcrafts.dougukan.jp/en/exhibition/",
+      "media_url": "https://plantsandcrafts.dougukan.jp/wp-content/themes/plantsandcrafts/assets/images/exhibition/framing-img01.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Pale finished framing appears in two overlapping planes and is set between white labeled sample stock. Larger framing gaps show the internal axes at assembly scale."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "681×1020",
+      "sha256": "79321c4479d78aa66ab0ec2d8175da7f3737c259e920fb302986d7a5e932f4ac"
+    },
+    {
+      "record_id": "takenaka-scarf-exploded",
+      "artifact_id": "takenaka-scarf-exploded",
+      "title": "Stepped scarf joint display",
+      "creator": "Takenaka Carpentry Tools Museum",
+      "source_url": "https://plantsandcrafts.dougukan.jp/en/exhibition/",
+      "media_url": "https://plantsandcrafts.dougukan.jp/wp-content/themes/plantsandcrafts/assets/images/exhibition/framing-img04.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An exploded stepped break reveals light flat faces against darker lengthwise grain. Both members preserve a common length axis."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1656×1020",
+      "sha256": "51c40ddaf164ec8ed3d64358d1a4cd40850ef17ccb11a87ba84fe38355fbfc37"
+    },
+    {
+      "record_id": "takenaka-growing-material",
+      "artifact_id": "takenaka-growing-material",
+      "title": "Source timber trees",
+      "creator": "Takenaka Carpentry Tools Museum",
+      "source_url": "https://plantsandcrafts.dougukan.jp/en/exhibition/",
+      "media_url": "https://plantsandcrafts.dougukan.jp/wp-content/themes/plantsandcrafts/assets/images/exhibition/framing-img02.jpg",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. Plant ancestry supports material context without a visible finished joint or assembly."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "1656×1020",
+      "sha256": "959fc11665e4866481084a598d4a5ff6cf6829c594fc5df13994fb3d4836f5c7"
+    },
+    {
+      "record_id": "the-joinery-three-part",
+      "artifact_id": "the-joinery-three-part",
+      "title": "The Joinery digital three-member cutaway",
+      "creator": "The Joinery / creator animation credited by ITmedia",
+      "source_url": "https://nlab.itmedia.co.jp/cont/articles/3260159/",
+      "media_url": "https://preresearch.image.itmedia.co.jp/nl/articles/1610/12/kuro_161012joinery01.gif",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The complete geometry shows three members sharing a center with dark square notches and a round fixing element. The drawing differentiates edges and faces through local value."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "512×512",
+      "sha256": "20f9ac02e0443ae6dbf1c4e3b464e727a53d428b238d475fcb68061951da5850"
+    },
+    {
+      "record_id": "the-joinery-scarf",
+      "artifact_id": "the-joinery-scarf",
+      "title": "The Joinery digital angled beam splice",
+      "creator": "The Joinery / creator animation credited by ITmedia",
+      "source_url": "https://nlab.itmedia.co.jp/cont/articles/3260159/",
+      "media_url": "https://preresearch.image.itmedia.co.jp/nl/articles/1610/12/kuro_161012joinery02.gif",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Stepped diagonal cut geometry extends along the beam axis. A second visible row of shoulders keeps stock thickness legible."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "512×512",
+      "sha256": "2b5f4e548ff0a098b7e7a706f7e8b884ae1f55f9da84ad15155390d63b18d805"
+    },
+    {
+      "record_id": "the-joinery-post",
+      "artifact_id": "the-joinery-post",
+      "title": "The Joinery digital vertical post splice",
+      "creator": "The Joinery / creator animation credited by ITmedia",
+      "source_url": "https://nlab.itmedia.co.jp/cont/articles/3260159/",
+      "media_url": "https://preresearch.image.itmedia.co.jp/nl/articles/1610/12/kuro_161012joinery03.gif",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two square-section vertical posts have angled complementary profiles. The dark negative space distinguishes end grain and meeting length."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "480×480",
+      "sha256": "2df215dfd61fc54e6043c790563c5697d60fa517208294cb94eb08efbc0a2e4e"
+    },
+    {
+      "record_id": "the-joinery-post-copy",
+      "artifact_id": "the-joinery-post-copy",
+      "title": "The Joinery digital post alternate host",
+      "creator": "The Joinery / creator animation credited by ITmedia",
+      "source_url": "https://www.designer-daily.com/the-joinery-a-look-at-the-complex-geometry-of-traditional-japanese-woodworking-58980",
+      "media_url": "https://www.designer-daily.com/wp-content/uploads/2016/10/bois-japon.gif",
+      "accessed_at": "2026-11-30",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Boundary example. Same digital post geometry hosted in a second article. Grouped with the creator animation."
+        }
+      ],
+      "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
+      "generated": false,
+      "downloaded": false,
+      "resolution": "480×480",
+      "sha256": "1a237032eed77daab5ff0e06012d6200cad298880bff68e220feda60545563a3"
+    }
+  ]
+}
