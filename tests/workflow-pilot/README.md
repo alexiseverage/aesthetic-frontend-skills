@@ -2,6 +2,10 @@
 
 The starting page is a small web project with two persistent audio preferences. Its existing CSS custom properties and named components give Apply a theme to reuse. The pilot starts each independent brief on a fresh copy.
 
+The [selective fix pilot](selective-fix.md) follows one listening-room brief from Choose through Apply, Audit, a single numbered fix and a repeat review.
+
+The [DTCG JSON export trial](tokens.md) checks the worked example and a machine-readable handoff for this page.
+
 ## Repeat a run
 
 Set `package` to an AFS checkout at the desired revision. Run these commands from the checkout containing this fixture. The destination project must be new.

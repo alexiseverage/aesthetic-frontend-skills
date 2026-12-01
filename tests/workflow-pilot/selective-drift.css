@@ -1,0 +1,14 @@
+/* Append to the applied settings theme to seed two independently fixable surfaces. */
+.settings-panel {
+  border: 1px solid #8b7b63;
+  border-radius: 0;
+  background: #f7efde;
+  box-shadow: none;
+}
+
+.save-button {
+  border: 2px dashed #542917;
+  border-radius: 0;
+  background: #a9431b;
+  box-shadow: none;
+}

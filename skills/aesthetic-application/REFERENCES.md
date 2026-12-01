@@ -2,7 +2,7 @@
 
 ## Design Token Specifications
 
-- **W3C Design Tokens Community Group (DTCG) Format Specification** — [https://design-tokens.github.io/community-group/format/](https://design-tokens.github.io/community-group/format/) — Canonical specification for the `$type` / `$value` JSON token format used in this skill's token output.
+- **W3C Design Tokens Community Group (DTCG) Format Module 2025.10** — [https://www.designtokens.org/tr/2025.10/format/](https://www.designtokens.org/tr/2025.10/format/) — Canonical specification for the `$type` / `$value` JSON token format used in this skill's token output.
 
 - **Theo (Token Pipeline)** — [https://github.com/theo-tokens/theo](https://github.com/theo-tokens/theo) — Tool for transforming W3C DTCG tokens to platform-specific formats (CSS custom properties, Sass variables, iOS Swift, Android XML). Useful for consuming the JSON output of this skill.
 
