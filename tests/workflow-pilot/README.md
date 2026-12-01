@@ -47,3 +47,5 @@ The revised package was `b638edc`. All three sessions used the same CLI and mode
 | Limited | Read the HTML, stylesheet and save handler, then supplied an unapplied stylesheet targeting existing selectors. It identified its source-only evidence and left rendering and interaction unverified. The read-only project stayed clean. |
 
 The edit agent verified form logic with a simulation and disclosed that its own browser launch failed. An independent Chromium session supplied the visual and interaction evidence. Each brief was run once per tested package and permission level. The baseline already followed both writable briefs. The change makes that choice explicit in the installed skill and adds instructions for responding to limited access.
+
+The [Y2K typography comparison](typography.md) covers a separate paired-brief pilot with Codex and Copilot.

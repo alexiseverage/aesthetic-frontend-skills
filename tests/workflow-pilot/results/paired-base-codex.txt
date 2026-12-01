@@ -1,0 +1,90 @@
+# Developer handoff
+
+Both designs are for the web and use a light theme. The proposed type stacks use local fonts and browser fallbacks. The wordmark and schedule entries are proposed copy. No project files were changed.
+
+## 1. Y2K listening room settings
+
+Treat Y2K as **nostalgic quotation**. The wordmark and rounded, reflective enclosure evoke a turn-of-the-millennium audio device. Inside that enclosure, the solid reading surface keeps “Playback quality,” “Autoplay next track,” and the save confirmation easy to find. [Canonical Y2K entry](<project>/.agents/skills/aesthetic-literacy/aesthetics/y2k.md)
+
+### Tokens
+
+Apply these through the project’s existing CSS custom properties. Keep `--canvas`, `--panel`, `--ink`, `--accent`, and `--edge` at their current values, and add the muted ink and cyan highlight. [theme.css](<project>/theme.css)
+
+| Role | Value |
+|---|---|
+| Canvas / panel | `#D9E9FF` / `#F7FAFF` |
+| Ink / muted ink | `#15243D` / `#405678` |
+| Action / frame edge / cyan highlight | `#305788` / `#7288A8` / `#42DCEB` |
+| Reflective surface | `linear-gradient(150deg, #F7FAFF 8%, #D9E9FF 40%, #7288A8 54%, #42DCEB 84%, #E8DBFF 100%)` |
+| Small / panel / capsule radius | `8px` / `24px` / `999px` |
+| Spacing | `4, 8, 12, 16, 24, 32px` |
+| Panel | `28rem` max content width, `24px` inset, `16px` form gap, `0 8px 24px rgb(21 36 61 / 16%)` shadow |
+| Motion | `120ms ease-out` for button feedback, `180ms ease-out` for a single decorative glint |
+
+**Display stack** `ui-rounded, "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif`
+**Text stack** `system-ui, -apple-system, "Segoe UI", Arial, sans-serif`
+
+| Role | CSS typography | Application |
+|---|---|---|
+| Wordmark | Display, `800 2rem/1`, `-0.035em` | Add “Listening Room” above the `h1`, in dark ink inside a pale capsule with a reflective rim. Allow the capsule to grow and the text to wrap as needed. |
+| Page heading | Text, `700 1.625rem/1.2`, `-0.02em` | Keep “Listening room settings” as the `h1` in sentence case. Its solid ink and clear placement identify the task immediately. |
+| Form labels | Text, `600 1rem/1.4`, `0` | Keep “Playback quality” and “Autoplay next track” in sentence case. Put the quality label above its select when space is tight. |
+| Values and body | Text, `400 1rem/1.5`, `0` | Apply to “Standard,” “High,” and any supporting text. Let native controls inherit the text stack. |
+| Save button | Text, `700 1rem/1.25`, `0.01em` | Keep “Save preferences” in white over the blue fill. Use a capsule outline and inset highlight along the top edge. |
+| Save confirmation | Text, `400 0.9375rem/1.5`, `0` | Keep “Preferences saved.” in the existing live output below the button. Reserve one line so the form stays steady on save. |
+
+### Component notes
+
+- **Header and panel.** Place the reflective gradient on the wordmark rim and a narrow beveled panel edge, with a clean, opaque surface underneath all form text. The inflated capsule, clear-plastic highlights, icy color, and rendered save button supply the visual cues. Skip tiled homepage backgrounds and perpetual shimmer.
+- **Inputs and action.** Retain the native select and checkbox and their label associations. Give the select an `8px` radius, a solid edge, and at least `44px` height. Use a `2px` blue `:focus-visible` outline with `3px` offset. On button press, reduce the inset highlight and move the button down `1px` for tactile feedback.
+- **Feedback and behavior.** Keep the existing form, `quality` and `autoplay` names, `listening-room` storage key, and `aria-live="polite"` output. The wordmark is branding, and the `h1` remains the accessible name of the settings region. [index.html](<project>/index.html) · [settings.js](<project>/settings.js)
+
+**Verification flags.** Dark ink on the panel measures **14.85:1**, and white on the blue button measures **7.38:1**. Cyan on the panel measures **1.58:1**, so reserve it for decoration. Check focus visibility against the final bevel and canvas. Under `prefers-reduced-motion: reduce`, remove the glint and press movement while keeping the static highlight change. Check wrapping with the final fallback font and at 200% zoom.
+
+## 2. Risograph event schedule
+
+Use Risograph as a **contemporary revival**. Set the program on one warm paper field. The dark pass carries every word and a set of timetable bars. The coral pass marks the time band when two sessions run concurrently. Where the band crosses a bar, the overprint marks the precise portion of that session affected by the overlap. [Canonical Risograph entry](<project>/.agents/skills/aesthetic-literacy/aesthetics/risograph.md)
+
+### Sample program
+
+**Print Room Open Day**
+All times are local to the venue.
+
+| Time | Session | Venue |
+|---|---|---|
+| 10:00–10:45 AM | Inside the Duplicator | Main Studio |
+| 11:00 AM–12:00 PM | Two-Color Poster Lab | Print Workshop |
+| 11:30 AM–12:15 PM | Small-Press Show & Tell | Reading Room |
+
+Show **“Poster Lab and Show & Tell run concurrently from 11:30 AM to noon.”** beneath the schedule title and above the records. The explicit interval helps attendees decide whether to choose one session or switch venues midway.
+
+### Tokens
+
+| Role | Value |
+|---|---|
+| Paper / schedule surface | `#FBF3E3` throughout |
+| Dark ink / secondary text | `#24202D` / `#514655` |
+| Timeline bars / coral pass / multiply preview | `#83758A` / `#D76577` / approximately `#6E2E40` |
+| Ink texture | `radial-gradient(circle, #83758A 0.5px, transparent 0.8px)` at `3px 3px`, clipped to the dark-pass header artwork |
+| Sheet / rules / markers | `0px` radius, `1px` rules, `6px` high square-ended timetable bars |
+| Spacing and layout | `4, 8, 12, 16, 24, 32px`; `56rem` sheet max width; `clamp(16px, 4vw, 32px)` inset |
+| Motion | `0ms`, static program |
+
+**Display stack** `Georgia, Cambria, "Times New Roman", serif`
+**Text stack** `system-ui, -apple-system, "Segoe UI", Arial, sans-serif`
+
+| Role | CSS typography |
+|---|---|
+| Event title | Display, `700 clamp(2rem, 6vw, 3.25rem)/1.05`, `-0.025em` |
+| Session titles | Text, `700 1.125rem/1.25`, `0` |
+| Times | Text, `600 0.9375rem/1.4`, `0`, with `font-variant-numeric: tabular-nums` |
+| Venues and concurrency note | Text, `400 1rem/1.5`, `0` |
+
+### Component notes
+
+- **Schedule and timeline.** Render the three sessions in start-time order as a semantic list. On wide screens, align time, title and venue, and a bar on a shared **10:00 AM–12:15 PM** scale. From left to right, the bars span `0–33.333%`, `44.444–88.889%`, and `66.667–100%`. Extend the coral band from `66.667–88.889%` across the timeline rows, so it crosses the bars for the two concurrent sessions.
+- **Ink passes.** Place the bars and band in one isolated timeline container with `isolation: isolate` and the paper background. Apply `mix-blend-mode: multiply` to the coral band. Keep the clock labels, session text, and concurrency note outside the blend group. The table’s overlap color is a screen preview.
+- **Small screens.** Below `40rem`, stack each record as time range, title, then venue, with `16px` between records and a thin rule between sessions. The timeline graphic can be hidden at this width because the written concurrency note and full ranges carry the same information. With the graphic present, mark it `aria-hidden="true"`.
+- **Print character.** Let exposed paper, square edges, aligned overprint, and a tightly clipped halftone evoke a small-run program. Keep the operational type crisp and skip simulated registration drift and page-wide grain.
+
+**Verification flags.** Dark ink on paper measures **14.42:1**, and secondary text measures **8.07:1**. Coral on paper measures **3.16:1**, below the threshold for normal-size text. Check the narrow layout and confirm the written schedule communicates the full overlap with blend effects disabled.
