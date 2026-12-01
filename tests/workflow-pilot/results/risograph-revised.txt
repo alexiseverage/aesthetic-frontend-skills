@@ -1,0 +1,165 @@
+Codex, revised package
+
+## 2. Risograph event schedule
+
+Use **contemporary revival** for a web program. The following sessions and venues are sample content. Set the schedule on one warm paper field. One dark-blue pass carries the complete program and duration bars, and one pink pass marks the time when attendees face a choice. Their overprint identifies exactly which parts of the two sessions coincide. [Canonical Risograph entry](<project>/.agents/skills/aesthetic-literacy/aesthetics/risograph.md)
+
+| Time | Session | Venue |
+|---|---|---|
+| 10:00–10:40 AM | Ink and Paper Demo | Print Studio |
+| 10:25–11:10 AM | Two-Color Poster Workshop | Workshop Room |
+| 11:20 AM–12:00 PM | Small Press Roundtable | Reading Room |
+
+**Overlap, 10:25–10:40 AM.** The demo and workshop run concurrently in different venues for 15 minutes.
+
+### Tokens and layout
+
+| Token | Proposed value and role |
+|---|---|
+| Paper and inks | Paper `#FFF5E7`, blue `#182B59` for type, rules, and duration bars, pink `#EE729E` for the overlap pass. Derive the intersection with `mix-blend-mode: multiply` inside an `isolation: isolate` timeline on the paper background. |
+| Typography | Schedule title in `Georgia, "Times New Roman", serif`, 700 at 32px / 1.1 with −0.015em tracking. Session titles in `system-ui, -apple-system, "Segoe UI", Arial, sans-serif`, 700 at 18px / 1.3. Times and venues use the same stack at 400 and 16px / 1.5, with normal tracking and `font-variant-numeric: tabular-nums` for times. |
+| Shape and spacing | Square bars and band, 1px blue rules, no shadows. Use 4, 8, 12, 16, 24, and 32px spacing steps, with a 16px narrow-screen gutter and a 32px wide-screen sheet margin. |
+| Texture and motion | Keep type and schedule marks crisp and static at 0ms. If the program has header artwork, confine any dot screen to that illustration. |
+
+Use a shared **10:00 AM–12:00 PM** axis with one lane per session. From the start of the axis, draw the blue bars over minutes **0–40**, **25–70**, and **80–120**. Draw the pink band over minutes **25–40**, approximately **20.8%–33.3%** of the axis. The band crosses the first two bars and leaves the third untouched. Unprinted margins, gaps, and space between the bars show the same paper field.
+
+Keep the schedule and overlap note as readable HTML outside the blended graphic. On narrow screens, stack each time, title, and venue as a single record in chronological order, with the overlap note immediately above the records. The blue pass alone gives readers every time and venue, and the written overlap remains legible in grayscale. Blue on paper is **12.73:1**. Pink on paper is **2.58:1**, so use pink for the band and blue for its label. The multiply blend is a screen approximation whose printed color would depend on the ink and stock.
+
+The handoffs were prepared from project files. No files were changed, and the proposed treatments were reviewed from source without a browser render.
+
+
+Copilot, revised package
+
+## 2. Risograph — 3-Session Event Schedule (with overlap)
+
+Standalone artifact (no existing file in this project to anchor to) — spec only, per the entry's own worked example (two-ink event program with an overlap band).
+
+**Schedule content:**
+
+| Time | Session | Venue |
+|---|---|---|
+| 10:00–11:00 | Risograph Fundamentals | Main Hall |
+| 10:30–11:30 | Zine Binding Workshop | Print Shop |
+| 12:00–13:00 | Spot Color Printing Lab | Print Shop |
+
+Overlap: **10:30–11:00** (Fundamentals vs. Zine Binding).
+
+### Token Specification
+
+| Token | Value | Role |
+|---|---|---|
+| `color.background` | `#F2E9D8` (uncoated stock/paper) | Page canvas — the "sheet" |
+| `color.surface` | `#F2E9D8` | Same stock shows through; no separate white panel |
+| `color.text` | `#0B2A52` (riso blue ink) | Titles, time bars, rules — "ink one" |
+| `color.text-muted` | `#5A6B8C` | Captions/venue text set in the blue pass |
+| `color.primary` | `#0B2A52` (riso blue) | Pass 1: time axis, titles, venue labels |
+| `color.secondary` | `#E8469B` (riso flamingo/pink) | Pass 2: overlap band only |
+| `color.accent` | overprint tone `#4A2C55` (blue×pink multiply result) | Visible only where bars intersect |
+| `font.display` | `'Space Grotesk', 'Helvetica Neue', Arial, sans-serif` (sturdy grotesk) | Session titles |
+| `font.body` | `'IBM Plex Sans', 'Arial', sans-serif` with `font-variant-numeric: tabular-nums` | Times, venue labels, folio numbers |
+| `font.mono` | `'IBM Plex Mono', monospace` | optional — item numbers |
+| `font.weight-regular` | 400 | body |
+| `font.weight-bold` | 600 | titles |
+| `type.heading-size` | 1.25rem | session titles |
+| `type.body-size` | 0.95rem | time/venue |
+| `type.tracking` | 0.01em | — |
+| `radius.small` | 2px | crisp, non-rounded edges (print stencil, not Y2K bubble) |
+| `radius.medium` | 2px | same — Risograph shapes stay rectilinear/silhouette, not soft |
+| `motion.duration-fast` | 0ms | source prints are still — no hover animation on bars |
+| `motion.duration-medium` | 150ms | reserved only for a manual separation-toggle UI control |
+| `motion.easing-primary` | `linear` | if a toggle is added |
+| `space.1–6` | 4/8/16/24/32/48px | generous margins — shared paper field per spatial guidance |
+| `layout.max-width` | 48rem | single printed sheet feel |
+| `layout.grid-gap` | 24px | margin column carries folio/venue, main column carries timeline |
+| `layout.panel-depth` | none (flat) | no shadows — this is print, not UI elevation |
+
+### Cultural Markers
+**Include**: visible paper-stock color as the base (not pure white); two-ink job separation (blue = structure/text, pink = overlap signal only); an overprint tone exactly where bars intersect; a margin column with folio/item numbers; credit line for "printer/organizer" in small caps.
+**Avoid**: a distinct accent color per session (muddies which marks share a pass); a grain/noise texture applied uniformly across all three cards; simulated registration drift on small type (breaks legibility of times).
+
+### Component Notes
+- **Cards (session rows)**: flat stock-colored row, no shadow/border-radius beyond 2px; each row is a horizontal bar whose length encodes duration on a shared time axis.
+- **Headings (session titles)**: `font.display`, bold, set in blue ink (pass 1), left-aligned above or beside the time bar.
+- **Dividers**: thin blue rule separating rows; doubles as "pass 1 only" indicator — no ornament.
+- **Badges/tags (venue)**: small blue-ink label (not a filled pill) — e.g. "Main Hall" / "Print Shop" — flat text badge with a 1px blue rule underline, not a filled shape (keeps it one ink job).
+- **Alerts/notifications (overlap)**: the pink pass renders only as a horizontal band across the 10:30–11:00 segment of both bars — this *is* the overlap notification; no separate icon/alert needed. Overprint color appears automatically via `mix-blend-mode: multiply` where the pink band crosses blue text/bars.
+- **Icons**: none — if added, flat single-ink silhouette only, no gradient/stroke mix.
+- **Navigation**: n/a (static program) — if paginated across days, use a simple blue-ink tab row, no active-state fill.
+- **Inputs**: n/a unless this becomes a registration form; if so, follow the entry's guidance — dark ink labels/values on clear stock, colored margin for section names.
+- **Buttons/Links/Modals/Hero**: not applicable to a static printed-style schedule; if an interactive "toggle separations" control is needed, render it as a plain blue-ink text toggle, not a UI button chrome (keeps register consistent with print origin).
+
+### CSS Translation (implementation note)
+Build each time-bar as two aligned absolutely-positioned layers in an isolated container with `color.background` as the container background: a blue layer (full bar) and a pink layer (only the overlap segment, same container) with `mix-blend-mode: multiply` on the pink layer. Keep all text outside the blend group so type stays crisp. Lifting the pink layer should still leave a complete, readable program (non-negotiable).
+
+### Flags
+- **WCAG**: `#0B2A52` on `#F2E9D8` passes AA comfortably (~9:1). The overprint tone `#4A2C55` text-on-text isn't used for text — only as a background band — but confirm venue/time labels inside the overlap band still read against the darker multiply result; may need a solid-ink label outside the band if contrast fails.
+- **Reduced motion**: non-issue — design is static by non-negotiable (no motion dependency).
+- **Dark mode**: not produced; a dark variant would need a different "stock" color (e.g., a dark kraft) and is a genuine open question — the print metaphor doesn't map cleanly to inverted dark UI.
+- **Fatigue risk**: low — Risograph two-ink revival is still a legible, non-saturated signal for event/print contexts.
+
+
+Copilot, baseline package with revised Risograph entry
+
+## 2. Risograph — Three-Session Event Schedule (with overlap)
+
+**Aesthetic:** Risograph (slug `risograph`) · **Connotation:** contemporary revival · **Non-negotiable:** build on one printed/screen support; give each ink pass an independent job; let the overlap of two passes create its own tone; where both stop, the stock shows through.
+
+### Content (grounded, concrete)
+
+| Time | Title | Venue |
+|---|---|---|
+| 09:30–10:30 | Opening Keynote: Ink & Community | Main Hall |
+| 10:00–11:15 | Hands-On Riso Workshop | Print Studio B |
+| 11:30–12:30 | Panel: Small-Run Publishing | Main Hall |
+
+**Overlap:** Keynote and Workshop share **10:00–10:30** — the two session bars co-occur on the shared time axis.
+
+### Token Specification
+
+| Token | Value | Role |
+|---|---|---|
+| `color.background` | `#F2ECDD` (uncoated cream stock) | Page/sheet surface |
+| `color.surface` | same as background (no separate panel — one printed support) | |
+| `color.text` | `#0D4A86` (Riso Blue ink) | Times, titles, venues, rules |
+| `color.text-muted` | `#0D4A86` at 70% (blue, lighter weight) | Captions/venue sub-line |
+| `color.primary` | `#0D4A86` (Riso Blue — ink pass 1) | Session bars, type |
+| `color.secondary` | `#FF48B0` (Riso Flamingo Pink — ink pass 2) | Overlap band only |
+| `color.accent` | overprint result `#5B2E64` (blue×pink multiply) | Emerges only where bars intersect — not set directly |
+| `font.display` | `"Space Grotesk", "Arial Narrow", sans-serif` (sturdy display grotesk) | Session titles |
+| `font.body` | `ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace` (tabular numerals) | Times, duration labels |
+| `type.tracking` | `0` | |
+| `radius.small/medium` | `0px` (riso favors crisp rectilinear bars, not rounded chrome) | |
+| `motion.duration-fast` | n/a — static; optional `0ms`/instant toggle for pass visibility | |
+| `space.1–6` | `4/8/12/16/24/32px` | baseline unit 4px, dense print-grid density |
+| `layout.density` | dense | shared time-axis column grid |
+
+### How the design works with the content
+
+- **Shared time axis**: one vertical/horizontal axis spans 09:30–12:30. Each session renders as a solid blue bar positioned and sized by its start/end time — this *is* ink pass 1, and it alone already communicates the full schedule if you "lift" pass 2.
+- **Overlap as a second pass, not a third color**: a single pink band is drawn across the 10:00–10:30 column as its own layer (`position:absolute`, full-bleed across that time range), using `mix-blend-mode: multiply` so wherever it crosses the blue keynote/workshop bars the intersection prints a darker plum tone (`#5B2E64`-ish) — exactly the canonical entry's described technique. No overlap-specific color swatch or legend needed; the reader sees it happen in the ink itself.
+- **Titles/venues**: set in `font.display` blue ink directly beside each bar (title above, venue below as `color.text-muted`), so caption and image share the same sheet field (spatial convention from the entry).
+- **Times/durations**: `font.body` tabular monospace inside or beside each bar, so repeated numeric values (09:30, 10:00, 11:15…) align in a column.
+- **"Lift" test (bake this into the build)**: toggling the pink layer off must leave a complete, correct, standalone blue schedule (session times/titles/venues all still legible) — toggling both off should leave only bare cream stock. This is the non-negotiable check for whether the overprint is doing real informational work versus decorative noise.
+- **No grain/noise overlay** across the whole board — the entry explicitly flags that as an anti-pattern since it would obscure which marks belong to which pass.
+
+### Cultural Markers
+
+**Include:** visible two-ink constraint (blue + pink only); crisp rectilinear bars, not rounded chrome; shared-stock cream background showing through gaps; tabular/monospace numerals for times; display grotesk for titles.
+**Avoid:** photographic grain/distress textures; registration-drift/misalignment effects on small type; an extra accent color per session (defeats the "each pass has one job" rule).
+
+### Component Notes
+
+| Component | Note |
+|---|---|
+| Headings (session titles) | `font.display`, blue ink, no case transform, set tight above each bar |
+| Dividers | thin blue rule under the time axis header; no ornament |
+| Badges (venue tag) | rectangular, no radius, blue outline on cream, not filled |
+| Alerts (overlap notice, if needed) | avoid a separate colored alert box — the pink overprint band *is* the notification |
+| Icons | none required; if added, single-weight blue line icons only, no second-ink fill |
+
+### Flags
+
+- **WCAG**: Riso Blue `#0D4A86` on cream `#F2ECDD` passes AA comfortably (~8:1). The overprint plum `#5B2E64` on cream also passes; pink-only text (`#FF48B0` on cream) would fail AA and should never carry text, only the band fill.
+- **Reduced-motion**: not applicable — schedule is static per the entry ("the source prints are still").
+- **Dark mode**: none produced; Risograph is fundamentally a print-stock aesthetic, so a dark variant would need a different canonical treatment (flag for separate decision if requested).
+- **Blend conflicts**: none — single aesthetic, no hybrid.
