@@ -53,6 +53,8 @@ Ask **should the reader see colors built up in separate passes, or the seams and
 
 On a festival registration form, group contact details, workshop selections and payment on one sheet. Put the section names in a colored margin. When two columns collapse, move each section name above its fields and carry its accent along as a short rule. Stack persistent labels, values and corrections in dark ink on clear stock. Keep the actual overprint in the heading artwork, where changes in tone can be read at a glance.
 
+For a two-ink event program, count the type and rules in the ink budget. One possible separation puts each time range, title and venue in dark blue with a blue bar showing its duration. A second pass lays a pink band across the shared time axis for the interval when two sessions coincide. The overprint singles out the affected portion of each bar. Lift the pink pass and the blue sheet still gives the complete program. Lift both and even the rules disappear. A grain overlay on three colored cards would tell readers nothing about which sessions overlap.
+
 ## Image-Making / Art Direction
 
 **Source observation**: In Hato Press’s *Rabbit Duck Turtle*, black and blue parts of large geometric letters overlap on pale pages. The edges stay precise, with faint show-through visible on the spread. In Michael Marriott’s *You Say Volvo I Say Potato*, rubbed areas occur inside impressions of mechanical parts. Those marks belong to the pictured objects. Neither work calls for distressed lettering across the page.
