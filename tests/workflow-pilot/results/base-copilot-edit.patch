@@ -1,0 +1,443 @@
+diff --git a/index.html b/index.html
+index 7d16153..fb643bf 100644
+--- a/index.html
++++ b/index.html
+@@ -11,0 +12 @@
++    <p class="wordmark" aria-hidden="true"><span>✦</span> LISTENING ROOM <span>✦</span></p>
+@@ -12,0 +14 @@
++    <p class="tagline">Tune your sound for the millennium.</p>
+@@ -15 +17 @@
+-        Playback quality
++        <span class="setting-label">Playback quality</span>
+@@ -21,2 +23,3 @@
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
++      <label class="setting setting--checkbox">
++        <input type="checkbox" name="autoplay">
++        <span class="setting-label">Autoplay next track</span>
+diff --git a/riso.css b/riso.css
+new file mode 100644
+index 0000000..5f8f71a
+--- /dev/null
++++ b/riso.css
+@@ -0,0 +1,161 @@
++:root {
++  /* Risograph spot-color system: one ink pass each, paper stock as the base */
++  --paper: #f4ecd8;
++  --paper-edge: #c9bb98;
++  --ink-blue: #0a66c2;
++  --ink-red: #e6472e;
++  --ink-black: #201c1a;
++  --overprint: #5a3c5e; /* approximate blue + red multiply result */
++  --space: 1rem;
++
++  /* Display grotesk/serif for titles; system sans with tabular numerals for labels and times */
++  --font-title: Georgia, "Times New Roman", serif;
++  --font-label: "Helvetica Neue", Arial, system-ui, sans-serif;
++
++  font: 100%/1.5 var(--font-label);
++  color: var(--ink-black);
++  background: var(--paper);
++}
++
++body { margin: 0; padding: var(--space); }
++
++.sr-only {
++  position: absolute;
++  width: 1px; height: 1px;
++  overflow: hidden;
++  clip: rect(0 0 0 0);
++  white-space: nowrap;
++}
++
++.program {
++  max-width: 42rem;
++  margin: 6vh auto;
++  padding: calc(2 * var(--space));
++  background: var(--paper);
++  border: 1px solid var(--paper-edge);
++}
++
++.program-header { text-align: center; margin-bottom: calc(1.5 * var(--space)); }
++
++.folio {
++  margin: 0 0 0.5rem;
++  font-family: var(--font-label);
++  font-variant-numeric: tabular-nums;
++  letter-spacing: 0.12em;
++  text-transform: uppercase;
++  font-size: 0.75rem;
++  color: var(--ink-red);
++}
++
++h1 {
++  margin: 0 0 0.25rem;
++  font-family: var(--font-title);
++  font-weight: 700;
++  font-size: 2.2rem;
++  color: var(--ink-blue);
++}
++
++.subhead {
++  margin: 0;
++  font-family: var(--font-label);
++  color: var(--ink-black);
++}
++
++h2 {
++  font-family: var(--font-title);
++  font-size: 1.3rem;
++  margin: 0 0 0.25rem;
++  color: var(--ink-blue);
++}
++
++.timeline-note {
++  margin: 0 0 var(--space);
++  font-size: 0.9rem;
++  color: var(--ink-black);
++}
++
++.timeline-section { margin-bottom: calc(2 * var(--space)); }
++
++.timeline-hours {
++  display: flex;
++  justify-content: space-between;
++  font-family: var(--font-label);
++  font-variant-numeric: tabular-nums;
++  font-size: 0.8rem;
++  color: var(--ink-black);
++  margin-bottom: 0.4rem;
++  padding: 0 0.1rem;
++}
++
++.timeline-track {
++  position: relative;
++  height: 4.5rem;
++  background: var(--paper);
++  border-top: 2px solid var(--ink-black);
++  border-bottom: 2px solid var(--ink-black);
++  isolation: isolate;
++}
++
++.session-block {
++  position: absolute;
++  top: 0.75rem;
++  height: 3rem;
++  left: calc(var(--start) / 4 * 100%);
++  width: calc((var(--end) - var(--start)) / 4 * 100%);
++  display: flex;
++  flex-direction: column;
++  justify-content: center;
++  padding: 0 0.6rem;
++  color: var(--paper);
++  font-family: var(--font-label);
++  mix-blend-mode: multiply;
++}
++
++/* Blue and red passes share the same band; where their time ranges cross,
++   multiply blend produces the overprint tone instead of hiding either ink. */
++.session-block.ink-blue { background: var(--ink-blue); }
++.session-block.ink-red { background: var(--ink-red); }
++
++.block-title {
++  font-weight: 700;
++  font-size: 0.8rem;
++  line-height: 1.2;
++}
++
++.block-venue {
++  font-size: 0.7rem;
++  font-variant-numeric: tabular-nums;
++}
++
++.session-table {
++  width: 100%;
++  border-collapse: collapse;
++  font-family: var(--font-label);
++}
++
++.session-table th,
++.session-table td {
++  text-align: left;
++  padding: 0.5rem 0.6rem;
++  border-bottom: 1px solid var(--paper-edge);
++  font-variant-numeric: tabular-nums;
++}
++
++.session-table th {
++  font-size: 0.75rem;
++  text-transform: uppercase;
++  letter-spacing: 0.08em;
++  color: var(--ink-red);
++  border-bottom: 2px solid var(--ink-black);
++}
++
++.ink-blue-row td:first-child { border-left: 4px solid var(--ink-blue); padding-left: 0.5rem; }
++.ink-red-row td:first-child { border-left: 4px solid var(--ink-red); padding-left: 0.5rem; }
++
++.overlap-flag {
++  display: inline-block;
++  margin-left: 0.4rem;
++  font-size: 0.7rem;
++  font-style: italic;
++  color: var(--ink-red);
++}
+diff --git a/schedule.html b/schedule.html
+new file mode 100644
+index 0000000..031d8bd
+--- /dev/null
++++ b/schedule.html
+@@ -0,0 +1,78 @@
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>Spot Color Sessions — event schedule</title>
++  <link rel="stylesheet" href="riso.css">
++</head>
++<body>
++  <main class="program" aria-labelledby="program-title">
++    <header class="program-header">
++      <p class="folio">No. 03 — Printed Program</p>
++      <h1 id="program-title">Spot Color Sessions</h1>
++      <p class="subhead">A one-day risograph &amp; print-craft gathering</p>
++    </header>
++
++    <section aria-labelledby="timeline-title" class="timeline-section">
++      <h2 id="timeline-title">Today at a glance</h2>
++      <p class="timeline-note">Two inks mark overlapping sessions; where they cross, the overprint shows a shared slot.</p>
++
++      <div class="timeline" role="img" aria-label="Visual timeline from 10:00 to 14:00 showing three sessions, with Letterpress and Ink and Zine Making Circle overlapping between 11:00 and 11:30.">
++        <div class="timeline-hours" aria-hidden="true">
++          <span>10:00</span>
++          <span>11:00</span>
++          <span>12:00</span>
++          <span>13:00</span>
++          <span>14:00</span>
++        </div>
++        <div class="timeline-track" aria-hidden="true">
++          <div class="session-block ink-blue" style="--start: 0; --end: 1.5;">
++            <span class="block-title">Letterpress &amp; Ink</span>
++            <span class="block-venue">Print Shop Annex</span>
++          </div>
++          <div class="session-block ink-red" style="--start: 1; --end: 2.25;">
++            <span class="block-title">Zine Making Circle</span>
++            <span class="block-venue">Reading Room</span>
++          </div>
++          <div class="session-block ink-blue" style="--start: 3; --end: 4;">
++            <span class="block-title">Spot Color Printing Demo</span>
++            <span class="block-venue">Main Hall</span>
++          </div>
++        </div>
++      </div>
++    </section>
++
++    <section aria-labelledby="sessions-title">
++      <h2 id="sessions-title">Session details</h2>
++      <table class="session-table">
++        <caption class="sr-only">Full schedule with times, titles, and venues</caption>
++        <thead>
++          <tr>
++            <th scope="col">Time</th>
++            <th scope="col">Session</th>
++            <th scope="col">Venue</th>
++          </tr>
++        </thead>
++        <tbody>
++          <tr class="ink-blue-row">
++            <td>10:00&ndash;11:30</td>
++            <td>Letterpress &amp; Ink: Hands-On Workshop</td>
++            <td>Print Shop Annex</td>
++          </tr>
++          <tr class="ink-red-row">
++            <td>11:00&ndash;12:15 <span class="overlap-flag">overlaps above</span></td>
++            <td>Zine Making Circle</td>
++            <td>Reading Room</td>
++          </tr>
++          <tr class="ink-blue-row">
++            <td>13:00&ndash;14:00</td>
++            <td>Spot Color Printing Demo</td>
++            <td>Main Hall</td>
++          </tr>
++        </tbody>
++      </table>
++    </section>
++  </main>
++</body>
++</html>
+diff --git a/theme.css b/theme.css
+index 25d7ff4..e8f94d5 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,5 +2,12 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
++  /* Y2K color roles — chrome, holographic, acid accents on an icy base */
++  --chrome: #c9d2de;
++  --chrome-light: #f5f8ff;
++  --chrome-dark: #8b95a8;
++  --holo-cyan: #7ffbe0;
++  --holo-pink: #ff8fd6;
++  --holo-lavender: #b9a8ff;
++  --acid-green: #baff39;
++  --ice-white: #f3f7ff;
++  --deep-space: #171a2b;
++  --panel-glass: rgba(255, 255, 255, 0.65);
++  --edge: #8b95a8;
+@@ -8,3 +15,19 @@
+-  font: 100%/1.5 system-ui, sans-serif;
+-  color: var(--ink);
+-  background: var(--canvas);
++
++  /* Font fallbacks: rounded techno display paired with a legible modern sans body */
++  --font-display: "Orbitron", "Audiowide", "Arial Black", "Helvetica Neue", sans-serif;
++  --font-body: "Trebuchet MS", "Verdana", system-ui, -apple-system, sans-serif;
++
++  font: 100%/1.5 var(--font-body);
++  color: var(--deep-space);
++  background: var(--ice-white);
++}
++
++body {
++  margin: 0;
++  padding: var(--space);
++  min-height: 100vh;
++  background:
++    radial-gradient(circle at 15% 10%, rgba(127, 251, 224, 0.5), transparent 45%),
++    radial-gradient(circle at 85% 0%, rgba(255, 143, 214, 0.45), transparent 50%),
++    radial-gradient(circle at 50% 100%, rgba(185, 168, 255, 0.4), transparent 55%),
++    var(--ice-white);
+@@ -13 +35,0 @@
+-body { margin: 0; padding: var(--space); }
+@@ -17,3 +39,29 @@ body { margin: 0; padding: var(--space); }
+-  padding: calc(1.5 * var(--space));
+-  background: var(--panel);
+-  border: 1px solid var(--edge);
++  padding: calc(1.8 * var(--space));
++  background: var(--panel-glass);
++  border: 2px solid var(--chrome-light);
++  border-radius: 28px;
++  box-shadow:
++    0 0 0 1px var(--chrome-dark),
++    0 1px 0 var(--chrome-light) inset,
++    0 18px 40px -20px rgba(23, 26, 43, 0.45);
++  backdrop-filter: blur(6px);
++}
++
++.wordmark {
++  margin: 0 0 0.75rem;
++  text-align: center;
++  font-family: var(--font-display);
++  font-weight: 700;
++  letter-spacing: 0.18em;
++  font-size: 0.85rem;
++  text-transform: uppercase;
++  color: var(--deep-space);
++  background: linear-gradient(90deg, var(--holo-cyan), var(--holo-pink), var(--holo-lavender));
++  -webkit-background-clip: text;
++  background-clip: text;
++  -webkit-text-fill-color: transparent;
++}
++
++.wordmark span {
++  -webkit-text-fill-color: var(--holo-pink);
++  color: var(--holo-pink);
+@@ -21 +69,19 @@ body { margin: 0; padding: var(--space); }
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
++
++h1 {
++  margin: 0 0 0.25rem;
++  font-family: var(--font-display);
++  font-weight: 700;
++  font-size: 1.7rem;
++  letter-spacing: 0.02em;
++  text-align: center;
++  color: var(--deep-space);
++}
++
++.tagline {
++  margin: 0 0 var(--space);
++  text-align: center;
++  font-family: var(--font-body);
++  font-size: 0.95rem;
++  color: var(--chrome-dark);
++}
++
+@@ -23 +89,20 @@ form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
++
++.setting {
++  display: flex;
++  align-items: center;
++  gap: 0.6rem;
++  flex-wrap: wrap;
++  background: var(--chrome-light);
++  border: 1px solid var(--chrome-dark);
++  border-radius: 999px;
++  padding: 0.6rem 1rem;
++}
++
++.setting--checkbox { gap: 0.75rem; }
++
++.setting-label {
++  font-family: var(--font-body);
++  font-size: 0.95rem;
++  color: var(--deep-space);
++}
++
+@@ -24,0 +110,16 @@ select, button { font: inherit; }
++
++select {
++  font-family: var(--font-body);
++  border: 1px solid var(--chrome-dark);
++  border-radius: 999px;
++  padding: 0.35rem 0.75rem;
++  background: var(--ice-white);
++  color: var(--deep-space);
++}
++
++input[type="checkbox"] {
++  width: 1.1rem;
++  height: 1.1rem;
++  accent-color: var(--holo-pink);
++}
++
+@@ -27,4 +128,28 @@ select, button { font: inherit; }
+-  border: 1px solid var(--accent);
+-  background: var(--accent);
+-  color: white;
+-  padding: .45rem .9rem;
++  font-family: var(--font-display);
++  font-weight: 700;
++  letter-spacing: 0.04em;
++  border: 1px solid var(--chrome-dark);
++  border-radius: 999px;
++  background: linear-gradient(180deg, var(--chrome-light), var(--chrome) 45%, var(--chrome-dark));
++  color: var(--deep-space);
++  padding: 0.5rem 1.4rem;
++  box-shadow: 0 1px 0 var(--chrome-light) inset, 0 6px 14px -8px rgba(23, 26, 43, 0.6);
++}
++
++.save-button:hover {
++  background: linear-gradient(180deg, var(--ice-white), var(--holo-cyan) 45%, var(--chrome-dark));
++}
++
++.save-button:focus-visible {
++  outline: 3px solid var(--acid-green);
++  outline-offset: 2px;
++}
++
++output {
++  min-height: 1.5em;
++  font-family: var(--font-body);
++  color: var(--deep-space);
++}
++
++@media (prefers-reduced-motion: no-preference) {
++  .save-button { transition: background 200ms ease; }
+@@ -32 +156,0 @@ select, button { font: inherit; }
+-output { min-height: 1.5em; }
