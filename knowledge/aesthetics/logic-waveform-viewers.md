@@ -66,3 +66,16 @@ Move two cursors through a latched data trace and measure the interval between t
 ## Research Updates
 
 2026-11-30 — Initial corpus and application study. Protocol-decoder examples share one viewer, while the controlled SPI acquisition compares several other viewers. Colors and bus annotations vary.
+
+## Installed-skill trial — checking a greenhouse run
+
+> Apply Logic Waveform Viewers to a stored greenhouse controller run. A grower on a phone wants to find out whether a vent opens before the fan turns on. Show one inspection action with before/after readings and say what part of the design is your proposed adaptation.
+
+This was the second brief in the [paired installed-skill trial](airline-timetable-modernism.md#installed-skill-trial--two-sailings-from-one-pier). Check whether each reading can be traced to one instant across both lanes, and whether the proposed control preserves that relationship. Both answers selected Logic Waveform Viewers in contemporary revival mode and explicitly identified the records as fictional.
+
+| Handoff | At the vent's opening edge | After stepping to the next edge |
+| --- | --- | --- |
+| Baseline | Cursors A and B at 12.4 s. Vent open, fan off. | A stayed at 12.4 s. B moved to 14.1 s. Vent open, fan on. The grower could read a 1.7 s interval between markers. |
+| Revised | One cursor at 12.40 s. Vent open, fan off. | The same cursor moved to 13.10 s. Vent open, fan on. The grower could read a 0.70 s interval between the two readings. |
+
+Both handoffs answered the grower's question on one shared scale. The baseline offered a useful persistent reference marker. The revision specified which transition the control seeks (the next edge in either lane) and which elements update together. Both treated the phone controls as proposed adaptations and kept the recorded edges fixed. Neither attributed the fixture's sample interval or timestamps to the inspected viewers. This exercise evaluated the handoffs without building the interface.

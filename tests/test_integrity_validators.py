@@ -319,9 +319,14 @@ def test_validate_dictionary_strict_mode_rejects_unknown_evidence_level(tmp_path
          "**Proposed adaptation**:  \n", "Proposed adaptation"),
         ("## Image-Making / Art Direction\n**Proposed adaptation**: Crop the print.\n"
          "## Other notes\n**Source observation**: An unrelated note.\n", "Source observation"),
+        ("## Information Structure / Interaction\n**Source observation**: All lanes share a ruler.\n"
+         "**Proposed adaptation**: Step to the next edge on that ruler.\n", None),
+        ("## Information Structure / Interaction\n**Proposed adaptation**: Add a service filter.\n"
+         "## Image-Making / Art Direction\n**Source observation**: Ink on stock.\n"
+         "**Proposed adaptation**: Crop the print.\n", "Source observation"),
     ],
 )
-def test_optional_image_guidance_in_strict_dictionary(tmp_path: Path, section: str, missing: str | None):
+def test_optional_guidance_in_strict_dictionary(tmp_path: Path, section: str, missing: str | None):
     path = write_dictionary_entry(
         tmp_path, "print-study.md",
         "slug: print-study\nlabel: Print Study\nfamily: test\nera: modern\naliases: []\n"
@@ -336,7 +341,8 @@ def test_optional_image_guidance_in_strict_dictionary(tmp_path: Path, section: s
         assert result.returncode == 0, result.stdout
     else:
         assert result.returncode == 1, result.stdout
-        assert "Image-Making / Art Direction" in result.stdout and missing in result.stdout
+        heading = section.splitlines()[0].removeprefix("## ")
+        assert f"Section '{heading}' requires a non-empty '{missing}'" in result.stdout
 
 
 def test_validate_dictionary_rejects_redirect_target_that_does_not_exist(tmp_path: Path):

@@ -53,6 +53,14 @@ Name related slugs, subset emphases, and boundaries so agents avoid flattening n
 
 Translate the aesthetic into practical product-surface guidance: components, states, hierarchy, density, and interaction tone.
 
+## Information Structure / Interaction
+
+Include this section when a relationship between records, positions or states carries part of the identity.
+
+**Source observation**: Describe the relationship in a documented source and what the reader can learn from it.
+
+**Proposed adaptation**: Describe what stays in place and what changes as someone reads or acts on the new surface.
+
 ## Image-Making / Art Direction
 
 Omit this section when image treatment adds little to the brief.

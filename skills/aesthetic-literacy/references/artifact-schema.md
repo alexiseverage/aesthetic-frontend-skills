@@ -80,7 +80,9 @@ Canonical entries should include or preserve these sections/labels:
 
 ## Optional application guidance
 
-Use `## Image-Making / Art Direction` when producing or placing an image matters to the aesthetic. Within it, give a concrete `**Source observation**:` and a separate `**Proposed adaptation**:`, each beginning on its labeled line. The first describes documented practice. The second gives a decision for the new product. Entries may omit the whole section.
+Use `## Information Structure / Interaction` when the source organizes a comparison, sequence or state that the new interface should preserve. Use `## Image-Making / Art Direction` when producing or placing an image matters to the aesthetic. An entry can include either, both or neither.
+
+Within each included section, give a concrete `**Source observation**:` and a separate `**Proposed adaptation**:`, each beginning on its labeled line. The first describes documented practice. The second gives a decision for the new product.
 
 ## Hot-path rule
 

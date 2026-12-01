@@ -46,7 +46,7 @@ TARGET_BODY_SECTIONS = (
     ("## Cultural / Ethical Notes", ("## Cultural / Ethical Notes",)),
     ("## Anti-Patterns", ("## Anti-Patterns",)),
 )
-OPTIONAL_GUIDANCE_SECTIONS = {"Image-Making / Art Direction"}
+OPTIONAL_GUIDANCE_SECTIONS = {"Image-Making / Art Direction", "Information Structure / Interaction"}
 
 
 @dataclass(frozen=True)
