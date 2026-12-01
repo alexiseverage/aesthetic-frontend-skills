@@ -41,9 +41,10 @@ def test_validate_trigger_evals_reports_public_fixture_summary():
     result = run_validator()
 
     assert result.returncode == 0, result.stdout + result.stderr
-    assert "2/2 trigger eval fixtures valid" in result.stdout
+    assert "3/3 trigger eval fixtures valid" in result.stdout
     assert "aesthetic-literacy: " in result.stdout
     assert "aesthetic-application: " in result.stdout
+    assert "aesthetic-audit: " in result.stdout
 
 
 def test_validate_trigger_evals_rejects_unknown_fixture_skill(tmp_path: Path):
