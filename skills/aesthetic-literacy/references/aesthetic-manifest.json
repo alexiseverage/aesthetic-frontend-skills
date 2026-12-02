@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 387,
+  "fullEntryCount": 397,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -588,6 +588,16 @@
       ]
     },
     {
+      "slug": "carved-cinnabar-lacquer",
+      "label": "Carved Cinnabar Lacquer",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Carved red lacquer",
+        "Tihong lacquer"
+      ]
+    },
+    {
       "slug": "casino",
       "label": "Casino Neon Tableplay",
       "family": "vernacular-commercial",
@@ -1048,6 +1058,16 @@
       ]
     },
     {
+      "slug": "daguerreotype-cases",
+      "label": "Cased Daguerreotypes",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Daguerreotype cases",
+        "Cased daguerreian plates"
+      ]
+    },
+    {
       "slug": "dalarna-painted-cabinetry",
       "label": "Dalarna Painted Cabinetry",
       "family": "material-print-craft",
@@ -1321,6 +1341,16 @@
       ]
     },
     {
+      "slug": "embroidered-marking-samplers",
+      "label": "Embroidered Marking Samplers",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Alphabet samplers",
+        "Needlework marking samplers"
+      ]
+    },
+    {
       "slug": "emo",
       "label": "Emo",
       "family": "material-print-craft",
@@ -1369,6 +1399,16 @@
       "status": "canonical",
       "aliases": [
         "European armorial design"
+      ]
+    },
+    {
+      "slug": "ex-libris-bookplates",
+      "label": "Ex Libris Bookplates",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Bookplates",
+        "Ex libris labels"
       ]
     },
     {
@@ -1494,6 +1534,16 @@
       "status": "canonical",
       "aliases": [
         "Fluxus multiples and editions"
+      ]
+    },
+    {
+      "slug": "folding-fan-leaves",
+      "label": "Folding Fan Leaves",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Pleated fan leaves",
+        "Folding fan painting"
       ]
     },
     {
@@ -2016,6 +2066,16 @@
         "Metabolism",
         "Metabolist architecture",
         "Japanese Metabolist movement"
+      ]
+    },
+    {
+      "slug": "japanese-surimono",
+      "label": "Surimono Poetry Prints",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Surimono",
+        "Privately printed poetry sheets"
       ]
     },
     {
@@ -2671,6 +2731,16 @@
       ]
     },
     {
+      "slug": "panoramic-birdseye-city-views",
+      "label": "Panoramic Bird’s-Eye City Views",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Bird’s-eye town views",
+        "Panoramic town lithographs"
+      ]
+    },
+    {
       "slug": "paper-quilling",
       "label": "Paper Quilling",
       "family": "material-print-craft",
@@ -2882,6 +2952,26 @@
       "aliases": [
         "Pop-Punk Graphics",
         "Pop-Punk Merch Design"
+      ]
+    },
+    {
+      "slug": "portable-sundials",
+      "label": "Portable Sundial Scales",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Pocket sundial scales",
+        "Diptych sundials"
+      ]
+    },
+    {
+      "slug": "portolan-charts",
+      "label": "Portolan Charts",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Portolan nautical charts",
+        "Portolan manuscript charts"
       ]
     },
     {
@@ -3134,6 +3224,15 @@
       "aliases": [
         "Safavid narrative painting",
         "Safavid illustrated manuscript"
+      ]
+    },
+    {
+      "slug": "sanborn-fire-insurance-maps",
+      "label": "Sanborn Fire Insurance Maps",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Sanborn insurance atlas sheets"
       ]
     },
     {

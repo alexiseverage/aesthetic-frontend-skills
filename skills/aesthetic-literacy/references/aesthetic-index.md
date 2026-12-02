@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 387
+- Full entries: 397
 - Redirect entries: 1
 - Families: 8
 
@@ -235,6 +235,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `bobbin-lace-borders` | Bobbin Lace Borders | Bobbin lace edging, Pillow lace borders |
 | `brazilian-cordel-woodcut` | Brazilian Cordel Woodcut | Cordel woodcut, Xilogravura de cordel |
 | `british-postwar-textile-abstraction` | British Postwar Textile Abstraction | British postwar abstract textiles |
+| `carved-cinnabar-lacquer` | Carved Cinnabar Lacquer | Carved red lacquer, Tihong lacquer |
 | `christmas-wish-book-catalogs` | Christmas Wish Book Catalogs | Department store Christmas catalog design, Christmas wishbook editorial |
 | `cigarette-pack-modernism` | Cigarette Pack Modernism | Reduced cigarette-pack graphics, Geometric tobacco-pack graphics |
 | `cloisonne-enamel` | Cloisonné Enamel | Cloisonné enamelwork |
@@ -242,17 +243,21 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `cut-rock-candy-lettering` | Cut-Rock Candy Lettering | Seaside rock lettering, Cut-rock candy design |
 | `cyanotype` | Cyanotype | cyanotype print, sun print, cyanotype photogram |
 | `cylinder-seal-impressions` | Cylinder Seal Impressions | Rolled cylinder seal impressions |
+| `daguerreotype-cases` | Cased Daguerreotypes | Daguerreotype cases, Cased daguerreian plates |
 | `dalarna-painted-cabinetry` | Dalarna Painted Cabinetry | Dalarna kurbits cupboards, Dalmåleri cupboard decoration |
 | `dotwork-tattoo` | Dotwork Tattoo | dotwork tattoo graphics |
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |
 | `ebru` | Ebru | Turkish paper marbling, Turkish marbling, ebru art |
 | `edo-yokai-woodblock` | Edo Yōkai Woodblock | Edo supernatural woodblock, Edo yōkai prints |
+| `embroidered-marking-samplers` | Embroidered Marking Samplers | Alphabet samplers, Needlework marking samplers |
 | `emo` | Emo | Emo Record Graphics, Emo Sleeve Design |
 | `english-bestiary-illumination` | English Bestiary Illumination | English illuminated bestiary, English book-of-beasts illumination |
+| `ex-libris-bookplates` | Ex Libris Bookplates | Bookplates, Ex libris labels |
 | `fair-isle` | Fair Isle | Fair Isle Knitting, Fair Isle Colourwork |
 | `fairground-carnival-poster-art` | Fairground / Carnival Poster Art | circus broadside, showman poster, vintage carnival poster |
 | `fine-line-tattoo` | Fine-Line Tattoo | fine line tattoo graphics |
 | `fluxus-editions` | Fluxus Editions | Fluxus multiples and editions |
+| `folding-fan-leaves` | Folding Fan Leaves | Pleated fan leaves, Folding fan painting |
 | `greek-black-figure` | Greek Black-Figure | Greek black-figure pottery, Black-figure vase painting |
 | `grosvenor-school-linocut` | Grosvenor School Colour Linocut | Grosvenor School linocuts, Grosvenor colour linocut |
 | `haeckelian-biological-plates` | Haeckelian Biological Plates | Haeckelian natural-history plates, Kunstformen-inspired biological plates |
@@ -260,6 +265,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `harm-reduction-zine` | Harm Reduction Zine | mutual aid health zine, safer use zine, community care handout |
 | `historic-dinosaur-paleoart` | Historic Dinosaur Paleoart | vintage dinosaur illustration, historical dinosaur reconstruction, classic dinosaur paleoart |
 | `jacquard-coverlets` | Figured American Coverlets | American figured and fancy coverlets |
+| `japanese-surimono` | Surimono Poetry Prints | Surimono, Privately printed poetry sheets |
 | `japanese-tattoo-composition` | Japanese Tattoo Composition | Japanese bodysuit composition, horimono composition, wabori composition |
 | `jogakbo` | Jogakbo | jogak bo, 조각보, Korean patchwork wrapping cloth |
 | `kigumi-timber-joinery` | Kigumi Timber Joinery | Japanese interlocking timber joinery, Kigumi construction studies |
@@ -272,6 +278,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
 | `origami` | Origami | Paper folding |
 | `paint-by-number` | Paint by Number | Paint-by-numbers, Malen nach Zahlen |
+| `panoramic-birdseye-city-views` | Panoramic Bird’s-Eye City Views | Bird’s-eye town views, Panoramic town lithographs |
 | `paper-quilling` | Paper Quilling | Paper filigree |
 | `paper-theatre` | Paper Theatre | Paper Theater, Toy Theatre, Toy Theater, Papiertheater, Théâtre de Papier, Juvenile Drama |
 | `patchwork-quilting` | Patchwork Quilting | Pieced quilts |
@@ -280,11 +287,14 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `pichwai` | Pichwai | Pichhwai, Pichwai painting, Pichhwai temple hanging |
 | `pochoir-fashion-plates` | Pochoir Fashion Plates | Pochoir fashion illustration, Gazette du Bon Ton fashion plates |
 | `pop-punk` | Pop-Punk | Pop-Punk Graphics, Pop-Punk Merch Design |
+| `portable-sundials` | Portable Sundial Scales | Pocket sundial scales, Diptych sundials |
+| `portolan-charts` | Portolan Charts | Portolan nautical charts, Portolan manuscript charts |
 | `postal-savings-stamp-cards` | Postal Savings Stamp Cards | Thrift stamp cards, Savings stamp albums |
 | `puffy-sticker-albums` | Puffy Sticker Albums | Puffy sticker books |
 | `queer-nightlife-ephemera` | Queer Nightlife Ephemera | queer club ephemera, LGBTQ nightlife archive, queer event flyer archive |
 | `risograph` | Risograph | risography, riso print, riso-print, riso aesthetic, spot-color print |
 | `safavid-manuscript-painting` | Safavid Manuscript Painting | Safavid narrative painting, Safavid illustrated manuscript |
+| `sanborn-fire-insurance-maps` | Sanborn Fire Insurance Maps | Sanborn insurance atlas sheets |
 | `skate-deck-screen-print` | Skate Deck Screen-Print Graphics | skateboard deck art, deck graphics, spot-color deck print, skate screen print |
 | `spirit-photography-seance` | Spirit Photography Seance | spirit photography, seance cabinet card |
 | `stereograph-mounts` | Stereograph Mounts | Stereoview cards, Mounted stereoscopic photographs |
