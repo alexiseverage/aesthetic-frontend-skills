@@ -130,12 +130,12 @@ Skill-local references for installed users:
 | **Digital / Internet-Native** | 62 | desktop-publishing, early-internet, vaporwave, y2k |
 | **Emerging / Hybrid** | 14 | glassmorphism, neubrutalism, organic-digital, solarpunk |
 | **Historical Design Movements** | 82 | bauhaus, memphis, swiss-international |
-| **Material / Print Craft** | 80 | brazilian-cordel-woodcut, cyanotype, harm-reduction-zine, risograph |
+| **Material / Print Craft** | 81 | brazilian-cordel-woodcut, cyanotype, harm-reduction-zine, risograph |
 | **Speculative / Robotics** | 19 | cassette-futurism, cyberpunk, space-western, steampunk |
 | **Technical / Institutional** | 40 | airline-timetable-modernism, bloomberg-terminal-monochrome, high-performance-hmi, sports-scorebug |
 | **Vernacular / Commercial** | 69 | chicano-lowrider-art, konbini-utility, lotto |
 
-393 full entries across 8 families.
+394 full entries across 8 families.
 
 **Compatibility redirects (1)**
 

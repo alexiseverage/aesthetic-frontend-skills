@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 393,
+  "fullEntryCount": 394,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2942,6 +2942,16 @@
       "aliases": [
         "Pocket sundial scales",
         "Diptych sundials"
+      ]
+    },
+    {
+      "slug": "portolan-charts",
+      "label": "Portolan Charts",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Portolan nautical charts",
+        "Portolan manuscript charts"
       ]
     },
     {
