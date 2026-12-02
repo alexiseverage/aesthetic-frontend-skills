@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 388,
+  "fullEntryCount": 389,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2026,6 +2026,16 @@
         "Metabolism",
         "Metabolist architecture",
         "Japanese Metabolist movement"
+      ]
+    },
+    {
+      "slug": "japanese-surimono",
+      "label": "Surimono Poetry Prints",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Surimono",
+        "Privately printed poetry sheets"
       ]
     },
     {
