@@ -60,7 +60,7 @@ Use fixed table geometry, tabular type, and consistent module widths. Divide eac
 
 ## Typography / Fonts
 
-Use a robust tabular mono or narrow sans with comfortable widths and high contrast. A wider word module may use a regular sans serif. Reserve all capitals for labels and content where they remain legible, and use shorter route names rather than shrinking important characters.
+Use a robust tabular mono or narrow sans with comfortable widths and high contrast. A wider word module may use a regular sans serif. Reserve all capitals for labels and content where they remain legible, and prefer short route names that fit at a readable size.
 
 ## Cultural / Ethical Notes
 

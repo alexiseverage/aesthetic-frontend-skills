@@ -21,7 +21,7 @@ Vertical-scroll Korean webtoons use the variable scale and sequence of a continu
 | Type | Captions, dialogue, isolated turning points and sound lettering work at different scales. These English versions cannot establish Hangul type conventions. | High for placement in the studied editions. |
 | Texture | Source art ranges from flat cartoon color to rendered environments and dark grain. Quiet areas keep dense material separate. | High for variety within the format. |
 | Shape | Broad scenes, inset or offset panels, borderless fragments and text-only moments occur in the same reading width. | High across genres, with close-packed and spacious counterexamples. |
-| Motion | Reader movement controls when the composition appears. Tall images and inter-panel moments allow uneven timing. The sampled episode format does not need automatic effects. | High for manual scroll pacing. |
+| Motion | Reader movement controls when the composition appears. Tall images and inter-panel moments allow uneven timing. The sampled episodes rely on the reader to advance the story. | High for manual scroll pacing. |
 | Spatial | A single vertical flow accommodates a range of alignments and gaps. Tight stacks can accelerate while a long blank interval separates a later reveal. | High across the most and least spacious samples. |
 | Cultural markers | Korean creators and serial publication, mobile-friendly reading, translation, and the continuing interplay with print adaptation. | High for source editions. Broader platform or historical claims need other research. |
 
@@ -57,7 +57,7 @@ Inspected 21 independently authored or drawn publisher episodes. Complete public
 
 A gutter can be a position in the story. In The Sound of Your Heart, an unusually wide blank interval stretches the beat between different close-ups. In True Beauty, small offset detail views create a different kind of pace. In Yumi's Cells closely stacked images show the format can use the same vertical direction while moving rapidly through a sequence. A narrow picture can isolate one object or expression, and a full-width frame can re-establish the setting when visual interest changes. In Spirit Fingers, the transition from offset panels to a continuous stairway changes how far the reader can see ahead. Pyramid Game and Omniscient Reader also use simulated interfaces as pieces of the story within the same continuous reading column.
 
-A web adaptation can vary scene depth, spacing and contrast using original art. A visible bookmark and direct scene controls preserve access to an earlier reading position. These are proposed functional additions. The strongest historical connection is the pacing of the continuous vertical art, not a specific navigation skin. [Research on time and space in webtoon storytelling](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003203012)
+A web adaptation can vary scene depth, spacing and contrast using original art. A visible bookmark and direct scene controls preserve access to an earlier reading position. These are proposed functional additions. Pacing in the continuous vertical artwork connects the adaptation to the published episodes. [Research on time and space in webtoon storytelling](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003203012)
 
 ## Connections
 

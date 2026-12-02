@@ -53,7 +53,7 @@ On split-flap railway and airport boards, a schedule is divided into separately 
 
 ## Direct Media Audit
 
-Examined 23 distinct display systems or separately housed operational modules. Five full-duration recordings of physical hardware were sampled across their running time and timing was checked at meaningful update intervals. The Shima-Isobe source uses slowed playback, so its timestamps describe the source rather than device speed. The two Secaucus records show physically separate modules at one station. Each installation counts once even when it appears in multiple images, except for documented separate apparatuses. Eighteen stills show complete boards or sufficiently wide identified installation views. A label without the museum object, an uncertain mixed-technology example, and duplicate photos were excluded. The Nankai photograph identifies the physical leaves as a clearly separate field inside a mixed-technology installation.
+Examined 23 distinct display systems or separately housed operational modules. Five full-duration recordings of physical hardware were sampled across their running time and timing was checked at meaningful update intervals. Shima-Isobe timestamps refer to the slowed playback. The two Secaucus records show physically separate modules at one station. Each installation counts once even when it appears in multiple images, except for documented separate apparatuses. Eighteen stills show complete boards or sufficiently wide identified installation views. A label without the museum object, an uncertain mixed-technology example, and duplicate photos were excluded. The Nankai photograph identifies the physical leaves as a clearly separate field inside a mixed-technology installation.
 
 ## Analysis
 
