@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 405
+- Full entries: 407
 - Redirect entries: 1
 - Families: 8
 
@@ -90,6 +90,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `hyperpop` | Hyperpop | Hyperpop Graphics, Hyper Pop Visuals |
 | `j-gov-futurism` | J-Gov Futurism | sibyl-ui, institutional-brutalism, nihon-noir-tech, clinical-brutalism, diegetic-bureaucratic-ui |
 | `jrpg-command-menus` | JRPG Command Menus | Japanese role-playing game menus, JRPG party menus |
+| `korean-vertical-scroll-comics` | Korean Vertical-Scroll Comics | Korean Scroll Webtoons, Vertical-Scroll Webtoons, Korean Infinite-Canvas Comics |
 | `lcd-virtual-pet-toys` | LCD Virtual Pet Toys | LCD pet toys, keychain virtual pets, monochrome pocket pets |
 | `liminal-space-backrooms` | Liminal Space / Backrooms | liminal spaces, Backrooms aesthetic, uncanny transitional architecture |
 | `material-design` | Material Design | Material, Material UI, MDL |
@@ -378,6 +379,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `railroad-syntax-diagrams` | Railroad Syntax Diagrams | Syntax railroad diagrams |
 | `rpn-stack-calculators` | RPN Stack Calculators | Visible-stack postfix calculators |
 | `snow-crystal-photomicrography` | Snow Crystal Photomicrography | snowflake photomicrography, snow crystal photographic plates |
+| `split-flap-departure-boards` | Split-Flap Departure Boards | Solari Departure Boards, Mechanical Flip Boards, Split-Flap Transport Displays, Fallblattanzeige |
 | `spooky-science-lab` | Spooky Science Lab | Halloween science lab, spooky STEM |
 | `sports-scorebug` | Sports Scorebug | score bug, broadcast score overlay, sports broadcast graphics |
 | `teletext` | Teletext | Broadcast teletext, Teletext design, Ceefax-style teletext |

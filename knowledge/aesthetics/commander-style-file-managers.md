@@ -4,7 +4,7 @@ label: Commander-Style File Managers
 first_researched: "2026-12-02"
 last_updated: "2026-12-02"
 source: "Clásicos Básicos archival captures, published direct screenshots, and official application documentation"
-image_count: 11
+image_count: 19
 evidence_level: standard
 new_aesthetic: true
 ---
@@ -39,9 +39,19 @@ Norton Commander paired file listings so operations could refer to two known loc
 - **muCommander.** A bright orange strip marks the selected entry in a dark pane. Location lines and tabbed lists stay independently readable. The lower row pairs icons with action names and key labels. [Reference](https://www.mucommander.com/)
 - **Furman.** The active location retains its blue frame while an integrated terminal opens below both panes. Compact full-width controls along the bottom use application-native shortcuts. [Reference](https://github.com/fenio/furman)
 
+- **Multi Commander.** The left location reserves space for a directory tree, while the right retains a wide file list. Both are visually present above a shared action area with sublabels and function keys. [Project screenshot](https://multicommander.com/Images/screenshots/1.png)
+- **Krusader.** Two docked locations retain separate tab sets and metadata. The active side is marked by a strong blue strip, and named function-key actions span the footer. [Project screenshot](https://krusader.org/static/img/slideshow/krusader-twinpanel.png)
+- **Nimble Commander.** Path bars frame a long list on one side and three short name columns on the other. A blue selection spans the left row. Platform-native tabs and a light footer take the place of the classic full-width shortcut strip. [Project screenshot](https://magnumbytes.com/img/Screenshot-1@2x.png)
+- **Sunflower.** Equal listing panes have separate history paths, selected rows and summaries. The right side uses file-type icons heavily. Shared keyboard actions are absent in the captured window, while the source and target remain readable. [Project screenshot](https://sunflower-fm.org/site/gallery/images/9385c8a695c4cda65cdbd822bad43ade.png)
+
+- **Double Commander.** Its stripped-down mode keeps a blue active row and aligned names, size and date in two direct columns. Even with the toolbars hidden, the location split is visually clear. [Layout documentation](https://doublecmd.github.io/doc/en/configuration.html#layout)
+- **Necromancer’s DOS Navigator.** The maintained OS/2 variant inherits the split gray panels. Multicolored rows, grouped metadata and a contextual modal sit within the character grid. [Archived OS/2 screenshot](https://ecsoft2.org/sites/default/files/screenshots/os2_ndn.png)
+- **Vifm.** The adjacent reading surface can hold syntax-colored file contents while the left stays a multi-column listing with a visible selection. Its pale theme and Vim-inspired state footer distinguish this adjacent terminal implementation. [Project screenshot](https://raw.githubusercontent.com/vifm/vifm/master/data/graphics/screenshot2.png)
+- **ForkLift.** Two separate locations have different display modes, with a compact list on the left and photos on the right. A third inspector preserves the context of both locations. [Project screenshot](https://binarynights.com/images/main.png)
+
 ## Direct Media Audit
 
-Inspected 11 independent applications or distinct maintained ports. Several views of Norton Commander 3, DOS Navigator, Far Manager, and Sunset Commander were studied but each program counts once. The Double Commander manual's composite image corroborates several visual conventions. It and cfiles were excluded from the tally. Graphical descendants make up three examples. The source sample favors publisher, project, and directly archived screenshots.
+Inspected 19 independent applications or distinct maintained ports. Several views of Norton Commander 3, DOS Navigator, Far Manager, and Sunset Commander were studied but each program counts once. Double Commander is represented by a single full view of its stripped-down layout. Its composite view, duplicate states, and cfiles stayed outside the tally. Nine graphical applications help separate the shared two-location layout from platform-specific shortcut and tab bars. Vifm and ForkLift show similar spatial patterns from adjacent workflows. The evidence spans several computing environments, with uneven archival coverage of early versions and source material concentrated on still states. The source sample favors publisher, project, and directly archived screenshots.
 
 ## Analysis
 
@@ -55,4 +65,4 @@ Three-Way Merge Editors show related information side by side in service of conf
 
 ## Research Updates
 
-2026-12-02. Inspected 11 applications and compared paired locations, active-row states, command strips, alphabetical and metadata alignment, and preview placement.
+2026-12-02. Inspected 19 applications and compared paired locations, active-row states, command strips, alphabetical and metadata alignment, and preview placement.
