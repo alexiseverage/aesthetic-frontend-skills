@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 372
+- Full entries: 377
 - Redirect entries: 1
 - Families: 8
 
@@ -146,6 +146,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `art-nouveau` | Art Nouveau | Jugendstil, Stile Liberty, Modernisme, Modern Style |
 | `arts-and-crafts` | Arts and Crafts Movement | Arts & Crafts, William Morris style |
 | `atomic-age` | Atomic Age / Space Age | Googie, Space Age, Populuxe, Atomic Era, Doo-Wop |
+| `baroque-illusionistic-heaven-ceilings` | Baroque Illusionistic Heaven Ceilings | Baroque quadratura ceilings |
 | `bauhaus` | Bauhaus | Staatliches Bauhaus |
 | `beaux-arts` | Beaux-Arts | Beaux-Arts architecture, École des Beaux-Arts style, Academic classicism |
 | `biedermeier` | Biedermeier | Biedermeier style, Biedermeier furniture, Biedermeier interiors |
@@ -156,8 +157,10 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `city-pop` | City Pop Visual Language | citypop, City Pop aesthetic, Hiroshi Nagai style |
 | `classic-film-noir` | Classic Film Noir | Classic noir, 1940s film noir, Golden-age film noir |
 | `constructivism` | Russian Constructivism | Constructivist, Soviet Constructivism, Russian avant-garde |
+| `contemporary-acid-graphics` | Contemporary Acid Graphics | Acidgrafix |
 | `corporate-grunge` | Corporate Grunge / Grunge™ | Grunge™, corporate grunge, commercial grunge, alternative branding |
 | `czech-cubism` | Czech Cubism | Czech Cubist design, Czech Cubist architecture, Český kubismus |
+| `dantean-inferno-cartography` | Dantean Inferno Cartography | Dante Inferno maps |
 | `de-stijl` | De Stijl / Neo-Plasticism | De Stijl, Neo-Plasticism, Mondrian style, The Style |
 | `deconstructivist-architecture` | Deconstructivist Architecture | Architectural deconstructivism, Deconstructivist architectural design |
 | `die-neue-typographie` | Die Neue Typographie | The New Typography, Tschichold's New Typography, Early Modernist Typography |
@@ -224,6 +227,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `1970s-recipe-card-libraries` | 1970s Recipe Card Libraries | seventies recipe-card libraries, 1970s boxed recipe cards, 1970s cooking-card libraries |
 | `albarello-pharmacy-ceramics` | Albarello Pharmacy Ceramics | Albarelli pharmacy jars, Painted albarello vessels, Albarelli, Albarelo pharmacy ceramics |
 | `alchemical-emblem-books` | Alchemical Emblem Books | Alchemical emblem book design, Early modern alchemical emblems |
+| `anarcho-punk-foldout-record-sleeves` | Anarcho-Punk Foldout Record Sleeves | Anarcho-punk poster sleeves |
 | `anatomical-flap-atlases` | Anatomical Flap Atlases | Anatomical flap books, Anatomical fugitive sheets |
 | `autumn-field-guide-naturalism` | Autumn Field Guide Naturalism | fall field guide, naturalist autumn |
 | `balloon-twisting` | Balloon Twisting | Balloon modelling, Balloon sculpting |
@@ -257,6 +261,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `klecksography-inkblot` | Klecksography / Inkblot Graphics | Klecksography, Folded inkblot graphics, Kleksographie, Klecksographie, Inkblot graphics |
 | `lava-flow-cartography` | Lava Flow Cartography | Volcanic flow map design, Lava extent atlas |
 | `mechanical-magic-lantern-slides` | Mechanical Magic Lantern Slides | Magic lantern movement slides, Chromatrope slide design |
+| `melodic-punk-label-sampler-packaging` | Melodic Punk Label-Sampler Packaging | Melodic punk label samplers |
 | `millefiori-glass` | Millefiori Glass | Millefiori |
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
 | `origami` | Origami | Paper folding |

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 372,
+  "fullEntryCount": 377,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -204,6 +204,15 @@
       ]
     },
     {
+      "slug": "anarcho-punk-foldout-record-sleeves",
+      "label": "Anarcho-Punk Foldout Record Sleeves",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Anarcho-punk poster sleeves"
+      ]
+    },
+    {
       "slug": "anatomical-flap-atlases",
       "label": "Anatomical Flap Atlases",
       "family": "material-print-craft",
@@ -381,6 +390,15 @@
         "Barbie aesthetic",
         "Barbie pink aesthetic",
         "doll-pop glam"
+      ]
+    },
+    {
+      "slug": "baroque-illusionistic-heaven-ceilings",
+      "label": "Baroque Illusionistic Heaven Ceilings",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Baroque quadratura ceilings"
       ]
     },
     {
@@ -826,6 +844,15 @@
       ]
     },
     {
+      "slug": "contemporary-acid-graphics",
+      "label": "Contemporary Acid Graphics",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Acidgrafix"
+      ]
+    },
+    {
       "slug": "convenience-store-backoffice",
       "label": "Convenience-Store Back-Office Grid",
       "family": "vernacular-commercial",
@@ -1000,6 +1027,15 @@
       "aliases": [
         "Dalarna kurbits cupboards",
         "Dalmåleri cupboard decoration"
+      ]
+    },
+    {
+      "slug": "dantean-inferno-cartography",
+      "label": "Dantean Inferno Cartography",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Dante Inferno maps"
       ]
     },
     {
@@ -2194,6 +2230,15 @@
       "aliases": [
         "Magic lantern movement slides",
         "Chromatrope slide design"
+      ]
+    },
+    {
+      "slug": "melodic-punk-label-sampler-packaging",
+      "label": "Melodic Punk Label-Sampler Packaging",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Melodic punk label samplers"
       ]
     },
     {
