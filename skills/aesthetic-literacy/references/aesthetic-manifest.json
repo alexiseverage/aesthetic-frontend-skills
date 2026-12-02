@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 401,
+  "fullEntryCount": 402,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -3015,6 +3015,17 @@
       "aliases": [
         "Portolan nautical charts",
         "Portolan manuscript charts"
+      ]
+    },
+    {
+      "slug": "portuguese-patterned-azulejo",
+      "label": "Portuguese Patterned Azulejo",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Portuguese Pattern Tiles",
+        "Azulejos de Padrão",
+        "Portuguese Repeat Azulejo"
       ]
     },
     {

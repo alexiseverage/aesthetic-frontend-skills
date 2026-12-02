@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 401
+- Full entries: 402
 - Redirect entries: 1
 - Families: 8
 
@@ -292,6 +292,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `pop-punk` | Pop-Punk | Pop-Punk Graphics, Pop-Punk Merch Design |
 | `portable-sundials` | Portable Sundial Scales | Pocket sundial scales, Diptych sundials |
 | `portolan-charts` | Portolan Charts | Portolan nautical charts, Portolan manuscript charts |
+| `portuguese-patterned-azulejo` | Portuguese Patterned Azulejo | Portuguese Pattern Tiles, Azulejos de Padrão, Portuguese Repeat Azulejo |
 | `postal-savings-stamp-cards` | Postal Savings Stamp Cards | Thrift stamp cards, Savings stamp albums |
 | `puffy-sticker-albums` | Puffy Sticker Albums | Puffy sticker books |
 | `queer-nightlife-ephemera` | Queer Nightlife Ephemera | queer club ephemera, LGBTQ nightlife archive, queer event flyer archive |
