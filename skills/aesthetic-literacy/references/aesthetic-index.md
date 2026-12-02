@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 396
+- Full entries: 397
 - Redirect entries: 1
 - Families: 8
 
@@ -243,6 +243,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `cut-rock-candy-lettering` | Cut-Rock Candy Lettering | Seaside rock lettering, Cut-rock candy design |
 | `cyanotype` | Cyanotype | cyanotype print, sun print, cyanotype photogram |
 | `cylinder-seal-impressions` | Cylinder Seal Impressions | Rolled cylinder seal impressions |
+| `daguerreotype-cases` | Cased Daguerreotypes | Daguerreotype cases, Cased daguerreian plates |
 | `dalarna-painted-cabinetry` | Dalarna Painted Cabinetry | Dalarna kurbits cupboards, Dalmåleri cupboard decoration |
 | `dotwork-tattoo` | Dotwork Tattoo | dotwork tattoo graphics |
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |

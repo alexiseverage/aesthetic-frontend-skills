@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 396,
+  "fullEntryCount": 397,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1055,6 +1055,16 @@
         "Czech Cubist design",
         "Czech Cubist architecture",
         "Český kubismus"
+      ]
+    },
+    {
+      "slug": "daguerreotype-cases",
+      "label": "Cased Daguerreotypes",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Daguerreotype cases",
+        "Cased daguerreian plates"
       ]
     },
     {
