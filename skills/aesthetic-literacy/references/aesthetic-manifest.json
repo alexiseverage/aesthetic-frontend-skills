@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 400,
+  "fullEntryCount": 401,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1564,6 +1564,17 @@
       "aliases": [
         "modernist matchday programmes",
         "football programme modernism"
+      ]
+    },
+    {
+      "slug": "french-rococo-ornament",
+      "label": "French Rococo Ornament",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "French Rocaille",
+        "Louis XV Ornament",
+        "French Rococo Decorative Arts"
       ]
     },
     {

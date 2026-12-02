@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 400
+- Full entries: 401
 - Redirect entries: 1
 - Families: 8
 
@@ -166,6 +166,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `deconstructivist-architecture` | Deconstructivist Architecture | Architectural deconstructivism, Deconstructivist architectural design |
 | `die-neue-typographie` | Die Neue Typographie | The New Typography, Tschichold's New Typography, Early Modernist Typography |
 | `festival-of-britain-style` | Festival of Britain Style | Festival Style, 1951 Festival of Britain graphics, Festival of Britain exhibition graphics |
+| `french-rococo-ornament` | French Rococo Ornament | French Rocaille, Louis XV Ornament, French Rococo Decorative Arts |
 | `futurism` | Italian Futurism | Futurismo, Futurist movement |
 | `german-expressionist-horror` | German Expressionist Horror | expressionist horror, caligari expressionism |
 | `german-romanticism` | German Romanticism | German Romantic Art, Deutsche Romantik |
