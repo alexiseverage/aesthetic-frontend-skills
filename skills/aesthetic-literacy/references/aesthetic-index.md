@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 392
+- Full entries: 393
 - Redirect entries: 1
 - Families: 8
 
@@ -256,6 +256,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `fairground-carnival-poster-art` | Fairground / Carnival Poster Art | circus broadside, showman poster, vintage carnival poster |
 | `fine-line-tattoo` | Fine-Line Tattoo | fine line tattoo graphics |
 | `fluxus-editions` | Fluxus Editions | Fluxus multiples and editions |
+| `folding-fan-leaves` | Folding Fan Leaves | Pleated fan leaves, Folding fan painting |
 | `greek-black-figure` | Greek Black-Figure | Greek black-figure pottery, Black-figure vase painting |
 | `grosvenor-school-linocut` | Grosvenor School Colour Linocut | Grosvenor School linocuts, Grosvenor colour linocut |
 | `haeckelian-biological-plates` | Haeckelian Biological Plates | Haeckelian natural-history plates, Kunstformen-inspired biological plates |

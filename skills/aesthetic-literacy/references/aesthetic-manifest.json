@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 392,
+  "fullEntryCount": 393,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1524,6 +1524,16 @@
       "status": "canonical",
       "aliases": [
         "Fluxus multiples and editions"
+      ]
+    },
+    {
+      "slug": "folding-fan-leaves",
+      "label": "Folding Fan Leaves",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Pleated fan leaves",
+        "Folding fan painting"
       ]
     },
     {
