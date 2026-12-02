@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 385
+- Full entries: 386
 - Redirect entries: 1
 - Families: 8
 
@@ -266,6 +266,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `lava-flow-cartography` | Lava Flow Cartography | Volcanic flow map design, Lava extent atlas |
 | `mechanical-magic-lantern-slides` | Mechanical Magic Lantern Slides | Magic lantern movement slides, Chromatrope slide design |
 | `melodic-punk-label-sampler-packaging` | Melodic Punk Label-Sampler Packaging | Melodic punk label samplers |
+| `mezzotint` | Mezzotint | Manière noire, Schabkunst |
 | `millefiori-glass` | Millefiori Glass | Millefiori |
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
 | `origami` | Origami | Paper folding |

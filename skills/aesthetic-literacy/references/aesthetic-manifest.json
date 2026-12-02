@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 385,
+  "fullEntryCount": 386,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2319,6 +2319,16 @@
         "Mexico 68 graphic identity",
         "México 68 Olympic design",
         "Mexico 1968 Olympic wayfinding"
+      ]
+    },
+    {
+      "slug": "mezzotint",
+      "label": "Mezzotint",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Manière noire",
+        "Schabkunst"
       ]
     },
     {
