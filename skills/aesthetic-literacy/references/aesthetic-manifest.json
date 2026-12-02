@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 403,
+  "fullEntryCount": 404,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -848,6 +848,17 @@
         "Colour-infrared landscape",
         "False-color infrared landscape",
         "Aerochrome landscape photography"
+      ]
+    },
+    {
+      "slug": "commander-style-file-managers",
+      "label": "Commander-Style File Managers",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Orthodox File Managers",
+        "Commander File Interfaces",
+        "Norton Commander-style Interfaces"
       ]
     },
     {

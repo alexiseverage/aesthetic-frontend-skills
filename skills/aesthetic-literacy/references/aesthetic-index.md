@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 403
+- Full entries: 404
 - Redirect entries: 1
 - Families: 8
 
@@ -64,6 +64,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `classic-ray-traced-cgi` | Classic Ray-Traced CGI | classic raytracing, early ray-traced CGI, POV-Ray-era CGI |
 | `cloud-rap` | Cloud Rap | Cloud Rap Graphics, Cloud Rap Visuals |
 | `clowncore` | Clowncore | clown core, clowncore aesthetic |
+| `commander-style-file-managers` | Commander-Style File Managers | Orthodox File Managers, Commander File Interfaces, Norton Commander-style Interfaces |
 | `cozy-life-sim-interfaces` | Cozy Life-Sim Interfaces | cozy life simulation UI, cozy inventory interfaces |
 | `cute-arcade-puzzle-boards` | Cute Arcade Puzzle Boards | mascot puzzle-board aesthetic, cute action-puzzle graphics |
 | `cyberdelic-editorial` | Cyberdelic Editorial | Cyberdelic magazine graphics, 1990s cyberculture editorial |
