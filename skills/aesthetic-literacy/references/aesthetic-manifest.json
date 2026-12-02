@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 389,
+  "fullEntryCount": 390,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1379,6 +1379,16 @@
       "status": "canonical",
       "aliases": [
         "European armorial design"
+      ]
+    },
+    {
+      "slug": "ex-libris-bookplates",
+      "label": "Ex Libris Bookplates",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Bookplates",
+        "Ex libris labels"
       ]
     },
     {

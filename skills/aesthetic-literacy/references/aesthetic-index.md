@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 389
+- Full entries: 390
 - Redirect entries: 1
 - Families: 8
 
@@ -250,6 +250,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `embroidered-marking-samplers` | Embroidered Marking Samplers | Alphabet samplers, Needlework marking samplers |
 | `emo` | Emo | Emo Record Graphics, Emo Sleeve Design |
 | `english-bestiary-illumination` | English Bestiary Illumination | English illuminated bestiary, English book-of-beasts illumination |
+| `ex-libris-bookplates` | Ex Libris Bookplates | Bookplates, Ex libris labels |
 | `fair-isle` | Fair Isle | Fair Isle Knitting, Fair Isle Colourwork |
 | `fairground-carnival-poster-art` | Fairground / Carnival Poster Art | circus broadside, showman poster, vintage carnival poster |
 | `fine-line-tattoo` | Fine-Line Tattoo | fine line tattoo graphics |
