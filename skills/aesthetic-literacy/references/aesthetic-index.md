@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 397
+- Full entries: 398
 - Redirect entries: 1
 - Families: 8
 
@@ -364,6 +364,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `minicomputer-switch-consoles` | Minicomputer Switch Consoles | Minicomputer front panels |
 | `multisensory-room-design` | Multisensory Room Design | Multisensory environments, Sensory room interiors |
 | `neuroanatomical-ink-drawing` | Neuroanatomical Ink Drawing | Neurohistological ink studies, Neural ink illustration, Neural ink drawing, Cajal-school neural drawing |
+| `nps-unigrid` | NPS Unigrid | National Park Service Unigrid, NPS Unigrid brochures, National Park Service Unigrid system |
 | `painted-ski-trail-cartography` | Painted Ski Trail Cartography | painted piste maps, winter resort panorama maps |
 | `polarized-crystal-photomicrography` | Polarized Crystal Photomicrography | Polarized-light crystal photography, Crystal interference photomicrography, Polarised crystal photomicrography, Birefringent crystal photography |
 | `prescription-label-clarity` | Prescription Label Clarity | ClearRx style, prescription label design, medication label clarity |
