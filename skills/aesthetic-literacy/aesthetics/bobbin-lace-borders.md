@@ -46,21 +46,21 @@ Paper Quilling builds a relief from upright paper edges. Lace spans its gaps wit
 
 ## Frontend / UI Guidance
 
-For a hem-fitting form, offer a few named trims with their actual repeat visible in each choice. Show the selected repeat across a measured length, and report any length left after the last complete motif. In a table of contents, a straight heading can connect successive entries while a short openwork drop marks the current one. Keep the focus outline on solid backing.
+Use the straight attachment side as the stable reading line and the worked edge to mark a complete interval. A scheduling control can open a scallop for each complete appointment and leave unfilled time visible.
 
 ## Information Structure / Interaction
 
-**Source observation**: In Cleveland's Lace Edging of Points (1920.957), three similar hanging units meet the same upper cord. The point and the cord can be read independently.
+**Source observation**: A straight heading holds the repeat while the worked contour falls into lobes or points. Large pictorial motifs and tiny picots can have different pitches.
 
-**Proposed adaptation**: Register each trim to a common seam when a visitor compares lengths. Changing the trim changes the number of complete repeats. Changing the length leaves the repeat width alone.
+**Proposed adaptation**: Set the duration of a repeated unit, move a shared end marker and show the remainder. Repeat the chosen edge treatment on the selector and each full interval. Let numbers remain on the straight edge.
 
 ## CSS Translation
 
-Use a repeated vector tile with transparent cutouts or drawn thread paths. Size the tile by the chosen repeat and clip the last unit at the measured boundary. Give text a solid ground. Use a border or checkmark as well as color for selection. Keep the focus ring clear of the projecting hem.
+Combine an unbroken attachment rail with a clipped open mesh, a heavier motif and small projecting picots. Preserve the negative spaces in each button contour. Leave partial intervals on the underlying ground and separate keyboard focus from the pale thread.
 
 ## Typography / Fonts
 
-A medium-weight serif can carry a workroom title. Use ordinary sentence case for trim names and align quantities with tabular numerals. Fine openwork belongs beside the label so counters remain intact at phone size.
+Use readable text on the attachment side for labels and times. Align numeric values consistently. Keep high-frequency openwork beside the writing and retain the distinct edge at narrow widths.
 
 ## Cultural / Ethical Notes
 
