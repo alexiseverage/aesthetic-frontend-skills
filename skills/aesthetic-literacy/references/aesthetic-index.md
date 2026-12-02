@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 399
+- Full entries: 400
 - Redirect entries: 1
 - Families: 8
 
@@ -93,6 +93,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `liminal-space-backrooms` | Liminal Space / Backrooms | liminal spaces, Backrooms aesthetic, uncanny transitional architecture |
 | `material-design` | Material Design | Material, Material UI, MDL |
 | `metalheart` | Metalheart | — |
+| `minitel-videotex` | Minitel Videotex | Minitel, Télétel Videotex, French Videotex |
 | `music-tracker-pattern-editors` | Music Tracker Pattern Editors | Module tracker pattern grids |
 | `myspace-chaos` | MySpace Chaos | MySpace aesthetic, profile customization era |
 | `napster-era-p2p-clients` | Napster-Era P2P Clients | early peer-to-peer client UI, Napster-era file-sharing interfaces |
