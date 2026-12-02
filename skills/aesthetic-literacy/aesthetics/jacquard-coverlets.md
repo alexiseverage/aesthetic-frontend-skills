@@ -46,21 +46,21 @@ Some works use a single large central medallion. Others repeat flowers on a grid
 
 ## Frontend / UI Guidance
 
-Offer an overview in which the edge and fringe are visible. Couple the selected corner to a close reading of the same physical block, preserving reversed lettering in the image.
+Give the main work area a repeating field, a narrower running border and a pair of corner blocks. Each can have a different job. A selection can reverse the two yarn colors, and a number woven into a corner can act as a count or a filter.
 
 ## Information Structure / Interaction
 
-**Source observation**: The signed left and right corners on Cleveland 2000.64 show the same six lines in opposite directions.
+**Source observation**: The two foot corners on Cleveland 2000.64 carry short inscriptions in opposite directions, while vines run between them. The figure in the field uses a larger repeat.
 
-**Proposed adaptation**: Provide a corner reader and a half turn. Turning the full cloth moves its location marker while preserving the selected historical corner. Keep a normalized reading alongside the image.
+**Proposed adaptation**: Keep totals or a date in the corner controls so a changing list retains a fixed reading point. A change of figure and ground can show that an item has been picked. Retain a written or shaped status cue as well.
 
 ## CSS Translation
 
-Give the fabric a neutral backing. Keep the full image at its original aspect ratio. Render detail windows from coordinates on the same image. Use simple contrasting edge marks in the control group.
+Build a two-color repeat on a thread grid and vary its scale between the field, the running border and the controls. Reverse the thread relationship on selection. Small lettering can follow stepped yarn lengths in a corner. Keep frequently read text clear of the dense repeat.
 
 ## Typography / Fonts
 
-A compact upright serif suits names and dates. Use large, readable text for the normalized inscription and leave the woven letters visible for comparison.
+Use sturdy, legible letters where the visitor reads continuously. A date or count can use stepped, grid-built numerals like a short woven corner inscription. Reserve this treatment for a size at which the individual changes of direction remain visible.
 
 ## Cultural / Ethical Notes
 
