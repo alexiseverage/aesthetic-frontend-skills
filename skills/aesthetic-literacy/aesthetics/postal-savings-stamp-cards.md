@@ -52,7 +52,9 @@ Printed savings cards and booklets made recurring small deposits visible through
 
 ## Frontend / UI Guidance
 
-Use an original, explicitly illustrative card with a small total and a stable number of numbered positions. Make every position operable by keyboard and give filled cells a distinct border or mark. Separate actions and total from source or attribution notes. Provide a reset for an interactive demonstration.
+Use an original, explicitly illustrative card with a small total and a stable number of numbered positions. Make every position operable by keyboard and give filled cells a distinct border or mark. For a prepaid card, distinguish the printed starting value from the stamps a saver supplies. The orange card in [figure 4 of Charles’s study](https://postalmuseum.si.edu/sites/default/files/charles-blount_symposium_paper.pdf#page=4) carried one ten-cent imprint and accepted nine additional stamps. A web exercise can keep the imprint fixed, count only the movable stamps as additions, and offer a separate filing action once the card is full. The cancellation belongs to the accepted card.
+
+Separate actions and total from source or attribution notes. Provide a reset for an interactive demonstration.
 
 ## CSS Translation
 
