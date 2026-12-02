@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 391,
+  "fullEntryCount": 392,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -585,6 +585,16 @@
       "aliases": [
         "Capsule vending display walls",
         "Gashapon display walls"
+      ]
+    },
+    {
+      "slug": "carved-cinnabar-lacquer",
+      "label": "Carved Cinnabar Lacquer",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Carved red lacquer",
+        "Tihong lacquer"
       ]
     },
     {
