@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 383,
+  "fullEntryCount": 384,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1977,6 +1977,15 @@
         "nihon-noir-tech",
         "clinical-brutalism",
         "diegetic-bureaucratic-ui"
+      ]
+    },
+    {
+      "slug": "jacquard-coverlets",
+      "label": "Figured American Coverlets",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "American figured and fancy coverlets"
       ]
     },
     {
