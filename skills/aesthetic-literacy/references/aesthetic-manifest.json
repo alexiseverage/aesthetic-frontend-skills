@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 382,
+  "fullEntryCount": 383,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1016,6 +1016,15 @@
         "cyber sigilism",
         "post-human tattoo",
         "nu-tribal cyber tattoo"
+      ]
+    },
+    {
+      "slug": "cylinder-seal-impressions",
+      "label": "Cylinder Seal Impressions",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Rolled cylinder seal impressions"
       ]
     },
     {
