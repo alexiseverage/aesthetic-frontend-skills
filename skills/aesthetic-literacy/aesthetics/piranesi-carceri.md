@@ -46,21 +46,21 @@ Baroque quadratura can reconcile built and painted space from one station. These
 
 ## Frontend / UI Guidance
 
-A print-room visitor can move between a lower stair, high bridge and lantern opening, then bookmark the station to revisit it. Let a thin diagonal trace recur in the selector and the plotted view.
+Place the visitor’s actual choices on stepped landings, and let their contents occupy a deeper, light-filled opening. A dark rail or sloping foreground can pass in front of the panel at its edge. Preserve a flat, readable reserve for the content.
 
 ## Information Structure / Interaction
 
-**Source observation**: Plate VII shows the two bridge ends from below. The gap between the rails is legible in markedly different states of the plate.
+**Source observation**: Plate VII shows two bridge ends from below. The gap holds its shape across changes in printed state.
 
-**Proposed adaptation**: Keep that opening visible in a small station control and change the crop when a visitor moves. Keep the inscription and route order outside the image.
+**Proposed adaptation**: A recipe index or file browser can use a repeated landing as its choice control. The current item opens below a larger arch. A marked item retains a return path even after the reader opens another.
 
 ## CSS Translation
 
-Layer original linework on a quiet paper field. Draw near masonry in broad hatch and distant rails in a finer weight. Crop only the illustration at narrow widths. Keep the focus ring and station name clear.
+Distinguish a foreground with rough, closely crossed strokes, a lighter band of widely spaced marks and a pale reading plane. Give the control a top, face and shadowed side so its footprint works in the same projection as its neighbors. Keep the active edge, focus and label clear at narrow widths.
 
 ## Typography / Fonts
 
-Use a compact Roman serif for the plate title. Pair it with plain, high-contrast captions. Light paper surrounding the drawing gives the reader a stable place to return.
+A compact Roman serif can take the scale of an inscription. The content and action labels need enough open paper to be read uninterrupted. Give a heading a larger optical scale than the marks at the far edge.
 
 ## Cultural / Ethical Notes
 
