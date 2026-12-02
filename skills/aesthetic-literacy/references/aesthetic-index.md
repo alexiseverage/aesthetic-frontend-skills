@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 398
+- Full entries: 399
 - Redirect entries: 1
 - Families: 8
 
@@ -188,6 +188,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `new-york-punk` | New York Club Punk | 1970s New York punk graphics, CBGB-era band graphics, New York club punk design |
 | `op-art` | Op Art | Optical Art, Optical Illusion Art, Retinal Art |
 | `orphism` | Orphism | Orphic Cubism |
+| `ospaaal-poster-design` | OSPAAAL Poster Design | OSPAAAL Posters, Tricontinental Solidarity Posters |
 | `pen-and-pixel` | Pen & Pixel / Bling Era Graphics | Pen and Pixel, bling era, No Limit aesthetic, Cash Money graphics, Southern rap album design |
 | `pierrotcore` | Pierrotcore | pierrot core, pierrot aesthetic, harlequin, jestercore |
 | `piranesi-carceri` | Carceri Imaginary Prisons | Carceri d’invenzione, Piranesian prison etchings |

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 398,
+  "fullEntryCount": 399,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2679,6 +2679,16 @@
       "status": "canonical",
       "aliases": [
         "Orphic Cubism"
+      ]
+    },
+    {
+      "slug": "ospaaal-poster-design",
+      "label": "OSPAAAL Poster Design",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "OSPAAAL Posters",
+        "Tricontinental Solidarity Posters"
       ]
     },
     {
