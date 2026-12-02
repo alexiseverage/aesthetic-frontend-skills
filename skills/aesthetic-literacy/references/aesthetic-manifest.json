@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 390,
+  "fullEntryCount": 391,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2912,6 +2912,16 @@
       "aliases": [
         "Pop-Punk Graphics",
         "Pop-Punk Merch Design"
+      ]
+    },
+    {
+      "slug": "portable-sundials",
+      "label": "Portable Sundial Scales",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Pocket sundial scales",
+        "Diptych sundials"
       ]
     },
     {
