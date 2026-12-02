@@ -82,7 +82,7 @@ Apply also supports DTCG JSON for design tools. [See the worked Y2K token export
 
 ## Data model
 
-Explore **380 canonical aesthetics across 8 families**, with 1 compatibility redirect. Browse by family, alias or named variant. For example, *Outrun* takes you to *Synthwave* with an emphasis on racing and road grids. The index also groups reviewed entries by source form and interface task. [Explore the index](skills/aesthetic-literacy/references/aesthetic-index.md)
+Explore **381 canonical aesthetics across 8 families**, with 1 compatibility redirect. Browse by family, alias or named variant. For example, *Outrun* takes you to *Synthwave* with an emphasis on racing and road grids. The index also groups reviewed entries by source form and interface task. [Explore the index](skills/aesthetic-literacy/references/aesthetic-index.md)
 
 Each catalog entry describes palette, type, texture, shape, motion, spatial conventions and cultural markers. It identifies the defining cues and explains how to translate them into an interface. The installed skills use these entries directly. [Entry schema](skills/aesthetic-literacy/references/artifact-schema.md) · [Research profiles and source notes](knowledge/aesthetics/)
 

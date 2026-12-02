@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 380
+- Full entries: 381
 - Redirect entries: 1
 - Families: 8
 
@@ -283,6 +283,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `safavid-manuscript-painting` | Safavid Manuscript Painting | Safavid narrative painting, Safavid illustrated manuscript |
 | `skate-deck-screen-print` | Skate Deck Screen-Print Graphics | skateboard deck art, deck graphics, spot-color deck print, skate screen print |
 | `spirit-photography-seance` | Spirit Photography Seance | spirit photography, seance cabinet card |
+| `stereograph-mounts` | Stereograph Mounts | Stereoview cards, Mounted stereoscopic photographs |
 | `taller-de-grafica-popular` | Taller de Gráfica Popular | TGP print graphics, Workshop of Popular Graphic Art |
 | `theatre-playbill-typography` | Theatre Playbill Typography | Historic theatrical billing typography, Theatrical broadside typography |
 | `toile-de-jouy` | Toile de Jouy | Jouy Print |

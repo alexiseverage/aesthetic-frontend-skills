@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 380,
+  "fullEntryCount": 381,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -3346,6 +3346,16 @@
         "steam punk",
         "Victorian retrofuture",
         "clockwork automatons"
+      ]
+    },
+    {
+      "slug": "stereograph-mounts",
+      "label": "Stereograph Mounts",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Stereoview cards",
+        "Mounted stereoscopic photographs"
       ]
     },
     {
