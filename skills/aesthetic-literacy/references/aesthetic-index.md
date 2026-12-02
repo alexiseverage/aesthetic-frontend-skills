@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 402
+- Full entries: 403
 - Redirect entries: 1
 - Families: 8
 
@@ -278,6 +278,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `melodic-punk-label-sampler-packaging` | Melodic Punk Label-Sampler Packaging | Melodic punk label samplers |
 | `mezzotint` | Mezzotint | Manière noire, Schabkunst |
 | `millefiori-glass` | Millefiori Glass | Millefiori |
+| `nastaliq-calligraphy` | Nastaʿlīq Calligraphy | Nastaliq, Nasta’liq, Nastaleeq, نستعلیق |
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
 | `origami` | Origami | Paper folding |
 | `paint-by-number` | Paint by Number | Paint-by-numbers, Malen nach Zahlen |
