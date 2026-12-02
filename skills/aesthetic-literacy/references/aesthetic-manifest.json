@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 402,
+  "fullEntryCount": 403,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2543,6 +2543,18 @@
       "aliases": [
         "early peer-to-peer client UI",
         "Napster-era file-sharing interfaces"
+      ]
+    },
+    {
+      "slug": "nastaliq-calligraphy",
+      "label": "Nastaʿlīq Calligraphy",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Nastaliq",
+        "Nasta’liq",
+        "Nastaleeq",
+        "نستعلیق"
       ]
     },
     {
