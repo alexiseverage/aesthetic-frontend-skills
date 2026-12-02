@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 377,
+  "fullEntryCount": 380,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -494,6 +494,16 @@
         "tabletop box cover art",
         "modern board game packaging",
         "boardgame cover art"
+      ]
+    },
+    {
+      "slug": "bobbin-lace-borders",
+      "label": "Bobbin Lace Borders",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Bobbin lace edging",
+        "Pillow lace borders"
       ]
     },
     {
@@ -2679,6 +2689,16 @@
       ]
     },
     {
+      "slug": "pennsylvania-german-fraktur",
+      "label": "Pennsylvania German Fraktur",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Pennsylvania German illuminated document art",
+        "Pennsylvania German Fraktur manuscripts"
+      ]
+    },
+    {
       "slug": "personal-homepage-builder",
       "label": "Personal Homepage Builder / Site-Builder Wizard",
       "family": "digital-internet-native",
@@ -2731,6 +2751,16 @@
       "aliases": [
         "Pinball backglass graphics",
         "Electromechanical pinball backglass"
+      ]
+    },
+    {
+      "slug": "piranesi-carceri",
+      "label": "Carceri Imaginary Prisons",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Carceri d’invenzione",
+        "Piranesian prison etchings"
       ]
     },
     {

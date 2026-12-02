@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 377
+- Full entries: 380
 - Redirect entries: 1
 - Families: 8
 
@@ -190,6 +190,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `orphism` | Orphism | Orphic Cubism |
 | `pen-and-pixel` | Pen & Pixel / Bling Era Graphics | Pen and Pixel, bling era, No Limit aesthetic, Cash Money graphics, Southern rap album design |
 | `pierrotcore` | Pierrotcore | pierrot core, pierrot aesthetic, harlequin, jestercore |
+| `piranesi-carceri` | Carceri Imaginary Prisons | Carceri d’invenzione, Piranesian prison etchings |
 | `plakatstil` | Plakatstil | German Poster Style, Sachplakat, Object Poster |
 | `polish-poster-school` | Polish Poster School | Polish School of Posters, Polska Szkoła Plakatu, Polish film poster art |
 | `pop-art` | Pop Art | Pop, Pop Art Movement |
@@ -231,6 +232,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `anatomical-flap-atlases` | Anatomical Flap Atlases | Anatomical flap books, Anatomical fugitive sheets |
 | `autumn-field-guide-naturalism` | Autumn Field Guide Naturalism | fall field guide, naturalist autumn |
 | `balloon-twisting` | Balloon Twisting | Balloon modelling, Balloon sculpting |
+| `bobbin-lace-borders` | Bobbin Lace Borders | Bobbin lace edging, Pillow lace borders |
 | `brazilian-cordel-woodcut` | Brazilian Cordel Woodcut | Cordel woodcut, Xilogravura de cordel |
 | `british-postwar-textile-abstraction` | British Postwar Textile Abstraction | British postwar abstract textiles |
 | `christmas-wish-book-catalogs` | Christmas Wish Book Catalogs | Department store Christmas catalog design, Christmas wishbook editorial |
@@ -269,6 +271,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `paper-quilling` | Paper Quilling | Paper filigree |
 | `paper-theatre` | Paper Theatre | Paper Theater, Toy Theatre, Toy Theater, Papiertheater, Théâtre de Papier, Juvenile Drama |
 | `patchwork-quilting` | Patchwork Quilting | Pieced quilts |
+| `pennsylvania-german-fraktur` | Pennsylvania German Fraktur | Pennsylvania German illuminated document art, Pennsylvania German Fraktur manuscripts |
 | `photographic-contact-sheet` | Photographic Contact Sheet | Photographic proof sheet, Photography contact-sheet vernacular |
 | `pichwai` | Pichwai | Pichhwai, Pichwai painting, Pichhwai temple hanging |
 | `pochoir-fashion-plates` | Pochoir Fashion Plates | Pochoir fashion illustration, Gazette du Bon Ton fashion plates |
