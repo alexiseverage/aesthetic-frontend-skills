@@ -46,21 +46,21 @@ Flat-topped and round-topped photographs, touching prints and narrow gutters can
 
 ## Frontend / UI Guidance
 
-For a print study, offer two named points at different depths and indicate the corresponding point in each view. Place the caption, reference and credit on a separately reachable face. Keep the pair together at phone widths.
+Use a stiff, continuous mount with two aligned apertures, a narrow gutter and a shared caption. An ordinary layout planner can compare the depth of a foreground object against a fixed desk. A matching pair of sight marks can identify each placement in the selector.
 
 ## Information Structure / Interaction
 
-**Source observation**: The trestle pole and the distant ridge have different amounts of horizontal displacement. A title and publisher information can occupy narrow areas beyond the two views.
+**Source observation**: A foreground pole moves sideways against a distant structure in Chicago 103160. The two pictures share their horizon and the card carries text outside the apertures.
 
-**Proposed adaptation**: Put paired sight marks at corresponding points in the two pictures and label each selection. Let a visitor turn the mount for the catalog caption, then return with the same point selected. Turning over this interface opens a modern caption.
+**Proposed adaptation**: Move a working item between near and far positions while keeping the pair registered. Let the reverse carry the saved arrangement. Returning to its face should restore the recorded position.
 
 ## CSS Translation
 
-Use one shared aspect-ratio box for the photographed card. Position separate register marks as percentages of that box. Keep controls on a common baseline and clip the corner of a card before clipping either view.
+Keep a common crop height and baseline, with the same aperture shape on both sides. Give the gutter a fixed narrow proportion. Project the two viewpoints separately. Reuse double apertures and displaced sight marks inside the controls. Put state labels on the opaque mount.
 
 ## Typography / Fonts
 
-A compact serif works for small scene captions, with spaced capitals for series lettering. Give the working controls larger horizontal labels even when a historic imprint runs vertically.
+Use a compact printer’s serif and shared caption line on the face. On the reverse, ruled fields can distinguish the saved position from the small printed field names. Keep essential type upright and readable on a phone.
 
 ## Cultural / Ethical Notes
 
