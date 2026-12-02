@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 384,
+  "fullEntryCount": 385,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -3920,6 +3920,16 @@
       ],
       "interfaceTasks": [
         "Invite sign-up"
+      ]
+    },
+    {
+      "slug": "wedgwood-jasperware",
+      "label": "Jasperware Relief",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Wedgwood jasperware",
+        "Sprigged jasper"
       ]
     },
     {

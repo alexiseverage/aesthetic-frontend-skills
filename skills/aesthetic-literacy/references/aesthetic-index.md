@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 384
+- Full entries: 385
 - Redirect entries: 1
 - Families: 8
 
@@ -295,6 +295,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `vintage-costume-pattern` | Vintage Costume Pattern | costume pattern, vintage sewing pattern |
 | `vintage-halloween-postcard` | Vintage Halloween Postcard | Halloween postcard, antique Halloween postcard |
 | `wax-crayon-frottage` | Wax Crayon Frottage | Wax relief rubbings, Wax-crayon texture transfer |
+| `wedgwood-jasperware` | Jasperware Relief | Wedgwood jasperware, Sprigged jasper |
 | `whole-earth-catalog-editorial` | Whole Earth Catalog Editorial | Whole Earth editorial vernacular, Whole Earth tool-catalog design |
 
 ## speculative-robotics
