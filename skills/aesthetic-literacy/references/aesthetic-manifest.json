@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 386,
+  "fullEntryCount": 387,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -787,6 +787,15 @@
         "clay UI",
         "puffy design",
         "soft 3D"
+      ]
+    },
+    {
+      "slug": "cloisonne-enamel",
+      "label": "Cloisonné Enamel",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Cloisonné enamelwork"
       ]
     },
     {
