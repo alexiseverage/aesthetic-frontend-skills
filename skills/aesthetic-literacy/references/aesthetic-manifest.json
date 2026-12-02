@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 405,
+  "fullEntryCount": 407,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2189,6 +2189,17 @@
       ]
     },
     {
+      "slug": "korean-vertical-scroll-comics",
+      "label": "Korean Vertical-Scroll Comics",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Korean Scroll Webtoons",
+        "Vertical-Scroll Webtoons",
+        "Korean Infinite-Canvas Comics"
+      ]
+    },
+    {
       "slug": "lava-flow-cartography",
       "label": "Lava Flow Cartography",
       "family": "material-print-craft",
@@ -3528,6 +3539,18 @@
       "aliases": [
         "spirit photography",
         "seance cabinet card"
+      ]
+    },
+    {
+      "slug": "split-flap-departure-boards",
+      "label": "Split-Flap Departure Boards",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Solari Departure Boards",
+        "Mechanical Flip Boards",
+        "Split-Flap Transport Displays",
+        "Fallblattanzeige"
       ]
     },
     {
