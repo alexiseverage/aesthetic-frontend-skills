@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 404
+- Full entries: 405
 - Redirect entries: 1
 - Families: 8
 
@@ -230,6 +230,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | Slug | Label | Aliases |
 | --- | --- | --- |
 | `1970s-recipe-card-libraries` | 1970s Recipe Card Libraries | seventies recipe-card libraries, 1970s boxed recipe cards, 1970s cooking-card libraries |
+| `al-sadu-weaving` | Al Sadu Weaving | Al-Sadu, Sadu Weaving, Bedouin Al Sadu, السدو |
 | `albarello-pharmacy-ceramics` | Albarello Pharmacy Ceramics | Albarelli pharmacy jars, Painted albarello vessels, Albarelli, Albarelo pharmacy ceramics |
 | `alchemical-emblem-books` | Alchemical Emblem Books | Alchemical emblem book design, Early modern alchemical emblems |
 | `anarcho-punk-foldout-record-sleeves` | Anarcho-Punk Foldout Record Sleeves | Anarcho-punk poster sleeves |

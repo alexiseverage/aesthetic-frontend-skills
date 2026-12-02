@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 404,
+  "fullEntryCount": 405,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -128,6 +128,18 @@
       "interfaceTasks": [
         "Compare values",
         "Find a service"
+      ]
+    },
+    {
+      "slug": "al-sadu-weaving",
+      "label": "Al Sadu Weaving",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Al-Sadu",
+        "Sadu Weaving",
+        "Bedouin Al Sadu",
+        "السدو"
       ]
     },
     {
