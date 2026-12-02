@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 394,
+  "fullEntryCount": 395,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -3204,6 +3204,15 @@
       "aliases": [
         "Safavid narrative painting",
         "Safavid illustrated manuscript"
+      ]
+    },
+    {
+      "slug": "sanborn-fire-insurance-maps",
+      "label": "Sanborn Fire Insurance Maps",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Sanborn insurance atlas sheets"
       ]
     },
     {
