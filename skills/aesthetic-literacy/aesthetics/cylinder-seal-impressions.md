@@ -46,21 +46,21 @@ Geometric and figurative bands both occur. Compare decorated pottery registers a
 
 ## Frontend / UI Guidance
 
-Let the visitor move the cylinder across a blank bed, reveal a band, and stop once its anchor recurs. Set a quiet measure beside the working surface so the extent can be read independently of color.
+Use matching negatives and positives for an action and its result. A tool chooser can carry incised marks on a dark surface while a receipt carries the reversed, raised forms on a lighter one. Keep a shared baseline and one unit of horizontal space for each impression.
 
 ## Information Structure / Interaction
 
 **Source observation**: The same ruled columns return at the edge of Met 327656. Both are made by the same cuts.
 
-**Proposed adaptation**: Couple the visible length of a newly drawn impression to a turn control. Use a plant as an index, show the earlier impression while advancing, and offer landmarks the visitor can reach with the keyboard.
+**Proposed adaptation**: A chooser can add repeated units to an ordinary loan or order. Each selection contributes another impression at the same pitch. Give entries readable names, permit removal and make the accumulating total legible.
 
 ## CSS Translation
 
-Clip a fixed-pitch repeated drawing to the length already rolled. Model the matrix separately with a darker value range and reverse the cut motif. Keep the labels on a solid surface.
+Use a common motif for the recessed and raised states. Reflect it across the vertical axis and reverse its shallow edge shadows while retaining a fixed light direction. Keep surface grain small beside the relief and align repeated units into one band.
 
 ## Typography / Fonts
 
-Use upright readable labels with tabular figures for position. Documentary captions can remain outside the clay surface.
+Use upright, readable labels and tabular figures for the total. Reserve quieter surfaces for names and instructions so fine carved ridges remain distinct from type.
 
 ## Cultural / Ethical Notes
 
