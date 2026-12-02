@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 399,
+  "fullEntryCount": 400,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2438,6 +2438,17 @@
       "status": "canonical",
       "aliases": [
         "Minicomputer front panels"
+      ]
+    },
+    {
+      "slug": "minitel-videotex",
+      "label": "Minitel Videotex",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Minitel",
+        "Télétel Videotex",
+        "French Videotex"
       ]
     },
     {
