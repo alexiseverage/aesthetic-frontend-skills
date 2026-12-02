@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 387,
+  "fullEntryCount": 388,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1318,6 +1318,16 @@
       "aliases": [
         "Edo supernatural woodblock",
         "Edo yōkai prints"
+      ]
+    },
+    {
+      "slug": "embroidered-marking-samplers",
+      "label": "Embroidered Marking Samplers",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Alphabet samplers",
+        "Needlework marking samplers"
       ]
     },
     {
