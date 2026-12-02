@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 377,
+  "fullEntryCount": 387,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -497,6 +497,16 @@
       ]
     },
     {
+      "slug": "bobbin-lace-borders",
+      "label": "Bobbin Lace Borders",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Bobbin lace edging",
+        "Pillow lace borders"
+      ]
+    },
+    {
       "slug": "bootleg-streetwear-logo-remix",
       "label": "Bootleg / Parody Streetwear Logo Remix",
       "family": "vernacular-commercial",
@@ -780,6 +790,15 @@
       ]
     },
     {
+      "slug": "cloisonne-enamel",
+      "label": "Cloisonné Enamel",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Cloisonné enamelwork"
+      ]
+    },
+    {
       "slug": "cloud-rap",
       "label": "Cloud Rap",
       "family": "digital-internet-native",
@@ -1006,6 +1025,15 @@
         "cyber sigilism",
         "post-human tattoo",
         "nu-tribal cyber tattoo"
+      ]
+    },
+    {
+      "slug": "cylinder-seal-impressions",
+      "label": "Cylinder Seal Impressions",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Rolled cylinder seal impressions"
       ]
     },
     {
@@ -1961,6 +1989,15 @@
       ]
     },
     {
+      "slug": "jacquard-coverlets",
+      "label": "Figured American Coverlets",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "American figured and fancy coverlets"
+      ]
+    },
+    {
       "slug": "japanese-matchbox-label-graphics",
       "label": "Japanese Matchbox Label Graphics",
       "family": "vernacular-commercial",
@@ -2291,6 +2328,16 @@
         "Mexico 68 graphic identity",
         "México 68 Olympic design",
         "Mexico 1968 Olympic wayfinding"
+      ]
+    },
+    {
+      "slug": "mezzotint",
+      "label": "Mezzotint",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Manière noire",
+        "Schabkunst"
       ]
     },
     {
@@ -2679,6 +2726,16 @@
       ]
     },
     {
+      "slug": "pennsylvania-german-fraktur",
+      "label": "Pennsylvania German Fraktur",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Pennsylvania German illuminated document art",
+        "Pennsylvania German Fraktur manuscripts"
+      ]
+    },
+    {
       "slug": "personal-homepage-builder",
       "label": "Personal Homepage Builder / Site-Builder Wizard",
       "family": "digital-internet-native",
@@ -2731,6 +2788,16 @@
       "aliases": [
         "Pinball backglass graphics",
         "Electromechanical pinball backglass"
+      ]
+    },
+    {
+      "slug": "piranesi-carceri",
+      "label": "Carceri Imaginary Prisons",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Carceri d’invenzione",
+        "Piranesian prison etchings"
       ]
     },
     {
@@ -3319,6 +3386,16 @@
       ]
     },
     {
+      "slug": "stereograph-mounts",
+      "label": "Stereograph Mounts",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Stereoview cards",
+        "Mounted stereoscopic photographs"
+      ]
+    },
+    {
       "slug": "sticker-bomb-slap",
       "label": "Sticker-Bomb / Slap Materiality",
       "family": "vernacular-commercial",
@@ -3734,6 +3811,16 @@
       "aliases": []
     },
     {
+      "slug": "venetian-filigrana",
+      "label": "Venetian Filigrana Glass",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Vetro a filigrana",
+        "Venetian filigree glass"
+      ]
+    },
+    {
       "slug": "vienna-secession",
       "label": "Vienna Secession",
       "family": "historical-design-movements",
@@ -3852,6 +3939,16 @@
       ],
       "interfaceTasks": [
         "Invite sign-up"
+      ]
+    },
+    {
+      "slug": "wedgwood-jasperware",
+      "label": "Jasperware Relief",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Wedgwood jasperware",
+        "Sprigged jasper"
       ]
     },
     {

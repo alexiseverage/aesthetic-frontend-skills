@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 377
+- Full entries: 387
 - Redirect entries: 1
 - Families: 8
 
@@ -190,6 +190,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `orphism` | Orphism | Orphic Cubism |
 | `pen-and-pixel` | Pen & Pixel / Bling Era Graphics | Pen and Pixel, bling era, No Limit aesthetic, Cash Money graphics, Southern rap album design |
 | `pierrotcore` | Pierrotcore | pierrot core, pierrot aesthetic, harlequin, jestercore |
+| `piranesi-carceri` | Carceri Imaginary Prisons | Carceri d’invenzione, Piranesian prison etchings |
 | `plakatstil` | Plakatstil | German Poster Style, Sachplakat, Object Poster |
 | `polish-poster-school` | Polish Poster School | Polish School of Posters, Polska Szkoła Plakatu, Polish film poster art |
 | `pop-art` | Pop Art | Pop, Pop Art Movement |
@@ -231,13 +232,16 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `anatomical-flap-atlases` | Anatomical Flap Atlases | Anatomical flap books, Anatomical fugitive sheets |
 | `autumn-field-guide-naturalism` | Autumn Field Guide Naturalism | fall field guide, naturalist autumn |
 | `balloon-twisting` | Balloon Twisting | Balloon modelling, Balloon sculpting |
+| `bobbin-lace-borders` | Bobbin Lace Borders | Bobbin lace edging, Pillow lace borders |
 | `brazilian-cordel-woodcut` | Brazilian Cordel Woodcut | Cordel woodcut, Xilogravura de cordel |
 | `british-postwar-textile-abstraction` | British Postwar Textile Abstraction | British postwar abstract textiles |
 | `christmas-wish-book-catalogs` | Christmas Wish Book Catalogs | Department store Christmas catalog design, Christmas wishbook editorial |
 | `cigarette-pack-modernism` | Cigarette Pack Modernism | Reduced cigarette-pack graphics, Geometric tobacco-pack graphics |
+| `cloisonne-enamel` | Cloisonné Enamel | Cloisonné enamelwork |
 | `color-infrared-landscape` | Color-Infrared Landscape | Colour-infrared landscape, False-color infrared landscape, Aerochrome landscape photography |
 | `cut-rock-candy-lettering` | Cut-Rock Candy Lettering | Seaside rock lettering, Cut-rock candy design |
 | `cyanotype` | Cyanotype | cyanotype print, sun print, cyanotype photogram |
+| `cylinder-seal-impressions` | Cylinder Seal Impressions | Rolled cylinder seal impressions |
 | `dalarna-painted-cabinetry` | Dalarna Painted Cabinetry | Dalarna kurbits cupboards, Dalmåleri cupboard decoration |
 | `dotwork-tattoo` | Dotwork Tattoo | dotwork tattoo graphics |
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |
@@ -255,6 +259,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `hanukkah-lamp-metalwork` | Hanukkah Lamp Metalwork | Hanukkah lamp design, Hanukkiah metalwork |
 | `harm-reduction-zine` | Harm Reduction Zine | mutual aid health zine, safer use zine, community care handout |
 | `historic-dinosaur-paleoart` | Historic Dinosaur Paleoart | vintage dinosaur illustration, historical dinosaur reconstruction, classic dinosaur paleoart |
+| `jacquard-coverlets` | Figured American Coverlets | American figured and fancy coverlets |
 | `japanese-tattoo-composition` | Japanese Tattoo Composition | Japanese bodysuit composition, horimono composition, wabori composition |
 | `jogakbo` | Jogakbo | jogak bo, 조각보, Korean patchwork wrapping cloth |
 | `kigumi-timber-joinery` | Kigumi Timber Joinery | Japanese interlocking timber joinery, Kigumi construction studies |
@@ -262,6 +267,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `lava-flow-cartography` | Lava Flow Cartography | Volcanic flow map design, Lava extent atlas |
 | `mechanical-magic-lantern-slides` | Mechanical Magic Lantern Slides | Magic lantern movement slides, Chromatrope slide design |
 | `melodic-punk-label-sampler-packaging` | Melodic Punk Label-Sampler Packaging | Melodic punk label samplers |
+| `mezzotint` | Mezzotint | Manière noire, Schabkunst |
 | `millefiori-glass` | Millefiori Glass | Millefiori |
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
 | `origami` | Origami | Paper folding |
@@ -269,6 +275,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `paper-quilling` | Paper Quilling | Paper filigree |
 | `paper-theatre` | Paper Theatre | Paper Theater, Toy Theatre, Toy Theater, Papiertheater, Théâtre de Papier, Juvenile Drama |
 | `patchwork-quilting` | Patchwork Quilting | Pieced quilts |
+| `pennsylvania-german-fraktur` | Pennsylvania German Fraktur | Pennsylvania German illuminated document art, Pennsylvania German Fraktur manuscripts |
 | `photographic-contact-sheet` | Photographic Contact Sheet | Photographic proof sheet, Photography contact-sheet vernacular |
 | `pichwai` | Pichwai | Pichhwai, Pichwai painting, Pichhwai temple hanging |
 | `pochoir-fashion-plates` | Pochoir Fashion Plates | Pochoir fashion illustration, Gazette du Bon Ton fashion plates |
@@ -280,14 +287,17 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `safavid-manuscript-painting` | Safavid Manuscript Painting | Safavid narrative painting, Safavid illustrated manuscript |
 | `skate-deck-screen-print` | Skate Deck Screen-Print Graphics | skateboard deck art, deck graphics, spot-color deck print, skate screen print |
 | `spirit-photography-seance` | Spirit Photography Seance | spirit photography, seance cabinet card |
+| `stereograph-mounts` | Stereograph Mounts | Stereoview cards, Mounted stereoscopic photographs |
 | `taller-de-grafica-popular` | Taller de Gráfica Popular | TGP print graphics, Workshop of Popular Graphic Art |
 | `theatre-playbill-typography` | Theatre Playbill Typography | Historic theatrical billing typography, Theatrical broadside typography |
 | `toile-de-jouy` | Toile de Jouy | Jouy Print |
 | `tweed-trim-quilted-couture` | Tweed, Trim & Quilted Couture | tweed and trim couture |
 | `ufo-sighting-bulletins` | UFO Sighting Bulletins | UFO association newsletter, Flying saucer investigation bulletin |
+| `venetian-filigrana` | Venetian Filigrana Glass | Vetro a filigrana, Venetian filigree glass |
 | `vintage-costume-pattern` | Vintage Costume Pattern | costume pattern, vintage sewing pattern |
 | `vintage-halloween-postcard` | Vintage Halloween Postcard | Halloween postcard, antique Halloween postcard |
 | `wax-crayon-frottage` | Wax Crayon Frottage | Wax relief rubbings, Wax-crayon texture transfer |
+| `wedgwood-jasperware` | Jasperware Relief | Wedgwood jasperware, Sprigged jasper |
 | `whole-earth-catalog-editorial` | Whole Earth Catalog Editorial | Whole Earth editorial vernacular, Whole Earth tool-catalog design |
 
 ## speculative-robotics
