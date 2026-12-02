@@ -20,13 +20,13 @@ Venetian glass whose patterned canes are legible along their length. A vessel ca
 
 **Palette**: White against clear glass recurs, while the jar O9903 carries red, green, black and blue in neighboring bundles. Color can distinguish a thread for tracking, without being required across the entire field.
 
-**Type**: The photographed vessels supply little lettering. Use legible external captions and reserve uninterrupted space for following an individual line.
+**Type**: The photographed vessels supply little lettering. Reserve an uninterrupted portion of each patterned surface for names and numerals.
 
 **Texture**: A bundle can appear opaque at small scale yet resolve into open coils at its widest point. The alternating strips on O1074 provide a comparison on one surface.
 
 **Shape**: Wrap paths over the shape. Let them squeeze through a neck, open at the belly and bend over a flared rim. Tazza O3346 brings several strips together at the center.
 
-**Motion**: Movement of a specimen in a digital reader is a proposed means of inspection. Retain the orientation the visitor selects and allow discrete steps. The historical stills provide no timing evidence.
+**Motion**: The historical stills provide no timing evidence. In a working interface keep fine strands steady while a visitor reads or selects. A change of state can pick out a strand in color.
 
 **Spatial**: Keep the direction of a cane distinct from the turns of the filaments inside it. Where front and rear walls are visible, a bright foreground and quieter far layer can make the difference readable.
 
@@ -46,21 +46,21 @@ The straight-cane, twisted-cane and crossing-network arrangements can occur sepa
 
 ## Frontend / UI Guidance
 
-Set a clear vessel against a dark, quiet field. Give the visitor samples of different cane arrangements, a way to turn the specimen and a colored thread they can follow. Keep instructions on an opaque backing.
+Give the working surface a clear center and a denser, luminous edge. A background can carry two depths of linework, with wider milk-white ribs in front and a softer crossing layer behind. On selectable controls, bend the filaments through the shoulders and compress them at the narrower base. Keep digits and action labels in clear reserves.
 
 ## Information Structure / Interaction
 
-**Source observation**: The straight cylinder O1074 makes different twists comparable at one diameter. The Chicago goblet makes the relation between cell shape and vessel width easy to see.
+**Source observation**: The straight cylinder O1074 makes several different twists comparable at one diameter. The Chicago goblet shows the relation between cell shape and wall width.
 
-**Proposed adaptation**: Carry one common vessel shape through the pattern choices and retain the rotation when the visitor changes samples. Distinguish a chosen thread from the remainder to show how it moves with the body.
+**Proposed adaptation**: In an ordinary selection task, carry a colored strand from the chosen item into its confirmation. Give unavailable items a quieter surface and a visible mark. Let the chosen shape and the label identify the state at small sizes.
 
 ## CSS Translation
 
-Reserve a bounded drawing area; use projected curves or geometry that follows the local radius of the glass. A flat repeating diamond background loses the visible change of pitch in the neck. Use compact pattern samples in the controls and an independent focus outline.
+Set a low-contrast layer behind higher-contrast, milk-white strands. Project both through the local width of the control so they open across broad areas and converge at a pinched edge. Vary the strand weights and preserve quiet space behind lettering. Give keyboard focus its own outline and the selected state a second visual cue.
 
 ## Typography / Fonts
 
-Use a readable display serif for the specimen title and high-contrast simple type for technique names, position and descriptions. The glass provides the fine detail.
+The artifacts supply little typographic evidence. Choose the face for the interface’s content. Put fine numerals and action labels on a quiet, high-contrast part of the surface. Keep the strongest crossing and glare outside their counters.
 
 ## Cultural / Ethical Notes
 
