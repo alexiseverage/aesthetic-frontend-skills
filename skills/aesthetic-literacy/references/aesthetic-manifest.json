@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 381,
+  "fullEntryCount": 382,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -3772,6 +3772,16 @@
       "family": "digital-internet-native",
       "status": "canonical",
       "aliases": []
+    },
+    {
+      "slug": "venetian-filigrana",
+      "label": "Venetian Filigrana Glass",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Vetro a filigrana",
+        "Venetian filigree glass"
+      ]
     },
     {
       "slug": "vienna-secession",

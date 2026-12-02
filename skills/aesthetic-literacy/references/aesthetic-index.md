@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 381
+- Full entries: 382
 - Redirect entries: 1
 - Families: 8
 
@@ -289,6 +289,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `toile-de-jouy` | Toile de Jouy | Jouy Print |
 | `tweed-trim-quilted-couture` | Tweed, Trim & Quilted Couture | tweed and trim couture |
 | `ufo-sighting-bulletins` | UFO Sighting Bulletins | UFO association newsletter, Flying saucer investigation bulletin |
+| `venetian-filigrana` | Venetian Filigrana Glass | Vetro a filigrana, Venetian filigree glass |
 | `vintage-costume-pattern` | Vintage Costume Pattern | costume pattern, vintage sewing pattern |
 | `vintage-halloween-postcard` | Vintage Halloween Postcard | Halloween postcard, antique Halloween postcard |
 | `wax-crayon-frottage` | Wax Crayon Frottage | Wax relief rubbings, Wax-crayon texture transfer |
