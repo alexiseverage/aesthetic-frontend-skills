@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 395,
+  "fullEntryCount": 396,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2718,6 +2718,16 @@
       "aliases": [
         "PalmPilot monochrome UI",
         "Classic Palm OS monochrome interface"
+      ]
+    },
+    {
+      "slug": "panoramic-birdseye-city-views",
+      "label": "Panoramic Bird’s-Eye City Views",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Bird’s-eye town views",
+        "Panoramic town lithographs"
       ]
     },
     {

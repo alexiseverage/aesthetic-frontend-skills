@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 395
+- Full entries: 396
 - Redirect entries: 1
 - Families: 8
 
@@ -277,6 +277,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
 | `origami` | Origami | Paper folding |
 | `paint-by-number` | Paint by Number | Paint-by-numbers, Malen nach Zahlen |
+| `panoramic-birdseye-city-views` | Panoramic Bird’s-Eye City Views | Bird’s-eye town views, Panoramic town lithographs |
 | `paper-quilling` | Paper Quilling | Paper filigree |
 | `paper-theatre` | Paper Theatre | Paper Theater, Toy Theatre, Toy Theater, Papiertheater, Théâtre de Papier, Juvenile Drama |
 | `patchwork-quilting` | Patchwork Quilting | Pieced quilts |
