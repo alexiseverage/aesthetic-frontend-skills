@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 407
+- Full entries: 412
 - Redirect entries: 1
 - Families: 8
 
@@ -133,6 +133,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `neumorphism` | Neumorphism / Soft UI | neo-skeuomorphism, soft UI, neumorphic design |
 | `organic-digital` | Organic Digital / Blobcore | blobcore |
 | `otherworld-domestic` | Otherworld Domestic | Coraline-inspired domestic uncanny, otherworld domestic design |
+| `postmodern-gothic-stagecraft` | Postmodern Gothic Stagecraft | Crooked gothic stage design |
 | `scandi-noir` | Scandi Noir | Nordic noir, Nordic crime aesthetic, Scandinavian noir |
 | `solarpunk` | Solarpunk | — |
 | `storybook-gothic` | Storybook Gothic | fairytale gothic, fantasy gothic, story driven gothic, storybook gothic branding |
@@ -378,6 +379,8 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `prescription-label-clarity` | Prescription Label Clarity | ClearRx style, prescription label design, medication label clarity |
 | `railroad-syntax-diagrams` | Railroad Syntax Diagrams | Syntax railroad diagrams |
 | `rpn-stack-calculators` | RPN Stack Calculators | Visible-stack postfix calculators |
+| `side-scan-sonar-waterfalls` | Side-Scan Sonar Waterfalls | Side-scan waterfall displays |
+| `small-animal-examination-charts` | Small-Animal Examination Charts | Companion animal body maps |
 | `snow-crystal-photomicrography` | Snow Crystal Photomicrography | snowflake photomicrography, snow crystal photographic plates |
 | `split-flap-departure-boards` | Split-Flap Departure Boards | Solari Departure Boards, Mechanical Flip Boards, Split-Flap Transport Displays, Fallblattanzeige |
 | `spooky-science-lab` | Spooky Science Lab | Halloween science lab, spooky STEM |
@@ -431,6 +434,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `konbini-utility` | Konbini Utility | Japanese convenience store utility, konbini design, convenience retail packaging utility |
 | `lomography` | Lomography | Lomographic photography |
 | `lotto` | Lotto Scratcher Commerce | scratch-off, scratch ticket, instant-win ticket, state lottery scratcher |
+| `love-hotel-room-panels` | Japanese Love Hotel Room Panels | Love hotel room-selection boards |
 | `mexican-rotulismo` | Mexican Rotulismo | Mexican Rótulos, rotulismo mexicano, Mexican rotulos, rótulo vernacular, hand-painted Mexican signs |
 | `model-comp-cards` | Model Comp Cards | model composite cards, model sedcards, model z-cards, model zed cards |
 | `nagel-era-fashion-illustration` | Nagel-era Fashion Illustration | Nagel illustration, Nagel poster aesthetic, 1980s planar fashion illustration |
@@ -441,6 +445,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `printed-tin-toys` | Printed Tin Toys | Tin Toy Graphics |
 | `pulp-science-fiction-editorial` | Pulp Science-Fiction Editorial | science-fiction pulp magazine graphics, scientifiction editorial graphics |
 | `pumpkin-patch-field-trip` | Pumpkin Patch Field Trip | pumpkin patch signage, fall field trip |
+| `roadside-mimetic-architecture` | American Roadside Mimetic Architecture | Programmatic roadside buildings |
 | `roadside-mini-golf` | Roadside Mini Golf | Roadside miniature golf, Novelty miniature golf |
 | `roller-rink-graphics` | Roller Rink Graphics | Roller rink decals |
 | `school-fall-festival` | School Fall Festival | fall festival flyer, school carnival fall |

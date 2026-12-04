@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 407,
+  "fullEntryCount": 412,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2299,6 +2299,15 @@
       ]
     },
     {
+      "slug": "love-hotel-room-panels",
+      "label": "Japanese Love Hotel Room Panels",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Love hotel room-selection boards"
+      ]
+    },
+    {
       "slug": "magical-girl",
       "label": "Magical Girl",
       "family": "contemporary-lifestyle",
@@ -3096,6 +3105,15 @@
       ]
     },
     {
+      "slug": "postmodern-gothic-stagecraft",
+      "label": "Postmodern Gothic Stagecraft",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Crooked gothic stage design"
+      ]
+    },
+    {
       "slug": "prairie-school",
       "label": "Prairie School",
       "family": "historical-design-movements",
@@ -3278,6 +3296,15 @@
       ]
     },
     {
+      "slug": "roadside-mimetic-architecture",
+      "label": "American Roadside Mimetic Architecture",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Programmatic roadside buildings"
+      ]
+    },
+    {
       "slug": "roadside-mini-golf",
       "label": "Roadside Mini Golf",
       "family": "vernacular-commercial",
@@ -3450,6 +3477,15 @@
       ]
     },
     {
+      "slug": "side-scan-sonar-waterfalls",
+      "label": "Side-Scan Sonar Waterfalls",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Side-scan waterfall displays"
+      ]
+    },
+    {
       "slug": "silver-face-hi-fi",
       "label": "Silver-Face Hi-Fi",
       "family": "vernacular-commercial",
@@ -3501,6 +3537,15 @@
       "aliases": [
         "horror VHS",
         "video-store slasher"
+      ]
+    },
+    {
+      "slug": "small-animal-examination-charts",
+      "label": "Small-Animal Examination Charts",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Companion animal body maps"
       ]
     },
     {
