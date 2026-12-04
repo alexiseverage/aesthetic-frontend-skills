@@ -1,0 +1,912 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 29,
+  "media": [
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-01",
+      "artifact_id": "681dad26517a9044120ad3d09f38c4ddb552015a570165f25d1ce8d25a8017d1",
+      "source_url": "https://www.loc.gov/item/2021769027/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe01/rbpe017/01702300/001dr.jpg",
+      "title": "Public vendue. The undersigned, administratrix of the estate of Edward Fisher deceased, will sell, at public vendue, on Saturday, April 22d, the personal property of said estate ... Catherine M. Fisher, Administratrix of Edw'd Fisher, deceased.",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Decorated leaning Vendue below PUBLIC; slab livestock and utensils lines switch width above ruled terms.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2641,
+      "height": 3408,
+      "sha256": "681dad26517a9044120ad3d09f38c4ddb552015a570165f25d1ce8d25a8017d1",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-02",
+      "artifact_id": "83bd87bb88bca2fc1c5bbec31fb0e7d98603375b86a2d6a105497a24f2733522",
+      "source_url": "https://www.loc.gov/item/2021768671/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe08/rbpe080/08001000/001dr.jpg",
+      "title": "The auction sale of rich fancy goods at store, 36 School Street, (Savings Bank Building,) will be continued on Thursday and Friday, Dec. 30th and 31st, at 10 o'clock, A.M., and 7 P.M. A consignment of rich goods, for New Year's gifts, just recei",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tall thin Auction Sale above squat Rich Fancy Goods; centered gift and jewelry lines narrow toward the signature.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2614,
+      "height": 2868,
+      "sha256": "83bd87bb88bca2fc1c5bbec31fb0e7d98603375b86a2d6a105497a24f2733522",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-03",
+      "artifact_id": "4d23d320950e0a57b17e6ce4698826525e2ba14dc65bedfd363e86f9a82adcc6",
+      "source_url": "https://www.loc.gov/item/2020767986/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe18/rbpe183/18300600/001dr.jpg",
+      "title": "Valuable property, at auction. On Thursday the first day of November, will be offered at public auction a lot of ground, lying between Mr. Reubin Canter's lumberhouse, and dwelling from 60 to 64 feet in front, and running back about 21 feet. It",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "AUCTION expands to full width above an isolated lot-of-ground line and smaller cash terms.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2729,
+      "height": 2151,
+      "sha256": "4d23d320950e0a57b17e6ce4698826525e2ba14dc65bedfd363e86f9a82adcc6",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-04",
+      "artifact_id": "d05141444405b9c438130927736816bf91a39357ae6a176fe2ccfc6326af0e22",
+      "source_url": "https://www.loc.gov/item/2020769555/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe01/rbpe014/01401600/001dr.jpg",
+      "title": "Plan of the book auction to be the first of July next. [Savannah, Printed by James and Nicholas Johnston 1791].",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Book auction plan uses leader dots and small repeated tables below the spaced ornament.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2832,
+      "height": 4292,
+      "sha256": "d05141444405b9c438130927736816bf91a39357ae6a176fe2ccfc6326af0e22",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-05",
+      "artifact_id": "e8ea484771c78d67bb224e807d9817d358da392f1ad0bfdaffc62f98ea1ff710",
+      "source_url": "https://www.loc.gov/item/2020770660/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe06/rbpe069/06905000/001dr.jpg",
+      "title": "Large stock of dry goods at auction! C. McCauley, No. 112 Hanover Street, Boston, will close out his entire stock at auction. The sale to commence on Thursday, July 17, at 10 o'clock A. M ... M. E. Brown auctioneer. Boston. Geo. B. Hamlin, print",
+      "creator": "mccauley, c.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Outlined DRY GOODS above solid AT AUCTION; a hairline separates the auctioneer and address.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2582,
+      "height": 3441,
+      "sha256": "e8ea484771c78d67bb224e807d9817d358da392f1ad0bfdaffc62f98ea1ff710",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-06",
+      "artifact_id": "86ff678ad601d740c1231dbf25566e0cf14bfcd9d9dca553512dc3f5f9f37cd3",
+      "source_url": "https://www.loc.gov/item/2020784834/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe18/rbpe186/18604200/001dr.jpg",
+      "title": "Pres't Madison's Library at auction. at Orange Court House, Virginia on Tuesday the 27th day of June, prox., being the day after the County Court of Orange in that month, I shall sell at public auction, to the highest bidder that part of the lib",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Two immense narrow headline lines over a dense library description and a stretched line for volume count.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3136,
+      "height": 3116,
+      "sha256": "86ff678ad601d740c1231dbf25566e0cf14bfcd9d9dca553512dc3f5f9f37cd3",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-07",
+      "artifact_id": "c26181760eddf4b29009a5518d88075fb9d8260cc5ad05b6a937abfaafccf599",
+      "source_url": "https://www.loc.gov/item/2021768170/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe00/rbpe008/00801700/001dr.jpg",
+      "title": "Auction on Wednesday, the 8th day of April, inst. Will be sold at public auction, at the dwelling house of Hannibal A. Ellsworth, in the town of East Windsor, a large amount of personal property ... Sam'l W. Thompson. Deputy Sheriff. East Windso",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Wide auction word sits over thick sans weekday and a tiny row of animals above dense sale text.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2739,
+      "height": 3800,
+      "sha256": "c26181760eddf4b29009a5518d88075fb9d8260cc5ad05b6a937abfaafccf599",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-08",
+      "artifact_id": "2f38dd56563ab54b132d7263abe70c61ae9f2ab40d6837b925b8def52d1f9d23",
+      "source_url": "https://www.loc.gov/item/2020770110/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe06/rbpe067/06702000/001dr.jpg",
+      "title": "Catalogue of valuable silver ware, to be sold at auction by Leonard & Co. 49 Tremont Street, Boston. On Saturday, May 18th, 1861 ....",
+      "creator": "leonard & co.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Narrow catalogue with blackletter silverware heading and numbered inventory aligned to quantities.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1664,
+      "height": 3743,
+      "sha256": "2f38dd56563ab54b132d7263abe70c61ae9f2ab40d6837b925b8def52d1f9d23",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-09",
+      "artifact_id": "3bacdabcb5fd038494efba447cd8e687339a9f94abd6112156919f8378a7839f",
+      "source_url": "https://www.loc.gov/item/2020771268/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe07/rbpe073/07301700/001dr.jpg",
+      "title": "... Catalogue of valuable standard and miscellaneous books, elegant illustrated works, & &c. to be sold by auction, on Thursday, June 10th, 1869 ... [Boston 1869].",
+      "creator": "leonard, bird & co",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A preservation instruction and double rules enclose the heading above a numbered list with a right place column.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1912,
+      "height": 2794,
+      "sha256": "3bacdabcb5fd038494efba447cd8e687339a9f94abd6112156919f8378a7839f",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-10",
+      "artifact_id": "d04cf4de52062809531c2edb6cecb94f143328c0bd6d2c5f3bf27097b6adcb8c",
+      "source_url": "https://www.loc.gov/item/2020770932/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe11/rbpe117/11700400/001dr.jpg",
+      "title": "John Doyle's catalogue of books, by auction, on Wednesday even'g, Nov. 28, 1827 at his store. No. 237 Broadway, Corner of Park-Place ... [New York] E. M. Murden & A. Ming, Jr. Printers, No. 1 Murrary-St.-Corner of Broadway [1827].",
+      "creator": "doyle, john",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Italic BOOKS centers above four aligned inventory columns; date and street are compact.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3875,
+      "height": 5993,
+      "sha256": "d04cf4de52062809531c2edb6cecb94f143328c0bd6d2c5f3bf27097b6adcb8c",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-11",
+      "artifact_id": "7ada5e09b0a2e7a58b3a19e5310d900e715afd09ca16aec49570b57a262e6663",
+      "source_url": "https://www.loc.gov/item/2020771384/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe18/rbpe182/18200600/001dr.jpg",
+      "title": "Sale at auction [Woodcut] on Friday the 2nd day of October next, will be sold without reserve, at the lumber house lately occupied by Messers. Wm. Mackenzie & Co. on the cross street leading to Shockoe warehouse ... Taylor & Brown, V. M's. [Rich",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A narrow pictorial strip opens the listing; a separate house cut precedes the widely spaced GROUND line.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2750,
+      "height": 4356,
+      "sha256": "7ada5e09b0a2e7a58b3a19e5310d900e715afd09ca16aec49570b57a262e6663",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-12",
+      "artifact_id": "0380a546f49c959e6f29a2165aad51d1313df9abf34d748e4f2ff0d8926fdb6e",
+      "source_url": "https://www.loc.gov/item/2020779178/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe08/rbpe086/08602700/001dr.jpg",
+      "title": "... A large and peremptory sale of fine gold watches, chains, jewelry diamonds, etc, on Saturday, August 11, at 10 A. M. [Helena, Mont. 187-?].",
+      "creator": "dow & wilson auction and commission merchants",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Huge narrow JEWELRY and GUARANTEED bracket two dense inventory columns beneath a firm name.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2069,
+      "height": 4349,
+      "sha256": "0380a546f49c959e6f29a2165aad51d1313df9abf34d748e4f2ff0d8926fdb6e",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-14",
+      "artifact_id": "f56eceab19fdf6ef66902e8f7ff6a24bf58a4f0e9935c9d334371a591dea358e",
+      "source_url": "https://www.loc.gov/item/2020775228/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe19/rbpe194/19401400/001dr.jpg",
+      "title": "Catalogue of valuable property, in the District of Columbia and its vicinity, belonging to the Bank of the United States, to be sold at auction ... [Washington] August 18, 1831.",
+      "creator": "bank of the united states",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Italic property header and ruled ledger; parcel numbers form regular vertical spines.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3247,
+      "height": 5121,
+      "sha256": "f56eceab19fdf6ef66902e8f7ff6a24bf58a4f0e9935c9d334371a591dea358e",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-15",
+      "artifact_id": "20f679c0604ed9fb2cf970a69b9e3aadfd6aa40d49724a02e87376712751d4a7",
+      "source_url": "https://www.loc.gov/item/2021768173/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe03/rbpe030/03002600/001dr.jpg",
+      "title": "Public sale of land & personal property. ... John S. Bogan. Montgomery Co. Md. Sept. 5th 1846.",
+      "creator": "bogan, john s.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Heavy sans Public Sale, tiny dense details, then an outlined line carrying the acreage.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2447,
+      "height": 2712,
+      "sha256": "20f679c0604ed9fb2cf970a69b9e3aadfd6aa40d49724a02e87376712751d4a7",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-16",
+      "artifact_id": "b680e748747c6fe14eaf18a37fa8d9d93afc1d27b16997cc91c8627e7f093b31",
+      "source_url": "https://www.loc.gov/item/2020767977/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe18/rbpe183/18300500/001dr.jpg",
+      "title": "Sales at auction. on Monday, the 3rd, September. will be sold, a valuable three story house and lot, situate on the North side of the Main Street, and near the Court House. Terms will be made known, on the day of sale. Foster & Satchell, Auc'rs",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Two large mixed-case lines surround an italic date and more compact location and terms.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3116,
+      "height": 2566,
+      "sha256": "b680e748747c6fe14eaf18a37fa8d9d93afc1d27b16997cc91c8627e7f093b31",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-17",
+      "artifact_id": "4a3bd10b01baf7bee694a00e22d80e227705cd80212642ad871e179c864839c4",
+      "source_url": "https://www.loc.gov/item/2021768504/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe15/rbpe156/15601800/001dr.jpg",
+      "title": "Orphans' court sale. Estate of James S. Moore, dec'd. Thomas & sons, auctioneers. 2 two story brick dwellings. Nos. 46 & 48 Queen Street ... M. Thomas & Sons. Philadelphia, January 23, 1856. Gustavus V. Town, Printer, No. 4 Hudsons Alley.",
+      "creator": "thomas & sons, auctioneers",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "DWELLINGS and Queen Street change width and weight in the top half; two parcel descriptions follow.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3221,
+      "height": 4944,
+      "sha256": "4a3bd10b01baf7bee694a00e22d80e227705cd80212642ad871e179c864839c4",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-18",
+      "artifact_id": "1c0ff597dc87291d298f09df0f95cc635d4dd1966fd45275c8ef69e9e529a709",
+      "source_url": "https://www.loc.gov/item/2020767214/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe16/rbpe163/16303700/001dr.jpg",
+      "title": "Public sale. On the day of at Warmick Furnace, East-Nantmill township, Chester county, will be sold by public vendue: cord wood, horses, cows, waggons, farming utensils, flasks, patterns, furnace tools, and household & kitchen furniture. Terms w",
+      "creator": "johann ritter und companie",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A broad Public Sale head and ornamental rule open into centred inventory lines of different lengths.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2384,
+      "height": 3918,
+      "sha256": "1c0ff597dc87291d298f09df0f95cc635d4dd1966fd45275c8ef69e9e529a709",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-19",
+      "artifact_id": "25ff62402a9e4036a3db50d37d09ec22ad6f593d2e6f32f1d175443c3d070c19",
+      "source_url": "https://www.loc.gov/item/2020768449/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe05/rbpe053/05300100/001dr.jpg",
+      "title": "Executors sale. To be sold (by order of the executors, the personal property of the late Mrs. Lydia Sparhawk) on Tuesday, the 18th day of January, 1820, at 10 o'clock, at No. 47 Middle-Street by Frank Stratton, auctioneer. [Boston] 1819.",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Italic executor heading over three tightly numbered lot columns; a book subsection interrupts the third.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2396,
+      "height": 5386,
+      "sha256": "25ff62402a9e4036a3db50d37d09ec22ad6f593d2e6f32f1d175443c3d070c19",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-22",
+      "artifact_id": "3a4b621ddb2c18450b50e7b338dd66c745fc38d87235621613f4af085eb7d76c",
+      "source_url": "https://www.loc.gov/item/2020775568/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe15/rbpe151/15100100/001dr.jpg",
+      "title": "United States, Pennsylvania District ss. By virtue of a writ of venditioni exponas, to me directed will be sold by public vendue, at the Merchant's Coffee-House, in the city of Philadelphia, on Monday, the 31st of March, instant at seven o'clock",
+      "creator": "philadelphia. pennsylvania. marshal's office",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Wide vendue line precedes four ledger columns of names and figures.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2861,
+      "height": 4651,
+      "sha256": "3a4b621ddb2c18450b50e7b338dd66c745fc38d87235621613f4af085eb7d76c",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-24",
+      "artifact_id": "24ee32d67746f093c2221d20cb6d25093d87e42a35b5a06c82117a554bd1231e",
+      "source_url": "https://www.loc.gov/item/2020771727/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe14/rbpe149/14900700/001dr.jpg",
+      "title": "Philadelphia, August 9, 1798. By virtue of a writ of fieri facias to me directed, will be sold at public vendue on Tuesday the 14th of August inst, at 9 o'clock in the forenoon, at the house lately occupied by Doctor Thomas Ruston, the corner of",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Very large weekday, furniture and piano alternate with much smaller centred conditions.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2516,
+      "height": 3107,
+      "sha256": "24ee32d67746f093c2221d20cb6d25093d87e42a35b5a06c82117a554bd1231e",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-26",
+      "artifact_id": "1d3cf4319adc812da6a12d740e1ea3b56047650223b5bcb68984a3b7fb3e8beb",
+      "source_url": "https://www.loc.gov/item/2020783729/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe06/rbpe062/06200500/001dr.jpg",
+      "title": "Highly important land sale! on Monday, May 21, 1855, at 10 1-2 A. M. One hundred and sixty-five splendid building lots in Cambridge, will be sold at auction, on Monday, May 21 ....",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Property map in a tight rectangular plan nearly fills the notice under the much smaller land-sale line.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3454,
+      "height": 4926,
+      "sha256": "1d3cf4319adc812da6a12d740e1ea3b56047650223b5bcb68984a3b7fb3e8beb",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-27",
+      "artifact_id": "16057a84dbc13d7752f67217a57fd18b41e676db0b5906e921e1ec025d0774c6",
+      "source_url": "https://www.loc.gov/item/2020771615/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe12/rbpe125/12500300/001dr.jpg",
+      "title": "A. J. Bleecker, auctioneer. Sale of curiosities. relics, glass, &c., &c., belonging to the estate of the late Thomas Riley ... on Friday, 12th February, 1864, at 7 o'clock, P.M. ... New York. Clayton & Medole, printers, 46 Pine Street. [1864].",
+      "creator": "bleecker, a. j.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Strong dark band of CURIOSITIES against tiny provenance and sale time; rules divide successive scales.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2825,
+      "height": 3516,
+      "sha256": "16057a84dbc13d7752f67217a57fd18b41e676db0b5906e921e1ec025d0774c6",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-28",
+      "artifact_id": "1358767f44cd35055f8358c4d11b54aab2f70736efd9449299d6d3a31533c964",
+      "source_url": "https://www.loc.gov/item/2020771198/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe21/rbpe210/21002800/001dr.jpg",
+      "title": "By Wall & Barnard, auctioneers, Corner of Pennsylvania avenue and Ninth street. Large and peremptory sale of an elegant assortment of ladies & gentlemen's furs, sleigh robes, &c. &c. at auction on Tuesday morning, December 3 ... Wall & Barnard,",
+      "creator": "wall & barnard",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Elongated FURS, SLEIGH ROBES fills the measure over a wide, flat AT AUCTION and serif list.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2935,
+      "height": 3763,
+      "sha256": "1358767f44cd35055f8358c4d11b54aab2f70736efd9449299d6d3a31533c964",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-31",
+      "artifact_id": "b2f2bf624eafa95cd2bdc7ec5e2f5944019abf4f7b0e718121f06a9b4daaf1b5",
+      "source_url": "https://www.loc.gov/item/2021770119/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe06/rbpe063/06301000/001dr.jpg",
+      "title": "Stocks by auction. This day, Friday April 16, 1858. at 12.5 o'clock, at Merchant Exchange reading room. payable and transferable at G. V. Hall's 76 State Street, on Monday next ... Hall & Co. Auctioneers. 29 India Street.",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Spaced BY AUCTION and compact date above the left-aligned list separated by a rule.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2533,
+      "height": 3145,
+      "sha256": "b2f2bf624eafa95cd2bdc7ec5e2f5944019abf4f7b0e718121f06a9b4daaf1b5",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-32",
+      "artifact_id": "3a38231717831c6d69c7dc09df5aa0ce5ba3266820e1a1aad9417b62ca251af9",
+      "source_url": "https://www.loc.gov/item/2020785185/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe05/rbpe056/05601600/001dr.jpg",
+      "title": "Catalogue of building lots, on Phillips Place, Tremont & Streets, to be sold by auction, in the pavilion on the premises on Tuesday October 6, 1835 ... Whitwell, Bond & Co., Auct'rs. [Boston] J. H. Eastburn printer, 18 State Street [1835].",
+      "creator": "Library of Congress, Printed Ephemera Collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Outlined BUILDING LOTS and split date lead into twin ledger sections.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2726,
+      "height": 4299,
+      "sha256": "3a38231717831c6d69c7dc09df5aa0ce5ba3266820e1a1aad9417b62ca251af9",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-34",
+      "artifact_id": "d47c8153581c3d65201264fc282c3b1b4c47c9c9f64e72fd198a9bd9d34ca6be",
+      "source_url": "https://www.loc.gov/item/2021770287/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe06/rbpe064/06402200/001dr.jpg",
+      "title": "... Furniture at auction! on Wednesday next, May 25 at 10 o'clock, A. M., All the furniture contained in the boarding house, No. 12 Prospect St., ... Boston, May 24, 1859. Boston. J. E. Farwell& Co's Steam presses, No. 2. Spring Lane.",
+      "creator": "coffin & adams",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Large outlined furniture heading over the short bold address and centered inventory.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2449,
+      "height": 3391,
+      "sha256": "d47c8153581c3d65201264fc282c3b1b4c47c9c9f64e72fd198a9bd9d34ca6be",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-35",
+      "artifact_id": "d6d29c9c819834455d4546cb1503eac1bcf8287cd0d3c59a888a599997fae4db",
+      "source_url": "https://www.loc.gov/item/2020781090/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe20/rbpe205/2050380a/001dr.jpg",
+      "title": "The most extensive stock of hardware and agricultural implements ever offered for sale in the District of Columbia at auction on Thursday, November 5, 1868. we will sell at the warehouse of J. P. Bartholow, Esq ... the largest, most complete and",
+      "creator": "green & williams",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Narrow HARDWARE holds one line; date and tool list step down in size to the terms.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2966,
+      "height": 3852,
+      "sha256": "d6d29c9c819834455d4546cb1503eac1bcf8287cd0d3c59a888a599997fae4db",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-36",
+      "artifact_id": "716db4d9b4d0e15bed5508f1f27ce39f61c5ed38a3ee583c342a26846f08cb24",
+      "source_url": "https://www.loc.gov/item/2020779662/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe12/rbpe129/1290460c/001dr.jpg",
+      "title": "Morris Wilkins, auctioneer. Foreclosure sale of valuable property on Spuyten Duyvil Park-way. Palisade & Independence Aves. 24th ward. N. Y. City. [map] E. H. Ludlow & Co. will sell at auction, on Monday, Sep. 9, 1889 ... the valuable plots of g",
+      "creator": "wilkins, morris auctioneer",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Location sketch sits between the large foreclosure address and an emphatic block date.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3118,
+      "height": 4885,
+      "sha256": "716db4d9b4d0e15bed5508f1f27ce39f61c5ed38a3ee583c342a26846f08cb24",
+      "downloaded": true
+    },
+    {
+      "record_id": "letterpress-auction-broadsides-media-auction-37",
+      "artifact_id": "67de83957980f138e3eceb2bb278e4f25618098900179b4ef7f7fae2e2f77e0c",
+      "source_url": "https://www.loc.gov/item/2021771086/",
+      "media_url": "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe17/rbpe170/17003100/001dr.jpg",
+      "title": "Messrs Henry Staples & co. will sell at auction, at the Law Library Rooms, College street in this city on Thursday, July 14th, at 12 o'clock M. the law library formerly belonging to the Hon. Dutee J. Pearce, of Newport ... Providence, July 9th,",
+      "creator": "henry staples & co",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Three narrow columns of law books with dotted leaders sit below a short invitation.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 2348,
+      "height": 3080,
+      "sha256": "67de83957980f138e3eceb2bb278e4f25618098900179b4ef7f7fae2e2f77e0c",
+      "downloaded": true
+    }
+  ]
+}

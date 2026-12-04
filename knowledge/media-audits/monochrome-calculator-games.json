@@ -1,0 +1,1241 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 37,
+  "media": [
+    {
+      "record_id": "monochrome-calculator-games-calc-01",
+      "artifact_id": "9b26a7995495b9a67d65265eac7d9cab2d665f600c9845a0455aeaa5b34865dc",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/145/14587.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/472/47298.gif",
+      "title": "MegaMan 83",
+      "creator": "Dave Jaklitsch, Paul Marks",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Nine pictographic targets divide the 96-wide field with single-pixel rules. Each maintains a white interior and black silhouette.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "9b26a7995495b9a67d65265eac7d9cab2d665f600c9845a0455aeaa5b34865dc",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-02",
+      "artifact_id": "6aa5375e10ed54a6a378dd5922e9d402da9ba1f0b712af040eb68e2239da8189",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/431/43160.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/811/81119.gif",
+      "title": "Cuberunner 1.2",
+      "creator": "squidgetx",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark olive screen, tiny aligned corner scores, chevron sprite and block horizon; sampled sequence rotates track edges while the score stays anchored.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "6aa5375e10ed54a6a378dd5922e9d402da9ba1f0b712af040eb68e2239da8189",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "5.76s",
+        "12.28s",
+        "18.28s",
+        "24.04s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-03",
+      "artifact_id": "6f9d80b0b64955140fce234e833c07b39a05b0e390726a9eb2082eb42f889995",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/436/43675.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/817/81744.gif",
+      "title": "Benumbered v2.0",
+      "creator": "Cerzus69",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Striped leaderboard switches to a dense number field. Numeric cells share space with one narrow framed tool bay.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "6f9d80b0b64955140fce234e833c07b39a05b0e390726a9eb2082eb42f889995",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "20.02s",
+        "38.39s",
+        "54.56s",
+        "81.73s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-04",
+      "artifact_id": "59429e31d29e827fb3942f756c3d4a7d6bea160a7303c60a82e23b14a6bba78b",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/148/14876.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/804/80457.gif",
+      "title": "Phoenix 4.4",
+      "creator": "Patrick Davidson",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Numbered 1–3 options, centered title and credits use the same single-color small system lettering.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "59429e31d29e827fb3942f756c3d4a7d6bea160a7303c60a82e23b14a6bba78b",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-05",
+      "artifact_id": "c70d4c1282f42f11a3edc5c882e88c4fc438d0665b0cc91e998a37ca98837fa6",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/450/45003.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/838/83875.gif",
+      "title": "Fruit Ninja (2012)",
+      "creator": "Deep Toaster",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Block-letter title dominates the olive ground, while the start instruction and saved score sit in tiny capitals.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "c70d4c1282f42f11a3edc5c882e88c4fc438d0665b0cc91e998a37ca98837fa6",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-06",
+      "artifact_id": "9a5c5fcd10942ff16dadc52feece50489216069ecb8d913279ed0e71cf579828",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/479/47927.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/893/89393.gif",
+      "title": "The Impossible Game v2.1",
+      "creator": "Brian Coventry",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Menu chevrons become an unfilled square hopping above a single ground line. The attempt count occupies a reserved upper row.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "9a5c5fcd10942ff16dadc52feece50489216069ecb8d913279ed0e71cf579828",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "20.79s",
+        "43.68s",
+        "64.82s",
+        "85.05s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-07",
+      "artifact_id": "e140960cfdde60f69988dbfe02e4ce7b98b089b01142986695b99f392a92e5ad",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/347/34799.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/584/58493.gif",
+      "title": "The Verdante Forest RPG: The Final Tale",
+      "creator": "Maarten Zwartbol",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Opening black text card gives way to a tiled view, using alternating stipples for grasses and triangular trees.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 196,
+      "height": 132,
+      "sha256": "e140960cfdde60f69988dbfe02e4ce7b98b089b01142986695b99f392a92e5ad",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "7.40s",
+        "15.00s",
+        "20.10s",
+        "25.10s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-08",
+      "artifact_id": "642b95f48cee1af02f3b1a6740881cf206e0b87f2c4d9c3d6ff3039fead6e30b",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/212/21274.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/216/21647.gif",
+      "title": "ZTris v1.3",
+      "creator": "Ahmed El-Helw, Jimmy Mårdell, Sam Heald, Tijl Coosemans",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Score, level and lines stack in a tall boxed sidebar beside the narrow falling-block well.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "642b95f48cee1af02f3b1a6740881cf206e0b87f2c4d9c3d6ff3039fead6e30b",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-09",
+      "artifact_id": "af962abf3bb31498695b930c7b86f822d3bdaae1295f80c8656ee56ad2f999f1",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/443/44398.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/827/82708.gif",
+      "title": "Chess v1.2",
+      "creator": "Brian Coventry",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small pointer chooses a text menu, checker values distinguish squares and an outlined pause menu overlays the board.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "af962abf3bb31498695b930c7b86f822d3bdaae1295f80c8656ee56ad2f999f1",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "186.23s",
+        "367.95s",
+        "518.98s",
+        "651.75s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-10",
+      "artifact_id": "74a7705a3c33c154bae9822f62633e2784c793735a092d530323d9564c36e23f",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/348/34879.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/585/58591.gif",
+      "title": "Desolate",
+      "creator": "Patrick Prendergast",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "White menu inset into a shaded title background; the triangular markers flank the chosen option.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "74a7705a3c33c154bae9822f62633e2784c793735a092d530323d9564c36e23f",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-11",
+      "artifact_id": "844d2e70e99920b4223a858685e0a91e07997a7281074e8f3d63a90b28e6c5e1",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/324/32413.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/436/43619.gif",
+      "title": "Fire Track 2",
+      "creator": "Benjamin Ryves",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Game map uses dense speckled black terrain with a light thin route and compact digits against the top edge.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "844d2e70e99920b4223a858685e0a91e07997a7281074e8f3d63a90b28e6c5e1",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-12",
+      "artifact_id": "ef0014540127840339db725cd7a7f7c8d0d4f8be4d55145f718440c0727c1b5d",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/284/28452.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/305/30540.gif",
+      "title": "Repton",
+      "creator": "Benjamin Ryves",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "From dark splash to white tiled corridors with hatched walls; the game changes its value balance at the transition.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "ef0014540127840339db725cd7a7f7c8d0d4f8be4d55145f718440c0727c1b5d",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "48.48s",
+        "93.92s",
+        "143.36s",
+        "182.72s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-13",
+      "artifact_id": "26e9788a125f08da3dc54916edf508897af33fc90340272bc9a8ba35d70cd252",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/259/25967.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/258/25813.gif",
+      "title": "Stigma",
+      "creator": "Benjamin Ryves",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A decorative title resolves into small patterned cells bounded by a rigid black rectangle; sparse side bay.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "26e9788a125f08da3dc54916edf508897af33fc90340272bc9a8ba35d70cd252",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "20.00s",
+        "40.16s",
+        "56.96s",
+        "74.72s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-14",
+      "artifact_id": "d2512229b816cb44518cf24fd165e1d078b0cac99a3798a61c31a879424f2779",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/391/39185.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/746/74611.gif",
+      "title": "Tiny CarZ",
+      "creator": "Léo Ducas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Single-color view with small vehicle sprites, outlined terrain, hatched wall face and repeated diagonal fill.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "d2512229b816cb44518cf24fd165e1d078b0cac99a3798a61c31a879424f2779",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-15",
+      "artifact_id": "90ea82e3072e5c4e9c3e21edcfe2ca846bf16da33d6f35d5f8ad993238287504",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/140/14063.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/72/7261.gif",
+      "title": "Fast Tunnel",
+      "creator": "Peter Jedraszczak",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A large white tunnel cuts an irregular channel through solid black; the negative space carries navigation.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "90ea82e3072e5c4e9c3e21edcfe2ca846bf16da33d6f35d5f8ad993238287504",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-16",
+      "artifact_id": "f84e2fc3904d4173d0a96fde37898ab648494d7b75150abbf71825f754c7657e",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/290/29069.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/324/32419.gif",
+      "title": "Cave",
+      "creator": "Jacob Liechty",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Sparse silhouettes and an uneven boundary sit in a near-empty field. Text largely leaves during play.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "f84e2fc3904d4173d0a96fde37898ab648494d7b75150abbf71825f754c7657e",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-17",
+      "artifact_id": "6a13c373fb0a530ceb7b4d08754adc74ecc5993f87dc5262d64a1c9f5f81e2b9",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/139/13959.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/70/7070.gif",
+      "title": "Labyrinth v1.0 ",
+      "creator": "Badja, Andrew Magness",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Maze image rises above small centered release credits and a large angular title.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "6a13c373fb0a530ceb7b4d08754adc74ecc5993f87dc5262d64a1c9f5f81e2b9",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-18",
+      "artifact_id": "5fbc9d7cc3ba9570bab23756bf7eeb2254ae0e14dcaf99bfe7293194f6562a45",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/209/20993.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/216/21636.gif",
+      "title": "Sn00d v1.3",
+      "creator": "paul248",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small face tiles have individual border patterns; a bottom horizontal rule separates the score and launcher from the field.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "5fbc9d7cc3ba9570bab23756bf7eeb2254ae0e14dcaf99bfe7293194f6562a45",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-19",
+      "artifact_id": "0f155a217251664df4051a6ac7192ea3327e011bebef55cd49ca2c62bc3cad3e",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/144/14494.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/97/9733.gif",
+      "title": "Sqrxz v1.2",
+      "creator": "Jimmy Mårdell, Solignac Julien",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Title and credits are centered with a single-line divider and two tiny decorative silhouettes.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "0f155a217251664df4051a6ac7192ea3327e011bebef55cd49ca2c62bc3cad3e",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-20",
+      "artifact_id": "c41603bdfad7fa0accae82669f490dda09ae23df2e9183d004c24476a86874c4",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/191/19184.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/478/47888.gif",
+      "title": "Alien Breed IV: Final Assault v0.9 (Demo)",
+      "creator": "James Vernon",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Thick black title band; active menu choice reverses to white on black. A separately ruled status column holds the player and high score.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 200,
+      "height": 136,
+      "sha256": "c41603bdfad7fa0accae82669f490dda09ae23df2e9183d004c24476a86874c4",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-21",
+      "artifact_id": "6ab38e53070a389bf54559812b191e629625e5ca3c7a8b5fb988cb4ec37778a0",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/445/44507.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/829/82903.gif",
+      "title": "Simul 2 (2011)",
+      "creator": "Deep Toaster",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Olive dither ramps behind one word and a single Play option; the checker pattern creates a middle value.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "6ab38e53070a389bf54559812b191e629625e5ca3c7a8b5fb988cb4ec37778a0",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-22",
+      "artifact_id": "cc7658e52221e3705d39d8f051c70db0ba3816b3e0fce5cca7490e8a55c8d666",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/139/13981.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/56/5685.gif",
+      "title": "ZTetris v1.1",
+      "creator": "Jimmy Mårdell, Ahmed El-Helw, Jason Kovacs, Patrick Davidson, Sam Heald",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Plain numbered speed settings and right-aligned five-digit scores below a reverse header, beside a tiny selector.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "cc7658e52221e3705d39d8f051c70db0ba3816b3e0fce5cca7490e8a55c8d666",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-23",
+      "artifact_id": "6857dafbe02702fcf1b84dc078484ee0941402afb8a8f776abac766c1631dcb9",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/139/13987.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/62/6212.gif",
+      "title": "Breakout v2.0",
+      "creator": "Joe Wingbermuehle, Sean Reed",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Brick rows occupy the top of a nearly blank field; bottom border carries level, lives and score.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "6857dafbe02702fcf1b84dc078484ee0941402afb8a8f776abac766c1631dcb9",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-24",
+      "artifact_id": "0c0263405e74f7eeb3ce324682a3a9b6ab9c17995a16c07efa75d970b5811ff7",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/140/14089.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/69/6982.gif",
+      "title": "Diamonds",
+      "creator": "Joe Wingbermuehle, Jonathan Tobe",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Single-pixel frame encloses the playfield; item, level and score form a tiny vertical column.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "0c0263405e74f7eeb3ce324682a3a9b6ab9c17995a16c07efa75d970b5811ff7",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-25",
+      "artifact_id": "5be727609f27d1526e819f074098fa4ca8d17842da4d75ed9313322490e7faa2",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/247/24742.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/246/24605.gif",
+      "title": "Gemini",
+      "creator": "Hans Törnqvist",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Triangular pointer, centered condensed commands and reverse white type on black below the title.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "5be727609f27d1526e819f074098fa4ca8d17842da4d75ed9313322490e7faa2",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-26",
+      "artifact_id": "79b234977db045d9e211d6c1f6b823258d5910184df28177f48dea3021d7037b",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/251/25128.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/249/24979.gif",
+      "title": "Skate - Update",
+      "creator": "Benjamin Ryves",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Outlined menu plus bottom best time; a later gameplay frame reserves that line for elapsed seconds while platforms use black fills.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "79b234977db045d9e211d6c1f6b823258d5910184df28177f48dea3021d7037b",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "44.32s",
+        "94.56s",
+        "139.68s",
+        "190.08s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-27",
+      "artifact_id": "68ce5706a7f81ac422c78a49f4f40e2d807a1eb7b1d6df0721551c2186dd2b10",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/277/27767.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/288/28803.gif",
+      "title": "Wolfenstein83",
+      "creator": "Peter Bucher",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Black foreground item in a coarse first-person brick room; compact status blocks stay fixed to the bottom.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "68ce5706a7f81ac422c78a49f4f40e2d807a1eb7b1d6df0721551c2186dd2b10",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-28",
+      "artifact_id": "1c4b822e8196a667c315965d37cc6c4080b52fef90493da2fece0902c53ee7a4",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/140/14064.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/61/6162.gif",
+      "title": "Fall Down",
+      "creator": "Peter Jedraszczak",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Gapped horizontal shelves and a tiny ring-like ball use a few gray values. Sparse screen omits permanent panels.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "1c4b822e8196a667c315965d37cc6c4080b52fef90493da2fece0902c53ee7a4",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-29",
+      "artifact_id": "94c871afafe6e6e24b40700bb2456bf6e7df62855d5acd36ab84acd8dac50d28",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/393/39356.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/750/75066.gif",
+      "title": "Rogue Squadron :: Phoenix Rising",
+      "creator": "Patrick Davidson, Thomas Dickerson",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Numbered start/settings menu leads to a second arrow-selected setup, then a dark field with small bright ship sprites.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "94c871afafe6e6e24b40700bb2456bf6e7df62855d5acd36ab84acd8dac50d28",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "5.50s",
+        "12.76s",
+        "17.05s",
+        "21.23s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-30",
+      "artifact_id": "43ca88aa8d5491e57ecf2395e7630d5f39b2b803015daf0269ca2a3fe879cd6e",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/309/30912.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/383/38321.gif",
+      "title": "Street Fighter 2 Rainbow Edition Updated",
+      "creator": "Alain Meunier, Andrew Moritz",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Olive screen carries a narrow KO bar; two sprites and the lightly patterned ground occupy almost the entire drawing budget.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "43ca88aa8d5491e57ecf2395e7630d5f39b2b803015daf0269ca2a3fe879cd6e",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-31",
+      "artifact_id": "e18b0afed8d59326efe357fbe6965c6b5f72895deb8ad2360f2372e8f5066091",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/401/40166.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/762/76290.gif",
+      "title": "Castlevania, prelude of chaos",
+      "creator": "Martin Bousquet",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Chunky wall outlines and patterned floor carry the setting, with small dark text counters along the bottom.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "e18b0afed8d59326efe357fbe6965c6b5f72895deb8ad2360f2372e8f5066091",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-32",
+      "artifact_id": "d4390d8e33f21a478061cd7cda341ebc8b7e07b1b3c9befb27b634ecd7594ae8",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/429/42952.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/806/80690.gif",
+      "title": "Geometry Wars",
+      "creator": "Brian Coventry",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Inverted program name in MirageOS; sampled game view changes to bright sparse projectiles on dark, keeping a narrow score band.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "d4390d8e33f21a478061cd7cda341ebc8b7e07b1b3c9befb27b634ecd7594ae8",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "42.42s",
+        "83.23s",
+        "119.91s",
+        "154.35s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-33",
+      "artifact_id": "0acf9af93b5bffe13cbf0ad66f8501ef7ae6d61de5c0a0ac20763464abf7a6e3",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/181/18114.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/482/48298.gif",
+      "title": "Lemmingz 83+",
+      "creator": "Matthew Roberts",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Plain left-aligned level briefing prioritizes count, rescue target and time in three short rows.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 200,
+      "height": 136,
+      "sha256": "0acf9af93b5bffe13cbf0ad66f8501ef7ae6d61de5c0a0ac20763464abf7a6e3",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-34",
+      "artifact_id": "d8ba6b6ca45b327633acb8a29089a3dd3ca69b5751c6712d4e762ea26a562359",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/139/13957.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/62/6207.gif",
+      "title": "Solytare v2.11 ",
+      "creator": "Michael Pearce, Andrew Magness",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Ranked cards overlap by vertical offsets. Dotted outlines hold empty slots with little need for text.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "d8ba6b6ca45b327633acb8a29089a3dd3ca69b5751c6712d4e762ea26a562359",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-35",
+      "artifact_id": "b1a52c98900175506fe6047fda5882727356ce72bfc3c50bf692c1cf478cc54b",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/380/38057.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/728/72855.gif",
+      "title": "Big City Skater",
+      "creator": "David Row",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Gray ledges are built from repeated brick tiles; current trick text sits above the moving sprite.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 96,
+      "height": 64,
+      "sha256": "b1a52c98900175506fe6047fda5882727356ce72bfc3c50bf692c1cf478cc54b",
+      "downloaded": true
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-36",
+      "artifact_id": "18d59f12d37993eac05dd1752dbafae952048471d5290c2f7484af8b1e10b496",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/147/14712.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/110/11074.gif",
+      "title": "Block Dude v1.2",
+      "creator": "Brandon Sterner, Joel Walters",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Title prompt switches to white-space puzzle field, brick-pattern platforms, small manipulable squares and a distinct exit.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 100,
+      "height": 68,
+      "sha256": "18d59f12d37993eac05dd1752dbafae952048471d5290c2f7484af8b1e10b496",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "12.48s",
+        "27.68s",
+        "44.16s",
+        "56.64s"
+      ]
+    },
+    {
+      "record_id": "monochrome-calculator-games-calc-37",
+      "artifact_id": "763eb22b36765113c78d11caf7aa728f26895a0f6367888ce07ba162622bb721",
+      "source_url": "https://www.ticalc.org/archives/files/fileinfo/449/44963.html",
+      "media_url": "https://www.ticalc.org/archives/files/ss/836/83642.gif",
+      "title": "Snakecaster: A 3D Nibbles Game (2012)",
+      "creator": "Deep Toaster",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Menu explicitly labels arrow keys and Enter. Play reserves the upper strip for map and score above a bold pseudo-3D view.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 192,
+      "height": 128,
+      "sha256": "763eb22b36765113c78d11caf7aa728f26895a0f6367888ce07ba162622bb721",
+      "downloaded": true,
+      "sampled_frames_at": [
+        "0.00s",
+        "15.52s",
+        "30.56s",
+        "44.40s",
+        "57.72s"
+      ]
+    }
+  ]
+}

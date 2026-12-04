@@ -1,0 +1,761 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 24,
+  "media": [
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-01",
+      "artifact_id": "07dc47aa023fed3ab1b4e5797f491347aab19ff4111bb7dcb510bc0a42f880e2",
+      "source_url": "https://www.pinatas.com/products/pizza-pinata-perfect-pizza-party-favor-birthday-decoration-fun-table-centerpiece-for-theme-parties-mexican-themed-celebrations-includes-busterstick-blindfold-confetti-and-2-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81htuaO2HPL._AC_SL1500.jpg?v=1726249004",
+      "title": "Pizza Pinata",
+      "creator": "Pinatas.com",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Overlapping brown cut tabs form crust, matte yellow tiers form the face; toppings are flat applied pieces.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1423,
+      "height": 1500,
+      "sha256": "07dc47aa023fed3ab1b4e5797f491347aab19ff4111bb7dcb510bc0a42f880e2",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-03",
+      "artifact_id": "b2c150b599f8b3417bbb1c84945dec44565c04d516e613ca2c1f66f567bb1a01",
+      "source_url": "https://www.pinatas.com/products/ice-cream-pinatas-fun-ice-cream-cone-shaped-design-for-kids-birthdays-summer-candy-themes-girls-baby-showers-beach-weddings-party-supplies-decorations-includes-busterstick-blindfold-confetti",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81obsB5s3mL._AC_SL1500__1.jpg?v=1726248539",
+      "title": "Ice Cream Pinatas",
+      "creator": "Pinatas.com",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Straight tiers cross a curved scoop, with looser ends scalloped around its lip.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1431,
+      "height": 1500,
+      "sha256": "b2c150b599f8b3417bbb1c84945dec44565c04d516e613ca2c1f66f567bb1a01",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-04",
+      "artifact_id": "0f3ec5a7b9406c0aa68dac7e8819a51a37a7ac1eb6bb3039c63ee7fe70327f56",
+      "source_url": "https://www.pinatas.com/products/popcorn-pinatas-perfect-for-carnival-movie-night-theme-parties-fun-birthday-party-decorations-supplies-includes-busterstick-blindfold-confetti-and-2-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81aB_5SZC5L._AC_SL1500.jpg?v=1726248402",
+      "title": "Popcorn Pinatas Perfect for Carnival & Movie Night Theme Parties | Fun Birthday Party Decorations & Supplies Includes Busters",
+      "creator": "Pinatas.com",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Large staggered yellow cuts cap a smooth lettered lower panel.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1439,
+      "height": 1500,
+      "sha256": "0f3ec5a7b9406c0aa68dac7e8819a51a37a7ac1eb6bb3039c63ee7fe70327f56",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-05",
+      "artifact_id": "edf472fdf6a89d16dac27f4d99abec367b68bba836a82336b2ed014abcc124a1",
+      "source_url": "https://www.pinatas.com/products/rooster-pinatas-party-set-for-farm-themed-celebrations-with-buster-stick-blindfold-confetti-and-happy-celebration-balloons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81uogsqJvRL._AC_SL1500.jpg?v=1727175783",
+      "title": "Rooster Pinatas Party Set for Farm-Themed Celebrations with Buster Stick",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Feather-like cut rows follow broad yellow and orange zones; the wing is a separate flat appliqué.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1500,
+      "height": 1500,
+      "sha256": "edf472fdf6a89d16dac27f4d99abec367b68bba836a82336b2ed014abcc124a1",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-06",
+      "artifact_id": "286a4bf64d22571e8c31392c44cfac8ab58f2c35e62e2fd9bbcb0965811003d6",
+      "source_url": "https://www.pinatas.com/products/green-goblin-pinatas-unique-christmas-decorations-for-themed-celebrations-and-holiday-party-games-includes-busterstick-blindfold-confetti-and-2-merry-chirstmas-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81i_ExOCWFL._AC_SL1500.jpg?v=1726235365",
+      "title": "Green Goblin Pinatas: Unique Christmas Decorations for Themed Celebrations and Holiday Party Games Includes Busterstick",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tight horizontal tiers remain visible through large single-color bands.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1439,
+      "height": 1500,
+      "sha256": "286a4bf64d22571e8c31392c44cfac8ab58f2c35e62e2fd9bbcb0965811003d6",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-07",
+      "artifact_id": "7e93df4c4c7a64f40505fb57bf47c5c9f7bc115245679fadf8679fa1a747a865",
+      "source_url": "https://www.pinatas.com/products/santa-claus-pinatas-santa-claus-in-chimney-pinatas-festive-christmas-decorations-for-themed-celebrations-and-holiday-party-games-includes-busterstick-blindfold-confetti-and-2-chirstmas-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81zcKH5P2wL._AC_SL1500.jpg?v=1726235482",
+      "title": "Santa Claus Pinatas",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "White beard is carried by small staggered strips, contrasting smooth face and bag details.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1439,
+      "height": 1500,
+      "sha256": "7e93df4c4c7a64f40505fb57bf47c5c9f7bc115245679fadf8679fa1a747a865",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-08",
+      "artifact_id": "14e78ecf7e2d69b48d30ccfd14eb9179626f8a41ccac2618ef8cca1f1fe9ea50",
+      "source_url": "https://www.pinatas.com/products/reindeer-pinatas-festive-christmas-decorations-for-themed-celebrations-and-holiday-party-games-includes-busterstick-blindfold-confetti-and-2-merry-chirstmas-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81ELDzDIniL._AC_SL1500.jpg?v=1726235427",
+      "title": "Reindeer Pinatas",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Even yellow fringe follows a much larger angular silhouette; decorative saddle is flat.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1437,
+      "height": 1500,
+      "sha256": "14e78ecf7e2d69b48d30ccfd14eb9179626f8a41ccac2618ef8cca1f1fe9ea50",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-09",
+      "artifact_id": "3c7ec3bc9320656a76c83a1342dfe418e349f17618d0c11ea15803b75b81a363",
+      "source_url": "https://www.pinatas.com/products/elf-pinatas-whimsical-christmas-decorations-for-themed-celebrations-and-holiday-party-games-includes-busterstick-blindfold-confetti-and-2-merry-chirstmas-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81eYUamOL6L._AC_SL1500.jpg?v=1726235269",
+      "title": "Elf Pinatas",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Subtle green fringe runs across the body and pointed cap but leaves the face flat.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1430,
+      "height": 1500,
+      "sha256": "3c7ec3bc9320656a76c83a1342dfe418e349f17618d0c11ea15803b75b81a363",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-10",
+      "artifact_id": "b68d2d740a74b706d3d9fd5628114b9114756430367239a7fb5ef15bd6f1af3e",
+      "source_url": "https://www.pinatas.com/products/christmas-tree-pinatas-festive-christmas-decorations-for-themed-celebrations-and-holiday-party-games-includes-busterstick-blindfold-confetti-and-2-chirstmas-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81v6vZwsBKL._AC_SL1500.jpg?v=1726235228",
+      "title": "Christmas Tree Pinatas",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Shingled green tiers give the tree a surface underneath printed ornaments.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1439,
+      "height": 1500,
+      "sha256": "b68d2d740a74b706d3d9fd5628114b9114756430367239a7fb5ef15bd6f1af3e",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-11",
+      "artifact_id": "5a51e3cdc1dd6ec402eba5017c7634bf988def6c26b303369e540117235c9a1d",
+      "source_url": "https://www.pinatas.com/products/gingerbread-man-pinatas-perfect-christmas-decorations-for-themed-celebrations-and-holiday-party-games-includes-busterstick-blindfold-confetti-and-2-merry-chirstmas-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81aW0E1HoIL._AC_SL1500.jpg?v=1726235319",
+      "title": "Gingerbread Man Pinatas Perfect Christmas Decorations for Themed Celebrations and Holiday Party Games Includes Busterstick",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Brown tiers cross the whole body and are interrupted by applied zigzag white bands.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1433,
+      "height": 1500,
+      "sha256": "5a51e3cdc1dd6ec402eba5017c7634bf988def6c26b303369e540117235c9a1d",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-12",
+      "artifact_id": "9962cfd5e4bca98708789f81b204eebf77a0d83f946d685b43482007ebd3ed70",
+      "source_url": "https://www.pinatas.com/products/snowman-pinatas-perfect-for-christmas-decorations-themed-celebrations-holiday-party-games-chirstmas-pinatas-including-busterstick-blindfold-confetti-and-2-merry-chirstmas-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81ZwPpT_jGL._AC_SL1500.jpg?v=1726235528",
+      "title": "Snowman Pinatas Perfect for Christmas Decorations",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Wide white courses mark the rounded outline; small cuts are quiet compared with the flat scarf.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1406,
+      "height": 1500,
+      "sha256": "9962cfd5e4bca98708789f81b204eebf77a0d83f946d685b43482007ebd3ed70",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-15",
+      "artifact_id": "9466784c9f1008dfa2d9e363397b58efec3fe4f2e01f110da08d90ca69435199",
+      "source_url": "https://www.pinatas.com/products/haunted-house-pinatas-perfect-for-halloween-celebrations-themed-parties-kids-birthday-games-halloween-party-supplies-including-busterstick-blinfold-confetti-and-2-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81V35yY_VZL._AC_SL1500.jpg?v=1726234896",
+      "title": "Haunted House Pinatas Perfect for Halloween Celebrations",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Short black and violet fringe runs across the facade while tightly gathered red strips wrap window arches.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1430,
+      "height": 1500,
+      "sha256": "9466784c9f1008dfa2d9e363397b58efec3fe4f2e01f110da08d90ca69435199",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-16",
+      "artifact_id": "b8b6dedea190c356115808d6fd81e9a3d83ef1d7e59c893b473d7f4c8f30aadb",
+      "source_url": "https://www.pinatas.com/products/dragon-pinatas-for-halloween-celebrations-theme-party-decorations-birthday-party-supplies-kids-birthday-game-party-supplies-mexican-pinatas-inlcudes-busterstick-blindfold-confetti-and-2-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81-aGIcFFZL._AC_SL1500.jpg?v=1726234616",
+      "title": "Dragon Pinatas for Halloween Celebrations",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Black fringe lifts away at the neck, tail and edges, independent of the purple applied wing.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1500,
+      "height": 1320,
+      "sha256": "b8b6dedea190c356115808d6fd81e9a3d83ef1d7e59c893b473d7f4c8f30aadb",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-18",
+      "artifact_id": "b3d696864f9144fd05bc85f7aafe41e2b1839a21cddf68da90c3a2c1976d5304",
+      "source_url": "https://www.pinatas.com/products/cat-in-pumpkin-pinatas-for-halloween-parties-halloween-theme-decorations-kids-birthday-party-games-halloween-pinatas-includes-busterstick-blindfold-confetti-and-2-happy-halloween-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/818tp0m0X_L._AC_SL1500.jpg?v=1726234353",
+      "title": "Cat in Pumpkin Pinatas for Halloween Parties",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Black short cuts cross the head; the lower orange paper is laid in vertical strips.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1430,
+      "height": 1500,
+      "sha256": "b3d696864f9144fd05bc85f7aafe41e2b1839a21cddf68da90c3a2c1976d5304",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-19",
+      "artifact_id": "9897b65418cab9c1c35890ba0c8ed020fa20a38dd921d50f8bb663e5fd758f52",
+      "source_url": "https://www.pinatas.com/products/mummy-pinatas-perfect-for-halloween-parties-halloween-party-decorations-october-birthday-celebrations-includes-busterstick-blindfold-confetti-and-2-happy-halloween-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81RzqPZu9JL._AC_SL1500.jpg?v=1726234956",
+      "title": "Mummy Pinatas",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Wide white courses mask the body, leaving the inset green eye panel clear.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1406,
+      "height": 1500,
+      "sha256": "9897b65418cab9c1c35890ba0c8ed020fa20a38dd921d50f8bb663e5fd758f52",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-20",
+      "artifact_id": "fe2ace3a214ce6d6ce2c55da1888f62bc822a852aedbb3f2db32feebbc908afb",
+      "source_url": "https://www.pinatas.com/products/butterfly-pinatas-perfect-for-girls-butterfly-themed-birthday-party-pink-butterfly-pinatas-butterfly-decor-fun-party-supplies-includes-busterstick-blindfold-confetti-and-2-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81S5s0iy_jL._AC_SL1500.jpg?v=1726248136",
+      "title": "Butterfly Pinatas Perfect for Girls Butterfly Themed Birthday Party",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A flat printed wing face sits inside a notably thick corrugated pink edge.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1500,
+      "height": 1346,
+      "sha256": "fe2ace3a214ce6d6ce2c55da1888f62bc822a852aedbb3f2db32feebbc908afb",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-22",
+      "artifact_id": "7f1271dee795cb0c4e73f267c43c4e7f4cc7faaf8047ebfc7a918cd0426868db",
+      "source_url": "https://www.pinatas.com/products/elephant-pinatas-perfect-for-kids-animalthemed-birthday-parties-adorable-decoration-fun-party-game-for-boys-and-girls-includes-buster-stick-blindfold-confetti-2-balloons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/8174iSVb8nL._AC_SL1500.jpg?v=1726247846",
+      "title": "Elephant Pinatas Perfect for Kids AnimalThemed Birthday Parties",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Straight gray courses wrap the broad body with texture interrupted by a smooth pink ear.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1500,
+      "height": 1313,
+      "sha256": "7f1271dee795cb0c4e73f267c43c4e7f4cc7faaf8047ebfc7a918cd0426868db",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-23",
+      "artifact_id": "a064eb796232daad3125985e04a3f4e741794d78603100dabc01946890066249",
+      "source_url": "https://www.pinatas.com/products/fire-truck-pinatas-bundle-complete-set-with-blindfold-bat-confetti-and-2-ballons-ideal-for-boy-birthday-party-decorations-firefighter-themed-party-favors-fire-engine-pinatas",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81M06LzQ7oL._AC_SL1500.jpg?v=1726247772",
+      "title": "Fire Truck Pinatas Bundle Complete Set with Blindfold",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Red layered body and gray cut lower edge flank flat paper window inserts.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1431,
+      "height": 1500,
+      "sha256": "a064eb796232daad3125985e04a3f4e741794d78603100dabc01946890066249",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-24",
+      "artifact_id": "1e896b8166e4dd59e2d0ea35950f6e11accc4faf2fbd06c3a3d187256d397096",
+      "source_url": "https://www.pinatas.com/products/cute-monkey-pinatas-for-kids-birthday-parties-fun-animal-themed-decoration-and-party-game-supplies-includes-busterstick-blindfold-confetti-and-2-happy-celebration-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81_YBz5B9mL._AC_SL1500.jpg?v=1726247639",
+      "title": "Cute Monkey Pinatas for Kids Birthday Parties",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Brown strips continue across limbs in horizontal rows; the face and belly are smooth cutouts.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1439,
+      "height": 1500,
+      "sha256": "1e896b8166e4dd59e2d0ea35950f6e11accc4faf2fbd06c3a3d187256d397096",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-25",
+      "artifact_id": "4295235c8d82b981744f701c09e511d14e80de01cd7804f9d54e687e9258825d",
+      "source_url": "https://www.pinatas.com/products/tequila-bottle-pinatas-festive-mexican-party-decorations-for-taco-parties-birthdays-anniversaries-and-carnivals-includes-busterstick-blindfold-confetti-and-2-happy-celerbations-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81CqEFuHqIL._AC_SL1500.jpg?v=1726247574",
+      "title": "Tequila Bottle Pinatas Festive Mexican Party Decorations for Taco Parties",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Blade-like tabs follow the shoulders of the bottle; a smooth outlined label holds all the lettering.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1439,
+      "height": 1500,
+      "sha256": "4295235c8d82b981744f701c09e511d14e80de01cd7804f9d54e687e9258825d",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-26",
+      "artifact_id": "55409339be69746bf1f40f6987ec7ad573ebc4e4e0a17b8302ee467aeef5bed0",
+      "source_url": "https://www.pinatas.com/products/unicorn-pinatas-for-girls-birthday-parties-magical-princess-party-supplies-and-fiesta-decoration-theme-birthday-party-game-includes-busterstick-blindfold-confetti-and-2-happy-celebrations-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81zjTO8aYuL._AC_SL1500.jpg?v=1726236618",
+      "title": "Unicorn Pinatas for Girls Birthday Parties",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "White-on-white edge shadows keep the courses legible beside a flat pointed mane.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1406,
+      "height": 1500,
+      "sha256": "55409339be69746bf1f40f6987ec7ad573ebc4e4e0a17b8302ee467aeef5bed0",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-27",
+      "artifact_id": "f23ab5de9290c8d4aa6f8d63ae590d4e001311bf010b01d44ebd0c8e16f8b1bc",
+      "source_url": "https://www.pinatas.com/products/rainbow-pinatas-set-for-birthday-party-girls-perfect-for-theme-parties-and-decorations-includes-buster-stick-blindfold-confetti-2-balloons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81jFHYv-e-L._AC_SL1500.jpg?v=1726236559",
+      "title": "Rainbow Pinatas Set for Birthday Party Girls",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Concentric curved strips rotate their free ends radially round the opening. Ends change to straight horizontal rows on the cloud forms.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1500,
+      "height": 1360,
+      "sha256": "f23ab5de9290c8d4aa6f8d63ae590d4e001311bf010b01d44ebd0c8e16f8b1bc",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-28",
+      "artifact_id": "375f080ee457139a9c33f18195c79a348604e7835fe9596d461c6766a79e375f",
+      "source_url": "https://www.pinatas.com/products/beehive-gender-reveal-pinatas-themed-party-pinatas-for-baby-showers-gender-reveals-perfect-for-girl-or-boy-birthday-party-decorations-includes-busterstick-blindfold-confetti-and-2-ballons",
+      "media_url": "https://cdn.shopify.com/s/files/1/0780/2999/files/81WmoYkChkL._AC_SL1500.jpg?v=1726236510",
+      "title": "Beehive Gender Reveal Pinatas",
+      "creator": "Pinatas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tiered yellow fringe overlaps in uneven lengths beneath smooth bee appliqués.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1429,
+      "height": 1500,
+      "sha256": "375f080ee457139a9c33f18195c79a348604e7835fe9596d461c6766a79e375f",
+      "downloaded": true
+    },
+    {
+      "record_id": "crepe-paper-pinata-fringe-media-fringe-29",
+      "artifact_id": "555ef6bce6154a094fab99228df7465635fdf95d139ad0487f1cfefa9f253b52",
+      "source_url": "https://www.louisianafolklife.org/lt/articles_essays/makingpinatas.html",
+      "media_url": "https://www.louisianafolklife.org/lt/articles_essays/images/pinata/30-18.jpg",
+      "title": "Finished star from the documented workshop",
+      "creator": "Louisiana Folklife Program",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Documented star assembly: gathered tissue projects along the cones, changes color at the collars, and extends into loose ribbon ends.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 760,
+      "height": 507,
+      "sha256": "555ef6bce6154a094fab99228df7465635fdf95d139ad0487f1cfefa9f253b52",
+      "downloaded": true
+    }
+  ]
+}
