@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 412,
+  "fullEntryCount": 422,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -111,6 +111,15 @@
       "aliases": [
         "Classic AIM",
         "AOL Instant Messenger aesthetic"
+      ]
+    },
+    {
+      "slug": "air-cell-cushioning",
+      "label": "Air-Cell Cushioning",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Bubble wrap"
       ]
     },
     {
@@ -759,6 +768,15 @@
       ]
     },
     {
+      "slug": "classic-bitmap-player-skins",
+      "label": "Classic Bitmap Player Skins",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Winamp classic skins"
+      ]
+    },
+    {
       "slug": "classic-film-noir",
       "label": "Classic Film Noir",
       "family": "historical-design-movements",
@@ -974,6 +992,15 @@
       "status": "canonical",
       "aliases": [
         "Sampled CPU flame graphs"
+      ]
+    },
+    {
+      "slug": "crepe-paper-pinata-fringe",
+      "label": "Crepe-Paper Piñata Fringe",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Layered piñata fringe"
       ]
     },
     {
@@ -1828,6 +1855,15 @@
       ]
     },
     {
+      "slug": "hakone-sliding-puzzle-boxes",
+      "label": "Hakone Sliding Puzzle Boxes",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Himitsu-bako"
+      ]
+    },
+    {
       "slug": "halloween-store-vernacular",
       "label": "Halloween Store Vernacular",
       "family": "vernacular-commercial",
@@ -2231,6 +2267,15 @@
       ]
     },
     {
+      "slug": "letterpress-auction-broadsides",
+      "label": "Letterpress Auction Broadsides",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Public vendue bills"
+      ]
+    },
+    {
       "slug": "light-and-space",
       "label": "Light and Space",
       "family": "historical-design-movements",
@@ -2260,6 +2305,15 @@
         "liminal spaces",
         "Backrooms aesthetic",
         "uncanny transitional architecture"
+      ]
+    },
+    {
+      "slug": "linen-motor-court-postcards",
+      "label": "Linen Motor-Court Postcards",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Linen motel postcards"
       ]
     },
     {
@@ -2525,6 +2579,15 @@
       "aliases": [
         "Druid eightfold seasonal charts",
         "Modern Druid Wheel of the Year diagrams"
+      ]
+    },
+    {
+      "slug": "monochrome-calculator-games",
+      "label": "Monochrome Calculator Games",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "TI graphing calculator games"
       ]
     },
     {
@@ -2881,6 +2944,15 @@
       ]
     },
     {
+      "slug": "patterned-diffraction-foil",
+      "label": "Patterned Diffraction Foil",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Holographic stamping foil"
+      ]
+    },
+    {
       "slug": "pen-and-pixel",
       "label": "Pen & Pixel / Bling Era Graphics",
       "family": "historical-design-movements",
@@ -3144,6 +3216,15 @@
         "ClearRx style",
         "prescription label design",
         "medication label clarity"
+      ]
+    },
+    {
+      "slug": "pressed-pattern-glass",
+      "label": "Pressed Pattern Glass",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Pressed cup plates"
       ]
     },
     {
@@ -3493,6 +3574,15 @@
       "aliases": [
         "Silver-face stereo",
         "Vintage silver hi-fi panels"
+      ]
+    },
+    {
+      "slug": "single-image-stereograms",
+      "label": "Single-Image Stereograms",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Autostereograms"
       ]
     },
     {

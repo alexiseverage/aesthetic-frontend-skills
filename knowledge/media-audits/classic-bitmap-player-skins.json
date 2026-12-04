@@ -1,0 +1,737 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 23,
+  "media": [
+    {
+      "record_id": "classic-bitmap-player-skins-player-01",
+      "artifact_id": "ed2cdf33fae372e4878ad70629f62f2b266da51512bd2f3e503e2c57fa754322",
+      "source_url": "https://skins.webamp.org/skin/8a2cfd657fa97b1a511b372f5249d63a/",
+      "media_url": "https://r2.webampskins.org/screenshots/8a2cfd657fa97b1a511b372f5249d63a.png",
+      "title": "3DNow_skin.zip",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Mint time and playlist fields are inset in gray housings; selected third track takes a navy bar; EQ curve is dotted.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "ed2cdf33fae372e4878ad70629f62f2b266da51512bd2f3e503e2c57fa754322",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-02",
+      "artifact_id": "48622ad326ad51f84f5faca4199c2fd285d50e9ec592a9dba2bde472ecc30bf6",
+      "source_url": "https://skins.webamp.org/skin/9355a7476613879cfd6cd7f711494108/",
+      "media_url": "https://r2.webampskins.org/screenshots/9355a7476613879cfd6cd7f711494108.png",
+      "title": "109babe[1].wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Continuous photograph crosses three strips; warm slider caps, pale playlist type and a blue selection bar remain independently drawn.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "48622ad326ad51f84f5faca4199c2fd285d50e9ec592a9dba2bde472ecc30bf6",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-03",
+      "artifact_id": "388a9fb5b6475d029551b3cfa81443e4003fc9428273e1c1fe733eeb01701a9a",
+      "source_url": "https://skins.webamp.org/skin/aa0b1aae867bc4bac437b60c9d78c200/",
+      "media_url": "https://r2.webampskins.org/screenshots/aa0b1aae867bc4bac437b60c9d78c200.png",
+      "title": "0psis01[1].wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Bronze rails separate black time display from green transport trough; circular buttons run under alternating gray track rows.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "388a9fb5b6475d029551b3cfa81443e4003fc9428273e1c1fe733eeb01701a9a",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-04",
+      "artifact_id": "faf8379e4ba08832ec4d03d4d393b37e70534bde7744f1ee11d759d59b12aeef",
+      "source_url": "https://skins.webamp.org/skin/4cea755a4048eecefc0f0d327f4d01ea/",
+      "media_url": "https://r2.webampskins.org/screenshots/4cea755a4048eecefc0f0d327f4d01ea.png",
+      "title": "vibroking.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Yellow-green screen, amp-handle silhouette and black face; twelve pale handles/ticks stand out against the large dark midsection.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "faf8379e4ba08832ec4d03d4d393b37e70534bde7744f1ee11d759d59b12aeef",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-05",
+      "artifact_id": "5100871869deded04b0fb446c163db11558fc88b1c6a0d15d0747ecc602beec4",
+      "source_url": "https://skins.webamp.org/skin/7e1719fe66ee69085b21d94e11515b16/",
+      "media_url": "https://r2.webampskins.org/screenshots/7e1719fe66ee69085b21d94e11515b16.png",
+      "title": "ciha-supreme.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pale numeral and loose transport marks float over black. Winged image spans panes; white handles still form the EQ bank.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "5100871869deded04b0fb446c163db11558fc88b1c6a0d15d0747ecc602beec4",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-06",
+      "artifact_id": "25c94926d94fea7e2785fdf50ecab55eb2b6cfaa748435cd66f8ffe1bd84d914",
+      "source_url": "https://skins.webamp.org/skin/5eddd4551ab639a85951323a6df7463e/",
+      "media_url": "https://r2.webampskins.org/screenshots/5eddd4551ab639a85951323a6df7463e.png",
+      "title": "224_Receiver.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Riveted section labels and ring-shaped transport keys; slim green toggles glow under a tight dark segmented readout.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "25c94926d94fea7e2785fdf50ecab55eb2b6cfaa748435cd66f8ffe1bd84d914",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-07",
+      "artifact_id": "c58ec3879a6c1c206244f34d85b8d63ce17cf1b922f85e9bb226aed183d1ad63",
+      "source_url": "https://skins.webamp.org/skin/d5a631e02b9c6b3d28048d3362fbc137/",
+      "media_url": "https://r2.webampskins.org/screenshots/d5a631e02b9c6b3d28048d3362fbc137.png",
+      "title": "73[1].wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Steel cylinder seams, orange-on-black pixels, rectangular EQ slots and small recessed black transport keys match across panes.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "c58ec3879a6c1c206244f34d85b8d63ce17cf1b922f85e9bb226aed183d1ad63",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-08",
+      "artifact_id": "2a4dba2a518951b16361b5002dec0dc1044cbaf3b7f284dabf7242abed02cf86",
+      "source_url": "https://skins.webamp.org/skin/7e25100b9df8b40b40a64ae24cbe73cd/",
+      "media_url": "https://r2.webampskins.org/screenshots/7e25100b9df8b40b40a64ae24cbe73cd.png",
+      "title": "warhammer_v2.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Vehicle art buries central EQ controls; bottom list has clearly aligned artist/title and duration; weak example of visible control affordance.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "2a4dba2a518951b16361b5002dec0dc1044cbaf3b7f284dabf7242abed02cf86",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-09",
+      "artifact_id": "b721b3f71b26dfe299174cbe357cc73f0325b3921b3b71f7b034dec63205c838",
+      "source_url": "https://skins.webamp.org/skin/4dd18160fcb77b0fc519593c02e1170b/",
+      "media_url": "https://r2.webampskins.org/screenshots/4dd18160fcb77b0fc519593c02e1170b.png",
+      "title": "mechwarrior.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Huge black/white lettering disappears under the modules, while red printed label accents, green EQ strokes and selected row stay visible.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "b721b3f71b26dfe299174cbe357cc73f0325b3921b3b71f7b034dec63205c838",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-10",
+      "artifact_id": "fa71b7bc1ee1de7527a795e6516b3b66ba6d93738c0938aa752a0858974f472b",
+      "source_url": "https://skins.webamp.org/skin/a451259ba26ed2489669ec15acda1988/",
+      "media_url": "https://r2.webampskins.org/screenshots/a451259ba26ed2489669ec15acda1988.png",
+      "title": "mechcommander.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Illustration fills the transport tier only; separate gray EQ case has a lined graph, colored slider stems and labeled frequency row.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "fa71b7bc1ee1de7527a795e6516b3b66ba6d93738c0938aa752a0858974f472b",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-11",
+      "artifact_id": "b37b55e7624cd54ae310a2c1e22bf7e85824f50bbbf0e72a14c0539147b0cddc",
+      "source_url": "https://skins.webamp.org/skin/252658094db67ed9932050af2300c670/",
+      "media_url": "https://r2.webampskins.org/screenshots/252658094db67ed9932050af2300c670.png",
+      "title": "thor.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Nearly borderless transport symbols overlay a photographic dial. EQ and list regain opaque black beds, and selection switches to green.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "b37b55e7624cd54ae310a2c1e22bf7e85824f50bbbf0e72a14c0539147b0cddc",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-12",
+      "artifact_id": "45a1834afa22bd98a96d06e2290e626808f28ddf9da876124a662d1710c52f3f",
+      "source_url": "https://skins.webamp.org/skin/97fc72362269c581da29dd8f9d924974/",
+      "media_url": "https://r2.webampskins.org/screenshots/97fc72362269c581da29dd8f9d924974.png",
+      "title": "starleague.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Bright brushed silver upper panel and square gradient fader handles, with white recessed panels and compact buttons on the bottom strip.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "45a1834afa22bd98a96d06e2290e626808f28ddf9da876124a662d1710c52f3f",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-13",
+      "artifact_id": "52bc201d4ad31d1cfc0cc3291a9cea43b5452641f44aaf0dc90782ea83de5ec9",
+      "source_url": "https://skins.webamp.org/skin/0429ea5cff3cf9288cd2dff2c140e09c/",
+      "media_url": "https://r2.webampskins.org/screenshots/0429ea5cff3cf9288cd2dff2c140e09c.png",
+      "title": "several_mechs.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Magenta header rules across three panes; triangular handles on blue-purple sliders repeat a space-illustration palette.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "52bc201d4ad31d1cfc0cc3291a9cea43b5452641f44aaf0dc90782ea83de5ec9",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-14",
+      "artifact_id": "f1464c382a8da1084939ab152c6e0bfc1b87d3647b44cd7d905b28ede0feb996",
+      "source_url": "https://skins.webamp.org/skin/a7d665d9b9081b5bd84e60a781cc4f69/",
+      "media_url": "https://r2.webampskins.org/screenshots/a7d665d9b9081b5bd84e60a781cc4f69.png",
+      "title": "vulture.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Muted brown image behind slim red time digits; opaque charcoal EQ plate and small square caps separate adjustments from the backdrop.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "f1464c382a8da1084939ab152c6e0bfc1b87d3647b44cd7d905b28ede0feb996",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-15",
+      "artifact_id": "b4bc472ed0b0d9bc3560e96f17934d7ffb4d88eabf746e06ac4d84f337a30694",
+      "source_url": "https://skins.webamp.org/skin/741b524ea4fb1a9262ca76516194625b/",
+      "media_url": "https://r2.webampskins.org/screenshots/741b524ea4fb1a9262ca76516194625b.png",
+      "title": "dire_wolf.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Gold-on-brown meters share the upper display color, tall yellow sliders have black square handles, and the list is tinted brown.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "b4bc472ed0b0d9bc3560e96f17934d7ffb4d88eabf746e06ac4d84f337a30694",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-16",
+      "artifact_id": "e22968a6e6d389cccb84a49dcda971701d213a65dc6eef4adfa36a48f121b6cc",
+      "source_url": "https://skins.webamp.org/skin/82bae7ea29f6c4b5088084fae4063134/",
+      "media_url": "https://r2.webampskins.org/screenshots/82bae7ea29f6c4b5088084fae4063134.png",
+      "title": "corsair.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Aircraft illustration covers the EQ entirely. An orange selected row, playhead and transport symbols carry the remaining player functions.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "e22968a6e6d389cccb84a49dcda971701d213a65dc6eef4adfa36a48f121b6cc",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-17",
+      "artifact_id": "cc76180e29bebb9e7513c61ba66157735ea3e80dc4da119ec5c9b674ca46c100",
+      "source_url": "https://skins.webamp.org/skin/05d60235a372c47a6593cfe9fe1e9c07/",
+      "media_url": "https://r2.webampskins.org/screenshots/05d60235a372c47a6593cfe9fe1e9c07.png",
+      "title": "skin7.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Gray family skin: artwork bridges two upper panels, black-to-white bevels on vertical EQ rails and upright small track text.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "cc76180e29bebb9e7513c61ba66157735ea3e80dc4da119ec5c9b674ca46c100",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-18",
+      "artifact_id": "533f567b59b93d467b246d47e4a3b9c2721f89b5cb665600409b0067c18d5b4d",
+      "source_url": "https://skins.webamp.org/skin/64257669b8e35cdad46819e8e108c500/",
+      "media_url": "https://r2.webampskins.org/screenshots/64257669b8e35cdad46819e8e108c500.png",
+      "title": "atlas.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Illustrated black-and-gold transport is paired with a stock-looking navy EQ bank and playlist; related template to 10.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "533f567b59b93d467b246d47e4a3b9c2721f89b5cb665600409b0067c18d5b4d",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-22",
+      "artifact_id": "6234f96a6bb3a9d5d02d035a65ba005427880270b375e360ad7dbd56937ee726",
+      "source_url": "https://skins.webamp.org/skin/c7639bb913c7cf2100a8e1265f8c0d44/",
+      "media_url": "https://r2.webampskins.org/screenshots/c7639bb913c7cf2100a8e1265f8c0d44.png",
+      "title": "skin12.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Luminous green outline and black field extend around the clock and selection. Artwork replaces the EQ face rather than styling faders.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "6234f96a6bb3a9d5d02d035a65ba005427880270b375e360ad7dbd56937ee726",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-23",
+      "artifact_id": "85a1f8f0b32b336ab43e2f39510c1e7a397c182df9497482f81aaa561b00bf1d",
+      "source_url": "https://skins.webamp.org/skin/a104e0c2400e2eb99dea4e6065f53ee9/",
+      "media_url": "https://r2.webampskins.org/screenshots/a104e0c2400e2eb99dea4e6065f53ee9.png",
+      "title": "skin11.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Gem-like transport buttons, patterned EQ columns and blue square handles; the list uses an opaque navy field.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "85a1f8f0b32b336ab43e2f39510c1e7a397c182df9497482f81aaa561b00bf1d",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-27",
+      "artifact_id": "4a91dcfd59880deae34c1001a05cf1719f2ff234a3791eca8ac937e50cb1c896",
+      "source_url": "https://skins.webamp.org/skin/3501a2b36a3bf1cd24ba538164799534/",
+      "media_url": "https://r2.webampskins.org/screenshots/3501a2b36a3bf1cd24ba538164799534.png",
+      "title": "zelda.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Game textures become the actual knobs and handles. Heart markers set EQ values on tiled blue slots; bottom strip uses compact circular keys.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "4a91dcfd59880deae34c1001a05cf1719f2ff234a3791eca8ac937e50cb1c896",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-29",
+      "artifact_id": "6b23ef93b6874f03248b7ca38c91bb7f615d25628df8517d5bbc741fd11b9127",
+      "source_url": "https://skins.webamp.org/skin/8640b1d5b5ce5f10612e128afcfc5ccc/",
+      "media_url": "https://r2.webampskins.org/screenshots/8640b1d5b5ce5f10612e128afcfc5ccc.png",
+      "title": "legen_of_zelda_-_link.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Thin ocher outlines define regions on black; bracket marks float at different heights inside one broad flat EQ area.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "6b23ef93b6874f03248b7ca38c91bb7f615d25628df8517d5bbc741fd11b9127",
+      "downloaded": true
+    },
+    {
+      "record_id": "classic-bitmap-player-skins-player-30",
+      "artifact_id": "3a61085aeaf3ffeef46783bfe170f0af37135eb66703caf819f8f27aaab4b5d3",
+      "source_url": "https://skins.webamp.org/skin/48bbdbbeb03d347e59b1eebda4d352d0/",
+      "media_url": "https://r2.webampskins.org/screenshots/48bbdbbeb03d347e59b1eebda4d352d0.png",
+      "title": "Zelda_Amp_3.wsz",
+      "creator": "Skin author as credited in archive",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Outlined square transport keys and yellow-on-black glyphs remain readable over tiled terrain. EQ faders occupy individual vertical columns.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 275,
+      "height": 348,
+      "sha256": "3a61085aeaf3ffeef46783bfe170f0af37135eb66703caf819f8f27aaab4b5d3",
+      "downloaded": true
+    }
+  ]
+}

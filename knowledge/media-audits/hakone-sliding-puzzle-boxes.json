@@ -1,0 +1,837 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 27,
+  "media": [
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-01",
+      "artifact_id": "8b769b9805ff5d6fa6e5d4a96357b2b020dd92cc5d631f66c88481fefa97d44f",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000383/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000383_4YCnPx0.jpg",
+      "title": "豆秘密箱４回仕掛け",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Diamond centers and tiny checks alternate uninterrupted across the flat lid, framed by visible end grain.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "8b769b9805ff5d6fa6e5d4a96357b2b020dd92cc5d631f66c88481fefa97d44f",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-02",
+      "artifact_id": "9159f7409170b6b52859fe3ce33faf80eac5be8515df6885fb5b6716226b2852",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000169/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000169_IltruOM.jpg",
+      "title": "秘密箱３回仕掛け　富士山",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A tapered two-tone Fuji is a counterexample to mosaic coverage. A fine line near the summit hints at the moving part.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 600,
+      "sha256": "9159f7409170b6b52859fe3ce33faf80eac5be8515df6885fb5b6716226b2852",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-03",
+      "artifact_id": "f870818cec3e4314973002aa0f4d624ed509a253793c08157a0cbdec6a8efa54",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000194/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000194_oVYgxx3.jpg",
+      "title": "秘密箱１２回仕掛け 2.7寸 小寄木",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Diagonal strips juxtapose interlaced blocks, stars and diamonds; pale rails isolate the faces.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 700,
+      "height": 525,
+      "sha256": "f870818cec3e4314973002aa0f4d624ed509a253793c08157a0cbdec6a8efa54",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-04",
+      "artifact_id": "0ed039d37c0625165a7b57ab9a88030940f4a4798c4878eca5cce38a747445f3",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000365/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000365_nr5HvW3.jpg",
+      "title": "豆秘密箱１０回仕掛け 小寄木",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Star lattice changes orientation across the corner; the small scale does not erase the fine dark divisions.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "0ed039d37c0625165a7b57ab9a88030940f4a4798c4878eca5cce38a747445f3",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-05",
+      "artifact_id": "d7373977892adff7a722f03eb5318bcc2713957894b679b9a0d09a54c6066d9c",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000632/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000632_H6KDs12.jpg",
+      "title": "豆秘密箱１４回仕掛け",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Checker and hooked motifs on top switch to a basket weave at the side rail.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "d7373977892adff7a722f03eb5318bcc2713957894b679b9a0d09a54c6066d9c",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-06",
+      "artifact_id": "0d927f67c92a9627f65a821fd5e740601b876d49c072f711b33477ca63adb539",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000447/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000447_liQuYls.jpg",
+      "title": "豆秘密箱１８回仕掛け",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Inset squares appear raised through changing wood tone within a level surface.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "0d927f67c92a9627f65a821fd5e740601b876d49c072f711b33477ca63adb539",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-07",
+      "artifact_id": "5b920dd1d1be925a1db0034ee0b15d3bd407da5ee3577ddc7c5b786c513a62c2",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000204/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000204_2Fk83km.jpg",
+      "title": "秘密箱２１回仕掛け ４寸 小寄木",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "The extended lid keeps the mosaic intact. A pale groove and an unpatterned interior appear at right, with tabs projecting below.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1444,
+      "height": 961,
+      "sha256": "5b920dd1d1be925a1db0034ee0b15d3bd407da5ee3577ddc7c5b786c513a62c2",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-08",
+      "artifact_id": "3c9569cb6cde8f2059b1ea913c78f36bceed88245fc602c9981df3e3c2518079",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000187/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000187_a7Lt36l.jpg",
+      "title": "秘密箱１０回仕掛け　５寸　小寄木",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Each diagonal strip has its own rhythm; narrow separators keep stars and woven shapes from running together.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "3c9569cb6cde8f2059b1ea913c78f36bceed88245fc602c9981df3e3c2518079",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-09",
+      "artifact_id": "cf247e28a326a529696aa27ab63cc6265a3c90113cba47d719d2619926abac35",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000185/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000185_i8usFCi.jpg",
+      "title": "秘密箱１０回仕掛け　富士と椿",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A wood-color mountain scene replaces the patterned lid while the two-tone checker sides retain the box logic.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "cf247e28a326a529696aa27ab63cc6265a3c90113cba47d719d2619926abac35",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-10",
+      "artifact_id": "38884c921d4b9103beca931aa6244a0ed0e6874499ac450f2229f9eee04e6dbd",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000583/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000583_9j8dgnS.jpg",
+      "title": "秘密箱１０回仕掛け　５寸　THE HAKONE",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pictorial lid and tight checker sides; flat pale trim frames the scene independently.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "38884c921d4b9103beca931aa6244a0ed0e6874499ac450f2229f9eee04e6dbd",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-11",
+      "artifact_id": "8987603d7dc9db0c0ced04fc5397c68a5625ec5b824bceb9ec56b37f320e588f",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000202/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000202_tFDGj3W.jpg",
+      "title": "秘密箱２１回仕掛け ５寸 小寄木",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Checker and star strips slide intact beyond the left end. Straight side grooves frame an undecorated cavity.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "8987603d7dc9db0c0ced04fc5397c68a5625ec5b824bceb9ec56b37f320e588f",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-14",
+      "artifact_id": "f155d418b695e6f314087a36e9134ac9e204b7c351e9b80c869e94d3caa5f9f8",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000183/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000183_rf8AqgK.jpg",
+      "title": "豆秘密箱１０回仕掛け 紗綾型",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Strong boundary variant uses only a pale continuous hooked line on dark brown, with plain rails at the corners.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 600,
+      "sha256": "f155d418b695e6f314087a36e9134ac9e204b7c351e9b80c869e94d3caa5f9f8",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-15",
+      "artifact_id": "8516c5c4d18308f9e4269621f0c39e9dda40007b1ce308642e27ec68ce4d4aae",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000168/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000168_LP2bsfX.jpg",
+      "title": "秘密箱２回仕掛け　貯金箱",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Coin-slot cube carries diagonals across broad square faces; a narrow straight slot interrupts the lid.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 700,
+      "height": 525,
+      "sha256": "8516c5c4d18308f9e4269621f0c39e9dda40007b1ce308642e27ec68ce4d4aae",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-16",
+      "artifact_id": "1db751156173b108ab2fb415af2563ebba568d969815f87adc17eb5d821a0e5f",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000430/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000430_bqcaCTe.jpg",
+      "title": "秘密箱４回仕掛け　３寸　八重麻",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark lid carries thin cream star lattice; large side diamonds change rhythm at the plain rail.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "1db751156173b108ab2fb415af2563ebba568d969815f87adc17eb5d821a0e5f",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-17",
+      "artifact_id": "7cac890854b914a3c92a7da1ca902acac87a2197cea39f61d5043e17a40e56c3",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000175/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000175_YKwXHRZ.jpg",
+      "title": "豆秘密箱７回仕掛け",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Broad weave across the lid meets striped side diamonds at a visible wood corner.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 600,
+      "sha256": "7cac890854b914a3c92a7da1ca902acac87a2197cea39f61d5043e17a40e56c3",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-18",
+      "artifact_id": "790a4f8f534ba5c0bc749cec89d17af5fe2859921bdcd54889c2ee0307962a2e",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000362/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000362_1cDCkb8.jpg",
+      "title": "組木秘密箱４回仕掛け（小）",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Sliding lid exposes a stepped stop and a plain square cavity; end panel projects below the front.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "790a4f8f534ba5c0bc749cec89d17af5fe2859921bdcd54889c2ee0307962a2e",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-20",
+      "artifact_id": "c83434c98eb9b081f0fd75407e770a06f250e3eccdd0e5f20f78a45a4f79fa7d",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000629/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000629_l66BQO7.jpg",
+      "title": "組木秘密箱４回仕掛け（大）",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Broad pale basket weave divides finer bands, with pinwheel accents inside slim borders.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "c83434c98eb9b081f0fd75407e770a06f250e3eccdd0e5f20f78a45a4f79fa7d",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-21",
+      "artifact_id": "6e4b734c50bbc0e732da186bf13d868bb72f1551414e5d6b664e130603f6122c",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000458/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000458_IvOb2ri.jpg",
+      "title": "秘密箱５回仕掛け　小寄木",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark edging separates interlinked motifs on the side from a stepped two-tone strip above.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "6e4b734c50bbc0e732da186bf13d868bb72f1551414e5d6b664e130603f6122c",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-22",
+      "artifact_id": "0615070ea6b818847a1ebf845ced955eda332e6dd01fe96a3c69fa776d7d47cb",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000358/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000358_LwnxyOy.jpg",
+      "title": "豆秘密箱５回仕掛け",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Flat beveled-looking square centers alternate with striped rectangles, surrounded by unpatterned edge wood.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "0615070ea6b818847a1ebf845ced955eda332e6dd01fe96a3c69fa776d7d47cb",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-23",
+      "artifact_id": "2b0966df94b119117d93f52935a4f8c870f51cfc33d7c5227edde7230b9bdbc3",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000490/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000490_053zC8I.jpg",
+      "title": "秘密箱5回仕掛け3．5寸　花てまり（黒）",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small black and straw pinwheels cover entire faces; the edge rail interrupts an otherwise uniform repeat.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "2b0966df94b119117d93f52935a4f8c870f51cfc33d7c5227edde7230b9bdbc3",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-25",
+      "artifact_id": "3c5e22e4b9da667ecd60f4074c79000a72f7db20932020ac37187ce8560b7ef9",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000437/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000437_NiInKRS.jpg",
+      "title": "秘密箱１０回仕掛け　星柄",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Alternating checker crosses and six-point motifs show that diagonal bands are optional.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "3c5e22e4b9da667ecd60f4074c79000a72f7db20932020ac37187ce8560b7ef9",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-27",
+      "artifact_id": "dd7593e7c83dbe9bf4c3885336ee2b38e554c370b084ae8650945664de0eac91",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000446/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000446_hb47Jir.jpg",
+      "title": "秘密箱２１回仕掛け ４寸 小寄木 限定版",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Red fine stars and linked cream squares run on different bands. No handle or hinge interrupts the face.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "dd7593e7c83dbe9bf4c3885336ee2b38e554c370b084ae8650945664de0eac91",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-30",
+      "artifact_id": "904b3dc377ad1780f25dc99ca48ff1abd2bb4e285c8b0130575f048a1b3be104",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000188/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000188_u4wOAYj.jpg",
+      "title": "秘密箱１０回仕掛け 赤茶",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark honey star geometry reads through differences in grain, with very low hue contrast.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 700,
+      "height": 525,
+      "sha256": "904b3dc377ad1780f25dc99ca48ff1abd2bb4e285c8b0130575f048a1b3be104",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-31",
+      "artifact_id": "1b2dfa1876b011fcc1519569f513137e943daae3a30ff661333136c5c83baac6",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000634/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000634_xX9cjou.jpg",
+      "title": "秘密箱１２回仕掛け 2.7寸 切り違い",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Many-tone pinwheels use triangular wood wedges without boundary lines; the face frame is lighter.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "1b2dfa1876b011fcc1519569f513137e943daae3a30ff661333136c5c83baac6",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-32",
+      "artifact_id": "b4c4efec636c6dd76ece2d44049c5ae158bb5979ee37d026065e042ac43cfcf0",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000484/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000484_ykJybtw.jpg",
+      "title": "秘密箱１０回仕掛け ４寸 永遠の市松",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Plain checker diamonds leave the wood grain markedly visible across the faces.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "b4c4efec636c6dd76ece2d44049c5ae158bb5979ee37d026065e042ac43cfcf0",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-34",
+      "artifact_id": "aa9e1be99d333dcd7272e00fe9ef6f65b9522b51062593446ace5f22caf2ace7",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000406/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000406_omqQLnr.jpg",
+      "title": "秘密箱７回仕掛け　山水（富士山と椿）",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A pictorial veneer of boat, pine and mountain is framed separately above broad checker sides.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "aa9e1be99d333dcd7272e00fe9ef6f65b9522b51062593446ace5f22caf2ace7",
+      "downloaded": true
+    },
+    {
+      "record_id": "hakone-sliding-puzzle-boxes-boxes-35",
+      "artifact_id": "a93197414676a1328bcc8621ed8a27d07371220ab5d1e2aac135ea98fe453fcf",
+      "source_url": "https://www.hakonemaruyama.co.jp/shopdetail/000000000572/",
+      "media_url": "https://makeshop-multi-images.akamaized.net/yosegi/itemimages/000000000572_fq9GjLD.jpg",
+      "title": "秘密箱２１回仕掛け ４寸 切り違い",
+      "creator": "Hakone Maruyama",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Fully shifted top retains its repeat; a light plain inner lip and unadorned projecting key become visible.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 533,
+      "sha256": "a93197414676a1328bcc8621ed8a27d07371220ab5d1e2aac135ea98fe453fcf",
+      "downloaded": true
+    }
+  ]
+}

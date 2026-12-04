@@ -1,0 +1,889 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 28,
+  "media": [
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-01",
+      "artifact_id": "266fd5019fd0a88f57ae080d6b5ad1e2f14aff4f62422f4455350c2c617f6bef",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/xs55mj59t",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:xs55mj60k/full/full/0/default.jpg",
+      "title": "Frontier Motel, Omaha's finest motel",
+      "creator": "\"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Lemon bands bracket the narrow panorama. Condensed black capitals sit above script; mileage and booking details split the footer.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3300,
+      "height": 2109,
+      "sha256": "266fd5019fd0a88f57ae080d6b5ad1e2f14aff4f62422f4455350c2c617f6bef",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-04",
+      "artifact_id": "d15063808dbd7bfda1ef1e1424d3ddf9d755c60eb317e78c2aa96fe12664c863",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/x346g6949",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:x346g695k/full/full/0/default.jpg",
+      "title": "Kavanaugh's Motel",
+      "creator": "Made only by Tichnor Bros., Inc.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Wide gravel court leaves a reserved foreground; blue sky washes into pink, with a thin ivory outer edge.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3305,
+      "height": 2094,
+      "sha256": "d15063808dbd7bfda1ef1e1424d3ddf9d755c60eb317e78c2aa96fe12664c863",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-05",
+      "artifact_id": "a8af469da78180c150370e30e294c5c0b0481e0e18bef2fa4cfc6e939a0d7131",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/1z40kz63c",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:1z40kz64n/full/full/0/default.jpg",
+      "title": "#78 Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small dark script name, plain highway caption and bottom approval line sit on sky and ground respectively.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3310,
+      "height": 2096,
+      "sha256": "a8af469da78180c150370e30e294c5c0b0481e0e18bef2fa4cfc6e939a0d7131",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-06",
+      "artifact_id": "d63746b1aa91e54920f0b376aab5e2bc9a590e7026bda6c990453135ed5680b5",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/mp48ss60p",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:mp48ss61z/full/full/0/default.jpg",
+      "title": "Alamode Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pale coral building and pinkish roadway flank a strongly horizontal traveler's view; fine vertical paper texture is visible.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3273,
+      "height": 2066,
+      "sha256": "d63746b1aa91e54920f0b376aab5e2bc9a590e7026bda6c990453135ed5680b5",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-11",
+      "artifact_id": "b0e2269787490047ed72ee2e7f676794bc3bb16115a0f11f2a6800afab8d9777",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/0p097559j",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:1z40kx86g/full/full/0/default.jpg",
+      "title": "Athens Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tiny approval oval tucked beside script over sky; small sans town line below, and dark road sweeps across the foot.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3315,
+      "height": 2141,
+      "sha256": "b0e2269787490047ed72ee2e7f676794bc3bb16115a0f11f2a6800afab8d9777",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-12",
+      "artifact_id": "4aca1f50433a531448cdf45736dc525079a8cff73af0a7aaafd74832ce3c5ca5",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/pg15bg60h",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:pg15bg61s/full/full/0/default.jpg",
+      "title": "Bonaire Motel",
+      "creator": "\"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Vertical stacked lettering on blue sign anchors the left edge. Fine linen lines cross the painted vegetation.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3315,
+      "height": 2115,
+      "sha256": "4aca1f50433a531448cdf45736dc525079a8cff73af0a7aaafd74832ce3c5ca5",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-13",
+      "artifact_id": "4f5ff7c7c9d6ec27045c1a7bef2e04baca0c8b04babf36724e3085783102a5cf",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/pg15bg622",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:pg15bg63b/full/full/0/default.jpg",
+      "title": "Bonaire Motel",
+      "creator": "\"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A small approval mark balances the sign below; open pavement and a repeating door-window rhythm create the horizontal register.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3316,
+      "height": 2109,
+      "sha256": "4f5ff7c7c9d6ec27045c1a7bef2e04baca0c8b04babf36724e3085783102a5cf",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-14",
+      "artifact_id": "f039c822c46b79da5223958fd5cdf0616ad8ec32f5cec789cf70a66b662173cb",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/41687n95m",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:41687n96w/full/full/0/default.jpg",
+      "title": "Bower Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tilted script sits on large blunt MOTEL capitals and a subordinate VACANCY strip; sign is cropped at the upper margin.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3295,
+      "height": 2052,
+      "sha256": "f039c822c46b79da5223958fd5cdf0616ad8ec32f5cec789cf70a66b662173cb",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-15",
+      "artifact_id": "6c2c396374bb20d5d9e192e11f9b046205c9d8501a0a19a426bb914c326300d9",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/41687n83t",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:41687n843/full/full/0/default.jpg",
+      "title": "Cactus Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "The low courtyard stretches across the card, with a small central identification sign and an unusually broad grass foreground.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3288,
+      "height": 2071,
+      "sha256": "6c2c396374bb20d5d9e192e11f9b046205c9d8501a0a19a426bb914c326300d9",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-16",
+      "artifact_id": "a417cd34998db131cf957d5a49b90dbfebf1c1b2dd027c54dbb9a40361e45f29",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/mp48sx20j",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:mp48sx21t/full/full/0/default.jpg",
+      "title": "Callahan Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A superimposed shield-like sign stacks the name, red capitals and tiny amenities within white pinlines; long blue-roofed frontage below.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3285,
+      "height": 2115,
+      "sha256": "a417cd34998db131cf957d5a49b90dbfebf1c1b2dd027c54dbb9a40361e45f29",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-20",
+      "artifact_id": "48cf2031cfa232964d3d0f9fc84efef39f5cffd9d797ee56a9684787de77fc78",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/vx021f103",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021f11c/full/full/0/default.jpg",
+      "title": "Chewalla Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark script caption in sky, bolder small amenity line and a business location in compact caps.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3326,
+      "height": 2129,
+      "sha256": "48cf2031cfa232964d3d0f9fc84efef39f5cffd9d797ee56a9684787de77fc78",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-21",
+      "artifact_id": "faf9e2486cf3f31f5fcf679ff857f16e3731634dd24412e01e54b18b5fa985f7",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/7p88cj34k",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:7p88cj35v/full/full/0/default.jpg",
+      "title": "Clifton Motel",
+      "creator": "\"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Salmon footer has three independent columns: proprietor name, route/address and practical room features; image retains a white separating rule.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3299,
+      "height": 2088,
+      "sha256": "faf9e2486cf3f31f5fcf679ff857f16e3731634dd24412e01e54b18b5fa985f7",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-22",
+      "artifact_id": "9956c7f2ef79a50eb5ab5b0f96bd189d4e3bc94cbbbbb5f1acd631808109a252",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/bz60cx699",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cx702/full/full/0/default.jpg",
+      "title": "Cloverleaf Motel",
+      "creator": "Pub. by Standard Souvenirs & Novelties, Inc., Knoxville, Tenn.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Wide ivory edges, centered top caption and a tiny printed number below form a quiet variant.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3298,
+      "height": 2124,
+      "sha256": "9956c7f2ef79a50eb5ab5b0f96bd189d4e3bc94cbbbbb5f1acd631808109a252",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-23",
+      "artifact_id": "d4663d4c43224a50167916bbaf9dbcc574f6957b06faf21b07019548b65cace5",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/rf55z9112",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:rf55z912b/full/full/0/default.jpg",
+      "title": "Donner's Motel",
+      "creator": "J. A. Fagan Publishing Co., Madison, Wis.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Opposing corner marks leave the blue field clear; red-on-cream roadside lettering recurs at a larger inset scale.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3294,
+      "height": 2067,
+      "sha256": "d4663d4c43224a50167916bbaf9dbcc574f6957b06faf21b07019548b65cace5",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-24",
+      "artifact_id": "61518c36238635678d33655d6353ef23d9f828756a2f15591ef9a53895a2e797",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/2n49tb51q",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:2n49tb520/full/full/0/default.jpg",
+      "title": "Drown's Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Script and a small caps promise top the sky; directions sit along the road as a second register.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3276,
+      "height": 2073,
+      "sha256": "61518c36238635678d33655d6353ef23d9f828756a2f15591ef9a53895a2e797",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-25",
+      "artifact_id": "b88874412925f64ce14e4966c2c0518b05c9c07d41adb0a55c7c933768dd6735",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/n009w4341",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:n009w4359/full/full/0/default.jpg",
+      "title": "Esquire Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tiny pink sign stands out against shadowed trees. Texture and soft saturated lawns run across the full card.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3328,
+      "height": 2109,
+      "sha256": "b88874412925f64ce14e4966c2c0518b05c9c07d41adb0a55c7c933768dd6735",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-26",
+      "artifact_id": "9e215b62453767399482c03b043ecc473437457e29ac0b535a2b1a06cfdc015d",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/7p88cj364",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:7p88cj37d/full/full/0/default.jpg",
+      "title": "Euclid Motel",
+      "creator": "\"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Warm ocher footer carries address and amenities in differently weighted blocks under a white separator.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3300,
+      "height": 2079,
+      "sha256": "9e215b62453767399482c03b043ecc473437457e29ac0b535a2b1a06cfdc015d",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-27",
+      "artifact_id": "01256d140361ed6db512a183a8cc9d4309704c782bf58e0c1a745dd388c4656d",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/6108vg423",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:6108vg43c/full/full/0/default.jpg",
+      "title": "Flamingo Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Compact centered script floats over cyan and pale yellow; courtyard proportions are much wider than tall.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3315,
+      "height": 2067,
+      "sha256": "01256d140361ed6db512a183a8cc9d4309704c782bf58e0c1a745dd388c4656d",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-28",
+      "artifact_id": "6c03de97fffc9c6d6bb75152ae43c19800160d51aacbf9b891be57251813c548",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/bz60d071x",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d0726/full/full/0/default.jpg",
+      "title": "Freeway Motel",
+      "creator": "Pub. by Standard Souvenirs & Novelties, Inc., Knoxville, Tenn.",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small upper-margin italic caption sits on a cream surround, with serial number isolated below.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3342,
+      "height": 2118,
+      "sha256": "6c03de97fffc9c6d6bb75152ae43c19800160d51aacbf9b891be57251813c548",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-29",
+      "artifact_id": "c4eacd162f46ebed360ec5b5cff5344666019513390de8bd005ea148c1e9d82c",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/z603qx73h",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:z603qx74s/full/full/0/default.jpg",
+      "title": "Frontier Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark sign is balanced by repeated coral cabin doors and an unusually large blue sky field.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3317,
+      "height": 2152,
+      "sha256": "c4eacd162f46ebed360ec5b5cff5344666019513390de8bd005ea148c1e9d82c",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-30",
+      "artifact_id": "19cf28a1065311175735ec29e01feb13dc2df4b979eed06d9499b2a10afa8d7b",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/zk51vp520",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:zk51vp538/full/full/0/default.jpg",
+      "title": "Highland Motel",
+      "creator": "Nationwide Specialty Co., Arlington, Texas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small cream approval oval sits opposite a stacked blue room sign. Repeated red cabins recede at a shallow angle.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3312,
+      "height": 2094,
+      "sha256": "19cf28a1065311175735ec29e01feb13dc2df4b979eed06d9499b2a10afa8d7b",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-31",
+      "artifact_id": "272783fe30a8ec57c993b8fcab0857e3a78111f64d85a3daf7c30472cf5e6c86",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/xs55n034t",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:xs55n0353/full/full/0/default.jpg",
+      "title": "Holmes Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Cream script and serif line are reversed onto the dark foreground band beneath the image, opposite an approval stamp.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3319,
+      "height": 2118,
+      "sha256": "272783fe30a8ec57c993b8fcab0857e3a78111f64d85a3daf7c30472cf5e6c86",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-32",
+      "artifact_id": "9c4ac34ec5f40dd449b6114531ea29964e1e4b706c00f288c2f918138ed6fe92",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/vx021j26m",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021j27w/full/full/0/default.jpg",
+      "title": "Jensen's Motel",
+      "creator": "Gettier-Montanye, Inc., Glyndon, Maryland",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Sky wash changes from blue to peach; red striped awnings repeat along the white facade.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3310,
+      "height": 2050,
+      "sha256": "9c4ac34ec5f40dd449b6114531ea29964e1e4b706c00f288c2f918138ed6fe92",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-33",
+      "artifact_id": "fdd1d4155b48465cee3b99508126b2f86925cb225e6e8e888bb6e4cda8b7b2c8",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/zk51vq20x",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:zk51vq216/full/full/0/default.jpg",
+      "title": "Lamar Motel",
+      "creator": "Nationwide Specialty Co., Arlington, Texas",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Red stacked block letters group the place, motel descriptor and very small amenity strip above a low building.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3319,
+      "height": 2091,
+      "sha256": "fdd1d4155b48465cee3b99508126b2f86925cb225e6e8e888bb6e4cda8b7b2c8",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-34",
+      "artifact_id": "f09c93b7cad9b6c4caf46f82527e77f969f8dc139a0bed87ace9e227694655a7",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/vx021f73c",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021f74n/full/full/0/default.jpg",
+      "title": "Lee's Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Two plain location fragments sit side by side immediately beneath the script name.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3329,
+      "height": 2098,
+      "sha256": "f09c93b7cad9b6c4caf46f82527e77f969f8dc139a0bed87ace9e227694655a7",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-35",
+      "artifact_id": "f0b26cc4a4da27bfcf9f00a07bb97108597a1adf808660b506170ea20ae24b12",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/n009w432g",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:n009w433r/full/full/0/default.jpg",
+      "title": "Magnolia Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Centered script, road/distance line and compact uppercase town form three distinct reading sizes.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3352,
+      "height": 2144,
+      "sha256": "f0b26cc4a4da27bfcf9f00a07bb97108597a1adf808660b506170ea20ae24b12",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-36",
+      "artifact_id": "c09417ff2432c340f663184d7b7d4085192ed624d9d7e22ad32b74853b150cf3",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/6108vp22v",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:6108vp234/full/full/0/default.jpg",
+      "title": "Major Motel",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pale coral facade and pink road are split by a narrow green lawn; the sign is tiny relative to the whole view.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3280,
+      "height": 2079,
+      "sha256": "c09417ff2432c340f663184d7b7d4085192ed624d9d7e22ad32b74853b150cf3",
+      "downloaded": true
+    },
+    {
+      "record_id": "linen-motor-court-postcards-media-motel-37",
+      "artifact_id": "d9b12fb2004e084ef73e462cd04b6e145a8060607dabe4021420854230c5e5fd",
+      "source_url": "https://ark.digitalcommonwealth.org/ark:/50959/4f16c462p",
+      "media_url": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:4f16c463z/full/full/0/default.jpg",
+      "title": "Motel Atkins",
+      "creator": "Boston Public Library",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "White letters stack on a tall blue blade, a script name in a small foot panel; repeated room bays continue behind.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 3287,
+      "height": 2059,
+      "sha256": "d9b12fb2004e084ef73e462cd04b6e145a8060607dabe4021420854230c5e5fd",
+      "downloaded": true
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 412
+- Full entries: 422
 - Redirect entries: 1
 - Families: 8
 
@@ -61,6 +61,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `browser-chrome-netscape` | Browser Chrome / Netscape-Era Browser UI | netscape chrome, 90s browser frame, browser chrome, throbber era |
 | `cd-rom-edutainment` | CD-ROM Edutainment Worlds | 1990s multimedia learning worlds, Illustrated CD-ROM learning interfaces |
 | `character-cell-spreadsheets` | Character-Cell Spreadsheets | Text-mode worksheets |
+| `classic-bitmap-player-skins` | Classic Bitmap Player Skins | Winamp classic skins |
 | `classic-ray-traced-cgi` | Classic Ray-Traced CGI | classic raytracing, early ray-traced CGI, POV-Ray-era CGI |
 | `cloud-rap` | Cloud Rap | Cloud Rap Graphics, Cloud Rap Visuals |
 | `clowncore` | Clowncore | clown core, clowncore aesthetic |
@@ -96,6 +97,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `material-design` | Material Design | Material, Material UI, MDL |
 | `metalheart` | Metalheart | — |
 | `minitel-videotex` | Minitel Videotex | Minitel, Télétel Videotex, French Videotex |
+| `monochrome-calculator-games` | Monochrome Calculator Games | TI graphing calculator games |
 | `music-tracker-pattern-editors` | Music Tracker Pattern Editors | Module tracker pattern grids |
 | `myspace-chaos` | MySpace Chaos | MySpace aesthetic, profile customization era |
 | `napster-era-p2p-clients` | Napster-Era P2P Clients | early peer-to-peer client UI, Napster-era file-sharing interfaces |
@@ -105,6 +107,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `psychonaut-vault-web` | Psychonaut Vault Web | psychedelic reference vault web, psychonaut archive web |
 | `seapunk` | Seapunk | Sea punk |
 | `short-form-social-video-ui` | Short-Form Social Video UI | vertical social video interfaces, short-video feed vernacular |
+| `single-image-stereograms` | Single-Image Stereograms | Autostereograms |
 | `skate-video-vhs-fisheye` | Skate Video VHS / Fisheye Title Cards | skate video aesthetic, VX1000 fisheye, VHS skate video, skate title cards |
 | `skeuomorphism` | Skeuomorphism | realistic UI, material mimicry |
 | `synthwave` | Synthwave / Retrowave | retrowave |
@@ -247,6 +250,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `cigarette-pack-modernism` | Cigarette Pack Modernism | Reduced cigarette-pack graphics, Geometric tobacco-pack graphics |
 | `cloisonne-enamel` | Cloisonné Enamel | Cloisonné enamelwork |
 | `color-infrared-landscape` | Color-Infrared Landscape | Colour-infrared landscape, False-color infrared landscape, Aerochrome landscape photography |
+| `crepe-paper-pinata-fringe` | Crepe-Paper Piñata Fringe | Layered piñata fringe |
 | `cut-rock-candy-lettering` | Cut-Rock Candy Lettering | Seaside rock lettering, Cut-rock candy design |
 | `cyanotype` | Cyanotype | cyanotype print, sun print, cyanotype photogram |
 | `cylinder-seal-impressions` | Cylinder Seal Impressions | Rolled cylinder seal impressions |
@@ -268,6 +272,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `greek-black-figure` | Greek Black-Figure | Greek black-figure pottery, Black-figure vase painting |
 | `grosvenor-school-linocut` | Grosvenor School Colour Linocut | Grosvenor School linocuts, Grosvenor colour linocut |
 | `haeckelian-biological-plates` | Haeckelian Biological Plates | Haeckelian natural-history plates, Kunstformen-inspired biological plates |
+| `hakone-sliding-puzzle-boxes` | Hakone Sliding Puzzle Boxes | Himitsu-bako |
 | `hanukkah-lamp-metalwork` | Hanukkah Lamp Metalwork | Hanukkah lamp design, Hanukkiah metalwork |
 | `harm-reduction-zine` | Harm Reduction Zine | mutual aid health zine, safer use zine, community care handout |
 | `historic-dinosaur-paleoart` | Historic Dinosaur Paleoart | vintage dinosaur illustration, historical dinosaur reconstruction, classic dinosaur paleoart |
@@ -290,6 +295,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `paper-quilling` | Paper Quilling | Paper filigree |
 | `paper-theatre` | Paper Theatre | Paper Theater, Toy Theatre, Toy Theater, Papiertheater, Théâtre de Papier, Juvenile Drama |
 | `patchwork-quilting` | Patchwork Quilting | Pieced quilts |
+| `patterned-diffraction-foil` | Patterned Diffraction Foil | Holographic stamping foil |
 | `pennsylvania-german-fraktur` | Pennsylvania German Fraktur | Pennsylvania German illuminated document art, Pennsylvania German Fraktur manuscripts |
 | `photographic-contact-sheet` | Photographic Contact Sheet | Photographic proof sheet, Photography contact-sheet vernacular |
 | `pichwai` | Pichwai | Pichhwai, Pichwai painting, Pichhwai temple hanging |
@@ -299,6 +305,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `portolan-charts` | Portolan Charts | Portolan nautical charts, Portolan manuscript charts |
 | `portuguese-patterned-azulejo` | Portuguese Patterned Azulejo | Portuguese Pattern Tiles, Azulejos de Padrão, Portuguese Repeat Azulejo |
 | `postal-savings-stamp-cards` | Postal Savings Stamp Cards | Thrift stamp cards, Savings stamp albums |
+| `pressed-pattern-glass` | Pressed Pattern Glass | Pressed cup plates |
 | `puffy-sticker-albums` | Puffy Sticker Albums | Puffy sticker books |
 | `queer-nightlife-ephemera` | Queer Nightlife Ephemera | queer club ephemera, LGBTQ nightlife archive, queer event flyer archive |
 | `risograph` | Risograph | risography, riso print, riso-print, riso aesthetic, spot-color print |
@@ -347,6 +354,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 
 | Slug | Label | Aliases |
 | --- | --- | --- |
+| `air-cell-cushioning` | Air-Cell Cushioning | Bubble wrap |
 | `airline-timetable-modernism` | Airline Timetable Modernism | Mid-century airline timetables, Modernist airline schedules |
 | `analog-computer-patchboards` | Analog Computer Patchboards | Analog computer plugboards, Analogue computer patch fields |
 | `analog-test-instruments` | Analog-Era Test Instruments | Vintage laboratory instrument panels, Analog-era test equipment panels |
@@ -432,6 +440,8 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `infomercial-offer-screens` | Infomercial Offer Screens | Direct-response TV offer graphics, DRTV offer screens |
 | `japanese-matchbox-label-graphics` | Japanese Matchbox Label Graphics | Japanese match labels, Raberu matchbox graphics |
 | `konbini-utility` | Konbini Utility | Japanese convenience store utility, konbini design, convenience retail packaging utility |
+| `letterpress-auction-broadsides` | Letterpress Auction Broadsides | Public vendue bills |
+| `linen-motor-court-postcards` | Linen Motor-Court Postcards | Linen motel postcards |
 | `lomography` | Lomography | Lomographic photography |
 | `lotto` | Lotto Scratcher Commerce | scratch-off, scratch ticket, instant-win ticket, state lottery scratcher |
 | `love-hotel-room-panels` | Japanese Love Hotel Room Panels | Love hotel room-selection boards |

@@ -1,0 +1,968 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 31,
+  "media": [
+    {
+      "record_id": "single-image-stereograms-stereo-01",
+      "artifact_id": "d194de216905b8b14798fe965914713e958cfb2856f67bce32838f9389eec46c",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/glubsch.gif",
+      "title": "glubsch.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Magenta and blue texture repeats in narrow columns while correspondence shifts across the middle.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "d194de216905b8b14798fe965914713e958cfb2856f67bce32838f9389eec46c",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-02",
+      "artifact_id": "fec69d902bd0ad7437113ba7d5250b6f1316ee0675608c8e94d3d365477b6613",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/bergtal.gif",
+      "title": "bergtal.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Green branching texture has pale connecting ridges that change horizontal spacing at the center.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "fec69d902bd0ad7437113ba7d5250b6f1316ee0675608c8e94d3d365477b6613",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-04",
+      "artifact_id": "f627dedd75d78ff53c39cbda9ef066d300c00a9d69abd0f673b1552663420775",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/hut1.gif",
+      "title": "hut1.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Fine multicolor dots stretch into slanted narrow bands near the center without a separate figure color.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "f627dedd75d78ff53c39cbda9ef066d300c00a9d69abd0f673b1552663420775",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-05",
+      "artifact_id": "ec1f9631f5644daa33c436dd59298311ccb18520035a0351345be7e8ebcc29ee",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/col01_b3.gif",
+      "title": "col01_b3.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Gray and cyan repeats persist across a magenta/violet area; color is a supplementary cue in this example.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "ec1f9631f5644daa33c436dd59298311ccb18520035a0351345be7e8ebcc29ee",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-06",
+      "artifact_id": "35db1cf26140a3f21f89b97ebde28095bdb382f4e83238c20b5fbb24bf7033b9",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/doppel.gif",
+      "title": "doppel.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A dark silhouette repeats across the whole field, changing position within the purple strip.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "35db1cf26140a3f21f89b97ebde28095bdb382f4e83238c20b5fbb24bf7033b9",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-07",
+      "artifact_id": "79a11c6f976921bc6f70362a4e8900f97eb27cd9681e6880ea5de679ba9b8ffa",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/dreifach.gif",
+      "title": "dreifach.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Green streaks on blue repeat at different local intervals; no paired frame separates eye views.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "79a11c6f976921bc6f70362a4e8900f97eb27cd9681e6880ea5de679ba9b8ffa",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-08",
+      "artifact_id": "397ece3a8d47cd03b8aeb3e13fdb6ed9f6b51deebf087eda2d673e8a197e904c",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/sin.gif",
+      "title": "sin.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Yellow, turquoise and magenta curls recur across the complete sheet with subtly shifting distances.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "397ece3a8d47cd03b8aeb3e13fdb6ed9f6b51deebf087eda2d673e8a197e904c",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-10",
+      "artifact_id": "33f1223d02296a37dd40babc67987803ee01d06597f5725809a0ceab93649073",
+      "source_url": "https://staff.science.uva.nl/u.endriss/gallery/",
+      "media_url": "https://staff.science.uva.nl/u.endriss/gallery/wellen.gif",
+      "title": "wellen.gif",
+      "creator": "Ulrich Endriss gallery",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Fine chromatic noise conceals the repeat much more fully than the pictorial textures.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 640,
+      "height": 480,
+      "sha256": "33f1223d02296a37dd40babc67987803ee01d06597f5725809a0ceab93649073",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-13",
+      "artifact_id": "58fdb758a24402feeea08b88b8cb727867994fba373e4408a2ba4a4184557325",
+      "source_url": "https://www.gwpriester.com/stereograms.html",
+      "media_url": "https://www.gwpriester.com/index_html_files/8308.webp",
+      "title": "8308.webp",
+      "creator": "Gary W. Priester",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Different lettering styles repeat a short word in bright bands. The surface word remains readable independently of fusion.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 550,
+      "height": 501,
+      "sha256": "58fdb758a24402feeea08b88b8cb727867994fba373e4408a2ba4a4184557325",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-21",
+      "artifact_id": "8cccdfdf2d775e8af9deb434dbd15f50e099308a7e15762ab106c109f6a7ea73",
+      "source_url": "https://www.gwpriester.com/stereograms.html",
+      "media_url": "https://www.gwpriester.com/index_html_files/8323.webp",
+      "title": "8323.webp",
+      "creator": "Gary W. Priester",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Yellow ducks give an overt repeat interval along the top of a denser turquoise water texture.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 500,
+      "height": 401,
+      "sha256": "8cccdfdf2d775e8af9deb434dbd15f50e099308a7e15762ab106c109f6a7ea73",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-01",
+      "artifact_id": "93693933164ae70124d78a3c1f15a5ac7f736c47f51b0ac3cac9c47f724ec849",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=209&gallery=gene_levine",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=209",
+      "title": "Ponytail",
+      "creator": "Gene Levine",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pink grain repeats beneath an individually legible band at the top.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 768,
+      "height": 749,
+      "sha256": "93693933164ae70124d78a3c1f15a5ac7f736c47f51b0ac3cac9c47f724ec849",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-03",
+      "artifact_id": "0c9503d087ac64a20f4d009685f528d3b946001b26767ba82bf93c4c0fce0432",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=207&gallery=gene_levine",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=207",
+      "title": "Garden Invaders",
+      "creator": "Gene Levine",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dense green leaves repeat while their spacing changes in horizontal regions.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 770,
+      "height": 908,
+      "sha256": "0c9503d087ac64a20f4d009685f528d3b946001b26767ba82bf93c4c0fce0432",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-04",
+      "artifact_id": "13186fb29f2e7f39aaa27a2b92f77357d82ef7057f323da835cce5d59f78a251",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=206&gallery=gene_levine",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=206",
+      "title": "Deco Balconies",
+      "creator": "Gene Levine",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Narrow rows of bright reflective pieces carry an uninterrupted horizontal repeat.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 914,
+      "height": 768,
+      "sha256": "13186fb29f2e7f39aaa27a2b92f77357d82ef7057f323da835cce5d59f78a251",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-05",
+      "artifact_id": "1499729ea58140d9c05e55a58670b007a3a3696c2f6b3b2904372659b1f2bf7c",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=205&gallery=gene_levine",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=205",
+      "title": "Caterpillar",
+      "creator": "Gene Levine",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Green organic pattern has large repeated highlights above a smoother bottom band.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 607,
+      "sha256": "1499729ea58140d9c05e55a58670b007a3a3696c2f6b3b2904372659b1f2bf7c",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-06",
+      "artifact_id": "33e4bf363487e82eb9ca3d0a14517b91567fec7ba2fbae4e19e4cc17d6234e8e",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=204&gallery=gene_levine",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=204",
+      "title": "Bluebird",
+      "creator": "Gene Levine",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Blue images repeat with the eyes at common heights; central displacement bends the alignments.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 632,
+      "sha256": "33e4bf363487e82eb9ca3d0a14517b91567fec7ba2fbae4e19e4cc17d6234e8e",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-07",
+      "artifact_id": "6315f04b599b37aa8ba8c8c4e072cdd89bb72ea29088907d3c2c10c95faf51ae",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=203&gallery=gene_levine",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=203",
+      "title": "Bending Rules",
+      "creator": "Gene Levine",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Yellow measuring strips keep their numeral texture through changes in pitch.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 981,
+      "sha256": "6315f04b599b37aa8ba8c8c4e072cdd89bb72ea29088907d3c2c10c95faf51ae",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-09",
+      "artifact_id": "d97a6335da3dc372d3ae2b000c43c0bc864d96047c091aa812dc2e4699147c7a",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=417&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=417",
+      "title": "Heavier than air",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Blue field filled with paired silvery curls; two small circular marks sit near the top.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "d97a6335da3dc372d3ae2b000c43c0bc864d96047c091aa812dc2e4699147c7a",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-10",
+      "artifact_id": "afd1a7aa72cfa67230c709aebfab7e97161475bd6df48c245bcbb645d9d766c3",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=411&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=411",
+      "title": "Ride to the Past",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Cyan spiral curls repeat across a burgundy ground; a row of larger curls helps trace changed alignment.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "afd1a7aa72cfa67230c709aebfab7e97161475bd6df48c245bcbb645d9d766c3",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-11",
+      "artifact_id": "238fde724f80abe1292140fd2cd421b23a00b42d02bc7998d2a62875861c3b76",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=400&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=400",
+      "title": "Big Dream",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Lively yellow and blue shards repeat against dark outlines, with shorter separation in parts of the center.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "238fde724f80abe1292140fd2cd421b23a00b42d02bc7998d2a62875861c3b76",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-12",
+      "artifact_id": "7fc955caec6e2b59a35041f1339e5bde22d280ec231af4457129f7b5c06af5a0",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=398&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=398",
+      "title": "Harvest Time",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Fine ochre lines on blue join thicker repeated silhouettes in broad horizontal bands.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "7fc955caec6e2b59a35041f1339e5bde22d280ec231af4457129f7b5c06af5a0",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-13",
+      "artifact_id": "ef791f8a00233f7cb59bd0808fbb0c64c9b2ecaf91c18445b78eb3af23f790ae",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=359&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=359",
+      "title": "Waking up to this",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Sunflower heads recur at slightly different horizontal intervals among leaf shadows.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 728,
+      "sha256": "ef791f8a00233f7cb59bd0808fbb0c64c9b2ecaf91c18445b78eb3af23f790ae",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-14",
+      "artifact_id": "5fdc83d7306cced18a84af5e67943a92794fb4166be235f503d03a814dbbcdd2",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=358&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=358",
+      "title": "Good listener",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Red and white fragments retain strong diagonal marks while boundaries between repeats wander.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "5fdc83d7306cced18a84af5e67943a92794fb4166be235f503d03a814dbbcdd2",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-15",
+      "artifact_id": "d5229624e717ac6b80cb379d39504ff62ab9baec03bab1911d6e55ee790de0f4",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=357&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=357",
+      "title": "Pinkie",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small white spots and long pink ribbons form clear correspondences within the dense carrier.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "d5229624e717ac6b80cb379d39504ff62ab9baec03bab1911d6e55ee790de0f4",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-16",
+      "artifact_id": "0e58ee1efc29c6ff63c06fd81c700e35305d08ab95fd0e93831986c6176f9752",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=356&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=356",
+      "title": "You're being watched",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dense black marks enclose red and cyan shapes at recurring locations across the image.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "0e58ee1efc29c6ff63c06fd81c700e35305d08ab95fd0e93831986c6176f9752",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-17",
+      "artifact_id": "cd0cff8d299c52dfd2acd1b1b810a381c0c1a97f2fd02da765a5e689833df8b2",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=330&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=330",
+      "title": "The Backpack Boy",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Rust-coloured grain allows low-contrast local displacements to remain continuous.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 800,
+      "sha256": "cd0cff8d299c52dfd2acd1b1b810a381c0c1a97f2fd02da765a5e689833df8b2",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-18",
+      "artifact_id": "7a206fcf24390411860ddeb9edb59420adb04e6f15230fcc4f2a239461446b75",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=324&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=324",
+      "title": "Guess the Website",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Large question above repeated colour shapes separates the viewing prompt from the carrier.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 800,
+      "sha256": "7a206fcf24390411860ddeb9edb59420adb04e6f15230fcc4f2a239461446b75",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-19",
+      "artifact_id": "97a9a5cdc645f8e244a8f7c705c6464ae9398ecbf9f6a76bc15a3b22df944d15",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=315&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=315",
+      "title": "Guess the TV actress",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Question sits in a dark green header above a field of white flower flecks.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 800,
+      "height": 800,
+      "sha256": "97a9a5cdc645f8e244a8f7c705c6464ae9398ecbf9f6a76bc15a3b22df944d15",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-20",
+      "artifact_id": "9c178f3cfab78b4a65b1be2e4122cc52aba07f38fcf43bbd4eea88c36ec4d130",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=284&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=284",
+      "title": "3D Printed",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Multiple scales of grey rooftops repeat horizontally with aligned flashes of blue.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "9c178f3cfab78b4a65b1be2e4122cc52aba07f38fcf43bbd4eea88c36ec4d130",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-21",
+      "artifact_id": "4e7bcbed09002948e5023d21ac36cc84905374780bb81caceba0e86f7e9fa447",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=277&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=277",
+      "title": "Red planet",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Brown rock grain repeats in rows, strongest against the slim horizon and darker pits.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "4e7bcbed09002948e5023d21ac36cc84905374780bb81caceba0e86f7e9fa447",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-22",
+      "artifact_id": "12cf64dcebafbd69ce5fcd1216991648e3ddc29c1dfb73e44d7e1399b986c9d6",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=273&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=273",
+      "title": "Bio CPU",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Green circuit board traces and black chips serve as high-frequency repeating features.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 768,
+      "sha256": "12cf64dcebafbd69ce5fcd1216991648e3ddc29c1dfb73e44d7e1399b986c9d6",
+      "downloaded": true
+    },
+    {
+      "record_id": "single-image-stereograms-stereo-extra-23",
+      "artifact_id": "7c8ac143ad2547f2fe10146694615f5bb564fa3b591a02b7e68219f2a9b357ac",
+      "source_url": "https://www.hidden-3d.com/index.php?id=gallery&oid=&pk=210&gallery=scitech",
+      "media_url": "https://www.hidden-3d.com/gallery_image.php?img=210",
+      "title": "Skating Ring",
+      "creator": "3Dimka",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Broad bands of repeating space imagery carry finer specks through the darker areas.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1024,
+      "height": 813,
+      "sha256": "7c8ac143ad2547f2fe10146694615f5bb564fa3b591a02b7e68219f2a9b357ac",
+      "downloaded": true
+    }
+  ]
+}

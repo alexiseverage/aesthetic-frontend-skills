@@ -1,0 +1,971 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 31,
+  "media": [
+    {
+      "record_id": "air-cell-cushioning-media-air-01",
+      "artifact_id": "d10e393625f97581eb96fac148cef624a8eb6bed5d488fa07c60f418f259d0fa",
+      "source_url": "https://www.sealedair.com/products/protective-packaging/bubble-wrap-cushioning/bubble-wrap-bags",
+      "media_url": "https://dam.sealedair.com/asset/b8c7ed8a-029a-4203-8413-fedb8398867a/MD_960px_jpg/img_0100-copy-jpg.jpg",
+      "title": "img_0100-copy-jpg.jpg",
+      "creator": "Sealed Air",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A clear cup sleeve gathers above the rim; beads are brightest where they cross the gray opening.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 960,
+      "height": 1440,
+      "sha256": "d10e393625f97581eb96fac148cef624a8eb6bed5d488fa07c60f418f259d0fa",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-media-air-02",
+      "artifact_id": "149422cc3b7f6ccb8c75b9f335f52a4ef311d5443164ddb8739f26241e3cf214",
+      "source_url": "https://www.sealedair.com/products/protective-packaging/bubble-wrap-cushioning/bubble-wrap-bags",
+      "media_url": "https://dam.sealedair.com/asset/5c6eff68-701a-4cb4-99f4-f70123c50c7e/MD_960px_jpg/img_0007-copy-jpg.jpg",
+      "title": "img_0007-copy-jpg.jpg",
+      "creator": "Sealed Air",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Multiple pouch sizes preserve the objects’ color behind a hazy uniform cell screen and transparent margin.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 960,
+      "height": 640,
+      "sha256": "149422cc3b7f6ccb8c75b9f335f52a4ef311d5443164ddb8739f26241e3cf214",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-media-air-03",
+      "artifact_id": "99782ecdcc58adb138f1fc226746fb3a04f6fe2c9197ea5980d5ea8a08a22179",
+      "source_url": "https://www.sealedair.com/products/protective-packaging/bubble-wrap-cushioning/bubble-wrap-bags",
+      "media_url": "https://dam.sealedair.com/asset/89540c10-c15b-42a8-be09-7f76b02b5e6e/MD_960px_png/Sealed_Air_20161208_230-png-webjpg-copy-png.png",
+      "title": "Sealed_Air_20161208_230-png-webjpg-copy-png.png",
+      "creator": "Sealed Air",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Open bag reveals different profiles of the same cells at rim and base; side welds are visibly flatter.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 960,
+      "height": 775,
+      "sha256": "99782ecdcc58adb138f1fc226746fb3a04f6fe2c9197ea5980d5ea8a08a22179",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-media-air-04",
+      "artifact_id": "f038e1af849650e260ebe36ebbbc2f7d9aa5da7b68231377ee18398813da6e52",
+      "source_url": "https://www.sealedair.com/products/protective-packaging/bubble-wrap-cushioning/bubble-wrap-bags",
+      "media_url": "https://dam.sealedair.com/asset/de29c18d-9899-42c9-8c3c-ee57b2b01200/MD_960px_jpg/img_0075-copy-jpg.jpg",
+      "title": "img_0075-copy-jpg.jpg",
+      "creator": "Sealed Air",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Graduated clear pouches overlap from small to large. Their solid closure strips stay legible.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 960,
+      "height": 640,
+      "sha256": "f038e1af849650e260ebe36ebbbc2f7d9aa5da7b68231377ee18398813da6e52",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-media-air-05",
+      "artifact_id": "a0603543b493490a4fdf33c16ccf34806f43fbfeae14d9b09b6b243c609acffb",
+      "source_url": "https://www.sealedair.com/products/protective-packaging/bubble-wrap-cushioning/bubble-wrap-bags",
+      "media_url": "https://dam.sealedair.com/asset/d38741d1-7f18-481a-958b-9ee8ef91b6b1/MD_960px_jpg/Ant-StaticMontage_Original_4750-jpg.jpg",
+      "title": "Ant-StaticMontage_Original_4750-jpg.jpg",
+      "creator": "Sealed Air",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pink antistatic sleeves have a thin blue closure band along a single edge; sizes are one family.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 960,
+      "height": 434,
+      "sha256": "a0603543b493490a4fdf33c16ccf34806f43fbfeae14d9b09b6b243c609acffb",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-media-air-07",
+      "artifact_id": "9630af424c279fc5f05cb5aa655937b182211fc4d38366df837d55f5828672df",
+      "source_url": "https://www.sealedair.com/products/protective-packaging/bubble-wrap-cushioning/bubble-wrap-bags",
+      "media_url": "https://dam.sealedair.com/asset/634450f0-3045-4034-879c-102c032dd58c/MD_960px_jpg/RCBW_Roll_12x175_H2R-jpg.jpg",
+      "title": "RCBW_Roll_12x175_H2R-jpg.jpg",
+      "creator": "Sealed Air",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Milky aqua rolls hold separate flat white information labels.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 960,
+      "height": 540,
+      "sha256": "9630af424c279fc5f05cb5aa655937b182211fc4d38366df837d55f5828672df",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-01",
+      "artifact_id": "4b3ed1d902d8a27e45e206a0bae29f6641b1135c01ba0f894d12a80665eb8ee4",
+      "source_url": "https://www.uline.com/BL_470/Uline-Economy-Air-Bubble",
+      "media_url": "https://img.uline.com/is/image/uline/HD_470_txt_USEng?wid=1200",
+      "title": "Uline Economy Air Bubble in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Roll edges turn milky while the loose tail has discrete nearly clear cells; the red label is a separate plane.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "4b3ed1d902d8a27e45e206a0bae29f6641b1135c01ba0f894d12a80665eb8ee4",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-02",
+      "artifact_id": "c0e6eae7074ad90045cdfaa594c1fa7dbba351664b0299e72ed935d517b99617",
+      "source_url": "https://www.uline.com/BL_468/Uline-Industrial-Bubble-Rolls",
+      "media_url": "https://img.uline.com/is/image/uline/HD_468?wid=1200",
+      "title": "Uline Industrial Bubble Rolls in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Single layers reveal the tan box through regular offset rows; folded edges grow white.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "c0e6eae7074ad90045cdfaa594c1fa7dbba351664b0299e72ed935d517b99617",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-03",
+      "artifact_id": "ea388c79400309e02f5c6993bb7e0c338f8a7521295cd9e87241e5d1cf9e6f6d",
+      "source_url": "https://www.uline.com/BL_466/Uline-Heavy-Duty-Bubble",
+      "media_url": "https://img.uline.com/is/image/uline/HD_466?wid=1200",
+      "title": "Uline Heavy Duty Bubble in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Larger shallow circular dimples sit in visibly wrinkled connecting film.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1600,
+      "sha256": "ea388c79400309e02f5c6993bb7e0c338f8a7521295cd9e87241e5d1cf9e6f6d",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-04",
+      "artifact_id": "b2eb6dc001c16f03881f3c6e27a63e7474351043bfa87ad91bb3d860741370b4",
+      "source_url": "https://www.uline.com/BL_515/Super-Duty-Bubble",
+      "media_url": "https://img.uline.com/is/image/uline/HD_515?wid=1200",
+      "title": "Super Duty Bubble in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Large transparent chambers arch around the object; welded interstices stay flat and white.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "b2eb6dc001c16f03881f3c6e27a63e7474351043bfa87ad91bb3d860741370b4",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-05",
+      "artifact_id": "1ce5e3783b29b61679e7715c1b31b9d3dc51d7ac3a09651e2589d301a039b95d",
+      "source_url": "https://www.uline.com/BL_461/Uline-UPSable-Bubble-Rolls",
+      "media_url": "https://img.uline.com/is/image/uline/HD_461_txt_USEng?wid=1200",
+      "title": "Uline UPSable Bubble Rolls in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Roll almost reads as solid white beside the single thin sheet around the camera.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "1ce5e3783b29b61679e7715c1b31b9d3dc51d7ac3a09651e2589d301a039b95d",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-06",
+      "artifact_id": "dde4e95d8fcfb4c0b5f4ec9d8734d1076522a2392fb1623e31c3a56e772600af",
+      "source_url": "https://www.uline.com/BL_474/Uline-Bubble-Mask",
+      "media_url": "https://img.uline.com/is/image/uline/HD_474?wid=1200",
+      "title": "Uline Bubble Mask&reg; in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "An adhesive sheet folds over a flat end. Instructions and size occupy separate flat printed areas.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "dde4e95d8fcfb4c0b5f4ec9d8734d1076522a2392fb1623e31c3a56e772600af",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-07",
+      "artifact_id": "1c1074a1b3500813d74e3e91165173ff2eafa7641fb8e52f264adbff50b1e1eb",
+      "source_url": "https://www.uline.com/BL_457/Uline-Cold-Seal-Bubble",
+      "media_url": "https://img.uline.com/is/image/uline/HD_457?wid=1200",
+      "title": "Uline Cold Seal&reg; Bubble in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Sheet leaving the straight dispenser opening retains a tight cell repeat through its folds.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "1c1074a1b3500813d74e3e91165173ff2eafa7641fb8e52f264adbff50b1e1eb",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-08",
+      "artifact_id": "664350c831c46c2478f8535be5f3dd10ff3c432098842d0f77241290f5f647c8",
+      "source_url": "https://www.uline.com/BL_473/Bubble-Tubing",
+      "media_url": "https://img.uline.com/is/image/uline/HD_473?wid=1200",
+      "title": "Bubble Tubing in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tube has no separate side flaps; the enclosed copper piece remains visible between reflective domes.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "664350c831c46c2478f8535be5f3dd10ff3c432098842d0f77241290f5f647c8",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-09",
+      "artifact_id": "6c711cf0d156fa70fa786e872b33dabf8998951253b4815143e1849cc45f7d90",
+      "source_url": "https://www.uline.com/BL_153/UPSable-Eco-Friendly-Bubble-Rolls",
+      "media_url": "https://img.uline.com/is/image/uline/HD_153?wid=1200",
+      "title": "UPSable Eco-Friendly Bubble Rolls in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Green accumulates in the many roll layers; single sheet retains sharp transparent edges and white glints.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "6c711cf0d156fa70fa786e872b33dabf8998951253b4815143e1849cc45f7d90",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-10",
+      "artifact_id": "6d204d7bdd2b490746dbbfa884351831e411913d2a48cb0ffb50229bacd21e24",
+      "source_url": "https://www.uline.com/BL_516/UPSable-Black-Bubble",
+      "media_url": "https://img.uline.com/is/image/uline/HD_516?wid=1200",
+      "title": "UPSable Black Bubble in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Black opaque example retains the offset array of small specular circles without transmitting the object.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "6d204d7bdd2b490746dbbfa884351831e411913d2a48cb0ffb50229bacd21e24",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-13",
+      "artifact_id": "16e0edf6951ea659926e554fc8817d515faace83629efaf2c8e8cc087cc7247f",
+      "source_url": "https://www.uline.com/BL_3164/Seal-and-Ship-Roll",
+      "media_url": "https://img.uline.com/is/image/uline/HD_3164?wid=1200",
+      "title": "Seal and Ship Roll in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Broad margins seal an opaque, faintly dimpled face around a flat shipping label.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "16e0edf6951ea659926e554fc8817d515faace83629efaf2c8e8cc087cc7247f",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-14",
+      "artifact_id": "4e5e7d8359878d7470ee934c495c0cf11d06e604c3340cbfcf2b45128c1da6ab",
+      "source_url": "https://www.uline.com/BL_7600/Uline-Self-Seal-Bubble-Bags",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7600?wid=1200",
+      "title": "Uline Self-Seal Bubble Bags in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Clear pouch lips end in opaque white sealing strips; tool and lens darken the domes above them.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "4e5e7d8359878d7470ee934c495c0cf11d06e604c3340cbfcf2b45128c1da6ab",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-15",
+      "artifact_id": "250b9a947fc2b9ae2d9493777f1a60f3864831437c1d480dda43621ec8de88c1",
+      "source_url": "https://www.uline.com/BL_7602/Uline-Open-End-Bubble-Bags",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7602?wid=1200",
+      "title": "Uline Open End Bubble Bags in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Open lip has two visible layers and a rippled edge; no peel strip.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "250b9a947fc2b9ae2d9493777f1a60f3864831437c1d480dda43621ec8de88c1",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-16",
+      "artifact_id": "2effce56588a9b4b64929d314f8e94321e75d9183359836e31907e0bde80f254",
+      "source_url": "https://www.uline.com/BL_7604/Heavy-Duty-Bubble-Bags-on-a-Roll",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7604_txt_USEng?wid=1200",
+      "title": "Heavy Duty Bubble Bags on a Roll in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Perforated cross-seam separates pouches along a continuous web; flat margins flank the field.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "2effce56588a9b4b64929d314f8e94321e75d9183359836e31907e0bde80f254",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-17",
+      "artifact_id": "3b259b76421448ab0825773383224dd0ab12f1042a39007845ccdbb2c1f2c292",
+      "source_url": "https://www.uline.com/BL_7605/Super-Duty-Bubble-Bags",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7605?wid=1200",
+      "title": "Super Duty Bubble Bags in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Broad individual cells retain the outline of the part but distort its surface detail.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "3b259b76421448ab0825773383224dd0ab12f1042a39007845ccdbb2c1f2c292",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-18",
+      "artifact_id": "3693e7bea863b2d355830f784f1dddf054b7a8c632f6a15f2b3d26cacf1af7a3",
+      "source_url": "https://www.uline.com/BL_7601/Reclosable-Bubble-Bags",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7601?wid=1200",
+      "title": "Reclosable Bubble Bags in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Two fine red closure lines mark the change between flat mouth and inflated body.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "3693e7bea863b2d355830f784f1dddf054b7a8c632f6a15f2b3d26cacf1af7a3",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-19",
+      "artifact_id": "083a3ead824b5921488c8b93e72d7cc1cfa553b7cb8035330c03171659d9d740",
+      "source_url": "https://www.uline.com/BL_7603/Slide-Rite-Bubble-Bags",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7603?wid=1200",
+      "title": "Slide-Rite&reg; Bubble Bags in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Long smooth slider track cuts across rows of clear lenses over colored bulbs.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "083a3ead824b5921488c8b93e72d7cc1cfa553b7cb8035330c03171659d9d740",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-20",
+      "artifact_id": "c24261c53ac3956d7cc38475c3a486dbb070b6563a4e18226a5f5c591a45cc2f",
+      "source_url": "https://www.uline.com/BL_7651/Anti-Static-Bubble-Bags",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7651?wid=1200",
+      "title": "Anti-Static Bubble Bags in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pink film, straight white strip and flat yellow label form three distinct surfaces.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "c24261c53ac3956d7cc38475c3a486dbb070b6563a4e18226a5f5c591a45cc2f",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-21",
+      "artifact_id": "c906d66d161d3fef54d1061721083d3bf803ba9a86f40360c3aed2ec8384d1d3",
+      "source_url": "https://www.uline.com/BL_7750/Uline-Air",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7750?wid=1200",
+      "title": "Uline Air in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Red instructions printed on the box remain faintly visible through the hanging cell grid.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "c906d66d161d3fef54d1061721083d3bf803ba9a86f40360c3aed2ec8384d1d3",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-23",
+      "artifact_id": "ddd96f2ad7424ddf572a1108bc9670aa2cfe31df7f6c1fd9c6636118ff658e51",
+      "source_url": "https://www.uline.com/BL_7652/Anti-Static-Uline-Air",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7652?wid=1200",
+      "title": "Anti-Static Uline Air in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pink sheet retains a continuous staggered row rhythm as it leaves the box.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "ddd96f2ad7424ddf572a1108bc9670aa2cfe31df7f6c1fd9c6636118ff658e51",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-24",
+      "artifact_id": "71bdbe2a217cecc0078efe87444cf4682710cb506ad7853880d2dd19c16d695f",
+      "source_url": "https://www.uline.com/BL_7650/Industrial-Anti-Static-Bubble-Rolls",
+      "media_url": "https://img.uline.com/is/image/uline/HD_7650?wid=1200",
+      "title": "Industrial Anti-Static Bubble Rolls in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Single pink layer is pale above the circuit board; overlap at the fold is deeper red.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "71bdbe2a217cecc0078efe87444cf4682710cb506ad7853880d2dd19c16d695f",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-27",
+      "artifact_id": "672e130c6042e10b70d55caf4b2265860ed240706fcd455d11bf875d007c858a",
+      "source_url": "https://www.uline.com/BL_53/Static-Shielding-Bubble-Bags",
+      "media_url": "https://img.uline.com/is/image/uline/HD_53_txt_USEng?wid=1200",
+      "title": "Static Shielding Bubble Bags in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Silver pouch, crimped side seams and pink exposed inner cells under a long peel strip.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "672e130c6042e10b70d55caf4b2265860ed240706fcd455d11bf875d007c858a",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-28",
+      "artifact_id": "f88360b3432a6edb165e66ee7ecbc001c493c1a32d92aa740946a7a4dd223311",
+      "source_url": "https://www.uline.com/BL_2171/Cool-Shield-Bubble-Rolls-and-Pallet-Covers",
+      "media_url": "https://img.uline.com/is/image/uline/HD_2171?wid=1200",
+      "title": "Cool Shield Thermal Bubble Wrap Rolls and Pallet Covers in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Silver film retains rows of shallow domes around a pallet, with extended horizontal seams.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "f88360b3432a6edb165e66ee7ecbc001c493c1a32d92aa740946a7a4dd223311",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-29",
+      "artifact_id": "3e18ef8b4038620181649933d97b2b0634b90b987e5cfa43da5a6544b9f4fe15",
+      "source_url": "https://www.uline.com/BL_174/Instant-Bubble-Roll-Machine",
+      "media_url": "https://img.uline.com/is/image/uline/HD_174?wid=1200",
+      "title": "Instant Bubble Roll Machine in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Flat supply roll and emerging inflated cells coexist. The underlying blue bin remains visible in each chamber.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 1200,
+      "sha256": "3e18ef8b4038620181649933d97b2b0634b90b987e5cfa43da5a6544b9f4fe15",
+      "downloaded": true
+    },
+    {
+      "record_id": "air-cell-cushioning-air-uline-30",
+      "artifact_id": "e77bf411750fcddeabf278f8abb99ebf6d08459401248a0a00495f3c5a8c357a",
+      "source_url": "https://www.uline.com/BL_2162/Bubble-Corner-Guards",
+      "media_url": "https://img.uline.com/is/image/uline/HD_2162?wid=1200",
+      "title": "Bubble Corner Guards in Stock - ULINE",
+      "creator": "Uline",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Triangular protector terminates the rectangular cell repeat against a diagonal mouth.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1200,
+      "height": 900,
+      "sha256": "e77bf411750fcddeabf278f8abb99ebf6d08459401248a0a00495f3c5a8c357a",
+      "downloaded": true
+    }
+  ]
+}

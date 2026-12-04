@@ -1,0 +1,971 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 31,
+  "media": [
+    {
+      "record_id": "pressed-pattern-glass-media-glass-01",
+      "artifact_id": "38e5cdfe32b40c4150b06ca23d74537cbc95983833573d2b5c69d386022ea36c",
+      "source_url": "https://www.artic.edu/artworks/136988",
+      "media_url": "https://www.artic.edu/iiif/2/c34cea39-9cfa-80b6-80be-b2670c1422e0/full/1686,/0/default.jpg",
+      "title": "Bowl (136988)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A scalloped ring of dotted roundels surrounds an orthogonal cross of diamonds and four fan panels.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1427,
+      "sha256": "38e5cdfe32b40c4150b06ca23d74537cbc95983833573d2b5c69d386022ea36c",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-02",
+      "artifact_id": "0b5d87a26ccd8416ca8e6045c06e35a9495e129cc220334bb077cf90dfdbefa0",
+      "source_url": "https://www.artic.edu/artworks/208077",
+      "media_url": "https://www.artic.edu/iiif/2/83cbcec5-3295-a0f9-4a0a-442976aa5a6e/full/1686,/0/default.jpg",
+      "title": "Covered Dish (208077)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Fine vertical flutes wrap the lid seam, contrasting with broad oval scrollwork and a clear handle.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1266,
+      "sha256": "0b5d87a26ccd8416ca8e6045c06e35a9495e129cc220334bb077cf90dfdbefa0",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-03",
+      "artifact_id": "d790ec94e23c8ede814faefd5963a561acc47d75d7e60d356ff37bd548a398a1",
+      "source_url": "https://www.artic.edu/artworks/136987",
+      "media_url": "https://www.artic.edu/iiif/2/dbd21853-a932-9423-5fa0-697d164674e2/full/1686,/0/default.jpg",
+      "title": "Covered Sugar Bowl (136987)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Ribbed walls interrupt at a thick oval seal; stacked lid edges alternate light and dark.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1344,
+      "sha256": "d790ec94e23c8ede814faefd5963a561acc47d75d7e60d356ff37bd548a398a1",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-05",
+      "artifact_id": "1ff3cfea3e6e560172cb2c77a09da5c7502a761f895627a6555790f782109f4b",
+      "source_url": "https://www.artic.edu/artworks/148110",
+      "media_url": "https://www.artic.edu/iiif/2/e4019af4-7410-5cc9-846a-4c5c751284b5/full/1686,/0/default.jpg",
+      "title": "Log Cabin Covered Compote (148110)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Molded roof tiles repeat across a roof-shaped lid, with caption-like side details in clear relief.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1900,
+      "sha256": "1ff3cfea3e6e560172cb2c77a09da5c7502a761f895627a6555790f782109f4b",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-06",
+      "artifact_id": "22457c50a80d3400e4d2ec62bd7e3dd799323aeb2f9d2effa8f1d281d4366eee",
+      "source_url": "https://www.artic.edu/artworks/17249",
+      "media_url": "https://www.artic.edu/iiif/2/b0e52c7b-16ec-e71b-17f8-abdb29db315d/full/1686,/0/default.jpg",
+      "title": "Pair of Candlesticks (17249)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Deep bottle green gathers in the stepped socket; smooth polygon faces offer a quieter boundary.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 843,
+      "height": 1261,
+      "sha256": "22457c50a80d3400e4d2ec62bd7e3dd799323aeb2f9d2effa8f1d281d4366eee",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-07",
+      "artifact_id": "97744b6ed3a15e462986dd21cab0591a9f5a9640434857eb72e61f62d8f2055b",
+      "source_url": "https://www.artic.edu/artworks/35635",
+      "media_url": "https://www.artic.edu/iiif/2/7196bf2c-33c7-9cac-7ac5-52eaef845ab6/full/1686,/0/default.jpg",
+      "title": "Covered Sugar Bowl (35635)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Stippled surface surrounds raised scrolls and a ribbed circular foot. Contrast comes from reflected light.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 843,
+      "height": 760,
+      "sha256": "97744b6ed3a15e462986dd21cab0591a9f5a9640434857eb72e61f62d8f2055b",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-08",
+      "artifact_id": "03c387e32c2425a380a19e61953cfa576bd0aba3c2bfbb0d231ed5e9a8628d0b",
+      "source_url": "https://www.artic.edu/artworks/158475",
+      "media_url": "https://www.artic.edu/iiif/2/e22b8987-cdae-4881-79b3-1984983e6cd0/full/1686,/0/default.jpg",
+      "title": "Compote on Stand (158475)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark violet openwork has tall slots and a pointed rim; the pierced silhouette is a variant.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 2076,
+      "sha256": "03c387e32c2425a380a19e61953cfa576bd0aba3c2bfbb0d231ed5e9a8628d0b",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-09",
+      "artifact_id": "0123657d1079182a6253d71ff9148db0b34e530e77c5fbb08641cfec5c24bb72",
+      "source_url": "https://www.artic.edu/artworks/148103",
+      "media_url": "https://www.artic.edu/iiif/2/e44605f1-9160-2908-8e5d-712a54df8f0f/full/1686,/0/default.jpg",
+      "title": "Log Cabin Creamer (148103)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Wood grain is rendered in clear glass over shallow log courses; a thicker clear foot marks the corners.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1822,
+      "sha256": "0123657d1079182a6253d71ff9148db0b34e530e77c5fbb08641cfec5c24bb72",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-11",
+      "artifact_id": "79e607b2281df300f7e2631b0e8602e7f0e068307963821e23d0cdd35588fe4b",
+      "source_url": "https://www.artic.edu/artworks/16997",
+      "media_url": "https://www.artic.edu/iiif/2/8ff2f46d-78ed-2255-c2a5-bdfc042105a1/full/1686,/0/default.jpg",
+      "title": "Compote (16997)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Golden transparent edge has a ribbed lip over scrolling side relief, stem facets finish in chevrons.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1325,
+      "sha256": "79e607b2281df300f7e2631b0e8602e7f0e068307963821e23d0cdd35588fe4b",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-12",
+      "artifact_id": "c3f0d34e354f09dd991cc2e171c4cd337d10841f0762c6dfdd1f71d0b93d444e",
+      "source_url": "https://www.artic.edu/artworks/71115",
+      "media_url": "https://www.artic.edu/iiif/2/31438647-fa6d-f9cb-4fbe-5f14ef502ec8/full/1686,/0/default.jpg",
+      "title": "Celery Vase (71115)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tall nearly plain walls carry soft flutes, growing into stronger ribs at the foot.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 843,
+      "height": 1267,
+      "sha256": "c3f0d34e354f09dd991cc2e171c4cd337d10841f0762c6dfdd1f71d0b93d444e",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-13",
+      "artifact_id": "74d43ec8fb3bc7204b188deadd560f8f24b8fa2fafabfeb1af5350bc94db5c10",
+      "source_url": "https://www.artic.edu/artworks/82953",
+      "media_url": "https://www.artic.edu/iiif/2/ca492463-5c42-161e-70f7-70fba607deb5/full/1686,/0/default.jpg",
+      "title": "Cup plate (82953)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Radial fan/rib panels alternate with dotted fields inside a bead-like rim.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1630,
+      "sha256": "74d43ec8fb3bc7204b188deadd560f8f24b8fa2fafabfeb1af5350bc94db5c10",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-14",
+      "artifact_id": "54640a91e9c99218192421efa10da08d2c4991b48467c7d7715f1090d2538674",
+      "source_url": "https://www.artic.edu/artworks/83411",
+      "media_url": "https://www.artic.edu/iiif/2/ec62e7c4-cbab-9c9a-513a-37bafa0f8bdc/full/1686,/0/default.jpg",
+      "title": "Cup plate (83411)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A ring of round bosses frames a finely stippled relief medallion; even the center changes with the light.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1686,
+      "sha256": "54640a91e9c99218192421efa10da08d2c4991b48467c7d7715f1090d2538674",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-15",
+      "artifact_id": "d09edadb3e6d664c6148a66a8202c5c06bb0b77fd214094114a488147eb83e2c",
+      "source_url": "https://www.artic.edu/artworks/17225",
+      "media_url": "https://www.artic.edu/iiif/2/56e5edd2-a85b-8bc1-4b1b-7e118156bcd5/full/1686,/0/default.jpg",
+      "title": "Covered Compote (17225)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Clear facets alternate narrow highlights around lid and knob, while a continuous rim traces the seam.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 843,
+      "height": 1184,
+      "sha256": "d09edadb3e6d664c6148a66a8202c5c06bb0b77fd214094114a488147eb83e2c",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-18",
+      "artifact_id": "a3244a303146799aac90bba8df44c11ff74987c3e7691156366bef43e3abfc69",
+      "source_url": "https://www.artic.edu/artworks/148076",
+      "media_url": "https://www.artic.edu/iiif/2/a4e28eee-5e4a-31b7-fc6d-44568390c7c4/full/1686,/0/default.jpg",
+      "title": "Pioneer Covered Compote (148076)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Plain frosted bowl and smooth lid give way to a notched border and a ribbed foot.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 843,
+      "height": 1152,
+      "sha256": "a3244a303146799aac90bba8df44c11ff74987c3e7691156366bef43e3abfc69",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-21",
+      "artifact_id": "254cf064cf6f81befb4e70c008074eaf155ea7815550d13b9faa2157d92bc956",
+      "source_url": "https://www.artic.edu/artworks/17296",
+      "media_url": "https://www.artic.edu/iiif/2/4aeb475c-2416-62f7-ca4d-db81e999ce15/full/1686,/0/default.jpg",
+      "title": "Cup plate (17296)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "An outer ring of leaves alternates with textured ground, while finer decoration stays in the center well.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1630,
+      "sha256": "254cf064cf6f81befb4e70c008074eaf155ea7815550d13b9faa2157d92bc956",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-22",
+      "artifact_id": "8b16c3da7a2510f76c3710064e2b2e640858d053ef0d59efb84f8725e81e1067",
+      "source_url": "https://www.artic.edu/artworks/17338",
+      "media_url": "https://www.artic.edu/iiif/2/0136a343-d10a-d622-3eca-45353f47e151/full/1686,/0/default.jpg",
+      "title": "Cup plate (17338)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Raised lettering follows an arc around two molded heads and a smooth inner ring.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1731,
+      "sha256": "8b16c3da7a2510f76c3710064e2b2e640858d053ef0d59efb84f8725e81e1067",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-23",
+      "artifact_id": "0263c92d3b18bf5bb2e9eda6c1ad137d338814f924fdaaf4ee38569670d88640",
+      "source_url": "https://www.artic.edu/artworks/82939",
+      "media_url": "https://www.artic.edu/iiif/2/bbbd6909-460b-e46b-3ec5-831fb1a09106/full/1686,/0/default.jpg",
+      "title": "Cup plate (82939)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "The intervening smooth circle separates very busy central lattice from repeated fan-shaped rim units.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1630,
+      "sha256": "0263c92d3b18bf5bb2e9eda6c1ad137d338814f924fdaaf4ee38569670d88640",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-24",
+      "artifact_id": "3b493d63accc64c5e7d70f7a13e7d397ca850ad92bb40155a325765c1becc8f5",
+      "source_url": "https://www.artic.edu/artworks/82965",
+      "media_url": "https://www.artic.edu/iiif/2/216867b7-a5f3-d229-189e-0f168886f92d/full/1686,/0/default.jpg",
+      "title": "Cup plate (82965)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Round bosses and curled relief alternate between nested rings above fine stippling.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1630,
+      "sha256": "3b493d63accc64c5e7d70f7a13e7d397ca850ad92bb40155a325765c1becc8f5",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-25",
+      "artifact_id": "8f1c462b33a14d5f7976cdc57d19a5fe649cb50b26ace3c8cc3a87db9c5b2599",
+      "source_url": "https://www.artic.edu/artworks/82991",
+      "media_url": "https://www.artic.edu/iiif/2/1b110e30-8bd2-ab23-3976-eef86c95b3e0/full/1686,/0/default.jpg",
+      "title": "Cup plate (82991)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Milky face carries pale blue/gold highlights on ringed beads. Transmitting a clear background is optional.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1686,
+      "sha256": "8f1c462b33a14d5f7976cdc57d19a5fe649cb50b26ace3c8cc3a87db9c5b2599",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-26",
+      "artifact_id": "a181685877d2bc13ddcca7a463e5574ebb2983adb4c58785b6450fcb491b2756",
+      "source_url": "https://www.artic.edu/artworks/83000",
+      "media_url": "https://www.artic.edu/iiif/2/3c566697-0677-f790-de3b-28614ea249a9/full/1686,/0/default.jpg",
+      "title": "Cup plate (83000)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pale violet concentrates at the serrated rim and outlined petals; center contains a tiny round rosette.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1686,
+      "sha256": "a181685877d2bc13ddcca7a463e5574ebb2983adb4c58785b6450fcb491b2756",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-27",
+      "artifact_id": "7334b7b02d374b2d99df8d96b04113c5c64636435009d1ce1a63dd8e6b1fd414",
+      "source_url": "https://www.artic.edu/artworks/83039",
+      "media_url": "https://www.artic.edu/iiif/2/3851a784-8ccc-fc08-2429-891525a96ea2/full/1686,/0/default.jpg",
+      "title": "Cup plate (83039)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Raised lettering alone occupies inner and outer rings, with a quiet ground and fine scalloped edge.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1677,
+      "sha256": "7334b7b02d374b2d99df8d96b04113c5c64636435009d1ce1a63dd8e6b1fd414",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-28",
+      "artifact_id": "2a38363cc876cf5d6bc65cf188be69ec8966bad5447fa42d01d4a2bacaf6ed1c",
+      "source_url": "https://www.artic.edu/artworks/83068",
+      "media_url": "https://www.artic.edu/iiif/2/c385a4b8-12b2-042d-a25c-316248e386a5/full/1686,/0/default.jpg",
+      "title": "Cup plate (83068)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Butterfly relief casts fine light lines onto a dotted central well; small sprigs repeat around the flange.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1636,
+      "sha256": "2a38363cc876cf5d6bc65cf188be69ec8966bad5447fa42d01d4a2bacaf6ed1c",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-29",
+      "artifact_id": "88b4d1c72f1bfc9da149717cfda7f5f5d6c90c14136f717fedab09c12c650690",
+      "source_url": "https://www.artic.edu/artworks/83300",
+      "media_url": "https://www.artic.edu/iiif/2/ad90a08b-7ad8-c481-0a7e-72d410baecb0/full/1686,/0/default.jpg",
+      "title": "Cup plate (83300)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Lilac outer bead loops ring a plain field. Long radial facets and a rounded boss occupy the well.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1630,
+      "sha256": "88b4d1c72f1bfc9da149717cfda7f5f5d6c90c14136f717fedab09c12c650690",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-30",
+      "artifact_id": "fcfe3658b5e0ee3e512df9297a468f29750518454aa147db78b80614092832f4",
+      "source_url": "https://www.artic.edu/artworks/83307",
+      "media_url": "https://www.artic.edu/iiif/2/520df218-d4bd-cc74-a2d7-73be47f5a73d/full/1686,/0/default.jpg",
+      "title": "Cup plate (83307)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Matte stippling makes the clear clover-like rim marks brighter. The portrait and wording fit a separate inner medallion.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1630,
+      "sha256": "fcfe3658b5e0ee3e512df9297a468f29750518454aa147db78b80614092832f4",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-31",
+      "artifact_id": "9156e4c1a1f7ca78377d75fbebaf9bb27ce2ddfbc9dca967525f86d87bde88bf",
+      "source_url": "https://www.artic.edu/artworks/83321",
+      "media_url": "https://www.artic.edu/iiif/2/eca48ebb-c7ce-845a-9c59-a85cc735fe17/full/1686,/0/default.jpg",
+      "title": "Cup plate (83321)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Floral relief and cut-looking leaf tips interrupt the circle, with separate beading around the center.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1686,
+      "sha256": "9156e4c1a1f7ca78377d75fbebaf9bb27ce2ddfbc9dca967525f86d87bde88bf",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-32",
+      "artifact_id": "b529b8d9e152076c14146b34ee01f3ea5a9d20c65871ea85e776da03ea209c0b",
+      "source_url": "https://www.artic.edu/artworks/83324",
+      "media_url": "https://www.artic.edu/iiif/2/02a8a355-da62-52c0-ca70-df6c32719a8c/full/1686,/0/default.jpg",
+      "title": "Cup plate (83324)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Smooth center and tiny raised letters use sparse molded framing; scalloping remains prominent on the silhouette.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1669,
+      "sha256": "b529b8d9e152076c14146b34ee01f3ea5a9d20c65871ea85e776da03ea209c0b",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-33",
+      "artifact_id": "8c42476d094ba5de1bdd7f528f45b06beeec057f2caf6ba53e1d9cde5590c70c",
+      "source_url": "https://www.artic.edu/artworks/83326",
+      "media_url": "https://www.artic.edu/iiif/2/7646a77e-45ac-5aa9-492f-c40a511db0ee/full/1686,/0/default.jpg",
+      "title": "Cup plate (83326)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dense relief of fruit and scrolls surrounds an inset beaded portrait field and a raised arc of letters.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "type",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1686,
+      "sha256": "8c42476d094ba5de1bdd7f528f45b06beeec057f2caf6ba53e1d9cde5590c70c",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-34",
+      "artifact_id": "9c8eec8516129d7deefd78dc887c50980ff610a6954dcf198d6f3ba58f8010b3",
+      "source_url": "https://www.artic.edu/artworks/83342",
+      "media_url": "https://www.artic.edu/iiif/2/7766dc41-c027-6491-f9fb-35a545c498a6/full/1686,/0/default.jpg",
+      "title": "Cup plate (83342)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Cabin motif is simplified to shallow lines inside a concentric title band, differing from the sculpted vessels.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1648,
+      "sha256": "9c8eec8516129d7deefd78dc887c50980ff610a6954dcf198d6f3ba58f8010b3",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-35",
+      "artifact_id": "485d88a140d0d3fa38a00c64629560923f61a3bec5c0f045fc9c415ae36401b5",
+      "source_url": "https://www.artic.edu/artworks/83439",
+      "media_url": "https://www.artic.edu/iiif/2/780a7fce-4cf9-0e14-5698-4f157700f4be/full/1686,/0/default.jpg",
+      "title": "Cup plate (83439)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Lyre strings and border scrolls take light on opposite edges; plain areas distinguish their scale.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1656,
+      "sha256": "485d88a140d0d3fa38a00c64629560923f61a3bec5c0f045fc9c415ae36401b5",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-36",
+      "artifact_id": "85bfc5f5e8524cb0c9f4b2afe63ea58e362c8910ed9551119086bb7f7fb25ba5",
+      "source_url": "https://www.artic.edu/artworks/83441",
+      "media_url": "https://www.artic.edu/iiif/2/f7efc481-8431-25e9-8e8b-972dc56219fa/full/1686,/0/default.jpg",
+      "title": "Cup plate (83441)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Anchor sits on tiny dots, stars on a middle band and larger loops around the rim.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1686,
+      "sha256": "85bfc5f5e8524cb0c9f4b2afe63ea58e362c8910ed9551119086bb7f7fb25ba5",
+      "downloaded": true
+    },
+    {
+      "record_id": "pressed-pattern-glass-media-glass-37",
+      "artifact_id": "5d0f727d1a356e0db4f3eb0b648345457fb242dc32044c43892b0cfdc388c044",
+      "source_url": "https://www.artic.edu/artworks/83523",
+      "media_url": "https://www.artic.edu/iiif/2/567f5cdf-339c-6b2f-79e1-a57d837a32ee/full/1686,/0/default.jpg",
+      "title": "Toy plate (83523)",
+      "creator": "Art Institute of Chicago collection",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Pale honey edge and restrained rim texture contrast with a nearly blank flange and shallow central image.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1686,
+      "height": 1679,
+      "sha256": "5d0f727d1a356e0db4f3eb0b648345457fb242dc32044c43892b0cfdc388c044",
+      "downloaded": true
+    }
+  ]
+}

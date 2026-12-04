@@ -1,0 +1,957 @@
+{
+  "accessed_at": "2026-12-04",
+  "minimum": 10,
+  "target": 30,
+  "qualifying_unique_artifacts": 29,
+  "media": [
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-01",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-01",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "BP01",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Dark star cutouts and curved glints repeat on a warm ground.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "BP01",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-02",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-02",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "HP10",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Fine granular face changes from peach through violet to green across one continuous field.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "HP10",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-03",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-03",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "HP21",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Jagged multiscale fragments alternate dark areas and saturated cyan, red and yellow.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "HP21",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-04",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-04",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "HP57",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Abutting square cells direct spectral wedges into a common center. Straight cell edges interrupt the light bands.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "HP57",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-05",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-05",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "HP66",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "A broad spectral band crosses a much finer granular pattern; the two scales remain visible together.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "HP66",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-06",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-06",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "HP71",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Rolling contours run in repeated vertical lanes, jumping at their joins.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "HP71",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-07",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-07",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "K100",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Colored light passes across a field of fine ring-like marks; much of the middle remains dark.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K100",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-08",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-08",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=1",
+      "title": "K105",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tall serrated columns change from blue to green and yellow; dark intervals separate the repeats.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K105",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-09",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-09",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "K108",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tiny bright points cluster in curved bands across a dark base.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K108",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-10",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-10",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "K162",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Five-pointed stars of similar size brighten along bands; empty dark space separates the glints.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K162",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-11",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-11",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "K201",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Small flower and ring outlines take on different hues across a quieter gray backing.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K201",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-12",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-12",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "K209",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Long shallow reflections cut horizontally across a silver field, with larger sweeping curves visible below.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K209",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-13",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-13",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "K229A",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Closely spaced, parallel, fine spectrum lines span a deep dark ground.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K229A",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-14",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-14",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "K248",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Monochrome pearl-like dots in staggered rows are a boundary example for shape-based rather than rainbow identification.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "K248",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-15",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-15",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "KP12",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Subtle silver scatter with violet/green bands appears almost neutral at this exposure.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP12",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-16",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-16",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=2",
+      "title": "KP16",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Soft radial florets remain evenly spaced as the dominant tint changes across their centers.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP16",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-17",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-17",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "KP23",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Large starbursts meet at angular points; each triangular face holds a different part of the spectrum.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP23",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-18",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-18",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "KP32",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Unequal diagonal streaks run parallel across a dark ground.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP32",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-19",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-19",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "KP52",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tight upright zigzags carry a second, larger-scale color transition.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP52",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-20",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-20",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "KP66",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Overlapping circles have brighter outlines than centers, with continuous cool-to-warm hue across outlines.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP66",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-21",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-21",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "KP76",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Crossing bands form a broad square grid, luminous at intersections over dark centers.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP76",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-22",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-22",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "KP85",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Narrow vertical flecks catch green and violet across a broad blend.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP85",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-23",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-23",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "KP92",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Tiny horizontal dashes are stacked in columns; darker violet at the side leaves the microgrid visible.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "KP92",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-24",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-24",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=3",
+      "title": "MP06",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Fine diagonal mesh flashes against near-black. Crossings retain the woven appearance.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "MP06",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-25",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-25",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=4",
+      "title": "MP09",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Discontinuous slanted strokes curve around larger arcs; different arcs brighten in different hues.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 445,
+      "height": 315,
+      "media_item": "MP09",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-26",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-26",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=4",
+      "title": "F001",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Silver repeated faceted lenses, with offset rows and a bright white cut along each.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 449,
+      "height": 319,
+      "media_item": "F001",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-foil-pattern-27",
+      "artifact_id": "patterned-diffraction-foil-foil-pattern-27",
+      "source_url": "https://klaser-usa.com/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/K-Laser-USA-Holographic-Pattern-Gallery.pdf#page=4",
+      "title": "F011",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Large overlapping silver lenses reflect square light spots, offering a nearly colorless exception.",
+          "dimensions": [
+            "spatial",
+            "texture"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 448,
+      "height": 319,
+      "media_item": "F011",
+      "downloaded": true,
+      "media_mime": "application/pdf",
+      "size_note": "Dimensions of the individual inspected chart swatch rendered from the linked page."
+    },
+    {
+      "record_id": "patterned-diffraction-foil-media-foil-01",
+      "artifact_id": "495fce0b55f8fce492a32040cba28b10fe778e7eb9ef79be6cca6b8d55203d7d",
+      "source_url": "https://klaser-usa.com/textilefoil/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/AK02-H3-Holo-Leopard.jpg",
+      "title": "AK02-H3-Holo-Leopard.jpg",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Black printed spots lie over a finer diffraction texture; the curved section catches a narrow bright band.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1800,
+      "height": 1200,
+      "sha256": "495fce0b55f8fce492a32040cba28b10fe778e7eb9ef79be6cca6b8d55203d7d",
+      "downloaded": true
+    },
+    {
+      "record_id": "patterned-diffraction-foil-media-foil-03",
+      "artifact_id": "d9df6ef2f858d0e773b946ae78a13ab15fdb5b9f1d48b2bd97ebfc61435ef3f0",
+      "source_url": "https://klaser-usa.com/textilefoil/",
+      "media_url": "https://klaser-usa.com/wp-content/uploads/2020/04/HM04-HC-3D-Stars.jpg",
+      "title": "HM04-HC-3D-Stars.jpg",
+      "creator": "K Laser Technology",
+      "accessed_at": "2026-12-04",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "observation": "Several sizes of faceted gold stars retain the motif across the roll and flat sheet.",
+          "dimensions": [
+            "spatial",
+            "texture",
+            "palette",
+            "shape"
+          ]
+        }
+      ],
+      "handling": "Analytical reference; no reproduction rights assumed.",
+      "generated": false,
+      "qualifying_example": true,
+      "width": 1800,
+      "height": 1200,
+      "sha256": "d9df6ef2f858d0e773b946ae78a13ab15fdb5b9f1d48b2bd97ebfc61435ef3f0",
+      "downloaded": true
+    }
+  ]
+}
