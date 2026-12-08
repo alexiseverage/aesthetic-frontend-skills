@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The typed responses and RFC support a row's retrieve, navigate or query role, while contemporary servers supply multiple implementations. That evidence is stronger for protocol structure than for period client appearance.",
+  "remaining_work": "Use more period client views only if the intended account needs terminal-era spacing, glyph or color conventions beyond the RFC example."
+}

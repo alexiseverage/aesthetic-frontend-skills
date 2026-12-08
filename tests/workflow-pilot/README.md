@@ -65,3 +65,5 @@ The [Risograph bracket fit trial](risograph-fit.md) uses a new product brief to 
 The [88×31 notebook exchange trial](88x31-badge-webring.md) compares badge exchange, ring traversal and the combined keyboard, narrow-screen, large-text and missing-image fallback.
 
 The [Split-Flap dispatch trial](split-flap-dispatch.md) compares two installations on a museum depot board and checks the changed door, an interrupted update, keyboard access and reduced motion.
+
+The [Queer Nightlife venue register trial](queer-nightlife-venue-register.md) compares two installations on a radio archive brief, with keyboard, reduced-motion and enlarged-text checks.

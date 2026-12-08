@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The stills show focus overlays and menu-safe navigation while the Thomas & Friends recording and In the Loop GIF supply narrow evidence for looping and transitions. The audit identifies inaccessible and skipped sources.",
+  "remaining_work": "Resolve work identities across menu states before reusing the count. Seek original playback if later guidance depends on button behavior across more discs."
+}
