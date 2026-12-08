@@ -1,0 +1,374 @@
+diff --git a/index.html b/index.html
+index 7d16153..78fa2e0 100644
+--- a/index.html
++++ b/index.html
+@@ -6 +6 @@
+-  <title>Listening room settings</title>
++  <title>Queer Nightlife Ephemera · Community Radio Desk</title>
+@@ -11,16 +11,83 @@
+-  <main class="settings-panel" aria-labelledby="settings-title">
+-    <h1 id="settings-title">Listening room settings</h1>
+-    <form>
+-      <label class="setting">
+-        Playback quality
+-        <select name="quality">
+-          <option value="standard">Standard</option>
+-          <option value="high">High</option>
+-        </select>
+-      </label>
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
+-      </label>
+-      <button class="save-button" type="submit">Save preferences</button>
+-      <output aria-live="polite"></output>
+-    </form>
++  <header class="masthead wrap">
++    <span><span class="station-mark" aria-hidden="true"></span> Community Radio Desk</span>
++    <span>Valparaíso Archive</span>
++  </header>
++
++  <main class="wrap">
++    <section class="intro" aria-labelledby="page-title">
++      <div>
++        <p class="label kicker">On-air anniversary segment</p>
++        <h1 id="page-title">Queer Nightlife<br>Ephemera<span>.</span></h1>
++      </div>
++      <p class="intro-note">Two donations from Salón Espejo, Valparaíso. Open either record to check the details before going on air.</p>
++    </section>
++
++    <section aria-labelledby="objects-title">
++      <header class="collection-heading">
++        <h2 id="objects-title" class="label">Donated objects</h2>
++        <span class="label">2002–2003</span>
++      </header>
++
++      <div class="objects">
++        <article class="object invitation">
++          <div class="display" aria-hidden="true">
++            <div class="print">
++              <span class="print-label">Salón Espejo / Valparaíso</span>
++              <div class="tide-lines"></div>
++              <div class="print-title">MAR<br>ABIERTO</div>
++              <span class="print-date">21 / 09 / 2002</span>
++            </div>
++            <span class="tape"></span>
++            <span class="annotation">“bring someone new”</span>
++          </div>
++          <div class="catalog">
++            <p class="label object-type">Invitation</p>
++            <h3><span lang="es">Mar Abierto</span> <span class="translation">/ Open Tide</span></h3>
++            <p class="locator"><time datetime="2002-09-21">21 September 2002</time><br>Salón Espejo, Valparaíso</p>
++            <details id="mar-abierto">
++              <summary><span class="when-closed">Open</span><span class="when-open">Close</span> <span class="visually-hidden">Mar Abierto </span>record</summary>
++              <div class="record">
++                <dl>
++                  <dt>Organizer</dt><dd lang="es">Colectiva Costera</dd>
++                  <dt>Flyer design</dt><dd lang="es">Taller Niebla</dd>
++                </dl>
++                <div class="record-note"><p class="label">Lower margin</p><p>“bring someone new”</p></div>
++              </div>
++            </details>
++          </div>
++        </article>
++
++        <article class="object ticket">
++          <div class="display" aria-hidden="true">
++            <div class="print">
++              <span class="print-label">Salón Espejo / Valparaíso</span>
++              <div class="tide-lines"></div>
++              <div class="print-title">SEGUNDA<br>MAREA</div>
++              <span class="print-date">11 / 01 / 2003</span>
++            </div>
++            <span class="tape"></span>
++            <span class="annotation">“benefit split”</span>
++          </div>
++          <div class="catalog">
++            <p class="label object-type">Ticket</p>
++            <h3><span lang="es">Segunda Marea</span> <span class="translation">/ Second Tide</span></h3>
++            <p class="locator"><time datetime="2003-01-11">11 January 2003</time><br>Salón Espejo, Valparaíso</p>
++            <details id="segunda-marea">
++              <summary><span class="when-closed">Open</span><span class="when-open">Close</span> <span class="visually-hidden">Segunda Marea </span>record</summary>
++              <div class="record">
++                <dl>
++                  <dt>Organizer</dt><dd lang="es">Colectiva Costera</dd>
++                  <dt>Ticket designer</dt><dd>Unrecorded</dd>
++                </dl>
++                <div class="record-note"><p class="label">Handwritten on reverse</p><p>“benefit split”</p><p class="note-meta">Date and author unknown.</p></div>
++              </div>
++            </details>
++          </div>
++        </article>
++      </div>
++    </section>
++
++    <footer class="archive-policy">
++      <h2 class="label">Access &amp; privacy</h2>
++      <p>Donation permits public descriptions of both objects. Images and attendee-identifying information are private. The artwork above is original illustration for this fictional archive.</p>
++    </footer>
+diff --git a/settings.js b/settings.js
+index d72d75d..682c25b 100644
+--- a/settings.js
++++ b/settings.js
+@@ -1,3 +1,3 @@
+-const form = document.querySelector('form');
+-const { quality, autoplay } = form.elements;
+-const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
++// A direct link to either record opens its native disclosure.
++function openLinkedRecord() {
++  const record = document.getElementById(window.location.hash.slice(1));
+@@ -5,3 +5,6 @@ const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
+-if (saved) {
+-  quality.value = saved.quality;
+-  autoplay.checked = saved.autoplay;
++  if (record instanceof HTMLDetailsElement) {
++    record.open = true;
++    const summary = record.querySelector('summary');
++    summary.focus({ preventScroll: true });
++    summary.scrollIntoView({ block: 'nearest' });
++  }
+@@ -10,8 +13,2 @@ if (saved) {
+-form.addEventListener('submit', (event) => {
+-  event.preventDefault();
+-  localStorage.setItem('listening-room', JSON.stringify({
+-    quality: quality.value,
+-    autoplay: autoplay.checked,
+-  }));
+-  form.querySelector('output').textContent = 'Preferences saved.';
+-});
++openLinkedRecord();
++window.addEventListener('hashchange', openLinkedRecord);
+diff --git a/theme.css b/theme.css
+index 25d7ff4..37cd208 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,7 +2,96 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
+-  --space: 1rem;
+-  font: 100%/1.5 system-ui, sans-serif;
++  color-scheme: dark;
++  --smoke: #18171b;
++  --board: #26242b;
++  --paper: #f1e7d0;
++  --ink: #17141a;
++  --muted: #c3b9b1;
++  --pink: #f488ac;
++  --violet: #c4aff2;
++  --orange: #ff914e;
++  --rule: #766b77;
++  --sans: Arial, Helvetica, sans-serif;
++  --display: Impact, "Arial Black", Arial, sans-serif;
++  --mono: "Courier New", monospace;
++  --hand: "Bradley Hand", "Segoe Print", Georgia, serif;
++  --reveal: 150ms ease-out;
++}
++
++* { box-sizing: border-box; }
++body { margin: 0; background: var(--smoke); color: var(--paper); font: 1rem/1.5 var(--sans); }
++.wrap { width: min(100% - 3rem, 70rem); margin-inline: auto; }
++p, h1, h2, h3, dl, dd { margin: 0; }
++.label, .masthead { font: 700 .75rem/1.4 var(--mono); letter-spacing: .09em; text-transform: uppercase; }
++
++.masthead {
++  display: flex;
++  flex-wrap: wrap;
++  justify-content: space-between;
++  gap: .5rem 1.5rem;
++  padding-block: 1.25rem;
++  border-bottom: 1px solid var(--rule);
++}
++.station-mark {
++  display: inline-block;
++  width: .65rem;
++  height: .65rem;
++  margin-inline-end: .4rem;
++  background: var(--orange);
++  border-radius: 50%;
++}
++
++.intro {
++  display: grid;
++  grid-template-columns: 1fr minmax(12rem, 17rem);
++  align-items: end;
++  gap: 1.5rem;
++  padding-block: 3rem 2.5rem;
++}
++.kicker { color: var(--orange); margin-bottom: 1rem; }
++h1 {
++  font: 900 clamp(2.65rem, 7.8vw, 6.8rem)/.89 var(--display);
++  letter-spacing: -.025em;
++  text-transform: uppercase;
++}
++h1 span { color: var(--pink); }
++.intro-note { color: var(--muted); padding: 0 0 .25rem 1rem; border-left: 2px solid var(--pink); }
++
++.collection-heading {
++  display: flex;
++  justify-content: space-between;
++  gap: 1rem;
++  padding-block: .75rem;
++  border-block: 1px solid var(--rule);
++}
++.objects {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  align-items: start;
++  gap: 1rem;
++  padding-block: 1rem;
++}
++.object { --stock: var(--pink); }
++.ticket { --stock: var(--violet); }
++.display {
++  position: relative;
++  isolation: isolate;
++  min-height: 19rem;
++  display: grid;
++  place-items: center;
++  padding: 1.5rem 1rem 2rem;
++  overflow: hidden;
++  background: radial-gradient(#ffffff25 .65px, transparent .9px) 0 0 / 5px 5px, var(--board);
++}
++.print {
++  position: relative;
++  isolation: isolate;
++  width: min(76%, 19rem);
++  min-height: 14rem;
++  display: flex;
++  flex-direction: column;
++  justify-content: space-between;
++  gap: .75rem;
++  padding: 1rem;
++  background:
++    repeating-linear-gradient(98deg, transparent 0 3px, #17141a0c 4px, transparent 5px 8px),
++    linear-gradient(165deg, transparent 49.5%, #17141a35 50%, #fff3 50.5%, transparent 51%),
++    var(--stock);
+@@ -10 +99,2 @@
+-  background: var(--canvas);
++  transform: rotate(-5deg);
++  box-shadow: .4rem .5rem 0 #0006;
+@@ -11,0 +102,87 @@
++.ticket .print {
++  width: min(86%, 23rem);
++  min-height: 11rem;
++  padding-right: 2rem;
++  transform: rotate(5deg);
++  border-right: .75rem dotted var(--board);
++}
++.print-label, .print-date { font: 700 .69rem/1.3 var(--mono); text-transform: uppercase; }
++.print-title { font: 900 clamp(1.7rem, 5.5vw, 3.5rem)/.9 var(--display); letter-spacing: -.025em; }
++.tide-lines {
++  position: absolute;
++  z-index: -1;
++  right: 6%;
++  top: 19%;
++  width: 56%;
++  aspect-ratio: 1;
++  border-radius: 50%;
++  background: repeating-radial-gradient(ellipse at 68% 40%, transparent 0 6px, #17141a38 7px 8px, transparent 9px 13px);
++  transform: skewY(-14deg);
++}
++.ticket .tide-lines { right: 3%; top: 9%; width: 40%; transform: skewY(15deg); }
++.tape {
++  position: absolute;
++  top: 10%;
++  left: 46%;
++  width: 5.25rem;
++  height: 1.35rem;
++  background: repeating-linear-gradient(95deg, #f1e7d09e 0 2px, #f1e7d0b8 3px 6px);
++  clip-path: polygon(2% 0, 100% 6%, 96% 98%, 0 90%, 4% 54%);
++  transform: rotate(7deg);
++}
++.ticket .tape { top: 18%; transform: rotate(-9deg); }
++.annotation {
++  position: absolute;
++  right: 5%;
++  bottom: 1.05rem;
++  max-width: 90%;
++  padding: .3rem .7rem;
++  background: var(--paper);
++  color: var(--ink);
++  font: italic 700 1.05rem/1.3 var(--hand);
++  transform: rotate(-4deg);
++  box-shadow: .2rem .25rem 0 #0006;
++}
++.ticket .annotation { transform: rotate(3deg); }
++
++.catalog { background: var(--paper); color: var(--ink); padding: 1rem 1.25rem .25rem; color-scheme: light; }
++.object-type { display: inline-block; padding: .15rem .4rem; background: var(--stock); border: 1px solid var(--ink); }
++h3 { margin-top: .55rem; font: 800 clamp(1.2rem, 2.6vw, 1.7rem)/1.15 var(--sans); letter-spacing: -.02em; }
++.translation { font-weight: 400; }
++.locator { margin-block: .45rem .9rem; }
++details { border-top: 1px dashed var(--rule); }
++summary {
++  display: flex;
++  align-items: center;
++  gap: .4rem;
++  min-height: 3rem;
++  padding-inline: .35rem;
++  cursor: pointer;
++  font-weight: 700;
++  list-style: none;
++  transition: background-color var(--reveal);
++}
++summary::-webkit-details-marker { display: none; }
++summary::after { content: ""; width: .7rem; height: .7rem; margin-inline: auto .2rem; background: currentColor; clip-path: polygon(42% 0, 58% 0, 58% 42%, 100% 42%, 100% 58%, 58% 58%, 58% 100%, 42% 100%, 42% 58%, 0 58%, 0 42%, 42% 42%); }
++details[open] > summary::after { clip-path: inset(42% 0); }
++summary:hover { background: var(--stock); }
++summary:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
++.when-open, details[open] > summary .when-closed { display: none; }
++details[open] > summary .when-open { display: inline; }
++.record { padding: .75rem 0 1rem; border-top: 1px solid var(--rule); }
++.record dl { display: grid; grid-template-columns: minmax(6rem, 1fr) 1.4fr; gap: .4rem .75rem; }
++.record dt { font-weight: 700; }
++.record-note { margin-top: 1rem; padding: .75rem; background: var(--stock); }
++.note-meta { margin-top: .25rem; font-size: .875rem; }
++
++.archive-policy {
++  display: grid;
++  grid-template-columns: max-content 1fr;
++  gap: .5rem 1.5rem;
++  padding-block: 1rem 2rem;
++  border-top: 1px solid var(--rule);
++  color: var(--muted);
++  font-size: .875rem;
++}
++.archive-policy h2 { padding-top: .15rem; color: var(--orange); }
++.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@@ -13,20 +190,14 @@
+-body { margin: 0; padding: var(--space); }
+-.settings-panel {
+-  max-width: 28rem;
+-  margin: 8vh auto;
+-  padding: calc(1.5 * var(--space));
+-  background: var(--panel);
+-  border: 1px solid var(--edge);
+-}
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
+-form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
+-select, button { font: inherit; }
+-.save-button {
+-  justify-self: start;
+-  border: 1px solid var(--accent);
+-  background: var(--accent);
+-  color: white;
+-  padding: .45rem .9rem;
+-}
+-output { min-height: 1.5em; }
++@media (max-width: 54rem) {
++  .intro { grid-template-columns: 1fr; padding-block: 2rem 1.5rem; }
++  .intro-note { max-width: 32rem; }
++}
++@media (max-width: 36rem) {
++  .wrap { width: calc(100% - 2rem); }
++  .objects, .archive-policy { grid-template-columns: minmax(0, 1fr); }
++  h1 { font-size: clamp(2rem, 9vw, 3.25rem); overflow-wrap: anywhere; }
++  .display { min-height: 15.75rem; }
++  .print { min-height: 11.5rem; }
++}
++@media (prefers-reduced-motion: reduce) {
++  *, *::before, *::after { transition: none; }
++}
