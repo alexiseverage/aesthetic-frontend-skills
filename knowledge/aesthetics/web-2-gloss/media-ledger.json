@@ -1,0 +1,2283 @@
+{
+  "media": [
+    {
+      "artifact_id": "wg01",
+      "record_id": "wg01-view",
+      "title": "Apple.com homepage",
+      "creator": "Apple Computer web team",
+      "date_or_edition": "2000",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/apple-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/apple-website/apple-website%5E2000%5Ehomepage.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "610 × 836",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Raised silver tabs sit on a narrow striped band above isolated iMac photographs and a widely spaced white product field. The large Apple wordmark and product slogan are serif."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "aabc41c9a6b7ea7ecb0484fc1817049f164033a7a90a459a138ef5966aac13ce"
+    },
+    {
+      "artifact_id": "wg02",
+      "record_id": "wg02-view",
+      "title": "Apple Store with one-click signup",
+      "creator": "Apple Computer web team",
+      "date_or_edition": "2000",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/apple-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/apple-website/apple-website%5E2000%5Eapple-store.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "686 × 805",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The blue selected Store tab sits above a tightly ruled white hardware grid. A shiny magenta account action occupies its own small right-rail box beside ordinary account links."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "0e562f25824168ac1bb52bd75c8ae973c2b125f8fb955996cf12de5a04e3dc64"
+    },
+    {
+      "artifact_id": "wg03",
+      "record_id": "wg03-view",
+      "title": "Mac OS X Public Beta site",
+      "creator": "Apple Computer web team",
+      "date_or_edition": "2000",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/apple-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/apple-website/apple-website%5E2000%5Emac-os-x-beta.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "692 × 768",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A blue oval purchase button and separate feedback icon sit under the serif headline. Silver stripe headings and dimensional software icons repeat the operating system material. One right-rail image is missing."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "d38ca0828e7593765812b85a27c42d945eb319aefe86c10f92be1c7f2cb9ade0"
+    },
+    {
+      "artifact_id": "wg07",
+      "record_id": "wg07-view",
+      "title": "Apple iPhone homepage",
+      "creator": "Apple Computer web team",
+      "date_or_edition": "July 2007",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/apple-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/apple-website/apple-website%5E2007%5Ehomepage-july-new-design.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1009 × 794",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The continuous silver masthead and inset search sit over a black hardware stage. The major reflected surfaces belong to the phones, not the page action."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "bbeb26d26883868e199b27d074ab5da7d295d489a8ed8f5862132d4d1f0bf37b"
+    },
+    {
+      "artifact_id": "wg08",
+      "record_id": "wg08-view",
+      "title": "Apple Store redesign",
+      "creator": "Apple Computer web team",
+      "date_or_edition": "2007",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/apple-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/apple-website/apple-website%5E2007%5Estore-redesign.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "998 × 706",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Three side-by-side promos each have a compact purchase pill, green on the education offer and gray elsewhere. The silver header, close-set sidebars and white product grid serve retail."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "8ed06c47f9a84a733b48181d3c25c8c473a117a50a9552d63f5ba871f915d6b0"
+    },
+    {
+      "artifact_id": "wa02",
+      "record_id": "wa02-view",
+      "title": "Microsoft Zune homepage",
+      "creator": "Microsoft web team",
+      "date_or_edition": "2007",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/microsoft-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E2007%5Ehomepage-zune.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "966 × 744",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Blue atmospheric shading extends across the masthead and surrounding field. The dark news strip, inset right rail and glossy devices occupy different apparent depths."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "5f51c773b8ac62cfb3df80bc3d7f90db0a3fa59b0aed8d1fb00da11372067d8a"
+    },
+    {
+      "artifact_id": "wa03",
+      "record_id": "wa03-view",
+      "title": "Microsoft Windows 7 homepage",
+      "creator": "Microsoft web team",
+      "date_or_edition": "2009",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/microsoft-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/microsoft-website/microsoft-website%5E2009%5Ehomepage-windows7.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "962 × 780",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The light silver nav crosses a blue atmospheric background. A broad green campaign panel sits over the black news rail and carries small green utility actions."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "97621c8e4f15b02030e8f5d7b8540014865e6eddce560d1fa87ba83a0defcd8e"
+    },
+    {
+      "artifact_id": "wa04",
+      "record_id": "wa04-view",
+      "title": "Yahoo Answers question page",
+      "creator": "Yahoo web team",
+      "date_or_edition": "2005",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/yahoo-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/yahoo-website/yahoo-website%5E2005%5Eyahoo-answers.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "876 × 650",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "In the left column, Answer Question is a compact blue rounded button with a pale upper highlight and dark lower edge. The question and existing reply occupy quiet white or near-white planes. Lime section headers and a gold Web Search button form a separate navigation and search layer."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "5df5ef84a12230ba91dfae804877a38471229d178a5757bccca1c9bd80def3a1"
+    },
+    {
+      "artifact_id": "wa05",
+      "record_id": "wa05-view",
+      "title": "Yahoo portal with search suggestions",
+      "creator": "Yahoo web team",
+      "date_or_edition": "2007",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/yahoo-website",
+      "media_url": "https://www.versionmuseum.com/images/websites/yahoo-website/yahoo-website%5E2007%5Ehomepage.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1018 × 749",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The gold Web Search button, silver-blue headings and inset search suggestions sit above close-packed utility links, news and advertising. The dropdown is one archived state."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "852b28ddb26f14816de34f7202511f51612862193b8981c80ca74495fec6af51"
+    },
+    {
+      "artifact_id": "wa07",
+      "record_id": "wa07-view",
+      "title": "Softpedia in Internet Explorer 7",
+      "creator": "Softpedia site team and Microsoft browser team",
+      "date_or_edition": "2006",
+      "place": "Softpedia published from Romania",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/internet-explorer",
+      "media_url": "https://www.versionmuseum.com/images/applications/internet-explorer/internet-explorer%5E2006%5Eie-7.0-for-windows.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1125 × 647",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Below the browser toolbar, color-coded round Softpedia medallions carry glossy highlights over ordinary software links. The visible Tools menu and blue window border belong to IE7, not the site."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "8781b4a048145f88fe5c67b634cf54c61bec9cda139afaddbb2cb5e0ff42b12b"
+    },
+    {
+      "artifact_id": "wa08",
+      "record_id": "wa08-view",
+      "title": "iTunes 4 Music Store",
+      "creator": "Apple Computer software team",
+      "date_or_edition": "2003",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/itunes-app",
+      "media_url": "https://www.versionmuseum.com/images/applications/itunes-app/itunes-app%5E2003%5Eitunes-4-music-store.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "945 × 621",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The desktop player puts a blue scrollbar and rounded blue retail sections inside a brushed silver window. The Source list and album labels use compact, plainly organized rows."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "188e5dd4943a1660c595036dfde5c479e9a585841d6b48f57259e534445ab51a"
+    },
+    {
+      "artifact_id": "wa09",
+      "record_id": "wa09-view",
+      "title": "Finder column view",
+      "creator": "Apple Computer software team",
+      "date_or_edition": "2001, Mac OS X 10.0.4",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/mac-os-x",
+      "media_url": "https://www.versionmuseum.com/images/operating-systems/mac-os-x/mac-os-x%5E2001%5E10.0-cheetah-finder-column-view.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1725 × 971",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Gray striping around a white three-column Finder, a jelly red window-close control on About This Mac and translucent blue volume and folder icons are desktop Aqua details."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "4fbecef3e16f4a3dec54672eb5a902f388cf15738fc26d91fa61ff65d572cb7f"
+    },
+    {
+      "artifact_id": "wa10",
+      "record_id": "wa10-view",
+      "title": "QuickTime Player channel browser",
+      "creator": "Apple Computer software team",
+      "date_or_edition": "2001, Mac OS X 10.0",
+      "place": "United States publisher",
+      "reproduction_credit": "Version Museum",
+      "source_url": "https://www.versionmuseum.com/history-of/mac-os-x",
+      "media_url": "https://www.versionmuseum.com/images/operating-systems/mac-os-x/mac-os-x%5E2001%5E10.0-cheetah-quicktime-player.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "800 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The elliptical brushed transport face holds recessed circular controls and a pinstriped, two-tab shelf. The tiles above show labeled channel brands."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Version Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "a88abfdf32e7ba3fb8bd6bd682bd94679a2164b93f336095b276a282c514bf9b"
+    },
+    {
+      "artifact_id": "flickr-ludicorp",
+      "record_id": "flickr04-museum0-view",
+      "title": "Flickr early homepage",
+      "creator": "Ludicorp, site publisher",
+      "date_or_edition": "June 4, 2004 archive",
+      "place": "Canadian publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/gallery/flickr-2004",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/timeline/flickr/flickr-2004.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "990 × 950",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A white highlight and dark outline give the small magenta GO control depth beside the screen-name field. Faint pink rules bound the feature list and editor’s photos. The right column connects the account invitation and example contributions. BETA appears above the wordmark."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "bee93e2e255d9b3b58021dd92c372a5c0a7b054939d47faebaefd467a048be0a",
+      "archive_capture_url": "https://web.archive.org/web/20040604214140/http://flickr.com:80/"
+    },
+    {
+      "artifact_id": "linkedin-home",
+      "record_id": "linkedin04-museum0-view",
+      "title": "LinkedIn invitation homepage",
+      "creator": "LinkedIn, site publisher",
+      "date_or_edition": "2004 archive",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/gallery/linkedin-2004",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/timeline/linkedin/linkedin-2004.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "830 × 840",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A gold raised Join today button sits beneath the description of connections and above a success account. The small blue Sign In button occupies a separate left-rail module. Round awards and the rectangular privacy seal use separate treatments."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "19af072e51a4e4aca08af99f537f31c936ea45553f6d8294bbaecc58739e4016"
+    },
+    {
+      "artifact_id": "digg-v3",
+      "record_id": "digg06-view",
+      "title": "Digg story lists",
+      "creator": "Digg, site publisher",
+      "date_or_edition": "2006–2009, directory captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/digg",
+      "media_url": "https://www.pagerewind.com/digg/img/2006.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Each story pairs a shaded yellow vote total with a blue voting link beneath. The rectilinear blue header is heavier than the white reading rows. The archive date behind this locator is October 17, 2006."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "49fc78aed8f0fe3ad444f1853f176a04e8dce68948c9c3a98c116ee8b8ea6bab",
+      "archive_capture_url": "https://web.archive.org/web/20061017131834/http://www.digg.com/"
+    },
+    {
+      "artifact_id": "digg-v3",
+      "record_id": "digg07-view",
+      "title": "Digg story lists",
+      "creator": "Digg, site publisher",
+      "date_or_edition": "2006–2009, directory captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/digg",
+      "media_url": "https://www.pagerewind.com/digg/img/2007.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The yellow vote pair stays with each story. A distinct Submit a New Story link sits in the green topic rail, while a right-side top-ten list shows yellow numeric counters independently of the main voting controls."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "9cb19b071e0711f38d07888e6dc640c42c5ecd3f26f4ee2bb676e33c78482419",
+      "duplicate_of": "digg06-view"
+    },
+    {
+      "artifact_id": "digg-v3",
+      "record_id": "digg09-view",
+      "title": "Digg story lists",
+      "creator": "Digg, site publisher",
+      "date_or_edition": "2006–2009, directory captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/digg",
+      "media_url": "https://www.pagerewind.com/digg/img/2009.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same vote relationship survives in the revised masthead and account navigation. Small sharing and burial actions join a separate metadata line."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "68ea0e4f23a8ff3422126c2ff4b82ee88bc703b01621d1ded673f48303851a4d",
+      "duplicate_of": "digg06-view"
+    },
+    {
+      "artifact_id": "youtube-early",
+      "record_id": "youtube05-museum0-view",
+      "title": "YouTube early home layouts",
+      "creator": "YouTube team, site publisher",
+      "date_or_edition": "2005, two published interfaces preserved",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/gallery/youtube-2005",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/timeline/youtube/youtube-2005.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "830 × 790",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An underlined blue Upload Your Videos link has no shiny button face, even though the logo has a red highlight. Plain link tags and a gray tray surround community clips."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "07a149695db09d3c44bf3bbe4dce6b802adc8f399bc02edd51eaa693c5a60078",
+      "archive_capture_url": "https://web.archive.org/web/20050701000942/http://www.youtube.com:80/"
+    },
+    {
+      "artifact_id": "youtube-early",
+      "record_id": "youtube05-museum1-view",
+      "title": "YouTube early home layouts",
+      "creator": "YouTube team, site publisher",
+      "date_or_edition": "2005, two published interfaces preserved",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/gallery/youtube-2005",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen-others/2005/youtube-2005-08.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "830 × 1940",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Gray shaded rows contain clip details, while underlined Upload and Share links sit above them. The right-hand free signup invitation is a blue underlined link in a pale yellow rectangle."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "784063a583e8b5ad6afb1023d4c4f6629b16e067aeb1a5d46025a7a29a1a6f4d",
+      "duplicate_of": "youtube05-museum0-view"
+    },
+    {
+      "artifact_id": "youtube-2007",
+      "record_id": "youtube07-museum0-view",
+      "title": "YouTube blue-tab edition",
+      "creator": "YouTube team, site publisher",
+      "date_or_edition": "2007 site edition",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/youtube-2007",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/timeline/youtube/youtube-2007.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 2000",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The small round silver Upload icon ends the pale blue tab row. Quiet white reading rows leave the upload link, contribution credits and star ratings distinct. A glossy blue campaign badge sits lower in the right column."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "2751f0e704abb8e7f10a6706430b3eb98951f0d077754cfc06e652fd695569f2",
+      "archive_capture_url": "https://web.archive.org/web/20070829182846/http://youtube.com/"
+    },
+    {
+      "artifact_id": "youtube-2007",
+      "record_id": "youtube07-museum1-view",
+      "title": "YouTube blue-tab edition",
+      "creator": "YouTube team, site publisher",
+      "date_or_edition": "2007 site edition",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/youtube-2007",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen-others/youtube-2007-02.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 1550",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The Videos tab and the same silver Upload icon remain visible on the browse grid. Clip titles, view counts and categories use ordinary dark text and blue link roles."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "2f75f151f592ad390f45d43764868b7c7c22bdd79ec5b24e041b49a42dc11631",
+      "duplicate_of": "youtube07-museum0-view"
+    },
+    {
+      "artifact_id": "youtube-2008",
+      "record_id": "youtube08-museum0-view",
+      "title": "YouTube gold Upload edition",
+      "creator": "YouTube team, site publisher",
+      "date_or_edition": "2008 site edition",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/youtube-2008",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/timeline/youtube/youtube-2008.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "990 × 1860",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The upper-right gold Upload split control has a bright edge and warmer fill than the neighboring blue Search and silver navigation. The list of contributed clips and red ratings stays on white."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "b5278505b29c739f6b45f4e236c3a1239f744a691a2a8d51101d8dcf2a9bb951",
+      "archive_capture_url": "https://web.archive.org/web/20081215042540/http://www.youtube.com/"
+    },
+    {
+      "artifact_id": "youtube-2008",
+      "record_id": "youtube08-museum1-view",
+      "title": "YouTube gold Upload edition",
+      "creator": "YouTube team, site publisher",
+      "date_or_edition": "2008 site edition",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/youtube-2008",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen-others/2008/youtube-2008-02.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "990 × 1560",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same gold action persists above the later edition’s video grid. The secondary content tabs and category links stay visually quieter. The split marker is visible but unclicked."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "385ee3df5e430a07bb729d2062f92e1cc3bbef6a82b9e3c53914f58225ae060e",
+      "duplicate_of": "youtube08-museum0-view"
+    },
+    {
+      "artifact_id": "myspace-home",
+      "record_id": "myspace08-museum0-view",
+      "title": "MySpace publisher homepage",
+      "creator": "MySpace, site publisher",
+      "date_or_edition": "October 26, 2008 archive",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/myspace-in-2008",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/timeline/myspace/myspace-2008.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1010 × 1320",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Gold Log In and Sign Up buttons use related shading. The login form has dark blue tabs, and the lower signup explainer describes upload and profile tasks in a separate box. The red campaign action visibly competes with those account actions."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "5d605c3cc8acf57658cb09c0188513eb0f3c28c5a5bd257b5c072258c9bac7a6",
+      "archive_capture_url": "https://web.archive.org/web/20081026003919/http://www.myspace.com/"
+    },
+    {
+      "artifact_id": "vimeo-participation",
+      "record_id": "vimeo08-museum0-view",
+      "title": "Vimeo themed homepage",
+      "creator": "Vimeo / Connected Ventures web team",
+      "date_or_edition": "2007–2009 homepage family",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/vimeo-in-2008",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2008/vimeo-2008.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1010 × 1425",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A compact amber Join now button ends the top account strip. Dark player and carousel panels with green comment bubbles occupy a blue sky and a landscape footer. The player box is black in the museum capture."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum and UX Timeline. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "0efc297f6860bb96c7724a342437451b8b241a13b36b2fb044311259588b093a",
+      "archive_capture_url": "https://web.archive.org/web/20080901214101/http://vimeo.com/"
+    },
+    {
+      "artifact_id": "vimeo-participation",
+      "record_id": "vim08-view",
+      "title": "Vimeo themed homepage",
+      "creator": "Vimeo / Connected Ventures web team",
+      "date_or_edition": "2007–2009 homepage family",
+      "place": "United States publisher",
+      "reproduction_credit": "UX Timeline",
+      "source_url": "https://uxtimeline.com/vimeo.html",
+      "media_url": "https://uxtimeline.com/img/vimeo/2008_vimeo_home.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1000 × 993",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Same sign-up strip, landscape and dark player as the museum capture with different featured clips and an explicit player error. This is another view of the same 2008 design."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum and UX Timeline. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "a7ed2d4494be022fbde2e7c745ab5327b27f92ed0deea8a96f284ffc39a8da17",
+      "duplicate_of": "vimeo08-museum0-view"
+    },
+    {
+      "artifact_id": "vimeo-participation",
+      "record_id": "vim09-view",
+      "title": "Vimeo themed homepage",
+      "creator": "Vimeo / Connected Ventures web team",
+      "date_or_edition": "2007–2009 homepage family",
+      "place": "United States publisher",
+      "reproduction_credit": "UX Timeline",
+      "source_url": "https://uxtimeline.com/vimeo.html",
+      "media_url": "https://uxtimeline.com/img/vimeo/2009_vimeo_home.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1000 × 1539",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The rounded lime signup action moves into the reading pane beside the welcome copy, while the illustrated sun and terrain span the page and show through the lower white fade. Playback remains unavailable in this still."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum and UX Timeline. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "c857da9e71aed3bc7a43b1abfd6b3e0dd91b61fbfce75ac14e238febb7ce978a",
+      "duplicate_of": "vimeo08-museum0-view"
+    },
+    {
+      "artifact_id": "vimeo-participation",
+      "record_id": "vim07-view",
+      "title": "Vimeo themed homepage",
+      "creator": "Vimeo / Connected Ventures web team",
+      "date_or_edition": "2007–2009 homepage family",
+      "place": "United States publisher",
+      "reproduction_credit": "UX Timeline",
+      "source_url": "https://uxtimeline.com/vimeo.html",
+      "media_url": "https://uxtimeline.com/img/vimeo/2007_vimeo_home.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1000 × 1289",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The earlier version puts white account inputs inside a landscape panel with a small blue finish action. A white inbox card and a lime first-upload module sit beneath it."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum and UX Timeline. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "e62059ced78b852c9ec8eee116235f985153551d430b8ff682d753bfe38c80bc",
+      "duplicate_of": "vimeo08-museum0-view"
+    },
+    {
+      "artifact_id": "vimeo-early",
+      "record_id": "vim05-view",
+      "title": "Vimeo early pages",
+      "creator": "Jakob Lodwick and Zach Klein, Connected Ventures",
+      "date_or_edition": "2005–2006 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "UX Timeline",
+      "source_url": "https://uxtimeline.com/vimeo.html",
+      "media_url": "https://uxtimeline.com/img/vimeo/2005_vimeo_home_v3.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1000 × 2027",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A flat orange create-account link sits in the body. The clip grid and orange community links carry the publishing task. The archived thumbnails mostly show placeholders."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and UX Timeline. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "982fb23ceacd098f163a344413b4b03c5ac60867ea9570bf3740756caab315f8"
+    },
+    {
+      "artifact_id": "vimeo-early",
+      "record_id": "vim06-view",
+      "title": "Vimeo early pages",
+      "creator": "Jakob Lodwick and Zach Klein, Connected Ventures",
+      "date_or_edition": "2005–2006 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "UX Timeline",
+      "source_url": "https://uxtimeline.com/vimeo.html",
+      "media_url": "https://uxtimeline.com/img/vimeo/2006_vimeo_home.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1000 × 1248",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A large dark Sign up label sits on a saturated turquoise area. The photos and clip activity are visible below; the video area only shows a loading graphic."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and UX Timeline. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "5bf866a007503cf8d7bb30a6f8851cf0fa333e2db3ecb1030bd5d7c3121d6a56",
+      "duplicate_of": "vim05-view"
+    },
+    {
+      "artifact_id": "wordpress-home",
+      "record_id": "wp08-view",
+      "title": "WordPress.com publishing homepage",
+      "creator": "Automattic site team",
+      "date_or_edition": "2007–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/wordpress",
+      "media_url": "https://www.pagerewind.com/wordpress/img/2008.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The teal, rounded, raised signup button stands inside a pale welcome strip above white lanes of posts and tags. Labels and member content remain legible without shine."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "0dc3f2d61ac57bc1ecb0d7072939de3bf55ac8f38cbe6f4e6138f52f6510b0c8"
+    },
+    {
+      "artifact_id": "wordpress-home",
+      "record_id": "wp09-view",
+      "title": "WordPress.com publishing homepage",
+      "creator": "Automattic site team",
+      "date_or_edition": "2007–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/wordpress",
+      "media_url": "https://www.pagerewind.com/wordpress/img/2009.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A blue, lightly raised signup button replaces the teal treatment on a pale yellow band. The left and right utility rails move relative to the community post area."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "056798ef02553b39e4ff13da4d4bf8c20e66f06bcd28479e869cf01cb3009cbd",
+      "duplicate_of": "wp08-view"
+    },
+    {
+      "artifact_id": "wordpress-home",
+      "record_id": "wp07-view",
+      "title": "WordPress.com publishing homepage",
+      "creator": "Automattic site team",
+      "date_or_edition": "2007–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/wordpress",
+      "media_url": "https://www.pagerewind.com/wordpress/img/2007.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A smaller round-edged blue invitation sits by a highlighted featured post and the tag cloud. The masthead shares its upper-to-lower blue tonal change."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "8a587f0861fd5523396b3e28474ca5f45577bb59ff83401288d9c54fa9f58a92",
+      "duplicate_of": "wp08-view",
+      "archive_capture_url": "https://web.archive.org/web/20070616074154/http://wordpress.com/"
+    },
+    {
+      "artifact_id": "wordpress-early",
+      "record_id": "wp05-view",
+      "title": "WordPress.com earlier publishing homepage",
+      "creator": "WordPress.com site team",
+      "date_or_edition": "November 24, 2005 archive",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/wordpress",
+      "media_url": "https://www.pagerewind.com/wordpress/img/2005.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The blue squared start-blog control is separated from a serif promise and from an underlined list of other blogs. The weak card shadow gives little evidence of reflective control treatment."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "f33fd5f4cecf122ce05ffbe1234c922396bad0f292f3ebac9e35c23d23409c88",
+      "archive_capture_url": "https://web.archive.org/web/20051124044503/https://wordpress.com/"
+    },
+    {
+      "artifact_id": "tumblr-home",
+      "record_id": "tum09-view",
+      "title": "Tumblr start-posting homepage",
+      "creator": "Tumblr site team",
+      "date_or_edition": "June 19, 2009 archive",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/tumblr",
+      "media_url": "https://www.pagerewind.com/tumblr/img/2009.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A light, raised rounded Start posting button anchors the lime account panel against a dark blue field. White speech-card rows below show posts. A dark surrounding palette can support the invitation."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "95f4ec027d4748bd12294be620c6b21c8b23fda7c6d145695a703db642b3528a",
+      "archive_capture_url": "https://web.archive.org/web/20090619000051/http://www.tumblr.com/"
+    },
+    {
+      "artifact_id": "tumblr-links",
+      "record_id": "tum07-view",
+      "title": "Tumblr launch pages",
+      "creator": "David Karp / Tumblr site team",
+      "date_or_edition": "2007–2008 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/tumblr",
+      "media_url": "https://www.pagerewind.com/tumblr/img/2007.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Three oversized underlined links share the same emphasis above examples. The white panel is rounded, but the action faces are plain links."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "f614c30fef028767b7d46276b9003dc7c3bf781577b8422e41b692fdac7db19a",
+      "archive_capture_url": "https://web.archive.org/web/20070203054155/http://www.tumblr.com/"
+    },
+    {
+      "artifact_id": "tumblr-links",
+      "record_id": "tum08-view",
+      "title": "Tumblr launch pages",
+      "creator": "David Karp / Tumblr site team",
+      "date_or_edition": "2007–2008 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/tumblr",
+      "media_url": "https://www.pagerewind.com/tumblr/img/2008.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The small native-looking Start posting control sits inside a gray inset form beside plain copy. There is an unexplained empty panel above."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "b57d7977590be68f148376752c0f4efaceab0833a5dce0b3428c641aef14295d",
+      "duplicate_of": "tum07-view",
+      "archive_capture_url": "https://web.archive.org/web/20081102052516/http://www.tumblr.com/"
+    },
+    {
+      "artifact_id": "twitter-early",
+      "record_id": "wd-twitter06-view",
+      "title": "Twitter public-updates homepage",
+      "creator": "Obvious, publisher of Twitter",
+      "date_or_edition": "2006–2007 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum and PageRewind",
+      "source_url": "https://www.webdesignmuseum.org/gallery/twitter-2006",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/timeline/twitter/twitter-2006.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "830 × 790",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A cyan cloud field frames real public-update examples in a white panel. The right-rail Join for Free link is underlined and yellow-highlighted, without a molded button face. The authoring example is embedded content and its steps were not exercised."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "48095a886fa744fdbb34549ad5b074e20c8c1797ef3c51845ed7ddac986a004f"
+    },
+    {
+      "artifact_id": "twitter-early",
+      "record_id": "tw06-view",
+      "title": "Twitter public-updates homepage",
+      "creator": "Obvious, publisher of Twitter",
+      "date_or_edition": "2006–2007 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum and PageRewind",
+      "source_url": "https://www.pagerewind.com/twitter",
+      "media_url": "https://www.pagerewind.com/twitter/img/2006.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same invitation copy and lime sign-in rail appear on a white background. An empty embedded area and blurred posts limit this view."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "757d45bb6c3b2e3adc7c4ca1a9c2fff03d27793367f8a8aa1518cea5203aafc2",
+      "duplicate_of": "wd-twitter06-view"
+    },
+    {
+      "artifact_id": "twitter-early",
+      "record_id": "tw07-view",
+      "title": "Twitter public-updates homepage",
+      "creator": "Obvious, publisher of Twitter",
+      "date_or_edition": "2006–2007 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum and PageRewind",
+      "source_url": "https://www.pagerewind.com/twitter",
+      "media_url": "https://www.pagerewind.com/twitter/img/2007.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Aqua cloud artwork and lime signup rail survive, with the same yellow-highlighted link. The public updates are blurred in this archive rendition."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "5e387e4a7a958fdb9b077d09e269045bef5e13609ed9a461036df444bcff912d",
+      "duplicate_of": "wd-twitter06-view"
+    },
+    {
+      "artifact_id": "twitter-later",
+      "record_id": "tw08-view",
+      "title": "Twitter illustrated signup homepage",
+      "creator": "Twitter site team",
+      "date_or_edition": "2008–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/twitter",
+      "media_url": "https://www.pagerewind.com/twitter/img/2008.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A green rectangular Join action sits below an explanation and stylized example posts. The blue bird-and-cloud decoration and separate red video action share the upper panel. The register depends more on color and placement than on surface sheen."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "eafa02881c2fc04e7e2b7a6471e22d26170c773551061a47e7fc7985e096d8d7"
+    },
+    {
+      "artifact_id": "twitter-later",
+      "record_id": "tw09-view",
+      "title": "Twitter illustrated signup homepage",
+      "creator": "Twitter site team",
+      "date_or_edition": "2008–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/twitter",
+      "media_url": "https://www.pagerewind.com/twitter/img/2009.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The call to join and sign-in remain separated with the same introductory illustration. The press quotes change and the white panel becomes shorter."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "dff13a0645b5ab12cb9329bc0423a64403db398d017605c6c167ad00e08c1afc",
+      "duplicate_of": "tw08-view"
+    },
+    {
+      "artifact_id": "facebook-home",
+      "record_id": "fb04-view",
+      "title": "Facebook directory entrance",
+      "creator": "Thefacebook / Facebook site team",
+      "date_or_edition": "2004–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/facebook",
+      "media_url": "https://www.pagerewind.com/facebook/img/2004.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The dark-blue banner and thin-rule frame contain two small blue login/register groups in a campus directory. It is already participatory, with little authored surface depth on the actions."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "44ab327f95aa2538f20297adc0cbf53353030b4e1c91649322a27093237456f1",
+      "archive_capture_url": "https://web.archive.org/web/20040212031928/http://www.thefacebook.com/"
+    },
+    {
+      "artifact_id": "facebook-home",
+      "record_id": "fb06-view",
+      "title": "Facebook directory entrance",
+      "creator": "Thefacebook / Facebook site team",
+      "date_or_edition": "2004–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/facebook",
+      "media_url": "https://www.pagerewind.com/facebook/img/2006.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The later school directory still uses small blue actions and a compact bordered explanation. The right-column text changes before the later split-field design."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "699232ea80bd6f22e8a616f5ec886128badc0301d37980ec95b76ce558a5853b",
+      "duplicate_of": "fb04-view"
+    },
+    {
+      "artifact_id": "facebook-home",
+      "record_id": "fb08-view",
+      "title": "Facebook directory entrance",
+      "creator": "Thefacebook / Facebook site team",
+      "date_or_edition": "2004–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/facebook",
+      "media_url": "https://www.pagerewind.com/facebook/img/2008.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The right signup card pairs a small green Sign Up control with its input stack. A separate left-hand login box and benefits list give each account path its own home."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "2791463bc804f882efc9fd89657d820c8cddbab5e7a13ae513751556a69f82d4",
+      "duplicate_of": "fb04-view",
+      "archive_capture_url": "https://web.archive.org/web/20080730222457/http://www.facebook.com/"
+    },
+    {
+      "artifact_id": "facebook-home",
+      "record_id": "fb09-view",
+      "title": "Facebook directory entrance",
+      "creator": "Thefacebook / Facebook site team",
+      "date_or_edition": "2004–2009 captures",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/facebook",
+      "media_url": "https://www.pagerewind.com/facebook/img/2009.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The blue-gray gradient belongs to the shared scene, containing a network diagram and signup inputs. The small green Sign Up control remains relatively flat alongside those inputs."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "59486d3a9d8fd47443ef81a478baeb8e668f708d9b2fe90b0928c8aeddfe12bd",
+      "duplicate_of": "fb04-view"
+    },
+    {
+      "artifact_id": "reddit-first",
+      "record_id": "red05-view",
+      "title": "Reddit early front page",
+      "creator": "Reddit site team",
+      "date_or_edition": "July 25, 2005 archive",
+      "place": "United States publisher",
+      "reproduction_credit": "PageRewind",
+      "source_url": "https://www.pagerewind.com/reddit",
+      "media_url": "https://www.pagerewind.com/reddit/img/2005.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "960 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Submissions use repeated gray arrows, rankings and blue title links on thin white rows. The side login uses a simple native-looking button. Voting remains legible without molded control depth."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and PageRewind. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "baab2195166cc5b77042eb0f2eb9a731b2b48708b7dfa3127c706c6cff3931ed",
+      "archive_capture_url": "https://web.archive.org/web/20050725010627/http://reddit.com/"
+    },
+    {
+      "artifact_id": "delicious-bookmarks",
+      "record_id": "delicious05-museum0-view",
+      "title": "Delicious social bookmarks",
+      "creator": "Joshua Schachter / Delicious site team",
+      "date_or_edition": "December 20, 2005 archive",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/gallery/delicious-in-2005",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2005/delicious-2005.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1020 × 1880",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Flat recent and popular columns explain public bookmarking through a labeled example. Search and register use small native-looking buttons. Underlined links and tall lists organize the work."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "d007414f07f5ce31446e7180f8cbbdb90404b3ed0cf3f187d7c28400bf1971d6",
+      "archive_capture_url": "https://web.archive.org/web/20051220080305/http://del.icio.us/"
+    },
+    {
+      "artifact_id": "highrise-plans",
+      "record_id": "highrisea-view",
+      "title": "Highrise signup chart",
+      "creator": "Jason Fried and Jamie (credited by Fried), 37signals",
+      "date_or_edition": "December 2008 launch and revision",
+      "place": "United States publisher",
+      "reproduction_credit": "Signal v. Noise (37signals)",
+      "source_url": "https://signalvnoise.com/posts/1496-design-decisions-the-new-highrise-signup-chart",
+      "media_url": "https://signalvnoise.com/assets/svn/images/hr-signup-post/revision-small.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "530 × 331",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Green raised Sign Up controls conclude each plan. The pale yellow middle plan sits a little taller and carries a larger button, while the price and terms sit on separate plain fields."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Signal v. Noise (37signals). Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "603fc233e018ec117308ce3cc5932621c84dd0860d0b3acac4c922739f2a761c"
+    },
+    {
+      "artifact_id": "highrise-plans",
+      "record_id": "highrise-view",
+      "title": "Highrise signup chart",
+      "creator": "Jason Fried and Jamie (credited by Fried), 37signals",
+      "date_or_edition": "December 2008 launch and revision",
+      "place": "United States publisher",
+      "reproduction_credit": "Signal v. Noise (37signals)",
+      "source_url": "https://signalvnoise.com/posts/1496-design-decisions-the-new-highrise-signup-chart",
+      "media_url": "https://signalvnoise.com/assets/svn/images/hr-signup-post/launch-small.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "530 × 348",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Four baseline-aligned green Sign Up controls close four columns. An orange coupon and highlighted differences appear above, with no raised central recommendation yet."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Signal v. Noise (37signals). Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "7c137d49303434a8c74b8b933d752b39240d9478bda092167bb0f75320012526",
+      "duplicate_of": "highrisea-view"
+    },
+    {
+      "artifact_id": "37signals-account",
+      "record_id": "form09-view",
+      "title": "37signals shared signup form",
+      "creator": "Jason Fried, Jamie and 37signals team",
+      "date_or_edition": "August 2009 redesign and prior comparison",
+      "place": "United States publisher",
+      "reproduction_credit": "Signal v. Noise (37signals)",
+      "source_url": "https://signalvnoise.com/posts/1867-design-decisions-new-signup-form",
+      "media_url": "https://37assets.37signals.com/svn/signup-design-after.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "530 × 674",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A green raised Create my account button sits below actual fields and trial terms. A gold seal and handwriting sit in the reassurance rail, outside the field and submit reading order."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Signal v. Noise (37signals). Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "5c23d9999e3be8c1a75ac994da41ae9130a0de2c972d1d17b6fb1905ff6b37cd"
+    },
+    {
+      "artifact_id": "37signals-account",
+      "record_id": "form09a-view",
+      "title": "37signals shared signup form",
+      "creator": "Jason Fried, Jamie and 37signals team",
+      "date_or_edition": "August 2009 redesign and prior comparison",
+      "place": "United States publisher",
+      "reproduction_credit": "Signal v. Noise (37signals)",
+      "source_url": "https://signalvnoise.com/posts/1867-design-decisions-new-signup-form",
+      "media_url": "https://37assets.37signals.com/svn/signup-design-before.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "530 × 1177",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The previous form puts longer instructions into more panels. The checkbox and final button sit within a green outlined review block. The capture alone cannot establish why the button looks gray."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Signal v. Noise (37signals). Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "79cd8875cc9e16ecb84a8627327f8c3bcdd2019b40a2bf217dbb970654996d3e",
+      "duplicate_of": "form09-view"
+    },
+    {
+      "artifact_id": "campfire-tour",
+      "record_id": "campfire-view",
+      "title": "Campfire pre-release tour",
+      "creator": "Jason Fried and 37signals team",
+      "date_or_edition": "February 10, 2006 creator recording and tour still",
+      "place": "United States publisher",
+      "reproduction_credit": "Signal v. Noise (37signals)",
+      "source_url": "https://signalvnoise.com/archives2/campfire_screen_shot_and_movie",
+      "media_url": "https://signalvnoise.com/assets/svn/images/campfireshot.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "860 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An annotated chat screenshot shows a pale transcript, colored message rows, a dark blue tab bar and a plain-looking rounded Send message control. The bright green guide lines belong to the annotation."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Signal v. Noise (37signals). Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "1c66bc913cf2312b544e3ac69f7649d20ab8467ce884bf98c15f89106997ec5e"
+    },
+    {
+      "artifact_id": "campfire-tour",
+      "record_id": "campfiremovie-view",
+      "title": "Campfire pre-release tour",
+      "creator": "Jason Fried and 37signals team",
+      "date_or_edition": "February 10, 2006 creator recording and tour still",
+      "place": "United States publisher",
+      "reproduction_credit": "Signal v. Noise (37signals)",
+      "source_url": "https://signalvnoise.com/archives2/campfire_screen_shot_and_movie",
+      "media_url": "https://signalvnoise.com/assets/svn/images/campfiretranscripts.mov",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "resolution": "690 × 552",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The decoded recording shows a chat at 00:00, Files & Transcripts by 00:09, an additional white loading window at 00:18, a dated transcript by 00:33, another at 00:50 and a loading then settled transcript around 01:07 and 01:17. A near-white reading plane and tab hierarchy persist. This is seek-sampled source playback, without response-time or easing measurements."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Signal v. Noise (37signals). Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "2b0a1427565724aa75b9705f6118568eab389acea41728df793200972199b922",
+      "duplicate_of": "campfire-view",
+      "timestamps": [
+        "00:00–00:09, chat and transcript index",
+        "00:18–00:33, new window and dated transcript",
+        "00:50–01:17, different date, later loading and settled state"
+      ]
+    },
+    {
+      "artifact_id": "flickr-preview",
+      "record_id": "flickr08-home-view",
+      "title": "Flickr account homepage preview",
+      "creator": "Flickr team (Yahoo), first-party blog",
+      "date_or_edition": "September 10, 2008 preview",
+      "place": "Flickr publisher",
+      "reproduction_credit": "Flickr Blog / WordPress image proxy",
+      "source_url": "https://blog.flickr.net/en/2008/09/10/sneak-preview/",
+      "media_url": "https://i0.wp.com/us.i1.yimg.com/us.yimg.com/i/ww/news/2008/09/10/homepage.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "300 × 378",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The article's 300 px-wide published screenshot preserves white reading space, photo/contacts/groups blocks and a visible Upload Photos & Videos link. Fine control finish is indeterminate at this scale."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Flickr Blog / WordPress image proxy. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "8e67c71f1f02c04723df691a02823e22d6cc7c1e95e3a97a22f261e7b9e424f3"
+    },
+    {
+      "artifact_id": "ithaca-portal",
+      "record_id": "ithaca08-view",
+      "title": "MyHome at Ithaca widgets",
+      "creator": "Matt Modrowski, project lead, Ithaca College",
+      "date_or_edition": "2008 release, May 2009 content visible",
+      "place": "Ithaca, New York",
+      "reproduction_credit": "creator case study",
+      "source_url": "https://mattmodrowski.com/projects/ithaca/",
+      "media_url": "https://mattmodrowski.com/images/myhome_2_full@2x.8b4f1e3a.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "3568 × 1274",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The published widget comparison shows colored shallow-gradient headers and a glossy silver Search control above pale rows. The parts organize campus tools, though the view is a set of components, not a site viewport. The scrollbar resembles operating-system chrome."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and creator case study. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "63d944e2796516c4e343d9197cb27c599b12bbb55e21202bf4d85131128c00a7"
+    },
+    {
+      "artifact_id": "swift-3d",
+      "record_id": "wd-swift-view",
+      "title": "Swift 3D v3 product interface",
+      "creator": "Electric Rain, site publisher",
+      "date_or_edition": "2002",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/swift-3d-2002",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/swift-3d-2002.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "830 × 630",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A chamfered lime casing, bright rims, shadow and silver inset enclose the product range. Technical display lettering sits above compact explanations. This is the #151 Y2K comparison, with depth organizing the whole product series."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "adjacent-gloss",
+      "sha256": "5c0e4aa59f09d7915292719675c670c8e462595b491f8301452c9518a97edaa0"
+    },
+    {
+      "artifact_id": "wishlistr",
+      "record_id": "wishlistr07-museum0-view",
+      "title": "Wishlistr homepage",
+      "creator": "Digital Venues, design and publishing credit on the page",
+      "date_or_edition": "December 6, 2007 archive",
+      "place": "Production location unconfirmed",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/wishlistr-in-2007",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/wishlistr-2007.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "980 × 1670",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A pale blue-edged silver pill with an arrow marks signup beside the sharing promise. The lower public-list search repeats the pill construction. Dark masthead, plain copy columns and embedded product screenshot thumbnails do different work. The thumbnails are not independent inspected works."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "e39457a919cefe90dd074c8606ebba6cad38138f156cbb0e53bc1f1666de6109",
+      "archive_capture_url": "https://web.archive.org/web/20071206122204/http://www.wishlistr.com/"
+    },
+    {
+      "artifact_id": "standout-jobs",
+      "record_id": "standout07-museum0-view",
+      "title": "Standout Jobs preview",
+      "creator": "Standout Jobs, site publisher",
+      "date_or_edition": "October 2, 2007 archive",
+      "place": "Canadian publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/standout-jobs-in-2007",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/standoutjobs-2007.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "980 × 1650",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two shiny rectangular contact tiles distinguish hiring and videography on the orange announcement band. The role-labeled video thumbnails stay in an ordinary grid beneath. The corner ribbon explicitly says Preview."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "evidence_role": "period-gloss",
+      "sha256": "1836828afc7d6bc900052272face4bf00c8fc2e3820bfee3e018a72fd1723020",
+      "archive_capture_url": "https://web.archive.org/web/20071002070111/http://standoutjobs.com/"
+    },
+    {
+      "artifact_id": "aviary-preview",
+      "record_id": "aviary07-museum0-view",
+      "title": "Aviary early bird invitations",
+      "creator": "Aviary / Worth1000 site team",
+      "date_or_edition": "2007 capture",
+      "place": "United States publisher",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/aviary-in-2007",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/aviary-2007.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "1080 × 995",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A rendered bird scene, blue atmospheric framing and a rounded reflective invitation panel give the entire site a setting. The Request invitation control is a small native-looking button. The visual weight primarily belongs to the scene and container."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "fba5376edf7ed3b939654e3cb8d1ad52d6ba6dc9cd2cdb04d3ffd2aa54c9d4a9",
+      "archive_capture_url": "https://web.archive.org/web/20071101071757/http://a.viary.com/"
+    },
+    {
+      "artifact_id": "stumbleupon-preview",
+      "record_id": "stumble05-museum0-view",
+      "title": "StumbleUpon homepage",
+      "creator": "StumbleUpon site team",
+      "date_or_edition": "November 30, 2005 archive",
+      "place": "Production location unconfirmed",
+      "reproduction_credit": "Web Design Museum",
+      "source_url": "https://www.webdesignmuseum.org/all-websites/stumbleupon-in-2005",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2005/stumbleupon-2005.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "resolution": "830 × 600",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A large green and blue round reflective logo sits beside a relatively plain white Join Now action. Screenshot thumbnails and an illustrated browser toolbar surround the account proposition. The site separates the shiny brand from the modest action."
+        }
+      ],
+      "handling": "Terms for public display, crop, download and production reuse unconfirmed on 2026-12-08. Cite the original maker and Web Design Museum. Link and analyze only.",
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "evidence_role": "period-comparison",
+      "sha256": "95a748cb63acd9a2d3d4343801df32ec63006365a32cb70f50e29515abd8ccce",
+      "archive_capture_url": "https://web.archive.org/web/20051130104431/http://www.stumbleupon.com/"
+    }
+  ]
+}

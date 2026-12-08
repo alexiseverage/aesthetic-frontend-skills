@@ -14,57 +14,59 @@ subsets: []
 
 ## Scope
 
-Used-Future / Lived-In Sci-Fi Weathering is a material doctrine for making speculative technology look repaired, grimy, and used rather than pristine. Use it when a futuristic interface, prop, shell, or environment needs a history of maintenance and wear. It is not a license to copy any franchise armor, spaceship, faction, or symbol.
+Used-future weathering makes speculative equipment look still in service after somebody has used, exposed or changed it. Start with a coherent shape that communicates what belongs together. Put the history where it helps explain the object, for example at the edge where a casing opens, the lower recess exposed to dirt, or the joint between a replacement and its older neighbors.
 
-Evidence is limited and textual, centered on the documented "used future" / "used universe" discourse around production design. Treat named franchises and artists as provenance context only.
+In Ralph McQuarrie’s Falcon hangar painting, dark marks and recesses sit below the round hatch beside much quieter plates. Compare those two scales of detail with the film’s impound hangar frame. The bright cryochamber in *Alien* is a valid exception inside an otherwise used-looking ship. The [research profile](../../../knowledge/aesthetics/used-future-weathering.md) compares the images and records what is painted, photographed or attributed. Do not infer that an apparent patch proves a particular repair.
 
 ## 7-Dimension Profile
 
-**Palette**: Muted earth and metal tones: dirty whites, warm grays, oxidized browns, faded paint, oil-dark blacks, and restrained amber, red, or blue utility accents. Bright clean sci-fi primaries should be rare warning or status marks, not the base palette.
+**Palette**: Set a calm base field and let small changes in value, finish or hue separate modules. A bright industrial finish is possible. Reserve strong contrast for live content and controls, and do not depend on color alone for state.
 
-**Type**: Utilitarian stencil lettering, serial numbers, hazard labels, worn service markings, engraved IDs, small industrial sans text, and rubbed-off decals. Polished futuristic display faces undermine the sense of maintained equipment.
+**Type**: Put equipment identifiers near their housings, and use a separate, legible treatment for current state. An industrial sans or monospace ID can serve that role. Stencils and distressed lettering are optional, not historical requirements.
 
-**Texture**: Carbon scoring, chipped paint, grime accumulation, worn edges, scratches, dents, rubbed labels, oil stains, repaired seams, and patched surfaces. The weathering should explain use; random dirt is weaker than wear around handles, edges, fasteners, and high-contact controls.
+**Texture**: Concentrate abrasion, uneven finish or a cleaner replacement where there is a believable change in exposure, contact or assembly. Leave most of the reading plane clean. Avoid applying the same grain and scratches to every surface.
 
-**Shape**: Functional geometric shells, hard-use silhouettes, removable panels, access hatches, rivets, exposed seams, and modular parts. Sleek aerodynamic curves can appear only if visibly aged, repaired, or industrially repurposed.
+**Shape**: Use one dominant form with a clear structure and subordinate insets, join lines or replaceable sections. Curves are welcome. Added detail should not hide the outlines of the equipment or the purpose of its controls.
 
-**Motion**: Materiality is mostly static. In UI, motion should imply booting, diagnostic flicker, field repair, or slow status change; do not claim specific cinematic timing without motion evidence.
+**Motion**: Stillness works. The research assesses static views, not display behavior. If the product has changing data, update the readable state directly. Never make a simulated glitch signal real status.
 
-**Spatial**: Lived-in clutter, layered detritus, repair benches, inset panels, bundled controls, and components with accumulated history. Empty showroom minimalism breaks the aesthetic.
+**Spatial**: Group related controls within a common housing. Let the frame or peripheral packing carry history while the inset preserves the reading order. Leave the space around the assembly calm when the task requires it.
 
-**Cultural markers**: Production-design language of grubby, human, repaired futures; Ralph McQuarrie and original Star Wars used-universe discourse; model-making, cosplay, and prop-weathering technique cultures.
+**Cultural markers**: The sampled examples come from late-1970s and 1980 production design and its later uses. Practical models, built sets and photographed light all contribute. An industrial object with a history of attachment, exposure or reuse is the useful cue, not a franchise mark.
 
 ## Non-Negotiables
 
-**Non-negotiables**: muted weathered palette; chipped/dirty/repaired material surfaces; utilitarian industrial marking; functional modular geometry; visible history of use. If everything is new, glossy, or ornamental, it is not used-future weathering.
+**Non-negotiables**: Keep the active equipment legible. Pair recognizable functional structure with localized evidence of use or a plausible difference between generations of parts. When the interface still looks used with an intact new-looking section, the finish is doing more work than a global grime layer.
 
 ## Connotation
 
-The mode is usually nostalgic quotation or contemporary genre revival: believable technology that has passed through hands, travel, conflict, repair, and scarcity. It can evoke war machinery and speculative harm, so keep references fictionalized and avoid turning real militarism into decoration.
+The future is ordinary enough to have a maintenance history. It can evoke busy civil infrastructure, work, care or constrained budgets without resorting to combat, disaster or a ruined world.
 
 ## Related / Subsets
 
-`space-western` uses weathering within frontier travel staging. `post-apocalyptic-scavenged-tech` is post-collapse salvage and mismatch. `cassette-futurism` may share analog retrofuture interfaces but does not require grime or repair history.
+On a parcel intake brief, `space-western` makes frontier journeys and the stopping point central. Used-future can solve the brief at an indoor station with nothing resembling a frontier. `post-apocalyptic-scavenged-tech` makes different standards and improvised adapters central. Used-future keeps the replaced part compatible with a still-coherent system. `cassette-futurism` can share analog labels and controls without saying anything about that system’s wear.
 
 ## Frontend / UI Guidance
 
-Use weathered panels, diagnostic cards, equipment labels, worn tabs, service logs, and patched modules for branded surfaces or narrative dashboards. Keep reading surfaces solid and contrast-safe; grime should sit behind or around content, not over body text.
+Give two receiving bays the same plate geometry, type and positions for parcel ID and disposition. Put a small finish break at the seam on the original bezel. Give the replacement a different finish and identify it on a separate plate. Let independent text tell the user which parcel to hold and let the user open its reason with the keyboard. The [parcel intake proof](../../../docs/examples/weathered-parcel-console/README.md) fails if the wear is mistaken for parcel status or if removing it makes that status or reason unreadable.
+
+At narrow widths stack whole bays. Keep each parcel’s ID, long destination label, status and disclosure together and allow them to wrap in that order. Preserve keyboard focus and native controls. Use a quiet solid finish when textures, graphics, motion or scripting are unavailable.
 
 ## CSS Translation
 
-Layer desaturated color tokens, scratched masks, soft noise, dark edge gradients, border chips, subtle decal opacity loss, and panel seams. Use accent lights sparingly. Provide reduced-motion and no-texture fallbacks for critical content.
+Build the shell and inset as separate planes using borders and ordinary spacing. Limit a masked scratch, small patch of color or abrupt value shift to a decorative edge. Separate the decorative layer from labels and focus outlines. These are proposed interface choices, not historical settings.
 
 ## Typography / Fonts
 
-Use industrial grotesks, DIN-like sans, stencil faces, OCR/serial-number treatments, and compact uppercase labels. Pair them with a legible neutral sans for paragraphs and forms.
+Use a strong text face for destinations and dispositions. A small system monospace can mark equipment and parcel identifiers without depending on simulated wear, special glyphs or uppercase for long labels.
 
 ## Cultural / Ethical Notes
 
-Avoid protected franchise identifiers, faction insignia, character armor, and copied spaceship details. When war, weapons, or damaged bodies are adjacent to the design, keep the usage clearly fictional and product-appropriate.
+Make original housings, labels and surfaces. Keep references link-only. Do not copy actors, franchise symbols, props or vehicle silhouettes. A research photograph of production or restoration wear is not a how-to or an instruction for a live system.
 
 ## Anti-Patterns
 
-- Copying a famous sci-fi prop or armor silhouette.
-- Adding random dirt without functional wear logic.
-- Making all text degraded and unreadable.
-- Confusing lived-in functional wear with post-apocalyptic scrap chaos.
+- A relentless distressed overlay, especially one covering labels or a focus indicator.
+- A generic blast of vents, hazard color and scuffs without a readable assembly.
+- Equating dirty surfaces with failure or a newer panel with live readiness.
+- Treating a film frame, a studio photograph and a restored artifact as equivalent color or condition references.

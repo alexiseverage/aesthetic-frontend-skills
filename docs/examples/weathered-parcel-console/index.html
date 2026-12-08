@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcel intake · Annex 6</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --frame: #373c37;
+      --shell: #272c28;
+      --inset: #efece0;
+      --ink: #20241d;
+      --quiet: #465044;
+      --repaint: #526f67;
+      --lime: #e1edc1;
+      --amber: #ffdf97;
+      font-family: system-ui, sans-serif;
+      line-height: 1.45;
+      background: #212521;
+      color: var(--inset);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: clamp(.65rem, 6vw, 4rem) clamp(.55rem, 5vw, 3rem);
+      overflow-wrap: anywhere;
+    }
+    main { max-inline-size: 54rem; margin: 0 auto; }
+    h1, h2, p { margin-block: 0; }
+    .station, .serial {
+      font-family: ui-monospace, monospace;
+      font-size: .875rem;
+      letter-spacing: .055em;
+    }
+    header { display: grid; gap: .35rem; margin-block-end: 1.65rem; }
+    h1 { font-size: clamp(2rem, 7vw, 4.25rem); line-height: .98; }
+    .intro { max-inline-size: 42ch; color: var(--lime); }
+    .console {
+      background: var(--frame);
+      border: 1px solid #697267;
+      border-radius: .8rem;
+      padding: clamp(.6rem, 4vw, 1.7rem);
+      box-shadow: 0 .35rem 0 #171b17;
+    }
+    .console-title { font-size: 1.2rem; margin-block-end: .75rem; }
+    .bays { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+    .bay {
+      background: var(--shell);
+      border: 1px solid #171b17;
+      border-radius: .35rem;
+      min-inline-size: 0;
+      overflow: hidden;
+    }
+    .trim {
+      display: block;
+      min-block-size: .85rem;
+      background: linear-gradient(180deg, #8f9282 0 28%, #73776a 28% 78%, #555b50 78%);
+      border-block-end: .15rem solid #1f2420;
+      position: relative;
+    }
+    .alternate .trim { background: linear-gradient(180deg, #718d82 0 28%, var(--repaint) 28% 78%, #455d54 78%); }
+    .finish {
+      display: block;
+      inline-size: 4.1rem;
+      block-size: .65rem;
+      position: absolute;
+      inset: auto .55rem 0 auto;
+      background: linear-gradient(169deg, transparent 24%, #2d3029 25% 43%, #b4b19a 44% 55%, transparent 57%);
+      clip-path: polygon(0 47%, 23% 24%, 48% 40%, 70% 18%, 100% 52%, 58% 72%, 24% 61%, 10% 94%);
+    }
+    .alternate .finish { display: none; }
+    details { background: var(--inset); color: var(--ink); }
+    summary {
+      display: grid;
+      gap: .2rem;
+      min-block-size: 4rem;
+      padding: .7rem .85rem;
+      cursor: pointer;
+      border-inline-start: .28rem solid #426045;
+    }
+    .alternate summary { border-inline-start-color: #966614; }
+    summary:focus-visible { outline: .15rem solid currentColor; outline-offset: -.28rem; }
+    .destination { font-size: 1.07rem; font-weight: 700; }
+    .state { color: var(--quiet); font-weight: 650; }
+    .open { font-size: .875rem; text-decoration: underline; }
+    .open::before { content: "+ "; }
+    details[open] .open::before { content: "− "; }
+    .reason { padding: .75rem .88rem; border-block-start: 1px solid; }
+    .plate {
+      padding: .65rem .8rem;
+      color: var(--inset);
+      min-block-size: 3.25rem;
+    }
+    .alternate .plate { color: var(--amber); }
+    .foot { font-size: .84rem; margin-block-start: 1.3rem; }
+    @media (max-width: 420px) {
+      .console { padding-inline: .4rem; }
+      summary, .reason, .plate { padding-inline: .45rem; }
+    }
+    @media (forced-colors: active) {
+      :root, body, .console, .bay, .plate, details, summary, .trim {
+        color: CanvasText;
+        background: Canvas;
+        border-color: CanvasText;
+        box-shadow: none;
+      }
+      .intro, .state, .alternate .plate { color: CanvasText; }
+      .alternate summary { border-inline-start-color: CanvasText; }
+      .alternate .trim { background: Canvas; }
+      .finish { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="station">Annex 6 / intake station</p>
+      <h1>Parcel intake</h1>
+      <p class="intro">Find the parcel that must stay in the intake tray. Open its intake note to see why.</p>
+    </header>
+    <section class="console" aria-labelledby="bays-title">
+      <h2 class="console-title" id="bays-title">Receiving bays</h2>
+      <div class="bays">
+        <article class="bay">
+          <div class="trim" aria-hidden="true"><span class="finish"></span></div>
+          <details>
+            <summary>
+              <span class="serial">P-14</span>
+              <span class="destination">North receiving bay</span>
+              <span class="state">Ready for collection</span>
+              <span class="open">Intake note</span>
+            </summary>
+            <p class="reason">Label matches the manifest. P-14 can go to the collection shelf.</p>
+          </details>
+          <p class="plate serial">Bay 01 · Original bezel</p>
+        </article>
+        <article class="bay alternate">
+          <div class="trim" aria-hidden="true"><span class="finish"></span></div>
+          <details>
+            <summary>
+              <span class="serial">P-27</span>
+              <span class="destination">Rainwater collection supplies for the eastern greenhouse</span>
+              <span class="state">Hold at intake</span>
+              <span class="open">Intake note</span>
+            </summary>
+            <p class="reason">Label and manifest disagree. Leave P-27 in the intake tray.</p>
+          </details>
+          <p class="plate serial">Bay 02 · Replacement bezel</p>
+        </article>
+      </div>
+    </section>
+    <p class="foot">Original fictional interface. Parcel disposition is separate from equipment history.</p>
+  </main>
+</body>
+</html>

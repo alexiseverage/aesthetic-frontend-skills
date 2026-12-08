@@ -1,0 +1,827 @@
+{
+  "media": [
+    {
+      "record_id": "falcon-concept-falcon-concept",
+      "artifact_id": "falcon-concept",
+      "source_url": "https://www.starwars.com/news/designing-solo-a-star-wars-story-part-1-making-landos-millennium-falcon",
+      "media_url": "https://lumiere-a.akamaihd.net/v1/images/image_3e35f992.jpeg",
+      "title": "Falcon in the hangar — concept painting",
+      "creator": "Ralph McQuarrie, concept artist. A New Hope development, ca. 1975–1976 (exact sheet date and work site not stated in this reproduction). Color production painting, published by Lucasfilm.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1280×641",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The composition contrasts broad pale cover plates with a narrow band of densely drawn recesses. Dark streaks run from the underside seam, not evenly across the hull. The dry warm hangar and pale shell are distinct in value."
+        }
+      ],
+      "inspection_notes": "Complete signed reproduction; inspect just below and to the right of the round hatch, and the strip at the hull edge.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work and reproduction credited to Lucasfilm Ltd. where marked by the archive. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "falcon-screen-falcon-hangar",
+      "artifact_id": "falcon-screen",
+      "source_url": "https://www.starwars.com/databank/millennium-falcon",
+      "media_url": "https://lumiere-a.akamaihd.net/v1/images/millennium-falcon-1-retina_00b73517.jpeg",
+      "title": "Falcon exterior — production views",
+      "creator": "John Barry, production designer; Joe Johnston and the ILM shop, vehicle design and model work. United Kingdom and California production, 1976–1977. A New Hope archive frame and a vintage shop photograph; exact build version in the composite not independently established.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1200×507",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Uneven pale hull plates, a dark crowded edge and a few colored plate accents remain visible against regular light strips in the smooth dark hangar. Doorway light shifts perceived coolness."
+        }
+      ],
+      "inspection_notes": "Full composition, impound hangar, left front and dark waist edge; release edition unspecified.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Lucasfilm or the named artist; reproduction credit Lucasfilm Ltd. in LEGO 75192 booklet. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "falcon-screen-lego-007",
+      "artifact_id": "falcon-screen",
+      "source_url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6218874.pdf#page=7",
+      "media_url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6218874.pdf#page=7",
+      "title": "Falcon exterior — production views",
+      "creator": "John Barry, production designer; Joe Johnston and the ILM shop, vehicle design and model work. United Kingdom and California production, 1976–1977. A New Hope archive frame and a vintage shop photograph; exact build version in the composite not independently established.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "2469×1684",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "Under brighter studio light, red patches and clusters of black recesses interrupt the cream body. Many panel faces remain comparatively quiet."
+        }
+      ],
+      "inspection_notes": "PDF page 7, bottom-left production photograph against blue. It is a view of a practical miniature, not proof of which scale was used in the hangar frame.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Lucasfilm or the named artist; reproduction credit Lucasfilm Ltd. in LEGO 75192 booklet. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "falcon-screen-falcon-hangar",
+      "media_mime": "application/pdf",
+      "media_item": "Lower-left Lucasfilm production photograph"
+    },
+    {
+      "record_id": "falcon-bespin-falcon-bespin",
+      "artifact_id": "falcon-bespin",
+      "source_url": "https://www.starwars.com/databank/millennium-falcon",
+      "media_url": "https://lumiere-a.akamaihd.net/v1/images/millennium-falcon-2-retina_146ad4c3.jpeg",
+      "title": "Falcon on the Bespin landing platform — matte and screen view",
+      "creator": "Ralph McQuarrie, matte artist, and Lucasfilm / ILM shot crew. The Empire Strikes Back (1980). Lucasfilm Databank release frame and LEGO archive photograph of the matte work. Film release edition unspecified.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1200×541",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Dense dark edge and pod openings interrupt a clearly lit hull mass. Rounded landing-pad bands and towers remain even and smooth, concentrating the rough-looking detail on the working object."
+        }
+      ],
+      "inspection_notes": "Full studio-published Bespin frame; compare dark exposed band of the ship with the sweeping landing platform.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Lucasfilm or the named artist; reproduction credit Lucasfilm Ltd. in LEGO 75192 booklet. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "falcon-bespin-lego-008",
+      "artifact_id": "falcon-bespin",
+      "source_url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6218874.pdf#page=8",
+      "media_url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6218874.pdf#page=8",
+      "title": "Falcon on the Bespin landing platform — matte and screen view",
+      "creator": "Ralph McQuarrie, matte artist, and Lucasfilm / ILM shot crew. The Empire Strikes Back (1980). Lucasfilm Databank release frame and LEGO archive photograph of the matte work. Film release edition unspecified.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "2469×1684",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An image of the painter at the matte shows the same platform rim, ship and tower alignment as the screen view. It establishes that the warm presentation is partly crafted in the image, not a color specification for the physical miniature."
+        }
+      ],
+      "inspection_notes": "PDF page 8, bottom right. McQuarrie at the painted view of the platform; same composition, not counted again.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Lucasfilm or the named artist; reproduction credit Lucasfilm Ltd. in LEGO 75192 booklet. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "falcon-bespin-falcon-bespin",
+      "media_mime": "application/pdf",
+      "media_item": "Bottom-right McQuarrie production photograph"
+    },
+    {
+      "record_id": "sandcrawler-exterior-sandcrawler-wide",
+      "artifact_id": "sandcrawler-exterior",
+      "source_url": "https://www.starwars.com/news/star-wars-50-filming-begins",
+      "media_url": "https://lumiere-a.akamaihd.net/v1/images/50-years-ago-today-star-wars-ff-lars-homestead-jawa-san_73df3467.jpeg?region=0,0,1920,813",
+      "title": "Sandcrawler exterior at the Lars homestead",
+      "creator": "A New Hope art department; location A camera Ronnie Taylor under cinematographer Gilbert Taylor. Nefta, Tunisia, March 22, 1976; film released 1977. Location scenery and film stills published by Lucasfilm.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1920×813",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Pale streaks collect along repeated tread edges and joints while the upper body stays brown. The mast-like light points behind it sit on an otherwise open horizon."
+        }
+      ],
+      "inspection_notes": "Studio archive identifies Scene 26 first A-camera view; right tread and upper rust-colored casing.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work and reproduction credited to Lucasfilm Ltd. where marked by the archive. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "sandcrawler-exterior-sandcrawler-closer",
+      "artifact_id": "sandcrawler-exterior",
+      "source_url": "https://www.starwars.com/databank/sandcrawler-history-gallery",
+      "media_url": "https://lumiere-a.akamaihd.net/v1/images/sandcrawler-bio-5_191ac13d.jpeg",
+      "title": "Sandcrawler exterior at the Lars homestead",
+      "creator": "A New Hope art department; location A camera Ronnie Taylor under cinematographer Gilbert Taylor. Nefta, Tunisia, March 22, 1976; film released 1977. Location scenery and film stills published by Lucasfilm.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1280×720",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Rows of dark tread plates are separated by pale bands of dirt-colored buildup. Adjacent vent or casing areas do not carry the same pattern. Same location build and sequence."
+        }
+      ],
+      "inspection_notes": "Databank gallery frame 5; track at left in the same homestead sequence.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work and reproduction credited to Lucasfilm Ltd. where marked by the archive. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "sandcrawler-exterior-sandcrawler-wide"
+    },
+    {
+      "record_id": "sandcrawler-droid-sandcrawler-bay",
+      "artifact_id": "sandcrawler-droid",
+      "source_url": "https://www.starwars.com/databank/sandcrawler-history-gallery",
+      "media_url": "https://lumiere-a.akamaihd.net/v1/images/sandcrawler-bio-4_4502ffcb.jpeg",
+      "title": "Astromech close-up inside the sandcrawler",
+      "creator": "A New Hope practical droid and dressing teams, including John Stears (effects supervisor). Production ca. 1976–1977; exact prop unit and filming site for this view unconfirmed. Lucasfilm Databank film still.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1280×720",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "Fine scratches and mottling cross the pale cylinder and raised leg edge. The glossy dark blue band and compact colored lamp still read as separate elements. Surrounding clutter is largely below or behind that body."
+        }
+      ],
+      "inspection_notes": "Databank gallery frame 4; close-up of the droid prop rather than the exterior vehicle.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work and reproduction credited to Lucasfilm Ltd. where marked by the archive. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "falcon-clean-falcon-clean-interior",
+      "artifact_id": "falcon-clean",
+      "source_url": "https://www.starwars.com/databank/millennium-falcon",
+      "media_url": "https://lumiere-a.akamaihd.net/v1/images/solo-db-gallery-falcon-interior_3f8cbc6e.jpeg",
+      "title": "Cleaner Falcon lounge — same-franchise counterexample",
+      "creator": "James Clyne, Lucasfilm design supervisor, and the Solo art department. Solo: A Star Wars Story (2018); interior set image, Lucasfilm Databank. Camera credit and shooting location of this view not stated.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1280×720",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Repeating seams, inset controls and recognizable passage geometry remain, but surfaces have even bright values, fresh-looking cushions and mirror-like flooring. Seams by themselves do not convey wear."
+        }
+      ],
+      "inspection_notes": "Complete archive gallery view, look at the padded rings, yellow seating and floor reflection.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work and reproduction credited to Lucasfilm Ltd. where marked by the archive. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": false
+    },
+    {
+      "record_id": "mos-eisley-mos",
+      "artifact_id": "mos-eisley",
+      "source_url": "https://lucasmuseum.org/art-and-artists/artworks/11",
+      "media_url": "https://lucasmuseum.org/media/dc1bfbfa-8387-4341-b898-a29f3ea78d51/LMmd2013.00524209CropAcs?format=jpg&quality=90&width=2000",
+      "title": "Luke Skywalker Looking Down on Mos Eisley — frontier counterexample",
+      "creator": "Ralph McQuarrie, production art, April 1, 1975. Digital reproduction of Lucas Museum of Narrative Art / Lucasfilm Archive artwork 11; place not stated.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "2000×977",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The muted rocky foreground contrasts with open blue sky and an extremely low settlement. A strong frontier reading comes from viewpoint, remoteness and travel scale even though localized equipment wear is not clear at this scale."
+        }
+      ],
+      "inspection_notes": "Museum reproduction, complete wide painting; inspect the pale speeder, mesa and horizon.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work and reproduction credited to Lucasfilm Ltd. where marked by the archive. No separate publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": false
+    },
+    {
+      "record_id": "nostromo-a-cobb-a",
+      "artifact_id": "nostromo-a",
+      "source_url": "https://www.roncobb.net/05-Alien_Nostromo.html",
+      "media_url": "https://www.roncobb.net/img/page_pics/Alien_Rant/Nostromo%20A.jpg",
+      "title": "Nostromo A — color study",
+      "creator": "Ron Cobb, concept designer. Alien development, late 1970s, first exterior exploration in Los Angeles per Cobb. Color annotated drawing published by the artist.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "499×211",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A long yellow side elevation nests darker angled openings and box-like subassemblies around the fuselage. The bright red marks are localized. Handwritten callouts occupy the paper margin, not the equipment."
+        }
+      ],
+      "inspection_notes": "Complete 499-pixel-wide image offered by the artist; part names and yellow, dark recesses and red accents are legible, fine finish is not.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work and web reproduction attributed to Ron Cobb, whose site reserves rights and forbids unauthorized copying and distribution. No separate reuse permission established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "nostromo-plan-cobb-propstore",
+      "artifact_id": "nostromo-plan",
+      "source_url": "https://propstore.com/the-prop-store-collection/alien/alien-nostromo/",
+      "media_url": "https://content.propstore.com/propstorecollection/nostromo/CobbNostromo1.jpg",
+      "title": "Nostromo transporter frame — annotated concept",
+      "creator": "Ron Cobb, concept designer, late-1970s Alien preproduction. Side and plan view on a single reproduced sheet, medium and physical sheet date not given by the Propstore archive.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1500×1391",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Long plain plate fields frame a few ribbed parts. The lower-left fictional annotation expressly describes a basic transporter frame with replacements. The sheet encodes a refit in notes and structure, without a rendered grimy finish."
+        }
+      ],
+      "inspection_notes": "Full archive enlargement, small lettering lower left and top/side overlap.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Drawing credited to Ron Cobb. Propstore archive scan, original scan credit and rights not separately established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "nostromo-principal-nostromo-prop",
+      "artifact_id": "nostromo-principal",
+      "source_url": "https://propstore.com/the-prop-store-collection/alien/alien-nostromo/",
+      "media_url": "https://content.propstore.com/collectionimages/nostromo/nos/nostromo_03.jpg",
+      "title": "Nostromo exterior — principal miniature and screen views",
+      "creator": "Brian Johnson and Alien effects team, principal model built at Bray Studios, ca. 1978; Alien released 1979. Propstore archive and Turn-Point publicity print. Model restored ca. 2009 by Grant McCune Design.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "complete-original",
+      "resolution": "608×443",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Gray-white planes have intersecting joints, dappled streaking and irregular dark recesses. Small details cluster under the raised sections; broad side faces make the profile readable. The view cannot date that finish."
+        }
+      ],
+      "inspection_notes": "Complete published oblique archive image of the surviving model on its trolley. Compare shell planes with dark openings.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Production design credited to the Alien effects team; object photography published by Propstore. A-1 reproduction credits Turn-Point Publishing and © 1979 Twentieth Century-Fox, with permissions on the original print scoped to period press. No current use cleared.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "nostromo-principal-nostromo-prop-angle",
+      "artifact_id": "nostromo-principal",
+      "source_url": "https://propstore.com/the-prop-store-collection/alien/alien-nostromo/",
+      "media_url": "https://content.propstore.com/collectionimages/nostromo/nos/nostromo_03b.jpg",
+      "title": "Nostromo exterior — principal miniature and screen views",
+      "creator": "Brian Johnson and Alien effects team, principal model built at Bray Studios, ca. 1978; Alien released 1979. Propstore archive and Turn-Point publicity print. Model restored ca. 2009 by Grant McCune Design.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "complete-original",
+      "resolution": "608×443",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "Symmetric openings and off-axis surface marks coexist. The frontal view emphasizes regular module architecture rather than visual chaos."
+        }
+      ],
+      "inspection_notes": "Complete front-on photo of the same display item; trolley is outside the fiction.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Production design credited to the Alien effects team; object photography published by Propstore. A-1 reproduction credits Turn-Point Publishing and © 1979 Twentieth Century-Fox, with permissions on the original print scoped to period press. No current use cleared.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "nostromo-principal-nostromo-prop"
+    },
+    {
+      "record_id": "nostromo-principal-nostromo-on-screen",
+      "artifact_id": "nostromo-principal",
+      "source_url": "https://propstore.com/the-prop-store-collection/alien/alien-nostromo/",
+      "media_url": "https://content.propstore.com/propstorecollection/nostromo/PDVD_012.jpg",
+      "title": "Nostromo exterior — principal miniature and screen views",
+      "creator": "Brian Johnson and Alien effects team, principal model built at Bray Studios, ca. 1978; Alien released 1979. Propstore archive and Turn-Point publicity print. Model restored ca. 2009 by Grant McCune Design.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1000×473",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Three bright points and small lines pick out the lower mass through blue haze. Fine seams visible in the object photograph are mostly obscured."
+        }
+      ],
+      "inspection_notes": "Archive film frame PDVD_012, landing scene.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Production design credited to the Alien effects team; object photography published by Propstore. A-1 reproduction credits Turn-Point Publishing and © 1979 Twentieth Century-Fox, with permissions on the original print scoped to period press. No current use cleared.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "nostromo-principal-nostromo-prop"
+    },
+    {
+      "record_id": "nostromo-principal-nostromo-on-screen-alt",
+      "artifact_id": "nostromo-principal",
+      "source_url": "https://propstore.com/the-prop-store-collection/alien/alien-nostromo/",
+      "media_url": "https://content.propstore.com/propstorecollection/nostromo/PDVD_013.jpg",
+      "title": "Nostromo exterior — principal miniature and screen views",
+      "creator": "Brian Johnson and Alien effects team, principal model built at Bray Studios, ca. 1978; Alien released 1979. Propstore archive and Turn-Point publicity print. Model restored ca. 2009 by Grant McCune Design.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1000×475",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Low viewpoint and blue haze hide much of the finish. Thin light rows and feet remain visible and reinforce scale. No timing measured."
+        }
+      ],
+      "inspection_notes": "Archive film frame PDVD_013, same landing sequence.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Production design credited to the Alien effects team; object photography published by Propstore. A-1 reproduction credits Turn-Point Publishing and © 1979 Twentieth Century-Fox, with permissions on the original print scoped to period press. No current use cleared.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "nostromo-principal-nostromo-prop"
+    },
+    {
+      "record_id": "nostromo-principal-nostromo-photo",
+      "artifact_id": "nostromo-principal",
+      "source_url": "https://www.avpgalaxy.net/alien-movies/alien/gallery/production-stills/",
+      "media_url": "https://www.avpgalaxy.net/wordpress/wp-content/uploads/2020/11/alien1-still-033.jpg",
+      "title": "Nostromo exterior — principal miniature and screen views",
+      "creator": "Brian Johnson and Alien effects team, principal model built at Bray Studios, ca. 1978; Alien released 1979. Propstore archive and Turn-Point publicity print. Model restored ca. 2009 by Grant McCune Design.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1249×1000",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Hard blue illumination lightens top edges. Dark gullies and broken planes remain visible, but the print is not a color reference for the physical model."
+        }
+      ],
+      "inspection_notes": "Complete 1979 A-1 publicity print with caption and publisher at lower right. Exact miniature size in this image unknown; grouped conservatively with the exterior design.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Production design credited to the Alien effects team; object photography published by Propstore. A-1 reproduction credits Turn-Point Publishing and © 1979 Twentieth Century-Fox, with permissions on the original print scoped to period press. No current use cleared.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "nostromo-principal-nostromo-prop"
+    },
+    {
+      "record_id": "nostromo-bridge-bridge",
+      "artifact_id": "nostromo-bridge",
+      "source_url": "https://www.avpgalaxy.net/alien-movies/alien/gallery/production-stills/",
+      "media_url": "https://www.avpgalaxy.net/wordpress/wp-content/uploads/2020/11/alien1-still-087.jpg",
+      "title": "Nostromo bridge — production photography",
+      "creator": "Alien production design by Michael Seymour and team, including concept designer Ron Cobb. Shepperton Studios, UK, 1978 production for the 1979 release. AvPGalaxy mirror of period production stills; photographer not identified.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1200×802",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Repeated equipment housings are divided by conduits and clean strips of floor and ceiling light. Small orange markings live at the shoulder of a console, away from its darker display inset. The lettering is not reliable enough to identify a font."
+        }
+      ],
+      "inspection_notes": "Source item 087, complete frame; orange markings and central console below overhead strip lights.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Production credit Twentieth Century-Fox / Alien art department where recorded. Photographer and secondary-reproduction rights not independently confirmed.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "nostromo-bridge-bridge-alt",
+      "artifact_id": "nostromo-bridge",
+      "source_url": "https://www.avpgalaxy.net/alien-movies/alien/gallery/production-stills/",
+      "media_url": "https://www.avpgalaxy.net/wordpress/wp-content/uploads/2020/11/alien1-still-088.jpg",
+      "title": "Nostromo bridge — production photography",
+      "creator": "Alien production design by Michael Seymour and team, including concept designer Ron Cobb. Shepperton Studios, UK, 1978 production for the 1979 release. AvPGalaxy mirror of period production stills; photographer not identified.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1200×796",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Cooler, brighter fill reveals rails and pale touch surfaces that are difficult to read in 087. Compare the angular lower console and overhead strips to locate matching features. The photos cannot show which consoles worked."
+        }
+      ],
+      "inspection_notes": "Source item 088, complete alternative photograph of the same bridge set.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Production credit Twentieth Century-Fox / Alien art department where recorded. Photographer and secondary-reproduction rights not independently confirmed.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "nostromo-bridge-bridge"
+    },
+    {
+      "record_id": "nostromo-engine-bonhams-031",
+      "artifact_id": "nostromo-engine",
+      "source_url": "https://images1.bonhams.com/original?src=Images%2Flive%2F2012-11%2F23%2FS-19801-0-1.pdf#page=31",
+      "media_url": "https://images1.bonhams.com/original?src=Images%2Flive%2F2012-11%2F23%2FS-19801-0-1.pdf#page=31",
+      "title": "Nostromo engine-room miniature",
+      "creator": "William “Bill” Pearson, Alien model-shop supervisor and maker. Shepperton, ca. 1978, for the 1979 release. Near-frontal photograph of a plastic miniature, Bonhams Entertainment Memorabilia (2012), lot 135.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "resolution": "1241×1565",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Orange-brown tones and dark undercuts sit close to the vents and apertures of a pair of largely matching housings. Broad upper panels flank concentrated detail around the bright openings. The accompanying film still looks much darker and cooler, rather than replicating the object-photography palette."
+        }
+      ],
+      "inspection_notes": "Digital PDF page 31 (printed page 29), lot 135 top, with a maker photograph and film image on the same page.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Object credited to Bill Pearson. Catalog photograph published by Bonhams; accompanying 1978 photograph and Alien frame separately credited to their source by the catalog. No publication clearance established.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "media_mime": "application/pdf",
+      "media_item": "135"
+    },
+    {
+      "record_id": "mother-panel-panel-007",
+      "artifact_id": "mother-panel",
+      "source_url": "https://content.propstore.com/auction/emlauk2021/pdf/EMLA-UK2021_Catalogue_OnlineView.pdf#page=7",
+      "media_url": "https://content.propstore.com/auction/emlauk2021/pdf/EMLA-UK2021_Catalogue_OnlineView.pdf#page=7",
+      "title": "MU/TH/UR screen-matched panel — conservation comparison",
+      "creator": "Alien art department, individual maker unknown. Shepperton production ca. 1978 for Alien (1979). Propstore London 2021 lot 6; later photography of a surviving vacuum-formed and framed set element.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "resolution": "2850×1800",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "A rough outer frame surrounds regular paired fields and a central seam. The catalog attributes wear and discoloration to age. This is not positive evidence of intended wear in the film."
+        }
+      ],
+      "inspection_notes": "Digital PDF page 7 (printed page 10), lot 6 at upper left; complete panel and condition caption.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Object credited to the production art department; photographs presented by Propstore. No display permission identified.",
+      "downloaded": true,
+      "qualifying_example": false,
+      "media_mime": "application/pdf",
+      "media_item": "6"
+    },
+    {
+      "record_id": "nostromo-cryo-cryo",
+      "artifact_id": "nostromo-cryo",
+      "source_url": "https://www.avpgalaxy.net/alien-movies/alien/gallery/production-stills/",
+      "media_url": "https://www.avpgalaxy.net/wordpress/wp-content/uploads/2020/11/alien1-still-022.jpg",
+      "title": "Nostromo cryochamber — within-film exception",
+      "creator": "Michael Seymour and Alien art department. Shepperton Studios, UK, ca. 1978 for the 1979 release. Twentieth Century-Fox publicity print ACK-9, mirrored by AvPGalaxy.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1266×1000",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The cryochamber has bright even values, repeated housings and a clear walkway. Small dark controls and one dark symbol interrupt broad light surfaces. These tonal values do not establish original hue."
+        }
+      ],
+      "inspection_notes": "Complete publicity image ACK-9; look at the repeated angular ribs, inset controls and central pod island. Monochrome print.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credited to Alien art department. Print credits © 1979 Twentieth Century-Fox, with a period press-only allowance on the print. Photographer unknown. No current publication use established.",
+      "downloaded": true,
+      "qualifying_example": false
+    },
+    {
+      "record_id": "moon-rover-moon-1",
+      "artifact_id": "moon-rover",
+      "source_url": "https://www.thepropgallery.com/moon-with-bill-pearson",
+      "media_url": "https://www.thepropgallery.com/media/wysiwyg/BP-Moon-01.jpg",
+      "title": "Moon — Sarang rover marked 01",
+      "creator": "Gavin Rothery, design; Bill Pearson and Shepperton model shop, including Steve Howarth, John Lee and others, model work. United Kingdom, 2008–2009. Original filming miniature photographed at the workshop, February 2014.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "complete-original",
+      "resolution": "1200×860",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Dirt-colored buildup follows the lower wheels and recesses. The repeated rims and modular compartments read before the mottling. The large white 01 remains legible on a green-gray patch beside a more saturated orange case."
+        }
+      ],
+      "inspection_notes": "Original workshop gallery photograph BP-Moon-01. Inspect lower-right wheel rings, white body edges, 01 identifier and orange side case.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Gavin Rothery and the specified Shepperton model team; original photography supplied by The Prop Gallery unless otherwise noted. Rights clearance not established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "moon-rover-moon-2",
+      "artifact_id": "moon-rover",
+      "source_url": "https://www.thepropgallery.com/moon-with-bill-pearson",
+      "media_url": "https://www.thepropgallery.com/media/wysiwyg/BP-Moon-02.jpg",
+      "title": "Moon — Sarang rover marked 01",
+      "creator": "Gavin Rothery, design; Bill Pearson and Shepperton model shop, including Steve Howarth, John Lee and others, model work. United Kingdom, 2008–2009. Original filming miniature photographed at the workshop, February 2014.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "complete-original",
+      "resolution": "1200×860",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "The 01 label and orange block still locate the same zones from the other side. The edges near seams are much darker than the broad cream planes."
+        }
+      ],
+      "inspection_notes": "Workshop gallery image BP-Moon-02. Opposite flank of the same numbered miniature.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Gavin Rothery and the specified Shepperton model team; original photography supplied by The Prop Gallery unless otherwise noted. Rights clearance not established.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "moon-rover-moon-1"
+    },
+    {
+      "record_id": "moon-return-moon-4",
+      "artifact_id": "moon-return",
+      "source_url": "https://www.thepropgallery.com/moon-with-bill-pearson",
+      "media_url": "https://www.thepropgallery.com/media/wysiwyg/BP-Moon-04.jpg",
+      "title": "Moon — lunar return craft",
+      "creator": "Gavin Rothery supplied initial concept; Bill Pearson and John Lee worked on the practical model at Shepperton. United Kingdom, 2008–2009. Original return-craft miniature, shown in The Prop Gallery’s 2014 studio photographs.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "complete-original",
+      "resolution": "1200×860",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The clean cone silhouette survives small value shifts and differently shaped parts at the bottom. Fine joints and narrowly darker runs follow vertical panels. It suggests a quiet rather than heavily distressed interpretation."
+        }
+      ],
+      "inspection_notes": "Workshop gallery image BP-Moon-04. Identify the standing cream cone in center, from cap to feet, not the rover on the same photograph.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Gavin Rothery and the specified Shepperton model team; original photography supplied by The Prop Gallery unless otherwise noted. Rights clearance not established.",
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "moon-return-moon-3",
+      "artifact_id": "moon-return",
+      "source_url": "https://www.thepropgallery.com/moon-with-bill-pearson",
+      "media_url": "https://www.thepropgallery.com/media/wysiwyg/BP-Moon-03.jpg",
+      "title": "Moon — lunar return craft",
+      "creator": "Gavin Rothery supplied initial concept; Bill Pearson and John Lee worked on the practical model at Shepperton. United Kingdom, 2008–2009. Original return-craft miniature, shown in The Prop Gallery’s 2014 studio photographs.",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "complete-original",
+      "resolution": "1200×860",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The close view clarifies small join lines and mounted components against a mostly plain light surface. Pearson documents fabrication reuse, which is not a claim about the vehicle’s fictional service history."
+        }
+      ],
+      "inspection_notes": "Workshop gallery image BP-Moon-03. Inspect the return craft at right, distinct from the gray earlier work held alongside.",
+      "handling": "Link and analyze only. No display, crop, download offer or production reuse. Work credit Gavin Rothery and the specified Shepperton model team; original photography supplied by The Prop Gallery unless otherwise noted. Rights clearance not established.",
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "moon-return-moon-4"
+    },
+    {
+      "record_id": "foss-leviathan-lead",
+      "artifact_id": "foss-leviathan",
+      "title": "Chris Foss, Léviathan, late 1976",
+      "creator": "See collection attribution",
+      "source_url": "https://onlineonly.christies.com/s/livres-rares-et-manuscrits/foss-christopher-chris-ne-en-1946-266/170304?sc_lang=fr",
+      "media_url": "https://www.christies.com/img/LotImages/2022/PAR/2022_PAR_21072_0266_000(foss_christopher_chris_l233viathan_-_dessin_pr233paratoire_pour_alien090645).jpg?mode=max&width=1200",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "inspection_notes": "Christie’s catalog attribution was readable, but original image and smaller variant each timed out.",
+      "handling": "Context only, no reproduction or reuse.",
+      "downloaded": false,
+      "qualifying_example": false
+    },
+    {
+      "record_id": "silent-running-valley-forge-lead",
+      "artifact_id": "silent-running-valley-forge",
+      "title": "Valley Forge model studies, Douglas Trumbull collection",
+      "creator": "See collection attribution",
+      "source_url": "https://propstoreauction.com/lot-details/index/catalog/397/lot/139312",
+      "media_url": "https://propstoreauction.com/lot-details/index/catalog/397/lot/139312",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "inspection_notes": "Catalog text describes the roughs; direct access returned 403 and no independently verified design-to-still pair was established.",
+      "handling": "Context only, no reproduction or reuse.",
+      "downloaded": false,
+      "qualifying_example": false
+    }
+  ]
+}
