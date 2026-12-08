@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiln finish bench</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Kiln finish bench</h1>
+      <p>Compare two terracotta surfaces for a tile near a bright lamp.</p>
+    </header>
+    <fieldset>
+      <legend>Shared light</legend>
+      <input type="radio" name="lamp" id="overhead" checked aria-controls="comparison">
+      <label for="overhead">Overhead lamp</label>
+      <input type="radio" name="lamp" id="grazing" aria-controls="comparison">
+      <label for="grazing">Grazing lamp</label>
+      <figure id="comparison">
+        <picture class="overhead">
+          <source media="(max-width: 36rem)" srcset="overhead-small.webp">
+          <img src="overhead.webp" width="720" height="320" alt="Glazed terracotta on the left mirrors a bright panel. Unglazed terracotta on the right is mottled with a broad, soft highlight.">
+        </picture>
+        <picture class="grazing">
+          <source media="(max-width: 36rem)" srcset="grazing-small.webp">
+          <img src="grazing.webp" width="720" height="320" alt="Glazed terracotta on the left catches the low lamp at its edge. Unglazed terracotta on the right keeps its grain across a wider band of light.">
+        </picture>
+        <figcaption>Original rendered specimens. Both share the same shape and scale, and the viewpoint stays fixed.</figcaption>
+      </figure>
+    </fieldset>
+    <div class="finishes">
+      <section>
+        <h2>Polished glaze</h2>
+        <p>Left specimen. The lamp produces a concentrated, bright reflection.</p>
+      </section>
+      <section>
+        <h2>Unglazed clay</h2>
+        <p>Right specimen. The surface scatters the light over a wider area.</p>
+      </section>
+    </div>
+    <p class="decision"><strong>For less glare, choose unglazed clay.</strong> Confirm the finish on a fired sample before specifying the tile.</p>
+  </main>
+</body>
+</html>

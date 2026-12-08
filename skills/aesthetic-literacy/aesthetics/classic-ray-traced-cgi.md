@@ -59,6 +59,14 @@ Build a material sampler or scene editor whose actual controls change the render
 
 Keep HTML controls and meaningful scene descriptions available outside the canvas. At mobile widths place controls below the scene, preserve the camera composition and avoid shrinking every label to desktop-tool scale.
 
+## Optional 3D Chapter: Compare Surface Finishes
+
+Use the preview to answer a material question. In Marco Lucini’s 1997 *1750 View*, repeated mirror images distinguish the reflective frames and glass vessels within one composed view. In Tor Olav Kristensen’s 2003 *Lonely Sphere*, a matte sphere and ridged ground read distinctly in low saturation without a chrome finish. Both are stills. A shadow or reflected edge can suggest a light position or unseen surface, but cannot establish exact geometry, shader parameters, camera optics or timing.
+
+For an original kiln finish guide, put one polished glaze and one unglazed ceramic sample on the same ground. Give them the same silhouette, scale, thickness and contact height. Keep both in a fixed view and share the light and exposure so a broad matte response and concentrated specular reflection can be compared directly. Add a visible shape for the polished finish to reflect. Pick the texture scale so the contrast survives a phone-sized reduction. If offering another light position, change it for both samples together. A high-gloss hero specimen would show off shine. A material comparison needs the quiet finish in the same view as the bright one.
+
+Specify which parts are invented, including unseen construction, the projection, light position and finish values. Start with a local still that fits the target device budget. Keep the material names, visible differences and task answer in ordinary HTML. A live renderer can be an opt-in enhancement. Give the fixed view the same meaningful choices or state the consequences of those choices in text. Try the page with animation, scripts and GPU unavailable. At 320 px, verify names and the decision with a keyboard and long labels. Fail the scene if the user needs motion to see the two samples together, if the camera moves between finishes, or if changing only the label leaves the material cues indistinguishable. Credit scene geometry, shader or texture assets, and historical reproductions separately.
+
 ## CSS Translation
 
 Proposed application values: deep blue `#15264c`, near-black ink `#141b2b`, pale tool surface `#e4e1d4`, orange `#e09542`, cyan `#66d2dc`. These are a contemporary palette, not sampled corpus averages. A checker ground, point-like highlight, hard cast shadow and reflected color should arise from an original scene or shader. CSS gradients alone should not pretend to calculate refraction.

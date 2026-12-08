@@ -2,7 +2,7 @@
 slug: classic-ray-traced-cgi
 label: Classic Ray-Traced CGI
 first_researched: "2026-11-08"
-last_updated: "2026-11-08"
+last_updated: "2026-12-08"
 source: "Attributed museum, practitioner, publisher and primary maker sources"
 image_count: 31
 evidence_level: standard
@@ -10,6 +10,47 @@ new_aesthetic: false
 ---
 
 # Classic Ray-Traced CGI
+
+## Current Synthesis — 2026-12-08
+
+In Marco Lucini’s [*1750 View*](#1750-view), a single view contains tinted vessels, grain and three framed mirrors. Repeated image edges and shapes make a mirror distinguishable from a tinted vessel. Tor Olav Kristensen’s [*Lonely Sphere*](#lonely-sphere), an exception to the saturated showroom variant, separates a matte sphere from finely ridged terrain through silhouette, surface and light in a mostly gray composition. The 31-work audit is concentrated in competition stills: 30 come from five top-listed IRTC rounds in 1996–1997. Neither the stills nor this selection establish a historical orbit, a camera path or a lighting recipe.
+
+For an original finish comparison, hold form and camera constant, then share a lamp across both samples. Let reflected forms, highlight spread and grain distinguish the finishes. A modern photorealistic catalog render might use a different flattering light for each object. A useful comparison must let visitors attribute differences to the displayed materials. The [kiln finish bench](../../tests/workflow-pilot/raytrace-bench/index.html) makes glare visible with one joint view per lamp and supports both lamp positions in the low-resource view.
+
+## Work and Claim Record (v1)
+
+The optional record uses [the existing media ledger](../media-audits/classic-ray-traced-cgi.json) and the [copyable work and claim template](../../docs/templates/work-and-claim-record.md).
+
+### 1750 View
+
+- **Work ID:** `classic-ray-traced-cgi-028`. Marco Lucini, artist. Digital still submitted to the January–February 1997 Internet Ray Tracing Competition round, *Glass*. The results identify the artist, title and round. Production location is unrecorded. [Competition record](https://www.irtc.org/stills/1997-02-28.html)
+- **Inspected view:** `classic-ray-traced-cgi-028`, full 800 × 600 entry image, inspected 2026-11-08. Trace the repeated reflected shapes in the mirrors, the tinted vessels in front of them and the broader surface grain nearby. [Inspected still](https://www.irtc.org/ftp/pub/stills/1997-02-28/1750view.jpg)
+- **Handling:** Link and analyze. The contest is the host. No reproduction grant for the image was confirmed in this review.
+
+### Lonely Sphere
+
+- **Work ID:** `classic-ray-traced-cgi-033`. Tor Olav Kristensen, artist and author of the construction note. Digital still, 2003, hosted by the POV-Ray Hall of Fame. Production location is unrecorded. [Hall of Fame record and maker note](https://www.povray.org/community/hof/Isosurface-Sombrero.php)
+- **Inspected view:** `classic-ray-traced-cgi-033`, full 800 × 450 still, inspected 2026-11-08. Compare the matte sphere’s plain silhouette with the repeating gray ridges and blue grooves below. [Inspected still](https://www.povray.org/i/hof/Isosurface-Sombrero.jpg)
+- **Handling:** Link and analyze. The Hall of Fame credits copyright to Kristensen. No reproduction grant for the image was confirmed in this review.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+| --- | --- | --- |
+| `raytrace-lucini-reflected-edges` · Observed | Repeated image edges in [*1750 View*](#1750-view) and the tint of the foreground vessels distinguish surfaces within one composition. | High for the rendered view. The still cannot determine the light rig, off-camera geometry or reflected paths. |
+| `raytrace-kristensen-ridges` · Documented | Kristensen describes two isosurfaces and a noise-displaced mathematical function for the terrain of [*Lonely Sphere*](#lonely-sphere). | High for the maker’s account of the terrain. The sphere’s physical finish is not specified. |
+| `raytrace-fixed-stage` · Inferred | A shared view and consistent apparent lighting explain why the finishes in [*1750 View*](#1750-view) can be read in relation to one another. Repeated reflections suggest scene features outside the immediate view. | Moderate for the interpretation. A still cannot identify hidden faces, exact material settings, lens selection or light count. |
+| `raytrace-kiln-bench` · Proposed | Put matching clay forms under a shared lamp. Compare an edge or panel reflection in glazed clay to the wider highlight on unglazed clay. | The original study tests qualitative legibility in two lamp positions. It supplies no physical measurements or period shader values. |
+
+## Optional 3D Chapter: Kiln Finish Bench
+
+The two proposed specimens are solid spheres, each 1.76 scene units across, with no seams or joints. They touch the same plane and their centers are 2.18 units apart. Equal curvature makes the reflection on the two surfaces comparable. The grid uses 0.67-unit tiles as a relative scale reference. These are invented study proportions. The render establishes neither material thickness for a production tile nor any hidden geometry in the reference stills.
+
+The original [scene script](../../tests/workflow-pilot/raytrace-bench/render.py) uses a perspective projection with a fixed eye at `(0, 2.38, -5.7)` aimed at `(0, 0.83, 0)`. Both specimens are shaded in the same pass. One simulated lamp provides a bright reflection card and casts shadows on the checker plane. Switch the lamp from overhead to grazing to see both finishes under the changed position. The glazed model traces a reflected ray against the card and ground and adds a concentrated specular term with exponent 90. The unglazed model uses diffuse shading, a broader specular term with exponent 8 and procedural variation at 26 inverse scene units. These are proposed shader settings for this scene. The response illustrates the difference qualitatively. Its display colors and simplified shading provide no calibration for clay, glaze or glare.
+
+The browser presents locally prerendered 720 px views. At narrow widths it uses equivalent 320 px WebP images for both lamp positions. The low-resource budget is 80 KiB across both views, HTML and CSS, with no scripts, external requests, runtime 3D, GPU requirement or autoplay. Native radio buttons change both lamp settings and preserve keyboard operation. The captions preserve the material decision if an image fails to load. The [browser check](../../tests/workflow-pilot/check-raytrace-bench.cjs) exercises the 320 px version with scripts and GPU off, reduced motion requested and increased text size. The [paired trial](../../tests/workflow-pilot/raytrace-label.md) tests transfer to a separate observatory brief.
+
+**Application assets.** The sphere and plane geometry, card and lamp definitions, procedural surface treatments and generated WebP stills are original to the Aesthetic Frontend Skills contributors’ kiln bench example and ship under the [repository license](../../LICENSE). No downloaded meshes, image textures, HDR environments, fonts or historical images are packaged with the bench. The historical works retain their respective artist credits and appear as links above. The benchmark assets do not enter the sample count.
 
 ## Source / Evidence Links
 
@@ -253,5 +294,7 @@ Review method: single-agent comparison of individual originals, repeated-client/
 `skeuomorphism` uses object familiarity to explain interaction; this grammar may celebrate artificial and impossible scenes. `surrealism` shares impossible staging without requiring this renderer/material vocabulary. `y2k` and `frutiger-aero` overlap chronologically or visually but contribute different typography, cultural stories and interface patterns.
 
 ## Research Updates
+
+2026-12-08 — Added a current still-based synthesis, reviewed attribution for two works in the existing ledger and tested an original material comparison. The media audit and sample count are unchanged.
 
 2026-11-08 — Initial profile and canonical entry drafted after the full-media audit reached its target. Retained contradictory variants and excluded weak, repeated or inaccessible examples. No copyrighted reference media, private environment paths or application implementation notes are published.
