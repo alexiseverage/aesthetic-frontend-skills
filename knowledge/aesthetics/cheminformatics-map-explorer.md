@@ -54,76 +54,76 @@ Reviewed a fictional ceramics museum map alongside its record list. The task was
 
 - **Work ID:** `flavor-map`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-map-01` · Still. 1636×848, category overview. Equal-style rectangles encode categories through labels and a blue gradient. A small scale appears above the grid. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `flavor-map-02` · Still. 1616×789, Dairy drill-down. The same rectangular layout changes from named categories to named dairy items. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search_dairy.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `flavor-map-03` · Still. 1619×779, Butter tooltip. The selected tile exposes a small tooltip with a text link for the named ingredient. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search_butter.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `flavor-map-04` · Still. 1599×1665, linked Butter detail. The detail title names the ingredient and the source, with a row-oriented list of associated records below. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search_butter_details.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Flavor Network
 
 - **Work ID:** `flavor-network`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-network-01` · Still. 1831×1831, highlight view. A circular ingredient layout leaves empty spaces between groups. Saturated connections from the active region stand out against many pale lines. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/flavor_network.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Flavor Molecules Search
 
 - **Work ID:** `flavor-molecular-search`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-molecular-search-01` · Still. 1595×1140, query form and drawing panel. A line drawing editor occupies the right side. The left form lists filter labels and a separate action; each system has its own controls. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/molecular_search.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### FlavorDB ingredient search
 
 - **Work ID:** `flavor-entity-search`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-entity-search-01` · Still. 1577×981, entity search results. A labeled input form and result table identify beverage ingredients by row and separate their categories from source names. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/entity_search.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### FlavorDB natural source search
 
 - **Work ID:** `flavor-source-search`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-source-search-01` · Still. 1567×585, source search results. Visible result columns link a named ingredient entity to a natural source. The result count sits above the table. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/natural_source_search.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Flavor Pairing
 
 - **Work ID:** `flavor-pairing`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-pairing-01` · Still. 1663×3743, parsnip pairing view. Named ingredient context appears above a ranked table and a wide horizontal graphic. Headings preserve the two different ways to read related records. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/flavor_pairing.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### FlavorDB category scatter chart
 
 - **Work ID:** `flavor-molecular-stats`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-molecular-stats-01` · Still. 1438×661, natural flavor molecule statistics. The chart labels the x-axis as logarithmic and adds a numeric purple scale above bubbles. The map axes and the scale are separate regions. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/molecular_stats.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### FlavorDB ingredient count chart
 
 - **Work ID:** `flavor-entity-stats`. FlavorDB project, Complex Systems Lab, IIIT Delhi. Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified.
 - **Inspected view:** `flavor-entity-stats-01` · Still. 1007×513, category pie chart. A colored legend names the categories while an active slice has a text tooltip with its name, count, and proportion. Accessed 2026-12-08. [Source](https://cosylab.iiitd.edu.in/flavordb/how_to_use) · [Inspected view](https://cosylab.iiitd.edu.in/flavordb/static/images/entity_stats.png)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Amorphous Silicon with Density of State
 
 - **Work ID:** `chem-silicon`. Chemiscope developers / COSMO group, EPFL. Public material example, browser capture v1.1.1-15-ge89beaf, December 2026.
-- **Inspected view:** `chem-silicon-01` · Still. 1320×1000 live viewer, Examples → Amorphous Silicon, initial atom view. A labeled scalar color bar sits beside a 2D projection. The selected marker has a dark outline and the atom viewer dims surrounding structure. Accessed 2026-12-08. [Source](https://chemiscope.org/) · [Inspected view](https://chemiscope.org/)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Inspected view:** `chem-silicon-01` · Interactive. 1320×1000 live viewer, Examples → Amorphous Silicon, initial atom view. A labeled scalar color bar sits beside a 2D projection. The selected marker has a dark outline and the atom viewer dims surrounding structure. Accessed 2026-12-08. [Source](https://chemiscope.org/) · [Inspected view](https://chemiscope.org/)
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Atlas of Zeolite Environments
 
 - **Work ID:** `chem-zeolites`. Chemiscope developers / COSMO group, EPFL. Public material example, browser capture v1.1.1-15-ge89beaf, December 2026.
-- **Inspected view:** `chem-zeolites-01` · Still. 1320×1000 live viewer, Examples → Zeolites, first captured state. A 3D plot separates axis labels and a unit-bearing gradient from a linked lattice display. Selected structure 493 and atom 16 are visible below the detail panel. Accessed 2026-12-08. [Source](https://chemiscope.org/) · [Inspected view](https://chemiscope.org/)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
-- **Inspected view:** `chem-zeolites-02` · Still. 1320×1000 live viewer, Examples → Zeolites, advance the focused Structure slider by one. The Structure value changes from 493 to 494 while Atom stays 16. The highlighted location and lattice presentation both change; the property color scale stays labeled. Accessed 2026-12-08. [Source](https://chemiscope.org/) · [Inspected view](https://chemiscope.org/)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Inspected view:** `chem-zeolites-01` · Interactive. 1320×1000 live viewer, Examples → Zeolites, first captured state. A 3D plot separates axis labels and a unit-bearing gradient from a linked lattice display. Selected structure 493 and atom 16 are visible below the detail panel. Accessed 2026-12-08. [Source](https://chemiscope.org/) · [Inspected view](https://chemiscope.org/)
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Inspected view:** `chem-zeolites-02` · Interactive. 1320×1000 live viewer, Examples → Zeolites, advance the focused Structure slider by one. The Structure value changes from 493 to 494 while Atom stays 16. The highlighted location and lattice presentation both change; the property color scale stays labeled. Accessed 2026-12-08. [Source](https://chemiscope.org/) · [Inspected view](https://chemiscope.org/)
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Claims
 
 | ID and basis | Claim, source and scope | Confidence and limit |
 |---|---|---|
 | `different-legends` · Observed | `chem-silicon-01`, `chem-zeolites-01`, and `flavor-entity-stats-01` label scalar and categorical legends differently. | High in these examples. Color choices are dataset settings. |
-| `selection-has-identity` · Observed | `chem-zeolites-01` and `chem-zeolites-02` show a one-step keyboard change in structure and linked detail. | High for the public example; other controls and assistive technologies need separate testing. |
+| `selection-has-identity` · Observed · Timed | `chem-zeolites-01` and `chem-zeolites-02` show the initial state and the view directly after one Right Arrow press in the focused Structure slider. | High for the public example; other controls and assistive technologies need separate testing. |
 | `drill-down-uses-labels` · Observed | `flavor-map-02`, `flavor-map-03` and `flavor-map-04` visibly identify a category, an ingredient link and a detail page. | High in the author's published stills; keyboard reachability of the hover link was not tested. |
 | `selection-independent-of-color` · Proposed | Preserve the active name and a separate graphic emphasis in the ceramics map and a matching list. | Checked by following the two wireframe routes. |
 

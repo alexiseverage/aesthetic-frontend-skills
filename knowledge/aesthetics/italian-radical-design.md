@@ -46,129 +46,129 @@ Memphis and Italian Radical Design share theatrical domestic objects and synthet
 
 - **Work ID:** `joe`. Paolo Lomazzi, Donato D’Urbino and Jonathan De Pas. 1970 design, 1971 example; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `joe-01` · Still. 860×1077 PDF page render, PDF page 100, full object. The five padded fingers and exposed seams turn a leather glove into a full-width seat. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=100) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=100)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### UP 5 Donna and UP 6
 
 - **Work ID:** `up-5-6`. Gaetano Pesce. 1969 design and example; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `up-5-6-01` · Still. 910×1077 PDF page render, PDF page 103, right view. A round ottoman connects to the red-orange upholstered form. The catalog lists the pair as one assembly. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=103) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=103)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### I Sassi
 
 - **Work ID:** `sassi`. Piero Gilardi. 1967 design, 1968 examples; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `sassi-01` · Still. 861×1077 PDF page render, PDF page 104, full set. Varied stone-colored rounded volumes read as a scattered set of seats. The caption identifies polyurethane. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=104) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=104)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Passiflora floor lamp
 
 - **Work ID:** `passiflora`. Superstudio. 1968 catalog dating; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `passiflora-01` · Still. 908×1077 PDF page render, PDF page 105, lower right. The yellow flower profiles repeat down the translucent vertical face. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=105) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=105)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Sanremo floor lamp
 
 - **Work ID:** `sanremo`. Bracciodiferro / Archizoom. 1968 catalog dating; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `sanremo-01` · Still. 863×1077 PDF page render, PDF page 106, lower left; credit on preceding page. A thin standing metal-like trunk ends in narrow curved elements that read as a palm canopy. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Pratone
 
 - **Work ID:** `pratone`. Giorgio Ceretti, Piero Derossi and Riccardo Rosso / Gruppo Strum. 1970 design, 1971 example in the catalog; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `pratone-01` · Still. 863×1077 PDF page render, PDF page 106, lower right; credit on preceding page. A block of polyurethane grass blades enlarges the scale of a patch of ground to human seating size. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Torneraj
 
 - **Work ID:** `torneraj`. Giorgio Ceretti, Piero Derossi and Riccardo Rosso. 1969 design and example; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `torneraj-01` · Still. 865×1078 PDF page render, PDF page 108, left. The upholstered grid wraps a single curved wedge with no separate visible legs or arms. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Mies armchair
 
 - **Work ID:** `mies-chair`. Archizoom Associati. 1969 design and example; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `mies-chair-01` · Still. 865×1078 PDF page render, PDF page 108, right. Two slim bright rails and a dark inclined plane are separated from one small cushion. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Kar-a-sutra
 
 - **Work ID:** `kar-a-sutra`. Mario Bellini. 1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `kar-a-sutra-01` · Still. 830×970 PDF page render, PDF page 215, prototype photos. A low transparent vehicle frame encloses a seat cluster arranged as a small room. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=215) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=215)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Habitat from the period of the Great Contaminations
 
 - **Work ID:** `pesce-habitat`. Gaetano Pesce. 1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `pesce-habitat-01` · Still. 798×971 PDF page render, PDF page 218, axonometric image in the Pesce chapter. Interior and exterior surfaces alternate around stairs, yielding a cutaway reading of the enclosed habitat. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=218) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=218)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `pesce-habitat-02` · Still. 798×970 PDF page render, PDF page 222, two staged interior angles. The step and central object register at different depths from different angles. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=222) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=222)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Unbalancing system environment
 
 - **Work ID:** `unbalancing-system`. Ugo La Pietra. 1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `unbalancing-system-01` · Still. 798×968 PDF page render, PDF page 230, four diagrams; attribution page 229. A sequence repeats a sliced container and progressively shows its panels and internal arrangement. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=230) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=230)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Environment for the 1972 exhibition
 
 - **Work ID:** `archizoom-environment`. Archizoom Associati. 1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `archizoom-environment-01` · Still. 798×970 PDF page render, PDF page 238, an overhead drawing; attribution on page 237. One chamber repeats vents, lights and parallel partitions without a decorative domestic focal point. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=238) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=238)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Supersurface
 
 - **Work ID:** `supersurface`. Superstudio. 1972 exhibition project; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `supersurface-01` · Still. 799×969 PDF page render, PDF page 246, catalog diagram; credits on preceding page. A gridded terrain continues below a cube in which translucent planes frame a central view. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=246) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=246)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `supersurface-02` · Still. 798×970 PDF page render, PDF page 248, catalog photomontage. White perspective lines continue over photographed grass and into the sky. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=248) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=248)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Exhibition distribution environment
 
 - **Work ID:** `strum-environment`. Gruppo Strum. 1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `strum-environment-01` · Still. 800×969 PDF page render, PDF page 258, system diagram. Repetition of low racks and small islands puts pamphlet distribution at the center of the exhibit. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=258) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=258)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### The Struggle for Housing
 
 - **Work ID:** `housing-pamphlet`. Gruppo Strum. 1972 exhibition pamphlet; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `housing-pamphlet-01` · Still. 800×969 PDF page render, PDF page 262, upper pamphlet cover enlarged in catalog. A tall title holds together a set of reportage photos and short captions. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=262) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=262)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Utopia
 
 - **Work ID:** `utopia-pamphlet`. Gruppo Strum. 1972 exhibition pamphlet; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `utopia-pamphlet-01` · Still. 800×969 PDF page render, PDF page 264, green cover. The green margin identifies a separate publication while the cover retains a stepped photo collage. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=264) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=264)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### The Mediatory City
 
 - **Work ID:** `mediatory-city-pamphlet`. Gruppo Strum. 1972 exhibition pamphlet; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `mediatory-city-pamphlet-01` · Still. 800×969 PDF page render, PDF page 266, red cover. A red cover with a condensed title distinguishes this third booklet while keeping the photo-caption structure. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=266) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=266)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Modular elements for new domestic environments
 
 - **Work ID:** `mai-modules`. Gianantonio Mari and Studio Tecnico e Ricerche AEG. 1972 competition entry published in the catalog; MoMA, Italy: The New Domestic Landscape (1972).
 - **Inspected view:** `mai-modules-01` · Still. 800×970 PDF page render, PDF page 274, colored axonometrics. Color identifies occupied modules in two arrangements built inside the same outlined envelope. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=274) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=274)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `mai-modules-02` · Still. 800×970 PDF page render, PDF page 278, model board with diagrams. Separate wall, floor and ceiling parts organize the photograph and labeled part diagrams. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=278) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=278)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `mai-modules-03` · Still. 837×970 PDF page render, PDF page 279, four model photographs. A common square boundary is used for four room arrangements. Accessed 2026-12-08. [Source](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=279) · [Inspected view](https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=279)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Superarchitettura exhibition poster
 
 - **Work ID:** `superarchitettura-poster`. Superstudio. 1966; original poster for the Galleria Jolly 2 exhibition with Archizoom; Centre Pompidou AM 2000-2-110.
 - **Inspected view:** `superarchitettura-poster-01` · Still. 410×800, full poster reproduction. A tall red shape and stepped text block leave uninterrupted yellow above and below the small print. Accessed 2026-12-08. [Source](https://www.centrepompidou.fr/en/ressources/oeuvre/cyjLdy) · [Inspected view](https://www.centrepompidou.fr/media/picture/61/ab/61ab383258efedce08bce1fb2165b5ae/thumb_large.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Manifesto per la Superarchitettura
 
 - **Work ID:** `superarchitettura-study`. Superstudio / Adolfo Natalini. 1966; preparatory work related to Galleria Jolly 2; Centre Pompidou AM 2001-2-132.
 - **Inspected view:** `superarchitettura-study-01` · Still. 600×800, full preparatory drawing. Pink straight cuts and green waves identify different faces of a drawn three-dimensional figure. Accessed 2026-12-08. [Source](https://www.centrepompidou.fr/en/ressources/oeuvre/cEnbbqq) · [Inspected view](https://www.centrepompidou.fr/media/picture/a6/0d/a60d59541afbfd26999423b1ae74e40e/thumb_large.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Claims
 

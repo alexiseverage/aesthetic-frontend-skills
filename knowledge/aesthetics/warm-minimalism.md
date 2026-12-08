@@ -52,81 +52,81 @@ Wabi-Sabi / Slow Living may emphasize weathering and repair. Scandinavian Modern
 
 - **Work ID:** `kinfolk`. Norm Architects. 2016, Copenhagen; studio gallery credits Monica Grue Steffensen.
 - **Inspected view:** `kinfolk-01` · Still. 1091×1500, pale partitions and deep reveals. Side light drops across broad repeated openings and a low plaster plinth, with wood underfoot. Accessed 2026-12-08. [Source](https://normcph.com/project/kinfolk-gallery/) · [Inspected view](https://normcph.com/wp-content/uploads/2024/03/Norm-Architects_KINFOLK-GALLERY_2016_JBP_19-Gendannet-kopier-3.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `kinfolk-02` · Still. 1091×1500, gallery lettering. A small sign has ample clearance on a lightly marked wall with a few objects concentrated below it. Accessed 2026-12-08. [Source](https://normcph.com/project/kinfolk-gallery/) · [Inspected view](https://normcph.com/wp-content/uploads/2024/03/Close-Contact2271-kopier-2.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Vigi House
 
 - **Work ID:** `vigi`. Norm Architects. 2022; photograph Sandie Lykke Nolsøe.
 - **Inspected view:** `vigi-01` · Still. 800×1100, oak stair. Sharp light across broad treads makes timber grain and changes in level legible. Accessed 2026-12-08. [Source](https://normcph.com/project/vigi-house/) · [Inspected view](https://normcph.com/wp-content/uploads/2023/08/NormArchitects_VigiHouse_Photocredits_SandieLykkeNolsoe38_web.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Heatherhill Beach House
 
 - **Work ID:** `heatherhill`. Norm Architects. 2024 project listing; image collection filename dated 2023; Jonas Bjerre-Poulsen.
 - **Inspected view:** `heatherhill-01` · Still. 1063×1462, timber interior and horizon. The long horizontal aperture interrupts timber on walls and ceiling and brings the cool exterior line into the room. Accessed 2026-12-08. [Source](https://normcph.com/project/heatherhill/) · [Inspected view](https://normcph.com/wp-content/uploads/2024/03/wwwNorm-Architects_HEATHERHILL-BEACH-HOUSE_2023_JBP_16.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Forest Retreat
 
 - **Work ID:** `forest`. Norm Architects. 2022 project listing, Sweden; photography credited to Jonas Bjerre Poulsen and Karl Tranberg Knudsen.
 - **Inspected view:** `forest-01` · Still. 1091×1500, living room full view. The light wall and oak floor form a sparse field around dark green foliage through panoramic glazing. Accessed 2026-12-08. [Source](https://normcph.com/project/forest-retreat/) · [Inspected view](https://normcph.com/wp-content/uploads/2025/09/Norm-Architects_FOREST-RETREAT_JBP_KTK_27.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `forest-02` · Still. 1091×1500, joint detail. A close-up isolates the junction of end grain and long grain in a plain object. Accessed 2026-12-08. [Source](https://normcph.com/project/forest-retreat/) · [Inspected view](https://normcph.com/wp-content/uploads/2025/09/Norm-Architects_FOREST-RETREAT_2025_JBP_06.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### K House
 
 - **Work ID:** `k-house`. Norm Architects. 2018, Sri Lanka; photographer Jonas Bjerre-Poulsen.
 - **Inspected view:** `k-house-01` · Still. 1091×1500, covered cement wall and timber doors. Dappled light reveals cool mottled cement and warm teak. Light is visible on the material in this still. Accessed 2026-12-08. [Source](https://normcph.com/project/k-house/) · [Inspected view](https://normcph.com/wp-content/uploads/2024/01/Norm-Architects_K-HOUSE_2018_JBP_07-1.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `k-house-02` · Still. 1855×2560, sheltered wash area. A stack of broad surfaces and a gray masonry boundary contrasts with small warm wood inserts. Accessed 2026-12-08. [Source](https://normcph.com/project/k-house/) · [Inspected view](https://normcph.com/wp-content/uploads/2024/01/Norm-Architects_K-HOUSE_2018_JBP_55-1-scaled.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Lakeshore Barn House
 
 - **Work ID:** `lakeshore`. Norm Architects. 2026 project listing; studio lists Jonas Bjerre-Poulsen; gallery filename dated 2025.
 - **Inspected view:** `lakeshore-01` · Still. 1091×1500, sheer curtain at wood floor. Filtration leaves the weave visible as broad light and the timber edge free of clutter. Accessed 2026-12-08. [Source](https://normcph.com/project/the-lakeshore-barn-house/) · [Inspected view](https://normcph.com/wp-content/uploads/2026/02/Norm-Architects_Lakeshore-Barn-House-_JBP_2025_15-1.jpg)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Life House
 
 - **Work ID:** `life`. John Pawson and project team. 2011–2016, Wales; photographer Gilbert McCarragher.
 - **Inspected view:** `life-01` · Still. 1335×1780, dark interior alcove. Charcoal brick and paving occupy the entire view. A low shelf, pale cushions and grazing light reveal enough depth to distinguish use. Accessed 2026-12-08. [Source](https://www.johnpawson.com/project-2016-life-house) · [Inspected view](https://www.johnpawson.com/images/2016-life-house-06.jpg?v=d4582a7664)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 - **Inspected view:** `life-02` · Still. 1335×1780, light corridor. A bright opening and pale brick form a long narrow corridor, with mortar courses marking depth. Accessed 2026-12-08. [Source](https://www.johnpawson.com/project-2016-life-house) · [Inspected view](https://www.johnpawson.com/images/2016-life-house-03.jpg?v=7e074dae2f)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Home Farm
 
 - **Work ID:** `home-farm`. John Pawson and project team. 2013–2019, Oxfordshire; photographer Gilbert McCarragher.
 - **Inspected view:** `home-farm-01` · Still. 3000×2250, room with central stove and trusses. Daylight reaches the low wall behind a small stove, while timber trusses retain the scale of the taller volume. Accessed 2026-12-08. [Source](https://www.johnpawson.com/project-2019-home-farm) · [Inspected view](https://www.johnpawson.com/images/2019-home-farm-02.jpg?v=09841f4ba3)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Giessen House
 
 - **Work ID:** `giessen`. John Pawson and project team. 2017–2022, Germany; photographer Harry Crowder.
 - **Inspected view:** `giessen-01` · Still. 2987×2240, indoor pool. Edge lighting separates the dark green water, slatted timber wall and a narrow path. Accessed 2026-12-08. [Source](https://www.johnpawson.com/project-2022-giessen-house) · [Inspected view](https://www.johnpawson.com/images/2022-giessen-house-05.jpg?v=e04e77f7c1)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Wooden Chapel
 
 - **Work ID:** `wooden-chapel`. John Pawson and project team. 2017–2018, Germany; photographer Felix Friedmann.
 - **Inspected view:** `wooden-chapel-01` · Still. 2250×3000, interior toward narrow apertures. A tall, dark timber interior admits light at a slender overhead opening and short side opening. Accessed 2026-12-08. [Source](https://johnpawson.com/works/wooden-chapel) · [Inspected view](https://johnpawson.com/images/2018-wooden-chapel-05.jpg?v=35a86632cc)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### St John at Hackney Church
 
 - **Work ID:** `hackney`. John Pawson Ltd with Thomas Ford & Partners. 2017–2020, London; gallery credits Gilbert McCarragher and Jason Orton.
 - **Inspected view:** `hackney-01` · Still. 2000×2667, ribbed timber beside pale column. Raking light marks out the vertical lines in a dark screen beside a white fluted support. Accessed 2026-12-08. [Source](https://www.johnpawson.com/project-2020-st-john-at-hackney-church) · [Inspected view](https://www.johnpawson.com/images/2020-st-john-at-hackney-05.jpg?v=6dab72b10e)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Pawson House
 
 - **Work ID:** `pawson-house`. John Pawson and project team. 1997–1999, London; photographer Todd Eberle.
 - **Inspected view:** `pawson-house-01` · Still. 2000×1500, kitchen with integrated light. A linear concealed light gives the continuous worktop a visible boundary, with the table parallel to it. Accessed 2026-12-08. [Source](https://www.johnpawson.com/project-1999-pawson-house) · [Inspected view](https://www.johnpawson.com/images/1999-pawson-house-02.jpg?v=9952a429fd)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Claims
 

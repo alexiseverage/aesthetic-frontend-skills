@@ -23,6 +23,8 @@ Bloomberg Terminal Monochrome draws on historical single-hue displays and later 
 
 In a branch transfer queue, give staff a stable branch label, tote ID, visible status and plain-language next handoff. Remove the colors and read the whole task in document order before adding a faster keyboard path.
 
+On the same branch-transfer brief, a High-Performance HMI version would lead with named exception groups and corrective actions; the terminal version gives staff a persistent branch context and scans late, ready and held totes in a single work queue.
+
 ## Scope
 
 Use it for finance dashboards, analytics workbenches, alert consoles, market games, expert tools, and command-heavy data products. Avoid it for consumer fintech onboarding, calm wealth-management education, or anything that cannot support dense live-data semantics.

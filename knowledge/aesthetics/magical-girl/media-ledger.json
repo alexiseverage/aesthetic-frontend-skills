@@ -30,9 +30,18 @@
           "observation": "A raised hand and jewel-colored ground precede a close-up, a centered emblem against the silhouette and pink sparkling ribbons. Deep blue fills the later sampled stage."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
       "downloaded": false,
-      "locator": "Normal-speed browser playback, sampled 0:04, 0:10, 0:17, 0:23 and 0:30"
+      "locator": "Normal-speed browser playback, sampled 0:04, 0:10, 0:17, 0:23 and 0:30",
+      "timestamps": [
+        "0:04",
+        "0:10",
+        "0:17",
+        "0:23",
+        "0:30"
+      ],
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "sailor-neptune-01",
@@ -64,9 +73,16 @@
           "observation": "A hand holds a green device before blue streams surround the upright figure. The later pose has a green-and-white collar and darker blue costume."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
       "downloaded": false,
-      "locator": "Normal-speed browser playback, sampled 0:04, 0:10 and 0:17"
+      "locator": "Normal-speed browser playback, sampled 0:04, 0:10 and 0:17",
+      "timestamps": [
+        "0:04",
+        "0:10",
+        "0:17"
+      ],
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "winx-2026-01",
@@ -98,9 +114,18 @@
           "observation": "Glowing lines contour a boot in the opening segment. A wide pose with lit wings follows. Later shots use blue light and a separate gold field, and a white frame appears at a cut."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
       "downloaded": false,
-      "locator": "Normal-speed browser playback, sampled 0:07, 0:18, 0:28, 0:37 and 0:50"
+      "locator": "Normal-speed browser playback, sampled 0:07, 0:18, 0:28, 0:37 and 0:50",
+      "timestamps": [
+        "0:07",
+        "0:18",
+        "0:28",
+        "0:37",
+        "0:50"
+      ],
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "toei-sally-01",
@@ -131,8 +156,10 @@
           "observation": "The studio archive artwork uses an ordinary classroom and clean color areas with no emblem staging around the central child."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
-      "downloaded": true
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "downloaded": true,
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "toei-akko-01",
@@ -163,8 +190,10 @@
           "observation": "Everyday surroundings and a cast of different silhouettes establish an ensemble in bright colors."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
-      "downloaded": true
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "downloaded": true,
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "toei-mako-01",
@@ -195,8 +224,10 @@
           "observation": "The reference groups a face, floral decoration and small companion within a colored circular vignette. Fine visual details are limited by the published resolution."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
-      "downloaded": true
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "downloaded": true,
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "toei-megu-01",
@@ -227,8 +258,10 @@
           "observation": "A flower and earring accent the central person, while a triangular roof and varied supporting cast occupy the side."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
-      "downloaded": true
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "downloaded": true,
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "toei-lunlun-01",
@@ -259,8 +292,10 @@
           "observation": "Flowers make a strong foreground and identify the figure's place within a distinct courtyard setting."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
-      "downloaded": true
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "downloaded": true,
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "toei-lalabel-01",
@@ -291,8 +326,10 @@
           "observation": "Pink clothing, a circular chest accent and a yellow mascot contrast with an everyday neighborhood."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
-      "downloaded": true
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "downloaded": true,
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     },
     {
       "record_id": "toei-doremi-01",
@@ -323,8 +360,10 @@
           "observation": "Repeated costume shapes and pointed hats carry a shared identity, while warm pink, yellow and blue help distinguish each person."
         }
       ],
-      "handling": "Link only. Source artwork and photography are not redistributed.",
-      "downloaded": true
+      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "downloaded": true,
+      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
+      "rights_checked": "2026-12-08"
     }
   ]
 }

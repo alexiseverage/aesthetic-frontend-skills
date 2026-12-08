@@ -64,13 +64,13 @@ No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with Medallion-centered compositions, framed status cards, character/team-color segmentation, collectible inventory grids, and circular hierarchy around a central transformation object and Hearts, stars, crescents, ribbons, oval gems, circular seals, scalloped cards, and compact mascot bubbles, then layer pastel jewel palette; transformation seals; glossy charm surfaces, Rounded cute sans for UI text, with emblematic display lettering for titles and badges, and Gloss, glitter, jewel shine, laminated charm surfaces, prismatic overlays, and soft starfield grain. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start with an ordinary role, a visible cue and a clearly labeled new role. Give the new state one invented symbol tied to the task and a durable label. Use the source-specific palettes and props as comparisons when choosing your own visual system.
 
 ## CSS Translation
 
-- Color roles: translate pastel jewel palette; transformation seals; glossy charm surfaces into named background, surface, accent, and text tokens; reserve common variants (mascots, school/hero duality, ribbons, team color segmentation) for depth or emphasis.
+- Color roles: separate ordinary and transformed identities with a distinctive accent and predictable text contrast.
 - Surface effects: use Gloss, glitter, jewel shine, laminated charm surfaces, prismatic overlays, and soft starfield grain with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
-- Shape language: build cards, badges, dividers, icons, and frames from Hearts, stars, crescents, ribbons, oval gems, circular seals, scalloped cards, and compact mascot bubbles rather than neutral rectangles alone.
+- Shape language: invent a recurring emblem with a silhouette that makes sense for the role. Sailor collars, moon insignia and illuminated wings signal specific productions.
 - Layout: organize pages around Medallion-centered compositions, framed status cards, character/team-color segmentation, collectible inventory grids, and circular hierarchy around a central transformation object with enough whitespace and hierarchy for product tasks.
 - Motion: use Radial reveals, spark bursts, orbiting particles, transformation wipes, charm unlocks, and confident state changes as optional enhancement with `prefers-reduced-motion` fallbacks.
 
@@ -80,7 +80,7 @@ Use Rounded cute sans for UI text, with emblematic display lettering for titles 
 
 ## Cultural / Ethical Notes
 
-The source-backed cultural markers are Wands, brooches, tiaras, mascots, sailor collars, school-to-heroine duality, moon phases, ribbons, guardian teams, collectible charms, friendship/empathy power language. Use them as context signals, not as extractive decoration. When an implementation references living cultures, subcultures, fandoms, gambling, youth media, war machinery, or speculative harm, keep claims specific, fictionalized where appropriate, and avoid presenting stereotypes or protected symbols as generic ornament.
+The broader genre evidence supports an ordinary-to-magical identity change, a symbolic focus and an identifiable result. Wands, tiaras, sailor collars and moon phases belong to particular examples. Keep licensed character marks separate from the design system.
 
 ## Anti-Patterns
 

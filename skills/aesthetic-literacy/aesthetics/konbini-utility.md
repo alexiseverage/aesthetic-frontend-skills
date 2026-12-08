@@ -19,6 +19,8 @@ subsets: []
 
 Konbini Utility is a Japanese convenience-retail aesthetic built from compact service signage, shelf-grid logic, packaging utility, barcode/receipt cues, kiosk flows, and everyday transactional clarity. Utility is the cultural marker; it is not exoticized decoration.
 
+On the same pickup-and-print brief, a back-office stock grid would surface register details and order records. The customer view answers which item to bring to which counter or machine.
+
 ## Scope
 
 Use it for checkout, quick baskets, pickup flows, kiosk services, store maps, loyalty coupons, compact commerce, and convenience-retail dashboards. Avoid it for luxury, sparse editorial experiences, or Japan-themed ornament without operational convenience logic.

@@ -20,31 +20,31 @@ On an original fictional maintenance board, keep the active module name visible 
 
 Tactical Sci-Fi Utility UI gives fictional crews clearly named objects, anchored objectives and visible handoffs. It suits game-style navigation, equipment inspection and spacecraft service tasks. Use the researched conventions as visual references for fictional settings.
 
-The evidence is limited and text/visual-reference-source based. Motion states are noted from asset descriptions, but timing should be treated cautiously unless inspected directly.
+The references cover played browser games, recorded sequences and stills. Treat recorded edit points and measured in-game intervals as distinct.
 
 ## 7-Dimension Profile
 
-**Palette**: Cyan, teal, amber, green phosphor, white, and red alert accents over dark or transparent grounds. Colors should act as status or targeting codes, not lifestyle branding.
+**Palette**: Use restrained surfaces with a visible status accent, supported by names and shapes. Some sources use cyan or amber, and others group statuses with solid backgrounds.
 
-**Type**: Technical monospace, condensed sans, all-caps module headers, numeric telemetry, coordinate strings, ammo counts, timers, player stats, and compact labels. Friendly rounded marketing type weakens the tactical signal.
+**Type**: Pair a compact readout style for identifiers and values with readable task labels and help text.
 
-**Texture**: Screen glow, scanlines, wireframe overlays, translucent panels, grid lines, particle fields, and thin luminous strokes. Texture should enhance targeting/readout feeling without obscuring content.
+**Texture**: Thin divisions, tracing lines and restrained glow can separate work areas. Keep essential text on a surface with predictable contrast.
 
-**Shape**: Center reticles, brackets, circles, crosshairs, hex frames, compass arcs, minimaps, weapon/ammo modules, health bars, objective panels, and angular edge ornaments.
+**Shape**: Frame the named panel or near-world object. A reticle can show the inspection position in a moving scene. A rectangular panel can carry the same relationship on a bench.
 
 **Motion**: Keep the changing prompt and final status readable immediately. Reserve transient emphasis for the local target and keep a persistent text record.
 
-**Spatial**: Viewport-framing HUD layout: center reticle, corner modules, edge-anchored panels, compass at top/bottom, status clusters at periphery, and transparent central field.
+**Spatial**: Anchor context and the focused object. A viewport overlay preserves the view ahead. A service bench uses the same stable relationship in a flat column or panel.
 
-**Cultural markers**: First-person shooter and sci-fi game UI conventions, tactical telemetry, mission/objective language, weapon/ammo readouts, and fictional military interface vocabulary.
+**Cultural markers**: Fictional mission logs, shipboard service IDs, inspection statuses and named module controls.
 
 ## Non-Negotiables
 
-**Non-negotiables**: viewport overlay composition; reticle/targeting geometry; compact telemetry typography; luminous data accents; peripheral module layout. Without these, it becomes generic FUI or high-tech decoration.
+**Non-negotiables**: A named object, visibly linked status and action, a stable place for surrounding context, and a settled result that remains readable. Choose an overlay or a flat panel according to the task.
 
 ## Connotation
 
-This is genre quotation of tactical readiness, threat scanning, and mission control. It can evoke violence or surveillance; use it only where that framing is appropriate and clearly fictional.
+This is genre quotation of fictional shipboard readiness, scanning, navigation and maintenance. Keep its task grounded in the imagined setting.
 
 ## Related / Subsets
 
@@ -56,7 +56,7 @@ Use for non-critical overlays, visualization demos, fictional scanning states, g
 
 ## CSS Translation
 
-Use SVG reticles, conic/radial gradients, angular border images, translucent panels, grid backgrounds, thin line icons, glow tokens, and status-color classes. Disable scan sweeps and reticle pulsing for reduced motion.
+Use compact borders, grid alignment and consistent placement for the current reading. Optional glow or scan treatments should keep content visible and respect reduced-motion preferences.
 
 ## Typography / Fonts
 

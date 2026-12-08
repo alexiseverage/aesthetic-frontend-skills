@@ -52,79 +52,79 @@ Compared two text-and-shape wireframes for a small pantomime archive. Both prese
 
 - **Work ID:** `wat-gilles`. Antoine Watteau. c. 1718–1719; Musée du Louvre.
 - **Inspected view:** `wat-gilles-01` · Still. 1199×1696 institutional PDF page, image 1. The nearly full-height light figure faces forward; fabric folds and circular headwear stand apart from the darker group below. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=8) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=8)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Pierrot, study
 
 - **Work ID:** `wat-study`. Antoine Watteau. c. 1717; Teylers Museum.
 - **Inspected view:** `wat-study-01` · Still. 1199×1696 institutional PDF page, image 10. A broad sleeve, straight button line, and soft, draped trousers are visible in chalk. The rendering medium limits textile color claims. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Les Comédiens italiens
 
 - **Work ID:** `wat-italian`. Antoine Watteau. 1720; National Gallery of Art, Washington.
 - **Inspected view:** `wat-italian-01` · Still. 1199×1696 institutional PDF page, image 11. An upright central figure in white is framed by warmer, darker costumes and a theater curtain in the upper right. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Les Acteurs de la Comédie-Italienne
 
 - **Work ID:** `lancret-actors`. Nicolas Lancret. c. 1725; Musée du Louvre.
 - **Inspected view:** `lancret-actors-01` · Still. 1199×1696 institutional PDF page, image 12. Pale drapery and a button line stand next to fitted and color-blocked costumes. The other players overlap and lean around the central figure. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Pierrot (A Boy as Pierrot)
 
 - **Work ID:** `fragonard-boy`. Jean-Honoré Fragonard. c. 1780–1785; Wallace Collection P412.
 - **Inspected view:** `fragonard-boy-01` · Still. 1199×1696 institutional PDF page, image 13. A loose pale sleeve and gathered collar take soft blue and pink accents. The picture demonstrates an early variation beyond strict black and white. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Pierrot surpris
 
 - **Work ID:** `tournachon-pierrot`. Adrien Tournachon. 1854–1855; Bibliothèque nationale de France.
 - **Inspected view:** `tournachon-pierrot-01` · Still. 1199×1696 institutional PDF page, image 14. Front-on staging shows large centered buttons, wide sleeves and leg openings, and a dark cap. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Sarah Bernhardt in Pierrot assassin
 
 - **Work ID:** `nadar-pierrot`. Atelier Nadar (Paul Nadar); performer Sarah Bernhardt. 1883; Jean Richepin pantomime, Bibliothèque nationale de France.
 - **Inspected view:** `nadar-pierrot-01` · Still. 1199×1696 institutional PDF page, image 15. A dense ruff surrounds the face. The sleeves, pockets and softly-lit white jacket occupy a much wider silhouette. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Greta Garbo en Pierrot
 
 - **Work ID:** `beaton-garbo`. Cecil Beaton; sitter Greta Garbo. 1946; National Portrait Gallery / Vogue.
 - **Inspected view:** `beaton-garbo-01` · Still. 1199×1696 institutional PDF page, image 16. A bright ruff catches side light. Chair back and shadow interrupt the costume volume while the shape of the collar remains strong. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Paul en Pierrot
 
 - **Work ID:** `picasso-paul`. Pablo Picasso. February 28, 1925; Musée national Picasso–Paris.
 - **Inspected view:** `picasso-paul-01` · Still. 1199×1696 institutional PDF page, image 17. White-on-white buttons and ruff coexist with dark glove, brim and shoes, against a geometric room composition. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Arlequin et Pierrot
 
 - **Work ID:** `derain-duo`. André Derain. c. 1924; Musée de l’Orangerie.
 - **Inspected view:** `derain-duo-01` · Still. 1199×1696 institutional PDF page, image 18. One musician has a fitted, multicolor diamond suit; the other has light draped fabric, a projecting pale collar and isolated black buttons. The pair shares a stage-like setting. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Les Enfants du paradis, parade scene
 
 - **Work ID:** `carne-baptiste`. Marcel Carné and Jacques Prévert; performer Jean-Louis Barrault. 1945; Pathé Films.
 - **Inspected view:** `carne-baptiste-01` · Still. 1199×1696 institutional PDF page, image 19, performance still. An oversized hat and loose light costume read strongly against the rectilinear facade. The single frame establishes the coexistence of these objects. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Le projectionniste
 
 - **Work ID:** `alberola-proj`. Jean-Michel Alberola. 1992; Centre Pompidou AM 2008-157.
 - **Inspected view:** `alberola-proj-01` · Still. 1199×1696 institutional PDF page, p. 6, main image. A cropped face and faint ruff are visible within broad pale marks. The stage costume becomes an almost empty shape. Accessed 2026-12-08. [Source](https://www.centrepompidou.fr/en/ressources/oeuvre/cBAzxn6) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=6)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Pierrot lunaire (Louvre festival material)
 
 - **Work ID:** `kopatchinskaja-pierrot`. Performer Patricia Kopatchinskaja; photograph Marco Borggreve. November 2024 festival program; portrait exposure date unspecified.
 - **Inspected view:** `kopatchinskaja-pierrot-01` · Still. 1199×1696 institutional PDF page, p. 7, performance publicity still. Dark face graphics and a wide, translucent ruff retain a distinct silhouette even at gray values. The photograph cannot determine original hue. Accessed 2026-12-08. [Source](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=7) · [Inspected view](https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=7)
-- **Handling:** Link only. Source artwork and photography are not redistributed.
+- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
 
 ### Claims
 

@@ -23,6 +23,8 @@ Harm Reduction Zine is a community-care print and interface aesthetic that combi
 
 Give an outreach booklet a linear transcript and a separately imposed print edition. Use headings and page numbers to retain order after folding. Convert the design to grayscale and check that a reader can find the named service or contact as text with illustrations and QR codes covered.
 
+For the same drop-in brief, a Punk Zine could lead with a manifesto-style cover and hide the schedule in the back matter. The outreach edition puts the named place where readers can get the schedule in the same predictable panel position in both versions.
+
 ## Scope
 
 Use it for resource hubs, emergency guides, outreach tools, public-health explainers, safer-use instructions, community dashboards, and printable handouts. Avoid it for decorative campaigns detached from care, safety, consent, or resource access.

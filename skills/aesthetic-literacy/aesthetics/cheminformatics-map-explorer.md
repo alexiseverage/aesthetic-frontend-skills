@@ -23,6 +23,8 @@ Cheminformatics Map Explorer pairs a labeled chemical-space or materials overvie
 
 On a ceramics collection map, give a selected sample a named detail view and a list link. Keep the legend unit and dataset description visible when the detail changes. Check the same selection using the list and with color absent.
 
+For the same ceramics lookup, a card catalog can match Body 07 by name. The map design also lets the volunteer compare its point with nearby samples and cross-check the named property scale.
+
 ## Scope
 
 Use it for molecule search, compound libraries, assay dashboards, model interpretation, similarity exploration, QSAR tools, and data-science interfaces where chemical structures and metadata are central. Avoid it for patient-facing health apps or generic scientific branding without molecule-specific workflows.
