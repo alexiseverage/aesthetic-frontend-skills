@@ -24,7 +24,7 @@ family: taxonomy family
 era: historical period or contemporary
 aliases: []
 status: canonical
-evidence_level: legacy | synthesis | researched
+evidence_level: limited | standard
 related: []
 subsets: []
 ```
@@ -69,7 +69,7 @@ Canonical entries should include or preserve these sections/labels:
 - `**Motion**:`
 - `**Spatial**:`
 - `**Cultural markers**:`
-- `## Non-Negotiables` or `**Non-negotiables**:`
+- `**Non-negotiables**:` (place this required label under `## Non-Negotiables` when using a separate section)
 - `## Connotation` or `**Connotation**:`
 - `## Related / Subsets`
 - `## Frontend / UI Guidance`

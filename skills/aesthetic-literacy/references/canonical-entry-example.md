@@ -10,7 +10,7 @@ family: Contemporary Lifestyle
 era: contemporary
 aliases: [example style]
 status: canonical
-evidence_level: synthesis
+evidence_level: limited
 related: []
 subsets: []
 ---
@@ -39,7 +39,7 @@ Define the aesthetic as a usable visual system. State what is in scope, what nei
 
 ## Non-Negotiables
 
-List the 2–4 dimensions that must survive translation. Removing these should break the aesthetic identity.
+**Non-negotiables**: List the two to four properties that keep this aesthetic recognizable when translated to an interface.
 
 ## Connotation
 

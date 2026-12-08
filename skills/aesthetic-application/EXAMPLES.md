@@ -105,7 +105,7 @@ Avoid:
 
 **Flags:**
 
-- ⚠️ WCAG: Silver (#C0C0C0) on white (#FFFFFF) fails AA (contrast ~1.4:1). Darken metallic text elements or use `#2A2A2A` for text over metallic backgrounds.
+- ⚠️ Silver text (`#C0C0C0`) on white (`#FFFFFF`) has 1.82:1 contrast, below the 4.5:1 AA minimum for normal text. Keep the silver panel and use the near-black `text-primary` token for its label.
 - ⚠️ Reduced-motion: Shine sweep animation on metallic surfaces is motion-dependent. Provide static metallic gradient fallback.
 - ℹ️ Dark mode gap: Y2K is inherently light (chrome on white); dark mode equivalent not produced.
 
@@ -124,11 +124,11 @@ Instead:
 2. Produces tokens with high-contrast black/white base palette — no WCAG flag for body text.
 
 3. Flags specific conflicts:
-   - "Yellow (#FFD600) on white fails AA (2.0:1) — used sparingly as accent only, never as text background"
+   - "Yellow text (`#FFD600`) on white (`#FFFFFF`) has 1.41:1 contrast and fails AA for normal text."
    - "Focus rings: default browser blue may be insufficient on dark brutalist backgrounds — specify explicit `outline: 3px solid #FFD600` with sufficient contrast on the specific background it appears against"
 
 4. Provides resolution that preserves aesthetic:
-   - "Use black/white as the primary WCAG-compliant text layer; reserve yellow and red as decorative accents for non-text elements only."
+   - "Put black text (`#000000`) on a yellow (`#FFD600`) button. The 14.87:1 contrast passes AA for normal text and keeps the bright accent."
 
 ---
 

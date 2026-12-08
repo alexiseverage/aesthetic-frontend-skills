@@ -31,6 +31,41 @@ def test_skill_local_references_exist_for_installed_users():
         assert len(text.strip()) > 200, f"reference is unexpectedly thin: {path.relative_to(REPO_ROOT)}"
 
 
+def test_copying_the_installed_example_produces_a_valid_canonical_entry(tmp_path):
+    example = (AESTHETIC_LITERACY / "references" / "canonical-entry-example.md").read_text()
+    blocks = re.findall(r"^```markdown\n(.*?)^```$", example, re.MULTILINE | re.DOTALL)
+    assert len(blocks) == 1, "expected one copyable Markdown entry"
+    entry = tmp_path / "example-aesthetic.md"
+    entry.write_text(blocks[0], encoding="utf-8")
+
+    validation = subprocess.run(
+        [sys.executable, REPO_ROOT / "scripts" / "validate_dictionary.py", "--schema-mode", "strict", entry],
+        capture_output=True,
+        text=True,
+    )
+    assert validation.returncode == 0, validation.stdout + validation.stderr
+
+
+def test_installed_schema_lists_the_two_supported_evidence_levels():
+    reference = (AESTHETIC_LITERACY / "references" / "artifact-schema.md").read_text()
+    levels = re.search(r"^evidence_level: (.+)$", reference, re.MULTILINE)
+    assert levels, "missing evidence_level in the frontmatter reference"
+    assert {value.strip() for value in levels[1].split("|")} == {"limited", "standard"}
+
+
+@pytest.mark.parametrize(("foreground", "background", "ratio", "verdict"), [
+    ("#C0C0C0", "#FFFFFF", "1.82", r"below|fails"),
+    ("#FFD600", "#FFFFFF", "1.41", r"below|fails"),
+    ("#000000", "#FFD600", "14.87", r"passes"),
+])
+def test_application_examples_give_the_contrast_and_normal_text_verdict(foreground, background, ratio, verdict):
+    examples = (AESTHETIC_APPLICATION / "EXAMPLES.md").read_text()
+    pair = re.search(rf"{foreground}[^#\n]*{background}[^#\n]*?([\d.]+):1\b([^#\n]*)", examples, re.IGNORECASE)
+    assert pair, f"missing contrast ratio for {foreground} text on {background}"
+    assert pair[1] == ratio
+    assert re.search(rf"\b(?:{verdict})\b.*?\bAA\b.*?\bnormal text\b", pair[2], re.IGNORECASE), pair[2]
+
+
 def test_installed_family_summary_matches_the_public_catalog():
     skill = (AESTHETIC_LITERACY / "SKILL.md").read_text(encoding="utf-8")
     manifest = json.loads(
