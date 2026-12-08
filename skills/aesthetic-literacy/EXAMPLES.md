@@ -16,21 +16,21 @@ Tasks that should activate this skill:
 
 **For prompt 1 (Y2K — explain the aesthetic):**
 
-The agent names the aesthetic clearly (Y2K, 1998–2003), characterizes it across all 7 dimensions, and identifies the non-negotiables:
+The agent names the aesthetic (Y2K, 1997–2003), explains its seven dimensions, and identifies the defining cues.
 
 > Y2K as a design aesthetic draws from late-90s/early-00s consumer technology optimism — the cultural moment when the internet and digital hardware felt genuinely futuristic and magical.
 >
-> **Palette**: Chrome, silver, iridescent holographic gradients, acid green/cyan/hot pink/magenta accents, often on white or silver backgrounds.
-> **Type**: Rounded bubbly sans-serifs (Eurostile, custom inflated letterforms), mixed-case, heavy display outlines.
-> **Texture**: Metallic sheen, plastic gloss, translucent jelly-like surfaces, lenticular effects.
-> **Shape**: Inflated bubbly geometry — pill shapes, rounded rectangles taken to extremes, beveled 3D orbs.
-> **Motion**: Springy and elastic — elements pop in with bounce; cursor trails; interface chrome animates.
-> **Spatial**: Dense, layered, multiple panels; high visual complexity.
-> **Cultural markers**: CRT monitors, loading bars, starfield backgrounds, "under construction" GIFs, holographic sticker language.
+> **Palette.** Icy silver and cyan recall clear-tech hardware. An iridescent edge can introduce pink or lavender.
+> **Type.** Give a short wordmark inflated letterforms. Set labels in a plain sans serif so they stay readable.
+> **Texture.** A bright reflection on chrome or a highlight on a translucent plastic shell makes the surface look molded.
+> **Shape.** Give a play button the profile of a raised capsule, with a curved lip that catches the light.
+> **Motion.** A glint can travel once across the lip on hover. Keep the highlight still for reduced motion.
+> **Spatial arrangement.** Nest the player inside the shell and give its track list an opaque, quiet reading surface.
+> **Cultural markers.** Clear-plastic electronics, rendered controls and holographic stickers evoke the optimism of millennium-era consumer technology.
 >
-> Non-negotiables: metallic/chrome surface + bubbly geometry + acid/iridescent color. Remove any one of these and the aesthetic becomes "vaguely retro digital" rather than distinctly Y2K.
+> The key is a control that looks like an object. A translucent cyan capsule can do this as well as a reflective silver one. The inflated silhouette, apparent material and synthetic color work together.
 >
-> Connotation today (2026): nostalgia + camp + Gen-Z reclamation. The aesthetic carries ironic warmth, not earnest futurism.
+> An “under construction” GIF makes sense on an [Early Internet](aesthetics/early-internet.md) homepage where the keeper is still adding to a directory of favorite music links. Their notes and links give the page its identity, even with the GIF turned off. The molded player evokes [Y2K](aesthetics/y2k.md) through the hardware itself. Used today, it reads as an affectionate quotation of what the future once looked like.
 
 **For prompt 5 (dark academia — full characterization):**
 
@@ -54,7 +54,7 @@ The agent names the aesthetic clearly (Y2K, 1998–2003), characterizes it acros
 
 > "Y2K means bright colors — use chrome silver, electric blue, and hot pink."
 
-Why it fails: This identifies one dimension (palette) and stops. A design with Y2K palette but neutral sans-serif type, flat surfaces, and grid-clean spatial layout will not read as Y2K — it will read as "neon-colored flat design." All 7 dimensions must be addressed, and the non-negotiables (bubbly geometry, metallic surface) are as important as palette.
+The answer covers only palette. Electric blue could color a flat text link or a translucent, inflated play button. The shape and material of the button tell us why it belongs on a Y2K player.
 
 **Anti-example 2: Conflating neighboring aesthetics**
 

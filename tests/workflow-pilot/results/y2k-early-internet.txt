@@ -1,0 +1,21 @@
+**Choose [Y2K](.agents/skills/aesthetic-literacy/aesthetics/y2k.md) (`y2k`) for the panel and Save preferences button.** The brief asks people to recognize a piece of hardware. A rounded shell, an icy reflection along its lip, and a raised key evoke the molded plastic of a portable music player. Used here, those cues read as *nostalgic quotation*. They can carry the reference even when the labels are plain and nothing moves.
+
+[Early Internet / Web 1.0](.agents/skills/aesthetic-literacy/aesthetics/early-internet.md) (`early-internet`) fits the teammate’s homepage memory. Imagine a music fan’s square-framed directory, with underlined links and a note beside each explaining why they picked that record. An “under construction” GIF could signal that the keeper is still adding entries. On a working settings form, it would suggest that saving might be unfinished. Leave it out.
+
+### Developer handoff
+
+| Surface | Proposed treatment |
+|---|---|
+| Panel | Keep the 28rem width, 1.5rem padding, and 1rem form gap. Give `.settings-panel` a 24px radius and a 3px molded rim grading from white through icy cyan `#94EDFF` to the existing `--edge`. Keep `--panel` opaque behind the heading, fields, and confirmation. |
+| Save preferences | Give `.save-button` a `999px` radius. Keep white lettering on solid `--accent`. Add a 2px pale inset highlight at the top and a 2px dark lower lip. On `:active`, reverse the bevel to make the key look pressed. Use a 2px `--ink` focus outline with a 3px offset. No animation is needed. |
+
+Keep `system-ui, sans-serif` and the existing sentence case. Use 700 weight for the heading, 600 for field labels and Save, and 400 for values and confirmation. Keep the cyan reflection off the lettering. White on the current `--accent` has 7.38:1 contrast, while white on the proposed cyan has only 1.33:1.
+
+### Source audit
+
+**Already working.** The icy canvas, pale panel, and dark ink establish the palette. The grid leaves space between controls, and the compact Save button gives the action its own solid backing. The native submit button and polite “Preferences saved.” output let the finish stay decorative ([theme.css, lines 1–32](./theme.css#L1), [index.html, lines 13–25](./index.html#L13), [settings.js, lines 10–17](./settings.js#L10)).
+
+1. **Shape the enclosure first.** [`.settings-panel`, lines 14–20](./theme.css#L14) specifies a uniform 1px border and solid fill, with no radius or highlight. The largest surface supplies color but little sense of material. Apply the rounded rim from the handoff and leave the reading surface alone.
+2. **Give Save a raised edge.** [`.save-button`, lines 25–31](./theme.css#L25) uses the same blue for border and fill. It has no authored bevel, pressed treatment, or focus style. Add the capsule, lip, and state treatments above while preserving native submit behavior.
+
+This was a source-only review. No viewport or interaction state was rendered. The remaining visual checks are whether the lip stays clear of the label and the keyboard focus ring remains distinct from the rim. The project was left unchanged.
