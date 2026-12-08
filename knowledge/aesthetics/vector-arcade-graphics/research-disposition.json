@@ -1,0 +1,5 @@
+{
+  "disposition": "rights-review",
+  "rationale": "The checked vectors support sparse dark fields and bright line geometry, with actual motion samples and several physical backdrop exceptions. Fill effects should remain scoped to the identified game.",
+  "remaining_work": "Confirm rights for game captures, artworks and overlay photographs before reuse. Keep captured play and the original cabinet’s printed backdrop separately credited."
+}

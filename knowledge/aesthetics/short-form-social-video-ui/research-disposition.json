@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The Reels and Shorts routes support media-first viewing with compact identity and social controls. Coub’s alternative layout shows the control rail can move. The 28 works contain three timed recordings and one live site, alongside many still presentations.",
+  "remaining_work": "Capture dated creation, commenting and sharing flows before asserting how current platform versions behave across devices."
+}
