@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match an enamel tray to its intake slip</title>
+<style>
+  * { box-sizing: border-box; }
+  html { color: #242522; background: #efede3; font: 100%/1.5 Georgia, serif; }
+  body { margin: 0; }
+  main { max-width: 68rem; margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
+  h1, h3, p, dl, figure { margin-block: 0; }
+  h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.12; margin-block-end: 0.8rem; }
+  h3, dt, label, summary { font-family: system-ui, sans-serif; font-weight: 700; }
+  h3 { font-size: 1rem; }
+  .brief { max-width: 38em; }
+  .readings { margin-block: 1.7rem; }
+  .option { display: inline-flex; gap: 0.4em; align-items: baseline; margin: 0.55rem 0.8rem 0 0; }
+  .option input { margin: 0; accent-color: #2d574f; }
+  .samples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.2rem; }
+  .sample { border-block-start: 2px solid #505b54; padding-block-start: 0.6rem; min-width: 0; }
+  .sample figure { display: grid; gap: 0.65rem; margin: 0.55rem 0; }
+  .specimen { display: grid; place-items: center; background: #d9ddd2; min-block-size: 9rem; }
+  .tray { position: relative; width: 76%; aspect-ratio: 3 / 1; border-radius: 18% / 40%;
+    border: 4px solid #324740; background: #6f8b80; box-shadow: 0 7px 0 #394840; }
+  .tray::before { content: ""; position: absolute; inset: 13% 6%; border-radius: 16% / 36%;
+    border: 2px solid #3d5a53; background: #afbbb0; }
+  .seam { position: absolute; width: 10%; height: 4px; left: 60%; bottom: -2px;
+    background: #832e23; outline: 1px solid #e6c8a7; border-radius: 20%; transform: rotate(-4deg); }
+  .inside .seam { bottom: 24%; transform: rotate(-12deg); }
+  figcaption { font-size: 1rem; }
+  dl { display: grid; gap: 0.4rem; }
+  dt { font-size: 0.85rem; }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+  legend { font-weight: 700; padding: 0; }
+  :focus-visible { outline: 3px solid #275a50; outline-offset: 4px; }
+  .answer { margin-block: 1.5rem 0.25rem; border-block-start: 1px solid #505b54; padding-block-start: 0.6rem; }
+  details p { margin-block: 0.5rem; max-width: 42em; }
+  .reading-options { display: flex; flex-wrap: wrap; margin-block-end: 0.65rem; }
+  .readings:has(#type-first:checked) .samples { gap: 0; border-inline-start: 0.5rem solid #253632; }
+  .readings:has(#type-first:checked) .sample { display: flex; flex-direction: column; padding: 0.8rem; }
+  .readings:has(#type-first:checked) dl { order: -1; }
+  .readings:has(#type-first:checked) h3 { order: -2; font-size: 1.5rem; color: #253632; }
+  .readings:has(#type-first:checked) .specimen { min-block-size: 6rem; background: #efede3; }
+  .readings:has(#type-first:checked) .tray { width: 55%; }
+  @media print { main { padding: 0; } }
+</style>
+<main>
+  <h1>Match an enamel tray to its intake slip</h1>
+  <p class="brief">The north archive slip describes a 24&nbsp;cm tray with a red repair on the front rim. Match both clues before adding a shelf label. These are fictional training records with original diagrams.</p>
+
+  <fieldset class="readings">
+    <legend>Reading treatments</legend>
+    <div class="reading-options">
+      <label class="option"><input type="radio" name="treatment" checked> New Objectivity</label>
+      <label class="option"><input type="radio" name="treatment" id="type-first"> New Typography</label>
+    </div>
+    <div class="samples">
+      <article class="sample" aria-labelledby="sample-a">
+        <h3 id="sample-a">A. Enamel tray from the equipment cabinet</h3>
+        <figure>
+          <div class="specimen" aria-hidden="true"><div class="tray"><span class="seam"></span></div></div>
+          <figcaption>The repair cuts across the near edge of the tray.</figcaption>
+        </figure>
+        <dl>
+          <div><dt>Width at outer rim</dt><dd>24&nbsp;cm</dd></div>
+          <div><dt>Inspection record</dt><dd>Red enamel repair on front rim</dd></div>
+          <div><dt>Source</dt><dd>Cabinet survey, record A</dd></div>
+        </dl>
+      </article>
+      <article class="sample" aria-labelledby="sample-b">
+        <h3 id="sample-b">B. Enamel tray from the sorting bench</h3>
+        <figure>
+          <div class="specimen" aria-hidden="true"><div class="tray inside"><span class="seam"></span></div></div>
+          <figcaption>The repair sits inside the tray, above the near edge.</figcaption>
+        </figure>
+        <dl>
+          <div><dt>Width at outer rim</dt><dd>24&nbsp;cm</dd></div>
+          <div><dt>Inspection record</dt><dd>Red enamel repair on inside surface</dd></div>
+          <div><dt>Source</dt><dd>Sorting bench survey, record B</dd></div>
+        </dl>
+      </article>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Which tray belongs to the north archive slip?</legend>
+    <label class="option"><input type="radio" name="sample" value="a"> Tray A</label>
+    <label class="option"><input type="radio" name="sample" value="b"> Tray B</label>
+  </fieldset>
+  <details class="answer">
+    <summary>Check the match</summary>
+    <p>Tray A. The trays share the same outer width. Only A places the repair on the front rim.</p>
+  </details>
+</main>
+</html>
