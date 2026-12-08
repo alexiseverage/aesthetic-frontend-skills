@@ -1,0 +1,435 @@
+{
+  "media": [
+    {
+      "record_id": "bbg-market-master-01",
+      "artifact_id": "bbg-market-master",
+      "title": "Early Merrill Lynch Bloomberg Terminal",
+      "creator": "Innovative Market Systems / Bloomberg; photograph reproduced by SKAGEN, photographer uncredited",
+      "provenance": "Slide labels the model 1982; photograph date unspecified",
+      "source_url": "https://www.skagenfondene.no/globalassets/pdfs/miscellaneous/no/oyvind_schanke_2018.pdf#page=3",
+      "media_url": "https://www.skagenfondene.no/globalassets/pdfs/miscellaneous/no/oyvind_schanke_2018.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1440 × 810 rendered PDF page",
+      "view": "p. 3, center photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Texture,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "Lines, compact text and a small chart use one luminous yellow-green display hue; red, amber and green physical keys are visible separately below."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-top-01",
+      "artifact_id": "bbg-top",
+      "title": "Top News (TOP)",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=7",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 7, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Texture,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "The red control strip sits above amber headlines and pale metadata. A compact chart shares the same pane on the right."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-wei-01",
+      "artifact_id": "bbg-wei",
+      "title": "World Equity Indices (WEI)",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=8",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 8, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Texture,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "A tightly aligned signed numeric table separates change from value. Red and green distinguish changes, with signs and column labels providing a second cue."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-hl-01",
+      "artifact_id": "bbg-hl",
+      "title": "Help Search (HL)",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=12",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=12",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 12, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Texture,Spatial"
+          ],
+          "observation": "A pale search input leads to category counts, text results and an orange-and-white earnings bar chart. Orange chart bars have a different role from orange headline text."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-top-2",
+      "artifact_id": "bbg-top",
+      "title": "Top News (TOP)",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=13",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=13",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 13, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "A second TOP view shows page tabs and the active story-list context with the security retained in the top toolbar."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "bbg-top-01"
+    },
+    {
+      "record_id": "bbg-menu-01",
+      "artifact_id": "bbg-menu",
+      "title": "Equity menu and breadcrumbs",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=14",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=14",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 14, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Type,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "The security and function remain above a text menu. A blue selection band and a numbered list support scanning the domains."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-eqs-01",
+      "artifact_id": "bbg-eqs",
+      "title": "Equity Screening (EQS)",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=16",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=16",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 16, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Texture,Shape,Spatial"
+          ],
+          "observation": "The orange active criteria row runs across a dark stack between a left filter list and right criteria detail."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-des-01",
+      "artifact_id": "bbg-des",
+      "title": "Company Description (DES)",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=17",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=17",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 17, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Texture,Spatial"
+          ],
+          "observation": "A blue area chart shares the page with compact amber text and bright values. The chart has no gain or loss color role in this pane."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-bmc-01",
+      "artifact_id": "bbg-bmc",
+      "title": "Bloomberg Market Concepts (BMC)",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=22",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=22",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 22, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Spatial"
+          ],
+          "observation": "The red function strip remains while the page switches to instructional headings, body text and a selected course section."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-help-01",
+      "artifact_id": "bbg-help",
+      "title": "Bloomberg Help Desk message",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=23",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=23",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 23, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Type,Shape,Spatial"
+          ],
+          "observation": "The middle screenshot shows the new question text box as an amber ruled field, a green help icon, and separately labeled action buttons."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-help-article-01",
+      "artifact_id": "bbg-help-article",
+      "title": "Terminal help article",
+      "creator": "Bloomberg / Bloomberg for Education",
+      "provenance": "November 2017 student guide, dated from the PDF creation metadata; software build unspecified",
+      "source_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=23",
+      "media_url": "https://data.bloomberglp.com/professional/sites/10/Getting-Started-Guide-for-Students-English.pdf#page=23",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 1600 rendered PDF page",
+      "view": "p. 23, embedded Terminal screenshot",
+      "observations": [
+        {
+          "dimensions": [
+            "Type,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "The top screenshot presents a navigation list at left and a labeled help article beside it, with an embedded example screen."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-g-01",
+      "artifact_id": "bbg-g",
+      "title": "P/E Estimate Relative chart",
+      "creator": "Bloomberg Professional Services",
+      "provenance": "Current product gallery checked December 2026; depicted data and product build are separate dates",
+      "source_url": "https://professional.bloomberg.com/products/bloomberg-terminal/charts/",
+      "media_url": "https://professional.bloomberg.com/globalassets/professional/products/bloomberg-terminal/charts/frame-360-2.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "592 × 392",
+      "view": "full published image",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Texture,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "An orange comparative line and distribution sit next to a blue series and pale line on a labeled panel."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-gpf-01",
+      "artifact_id": "bbg-gpf",
+      "title": "Chart with volume and moving average",
+      "creator": "Bloomberg Professional Services",
+      "provenance": "Current product gallery checked December 2026; depicted data and product build are separate dates",
+      "source_url": "https://professional.bloomberg.com/products/bloomberg-terminal/charts/",
+      "media_url": "https://professional.bloomberg.com/globalassets/professional/products/bloomberg-terminal/charts/frame-361.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "592 × 392",
+      "view": "full published image",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Texture,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "Green and red candles fill the chart and a cyan moving-average line remains identifiable through its named legend. A blue histogram shares the time axis."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-bt-01",
+      "artifact_id": "bbg-bt",
+      "title": "Backtesting and Optimization chart",
+      "creator": "Bloomberg Professional Services",
+      "provenance": "Current product gallery checked December 2026; depicted data and product build are separate dates",
+      "source_url": "https://professional.bloomberg.com/products/bloomberg-terminal/charts/",
+      "media_url": "https://professional.bloomberg.com/globalassets/professional/products/bloomberg-terminal/charts/frame-362.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "592 × 391",
+      "view": "full published image",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Texture,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "Green outlined trade markers share the view with several trace colors. Text legends explain each series."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bbg-map-01",
+      "artifact_id": "bbg-map",
+      "title": "Custom Map",
+      "creator": "Bloomberg Professional Services",
+      "provenance": "Current product gallery checked December 2026; depicted data and product build are separate dates",
+      "source_url": "https://professional.bloomberg.com/products/bloomberg-terminal/charts/",
+      "media_url": "https://professional.bloomberg.com/globalassets/professional/products/bloomberg-terminal/charts/frame-363-2.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "592 × 392",
+      "view": "full published image",
+      "observations": [
+        {
+          "dimensions": [
+            "Palette,Texture,Shape,Spatial,Cultural",
+            "markers"
+          ],
+          "observation": "A cyan layer traces coastlines and vessel points over a muted map, functioning as a spatial data layer."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    }
+  ]
+}

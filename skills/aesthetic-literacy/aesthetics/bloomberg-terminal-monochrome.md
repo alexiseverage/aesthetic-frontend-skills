@@ -8,7 +8,7 @@ aliases:
 - finance terminal UI
 - trader terminal monochrome
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related:
 - high-performance-hmi
 - swiss-international
@@ -17,7 +17,11 @@ subsets: []
 
 # Bloomberg Terminal Monochrome
 
-Bloomberg Terminal Monochrome is a finance-workstation aesthetic built from black/amber terminal memory, compressed market data, command vocabulary, hard-edged paneling, live ticks, and expert keyboard culture. Its visual force comes from throughput and learned density rather than generic cyberpunk darkness.
+Bloomberg Terminal Monochrome draws on historical single-hue displays and later dense finance workstations. A persistent context strip, compact task panes and aligned values carry the character. Distinct modern functions use several colors for different purposes.
+
+## Design check
+
+In a branch transfer queue, give staff a stable branch label, tote ID, visible status and plain-language next handoff. Remove the colors and read the whole task in document order before adding a faster keyboard path.
 
 ## Scope
 
@@ -25,7 +29,7 @@ Use it for finance dashboards, analytics workbenches, alert consoles, market gam
 
 ## 7-Dimension Profile
 
-**Palette**: Black or near-black workbench surfaces, amber/orange terminal emphasis, white or pale label text, and restrained cyan/green/red data accents for status, gains, losses, and alerts. Do not rely on orange alone; panel density must carry the aesthetic.
+**Palette**: Use a dark base and one prominent historical display hue as a visual reference. In analytical views, name the purpose of each color and back it with labels, signs, symbols, or line styles.
 
 **Type**: Mono-ish or condensed sans, uppercase mnemonics, tabular numerals, dense small labels, ticker codes, command abbreviations, and terse help strings.
 
@@ -33,7 +37,7 @@ Use it for finance dashboards, analytics workbenches, alert consoles, market gam
 
 **Shape**: Hard-edged panes, horizontal ribbons, command boxes, table cells, chart modules, status strips, and grid-bounded alert regions. Rounded card softness weakens the signal.
 
-**Motion**: Blinking cursors, live ticks, alert flashes, tiny chart refreshes, keyboard-focus jumps, and terse command feedback. Respect reduced-motion by preserving state changes without flashing.
+**Motion**: Keep live updates localized to the affected value or row and preserve stable reading order. Keep a still status visible after changes and honor reduced motion.
 
 **Spatial**: Maximal density, multi-panel tiling, persistent command/status rows, simultaneous secondary data, and very little decorative whitespace.
 
