@@ -57,3 +57,5 @@ The edit agent verified form logic with a simulation and disclosed that its own 
 The [Y2K typography comparison](typography.md) covers a separate paired-brief pilot with Codex and Copilot.
 
 The [cross-agent comparison](cross-agent.md) includes edits to both the settings page and a separate event schedule, the rendered results and the corresponding developer handoffs.
+
+The [Risograph bracket fit trial](risograph-fit.md) uses a new product brief to check a two-ink design in the browser, with each ink isolated and at narrow widths.

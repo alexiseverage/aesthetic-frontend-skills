@@ -35,7 +35,7 @@ Risograph takes its name from RISO’s digital stencil duplicators. An artist ca
 
 ## Non-Negotiables
 
-**Non-negotiables**: Build the composition on one printed support. Give each pass a job that makes sense on its own, such as dark ink for text and a second ink for a diagram. Where the two shapes meet, let their shared area take on an overprint tone. Where both stop, the same paper shows through.
+**Non-negotiables**: Build the composition on one printed support. Give each pass a job that makes sense on its own. Where two translucent marks meet, their shared area can take on an overprint tone. Where the marks stop, the same paper shows through.
 
 ## Connotation
 
@@ -45,7 +45,7 @@ An independent publisher's care can come through in how the type, ink budget and
 
 ## Related / Subsets
 
-Ask **should the reader see colors built up in separate passes, or the seams and edits of a self-published paste-up?** Choose Risograph for the first brief and [Punk Zine / DIY](punk-zine.md) for the second. A punk zine can be printed on a Riso. The answer determines which decisions to foreground.
+For a community handout in Risograph, a clean base impression carries instructions and a second master marks a relationship in the diagram. For a [Punk Zine / DIY](punk-zine.md) handout, visible paste-up joins, cut lettering and contributors' annotations can express how the page was assembled. A punk zine can also be printed on a Riso.
 
 [Desktop Publishing](desktop-publishing.md) centers page-making tools. [Grunge Typography](grunge-typography.md) can make abrasion a property of the letters themselves.
 
@@ -55,15 +55,17 @@ On a festival registration form, group contact details, workshop selections and 
 
 For a two-ink event program, count the type and rules in the ink budget. One possible separation puts each time range, title and venue in dark blue with a blue bar showing its duration. A second pass lays a pink band across the shared time axis for the interval when two sessions coincide. The overprint singles out the affected portion of each bar. Lift the pink pass and the blue sheet still gives the complete program. Lift both and even the rules disappear. A grain overlay on three colored cards would tell readers nothing about which sessions overlap.
 
+On a narrow screen, stack the records in reading order. Keep the meaning of the overlap in words on the first pass. Check a long label and larger type, then use the controls by keyboard with the second pass hidden. Preserve visible focus and status text. If the diagram cannot fit without squeezing the labels, move the diagram below them.
+
 ## Image-Making / Art Direction
 
-**Source observation**: In Hato Press’s *Rabbit Duck Turtle*, black and blue parts of large geometric letters overlap on pale pages. The edges stay precise, with faint show-through visible on the spread. In Michael Marriott’s *You Say Volvo I Say Potato*, rubbed areas occur inside impressions of mechanical parts. Those marks belong to the pictured objects. Neither work calls for distressed lettering across the page.
+**Source observation**: In Gabriella Marcella's *Pencils*, look at the cutouts inside the black shafts and the aqua tips and caps. RISOTTO Studio specifies Aqua Blue and Black on 160 gsm green stock. The open green areas do part of the drawing. The published photograph does not reveal the exact masters. Masanao Hirayama's *Face*, printed by Hato Press in black on uncoated stock, shows how one clean impression and open paper can carry an entire image.
 
-**Proposed adaptation**: Commission an original cutaway drawing as two aligned silhouettes. Ask for each separation and a composite so the editor can check what the intersection adds. Frame the drawing within the top margin and put its caption just below, in one ink on exposed stock. To fit a narrow screen, crop the drawing around the joint and preserve the caption. Scuffs, yellowing and simulated registration errors can all be omitted.
+**Proposed adaptation**: Draw a reusable mailer's flap folding over a closure strip on uncoated pale stock. In the dark master, use a tint for the flap and full coverage for its contours, labels, rules and values. Put the strip on the second master. The overlap shows where to press. Leave stock visible through an opening and around the illustration. Deliver both aligned separations and a composite, plus a short caption in dark ink on exposed paper. The base should read with the strip hidden. A third flat fill at the contact area fails the separation proof.
 
 ## CSS Translation
 
-Group the artwork in an isolated container with the sheet color as its background. Use two aligned SVG layers with `mix-blend-mode: multiply` on the upper layer. Keep text outside the blend group. A multiply result approximates the overlap on screen. The physical ink, stock and press determine a printed result.
+Group the artwork in an isolated container with the sheet color as its background. Align two SVG or CSS layers and multiply each ink into the stock. Keep text outside the blend group. Hide each layer in turn and sample inside and outside the intersection. If the same composite color survives with one layer absent, check for an independently painted swatch. Screen multiply is a proposal. Physical ink, stock and press determine the printed result.
 
 ## Typography / Fonts
 

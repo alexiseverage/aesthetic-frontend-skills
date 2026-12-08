@@ -1,0 +1,449 @@
+diff --git a/index.html b/index.html
+index 7d16153..68dfd94 100644
+--- a/index.html
++++ b/index.html
+@@ -6 +6 @@
+-  <title>Listening room settings</title>
++  <title>Window-box brackets | Community Tool Library</title>
+@@ -11,16 +11,57 @@
+-  <main class="settings-panel" aria-labelledby="settings-title">
+-    <h1 id="settings-title">Listening room settings</h1>
+-    <form>
+-      <label class="setting">
+-        Playback quality
+-        <select name="quality">
+-          <option value="standard">Standard</option>
+-          <option value="high">High</option>
+-        </select>
+-      </label>
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
+-      </label>
+-      <button class="save-button" type="submit">Save preferences</button>
+-      <output aria-live="polite"></output>
+-    </form>
++  <main class="sheet">
++    <header class="masthead">
++      <p class="library"><span class="library-mark" aria-hidden="true"></span> Community Tool Library</p>
++      <p class="eyebrow">Borrower fit card</p>
++    </header>
++
++    <div class="card-body">
++      <section class="intro" aria-labelledby="title">
++        <p class="eyebrow">Adjustable pair</p>
++        <h1 id="title">Window-box<br>brackets</h1>
++        <p class="instructions">Measure your box from outside edge to outside edge. Use that width to choose a bracket.</p>
++        <div class="measurement" aria-hidden="true">
++          <div class="planter">
++            <div class="plate plate-left"></div>
++            <div class="plate plate-right"></div>
++            <div class="box-face"></div>
++            <div class="box-screen"></div>
++            <div class="box-rim"></div>
++          </div>
++          <div class="dimension"><span>Outside width</span></div>
++        </div>
++      </section>
++
++      <div class="fit">
++        <section aria-labelledby="range-title">
++          <h2 id="range-title">Adjustment ranges</h2>
++          <div class="range-label short-label">
++            <strong>Short bracket</strong>
++            <span>180–300 mm</span>
++          </div>
++          <div class="range-label long-label">
++            <strong>Long bracket</strong>
++            <span>260–420 mm</span>
++          </div>
++          <div class="plot" aria-hidden="true">
++            <div class="plot-tracks">
++              <div class="overlap"></div>
++              <div class="bar short-bar"></div>
++              <div class="bar long-bar"></div>
++            </div>
++            <div class="ticks">
++              <span>180</span><span>260</span><span>300</span><span>420</span>
++            </div>
++          </div>
++          <p class="range-note"><span class="swatch" aria-hidden="true"></span><span><strong>Both fit</strong> from 260 to 300 mm. Endpoints are included.</span></p>
++        </section>
++
++        <form novalidate>
++          <label for="box-width">Box width (mm)</label>
++          <div class="controls">
++            <input id="box-width" name="width" type="number" inputmode="decimal" step="any" required placeholder="e.g. 280">
++            <button type="submit">Check fit <span aria-hidden="true">→</span></button>
++          </div>
++          <output id="fit-result" for="box-width" aria-live="polite" aria-atomic="true"></output>
++        </form>
++      </div>
++    </div>
+diff --git a/settings.js b/settings.js
+index d72d75d..c1d67b9 100644
+--- a/settings.js
++++ b/settings.js
+@@ -2,2 +2,2 @@ const form = document.querySelector('form');
+-const { quality, autoplay } = form.elements;
+-const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
++const widthField = form.elements.width;
++const result = form.querySelector('output');
+@@ -5,4 +5,4 @@ const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
+-if (saved) {
+-  quality.value = saved.quality;
+-  autoplay.checked = saved.autoplay;
+-}
++const brackets = [
++  { name: 'Short bracket', minimum: 180, maximum: 300 },
++  { name: 'Long bracket', minimum: 260, maximum: 420 },
++];
+@@ -12,5 +12,25 @@ form.addEventListener('submit', (event) => {
+-  localStorage.setItem('listening-room', JSON.stringify({
+-    quality: quality.value,
+-    autoplay: autoplay.checked,
+-  }));
+-  form.querySelector('output').textContent = 'Preferences saved.';
++  const width = widthField.valueAsNumber;
++  const isMissing = !widthField.validity.badInput && widthField.value === '';
++  const isInvalid = !Number.isFinite(width) || width <= 0;
++
++  if (isMissing || isInvalid) {
++    widthField.setAttribute('aria-invalid', 'true');
++    widthField.setAttribute('aria-describedby', result.id);
++    result.textContent = isMissing
++      ? 'Enter your box width in millimetres.'
++      : 'Enter a width greater than 0 mm.';
++    return;
++  }
++
++  widthField.removeAttribute('aria-invalid');
++  widthField.removeAttribute('aria-describedby');
++  const matches = brackets.filter(({ minimum, maximum }) => width >= minimum && width <= maximum);
++  result.textContent = matches.length
++    ? `Fits at ${width} mm: ${matches.map(({ name }) => name).join(' and ')}.`
++    : `Unsupported width: ${width} mm. Neither bracket fits.`;
++});
++
++widthField.addEventListener('input', () => {
++  widthField.removeAttribute('aria-invalid');
++  widthField.removeAttribute('aria-describedby');
++  result.textContent = '';
+diff --git a/theme.css b/theme.css
+index 25d7ff4..25d0796 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,7 +2,12 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
+-  --space: 1rem;
+-  font: 100%/1.5 system-ui, sans-serif;
++  --sheet: #f8eedb;
++  --ink: #202640;
++  --spot: #ef7963;
++  --sans: system-ui, sans-serif;
++  --display: Georgia, 'Times New Roman', serif;
++  --mono: ui-monospace, monospace;
++  --space-1: .25rem;
++  --space-2: .5rem;
++  --space-3: .75rem;
++  --space-4: 1rem;
++  --space-5: 1.5rem;
++  --space-6: 2rem;
+@@ -10,23 +15,271 @@
+-  background: var(--canvas);
+-}
+-
+-body { margin: 0; padding: var(--space); }
+-.settings-panel {
+-  max-width: 28rem;
+-  margin: 8vh auto;
+-  padding: calc(1.5 * var(--space));
+-  background: var(--panel);
+-  border: 1px solid var(--edge);
+-}
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
+-form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
+-select, button { font: inherit; }
+-.save-button {
+-  justify-self: start;
+-  border: 1px solid var(--accent);
+-  background: var(--accent);
+-  color: white;
+-  padding: .45rem .9rem;
+-}
+-output { min-height: 1.5em; }
++  background: var(--sheet);
++  font: 100%/1.5 var(--sans);
++  font-variant-numeric: tabular-nums;
++}
++
++*, *::before, *::after { box-sizing: border-box; }
++body { margin: 0; }
++p, h1, h2 { margin: 0; }
++
++.sheet {
++  width: min(100% - 4rem, 69rem);
++  margin: clamp(1.5rem, 6vh, 4rem) auto;
++  border-block: 2px solid;
++}
++
++.masthead {
++  display: flex;
++  align-items: center;
++  justify-content: space-between;
++  flex-wrap: wrap;
++  gap: var(--space-2) var(--space-5);
++  padding: var(--space-4) 0;
++  border-bottom: 1px solid;
++}
++
++.library {
++  display: flex;
++  align-items: center;
++  gap: var(--space-3);
++  font-weight: 800;
++}
++
++.library-mark {
++  width: 1.65rem;
++  height: 1.05rem;
++  background:
++    radial-gradient(circle at 25% 50%, var(--sheet) 0 12%, transparent 14%),
++    radial-gradient(circle at 75% 50%, var(--sheet) 0 12%, transparent 14%),
++    var(--ink);
++  transform: rotate(-13deg);
++}
++
++.eyebrow {
++  font: 700 .75rem/1.4 var(--mono);
++  letter-spacing: .12em;
++  text-transform: uppercase;
++}
++
++.card-body {
++  display: grid;
++  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
++  align-items: start;
++}
++
++.intro, .fit { padding-block: clamp(1.75rem, 5vw, 3.5rem); }
++.intro { padding-inline-end: clamp(1.5rem, 5vw, 3.75rem); }
++.fit {
++  border-inline-start: 1px solid;
++  padding-inline-start: clamp(1.5rem, 5vw, 3.75rem);
++}
++
++h1 {
++  margin: var(--space-3) 0 var(--space-4);
++  font: 700 clamp(2.7rem, 6.3vw, 5.75rem)/.94 var(--display);
++  letter-spacing: -.078em;
++}
++
++.instructions { max-width: 33ch; }
++
++.measurement {
++  width: 91%;
++  margin: var(--space-6) auto 0;
++}
++
++.planter {
++  position: relative;
++  isolation: isolate;
++  aspect-ratio: 3 / 1;
++}
++
++.plate {
++  position: absolute;
++  inset-block: 36% 0;
++  width: 16%;
++  background: var(--ink);
++  clip-path: polygon(0 0, 100% 0, 100% 22%, 34% 100%, 0 100%);
++}
++
++.plate-left { left: 14%; }
++.plate-right { right: 14%; transform: scaleX(-1); }
++
++.box-face, .box-screen {
++  position: absolute;
++  inset: 0 0 18%;
++  clip-path: polygon(0 0, 100% 0, 91% 100%, 9% 100%);
++}
++
++.box-face { background: var(--spot); }
++.box-screen {
++  background: radial-gradient(circle, var(--ink) 0 24%, transparent 29%) 0 0 / 5px 5px;
++  clip-path: polygon(2.7% 25%, 97.3% 25%, 91% 100%, 9% 100%);
++  opacity: .7;
++  mix-blend-mode: multiply;
++}
++
++.box-rim {
++  position: absolute;
++  inset: 0 0 79%;
++  background: var(--ink);
++}
++
++.dimension {
++  position: relative;
++  display: grid;
++  place-items: center;
++  margin-top: var(--space-3);
++  border-inline: 1px solid;
++  background: linear-gradient(var(--ink), var(--ink)) center / 100% 1px no-repeat;
++}
++
++.dimension span {
++  padding-inline: var(--space-3);
++  background: var(--sheet);
++  font: 700 .75rem/1.8 var(--mono);
++  text-transform: uppercase;
++  letter-spacing: .08em;
++}
++
++h2 {
++  margin-bottom: var(--space-5);
++  font: 700 clamp(1.75rem, 3vw, 2.5rem)/1.05 var(--display);
++  letter-spacing: -.045em;
++}
++
++.range-label {
++  display: flex;
++  flex-wrap: wrap;
++  justify-content: space-between;
++  gap: 0 var(--space-3);
++  padding: var(--space-2) 0;
++  border-top: 1px solid;
++}
++
++.range-label span { font-family: var(--mono); }
++
++.range-label strong::before {
++  display: inline-block;
++  width: .875rem;
++  height: .625rem;
++  margin-inline-end: var(--space-2);
++  background: var(--ink);
++  content: '';
++}
++
++.long-label strong::before, .plot .long-bar {
++  background: radial-gradient(circle, transparent 0 16%, var(--ink) 20%) 0 0 / 5px 5px;
++}
++
++.plot { margin: var(--space-4) 0 var(--space-3); }
++.plot-tracks {
++  position: relative;
++  isolation: isolate;
++  display: grid;
++  align-content: center;
++  gap: var(--space-2);
++  height: 4.25rem;
++  border-bottom: 1px solid;
++}
++
++.bar { height: .875rem; background: var(--ink); }
++.short-bar { width: 50%; }
++.long-bar {
++  margin-inline-start: calc(100% / 3);
++}
++
++.overlap {
++  position: absolute;
++  z-index: 1;
++  inset: 0 50% 0 calc(100% / 3);
++  background: var(--spot);
++  mix-blend-mode: multiply;
++}
++
++.ticks {
++  position: relative;
++  height: 1.65rem;
++  font: .75rem/1 var(--mono);
++}
++
++.ticks span { position: absolute; padding-top: .5rem; }
++.ticks span::before {
++  position: absolute;
++  top: 0;
++  left: 50%;
++  height: .3rem;
++  border-left: 1px solid;
++  content: '';
++}
++.ticks span:first-child::before { left: 0; }
++.ticks span:nth-child(2) { left: calc(100% / 3); transform: translateX(-50%); }
++.ticks span:nth-child(3) { left: 50%; transform: translateX(-50%); }
++.ticks span:last-child { right: 0; }
++.ticks span:last-child::before { left: auto; right: 0; }
++
++.range-note {
++  display: flex;
++  align-items: baseline;
++  gap: var(--space-2);
++  font-size: .875rem;
++}
++
++.swatch { flex: 0 0 .65rem; height: .65rem; background: var(--spot); }
++
++form {
++  border-top: 1px solid;
++  margin-top: var(--space-5);
++  padding-top: var(--space-5);
++}
++
++label { display: block; margin-bottom: var(--space-2); font-weight: 800; }
++
++.controls {
++  display: grid;
++  grid-template-columns: minmax(0, 1fr) auto;
++  gap: var(--space-2);
++}
++
++input, button {
++  min-height: 3rem;
++  border: 2px solid var(--ink);
++  border-radius: 0;
++  padding: var(--space-2) var(--space-3);
++  font: inherit;
++}
++
++input { color: var(--ink); background: var(--sheet); }
++input::placeholder { color: var(--ink); opacity: .72; }
++input[aria-invalid="true"] { border-style: dashed; }
++button { background: var(--ink); color: var(--sheet); font-weight: 800; cursor: pointer; }
++button:hover { background: var(--sheet); color: var(--ink); }
++button span { margin-inline-start: var(--space-1); }
++
++:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
++
++output {
++  display: block;
++  margin-top: var(--space-2);
++  min-height: 3em;
++  font-size: .9375rem;
++  font-weight: 650;
++  overflow-wrap: anywhere;
++}
++
++@media (max-width: 47rem) {
++  .sheet { width: calc(100% - 2rem); }
++  .card-body { grid-template-columns: minmax(0, 1fr); }
++  .intro, .fit { padding-inline: 0; }
++  .fit { border-inline-start: 0; border-top: 1px solid; }
++  .measurement { max-width: 24rem; }
++}
++
++@media (max-width: 22rem) {
++  .controls { grid-template-columns: minmax(0, 1fr); }
++}
++
++@media print {
++  :root { print-color-adjust: exact; }
++  .sheet { width: 100%; margin: 0; }
++  form { display: none; }
++  .card-body { break-inside: avoid; }
++}

@@ -16,7 +16,9 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_REPO = "https://github.com/alexiseverage/aesthetic-frontend-skills"
 MANIFEST = "skills/aesthetic-literacy/references/aesthetic-manifest.json"
 BASELINE_REVISION = "5be22c30c3ad4587174b5c0bd388a52b2a5424da"
-BASELINE_REVIEWS = REPO_ROOT / "docs/research-inventory-baseline.json"
+# Keep the approved triage pinned independently of the catalog revision it reviews.
+# This is the committed Git blob for docs/research-inventory-baseline.json.
+BASELINE_REVIEWS_BLOB = "c523f00284ac1b0cf407bacf47898e19358a5f6b"
 DISPOSITIONS = {"research", "synthesis", "rights-review", "documented-limitation", "no-further-action"}
 RESEARCH_EXEMPTIONS = {"xlyk": "Permanent named exception to research and enrichment policy."}
 EDITORIAL_PHRASES = {
@@ -129,7 +131,7 @@ def inventory(revision):
     commit = git("rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}")
     commit = commit.decode("ascii").strip()
     archive = git("archive", commit, "--", MANIFEST, "knowledge")
-    baseline_reviews = json.loads(BASELINE_REVIEWS.read_text(encoding="utf-8"))
+    baseline_reviews = json.loads(git("cat-file", "blob", BASELINE_REVIEWS_BLOB))
     entries, redirects, queue = [], [], []
     with tarfile.open(fileobj=io.BytesIO(archive)) as snapshot:
         paths = set(snapshot.getnames())
