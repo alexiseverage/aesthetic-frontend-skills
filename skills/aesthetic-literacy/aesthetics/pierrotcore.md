@@ -5,14 +5,18 @@ family: historical-design-movements
 era: Pierrot/Harlequin theatrical archetypes; contemporary internet revival
 aliases: ["pierrot core", "pierrot aesthetic", "harlequin", "jestercore"]
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related: ["clowncore", "fairground-carnival-poster-art", "storybook-gothic", "dreamcore-weirdcore"]
 subsets: []
 ---
 
 # Pierrotcore
 
-Pierrotcore is a bounded theatrical aesthetic built from Pierrot whiteface, loose costume, melancholy clown symbolism, Harlequin diamond/trickster grammar, masks, bells, and stage-role organization. It should be treated as a historically grounded contemporary revival with limited modern tag evidence, not as a fully standardized mass internet label.
+Pierrotcore draws on a theatrical figure with a broad pale silhouette, gathered collar, sparse closures, and an isolated pose. Harlequin can appear as a separate role in a paired treatment, recognizable in the cited paintings through fitted patches and repeating colored lozenges.
+
+## Design check
+
+Lay out one event with a single pale reading column, a gathered divider and sparse dark punctuation. Check artist, date and booking link in document order. A repeated multicolor diamond field communicates Harlequin more directly in the paired references.
 
 ## Scope
 
@@ -28,9 +32,9 @@ Do not reduce it to generic checkerboard circus graphics, casino joker language,
 
 **Texture**: Face powder, matte white greasepaint, silk curtain, soft theatrical fabric, mask lacquer, moonlit stage haze, diamond textile, paper dossier grain, ribbon, bell metal, and collar pleats.
 
-**Shape**: Loose costume folds, large buttons, tears, crescents, collars, bells, bifold panels, diamond lattices, mask silhouettes, split wings, central seams, proscenium arches, stage seals, tarot-like role cards, and fool-card motifs.
+**Shape**: Use loose costume folds, a ruff-like edge, and isolated large buttons or dark marks. Use repeat lozenges for labeled Harlequin comparisons.
 
-**Motion**: Curtain-draw reveals, slow moonlight pulse, folding-screen opening, diagonal Harlequin drift, mask turn, dossier page fold, bell tremor, spotlight fade, and measured theatrical pacing. Avoid clowncore bounce/pop timing unless used as a deliberate contrast.
+**Motion**: Use a still default. An optional curtain-like transition can reinforce the staging as long as the same change is visible without motion.
 
 **Spatial**: Proscenium, diptych, masque dossier, theatre role folio, costume ledger, stage blocking, formal split-panel organization, archival card files, performer role sheets, moon/stage windows, and two-archetype contrast panels.
 
@@ -40,8 +44,8 @@ Do not reduce it to generic checkerboard circus graphics, casino joker language,
 
 **Non-negotiables**:
 
-- Explicit Pierrot or Harlequin theatrical archetype.
-- Monochrome, whiteface, diamond, mask, or costume grammar anchoring the visual system.
+- Explicit Pierrot theatrical archetype, with Harlequin labeled separately in paired work.
+- Pale volume and a gathered edge, isolated closures, or closely related costume cues anchoring the visual system.
 - Melancholy, stage-role, or trickster-formal tension; it cannot be generic cheerful clown styling.
 - Proscenium, dossier, folio, role-sheet, or stage-archival spatial logic rather than party table or fairground poster structure.
 
@@ -64,17 +68,17 @@ Routing terms: `harlequin` contributes diamond lattice, trickster precision, and
 
 ## Frontend / UI Guidance
 
-Build around a masque dossier, theatre role folio, diptych, stage ledger, mask archive, or costume card file. A strong layout has a central seam or proscenium frame, one side carrying Pierrot melancholy and the other Harlequin/trickster precision. Use restrained surfaces, formal labels, and symbolic assets rather than party clutter.
+Build around a masque dossier, theatre role folio, diptych, stage ledger, mask archive, or costume card file. Use a centered column or proscenium frame. A clearly labeled two-role comparison can give Harlequin a separate patterned region. Use restrained surfaces, formal labels, and symbolic assets rather than party clutter.
 
 This aesthetic works for editorial dossiers, theatre/event pages, character systems, archival indexes, portfolio folios, and reflective product storytelling. Keep utilitarian controls readable and avoid overusing checkerboards in body surfaces.
 
 ## CSS Translation
 
-- Color roles: start with greasepaint white, curtain black, charcoal, moon silver, and a small Harlequin red/accent token.
+- Color roles: start with pale fabric, curtain charcoal, and restrained accent color. Keep either role distinct in grayscale.
 - Surface effects: use silk gradients, paper grain, powdery overlays, mask-lacquer shine, and diamond textile patterns behind solid reading areas.
 - Shape language: build frames from crescents, tears, large buttons, collars, masks, bells, central seams, and diamond lattices.
 - Layout: use split panels, folios, proscenium arches, role cards, ledgers, and archival stamps.
-- Motion: curtain draw, folding reveal, diagonal diamond drift, mask turn, moonlight pulse, and spotlight fade should all honor `prefers-reduced-motion`.
+- Motion: keep content and state readable when an optional scene change is disabled through `prefers-reduced-motion`.
 
 ## Typography / Fonts
 

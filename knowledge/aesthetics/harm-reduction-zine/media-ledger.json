@@ -1,0 +1,488 @@
+{
+  "media": [
+    {
+      "record_id": "parkdale-zine-01",
+      "artifact_id": "parkdale-zine",
+      "title": "Harm Reduction: How to prevent & respond to an opioid overdose",
+      "creator": "Parkdale Women’s Leadership Group; The Public Studio and community partners credited",
+      "provenance": "2019 print edition; PDF creation metadata and colophon",
+      "source_url": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf",
+      "media_url": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1595×1233",
+      "view": "PDF sheet 2, contents and worksheet",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Black type uses size and weight to flag headings. The contents links to numbered inner pages while the facing imposition panel is already numbered 23."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "parkdale-zine-02",
+      "artifact_id": "parkdale-zine",
+      "title": "Harm Reduction: How to prevent & respond to an opioid overdose",
+      "creator": "Parkdale Women’s Leadership Group; The Public Studio and community partners credited",
+      "provenance": "2019 print edition; PDF creation metadata and colophon",
+      "source_url": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf",
+      "media_url": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1595×1233",
+      "view": "PDF sheet 3, credits panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The About Us page uses independent headings to separate community, author and production credits within a stable column."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "parkdale-zine-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "dope-grief-01",
+      "artifact_id": "dope-grief",
+      "title": "Grieving Overdose: Your Grief Matters and So Do You",
+      "creator": "DOPE Project, National Harm Reduction Coalition; art and design Gaia Wxyz",
+      "provenance": "Overdose Awareness Day 2021, printed on back panel",
+      "source_url": "https://harmreduction.org/issues/grieving-overdose-zine-your-grief-matters-and-so-do-you/",
+      "media_url": "https://harmreduction.org/wp-content/uploads/2021/09/IMG_0539-scaled.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2560×1656",
+      "view": "full one-sheet fold layout",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The cover and colophon are on one row; interior panels on the opposite row turn 180 degrees. The resource panel uses typed-out addresses and a distinct content-warning heading."
+        }
+      ],
+      "handling": "Link and analyze only. Gaia Wxyz; digital sheet supplied by the National Harm Reduction Coalition. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Gaia Wxyz; digital sheet supplied by the National Harm Reduction Coalition.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://harmreduction.org/issues/grieving-overdose-zine-your-grief-matters-and-so-do-you/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "action-zine-01",
+      "artifact_id": "action-zine",
+      "title": "5 Ways to Take Action for Safer Supply",
+      "creator": "Action for Safer Supply working group, NSS-CoP; layout Jonathan Valelly; back painting millie",
+      "provenance": "March 2024 files following the 2022–24 project",
+      "source_url": "https://www.substanceusehealth.ca/zine",
+      "media_url": "https://www.substanceusehealth.ca/sites/default/files/resources/5%20actions%20zine%20-%20digital%20readers%20format.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "715×553",
+      "view": "reading edition, first numbered chapter",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Dark outlined title and light body boxes stay distinct against monochrome halftone and cutout graphics. Section number appears as display type."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.substanceusehealth.ca/zine",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "action-zine-02",
+      "artifact_id": "action-zine",
+      "title": "5 Ways to Take Action for Safer Supply",
+      "creator": "Action for Safer Supply working group, NSS-CoP; layout Jonathan Valelly; back painting millie",
+      "provenance": "March 2024 files following the 2022–24 project",
+      "source_url": "https://www.substanceusehealth.ca/zine",
+      "media_url": "https://www.substanceusehealth.ca/sites/default/files/resources/5%20actions%20zine%20-%20printable%20booklet%20format%20-%203-21-24.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1430×1105",
+      "view": "four-up print sheet, same chapter",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same title and body reading blocks retain their hierarchy. Two imposed copies share the same print sheet."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "action-zine-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.substanceusehealth.ca/zine",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "folklore-one-01",
+      "artifact_id": "folklore-one",
+      "title": "Folklore 01: The Vancouver Special",
+      "creator": "Folklore collective, with credited community partners",
+      "provenance": "September 2021, issue statement p. 2",
+      "source_url": "https://www.folklorezine.com/",
+      "media_url": "https://cdnm.heyzine.com/files/uploaded/v2/4eae92241e41994aeed4fe4321cc502ca267c2a9.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "896×1346",
+      "view": "inner mission statement",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Paper textures occupy the edge and an isolated rough white sheet holds the small type. The issue date and contact sit below the mission paragraphs."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.folklorezine.com/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "folklore-two-01",
+      "artifact_id": "folklore-two",
+      "title": "Folklore 02: The Stigma Issue",
+      "creator": "Folklore collective; cover art Tyrone and BOY, credited inside",
+      "provenance": "April 2022, issue statement p. 3",
+      "source_url": "https://www.folklorezine.com/",
+      "media_url": "https://cdnm.heyzine.com/files/uploaded/v2/4d718b883d1ea58b6cbb5d54190d4000f73558c5.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "934×1384",
+      "view": "inner mission statement",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The regular body type is consistently centered over a light grid. The date and publisher address stay together below the larger body block."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.folklorezine.com/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "folklore-three-01",
+      "artifact_id": "folklore-three",
+      "title": "Folklore 03",
+      "creator": "Folklore collective",
+      "provenance": "February 2024, issue statement p. 2",
+      "source_url": "https://www.folklorezine.com/",
+      "media_url": "https://cdnm.heyzine.com/files/uploaded/v2/1b5dd2bb7d3ac8fbd5bebb8a2c0baaaf3fe1cde2.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "724×1038",
+      "view": "inner mission statement",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "White paper, edge collage and centered text isolate the publication date and editor information in a distinct area."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.folklorezine.com/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "ri-hcv-01",
+      "artifact_id": "ri-hcv",
+      "title": "Harm Reduction: HCV Edition",
+      "creator": "Prevent Overdose RI toolkit; PPHC credit on the sheet",
+      "provenance": "May 2026 revision identified by file and metadata",
+      "source_url": "https://preventoverdoseri.org/social-media-toolkit/",
+      "media_url": "https://preventoverdoseri.org/wp-content/uploads/2026/05/HCV-Zine-2026-05-04.pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1650×1275",
+      "view": "single imposed sheet",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The inner panels follow consistent heading sizes. The resource panel pairs a QR block with a named site and the nearby panel prints a local list."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "ri-xyla-01",
+      "artifact_id": "ri-xyla",
+      "title": "XylaZINE",
+      "creator": "Prevent Overdose RI toolkit",
+      "provenance": "May 2025 PDF metadata for inspected edition",
+      "source_url": "https://preventoverdoseri.org/social-media-toolkit/",
+      "media_url": "https://preventoverdoseri.org/wp-content/uploads/2024/03/Xyla-ZINE-small-PDF.pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1755×1240",
+      "view": "single imposed sheet",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Dark section headings and single-column paragraphs distinguish the repeated page structure. Fold rotation changes opposite rows."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "ri-spot-01",
+      "artifact_id": "ri-spot",
+      "title": "Substance Spotlight 2026",
+      "creator": "Prevent Overdose RI / CUTS credited in the printed sheet",
+      "provenance": "2026 edition, visible on the cover",
+      "source_url": "https://preventoverdoseri.org/social-media-toolkit/",
+      "media_url": "https://preventoverdoseri.org/wp-content/uploads/2026/07/Substance-Spotlight-Foldable-Zine_2026_English.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1275×1650",
+      "view": "English exterior and numbered panels",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A plain typed contact address sits next to round marks on the back panel. Page numbers and headings carry order after conversion to grayscale."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "ri-spot-02",
+      "artifact_id": "ri-spot",
+      "title": "Substance Spotlight 2026",
+      "creator": "Prevent Overdose RI / CUTS credited in the printed sheet",
+      "provenance": "2026 edition, visible on the cover",
+      "source_url": "https://preventoverdoseri.org/social-media-toolkit/",
+      "media_url": "https://preventoverdoseri.org/wp-content/uploads/2026/07/Substancia-Destacar-Fanzine-Plegable_2026_Espanol.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1275×1650",
+      "view": "Spanish exterior and numbered panels",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Translated headings wrap while the manual fold guides, page numbers and visible contact lines stay in corresponding places."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "ri-spot-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "ri-wound-01",
+      "artifact_id": "ri-wound",
+      "title": "Wound Care 101",
+      "creator": "Claire Macon and Abdullah Shihpar; Prevent Overdose RI toolkit",
+      "provenance": "May 2025 PDF metadata for inspected edition",
+      "source_url": "https://preventoverdoseri.org/social-media-toolkit/",
+      "media_url": "https://preventoverdoseri.org/wp-content/uploads/2024/03/woundcare_folded.pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1754×1240",
+      "view": "fold sheet, cover and internal headers",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A round dark cover badge contrasts with the white paper. Numbered alternating panels use reverse headings, high-contrast pictograms, and regular text blocks."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    }
+  ]
+}

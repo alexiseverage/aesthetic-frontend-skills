@@ -1,0 +1,482 @@
+{
+  "media": [
+    {
+      "record_id": "wat-gilles-01",
+      "artifact_id": "wat-gilles",
+      "title": "Pierrot, known as Gilles",
+      "creator": "Antoine Watteau",
+      "provenance": "c. 1718–1719; Musée du Louvre",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=8",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 1",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The nearly full-height light figure faces forward; fabric folds and circular headwear stand apart from the darker group below."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=8",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "wat-study-01",
+      "artifact_id": "wat-study",
+      "title": "Pierrot, study",
+      "creator": "Antoine Watteau",
+      "provenance": "c. 1717; Teylers Museum",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 10",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A broad sleeve, straight button line, and soft, draped trousers are visible in chalk. The rendering medium limits textile color claims."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 10",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "wat-italian-01",
+      "artifact_id": "wat-italian",
+      "title": "Les Comédiens italiens",
+      "creator": "Antoine Watteau",
+      "provenance": "1720; National Gallery of Art, Washington",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 11",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An upright central figure in white is framed by warmer, darker costumes and a theater curtain in the upper right."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 11",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=13",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "lancret-actors-01",
+      "artifact_id": "lancret-actors",
+      "title": "Les Acteurs de la Comédie-Italienne",
+      "creator": "Nicolas Lancret",
+      "provenance": "c. 1725; Musée du Louvre",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 12",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Pale drapery and a button line stand next to fitted and color-blocked costumes. The other players overlap and lean around the central figure."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 12",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "fragonard-boy-01",
+      "artifact_id": "fragonard-boy",
+      "title": "Pierrot (A Boy as Pierrot)",
+      "creator": "Jean-Honoré Fragonard",
+      "provenance": "c. 1780–1785; Wallace Collection P412",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 13",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A loose pale sleeve and gathered collar take soft blue and pink accents. The picture demonstrates an early variation beyond strict black and white."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 13",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=14",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "tournachon-pierrot-01",
+      "artifact_id": "tournachon-pierrot",
+      "title": "Pierrot surpris",
+      "creator": "Adrien Tournachon",
+      "provenance": "1854–1855; Bibliothèque nationale de France",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 14",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Front-on staging shows large centered buttons, wide sleeves and leg openings, and a dark cap."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 14",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "nadar-pierrot-01",
+      "artifact_id": "nadar-pierrot",
+      "title": "Sarah Bernhardt in Pierrot assassin",
+      "creator": "Atelier Nadar (Paul Nadar); performer Sarah Bernhardt",
+      "provenance": "1883; Jean Richepin pantomime, Bibliothèque nationale de France",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 15",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A dense ruff surrounds the face. The sleeves, pockets and softly-lit white jacket occupy a much wider silhouette."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 15",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=15",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "beaton-garbo-01",
+      "artifact_id": "beaton-garbo",
+      "title": "Greta Garbo en Pierrot",
+      "creator": "Cecil Beaton; sitter Greta Garbo",
+      "provenance": "1946; National Portrait Gallery / Vogue",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 16",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bright ruff catches side light. Chair back and shadow interrupt the costume volume while the shape of the collar remains strong."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 16",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "picasso-paul-01",
+      "artifact_id": "picasso-paul",
+      "title": "Paul en Pierrot",
+      "creator": "Pablo Picasso",
+      "provenance": "February 28, 1925; Musée national Picasso–Paris",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 17",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "White-on-white buttons and ruff coexist with dark glove, brim and shoes, against a geometric room composition."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 17",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=16",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "derain-duo-01",
+      "artifact_id": "derain-duo",
+      "title": "Arlequin et Pierrot",
+      "creator": "André Derain",
+      "provenance": "c. 1924; Musée de l’Orangerie",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 18",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "One musician has a fitted, multicolor diamond suit; the other has light draped fabric, a projecting pale collar and isolated black buttons. The pair shares a stage-like setting."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 18",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "carne-baptiste-01",
+      "artifact_id": "carne-baptiste",
+      "title": "Les Enfants du paradis, parade scene",
+      "creator": "Marcel Carné and Jacques Prévert; performer Jean-Louis Barrault",
+      "provenance": "1945; Pathé Films",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "image 19, performance still",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An oversized hat and loose light costume read strongly against the rectilinear facade. The single frame establishes the coexistence of these objects."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "image 19, performance still",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=17",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "alberola-proj-01",
+      "artifact_id": "alberola-proj",
+      "title": "Le projectionniste",
+      "creator": "Jean-Michel Alberola",
+      "provenance": "1992; Centre Pompidou AM 2008-157",
+      "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cBAzxn6",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "p. 6, main image",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A cropped face and faint ruff are visible within broad pale marks. The stage costume becomes an almost empty shape."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cBAzxn6",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "kopatchinskaja-pierrot-01",
+      "artifact_id": "kopatchinskaja-pierrot",
+      "title": "Pierrot lunaire (Louvre festival material)",
+      "creator": "Performer Patricia Kopatchinskaja; photograph Marco Borggreve",
+      "provenance": "November 2024 festival program; portrait exposure date unspecified",
+      "source_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=7",
+      "media_url": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 institutional PDF page",
+      "view": "p. 7, performance publicity still",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Dark face graphics and a wide, translucent ruff retain a distinct silhouette even at gray values. The photograph cannot determine original hue."
+        }
+      ],
+      "handling": "Link and analyze only. Marco Borggreve, via Musée du Louvre. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Marco Borggreve, via Musée du Louvre.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf#page=7",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    }
+  ]
+}

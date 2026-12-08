@@ -8,7 +8,7 @@ aliases:
 - cheminformatics explorer
 - molecule map UI
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related:
 - high-performance-hmi
 - material-design
@@ -17,7 +17,13 @@ subsets: []
 
 # Cheminformatics Map Explorer
 
-Cheminformatics Map Explorer is a scientific workbench aesthetic centered on chemical-space maps, molecule previews, descriptor metadata, and restrained analytical interaction. Its signal comes from the object model of compound exploration, not from decorative chemistry icons.
+Cheminformatics Map Explorer pairs a labeled chemical-space or materials overview with a persistent selection and structure-level detail. Use the map to explain relationships between records and let the inspector identify the chosen object.
+
+## Design check
+
+On a ceramics collection map, give a selected sample a named detail view and a list link. Keep the legend unit and dataset description visible when the detail changes. Check the same selection using the list and with color absent.
+
+For the same ceramics lookup, a High-Performance HMI treatment can identify Body 07 as the active record in a stable status row. The map design also lets the volunteer compare its point with nearby samples and cross-check the named property scale.
 
 ## Scope
 
@@ -25,7 +31,7 @@ Use it for molecule search, compound libraries, assay dashboards, model interpre
 
 ## 7-Dimension Profile
 
-**Palette**: Clean analytical bases, blue/orange or cool/warm cluster accents, neutral inspector panels, clear selection states, and optional dark scientific workbench variants. Color should encode clusters, activity, and selection without becoming decoration.
+**Palette**: Use a quiet analytically readable base, a named color scale for values or named markers for categories, and a separate outline and label for selection.
 
 **Type**: Plain scientific sans, metadata lists, tabular numerics, small caps or compact labels for descriptors, and clear equation/value labels.
 
@@ -33,7 +39,7 @@ Use it for molecule search, compound libraries, assay dashboards, model interpre
 
 **Shape**: Large plot viewports, rectangular cards, inspector panes, molecule thumbnail tiles, tooltip boxes, filter chips, and metadata table cells.
 
-**Motion**: Hover reveal, cluster zoom/pan, selection highlight, lasso/filter response, task-status updates, and inspector replacement. Motion should clarify exploration state.
+**Motion**: Update the selected marker, record name and detail together. Offer a persistent list or keyboard path to the same record and leave animation optional.
 
 **Spatial**: A three-zone workspace: primary chemical-space map, compact filter/metadata rail, and detail inspector. Keep map, molecule preview, and assay data in the same working context.
 

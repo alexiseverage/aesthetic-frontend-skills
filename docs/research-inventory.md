@@ -29,3 +29,25 @@ Save the review as `knowledge/aesthetics/<slug>/research-disposition.json`. Comm
 ```
 
 Use `research` to keep an active research item in the queue. Use `synthesis` or `rights-review` when that work is still due. Use `documented-limitation` when the review can close with a recorded limit and residual work. Use `no-further-action` with `"remaining_work": null` when the review leaves no follow-up. These dispositions remain visible on the inventory entry after it leaves the research queue. A changed evidence level alone leaves an approved research ticket open until a reviewed disposition is recorded.
+
+
+## December 2026 rollout review
+
+The [pinned audit](research-inventory-baseline.json) assigns 76 research tickets. The reviewed catalog contains a committed disposition for all 76. Of these, 73 document an evidence limit and three identify rights review as the next step. All four [media count differences](media-count-reconciliation.md) reconcile against the checked ledgers.
+
+The same inventory matches all 349 standard profiles to their original cohorts and reads their committed rationales. Reviewers assessed defining evidence for the 86 profiles with 10–29 declared works and screened the 263 profiles with at least 30 works for supported guidance and reuse. [Batch 1](standard-profile-review-231.md) · [Batch 2](https://github.com/alexiseverage/aesthetic-frontend-skills/pull/240) · [Batch 3](standard-profile-review-233.md) · [Batch 4](standard-profile-review-234.md)
+
+| Reviewed disposition | Originally limited | Standard, 10–29 declared works | Standard, 30+ declared works |
+| --- | ---: | ---: | ---: |
+| Documented limitation | 73 | 39 | 33 |
+| No further action | 0 | 21 | 52 |
+| Research | 0 | 12 | 0 |
+| Synthesis | 0 | 12 | 34 |
+| Rights review | 3 | 2 | 144 |
+| Total | 76 | 86 | 263 |
+
+Twelve standard profiles retain evidence questions in the research queue. The synthesis and rights dispositions record individual next steps on the associated entries. The catalog has 426 canonical entries and one redirect. Xlyk remains canonical, with a declared count of zero, available to Application and future wiki editors, and exempt from remediation.
+
+The installed-skill comparisons preserve briefs, patches, handoffs and rendered or documented browser results. Read their findings to see which improvements held under the tested conditions and which layouts needed another pass. [Y2K](../tests/workflow-pilot/y2k-probe.md) · [Queer Nightlife Ephemera](../tests/workflow-pilot/queer-nightlife-venue-register.md) · [Risograph](../tests/workflow-pilot/risograph-fit.md) · [Split-Flap Departure Boards](../tests/workflow-pilot/split-flap-dispatch.md) · [Classic Ray-Traced CGI](../tests/workflow-pilot/raytrace-label.md)
+
+The portable Risograph preview verifies the reader path separately. It includes a display-cleared equipment photo, link-only works and an original diagram, with captions, alt text, a traceable claim and a correction route. [Preview instructions and checks](wiki-preview/README.md)

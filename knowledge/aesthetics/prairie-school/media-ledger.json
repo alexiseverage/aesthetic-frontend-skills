@@ -1,0 +1,530 @@
+{
+  "media": [
+    {
+      "record_id": "robie-main",
+      "artifact_id": "robie-house",
+      "title": "Frederick C. Robie House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1908–10 · Chicago, IL · HABS IL-1005",
+      "source_url": "https://www.loc.gov/resource/hhh.il0039.sheet/?sp=3",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0000/il0039/sheet/00003v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x808",
+      "view": "Measured sheet 3, second-floor plan",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "At the south edge, the living and dining rooms sit on one long line, around the hearth and stairs. The repeated window ticks and end projections continue the line."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true
+    },
+    {
+      "record_id": "robie-photo",
+      "artifact_id": "robie-house",
+      "title": "Frederick C. Robie House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1908–10 · Chicago, IL · Carol M. Highsmith Archive",
+      "source_url": "https://www.loc.gov/pictures/resource/highsm.14144/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/14100/14144v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x790",
+      "view": "Street level, oblique view below the roof",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Highsmith's photograph shows a heavy projecting roof, red horizontal brick courses and pale wall caps. The perimeter steps outward beneath the roof instead of mirroring the room plan literally."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true,
+      "duplicate_of": "robie-main"
+    },
+    {
+      "record_id": "unity-site",
+      "artifact_id": "unity-temple",
+      "title": "Unity Temple",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1905–08 · Oak Park, IL · HABS IL-1093",
+      "source_url": "https://www.loc.gov/resource/hhh.il0318.sheet/?sp=1",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0300/il0318/sheet/00001v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x805",
+      "view": "Location plan, sheet 1",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Two principal building volumes connect by a narrow neck on the site diagram. A relatively compact street-facing block replaces the long residential wing arrangement."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true
+    },
+    {
+      "record_id": "unity-elevation",
+      "artifact_id": "unity-temple",
+      "title": "Unity Temple",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1905–08 · Oak Park, IL · HABS IL-1093",
+      "source_url": "https://www.loc.gov/resource/hhh.il0318.sheet/?sp=2",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0300/il0318/sheet/00002v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x806",
+      "view": "North elevation, sheet 2",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "A broad blank wall supports a narrow, detailed upper register of panes and vertical piers, with symmetrical lower projections."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true,
+      "duplicate_of": "unity-site"
+    },
+    {
+      "record_id": "martin-plan",
+      "artifact_id": "martin-house",
+      "title": "Darwin D. Martin House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "Designed 1904 · Buffalo, NY · HABS NY-5611",
+      "source_url": "https://www.loc.gov/resource/hhh.ny0203.sheet/?sp=4",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0200/ny0203/sheet/00004v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x680",
+      "view": "Sheet 4, surveyed drawing of original first floor",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Living, dining and library extend along intersecting axes. Dark piers and the hearth form local thresholds, and the veranda and pergola continue two arms outside."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bradley-site",
+      "artifact_id": "bradley-house",
+      "title": "B. Harley Bradley House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1901 · Kankakee, IL · HABS IL-327",
+      "source_url": "https://www.loc.gov/resource/hhh.il0985.sheet/?sp=3",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0900/il0985/sheet/00003v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x684",
+      "view": "Site plan, sheet 3",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "House and coach house have distinct shapes and join by a narrow connector. The river enters the drawing at an oblique angle, distinct from the axes of the house."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bradley-main",
+      "artifact_id": "bradley-house",
+      "title": "B. Harley Bradley House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1901 · Kankakee, IL · HABS IL-327",
+      "source_url": "https://www.loc.gov/resource/hhh.il0985.sheet/?sp=6",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0900/il0985/sheet/00006v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x683",
+      "view": "First-floor plan, sheet 6",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The drawing shows a continuous path across living, dining and greeting rooms with a broad terrace extending from the center. The drawing labels the later tempered glass at the porch."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true,
+      "duplicate_of": "bradley-site"
+    },
+    {
+      "record_id": "dana-plan",
+      "artifact_id": "dana-house",
+      "title": "Susan Lawrence Dana House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1904 · Springfield, IL · HABS IL-1188",
+      "source_url": "https://www.loc.gov/resource/hhh.il0740.sheet/?sp=4",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0700/il0740/sheet/00004v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x684",
+      "view": "First-floor plan, sheet 4",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The reception zone opens toward a deep dining/breakfast axis. An enclosed porch and conservatory link the far gallery to the remainder of the footprint."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true
+    },
+    {
+      "record_id": "dana-front",
+      "artifact_id": "dana-house",
+      "title": "Susan Lawrence Dana House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1904 · Springfield, IL · Carol M. Highsmith Archive",
+      "source_url": "https://www.loc.gov/pictures/resource/highsm.59305/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/59300/59305v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x559",
+      "view": "Street-facing elevation photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Two low eave lines run out from a tall gabled front with upper art glass. Green trim under dark tiles and light masonry make the levels distinct."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true,
+      "duplicate_of": "dana-plan"
+    },
+    {
+      "record_id": "hoyt-front",
+      "artifact_id": "hoyt-house",
+      "title": "E.S. Hoyt House",
+      "creator": "Purcell, Feick and Elmslie",
+      "provenance": "1913 · Red Wing, MN · Carol M. Highsmith Archive",
+      "source_url": "https://www.loc.gov/pictures/resource/highsm.60176/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/60100/60176v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1024x483",
+      "view": "Street view, projecting upper right bay and low left wing",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A tall cluster of narrow glazing sits under the low left canopy. At right, a broad upper window band and projection organize a taller volume. The foliage obscures the middle."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    },
+    {
+      "record_id": "grinnell-entrance",
+      "artifact_id": "grinnell-bank",
+      "title": "Merchants' National Bank",
+      "creator": "Louis Sullivan",
+      "provenance": "1914 · Grinnell, IA · HABS IA-77",
+      "source_url": "https://www.loc.gov/item/ia0174/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ia/ia0100/ia0174/photos/068752pv.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "816x1024",
+      "view": "HABS facade view, photograph 1",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The square brick wall supports a highly concentrated ornamental portal, a round window and a roofline band. Low horizontal domestic massing is unnecessary here."
+        }
+      ],
+      "handling": "Reproduction by the Historic American Buildings Survey via the Library of Congress. Linked for analysis. No source reproduction included in this contribution.",
+      "downloaded": true
+    },
+    {
+      "record_id": "coonley-garden",
+      "artifact_id": "coonley-house",
+      "title": "Avery and Queene Ferry Coonley House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "Designed 1907 · Riverside, IL · Frank Lloyd Wright Trust",
+      "source_url": "https://www.flwright.org/explore/coonley-house",
+      "media_url": "https://www.flwright.org/sites/default/files/ckfinder/userfiles/images/coonley%281%29.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "472x300",
+      "view": "Complete published archival garden photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A band of windows sits beneath a long shaded eave, behind a planted horizontal mass above the terrace and pool. Detail identification is restricted to broad forms."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    },
+    {
+      "record_id": "thomas-front",
+      "artifact_id": "thomas-house",
+      "title": "Frank Thomas House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1901 · Oak Park, IL · Frank Lloyd Wright Trust",
+      "source_url": "https://www.flwright.org/explore/frank-thomas-house",
+      "media_url": "https://www.flwright.org/sites/default/files/ckfinder/userfiles/images/frank_thomas_house_caulfield.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "472x300",
+      "view": "Complete published street photograph, Caulfield",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A recessed arched gate establishes a small dark threshold below two wide, regulated window and roof bands."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    },
+    {
+      "record_id": "gale-front",
+      "artifact_id": "gale-house",
+      "title": "Laura Gale House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1909 · Oak Park, IL · Frank Lloyd Wright Trust",
+      "source_url": "https://www.flwright.org/explore/laura-gale-house",
+      "media_url": "https://www.flwright.org/sites/default/files/ckfinder/userfiles/images/gale.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "472x300",
+      "view": "Complete published archival corner photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Broad, flat horizontal planes project to both sides of the vertical mass. The shallow window strip wraps a corner between the projecting bands."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    },
+    {
+      "record_id": "willits-front",
+      "artifact_id": "willits-house",
+      "title": "Ward W. Willits House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1902 design · Highland Park, IL · Frank Lloyd Wright Trust",
+      "source_url": "https://www.flwright.org/explore/willits-house",
+      "media_url": "https://www.flwright.org/sites/default/files/ckfinder/userfiles/images/willits.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "472x300",
+      "view": "Complete published archival view across the street",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "A dark band of windows and low wings extend from the central upper body. Tree trunks obscure small parts of the facade, leaving the overall massing visible."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    },
+    {
+      "record_id": "winslow-front",
+      "artifact_id": "winslow-house",
+      "title": "William Winslow House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "1893 commission · River Forest, IL · Frank Lloyd Wright Trust",
+      "source_url": "https://www.flwright.org/explore/william-winslow-house",
+      "media_url": "https://www.flwright.org/sites/default/files/ckfinder/userfiles/images/williamwinslowhouse472x240.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "472x240",
+      "view": "Complete published archival front photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A broad unbroken eave caps a patterned upper field and a strongly centered street face. The composition is used as a documented early precedent, excluded from the core count."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    },
+    {
+      "record_id": "westcott-front",
+      "artifact_id": "westcott-house",
+      "title": "Westcott House",
+      "creator": "Frank Lloyd Wright",
+      "provenance": "Completed 1908 · Springfield, OH · Frank Lloyd Wright Foundation",
+      "source_url": "https://franklloydwright.org/site/westcott-house/",
+      "media_url": "https://franklloydwright.org/wp-content/uploads/2017/02/westcott-house.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1440x956",
+      "view": "Corner photograph across lawn and low wall",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "The long mullioned window band aligns with light walls, a low site boundary and the entrance canopy. Terracotta-colored trim makes the shaded horizontal line more legible."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    },
+    {
+      "record_id": "woodbury-overview",
+      "artifact_id": "woodbury-courthouse",
+      "title": "Woodbury County Courthouse",
+      "creator": "William Steele with Purcell and Elmslie",
+      "provenance": "1916–18 · Sioux City, IA · Sioux City Public Museum",
+      "source_url": "https://www.siouxcitymuseum.org/history-website/woodbury-county-courthouses",
+      "media_url": "https://static1.squarespace.com/static/616431e076d3c671dc608340/61b76704088ad45893c5c323/629e38e7c466496d38410e09/1771712183387/SC04.GW.Buildings.Courthouse.%281918-Present%29.05.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "336x424",
+      "view": "Complete museum archive print, across street corner",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "A central rising tower is carried visually by the long roof and window band of the low public block. The small print shows the composition but cannot establish surface treatments."
+        }
+      ],
+      "handling": "Reproduction identified by the linked archive or institution; specific photographer credited where the source identifies them. Linked for analysis. No display, crop or production reuse asserted.",
+      "downloaded": true
+    }
+  ]
+}

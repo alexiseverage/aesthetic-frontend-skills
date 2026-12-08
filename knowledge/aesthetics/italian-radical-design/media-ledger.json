@@ -1,0 +1,806 @@
+{
+  "media": [
+    {
+      "record_id": "joe-01",
+      "artifact_id": "joe",
+      "title": "Joe sofa",
+      "creator": "Paolo Lomazzi, Donato D’Urbino and Jonathan De Pas",
+      "provenance": "1970 design, 1971 example; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=100",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=100",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "860×1077 PDF page render",
+      "view": "PDF page 100, full object",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The five padded fingers and exposed seams turn a leather glove into a full-width seat."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=100",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "up-5-6-01",
+      "artifact_id": "up-5-6",
+      "title": "UP 5 Donna and UP 6",
+      "creator": "Gaetano Pesce",
+      "provenance": "1969 design and example; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=103",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=103",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "910×1077 PDF page render",
+      "view": "PDF page 103, right view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "A round ottoman connects to the red-orange upholstered form. The catalog lists the pair as one assembly."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=103",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "sassi-01",
+      "artifact_id": "sassi",
+      "title": "I Sassi",
+      "creator": "Piero Gilardi",
+      "provenance": "1967 design, 1968 examples; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=104",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=104",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "861×1077 PDF page render",
+      "view": "PDF page 104, full set",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "Varied stone-colored rounded volumes read as a scattered set of seats. The caption identifies polyurethane."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=104",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "passiflora-01",
+      "artifact_id": "passiflora",
+      "title": "Passiflora floor lamp",
+      "creator": "Superstudio",
+      "provenance": "1968 catalog dating; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=105",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=105",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "908×1077 PDF page render",
+      "view": "PDF page 105, lower right",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "The yellow flower profiles repeat down the translucent vertical face."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=105",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "sanremo-01",
+      "artifact_id": "sanremo",
+      "title": "Sanremo floor lamp",
+      "creator": "Bracciodiferro / Archizoom",
+      "provenance": "1968 catalog dating; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "863×1077 PDF page render",
+      "view": "PDF page 106, lower left; credit on preceding page",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A thin standing metal-like trunk ends in narrow curved elements that read as a palm canopy."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 106, lower left; credit on preceding page",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "pratone-01",
+      "artifact_id": "pratone",
+      "title": "Pratone",
+      "creator": "Giorgio Ceretti, Piero Derossi and Riccardo Rosso / Gruppo Strum",
+      "provenance": "1970 design, 1971 example in the catalog; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "863×1077 PDF page render",
+      "view": "PDF page 106, lower right; credit on preceding page",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A block of polyurethane grass blades enlarges the scale of a patch of ground to human seating size."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 106, lower right; credit on preceding page",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=106",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "torneraj-01",
+      "artifact_id": "torneraj",
+      "title": "Torneraj",
+      "creator": "Giorgio Ceretti, Piero Derossi and Riccardo Rosso",
+      "provenance": "1969 design and example; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "865×1078 PDF page render",
+      "view": "PDF page 108, left",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The upholstered grid wraps a single curved wedge with no separate visible legs or arms."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 108, left",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "mies-chair-01",
+      "artifact_id": "mies-chair",
+      "title": "Mies armchair",
+      "creator": "Archizoom Associati",
+      "provenance": "1969 design and example; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "865×1078 PDF page render",
+      "view": "PDF page 108, right",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Two slim bright rails and a dark inclined plane are separated from one small cushion."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 108, right",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=108",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "kar-a-sutra-01",
+      "artifact_id": "kar-a-sutra",
+      "title": "Kar-a-sutra",
+      "creator": "Mario Bellini",
+      "provenance": "1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=215",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=215",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "830×970 PDF page render",
+      "view": "PDF page 215, prototype photos",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A low transparent vehicle frame encloses a seat cluster arranged as a small room."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=215",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "pesce-habitat-01",
+      "artifact_id": "pesce-habitat",
+      "title": "Habitat from the period of the Great Contaminations",
+      "creator": "Gaetano Pesce",
+      "provenance": "1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=218",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=218",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "798×971 PDF page render",
+      "view": "PDF page 218, axonometric image in the Pesce chapter",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Interior and exterior surfaces alternate around stairs, yielding a cutaway reading of the enclosed habitat."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=218",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "pesce-habitat-02",
+      "artifact_id": "pesce-habitat",
+      "title": "Habitat from the period of the Great Contaminations",
+      "creator": "Gaetano Pesce",
+      "provenance": "1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=222",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=222",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "798×970 PDF page render",
+      "view": "PDF page 222, two staged interior angles",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The step and central object register at different depths from different angles."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "pesce-habitat-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=222",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "unbalancing-system-01",
+      "artifact_id": "unbalancing-system",
+      "title": "Unbalancing system environment",
+      "creator": "Ugo La Pietra",
+      "provenance": "1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=230",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=230",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "798×968 PDF page render",
+      "view": "PDF page 230, four diagrams; attribution page 229",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A sequence repeats a sliced container and progressively shows its panels and internal arrangement."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=230",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "archizoom-environment-01",
+      "artifact_id": "archizoom-environment",
+      "title": "Environment for the 1972 exhibition",
+      "creator": "Archizoom Associati",
+      "provenance": "1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=238",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=238",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "798×970 PDF page render",
+      "view": "PDF page 238, an overhead drawing; attribution on page 237",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "One chamber repeats vents, lights and parallel partitions without a decorative domestic focal point."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=238",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "supersurface-01",
+      "artifact_id": "supersurface",
+      "title": "Supersurface",
+      "creator": "Superstudio",
+      "provenance": "1972 exhibition project; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=246",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=246",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "799×969 PDF page render",
+      "view": "PDF page 246, catalog diagram; credits on preceding page",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A gridded terrain continues below a cube in which translucent planes frame a central view."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=246",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "supersurface-02",
+      "artifact_id": "supersurface",
+      "title": "Supersurface",
+      "creator": "Superstudio",
+      "provenance": "1972 exhibition project; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=248",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=248",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "798×970 PDF page render",
+      "view": "PDF page 248, catalog photomontage",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "White perspective lines continue over photographed grass and into the sky."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "supersurface-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=248",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "strum-environment-01",
+      "artifact_id": "strum-environment",
+      "title": "Exhibition distribution environment",
+      "creator": "Gruppo Strum",
+      "provenance": "1972 exhibition environment; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=258",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=258",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "800×969 PDF page render",
+      "view": "PDF page 258, system diagram",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Repetition of low racks and small islands puts pamphlet distribution at the center of the exhibit."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=258",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "housing-pamphlet-01",
+      "artifact_id": "housing-pamphlet",
+      "title": "The Struggle for Housing",
+      "creator": "Gruppo Strum",
+      "provenance": "1972 exhibition pamphlet; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=262",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=262",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "800×969 PDF page render",
+      "view": "PDF page 262, upper pamphlet cover enlarged in catalog",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A tall title holds together a set of reportage photos and short captions."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=262",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "utopia-pamphlet-01",
+      "artifact_id": "utopia-pamphlet",
+      "title": "Utopia",
+      "creator": "Gruppo Strum",
+      "provenance": "1972 exhibition pamphlet; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=264",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=264",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "800×969 PDF page render",
+      "view": "PDF page 264, green cover",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette"
+          ],
+          "observation": "The green margin identifies a separate publication while the cover retains a stepped photo collage."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=264",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "mediatory-city-pamphlet-01",
+      "artifact_id": "mediatory-city-pamphlet",
+      "title": "The Mediatory City",
+      "creator": "Gruppo Strum",
+      "provenance": "1972 exhibition pamphlet; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=266",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=266",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "800×969 PDF page render",
+      "view": "PDF page 266, red cover",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette"
+          ],
+          "observation": "A red cover with a condensed title distinguishes this third booklet while keeping the photo-caption structure."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=266",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "mai-modules-01",
+      "artifact_id": "mai-modules",
+      "title": "Modular elements for new domestic environments",
+      "creator": "Gianantonio Mari and Studio Tecnico e Ricerche AEG",
+      "provenance": "1972 competition entry published in the catalog; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=274",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=274",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "800×970 PDF page render",
+      "view": "PDF page 274, colored axonometrics",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Color identifies occupied modules in two arrangements built inside the same outlined envelope."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=274",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "mai-modules-02",
+      "artifact_id": "mai-modules",
+      "title": "Modular elements for new domestic environments",
+      "creator": "Gianantonio Mari and Studio Tecnico e Ricerche AEG",
+      "provenance": "1972 competition entry published in the catalog; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=278",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=278",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "800×970 PDF page render",
+      "view": "PDF page 278, model board with diagrams",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Separate wall, floor and ceiling parts organize the photograph and labeled part diagrams."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "mai-modules-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=278",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "mai-modules-03",
+      "artifact_id": "mai-modules",
+      "title": "Modular elements for new domestic environments",
+      "creator": "Gianantonio Mari and Studio Tecnico e Ricerche AEG",
+      "provenance": "1972 competition entry published in the catalog; MoMA, Italy: The New Domestic Landscape (1972)",
+      "source_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=279",
+      "media_url": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=279",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "837×970 PDF page render",
+      "view": "PDF page 279, four model photographs",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "A common square boundary is used for four room arrangements."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "mai-modules-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.moma.org/documents/moma_catalogue_1783_300062429.pdf#page=279",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "superarchitettura-poster-01",
+      "artifact_id": "superarchitettura-poster",
+      "title": "Superarchitettura exhibition poster",
+      "creator": "Superstudio",
+      "provenance": "1966; original poster for the Galleria Jolly 2 exhibition with Archizoom; Centre Pompidou AM 2000-2-110",
+      "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cyjLdy",
+      "media_url": "https://www.centrepompidou.fr/media/picture/61/ab/61ab383258efedce08bce1fb2165b5ae/thumb_large.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "410×800",
+      "view": "full poster reproduction",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "shape"
+          ],
+          "observation": "A tall red shape and stepped text block leave uninterrupted yellow above and below the small print."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cyjLdy",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "superarchitettura-study-01",
+      "artifact_id": "superarchitettura-study",
+      "title": "Manifesto per la Superarchitettura",
+      "creator": "Superstudio / Adolfo Natalini",
+      "provenance": "1966; preparatory work related to Galleria Jolly 2; Centre Pompidou AM 2001-2-132",
+      "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cEnbbqq",
+      "media_url": "https://www.centrepompidou.fr/media/picture/a6/0d/a60d59541afbfd26999423b1ae74e40e/thumb_large.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "600×800",
+      "view": "full preparatory drawing",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette",
+            "shape"
+          ],
+          "observation": "Pink straight cuts and green waves identify different faces of a drawn three-dimensional figure."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cEnbbqq",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    }
+  ]
+}

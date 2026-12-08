@@ -12,7 +12,7 @@ subsets: []
 
 # Italian Radical Design
 
-Italian counter-design critique: saturated laminates, inflatable or modular forms, speculative interiors, anti-consumer irony, and deliberately unstable domestic systems that question taste, production, and lifestyle norms.
+Italian counter-design used objects, graphic arguments and speculative environments to question ordinary assumptions about domestic use, production and consumer taste. A bright distorted furnishing and a sparse diagram can both carry that argument.
 
 ## Scope
 
@@ -30,7 +30,7 @@ Origin context: Italian Radical Design emerged in late-1960s Florence and Milan 
 
 **Shape**: inflatable blobs, modular sofas, gridded megastructures, anti-ergonomic furniture, chunky primitives, arches used ironically, and domestic objects scaled into architectural propositions.
 
-**Motion**: modular recombination, showroom rotation, inflatable swell, pop-up panels, manifesto slide sequences, and abrupt critique-driven transitions; avoid smooth luxury polish.
+**Motion**: A static pair of states or an optional disclosure can show a change of use clearly. These are frontend decisions. The archived drawings and object photographs do not establish period motion timing.
 
 **Spatial**: anti-room rooms, speculative domestic landscapes, platform interiors, exaggerated furniture islands, exhibition vignettes, and grids that turn lifestyle into a system to question.
 
@@ -41,9 +41,9 @@ Origin context: Italian Radical Design emerged in late-1960s Florence and Milan 
 **Non-negotiables**:
 
 - anti-consumer/critical stance.
-- synthetic pop materiality.
-- speculative domestic scale shift.
-- ironic tension between desire and refusal.
+- show a familiar object, space or service and name the assumption it challenges.
+- connect its exaggerated form, use of synthetic material or spare system diagram to that challenge.
+- distinguish the built object or documented exhibition from the proposed scenario.
 
 ## Connotation
 
@@ -60,7 +60,7 @@ memphis shares Italian postmodern color and laminate but is more commercial-patt
 
 ## Frontend / UI Guidance
 
-Works for design archives, experimental product launches, speculative tools, critique-driven editorials, and creative education. Include manifestos, modular domestic diagrams, synthetic surfaces, and tension between seductive color and critical copy. Avoid treating the movement as luxury whimsy, generic Memphis, or anti-design stripped of politics.
+Use an exhibition comparison or speculative design tool to make the argument visible. For example, put **Private storage** and **Shared laundry** inside the same housing diagram, mark both as proposed, label the changed bay, and say who would be allowed to enter. Keep the explanation adjacent at narrow widths. Use high-contrast typography for dates, evidence and controls.
 
 ## CSS Translation
 
@@ -68,7 +68,7 @@ Works for design archives, experimental product launches, speculative tools, cri
 - Surfaces and borders should translate the texture dimension: plastic laminate, vinyl, inflatable PVC, mirrored foil, cheap synthetic upholstery, printed grids, collage cutouts, and showroom surfaces that expose their commodity status.
 - Shape language should follow the source geometry: inflatable blobs, modular sofas, gridded megastructures, anti-ergonomic furniture, chunky primitives, arches used ironically, and domestic objects scaled into architectural propositions.
 - Layout should preserve the spatial convention before adding ornament: anti-room rooms, speculative domestic landscapes, platform interiors, exaggerated furniture islands, exhibition vignettes, and grids that turn lifestyle into a system to question.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: modular recombination, showroom rotation, inflatable swell, pop-up panels, manifesto slide sequences, and abrupt critique-driven transitions; avoid smooth luxury polish.
+- For an optional transition, keep the source and result readable as still states and support reduced motion.
 
 ## Typography / Fonts
 

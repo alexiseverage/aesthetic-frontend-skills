@@ -1,0 +1,1293 @@
+{
+  "media": [
+    {
+      "record_id": "casablanca-01",
+      "artifact_id": "casablanca",
+      "title": "Casablanca",
+      "creator": "Ettore Sottsass",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=3",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 3, full object",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Red laminate rails project past two patterned door faces."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=3",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "malabar-01",
+      "artifact_id": "malabar",
+      "title": "Malabar",
+      "creator": "Ettore Sottsass",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 4, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "A briar silhouette and broad gold-toned face sit against staggered dark shelves and a wavy support."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 4, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "suvretta-01",
+      "artifact_id": "suvretta",
+      "title": "Suvretta",
+      "creator": "Ettore Sottsass",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 4, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Pale green diagonal and upright dividers alternate inside a mostly white case."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 4, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "carlton-01",
+      "artifact_id": "carlton",
+      "title": "Carlton",
+      "creator": "Ettore Sottsass",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=5",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 5, full object",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "A strong horizontal green shelf anchors diagonals, openings and red drawers above a speckled plinth."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=5",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "gritti-01",
+      "artifact_id": "gritti",
+      "title": "Gritti",
+      "creator": "Andrea Branzi",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 6, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Thin shelves extend past two unequal uprights with triangular dividers arranged in intervals."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 6, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "le-palme-01",
+      "artifact_id": "le-palme",
+      "title": "Le Palme",
+      "creator": "Gerard Taylor",
+      "provenance": "Designed 1983; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 6, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "The border has contrasting uprights and an upper rail while shelves stop and start at different positions."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 6, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "plaza-01",
+      "artifact_id": "plaza",
+      "title": "Plaza",
+      "creator": "Michael Graves",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=7",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 7, full object",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "palette"
+          ],
+          "observation": "A circular mirror and triangular cap turn a stack of cupboards into a miniature elevation."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=7",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "crest-01",
+      "artifact_id": "crest",
+      "title": "Crest",
+      "creator": "Gerard Taylor",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 8, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "A small pale shelf projects off a blue support beside a taller rectangular mirror."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 8, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "castilian-01",
+      "artifact_id": "castilian",
+      "title": "Castilian",
+      "creator": "Aldo Cibic",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 8, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Dark shelving and orange interiors produce an alternating rhythm along open edges."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 8, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "coral-01",
+      "artifact_id": "coral",
+      "title": "Coral",
+      "creator": "Nathalie Du Pasquier",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=9",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=9",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 9, full object",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Short pale organic strokes cover the tall back while the darker base uses a different pattern."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=9",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "atlantic-01",
+      "artifact_id": "atlantic",
+      "title": "Atlantic",
+      "creator": "Michele De Lucchi",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 12, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette"
+          ],
+          "observation": "Repeated yellow arcs interrupt glass drawer fronts above a vertically striped base."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 12, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "imperial-01",
+      "artifact_id": "imperial",
+      "title": "Imperial",
+      "creator": "Shiro Kuramata",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 12, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Three displayed finishes share a clean long-legged outline with a darker rounded top."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 12, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "brazil-01",
+      "artifact_id": "brazil",
+      "title": "Brazil",
+      "creator": "Peter Shire",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 14, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "The yellow wedge top is supported by a green curved fin and a contrasting pink foot."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 14, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "peninsula-01",
+      "artifact_id": "peninsula",
+      "title": "Peninsula",
+      "creator": "Peter Shire",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 14, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "A glass plane spans a lavender wedge, orange right angle and thin green wave."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 14, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "sebastopole-01",
+      "artifact_id": "sebastopole",
+      "title": "Sebastopole",
+      "creator": "Michele De Lucchi",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 15, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "The caption specifies marble and stone. The photograph shows a striped cylinder below a shallow brown oval."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 15, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "fortune-01",
+      "artifact_id": "fortune",
+      "title": "Fortune",
+      "creator": "Michele De Lucchi",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 15, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "Angular blue and green pairs carry a thin glass surface on contrasting pale stems."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 15, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "hyatt-01",
+      "artifact_id": "hyatt",
+      "title": "Hyatt",
+      "creator": "Ettore Sottsass",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 18, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Shiny posts separate two thick briar disks without a high-chroma palette."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 18, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "mimosa-01",
+      "artifact_id": "mimosa",
+      "title": "Mimosa",
+      "creator": "Ettore Sottsass",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 18, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "A hollow cube breaks into pale colored edge blocks around a reflective central square."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 18, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "continental-01",
+      "artifact_id": "continental",
+      "title": "Continental",
+      "creator": "Michele De Lucchi",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 19, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "A green shelf crosses a large disk with an orange panel on the opposite plane."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 19, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "kristall-01",
+      "artifact_id": "kristall",
+      "title": "Kristall",
+      "creator": "Michele De Lucchi",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 19, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "A yellow disk is raised over a patterned cube with thin blue feet."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 19, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "lucrezia-01",
+      "artifact_id": "lucrezia",
+      "title": "Lucrezia",
+      "creator": "Marco Zanini with fabric by Ettore Sottsass",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 26, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Tight green speckle on seat and back is framed by wide curving aluminum tubes."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 26, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "oberoi-01",
+      "artifact_id": "oberoi",
+      "title": "Oberoi",
+      "creator": "George J. Sowden with fabric by Nathalie Du Pasquier",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 26, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette"
+          ],
+          "observation": "Large blue shapes on black meet tighter orange marks on arms and seat."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 26, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "bel-air-01",
+      "artifact_id": "bel-air",
+      "title": "Bel Air",
+      "creator": "Peter Shire",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 27, main photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "An oversize curved red back towers above a blue cushion between unequal arms."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "agra-01",
+      "artifact_id": "agra",
+      "title": "Agra",
+      "creator": "Ettore Sottsass with fabric by Nathalie Du Pasquier",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 28, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "Veined rectangular marble encloses a dark zigzag seat fabric and sculptural arms."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 28, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "royal-01",
+      "artifact_id": "royal",
+      "title": "Royal",
+      "creator": "Nathalie Du Pasquier with fabric by George J. Sowden",
+      "provenance": "Designed 1983; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 28, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Different patterned bands remain attached to distinct upholstery, back panel and thick laminated base."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 28, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "dublin-01",
+      "artifact_id": "dublin",
+      "title": "Dublin",
+      "creator": "Marco Zanini",
+      "provenance": "Designed 1981; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 30, main upper photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "Warm orange, yellow and red sections read as separate cushions on a long pale platform."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 30, main upper photograph",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "century-01",
+      "artifact_id": "century",
+      "title": "Century",
+      "creator": "Andrea Branzi",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 30, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A raised blue end panel and angled black cushion break a long low orange edge."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 30, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "diva-01",
+      "artifact_id": "diva",
+      "title": "Diva",
+      "creator": "Ettore Sottsass",
+      "provenance": "Designed 1984; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 36, upper view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "Circles and a central triangle crown a rectangular mirror on a narrow colored plinth."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 36, upper view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "metropole-01",
+      "artifact_id": "metropole",
+      "title": "Metropole",
+      "creator": "George J. Sowden",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 36, lower view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "Visible yellow indices are grouped on the clock face above a stepped, patterned body."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 36, lower view",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "santa-ana-01",
+      "artifact_id": "santa-ana",
+      "title": "Santa Ana",
+      "creator": "Matteo Thun",
+      "provenance": "Designed 1983; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 38, top right",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A pale ceramic dish has low relief knobs against a dark ground."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 38, top right",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "astor-01",
+      "artifact_id": "astor",
+      "title": "Astor",
+      "creator": "Thomas Bley",
+      "provenance": "Designed 1982; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 38, bottom left",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Two straight pale tubes top a speckled tower with two round side elements."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 38, bottom left",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "santa-fe-01",
+      "artifact_id": "santa-fe",
+      "title": "Santa Fe",
+      "creator": "Matteo Thun",
+      "provenance": "Designed 1983; photographed in the 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "802×1169 PDF page render",
+      "view": "PDF page 38, bottom right",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "A jagged orange band rises behind the pale central disk and curved wire."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "media_item": "PDF page 38, bottom right",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "bel-air-02",
+      "artifact_id": "bel-air",
+      "title": "Bel Air",
+      "creator": "Peter Shire",
+      "provenance": "Designed 1982; 1984 Memphis furniture catalog",
+      "source_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27",
+      "media_url": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "802×1169 PDF page render",
+      "view": "page 27 upper-left colorway inset",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "The wool variant changes the colors while preserving the unequal arms and high back."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "bel-air-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "bordeaux-1983-01",
+      "artifact_id": "bordeaux-1983",
+      "title": "Memphis: Milan–Bordeaux",
+      "creator": "Nathalie Du Pasquier",
+      "provenance": "1983 period exhibition poster; Triennale Milano collection",
+      "source_url": "https://triennale.org/en/magazine/a-graphic-story-about-the-italian-design-collective",
+      "media_url": "https://images.prismic.io/triennale/44f0a819-64cb-442b-b218-a992e3a1b408_MEM_08_.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "834×1271",
+      "view": "full poster",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "palette"
+          ],
+          "observation": "A wide white title on a red strip and a small date panel remain separate from mesh, stripe and zigzag fields."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://triennale.org/en/magazine/a-graphic-story-about-the-italian-design-collective",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "brooks-1984-01",
+      "artifact_id": "brooks-1984",
+      "title": "Memphis in Memphis",
+      "creator": "Eddie Tucker",
+      "provenance": "1984 period exhibition poster; Triennale Milano collection",
+      "source_url": "https://triennale.org/en/magazine/a-graphic-story-about-the-italian-design-collective",
+      "media_url": "https://images.prismic.io/triennale/1ed807ad-27d4-450d-ad1f-9a75e9b232bc_MEM_11_.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "722×1183",
+      "view": "full poster",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Small display shapes interrupt the title. Dates and venue occupy a simpler left text area within a dark field."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://triennale.org/en/magazine/a-graphic-story-about-the-italian-design-collective",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "walala-lounge-01",
+      "artifact_id": "walala-lounge",
+      "title": "Walala Lounge",
+      "creator": "Camille Walala / Walala Studio",
+      "provenance": "2019 project; later visual comparator from the studio’s portfolio",
+      "source_url": "https://www.camillewalala.com/projects/walala-lounge",
+      "media_url": "https://cdn.sanity.io/images/17yojp5c/production/23376c79607518a206bc9f2c50b675d06d7bbaf1-2500x1668.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2500×1668",
+      "view": "designer-published site photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "Wide color panels follow the dimensions of a functional public bench while thin stripes mark back and base."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.camillewalala.com/projects/walala-lounge",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "house-of-dots-01",
+      "artifact_id": "house-of-dots",
+      "title": "House of DOTS",
+      "creator": "Camille Walala / Walala Studio",
+      "provenance": "2020 project; later visual comparator from the studio’s portfolio",
+      "source_url": "https://www.camillewalala.com/projects/lego-x-walala-house-of-dots",
+      "media_url": "https://cdn.sanity.io/images/17yojp5c/production/d004101d02dab7a7a01e037486c06e75aeca985c-2500x1668.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2500×1668",
+      "view": "designer-published site photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "The striped base and dotted walls pass through separate room planes around a solid colored doorway."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.camillewalala.com/projects/lego-x-walala-house-of-dots",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "walala-parade-01",
+      "artifact_id": "walala-parade",
+      "title": "Walala Parade",
+      "creator": "Camille Walala / Walala Studio",
+      "provenance": "2020 project; later visual comparator from the studio’s portfolio",
+      "source_url": "https://www.camillewalala.com/projects/walala-parade",
+      "media_url": "https://cdn.sanity.io/images/17yojp5c/production/6ee54e9166b133ee14d27332dcf149e36b3f41f0-900x1200.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "900×1200",
+      "view": "designer-published site photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "Contrasting fields align to window bays, above retained shop names and their shutters."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.camillewalala.com/projects/walala-parade",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    }
+  ]
+}

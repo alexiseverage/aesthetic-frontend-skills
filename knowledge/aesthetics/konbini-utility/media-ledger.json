@@ -1,0 +1,506 @@
+{
+  "media": [
+    {
+      "record_id": "seven-facade-01",
+      "artifact_id": "seven-facade",
+      "title": "Seven-Eleven facade and entry signage",
+      "creator": "Seven-Eleven Japan",
+      "provenance": "2019–20 Japanese corporate profile",
+      "source_url": "https://www.sej.co.jp/library/common/pdf/yokogao2019-20_all.pdf#page=5",
+      "media_url": "https://www.sej.co.jp/library/common/pdf/yokogao2019-20_all.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2150×1521 PDF page render",
+      "view": "PDF page 5, left page, upper center",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Horizontal stripes and the large store name identify the entrance. A separate banner sits below the fascia."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.sej.co.jp/library/common/pdf/yokogao2019-20_all.pdf#page=5",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "seven-print-01",
+      "artifact_id": "seven-print",
+      "title": "Seven-Eleven net print transaction",
+      "creator": "Seven-Eleven Japan and Fuji Xerox",
+      "provenance": "7 June 2010 release",
+      "source_url": "https://www.sej.co.jp/library/material/localhost/pdf/060701.pdf#page=5",
+      "media_url": "https://www.sej.co.jp/library/material/localhost/pdf/060701.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1075×1520 PDF page render",
+      "view": "PDF page 5, appendix showing terminal screens",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The initial service menu uses contrasting rows, then the print path narrows to number entry, setting review and preview."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.sej.co.jp/library/material/localhost/pdf/060701.pdf#page=5",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "seven-cafe-01",
+      "artifact_id": "seven-cafe",
+      "title": "Seven Café machine and cups",
+      "creator": "Seven-Eleven Japan",
+      "provenance": "25 October 2018 release introducing redesigned machine and packaging",
+      "source_url": "https://www.sej.co.jp/var/rev0/0008/1238/1181025105833.pdf#page=2",
+      "media_url": "https://www.sej.co.jp/var/rev0/0008/1238/1181025105833.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1075×1521 PDF page render",
+      "view": "PDF page 2, top cup group and lower-left dispenser rendering",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Cup faces differ while the service machine gives the cup a recess below the main control area."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.sej.co.jp/var/rev0/0008/1238/1181025105833.pdf#page=2",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "seven-omni-01",
+      "artifact_id": "seven-omni",
+      "title": "Seven-Eleven order and pickup service illustration",
+      "creator": "Seven-Eleven Japan",
+      "provenance": "2016–17 sustainability report",
+      "source_url": "https://www.sej.co.jp/library/contents/csr/library/pdf/2016_2017/all.pdf#page=4",
+      "media_url": "https://www.sej.co.jp/library/contents/csr/library/pdf/2016_2017/all.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1515×1075 PDF page render",
+      "view": "PDF page 4, full diagram",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Orange sections identify order channels while green sections group ways to receive the package, including the store counter."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.sej.co.jp/library/contents/csr/library/pdf/2016_2017/all.pdf#page=4",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "seven-atm-01",
+      "artifact_id": "seven-atm",
+      "title": "Seven Bank ATM",
+      "creator": "Seven-Eleven Japan corporate profile; Seven Bank device",
+      "provenance": "2021–22 printed source",
+      "source_url": "https://www.sej.co.jp/library/common/pdf/en/e-yokogao2021-2022.pdf#page=19",
+      "media_url": "https://www.sej.co.jp/library/common/pdf/en/e-yokogao2021-2022.pdf#page=19",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2181×1551 PDF page render",
+      "view": "PDF page 19, upper right machine and inset",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Red lettering marks a freestanding station. Side panels frame the screen and a second labeled area identifies its reader."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.sej.co.jp/library/common/pdf/en/e-yokogao2021-2022.pdf#page=19",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "fami-copier-01",
+      "artifact_id": "fami-copier",
+      "title": "FamilyMart multifunction copier",
+      "creator": "FamilyMart",
+      "provenance": "15 December 2023 release about in-store certificate support",
+      "source_url": "https://www.family.co.jp/content/dam/family/company/news_releases/2023/20231215_newsrelease_01.pdf#page=1",
+      "media_url": "https://www.family.co.jp/content/dam/family/company/news_releases/2023/20231215_newsrelease_01.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 PDF page render",
+      "view": "PDF page 1, middle device photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The device image distinguishes the display area, top scan surface and receiving trays. Lettering below names the machine."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.family.co.jp/content/dam/family/company/news_releases/2023/20231215_newsrelease_01.pdf#page=1",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "fami-print-steps-01",
+      "artifact_id": "fami-print-steps",
+      "title": "FamilyMart print guide",
+      "creator": "FamilyMart",
+      "provenance": "undated official guide, accessed 2026-12-08",
+      "source_url": "https://www.family.co.jp/content/dam/family/sustainability/material_issues/01/Network_Printing_Guide_Ver1.pdf#page=2",
+      "media_url": "https://www.family.co.jp/content/dam/family/sustainability/material_issues/01/Network_Printing_Guide_Ver1.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1201×1696 PDF page render",
+      "view": "PDF page 2, four step panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A green selection is enlarged and boxed. The next diagram shows where to hold the phone against the front of the machine."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.family.co.jp/content/dam/family/sustainability/material_issues/01/Network_Printing_Guide_Ver1.pdf#page=2",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "fami-pickup-01",
+      "artifact_id": "fami-pickup",
+      "title": "FamilyMart seasonal reservation and pickup instructions",
+      "creator": "FamilyMart",
+      "provenance": "2025 Christmas catalog, printed pages 36–37",
+      "source_url": "https://www.family.co.jp/content/dam/family/campaign/famima-xmas2025/images/famima-xmas2025_catalog.pdf#page=18",
+      "media_url": "https://www.family.co.jp/content/dam/family/campaign/famima-xmas2025/images/famima-xmas2025_catalog.pdf#page=18",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2398×1696 PDF page render",
+      "view": "PDF page 18, upper right and lower left",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The green online branch shows a phone barcode handed to the cashier; the blue store reservation branch shows a paper receipt and counter exchange."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.family.co.jp/content/dam/family/campaign/famima-xmas2025/images/famima-xmas2025_catalog.pdf#page=18",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "fami-signage-01",
+      "artifact_id": "fami-signage",
+      "title": "FamilyMart counter digital signage",
+      "creator": "FamilyMart",
+      "provenance": "2022 operator signage brief",
+      "source_url": "https://www.family.co.jp/content/dam/family/company/ad/ad_20220120.pdf#page=3",
+      "media_url": "https://www.family.co.jp/content/dam/family/company/ad/ad_20220120.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "975×1409 PDF page render",
+      "view": "PDF page 3, upper installation photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Vertical coffee panels sit beside wide promotional screens above lower cashier terminals."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.family.co.jp/content/dam/family/company/ad/ad_20220120.pdf#page=3",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "fami-azabudai-01",
+      "artifact_id": "fami-azabudai",
+      "title": "Famima!! Azabudai Hills sustainability store render",
+      "creator": "FamilyMart",
+      "provenance": "20 November 2023 opening release; image labeled as store concept",
+      "source_url": "https://www.family.co.jp/content/dam/family/company/news_releases/2023/20231120_newsrelease_01.pdf#page=1",
+      "media_url": "https://www.family.co.jp/content/dam/family/company/news_releases/2023/20231120_newsrelease_01.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1199×1696 PDF page render",
+      "view": "PDF page 1, two concept views across middle",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "The oblique view places lime-colored sign elements at a boundary between the passage and the checkout area."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.family.co.jp/content/dam/family/company/news_releases/2023/20231120_newsrelease_01.pdf#page=1",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "loppi-guide-01",
+      "artifact_id": "loppi-guide",
+      "title": "Lawson @Loppi reservation and collection guide",
+      "creator": "Lawson",
+      "provenance": "December 2026 catalog edition",
+      "source_url": "https://mldata.lawson.co.jp/service/loppicatalog/loppigoods.pdf#page=7",
+      "media_url": "https://mldata.lawson.co.jp/service/loppicatalog/loppigoods.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2150×1521 PDF page render",
+      "view": "PDF page 7, printed page 13, upper and central right",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A sequence of numbered blue cells distinguishes an order at the Loppi terminal, a phone message, the register and the parcel."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://mldata.lawson.co.jp/service/loppicatalog/loppigoods.pdf#page=7",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "lawson-coffee-sign-01",
+      "artifact_id": "lawson-coffee-sign",
+      "title": "MACHI café store promotion",
+      "creator": "Lawson",
+      "provenance": "8 October 2014 presentation",
+      "source_url": "https://www.lawson.co.jp/company/ir/library/pdf/presentation/ps_2015c.pdf#page=20",
+      "media_url": "https://www.lawson.co.jp/company/ir/library/pdf/presentation/ps_2015c.pdf#page=20",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1696×1199 PDF page render",
+      "view": "PDF page 20, center and right storefront views",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type"
+          ],
+          "observation": "Bright lettering combines drink name and price on a dark field; the freestanding sign repeats the storefront offer."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.lawson.co.jp/company/ir/library/pdf/presentation/ps_2015c.pdf#page=20",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "lawson-expo-01",
+      "artifact_id": "lawson-expo",
+      "title": "Lawson EXPO store and café signage",
+      "creator": "Lawson",
+      "provenance": "2025 Q1 company presentation",
+      "source_url": "https://mldata.lawson.co.jp/company/ir/library/pdf/tanshin/setsumei_2025_q1.pdf#page=5",
+      "media_url": "https://mldata.lawson.co.jp/company/ir/library/pdf/tanshin/setsumei_2025_q1.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1934×1088 PDF page render",
+      "view": "PDF page 5, right-hand store and interior photos",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The three pictured views give the frontage, shelf and café column different visual positions."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://mldata.lawson.co.jp/company/ir/library/pdf/tanshin/setsumei_2025_q1.pdf#page=5",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "seven-expo-01",
+      "artifact_id": "seven-expo",
+      "title": "Seven-Eleven Expo digital signage",
+      "creator": "Seven-Eleven Japan",
+      "provenance": "2025 Expo site, operator opening report",
+      "source_url": "https://sustainability.sej.co.jp/news/000591/index.html",
+      "media_url": "https://sustainability.sej.co.jp/news/images/69aa375a0bd46fec0a09e9b1d88e0c521e707fae.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1600×657",
+      "view": "exterior rotating display stills",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Street-level panels alternate between operator identification and campaign content."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://sustainability.sej.co.jp/news/000591/index.html",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    },
+    {
+      "record_id": "seven-expo-02",
+      "artifact_id": "seven-expo",
+      "title": "Seven-Eleven Expo digital signage",
+      "creator": "Seven-Eleven Japan",
+      "provenance": "2025 Expo site, operator opening report",
+      "source_url": "https://sustainability.sej.co.jp/news/000591/index.html",
+      "media_url": "https://sustainability.sej.co.jp/news/images/1254215049.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "441×331",
+      "view": "counter service menu",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Separate colored menu fields can be seen above the tills. Small prices are illegible at this size."
+        }
+      ],
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
+      "downloaded": true,
+      "duplicate_of": "seven-expo-01",
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://sustainability.sej.co.jp/news/000591/index.html",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
+    }
+  ]
+}

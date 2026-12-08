@@ -5,14 +5,18 @@ family: contemporary-lifestyle
 era: 1990s–present
 aliases: ["mahou shoujo", "magical heroine", "transformation heroine aesthetic"]
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related: ["decora-kei", "cute-tech", "witchcore"]
 subsets: []
 ---
 
 # Magical Girl
 
-Magical Girl is application-ready because its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: transformation iconography + jewel/gloss surface language + heart/star/moon emblem grammar + empowerment-through-ornament tone. Frontend translation should begin with the spatial/object model, then apply the palette and texture as evidence of that model.
+Magical Girl treats a change of identity as a readable event with a cue, a focused transition and a settled result. Muted, saturated and ordinary-world palettes all appear in the source works. Sailor collars, moon motifs and lit wings identify particular portrayals.
+
+## Design check
+
+In a club badge flow, invent a named emblem and show the earned name and next action immediately. Verify the result with motion disabled and with the color removed. Keep franchise imagery separate from the visual structure of a transformation.
 
 ## Scope
 
@@ -22,7 +26,7 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 ## 7-Dimension Profile
 
-**Palette**: pastel jewel palette; transformation seals; glossy charm surfaces. Common extensions include mascots, school/hero duality, ribbons, team color segmentation. Variant treatments include darker battle-mode palettes, full anime illustration backdrops; keep them secondary to the canonical signal.
+**Palette**: Use a distinctive identity accent with an independently readable baseline. Saturated or limited palettes can work as well as pastel tones.
 
 **Type**: Rounded cute sans for UI text, with emblematic display lettering for titles and badges. Common extensions include support labels and metadata tuned to the domain. Variant treatments include decorative display treatments where culturally appropriate; keep them secondary to the canonical signal.
 
@@ -30,7 +34,7 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 **Shape**: Hearts, stars, crescents, ribbons, oval gems, circular seals, scalloped cards, and compact mascot bubbles. Common extensions include repeated UI modules that reinforce the source object model. Variant treatments include softened modern component variants; keep them secondary to the canonical signal.
 
-**Motion**: Radial reveals, spark bursts, orbiting particles, transformation wipes, charm unlocks, and confident state changes. Common extensions include state transitions linked to the core workflow. Variant treatments include static print-first or reduced-motion fallbacks; keep them secondary to the canonical signal.
+**Motion**: Clarify the initial and settled states before adding a short highlight. Keep the status and controls at rest and include a still or reduced-motion flow.
 
 **Spatial**: Medallion-centered compositions, framed status cards, character/team-color segmentation, collectible inventory grids, and circular hierarchy around a central transformation object. Common extensions include secondary panes/lists that preserve scan order. Variant treatments include more spacious marketing adaptations; keep them secondary to the canonical signal.
 
@@ -40,10 +44,9 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 **Non-negotiables**:
 
-- transformation iconography.
-- jewel/gloss surface language.
-- heart/star/moon emblem grammar.
-- empowerment-through-ornament tone. If these are removed, the result becomes a generic adjacent style rather than Magical Girl.
+- An intelligible starting cue and settled identity or status.
+- A meaningful original emblem, object, or text label that relates to that identity.
+- Ornament and attention around the change, with the same status and actions available in a still view.
 
 ## Connotation
 
@@ -61,13 +64,13 @@ No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with Medallion-centered compositions, framed status cards, character/team-color segmentation, collectible inventory grids, and circular hierarchy around a central transformation object and Hearts, stars, crescents, ribbons, oval gems, circular seals, scalloped cards, and compact mascot bubbles, then layer pastel jewel palette; transformation seals; glossy charm surfaces, Rounded cute sans for UI text, with emblematic display lettering for titles and badges, and Gloss, glitter, jewel shine, laminated charm surfaces, prismatic overlays, and soft starfield grain. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start with an ordinary role, a visible cue and a clearly labeled new role. Give the new state one invented symbol tied to the task and a durable label. Use the source-specific palettes and props as comparisons when choosing your own visual system.
 
 ## CSS Translation
 
-- Color roles: translate pastel jewel palette; transformation seals; glossy charm surfaces into named background, surface, accent, and text tokens; reserve common variants (mascots, school/hero duality, ribbons, team color segmentation) for depth or emphasis.
+- Color roles: separate ordinary and transformed identities with a distinctive accent and predictable text contrast.
 - Surface effects: use Gloss, glitter, jewel shine, laminated charm surfaces, prismatic overlays, and soft starfield grain with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
-- Shape language: build cards, badges, dividers, icons, and frames from Hearts, stars, crescents, ribbons, oval gems, circular seals, scalloped cards, and compact mascot bubbles rather than neutral rectangles alone.
+- Shape language: invent a recurring emblem with a silhouette that makes sense for the role. Sailor collars, moon insignia and illuminated wings signal specific productions.
 - Layout: organize pages around Medallion-centered compositions, framed status cards, character/team-color segmentation, collectible inventory grids, and circular hierarchy around a central transformation object with enough whitespace and hierarchy for product tasks.
 - Motion: use Radial reveals, spark bursts, orbiting particles, transformation wipes, charm unlocks, and confident state changes as optional enhancement with `prefers-reduced-motion` fallbacks.
 
@@ -77,7 +80,7 @@ Use Rounded cute sans for UI text, with emblematic display lettering for titles 
 
 ## Cultural / Ethical Notes
 
-The source-backed cultural markers are Wands, brooches, tiaras, mascots, sailor collars, school-to-heroine duality, moon phases, ribbons, guardian teams, collectible charms, friendship/empathy power language. Use them as context signals, not as extractive decoration. When an implementation references living cultures, subcultures, fandoms, gambling, youth media, war machinery, or speculative harm, keep claims specific, fictionalized where appropriate, and avoid presenting stereotypes or protected symbols as generic ornament.
+The broader genre evidence supports an ordinary-to-magical identity change, a symbolic focus and an identifiable result. Wands, tiaras, sailor collars and moon phases belong to particular examples. Keep licensed character marks separate from the design system.
 
 ## Anti-Patterns
 
