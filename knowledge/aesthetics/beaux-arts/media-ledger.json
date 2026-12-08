@@ -1,0 +1,2698 @@
+{
+  "media": [
+    {
+      "record_id": "union-plaza-243",
+      "artifact_id": "dc-union-station",
+      "title": "Washington Union Station",
+      "creator": "D. H. Burnham & Co., architect. Louis Saint-Gaudens, sculptor. 1903–08, Washington, DC, United States. Station and plaza; construction blueprint and HABS survey photography.",
+      "source_url": "https://www.loc.gov/item/2014647351/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ds/06100/06125v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "D. H. Burnham & Co. drawing series, digital reproduction by the Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 838
+      },
+      "locator": "Washington Union Station",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication. For information see \"Architectural and engineering drawings used in the construction of Union Station in Washington, D.C.\"",
+      "rights_source": "https://www.loc.gov/item/2014647351/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "On sheet 243 the projected center of the head house aligns with the semicircular plaza. Behind the waiting room a wide transverse concourse changes the travel direction and serves parallel tracks."
+        }
+      ]
+    },
+    {
+      "record_id": "view-dc0254-1",
+      "artifact_id": "dc-union-station",
+      "title": "Washington Union Station",
+      "creator": "D. H. Burnham & Co., architect. Louis Saint-Gaudens, sculptor. 1903–08, Washington, DC, United States. Station and plaza; construction blueprint and HABS survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.dc0254.color.571130c",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0200/dc0254/color/571130cv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 739
+      },
+      "locator": "30. GENERAL VIEW (CLOSER), SOUTH FRONT",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "union-plaza-243",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/dc0254/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "A projecting light-stone entrance volume catches the sun while the deep arches are dark. A lower, repeated arcade recedes on both sides of the higher block. The color cast belongs to the photographed view."
+        }
+      ]
+    },
+    {
+      "record_id": "union-front-3",
+      "artifact_id": "dc-union-station",
+      "title": "Washington Union Station",
+      "creator": "D. H. Burnham & Co., architect. Louis Saint-Gaudens, sculptor. 1903–08, Washington, DC, United States. Station and plaza; construction blueprint and HABS survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.dc0254.photos.030012p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0200/dc0254/photos/030012pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Jack E. Boucher, photographer, HABS DC-139, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 732
+      },
+      "locator": "3.  SOUTH FRONT, MAIN ENTRANCE PAVILION, ELEVATION (1968)",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "union-plaza-243",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/dc0254/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "texture"
+          ],
+          "observation": "Three deeply recessed arches form a large central opening group under the attic inscription. Statues sit over the vertical supports, aligned to a different rhythm from the open arch centers."
+        }
+      ]
+    },
+    {
+      "record_id": "union-waiting-21",
+      "artifact_id": "dc-union-station",
+      "title": "Washington Union Station",
+      "creator": "D. H. Burnham & Co., architect. Louis Saint-Gaudens, sculptor. 1903–08, Washington, DC, United States. Station and plaza; construction blueprint and HABS survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.dc0254.photos.030030p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0200/dc0254/photos/030030pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 736
+      },
+      "locator": "21.  INTERIOR, WAITING ROOM",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "union-plaza-243",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/dc0254/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Deeply coffered transverse arches span the long waiting room above a lower occupied edge with entry doors, counters and seating."
+        }
+      ]
+    },
+    {
+      "record_id": "union-concourse-22",
+      "artifact_id": "dc-union-station",
+      "title": "Washington Union Station",
+      "creator": "D. H. Burnham & Co., architect. Louis Saint-Gaudens, sculptor. 1903–08, Washington, DC, United States. Station and plaza; construction blueprint and HABS survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.dc0254.photos.030031p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0200/dc0254/photos/030031pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 724
+      },
+      "locator": "22.  INTERIOR, TRAIN CONCOURSE, FROM WEST",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "union-plaza-243",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/dc0254/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "texture"
+          ],
+          "observation": "The concourse view from the west shows a long axis with train gates repeating along one side and glazed recesses in the opposite edge. The repeated vault extends along the direction of distribution."
+        }
+      ]
+    },
+    {
+      "record_id": "illinois-first-floor-4",
+      "artifact_id": "illinois-supreme-court",
+      "title": "Illinois Supreme Court Building",
+      "creator": "William Carbys Zimmerman, architect. 1908, Springfield, Illinois, United States. Courthouse; HABS IL-330 measured drawing set by the University of Illinois at Urbana-Champaign survey team, published 2013.",
+      "source_url": "https://www.loc.gov/resource/hhh.il1001.sheet.00004a",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il1000/il1001/sheet/00004v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS IL-330, University of Illinois at Urbana-Champaign measured survey, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 683
+      },
+      "locator": "4. First Floor Plan",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/il1001/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Broad north steps lead into a short hall and lobby where circulation turns toward a longer cross corridor. Clerk offices and rooms on either side differ in size and use."
+        }
+      ]
+    },
+    {
+      "record_id": "illinois-second-floor-5",
+      "artifact_id": "illinois-supreme-court",
+      "title": "Illinois Supreme Court Building",
+      "creator": "William Carbys Zimmerman, architect. 1908, Springfield, Illinois, United States. Courthouse; HABS IL-330 measured drawing set by the University of Illinois at Urbana-Champaign survey team, published 2013.",
+      "source_url": "https://www.loc.gov/resource/hhh.il1001.sheet.00005a",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il1000/il1001/sheet/00005v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS IL-330, University of Illinois at Urbana-Champaign measured survey, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 695
+      },
+      "locator": "5. Second Floor Plan and Library Mezzanine",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "illinois-first-floor-4",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/il1001/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The upper corridor serves differently sized Supreme and Appellate chambers, and terminates at the broad library. The separately drawn mezzanine opens around the library void."
+        }
+      ]
+    },
+    {
+      "record_id": "illinois-north-elevation-7",
+      "artifact_id": "illinois-supreme-court",
+      "title": "Illinois Supreme Court Building",
+      "creator": "William Carbys Zimmerman, architect. 1908, Springfield, Illinois, United States. Courthouse; HABS IL-330 measured drawing set by the University of Illinois at Urbana-Champaign survey team, published 2013.",
+      "source_url": "https://www.loc.gov/resource/hhh.il1001.sheet.00007a",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il1000/il1001/sheet/00007v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS IL-330, University of Illinois at Urbana-Champaign measured survey, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 683
+      },
+      "locator": "7. North Elevation",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "illinois-first-floor-4",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/il1001/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "North elevation places a stepped entrance at the middle of an ordered bay row with a continuous cornice. Nearly even roof height and the full bay rhythm keep the center modest in silhouette."
+        }
+      ]
+    },
+    {
+      "record_id": "hudson-second-floor-38",
+      "artifact_id": "hudson-county-courthouse",
+      "title": "Hudson County Courthouse",
+      "creator": "Hugh Roberts, architect. 1906–10, Jersey City, New Jersey, United States. Courthouse; HABS NJ-841 photographs and copies of Joseph Comparetto’s undated existing-condition drawings.",
+      "source_url": "https://www.loc.gov/resource/hhh.nj0062.photos.113070p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nj/nj0000/nj0062/photos/113070pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Joseph Comparetto, undated existing-condition drawing; HABS photograph of copy, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 734
+      },
+      "locator": "38.  Photocopy of drawing (Location of original unknown) Joseph Comparetto, Delineator, Date unknown SECOND FLOOR PLAN",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/nj0062/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The existing second-floor layout marks a round void in the square center. Independent courtrooms occupy the top and right edges and paired stairs flank the bottom chamber."
+        }
+      ]
+    },
+    {
+      "record_id": "hudson-east-front-1",
+      "artifact_id": "hudson-county-courthouse",
+      "title": "Hudson County Courthouse",
+      "creator": "Hugh Roberts, architect. 1906–10, Jersey City, New Jersey, United States. Courthouse; HABS NJ-841 photographs and copies of Joseph Comparetto’s undated existing-condition drawings.",
+      "source_url": "https://www.loc.gov/resource/hhh.nj0062.photos.113033p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nj/nj0000/nj0062/photos/113033pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 730
+      },
+      "locator": "1.  EXTERIOR, EAST FRONT FROM EAST",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "hudson-second-floor-38",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/nj0062/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A broad stair reaches three rusticated entrance arches below a shallow columned upper center. Horizontal masonry joints continue across the broad base while the projecting center carries larger vertical members and a gable."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2022642651-1",
+      "artifact_id": "jefferson-building",
+      "title": "Library of Congress, Thomas Jefferson Building",
+      "creator": "John L. Smithmeyer and Paul J. Pelz, architects of the study. Completed in 1897 under Edward Pearce Casey following the work of Smithmeyer, Pelz and engineer Thomas Lincoln Casey, Washington, DC, United States. Federal library; early plan and 2007 Carol M. Highsmith contemporary photograph.",
+      "source_url": "https://www.loc.gov/item/2022642651/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/67400/67430v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Smithmeyer & Pelz, architects, Library of Congress digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 682
+      },
+      "locator": "Library of Congress, Thomas Jefferson Building",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2022642651/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "On sketch S-49 the central vestibule and paired stairs lead to an octagonal room between two open courts. Outer perimeter rooms use smaller repetition. Preliminary design, not a survey of the final building."
+        }
+      ]
+    },
+    {
+      "record_id": "nypl-third-floor-149",
+      "artifact_id": "nypl-main",
+      "title": "New York Public Library, Central Building",
+      "creator": "Carrère & Hastings, architects. Opened 1911, New York, New York, United States. Central public library; 1915 Snead & Co. printed plan, 1911 trade journal photography and National Park Service nomination photographs.",
+      "source_url": "https://www.loc.gov/item/2007682531/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/15500/15565v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Snead & Co. Iron Works, publisher of the print, Library of Congress digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 826
+      },
+      "locator": "New York Public Library, Central Building",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2007682531/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Third-floor central hall and public catalogue sit between two courts and lead into the long main reading room. Different departments, lifts and stairs occupy the perimeter without mirroring every room."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2016652299-1",
+      "artifact_id": "lenox-library-study",
+      "title": "Lenox Library design study",
+      "creator": "Richard Morris Hunt, architect. 1872 drawing for the 1877 library, New York, New York, United States. Presentation elevation and plan in the Hunt Collection, Library of Congress.",
+      "source_url": "https://www.loc.gov/item/2016652299/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ds/10000/10076v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Richard Morris Hunt, architect and attributed designer; Hunt Collection at the Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 779,
+        "height": 1024
+      },
+      "locator": "Lenox Library design study",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2016652299/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The ink-and-wash drawing aligns a two-story arcade to the center of the sectioned plan, flanked by two wings. Large arched end windows repeat the central arches at another scale. Hunt's study provides an early comparison to the later civic corpus; its drawn details leave as-built conditions and finish uncertain."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ca0633-1",
+      "artifact_id": "sf-city-hall",
+      "title": "San Francisco City Hall",
+      "creator": "Arthur Brown Jr. and John Bakewell Jr., architects. 1913–15, San Francisco, California, United States. City hall; HABS CA-1881 survey photography and Carol M. Highsmith Archive.",
+      "source_url": "https://www.loc.gov/resource/hhh.ca0633.photos.016936p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ca/ca0600/ca0633/photos/016936pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 737
+      },
+      "locator": "1. Historic American Buildings Survey Joseph A. Baird, Jr., Photographer Photo: 1956 VIEW FROM NORTHEAST",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ca0633/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Northeast view puts the ornate dome and pedimented entrance above the uninterrupted low rhythm of the wings. The distant silhouette and closer entry marker tell the same orientation story."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2013630463-1",
+      "artifact_id": "sf-city-hall",
+      "title": "San Francisco City Hall",
+      "creator": "Arthur Brown Jr. and John Bakewell Jr., architects. 1913–15, San Francisco, California, United States. City hall; HABS CA-1881 survey photography and Carol M. Highsmith Archive.",
+      "source_url": "https://www.loc.gov/item/2013630463/",
+      "media_url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:21000:21035/full/pct:25/0/default.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Carol M. Highsmith, photographer, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1536,
+        "height": 1024
+      },
+      "locator": "San Francisco City Hall",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-ca0633-1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2013630463/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "The tree-lined approach converges on the dome, which remains visible when the front door is partly obscured. Gold-toned detail is visible high on the darker dome against the pale exterior in this modern photograph."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ca1297-1",
+      "artifact_id": "berkeley-city-hall",
+      "title": "Berkeley City Hall",
+      "creator": "John Bakewell and Arthur Brown, architects. 1908–09, Berkeley, California, United States. City hall; HABS CA-417 exterior survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.ca1297.photos.010750p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ca/ca1200/ca1297/photos/010750pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 816
+      },
+      "locator": "1.  Main (east) elevation",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ca1297/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A narrow tower marks the approach above a broad middle bay, where a framed roundel, capitals and the central door concentrate relief over the stair."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ca1300-1",
+      "artifact_id": "pasadena-city-hall",
+      "title": "Pasadena City Hall",
+      "creator": "John Bakewell and Arthur Brown, architects. 1927, Pasadena, California, United States. City hall; HABS CA-420 survey photography. The survey describes this variant in terms of California Mediterranean architecture.",
+      "source_url": "https://www.loc.gov/resource/hhh.ca1300.photos.012644p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ca/ca1300/ca1300/photos/012644pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 804
+      },
+      "locator": "1.  west elevation (main)",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ca1300/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The west route rises through the deep center arch immediately under an open, domed tower. Low wings and smaller towers maintain its prominence."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ca1300-7",
+      "artifact_id": "pasadena-city-hall",
+      "title": "Pasadena City Hall",
+      "creator": "John Bakewell and Arthur Brown, architects. 1927, Pasadena, California, United States. City hall; HABS CA-420 survey photography. The survey describes this variant in terms of California Mediterranean architecture.",
+      "source_url": "https://www.loc.gov/resource/hhh.ca1300.photos.012650p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ca/ca1300/ca1300/photos/012650pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 820
+      },
+      "locator": "7.  east elevation",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-ca1300-1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ca1300/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "From the east, the stair and lettered lower arcade read as an entrance on their own while the major tower sits to the side in this view. The opposite approach does not repeat the west façade."
+        }
+      ]
+    },
+    {
+      "record_id": "view-dc0497-3",
+      "artifact_id": "dc-carnegie-library",
+      "title": "Washington Public Library, Mount Vernon Square",
+      "creator": "Ackerman & Ross, architects, and Philip Martiny, sculptor. 1902, Washington, DC, United States. Central public library; HABS DC-457 exterior photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.dc0497.photos.030131p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0400/dc0497/photos/030131pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 815
+      },
+      "locator": "3. South front",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/dc0497/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The center entrance lies within three large arches between paired columns, and the broad paved approach and stairs funnel toward it. Text spans the band above the arch heads."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ga0119-3",
+      "artifact_id": "atlanta-carnegie-library",
+      "title": "Carnegie Library of Atlanta",
+      "creator": "Ackerman & Ross, architects. Opened 1902, Atlanta, Georgia, United States. Central public library; HABS GA-1216 survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.ga0119.photos.056648p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ga/ga0100/ga0119/photos/056648pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 815
+      },
+      "locator": "3.  NORTH FRONT AND EAST SIDE",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ga0119/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "texture"
+          ],
+          "observation": "A long inscription follows the cornice rather than filling the windows. Short author names sit in individual panels while paired columns divide the window grouping."
+        }
+      ]
+    },
+    {
+      "record_id": "view-dc0641-1",
+      "artifact_id": "dc-city-post-office",
+      "title": "Washington City Post Office",
+      "creator": "D. H. Burnham & Company, architect. 1911–14, Washington, DC, United States. Post office and service building; HABS DC-570 photographs by Ronald N. Anderson.",
+      "source_url": "https://www.loc.gov/resource/hhh.dc0641.photos.030336p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0600/dc0641/photos/030336pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Ronald N. Anderson, photographer; HABS DC-570, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 820
+      },
+      "locator": "1.  Looking northwest from southeast corner of Delaware and Massachusetts Avenues, showing Union Station and City Post Office",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/dc0641/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The post office sits to the left of Union Station in the frame. Long horizontal cornices and repeated ground arches relate to the neighboring building while each retains its own scale and entrance."
+        }
+      ]
+    },
+    {
+      "record_id": "view-dc0641-8",
+      "artifact_id": "dc-city-post-office",
+      "title": "Washington City Post Office",
+      "creator": "D. H. Burnham & Company, architect. 1911–14, Washington, DC, United States. Post office and service building; HABS DC-570 photographs by Ronald N. Anderson.",
+      "source_url": "https://www.loc.gov/resource/hhh.dc0641.photos.030343p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/dc/dc0600/dc0641/photos/030343pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Ronald N. Anderson, photographer; HABS DC-570, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 788
+      },
+      "locator": "8.  Looking northeast, Massachusetts Avenue facade (center portion)",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-dc0641-1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/dc0641/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture"
+          ],
+          "observation": "Spaced capitals sit on the continuous band over fluted columns. Their common baseline remains legible as one public identifier across several bays."
+        }
+      ]
+    },
+    {
+      "record_id": "view-il0628-2",
+      "artifact_id": "joliet-union-station",
+      "title": "Joliet Union Station",
+      "creator": "Jarvis Hunt, architect. 1912, Joliet, Illinois, United States. Railway station; HAER IL-63 survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.il0628.photos.037131p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0600/il0628/photos/037131pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 819
+      },
+      "locator": "2.  WEST FACADE LOOKING EAST",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/il0628/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The high block with three arched windows is distinct against the low wings and the utilitarian elevated rail infrastructure beside it. Ornament is sparse on the main wall."
+        }
+      ]
+    },
+    {
+      "record_id": "view-mo1798-3",
+      "artifact_id": "kansas-city-union-station",
+      "title": "Kansas City Union Station",
+      "creator": "Jarvis Hunt, architect. Opened 1914, Kansas City, Missouri, United States. Railway station; HABS MO-1927 south front survey photograph.",
+      "source_url": "https://www.loc.gov/resource/hhh.mo1798.photos.388823p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/mo/mo1700/mo1798/photos/388823pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 819
+      },
+      "locator": "South facade of station, showing headhouse and east and west wings",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/mo1798/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Three overscale glazed arches identify the center at a distance. Their larger span and height contrast with the lower wings and their repeated small rectangular bays."
+        }
+      ]
+    },
+    {
+      "record_id": "view-nj0920-1",
+      "artifact_id": "newark-city-hall",
+      "title": "Newark City Hall",
+      "creator": "John H. and Wilson C. Ely and Mowbray & Uffinger, architects. Completed 1906, Newark, New Jersey, United States. City hall; HABS NJ-229 exterior and interior survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.nj0920.photos.112196p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nj/nj0900/nj0920/photos/112196pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 702
+      },
+      "locator": "1.  Broad Street (west) and Green Street (north) elevations",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/nj0920/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A projecting entry block groups the stairs and three entrances. Large columns on the center and end pavilions sit above a heavily jointed base, and the shallow dome recedes behind."
+        }
+      ]
+    },
+    {
+      "record_id": "view-nj0920-5",
+      "artifact_id": "newark-city-hall",
+      "title": "Newark City Hall",
+      "creator": "John H. and Wilson C. Ely and Mowbray & Uffinger, architects. Completed 1906, Newark, New Jersey, United States. City hall; HABS NJ-229 exterior and interior survey photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.nj0920.photos.112200p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nj/nj0900/nj0920/photos/112200pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 707,
+        "height": 1024
+      },
+      "locator": "5.  Interior, skylight above rotunda",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-nj0920-1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/nj0920/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Ribs, roundels and rim ornament focus on the bright central skylight from directly below. The crown reads by light and shadow even in a monochrome photograph."
+        }
+      ]
+    },
+    {
+      "record_id": "view-nj0921-1",
+      "artifact_id": "trenton-municipal-building",
+      "title": "Trenton Municipal Building",
+      "creator": "Spencer Roberts, architect. Designed 1907, completed 1910, Trenton, New Jersey, United States. City hall; HABS NJ-279 exterior survey photograph.",
+      "source_url": "https://www.loc.gov/resource/hhh.nj0921.photos.107648p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nj/nj0900/nj0921/photos/107648pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 812
+      },
+      "locator": "1.  Main (north) facade",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/nj0921/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The middle upper colonnade spans a wide section while the narrower three-arch entry is grouped at ground level below it. A continuous cornice holds the shallow end blocks together."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ny0411-2",
+      "artifact_id": "original-penn-station",
+      "title": "Original Pennsylvania Station",
+      "creator": "McKim, Mead & White, architects. Opened 1910, New York, New York, United States. Railway station, since demolished; three HABS NY-5471 photographs from 1962.",
+      "source_url": "https://www.loc.gov/resource/hhh.ny0411.photos.119990p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119990pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS NY-5471, 1962 survey photograph, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 739
+      },
+      "locator": "2.  Historic American Buildings Survey, Cervin Robinson, Photographer May 8, 1962, EAST (SEVENTH AVENUE) FACADE FROM NORTHEAST.",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ny0411/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The long Seventh Avenue colonnade shows repeated cylindrical shafts and a raised sculpted center above its broad setback. Deep shadow separates the entry edge from the street."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ny0411-5",
+      "artifact_id": "original-penn-station",
+      "title": "Original Pennsylvania Station",
+      "creator": "McKim, Mead & White, architects. Opened 1910, New York, New York, United States. Railway station, since demolished; three HABS NY-5471 photographs from 1962.",
+      "source_url": "https://www.loc.gov/resource/hhh.ny0411.photos.119993p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119993pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS NY-5471, 1962 survey photograph, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 741
+      },
+      "locator": "5.  Historic American Buildings Survey, Cervin Robinson, Photographer May 10, 1962, WAITING ROOM FROM SOUTHWEST.",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-ny0411-2",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ny0411/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "The waiting room has large coffered vaults and giant columns over a smaller occupied zone, with a transverse arched opening reached by a stair."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ny0411-9",
+      "artifact_id": "original-penn-station",
+      "title": "Original Pennsylvania Station",
+      "creator": "McKim, Mead & White, architects. Opened 1910, New York, New York, United States. Railway station, since demolished; three HABS NY-5471 photographs from 1962.",
+      "source_url": "https://www.loc.gov/resource/hhh.ny0411.photos.119997p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny0400/ny0411/photos/119997pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS NY-5471, 1962 survey photograph, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 726,
+        "height": 1024
+      },
+      "locator": "9.  Historic American Buildings Survey, Cervin Robinson, Photographer April 24, 1962, CONCOURSE FROM SOUTH.",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-ny0411-2",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ny0411/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The concourse view centers a clock and stair under the exposed glazed metal span. The strong axis survives the change from enclosed stone-faced hall to lightweight engineering and utilitarian signs."
+        }
+      ]
+    },
+    {
+      "record_id": "new-york-federal-stair-6",
+      "artifact_id": "new-york-city-hall",
+      "title": "New York City Hall",
+      "creator": "Joseph François Mangin and John McComb Jr., architects. In government use from 1812, New York, New York, United States. City hall; HABS NY-234 photographs, Federal-style comparator.",
+      "source_url": "https://www.loc.gov/resource/hhh.ny1161.photos.120573p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny1100/ny1161/photos/120573pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 808
+      },
+      "locator": "6.  Main staircase, 1st floor",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ny1161/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The Federal City Hall staircase starts in the center and splits into two curved flights beside matching arched recesses and light railings. Axial stair and classical arches here predate the Beaux-Arts sample."
+        }
+      ]
+    },
+    {
+      "record_id": "kansas-city-deco-tower-12",
+      "artifact_id": "kansas-city-city-hall",
+      "title": "Kansas City City Hall",
+      "creator": "Wight & Wight, architects. 1937, Kansas City, Missouri, United States. City hall; HABS MO-266 exterior photograph. Survey describes its Beaux-Arts planning and Art Deco detailing; used as a hybrid comparator.",
+      "source_url": "https://www.loc.gov/resource/hhh.mo0440.photos.096406p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/mo/mo0400/mo0440/photos/096406pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 814
+      },
+      "locator": "South elevation, converging view of base and tower",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/mo0440/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "At the lower municipal block, reliefs occupy compressed rectangular panels between strongly vertical wall strips that continue into a stepped tower. Monumentality and public sculpture also work in this Art Deco building."
+        }
+      ]
+    },
+    {
+      "record_id": "hudson-first-floor-37",
+      "artifact_id": "hudson-county-courthouse",
+      "title": "Hudson County Courthouse",
+      "creator": "Hugh Roberts, architect. 1906–10, Jersey City, New Jersey, United States. Courthouse; HABS NJ-841 photographs and copies of Joseph Comparetto’s undated existing-condition drawings.",
+      "source_url": "https://www.loc.gov/resource/hhh.nj0062.photos.113069p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nj/nj0000/nj0062/photos/113069pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Joseph Comparetto, undated existing-condition drawing; HABS photograph of copy, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 732
+      },
+      "locator": "37.  Photocopy of drawing (Location of original unknown) Joseph Comparetto, Delineator, Date unknown FIRST FLOOR PLAN",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "hudson-second-floor-38",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/nj0062/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "East stairs and the narrow vestibule lead into the larger square main hall. County clerk and other rooms occupy the perimeter, accessed from the principal hall and cross routes."
+        }
+      ]
+    },
+    {
+      "record_id": "hudson-inscription-9",
+      "artifact_id": "hudson-county-courthouse",
+      "title": "Hudson County Courthouse",
+      "creator": "Hugh Roberts, architect. 1906–10, Jersey City, New Jersey, United States. Courthouse; HABS NJ-841 photographs and copies of Joseph Comparetto’s undated existing-condition drawings.",
+      "source_url": "https://www.loc.gov/resource/hhh.nj0062.photos.113041p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nj/nj0000/nj0062/photos/113041pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 736
+      },
+      "locator": "9.  EXTERIOR, DETAIL IN RECESSED SECTION OF EAST FRONT ENTRANCE BAY, SHOWING LAST REMAINING INSCRIPTION (WINDOWS TO THE LEFT AND RIGHT REPLACE FORMER INSCRIPTIONS)",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "hudson-second-floor-38",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/nj0062/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture"
+          ],
+          "observation": "HABS close view isolates spaced carved capitals in a bounded panel. It occupies the space between Corinthian capitals, while the cornice repeats a stronger relief rhythm overhead."
+        }
+      ]
+    },
+    {
+      "record_id": "view-pa0944-5",
+      "artifact_id": "philadelphia-memorial-hall",
+      "title": "Memorial Hall, Philadelphia Centennial Exhibition",
+      "creator": "Herman J. Schwarzmann, architect. 1876, Philadelphia, Pennsylvania, United States. Exposition art gallery; HABS PA-1659 southeast survey photograph.",
+      "source_url": "https://www.loc.gov/resource/hhh.pa0944.photos.137671p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa0900/pa0944/photos/137671pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 753
+      },
+      "locator": "1.  GENERAL VIEW, FROM SOUTHEAST. THE FRONT FACADE FACES SOUTH",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/pa0944/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A three-arch entrance projects ahead of repeated gallery windows, with the domed center above it. The equestrian sculptures are separate objects in the approach rather than surface flourishes on every bay."
+        }
+      ]
+    },
+    {
+      "record_id": "view-pa2019-1",
+      "artifact_id": "mishler-theatre",
+      "title": "Mishler Theatre",
+      "creator": "Albert E. Westover, architect. Built 1905–06 and rebuilt after the 1906 fire, Altoona, Pennsylvania, United States. Theater; HABS PA-5512 survey photograph.",
+      "source_url": "https://www.loc.gov/resource/hhh.pa2019.photos.142271p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa2000/pa2019/photos/142271pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 827
+      },
+      "locator": "1.  PERSPECTIVE OF SOUTHEAST FRONT LOOKING NORTH-NORTHEAST",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/pa2019/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A rusticated lower level meets brick above. Columned arches, round openings and sculpture are densest over the central entrance group and nearly disappear at the plain upper edges."
+        }
+      ]
+    },
+    {
+      "record_id": "yakima-west-front-1",
+      "artifact_id": "yakima-post-office-courthouse",
+      "title": "Yakima U.S. Post Office and Courthouse",
+      "creator": "James Knox Taylor, Supervising Architect of the US Treasury. Opened 1912, Yakima, Washington, United States. Post office and courthouse; HABS WA-170 exterior and loading dock photography. GSA describes the architecture as Second Renaissance Revival, while HABS uses Beaux-Arts.",
+      "source_url": "https://www.loc.gov/resource/hhh.wa0198.photos.169642p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wa/wa0100/wa0198/photos/169642pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 813
+      },
+      "locator": "1.  WEST FRONT",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/wa0198/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Two equal stair and door groups sit away from dead center beneath one inscription and one repeated row of upper bays. The building has a ceremonial front without requiring a single central door."
+        }
+      ]
+    },
+    {
+      "record_id": "yakima-loading-dock-5",
+      "artifact_id": "yakima-post-office-courthouse",
+      "title": "Yakima U.S. Post Office and Courthouse",
+      "creator": "James Knox Taylor, Supervising Architect of the US Treasury. Opened 1912, Yakima, Washington, United States. Post office and courthouse; HABS WA-170 exterior and loading dock photography. GSA describes the architecture as Second Renaissance Revival, while HABS uses Beaux-Arts.",
+      "source_url": "https://www.loc.gov/resource/hhh.wa0198.photos.169646p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wa/wa0100/wa0198/photos/169646pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 814
+      },
+      "locator": "5.  FIRST FLOOR LOADING DOCK, NORTH SIDE",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "yakima-west-front-1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/wa0198/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The side loading dock is a long rectangular recess with plain brick and separately sized doors. The functional edge is far quieter than the public front."
+        }
+      ]
+    },
+    {
+      "record_id": "view-wv0104-3",
+      "artifact_id": "west-virginia-capitol",
+      "title": "West Virginia State Capitol",
+      "creator": "Cass Gilbert, architect, assisted by Cass Gilbert Jr. Completed 1932, Charleston, West Virginia, United States. Legislature and civic ensemble; HABS WV-217 survey photograph.",
+      "source_url": "https://www.loc.gov/resource/hhh.wv0104.photos.172946p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wv/wv0100/wv0104/photos/172946pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 740
+      },
+      "locator": "1. West Virginia State Capitol complex",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/wv0104/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The elevated photograph shows the approach, pool, portico and dome on one axis. Long lower office blocks sit to either side and reinforce the open civic forecourt."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2010718929-1",
+      "artifact_id": "providence-federal-courthouse",
+      "title": "Federal Building and U.S. Courthouse, Providence",
+      "creator": "Clarke & Howe, architects. 1904–08, Providence, Rhode Island, United States. Courthouse; Carol M. Highsmith Archive exterior detail.",
+      "source_url": "https://www.loc.gov/item/2010718929/",
+      "media_url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:02300:02346/full/pct:25/0/default.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Carol M. Highsmith, photographer, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1808,
+        "height": 1357
+      },
+      "locator": "Federal Building and U.S. Courthouse, Providence",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2010718929/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "Gray speckled stone in full sun has a matte grain. The wall joints turn radially into an arch and the repeated raised disks cast smaller shadows in the horizontal band above it."
+        }
+      ],
+      "appearance_samples": [
+        {
+          "x": 300,
+          "y": 420,
+          "patch_px": 5,
+          "mean_srgb": "#AEAFB1",
+          "origin": "top left of inspected JPEG"
+        },
+        {
+          "x": 700,
+          "y": 832,
+          "patch_px": 5,
+          "mean_srgb": "#42413D",
+          "origin": "top left of inspected JPEG"
+        }
+      ]
+    },
+    {
+      "record_id": "view-2019690633-1",
+      "artifact_id": "pennsylvania-capitol",
+      "title": "Pennsylvania State Capitol",
+      "creator": "Joseph Miller Huston, architect. 1902–06, Harrisburg, Pennsylvania, United States. State capitol; Carol M. Highsmith Archive view of the east approach.",
+      "source_url": "https://www.loc.gov/item/2019690633/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/58200/58209v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Carol M. Highsmith, photographer, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 542
+      },
+      "locator": "Pennsylvania State Capitol",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2019690633/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "In the photographed east approach, the central stair, fountain and green-and-gold dome align. Matching smaller green domes cap the side volumes above a quieter stone field."
+        }
+      ],
+      "appearance_samples": [
+        {
+          "x": 507,
+          "y": 155,
+          "patch_px": 5,
+          "mean_srgb": "#798048",
+          "origin": "top left of inspected JPEG"
+        }
+      ]
+    },
+    {
+      "record_id": "view-2014633948-1",
+      "artifact_id": "mclennan-county-courthouse",
+      "title": "McLennan County Courthouse",
+      "creator": "J. Riely Gordon, architect. 1902, Waco, Texas, United States. Courthouse; Carol M. Highsmith Archive exterior photograph.",
+      "source_url": "https://www.loc.gov/item/2014633948/",
+      "media_url": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:29700:29748/full/pct:25/0/default.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Carol M. Highsmith, photographer, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1228,
+        "height": 1612
+      },
+      "locator": "McLennan County Courthouse",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2014633948/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The tall stair flares at its base in broad masonry bands, then narrows to a portico. A pediment, columned drum, ribbed cupola and figure keep that public threshold readable as a single vertical grouping."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2014647644-1",
+      "artifact_id": "nypl-brite-bacon-study",
+      "title": "Brite & Bacon’s New York Public Library competition proposal",
+      "creator": "Brite & Bacon, architects. c. 1897, New York, New York, United States. Unbuilt entry; photomechanical print in the AIA/AAF Collection, Library of Congress. Retained as a different competition scheme outside the denominator.",
+      "source_url": "https://www.loc.gov/item/2014647644/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ds/06500/06528v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Brite & Bacon, architects; Heliotype Printing Co., publisher, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 560
+      },
+      "locator": "Brite & Bacon’s New York Public Library competition proposal",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2014647644/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The competition section stages successive changes of height from entry stair to the circular coffered reading room. The room rises above stacks. This is Brite & Bacon’s entry, separate from the built library by Carrère & Hastings."
+        }
+      ]
+    },
+    {
+      "record_id": "boston-plans-p1",
+      "artifact_id": "boston-mckim-library",
+      "title": "Boston Public Library, McKim Building",
+      "creator": "McKim, Mead & White, architects. Opened 1895, Boston, Massachusetts, United States. Central public library; historical plans and Boston Public Library Print Collection photographs cited by Boston’s historic structure report, plus Charles Pollock’s 1895 photograph.",
+      "source_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=36",
+      "media_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=36",
+      "collection": "City of Boston",
+      "reproduction_credit": "City of Boston historic structure report; historical plans reproduced as figure P-1.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1126,
+        "height": 1450
+      },
+      "locator": "Figure P-1",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Figure P-1",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=36",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Figure P-1 places the wide stair and entrance on one line with the court beyond. On the upper floors, the long Bates Hall sits crosswise along the front and the several surrounding room types differ."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2007682033-1",
+      "artifact_id": "boston-mckim-library",
+      "title": "Boston Public Library, McKim Building",
+      "creator": "McKim, Mead & White, architects. Opened 1895, Boston, Massachusetts, United States. Central public library; historical plans and Boston Public Library Print Collection photographs cited by Boston’s historic structure report, plus Charles Pollock’s 1895 photograph.",
+      "source_url": "https://www.loc.gov/item/2007682033/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/15400/15426v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Charles Pollock, photographer, 1895, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 822,
+        "height": 1024
+      },
+      "locator": "Boston Public Library, McKim Building",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "boston-plans-p1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2007682033/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "texture"
+          ],
+          "observation": "Light at the stair landing draws attention through successively smaller arcs beyond the dark first bay. The floor inlay sits within the threshold, not the circulation line itself."
+        }
+      ]
+    },
+    {
+      "record_id": "view-nya-09",
+      "artifact_id": "nypl-main",
+      "title": "New York Public Library, Central Building",
+      "creator": "Carrère & Hastings, architects. Opened 1911, New York, New York, United States. Central public library; 1915 Snead & Co. printed plan, 1911 trade journal photography and National Park Service nomination photographs.",
+      "source_url": "https://www.usmodernist.org/NYA/NYA-1911-05.pdf#page=9",
+      "media_url": "https://www.usmodernist.org/NYA/NYA-1911-05.pdf#page=9",
+      "collection": "USModernist",
+      "reproduction_credit": "The New York Architect, May 1911, reproduction digitized by USModernist, printed p. 73; photographers unconfirmed.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1013,
+        "height": 1550
+      },
+      "locator": "Fifth Avenue and west terrace photographs",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "nypl-third-floor-149",
+      "media_item": "Fifth Avenue and west terrace photographs",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.usmodernist.org/NYA/NYA-1911-05.pdf#page=9",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The close oblique photograph along Fifth Avenue shows continuous horizontal courses, a low balustrade and a projecting bay ending the long window rhythm. The paired west terrace photograph documents a deeper arch and interruption at the Bryant Memorial. Neither gives the complete frontal elevation."
+        }
+      ]
+    },
+    {
+      "record_id": "garnier-facade-4",
+      "artifact_id": "palais-garnier",
+      "title": "Palais Garnier",
+      "creator": "Charles Garnier, architect and book author. Opened 1875, Paris, France. Opera house; published atlas plates from Le Nouvel Opéra, issued 1878–81, Cité de l’architecture & du patrimoine, Musée des Monuments français.",
+      "source_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "media_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/img/03_THEME/01_GARNIER/4.jpg",
+      "collection": "Cité de l’architecture & du patrimoine",
+      "reproduction_credit": "Cité de l’architecture & du patrimoine / Musée des Monuments français digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1368,
+        "height": 965
+      },
+      "locator": "Façade principale",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Façade principale",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "texture"
+          ],
+          "observation": "The front elevation puts a large repeated arcade and paired column rhythm under a layered, sculpted center and flanking domed pavilions. Sculptural and framed zones carry decreasing scales of detail."
+        }
+      ]
+    },
+    {
+      "record_id": "garnier-plan-8",
+      "artifact_id": "palais-garnier",
+      "title": "Palais Garnier",
+      "creator": "Charles Garnier, architect and book author. Opened 1875, Paris, France. Opera house; published atlas plates from Le Nouvel Opéra, issued 1878–81, Cité de l’architecture & du patrimoine, Musée des Monuments français.",
+      "source_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "media_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/img/03_THEME/01_GARNIER/8.jpg",
+      "collection": "Cité de l’architecture & du patrimoine",
+      "reproduction_credit": "Cité de l’architecture & du patrimoine / Musée des Monuments français digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 928,
+        "height": 1400
+      },
+      "locator": "Plan du 1er étage",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "garnier-facade-4",
+      "media_item": "Plan du 1er étage",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The first-floor plan aligns the front foyer, stair volume, horseshoe auditorium and deep rectangular stage on a major axis. The flanking side pavilions and backstage rooms have independent circulation."
+        }
+      ]
+    },
+    {
+      "record_id": "garnier-section-12",
+      "artifact_id": "palais-garnier",
+      "title": "Palais Garnier",
+      "creator": "Charles Garnier, architect and book author. Opened 1875, Paris, France. Opera house; published atlas plates from Le Nouvel Opéra, issued 1878–81, Cité de l’architecture & du patrimoine, Musée des Monuments français.",
+      "source_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "media_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/img/03_THEME/01_GARNIER/12.jpg",
+      "collection": "Cité de l’architecture & du patrimoine",
+      "reproduction_credit": "Cité de l’architecture & du patrimoine / Musée des Monuments français digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1347,
+        "height": 973
+      },
+      "locator": "Coupe longitudinale",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "garnier-facade-4",
+      "media_item": "Coupe longitudinale",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The longitudinal section shows the stage tower, the rounded auditorium and the staircase and foyer as three distinct volumes under a unified silhouette."
+        }
+      ]
+    },
+    {
+      "record_id": "garnier-stair-24",
+      "artifact_id": "palais-garnier",
+      "title": "Palais Garnier",
+      "creator": "Charles Garnier, architect and book author. Opened 1875, Paris, France. Opera house; published atlas plates from Le Nouvel Opéra, issued 1878–81, Cité de l’architecture & du patrimoine, Musée des Monuments français.",
+      "source_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "media_url": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/img/03_THEME/01_GARNIER/24.jpg",
+      "collection": "Cité de l’architecture & du patrimoine",
+      "reproduction_credit": "Cité de l’architecture & du patrimoine / Musée des Monuments français digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1357,
+        "height": 964
+      },
+      "locator": "Grand escalier d’honneur",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "garnier-facade-4",
+      "media_item": "Grand escalier d’honneur",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://expositions-virtuelles.citedelarchitecture.fr/paris-d-haussmann/nouvel-opera.php",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Near the landing the two flights are connected by a dense band of relief and balusters. Figures and columns mark changes in level, with open arches around them keeping sightlines across the hall."
+        }
+      ]
+    },
+    {
+      "record_id": "petit-exhibition-ppgc28",
+      "artifact_id": "petit-palais",
+      "title": "Petit Palais",
+      "creator": "Charles Louis Girault, architect and designer, A. Gentil, printer of the elevation. 1900 Exposition Universelle, Paris, France. Museum; Petit Palais, Paris Musées collection PPGC24 and PPGC28, c. 1900, pencil-annotated elevation and tracing-paper plan.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/plan-schematique-de-l-etage-d-exposition",
+      "media_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppgc00028_001.jpg?itok=tFE6-UP8",
+      "collection": "Paris Musées",
+      "reproduction_credit": "Paris Musées digital reproduction, Petit Palais collection PPGC28.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2798,
+        "height": 2160
+      },
+      "locator": "PPGC28",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "media_item": "PPGC28",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/plan-schematique-de-l-etage-d-exposition",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The schematic exhibition-floor plan retains curving corner stairs and a peristyle around a semicircular interior garden. Galleries along the angled outer edges show several routes around a visible shared center. Portions along the bottom and lower right are missing."
+        }
+      ]
+    },
+    {
+      "record_id": "petit-rear-ppgc24",
+      "artifact_id": "petit-palais",
+      "title": "Petit Palais",
+      "creator": "Charles Louis Girault, architect and designer, A. Gentil, printer of the elevation. 1900 Exposition Universelle, Paris, France. Museum; Petit Palais, Paris Musées collection PPGC24 and PPGC28, c. 1900, pencil-annotated elevation and tracing-paper plan.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/petit-palais-des-beaux-arts-elevation-de-la-facade-posterieure",
+      "media_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/lpdp_26990-2.jpg?itok=X-pEFpJx",
+      "collection": "Paris Musées",
+      "reproduction_credit": "Paris Musées digital reproduction, Petit Palais collection PPGC24.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 3120,
+        "height": 2160
+      },
+      "locator": "PPGC24",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "petit-exhibition-ppgc28",
+      "media_item": "PPGC24",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/petit-palais-des-beaux-arts-elevation-de-la-facade-posterieure",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Annotated rear elevation identifies a modest center with one pediment and doorway beneath the projected central dome. The repetitive arched bays and rusticated basement give the outside continuity. Red annotations are evidence of design revision."
+        }
+      ]
+    },
+    {
+      "record_id": "grand-foundations-ppgc66",
+      "artifact_id": "grand-palais",
+      "title": "Grand Palais",
+      "creator": "Henri Deglane, Albert Louvet and Albert Thomas, architects, with Charles Girault coordinating. 1897–1900, Paris, France. Exposition hall; black-ink foundation drawing PPGC66 and graphite project elevation PPGC65, catalogued under Girault by Petit Palais, Paris Musées.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/grand-palais-plan-des-basses-fondations",
+      "media_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppgc00066_001.jpg?itok=nKKVQ2Bu",
+      "collection": "Paris Musées",
+      "reproduction_credit": "Paris Musées digital reproduction, Petit Palais collection PPGC66.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2994,
+        "height": 2160
+      },
+      "locator": "PPGC66",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "media_item": "PPGC66",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/grand-palais-plan-des-basses-fondations",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Foundation plan joins a wide, regular block to a rotated wing. The circular node at the oblique end keeps a local center on the rotated grid. This sheet describes foundations and cannot establish a visitor path."
+        }
+      ]
+    },
+    {
+      "record_id": "view-argentina",
+      "artifact_id": "buenos-aires-palacio-de-correos",
+      "title": "Palacio de Correos, Buenos Aires",
+      "creator": "Norbert Maillart, initial architect, with later revisions and works by Argentina’s Dirección de Arquitectura del Ministerio de Obras Públicas. Opened 1928, Buenos Aires, Argentina. Central post office, reopened as a cultural center in 2015. Argentina’s heritage record describes it as French academicism.",
+      "source_url": "https://www.argentina.gob.ar/palacio-libertad-centro-cultural-domingo-faustino-sarmiento-antiguo-palacio-de-correos",
+      "media_url": "https://www.argentina.gob.ar/sites/default/files/palaciodecorreoscnm.jpg",
+      "collection": "Argentina, Comisión Nacional de Monumentos",
+      "reproduction_credit": "Daniela Mac Adden, photographer, credited by Argentina’s Comisión Nacional de Monumentos.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 672,
+        "height": 1080
+      },
+      "locator": "Night photograph of the upper front",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.argentina.gob.ar/palacio-libertad-centro-cultural-domingo-faustino-sarmiento-antiguo-palacio-de-correos",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "texture"
+          ],
+          "observation": "The upper façade stages a horizontal institutional inscription over Corinthian columns. The central clock and framed roof opening mark another scale of orientation above it. Electric blue belongs to the photographed night lighting, and the view omits the street threshold."
+        }
+      ]
+    },
+    {
+      "record_id": "view-pa4067-2",
+      "artifact_id": "philadelphia-central-library",
+      "title": "Free Library of Philadelphia, Central Library",
+      "creator": "Horace Trumbauer and Julian Abele, architects. 1917–27, Philadelphia, Pennsylvania, United States. Central public library; HABS PA-6749 photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.pa4067.photos.573832p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa4000/pa4067/photos/573832pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 815
+      },
+      "locator": "SOUTH FRONT ELEVATION",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/pa4067/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A broad set-back colonnade and matching end pediments organize the long front. A lower series of arches contains the center entrance group without raising the middle roofline."
+        }
+      ]
+    },
+    {
+      "record_id": "view-pa4067-16",
+      "artifact_id": "philadelphia-central-library",
+      "title": "Free Library of Philadelphia, Central Library",
+      "creator": "Horace Trumbauer and Julian Abele, architects. 1917–27, Philadelphia, Pennsylvania, United States. Central public library; HABS PA-6749 photography.",
+      "source_url": "https://www.loc.gov/resource/hhh.pa4067.photos.573846p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa4000/pa4067/photos/573846pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 828
+      },
+      "locator": "ENTRANCE HALL, FIRST FLOOR, LOOKING NORTH",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-pa4067-2",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/pa4067/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "In the interior, a double rhythm of floor inlay and ceiling coffers establishes the axis toward a brightly lit central stair. Low displays occupy the sides."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2023707949-1",
+      "artifact_id": "detroit-main-library",
+      "title": "Detroit Public Library, Main Library",
+      "creator": "Cass Gilbert, architect. Study 1913; main building opened 1921, Detroit, Michigan, United States. Library; preliminary plan/elevation, period printed advertisement and Balthazar Korab Studios photograph in the Library of Congress.",
+      "source_url": "https://www.loc.gov/item/2023707949/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ade/2a02000/2a02700/2a02724v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Cass Gilbert, architect, Library of Congress digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 666,
+        "height": 1024
+      },
+      "locator": "Detroit Public Library, Main Library",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2023707949/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The 1913 sketch places a dominant back band and a smaller central grouping on a common line. The sketched symmetrical front aligns both axes even though the detail of interior room use is unresolved."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2020714728-1",
+      "artifact_id": "detroit-main-library",
+      "title": "Detroit Public Library, Main Library",
+      "creator": "Cass Gilbert, architect. Study 1913; main building opened 1921, Detroit, Michigan, United States. Library; preliminary plan/elevation, period printed advertisement and Balthazar Korab Studios photograph in the Library of Congress.",
+      "source_url": "https://www.loc.gov/item/2020714728/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ppem/00800/00893v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Balthazar Korab Studios, photographer, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 683
+      },
+      "locator": "Detroit Public Library, Main Library",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-2023707949-1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication. For information see: \"Balthazar Korab collection,\"",
+      "rights_source": "https://www.loc.gov/item/2020714728/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "The pale exterior makes deep repeated upper arches cast strong shadows above a smaller rectangular entrance with an ornamental frame. The effect does not require a significant roof projection."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2014647618-1",
+      "artifact_id": "detroit-main-library",
+      "title": "Detroit Public Library, Main Library",
+      "creator": "Cass Gilbert, architect. Study 1913; main building opened 1921, Detroit, Michigan, United States. Library; preliminary plan/elevation, period printed advertisement and Balthazar Korab Studios photograph in the Library of Congress.",
+      "source_url": "https://www.loc.gov/item/2014647618/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ds/06500/06560v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Berry Brothers printed advertisement, Library of Congress digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 727
+      },
+      "locator": "Detroit Public Library, Main Library",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-2023707949-1",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2014647618/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The period advertising card shows the high window rhythm carried through the corner and an even rusticated base. The foreground and sky colors belong to a printed advertisement, not to a calibrated survey of paint or materials."
+        }
+      ]
+    },
+    {
+      "record_id": "view-jefferson-front",
+      "artifact_id": "jefferson-building",
+      "title": "Library of Congress, Thomas Jefferson Building",
+      "creator": "John L. Smithmeyer and Paul J. Pelz, architects of the study. Completed in 1897 under Edward Pearce Casey following the work of Smithmeyer, Pelz and engineer Thomas Lincoln Casey, Washington, DC, United States. Federal library; early plan and 2007 Carol M. Highsmith contemporary photograph.",
+      "source_url": "https://www.loc.gov/item/2007684221/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/01900/01921v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Carol M. Highsmith, photographer, 2007, Library of Congress.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 577
+      },
+      "locator": "West entrance photograph, 2007",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-2022642651-1",
+      "handling": "Link and describe only; no archival reproduction published. Library of Congress reports no known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2007684221/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A single broad flight reaches three recessed arches. Upper columns and sculptural busts sit on a common balcony line above the entry group. The photograph documents the west entrance detail as seen in 2007."
+        }
+      ]
+    },
+    {
+      "record_id": "view-2007682659-1",
+      "artifact_id": "nypl-67th-street-branch",
+      "title": "New York Public Library, 67th Street Branch",
+      "creator": "Babb, Cook & Willard, architects. 1905, New York, New York, United States. Branch library; Architectural Record halftone held at the Library of Congress. Historic Districts Council classifies this example as Italian Renaissance Revival; used as a comparator.",
+      "source_url": "https://www.loc.gov/item/2007682659/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/15500/15556v.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "Architectural Record, March 1905, p. 240, original publisher, Library of Congress digital reproduction.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 721,
+        "height": 1024
+      },
+      "locator": "New York Public Library, 67th Street Branch",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/2007682659/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Three evenly set ground-floor arches and a continuous inscription fit a narrow lot. The rightmost arch is the door and the others are windows, despite their shared surround and height."
+        }
+      ]
+    },
+    {
+      "record_id": "view-ny1161-1",
+      "artifact_id": "new-york-city-hall",
+      "title": "New York City Hall",
+      "creator": "Joseph François Mangin and John McComb Jr., architects. In government use from 1812, New York, New York, United States. City hall; HABS NY-234 photographs, Federal-style comparator.",
+      "source_url": "https://www.loc.gov/resource/hhh.ny1161.photos.120568p",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ny/ny1100/ny1161/photos/120568pv.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1024,
+        "height": 662
+      },
+      "locator": "1.  South (main) elevation, from southeast",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "new-york-federal-stair-6",
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+      "rights_source": "https://www.loc.gov/item/ny1161/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The earlier Federal hall has a central portico and cupola, shallow projecting wings and repeated arched openings. The historic style boundary cannot be diagnosed by silhouette, cupola or a centered doorway alone."
+        }
+      ]
+    },
+    {
+      "record_id": "boston-dartmouth-e38",
+      "artifact_id": "boston-mckim-library",
+      "title": "Boston Public Library, McKim Building",
+      "creator": "McKim, Mead & White, architects. Opened 1895, Boston, Massachusetts, United States. Central public library; historical plans and Boston Public Library Print Collection photographs cited by Boston’s historic structure report, plus Charles Pollock’s 1895 photograph.",
+      "source_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=46",
+      "media_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=46",
+      "collection": "City of Boston",
+      "reproduction_credit": "Boston Public Library Print Collection photograph reproduced by the city as figure E-38.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1011,
+        "height": 1300
+      },
+      "locator": "Figure E-38",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "boston-plans-p1",
+      "media_item": "Figure E-38",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=46",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Three deep entrance arches stand on a continuous low platform. Relief panels repeat immediately above, while the surrounding masonry courses continue across the full opening group."
+        }
+      ]
+    },
+    {
+      "record_id": "boston-boylston-e40",
+      "artifact_id": "boston-mckim-library",
+      "title": "Boston Public Library, McKim Building",
+      "creator": "McKim, Mead & White, architects. Opened 1895, Boston, Massachusetts, United States. Central public library; historical plans and Boston Public Library Print Collection photographs cited by Boston’s historic structure report, plus Charles Pollock’s 1895 photograph.",
+      "source_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=47",
+      "media_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=47",
+      "collection": "City of Boston",
+      "reproduction_credit": "Boston Public Library Print Collection photograph reproduced by the city as figure E-40.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1015,
+        "height": 1300
+      },
+      "locator": "Figure E-40",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "boston-plans-p1",
+      "media_item": "Figure E-40",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=47",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The Boylston Street driveway uses the same three-arch order at a separate side entrance. The report identifies the photograph as the original arrangement before the porte cochère was enclosed."
+        }
+      ]
+    },
+    {
+      "record_id": "boston-court-e49",
+      "artifact_id": "boston-mckim-library",
+      "title": "Boston Public Library, McKim Building",
+      "creator": "McKim, Mead & White, architects. Opened 1895, Boston, Massachusetts, United States. Central public library; historical plans and Boston Public Library Print Collection photographs cited by Boston’s historic structure report, plus Charles Pollock’s 1895 photograph.",
+      "source_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=48",
+      "media_url": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=48",
+      "collection": "City of Boston",
+      "reproduction_credit": "Boston Public Library Print Collection photograph reproduced by the city as figure E-49.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1012,
+        "height": 1300
+      },
+      "locator": "Figure E-49",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "boston-plans-p1",
+      "media_item": "Figure E-49",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf#page=48",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The open court remains framed by repeated ground arches and matching window bays. The dark column rhythm separates the sheltered edge and the unroofed center."
+        }
+      ]
+    },
+    {
+      "record_id": "nypl-fifth-avenue-1",
+      "artifact_id": "nypl-main",
+      "title": "New York Public Library, Central Building",
+      "creator": "Carrère & Hastings, architects. Opened 1911, New York, New York, United States. Central public library; 1915 Snead & Co. printed plan, 1911 trade journal photography and National Park Service nomination photographs.",
+      "source_url": "https://npgallery.nps.gov/NRHP/AssetDetail/8a7fd76a-d0a0-445c-8300-f803dca50a8c",
+      "media_url": "https://npgallery.nps.gov/GetAsset/8a7fd76a-d0a0-445c-8300-f803dca50a8c#page=1",
+      "collection": "National Park Service",
+      "reproduction_credit": "National Register of Historic Places, National Park Service; photographer not identified on image.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1300,
+        "height": 918
+      },
+      "locator": "Fifth Avenue entrance",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "nypl-third-floor-149",
+      "media_item": "Fifth Avenue entrance",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://npgallery.nps.gov/NRHP/AssetDetail/8a7fd76a-d0a0-445c-8300-f803dca50a8c",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The Fifth Avenue front dedicates one large field to the three recessed doorways, continuous platform and inscription. A raised central gable and statues identify the group before smaller details are legible."
+        }
+      ]
+    },
+    {
+      "record_id": "nypl-bryant-park-3",
+      "artifact_id": "nypl-main",
+      "title": "New York Public Library, Central Building",
+      "creator": "Carrère & Hastings, architects. Opened 1911, New York, New York, United States. Central public library; 1915 Snead & Co. printed plan, 1911 trade journal photography and National Park Service nomination photographs.",
+      "source_url": "https://npgallery.nps.gov/NRHP/AssetDetail/8a7fd76a-d0a0-445c-8300-f803dca50a8c",
+      "media_url": "https://npgallery.nps.gov/GetAsset/8a7fd76a-d0a0-445c-8300-f803dca50a8c#page=3",
+      "collection": "National Park Service",
+      "reproduction_credit": "National Register of Historic Places, National Park Service; photographer not identified on image.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1300,
+        "height": 922
+      },
+      "locator": "Bryant Park elevation",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "nypl-third-floor-149",
+      "media_item": "Bryant Park elevation",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://npgallery.nps.gov/NRHP/AssetDetail/8a7fd76a-d0a0-445c-8300-f803dca50a8c",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "From Bryant Park, tall narrow openings for the stack stories are grouped below the broad arches of the reading level. The vertical hierarchy reflects internal uses."
+        }
+      ]
+    },
+    {
+      "record_id": "view-toronto-city-002",
+      "artifact_id": "toronto-union-station",
+      "title": "Toronto Union Station",
+      "creator": "G. A. Ross, R. H. Macdonald, Hugh Jones and John M. Lyle, architects. 1914–27, Toronto, Ontario, Canada. Railway station; City of Toronto Front Street revitalization report photograph and Parks Canada designation.",
+      "source_url": "https://www.pc.gc.ca/apps/dfhd/page_hrs_eng.aspx?id=1984",
+      "media_url": "https://www.toronto.ca/legdocs/mmis/2007/pg/bgrd/backgroundfile-5881.pdf#page=2",
+      "collection": "City of Toronto",
+      "reproduction_credit": "City of Toronto report, Front Street and Union Station image. Photographer unconfirmed.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1700,
+        "height": 1314
+      },
+      "locator": "Front Street and Union Station",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Front Street and Union Station",
+      "media_mime": "application/pdf",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.pc.gc.ca/apps/dfhd/page_hrs_eng.aspx?id=1984",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "From Front Street, the railway inscription runs continuously over tall columns. The close view also shows the relative size difference between the public name, the pedestrian frontage and a separate street-level clock."
+        }
+      ]
+    },
+    {
+      "record_id": "view-winnipeg-front",
+      "artifact_id": "winnipeg-union-station",
+      "title": "Winnipeg Union Station",
+      "creator": "Warren & Wetmore, architects. 1908–11, Winnipeg, Manitoba, Canada. Railway station; Manitoba Historical Society photography and Parks Canada designation.",
+      "source_url": "https://www.mhs.mb.ca/docs/sites/unionstation.shtml",
+      "media_url": "https://www.mhs.mb.ca/docs/sites/images/unionstation8.jpg",
+      "collection": "Manitoba Historical Society",
+      "reproduction_credit": "George Penner, photographer, 1995, Manitoba Historical Society.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 600,
+        "height": 400
+      },
+      "locator": "Aerial photograph, 1995",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.mhs.mb.ca/docs/sites/unionstation.shtml",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The 1995 aerial shows the domed central bay and large entry arch from above, the smaller side window rhythm and a long, low rail edge behind the head house."
+        }
+      ]
+    },
+    {
+      "record_id": "view-winnipeg-rotunda",
+      "artifact_id": "winnipeg-union-station",
+      "title": "Winnipeg Union Station",
+      "creator": "Warren & Wetmore, architects. 1908–11, Winnipeg, Manitoba, Canada. Railway station; Manitoba Historical Society photography and Parks Canada designation.",
+      "source_url": "https://www.mhs.mb.ca/docs/sites/unionstation.shtml",
+      "media_url": "https://www.mhs.mb.ca/docs/sites/images/unionstation6.jpg",
+      "collection": "Manitoba Historical Society",
+      "reproduction_credit": "Gordon Goldsborough, photographer, August 2021, Manitoba Historical Society.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 600,
+        "height": 400
+      },
+      "locator": "Rotunda photograph, August 2021",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "view-winnipeg-front",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.mhs.mb.ca/docs/sites/unionstation.shtml",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The interior photograph shows broad pale ribs separating deep blue-green panels over a row of doorways, with a different scale of wayfinding on the station fascia. The image records its photographed state only."
+        }
+      ],
+      "appearance_samples": [
+        {
+          "x": 312,
+          "y": 80,
+          "patch_px": 5,
+          "mean_srgb": "#19282B",
+          "origin": "top left of inspected JPEG"
+        }
+      ]
+    },
+    {
+      "record_id": "view-95860800-1",
+      "artifact_id": "alexander-hamilton-custom-house-sketch",
+      "title": "Alexander Hamilton U.S. Custom House sketch",
+      "creator": "Cass Gilbert, architect. New York, New York, United States. Library of Congress Cass Gilbert Papers.",
+      "source_url": "https://www.loc.gov/item/95860800/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/ade/2a02000/2a02900/2a02966r.jpg",
+      "collection": "Library of Congress",
+      "reproduction_credit": "HABS or HAER survey reproduction, Library of Congress. See catalog caption for available individual credit.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 640,
+        "height": 419
+      },
+      "locator": "Alexander Hamilton U.S. Custom House sketch",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and describe only; no archival reproduction published. No known restrictions on publication.",
+      "rights_source": "https://www.loc.gov/item/95860800/",
+      "rights_checked": "2026-12-08",
+      "reason": "The 640 × 419 digital surrogate is too faint to resolve useful interior or entry relationships.",
+      "observations": []
+    },
+    {
+      "record_id": "view-grand-facade",
+      "artifact_id": "grand-palais",
+      "title": "Grand Palais: project elevation PPGC65",
+      "creator": "Henri Deglane, Albert Louvet and Albert Thomas, architects, with Charles Girault coordinating. 1897–1900, Paris, France. Exposition hall; black-ink foundation drawing PPGC66 and graphite project elevation PPGC65, catalogued under Girault by Petit Palais, Paris Musées.",
+      "source_url": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/projet-d-elevation-du-grand-palais",
+      "media_url": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/PPA/aze_ppgc00065_001.jpg?itok=nuDgDfXO",
+      "collection": "Paris Musées",
+      "reproduction_credit": "Paris Musées digital reproduction, Petit Palais collection PPGC65.",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 3217,
+        "height": 2160
+      },
+      "locator": "PPGC65",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "duplicate_of": "grand-foundations-ppgc66",
+      "media_item": "PPGC65",
+      "handling": "Link and describe only; no archival reproduction published. Reuse terms for this reproduction have not been verified for display, derivatives, or redistribution.",
+      "rights_source": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/projet-d-elevation-du-grand-palais",
+      "rights_checked": "2026-12-08",
+      "reason": "The graphite elevation is too faint and damaged for detailed support, even on the complete 3217 × 2160 surrogate.",
+      "observations": []
+    }
+  ]
+}

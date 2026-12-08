@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find your permit counter | Linden City Hall</title>
+  <style>
+    :root {
+      color: #2d2a24;
+      background: #f5f1e9;
+      font: 100%/1.5 system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #273d31; text-underline-offset: .17em; }
+    :focus-visible { outline: .2rem solid #273d31; outline-offset: .16rem; }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 1.55rem + 2.4vw, 3.75rem); margin: .45em 0 .3em; }
+    h2 { font-size: 1.55rem; margin: 0 0 .35em; }
+    p { margin: .5em 0; }
+    main, .city-name { max-width: 65rem; margin: auto; padding-inline: 1rem; }
+    .masthead { border-block: .25rem solid #6d6559; }
+    .city-name { padding-block: .6em; font-family: Georgia, serif; letter-spacing: .075em; }
+    .approach { max-width: 48rem; margin: auto; padding: 2.4rem .75rem 2rem; text-align: center; }
+    .entrances {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .75rem;
+      margin-top: 1.35rem;
+    }
+    .entrances a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: .45em .8em;
+      border: 2px solid #617164;
+    }
+    .services {
+      padding: 1.2rem 1rem 1.35rem;
+      background: #fffcf6;
+      border: 1px solid #817666;
+      border-top: .35rem double #595043;
+    }
+    .services h2 { text-align: center; }
+    .destinations {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .75rem;
+      max-width: 55rem;
+      margin: 1rem auto 0;
+      padding: 0;
+      list-style: none;
+    }
+    .destinations a {
+      display: block;
+      height: 100%;
+      min-height: 2.75rem;
+      padding: .75em;
+      border: 1px solid #8a8273;
+    }
+    .counter {
+      margin-block: 1.4rem;
+      padding: 1rem 0 .65rem;
+      border-top: 1px solid #8a8273;
+      scroll-margin-block: .5rem;
+    }
+    .counter strong { display: block; }
+    .jump {
+      position: absolute;
+      inset: .3rem auto auto 1rem;
+      transform: translateY(-250%);
+      background: white;
+      padding: .4em .75em;
+    }
+    .jump:focus { transform: none; }
+    @media (max-width: 40rem) {
+      .approach { padding-inline: 0; }
+      .entrances a { flex-basis: 100%; }
+      .destinations { grid-template-columns: 1fr; }
+    }
+  </style>
+  <header class="masthead">
+    <a class="jump" href="#counter-directory">Skip to the counter directory</a>
+    <p class="city-name">Linden City Hall</p>
+  </header>
+  <main>
+    <section class="approach" aria-labelledby="page-title">
+      <h1 id="page-title">Find your permit counter</h1>
+      <p>Check what to bring before you visit.</p>
+      <nav class="entrances" aria-label="Routes to the permit hall">
+        <a href="#front-entrance">Front entrance directions</a>
+        <a href="#step-free-entrance">Step-free entrance directions</a>
+      </nav>
+    </section>
+
+    <nav id="counter-directory" class="services" aria-labelledby="directory-title" tabindex="-1">
+      <h2 id="directory-title">Permit counter directory</h2>
+      <ul class="destinations" role="list">
+        <li><a href="#building-permits">Building and residential alteration permits</a></li>
+        <li><a href="#street-use">Street and sidewalk use permits</a></li>
+        <li><a href="#records">Permit records and copies</a></li>
+      </ul>
+    </nav>
+
+    <section id="building-permits" class="counter" aria-labelledby="building-title" tabindex="-1">
+      <h2 id="building-title">Building and residential alteration permits</h2>
+      <p><strong>Counter B · Ground floor</strong>Bring your application and two copies of the floor plan.</p>
+    </section>
+    <section id="street-use" class="counter" aria-labelledby="street-title" tabindex="-1">
+      <h2 id="street-title">Street and sidewalk use permits</h2>
+      <p><strong>Counter C · Ground floor</strong>Bring the site address, dates and a sketch of the area you need.</p>
+    </section>
+    <section id="records" class="counter" aria-labelledby="records-title" tabindex="-1">
+      <h2 id="records-title">Permit records and copies</h2>
+      <p><strong>Counter D · Ground floor</strong>Bring the property address or permit number.</p>
+    </section>
+
+    <section id="front-entrance" class="counter" aria-labelledby="front-title" tabindex="-1">
+      <h2 id="front-title">Front entrance directions</h2>
+      <p>Enter from Library Square. Pass the information desk to reach the ground-floor permit hall.</p>
+      <p><a href="#counter-directory">Go to the counter directory</a></p>
+    </section>
+    <section id="step-free-entrance" class="counter" aria-labelledby="step-free-title" tabindex="-1">
+      <h2 id="step-free-title">Step-free entrance directions</h2>
+      <p>Enter from Garden Street. Follow the level corridor to the same ground-floor permit hall.</p>
+      <p><a href="#counter-directory">Go to the counter directory</a></p>
+    </section>
+  </main>
+</html>
