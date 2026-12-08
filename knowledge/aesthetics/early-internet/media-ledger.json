@@ -1,0 +1,1029 @@
+{
+  "media": [
+    {
+      "record_id": "hall-view",
+      "artifact_id": "hall",
+      "title": "Justin’s Home Page",
+      "creator": "Justin Hall, Swarthmore, Pennsylvania, USA",
+      "original_host": "Dorm-room MacHTTP server",
+      "date_basis": "1994-01-27 creator-identified text and media in a later Links.net wrapper.",
+      "source_url": "https://www.links.net/vita/web/start/original.html",
+      "media_url": "https://www.links.net/vita/web/start/original.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "Serif headings and horizontal rules organize extended first-person writing; ordinary named links appear in paragraphs instead of one fixed menu."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "Recommended destinations have descriptions and sit beside material about making the site and using the web."
+        }
+      ]
+    },
+    {
+      "record_id": "bruce-view",
+      "artifact_id": "bruce",
+      "title": "Bruce’s Home Page",
+      "creator": "Ganesh Kumar Bangah, writing as Bruce, Johor Bahru, Malaysia",
+      "original_host": "GeoCities",
+      "date_basis": "Archive metadata dates the update to 1995-09-30.",
+      "source_url": "https://blog.geocities.institute/archives/7175",
+      "media_url": "https://blog.geocities.institute/wp-content/uploads/68d826c36c5e069628a3fa471e7502d7c5d43412.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "A white page and large italic serif welcome leave room for bright cyan and striped raster rules; circular marks lead the short list."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "The visible contents offer the Malaysian Jaring server and a personally phrased Microsoft link. The offer of more after exams is explicit."
+        }
+      ],
+      "resolution": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "record_id": "allen-view",
+      "artifact_id": "allen",
+      "title": "Al’s Place Entranceway",
+      "creator": "Allen C. Huffman, USA",
+      "original_host": "GeoCities",
+      "date_basis": "Wayback capture 1999-02-02 UTC; Huffman estimates that this entrance version reflects his 1997 move.",
+      "source_url": "https://parkhopping.com/2019/11/25/my-original-web-site-in-1997/",
+      "media_url": "https://web.archive.org/web/19990202065140/http://www.geocities.com/SiliconValley/1842/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type"
+          ],
+          "observation": "Black background, white serif text and blue underlines survive in the replay without usable page images."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Four blocks start with destination text followed by an explanation, including separate theme park and personal topics."
+        }
+      ]
+    },
+    {
+      "record_id": "imes-view",
+      "artifact_id": "imes",
+      "title": "Homepage of Rob Imes",
+      "creator": "Rob Imes, keeper",
+      "original_host": "Tripod",
+      "date_basis": "Wayback capture 2001-06-26; homepage carries an April 25, 2001 update.",
+      "source_url": "https://robimes.blogspot.com/2026/07/reconstructing-my-old-tripod-website.html?m=1",
+      "media_url": "https://web.archive.org/web/20010626112613/http://rimes12.tripod.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "A centered navy serif greeting sits over a pale yellow field; the first-person update and bright underlined contents are set lower and flush left."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The contents jump from crossover music and comics to a journal, writing library and links, with comments describing changes. The introduction refers to a drawing missing in replay."
+        }
+      ]
+    },
+    {
+      "record_id": "dragon-view",
+      "artifact_id": "dragon",
+      "title": "Dragons",
+      "creator": "Angelfire az/dragonflight keeper, name unverified",
+      "original_host": "Angelfire",
+      "date_basis": "2000-11-10 replay contains keeper updates dated from January 1999 through August 2000.",
+      "source_url": "https://web.archive.org/web/20001110122800/http://www.angelfire.com/az/dragonflight/",
+      "media_url": "https://web.archive.org/web/20001110122800/http://www.angelfire.com/az/dragonflight/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "White centered serif prose against black gives way to a dungeon-themed group of gallery, history and reading links; several graphics are missing."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "The keeper recommends a friend's page and specific books alongside collecting and gallery notes. The archived handle in a quoted email belongs to that correspondent; keeper identity is unknown."
+        }
+      ]
+    },
+    {
+      "record_id": "lisa-view",
+      "artifact_id": "lisa",
+      "title": "Bloom Where You’re Planted",
+      "creator": "Lisa, keeper as credited in the site log",
+      "original_host": "GeoCities",
+      "date_basis": "The keeper’s log dates linked sections and updates to 1998–99, with later edits through 2007. Exact date of mirrored landing page unknown.",
+      "source_url": "https://www.oocities.org/HotSprings/Spa/8183/whatsnew.html",
+      "media_url": "https://www.oocities.org/HotSprings/Spa/8183/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "A lavender field carries centered pale text, a beveled flower square, thin metallic-looking bars and a rose GIF."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A footer directory groups personal support pages, thematic links, several kinds of rings, updates, and separate guestbook reading and signing destinations."
+        }
+      ],
+      "states": [
+        "Activate Are You Happy??; the archived content frame opens a first-person essay titled Are you happy?."
+      ]
+    },
+    {
+      "record_id": "lisa-updates",
+      "artifact_id": "lisa",
+      "title": "What's New Here",
+      "creator": "Lisa, keeper as credited in the site log",
+      "original_host": "GeoCities",
+      "date_basis": "The keeper’s log dates linked sections and updates to 1998–99, with later edits through 2007. Exact date of mirrored landing page unknown.",
+      "source_url": "https://www.oocities.org/HotSprings/Spa/8183/whatsnew.html",
+      "media_url": "https://www.oocities.org/HotSprings/Spa/8183/whatsnew.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "duplicate_of": "lisa-view",
+      "source_verified": true,
+      "detail_legible": true,
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "A balloon tile and decorative separators accompany dated edits to guestbook links, webrings and individual pages."
+        }
+      ],
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified."
+    },
+    {
+      "record_id": "skye-view",
+      "artifact_id": "skye",
+      "title": "Skye Creations",
+      "creator": "Skye Creations, keeper’s site credit",
+      "original_host": "GeoCities",
+      "date_basis": "Mirrored homepage displays a 1999–2000 copyright.",
+      "source_url": "https://www.oocities.org/zenskye.geo/index.html",
+      "media_url": "https://www.oocities.org/zenskye.geo/index.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "White square outline on charcoal bounds a welcome image, tiny letter-spaced columns and a narrow left compartment."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Family and pet pages, affiliations, site map and guestbook have distinct groups; several link targets name other GeoCities neighborhoods."
+        }
+      ]
+    },
+    {
+      "record_id": "tim-view",
+      "artifact_id": "tim",
+      "title": "Tim Rivera’s Home Page",
+      "creator": "Tim Rivera, writing after moving to Puerto Rico",
+      "original_host": "GeoCities",
+      "date_basis": "Homepage marks itself last modified on 1998-07-01.",
+      "source_url": "https://www.oocities.org/southbeach/pier/1409/",
+      "media_url": "https://www.oocities.org/southbeach/pier/1409/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "motion"
+          ],
+          "observation": "An upbeat welcome and black names sit on a tiled marble texture; a small red-on-black welcome animation occupies a separate rectangular area."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A short welcome explains purpose and authorship. Named links to the keeper’s hobbies, places lived and recommended sites have plain-language explanations."
+        }
+      ],
+      "states": [
+        "Activate My Hobbies and Interests; hobbies.htm opens with that heading and a keeper’s introduction in the mirror’s content frame."
+      ]
+    },
+    {
+      "record_id": "glassey-view",
+      "artifact_id": "glassey",
+      "title": "Blaster TeLetype Home Page",
+      "creator": "Rob Glassey (G0VTQ), keeper and software author",
+      "original_host": "GeoCities",
+      "date_basis": "Homepage labels the main update 1998-11-11; one contents item carries 1999-04-19.",
+      "source_url": "https://www.oocities.org/siliconvalley/heights/4477/",
+      "media_url": "https://www.oocities.org/siliconvalley/heights/4477/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "shape"
+          ],
+          "observation": "A red serif title, short textured dividers and red circular bullets frame an otherwise plain long document. A contents link names a version, topic or file and may carry a date."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "Program help, technical download links, other hobby sites and a labeled Amateur Radio Webring run through the same page. The visible ring control records intended affiliation."
+        }
+      ]
+    },
+    {
+      "record_id": "derek-view",
+      "artifact_id": "derek",
+      "title": "Derek DeArment’s Home Page",
+      "creator": "Derek DeArment, keeper",
+      "original_host": "GeoCities",
+      "date_basis": "Preserved page carries a 1998 copyright.",
+      "source_url": "https://www.oocities.org/area51/labyrinth/4984/",
+      "media_url": "https://www.oocities.org/area51/labyrinth/4984/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "Deep navy repeat texture sits behind white centered serif text. A dark graphic masthead and small construction sign preface the introduction."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "First-person introduction gives way to a list of friends’ sites with relationship notes, including author-chosen paths to Angelfire and a personal site hosted at Auburn."
+        }
+      ]
+    },
+    {
+      "record_id": "nh-view",
+      "artifact_id": "nh",
+      "title": "NH’s Home Page in GeoCities",
+      "creator": "NH, Kawasaki, Japan, as signed",
+      "original_host": "GeoCities",
+      "date_basis": "The dated 1998-03-15 footer and © 1998 survive alongside later archive-domain substitutions.",
+      "source_url": "https://www.oocities.org/tokyo/towers/4805/index2.html",
+      "media_url": "https://www.oocities.org/tokyo/towers/4805/index2.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "Lime underlined destinations flank an oversized red perspective wordmark and blue water scene. Small yellow disks punctuate opposite sides."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The keeper splits links for Japan and East Africa from puzzles, guests and comments. The mirror retains Tripod destinations and the keeper’s browser and plug-in notes."
+        }
+      ]
+    },
+    {
+      "record_id": "ann-view",
+      "artifact_id": "ann",
+      "title": "Cute Boy Site",
+      "creator": "Anneli, fan-site keeper",
+      "original_host": "GeoCities",
+      "date_basis": "Mirrored copyright 1998; project metadata gives 1998-02-22 as last modified.",
+      "source_url": "https://oneterabyteofkilobyteage.tumblr.com/post/57241197370/original-url",
+      "media_url": "https://www.oocities.org/Hollywood/Theater/1048/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "Purple raster title and green sans headings on a repeating starfield sit beside two small fireworks images."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Month-labeled editorial picks, a voting link, cool links and fan awards make this a maintained interest page; a visible voting affordance alone does not verify submission."
+        }
+      ],
+      "states": [
+        "Activate the cool-links anchor; links.html opens with a keeper’s welcome and a Music Links group."
+      ]
+    },
+    {
+      "record_id": "bobby-view",
+      "artifact_id": "bobby",
+      "title": "Bobby’s Web Space",
+      "creator": "Bobby, London, England, as introduced",
+      "original_host": "GeoCities",
+      "date_basis": "Project metadata gives 1998-09-16 as last modified.",
+      "source_url": "https://oneterabyteofkilobyteage.tumblr.com/post/72192098002/original-url",
+      "media_url": "https://www.oocities.org/tokyo/3269/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type"
+          ],
+          "observation": "Repeated clouds surround a central portrait; the large serif title grades from dark red letters to pastel red."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "First-person text locates the keeper in London and explains the Philippines connection. Photos, a pair of destination links and guestbook controls follow."
+        }
+      ]
+    },
+    {
+      "record_id": "kylie-view",
+      "artifact_id": "kylie",
+      "title": "Kylie’s Home-Dog Page",
+      "creator": "Keeper writes in Kylie’s voice; adult web author unconfirmed in the inspected view",
+      "original_host": "GeoCities",
+      "date_basis": "Project metadata gives 2002-10-08 as last modified.",
+      "source_url": "https://blog.geocities.institute/archives/7196",
+      "media_url": "https://blog.geocities.institute/wp-content/uploads/1_tumblr_1d905b43c3a92e2684766368cd28a8e6_b1b8d898_1280.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type",
+            "shape"
+          ],
+          "observation": "Cyan across a multicolor bone tile, overlapping green and pink roundels, and a large black shadowed welcome identify a dog’s page before the body links."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "The first-person persona and breed link take up the opening portion of the page. Archive article documents a sound; the still yields no timing."
+        }
+      ],
+      "resolution": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "record_id": "masanii-view",
+      "artifact_id": "masanii",
+      "title": "まーくんのホームページ",
+      "creator": "Masa.Nii., keeper as credited, Japan",
+      "original_host": "Biglobe",
+      "date_basis": "Started 1996-08-30 per page; surviving 2006 update retains dated 1997–2002 contents. Frame implementation is observed in the later version.",
+      "source_url": "https://www5a.biglobe.ne.jp/~masanii/",
+      "media_url": "https://www5a.biglobe.ne.jp/~masanii/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "type",
+            "shape"
+          ],
+          "observation": "Repeating textured paper backs both panes. The left frame combines text links and dated sections with small raster markers."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The 218px left index and footer survive movement from the visitor notice to the car-name article in the 776px right content frame."
+        }
+      ],
+      "states": [
+        "At 1000×760, the left contents frame and homepage notice are visible.",
+        "Activating 車名の由来 loads shamei.htm in Frame2. The outer URL and contents and footer frame URLs stay fixed."
+      ]
+    },
+    {
+      "record_id": "toilet-view",
+      "artifact_id": "toilet",
+      "title": "東京トイレマップ",
+      "creator": "林 雄司 (Yūji Hayashi), maker as credited, Japan",
+      "original_host": "ASAHI Net",
+      "date_basis": "Keeper dates work 1996–2010 and marks the older catalog below the 2010 correction as information from before 1998.",
+      "source_url": "https://www.asahi-net.or.jp/~AD8Y-HYS/index.htm",
+      "media_url": "https://www.asahi-net.or.jp/~AD8Y-HYS/index.htm",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "Pale yellow background and blue underlined entries surround a photo title with hand-painted vertical red lettering."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A credit, date notice, ranked picks and English edition are separate from the station lists. Short place-specific observations sit beside the links."
+        }
+      ]
+    },
+    {
+      "record_id": "zatsubun-view",
+      "artifact_id": "zatsubun",
+      "title": "『雑文館』 (保管庫)",
+      "creator": "新屋健志 (credit as written), Japan",
+      "original_host": "Personal site; original provider unverified",
+      "date_basis": "Current keeper’s archive index contains individually dated work, including December 1999 and February 2000.",
+      "source_url": "https://zatsubunkan.net/",
+      "media_url": "https://zatsubunkan.net/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "White document, aligned date and number column, blue underlined essays and generous empty space. Black diamond and blue square/circle shapes separate small link groups."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "A named guide for people unsure where to start and an outward essay directory sit below the chronological archive."
+        }
+      ]
+    },
+    {
+      "record_id": "hampster-view",
+      "artifact_id": "hampster",
+      "title": "The Hampster Dance",
+      "creator": "Deidre LaCarte, Canada; mirror by Lee Sonko",
+      "original_host": "GeoCities",
+      "date_basis": "Museum labels the work 1999 and attributes its creation to 1998; later mirror from the Internet Archive.",
+      "source_url": "https://www.webdesignmuseum.org/gallery/the-hampster-dance-1999",
+      "media_url": "https://www.lee.org/reading/general/Hampsterdance/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "motion"
+          ],
+          "observation": "Centered serif title leads a repeated animated animal field that wraps across rows. Links and help for the soundtrack come after the spectacle."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "This personal production is anchored by a repeated media performance, a counterexample to using curator recommendations as the primary route."
+        }
+      ]
+    },
+    {
+      "record_id": "todoroki-view",
+      "artifact_id": "todoroki",
+      "title": "Contents of my Homepage (S. Todoroki)",
+      "creator": "TODOROKI Shin-ichi, keeper, Japan",
+      "original_host": "GeoCities",
+      "date_basis": "Author chronology traces the site to 1996; rendered migration page signs off 2006-12-14.",
+      "source_url": "https://doi.org/10.1241/johokanri.51.888",
+      "media_url": "https://www.oocities.org/Tokyo/1406/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Diagonal lettering behind bilingual document destinations and a relocation notice. The stated five-second redirect is source text, not a verified historical timing."
+        }
+      ]
+    },
+    {
+      "record_id": "ohmori-view",
+      "artifact_id": "ohmori",
+      "title": "nozomi Ohmori SF page",
+      "creator": "大森望 (Nozomi Ōmori), keeper, Japan",
+      "original_host": "Later mirror at ASAHI Net",
+      "date_basis": "Homepage dates the project to 1995-03-31. Surviving front includes substantially later announcements.",
+      "source_url": "https://www.asahi-net.or.jp/~KX3M-AB/",
+      "media_url": "https://www.asahi-net.or.jp/~KX3M-AB/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Red underlined industry and book links on pale pink precede a saturated graphic title; the modern top layer cannot date those styles to 1995."
+        }
+      ]
+    },
+    {
+      "record_id": "lisa-rose-playback",
+      "artifact_id": "lisa",
+      "title": "rose playback",
+      "creator": "Lisa, keeper as credited in the site log",
+      "original_host": "GeoCities",
+      "date_basis": "The keeper’s log dates linked sections and updates to 1998–99, with later edits through 2007. Exact date of mirrored landing page unknown.",
+      "source_url": "https://www.oocities.org/HotSprings/Spa/8183/whatsnew.html",
+      "media_url": "https://www.oocities.org/HotSprings/Spa/8183/rosebloom.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "duplicate_of": "lisa-view",
+      "source_verified": true,
+      "detail_legible": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "texture"
+          ],
+          "observation": "The rose opens while its stem and leaves stay fixed; full blossom holds before the GIF resets."
+        }
+      ],
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "timestamps": [
+        "0–0.35 s unfolds through seven 50 ms frames; 0.35–1.35 s holds the opened flower."
+      ],
+      "resolution": {
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "record_id": "tim-welcome-playback",
+      "artifact_id": "tim",
+      "title": "welcome playback",
+      "creator": "Tim Rivera, writing after moving to Puerto Rico",
+      "original_host": "GeoCities",
+      "date_basis": "Homepage marks itself last modified on 1998-07-01.",
+      "source_url": "https://www.oocities.org/southbeach/pier/1409/",
+      "media_url": "https://www.oocities.org/southbeach/pier/1409/images/welcome.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "duplicate_of": "tim-view",
+      "source_verified": true,
+      "detail_legible": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "texture"
+          ],
+          "observation": "Red lettering erases and redraws within a fixed red border, switching from Welcome to To My HomePage."
+        }
+      ],
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "timestamps": [
+        "0–1.0 s holds Welcome; 1.0–2.0 s changes lettering in ten 100 ms steps; 2.0–3.0 s holds the second message."
+      ],
+      "resolution": {
+        "width": 190,
+        "height": 50
+      }
+    },
+    {
+      "record_id": "ann-fireworks-playback",
+      "artifact_id": "ann",
+      "title": "fireworks playback",
+      "creator": "Anneli, fan-site keeper",
+      "original_host": "GeoCities",
+      "date_basis": "Mirrored copyright 1998; project metadata gives 1998-02-22 as last modified.",
+      "source_url": "https://oneterabyteofkilobyteage.tumblr.com/post/57241197370/original-url",
+      "media_url": "https://www.oocities.org/Hollywood/Theater/1048/fireworks.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "duplicate_of": "ann-view",
+      "source_verified": true,
+      "detail_legible": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "texture"
+          ],
+          "observation": "Amber sparks thin toward black, then an orange center grows to the initial burst size."
+        }
+      ],
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "timestamps": [
+        "0–1.5 s shows the fading burst and dark interval; 1.5–1.9 s grows a central orange spark over four frames."
+      ],
+      "resolution": {
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "record_id": "masanii-wheel-playback",
+      "artifact_id": "masanii",
+      "title": "wheel playback",
+      "creator": "Masa.Nii., keeper as credited, Japan",
+      "original_host": "Biglobe",
+      "date_basis": "Started 1996-08-30 per page; surviving 2006 update retains dated 1997–2002 contents. Frame implementation is observed in the later version.",
+      "source_url": "https://www5a.biglobe.ne.jp/~masanii/",
+      "media_url": "https://www5a.biglobe.ne.jp/~masanii/hamwhl.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "duplicate_of": "masanii-view",
+      "source_verified": true,
+      "detail_legible": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "texture"
+          ],
+          "observation": "A small hamster appears in wedges of a fixed circular green wheel beside the contents links."
+        }
+      ],
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "timestamps": [
+        "0–0.25 s changes five states with 50 ms encoded per state."
+      ],
+      "resolution": {
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "record_id": "hampster-anin-playback",
+      "artifact_id": "hampster",
+      "title": "anin playback",
+      "creator": "Deidre LaCarte, Canada; mirror by Lee Sonko",
+      "original_host": "GeoCities",
+      "date_basis": "Museum labels the work 1999 and attributes its creation to 1998; later mirror from the Internet Archive.",
+      "source_url": "https://www.webdesignmuseum.org/gallery/the-hampster-dance-1999",
+      "media_url": "https://www.lee.org/reading/general/Hampsterdance/anin.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "duplicate_of": "hampster-view",
+      "source_verified": true,
+      "detail_legible": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "texture"
+          ],
+          "observation": "Three small animals change pose in the same line without moving their baseline, then repeat."
+        }
+      ],
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "timestamps": [
+        "0–0.5 s alternates five poses with 100 ms encoded per frame."
+      ],
+      "resolution": {
+        "width": 144,
+        "height": 48
+      }
+    },
+    {
+      "record_id": "ann-archivist-unavailable",
+      "artifact_id": "ann",
+      "title": "Cute Boy Site restoration",
+      "creator": "Anneli; restoration Dragan Espenschied",
+      "original_host": "GeoCities",
+      "date_basis": "1998 page, 2014 restoration",
+      "source_url": "https://geocities.contemporary-home-computing.org/www.geocities.com/Hollywood/Theater/1048/",
+      "media_url": "https://geocities.contemporary-home-computing.org/www.geocities.com/Hollywood/Theater/1048/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "duplicate",
+      "qualifying_example": false,
+      "source_verified": false,
+      "detail_legible": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [],
+      "exclusion_note": "Browser certificate mismatch; used OoCities replay.",
+      "duplicate_of": "ann-view"
+    },
+    {
+      "record_id": "bobby-archivist-unavailable",
+      "artifact_id": "bobby",
+      "title": "Bobby’s Web Space restoration",
+      "creator": "Bobby; restoration Dragan Espenschied",
+      "original_host": "GeoCities",
+      "date_basis": "1998 page, 2014 restoration",
+      "source_url": "https://geocities.contemporary-home-computing.org/www.geocities.com/Tokyo/3269/",
+      "media_url": "https://geocities.contemporary-home-computing.org/www.geocities.com/Tokyo/3269/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "duplicate",
+      "qualifying_example": false,
+      "source_verified": false,
+      "detail_legible": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [],
+      "exclusion_note": "Browser certificate mismatch; used OoCities replay.",
+      "duplicate_of": "bobby-view"
+    },
+    {
+      "record_id": "divorced-unavailable",
+      "artifact_id": "divorced",
+      "title": "Divorced Dads Page restoration",
+      "creator": "Keeper of Paris/7172; restoration Dragan Espenschied",
+      "original_host": "GeoCities",
+      "date_basis": "Archive labels 1997",
+      "source_url": "https://geocities.contemporary-home-computing.org/www.geocities.com/Paris/7172/",
+      "media_url": "https://geocities.contemporary-home-computing.org/www.geocities.com/Paris/7172/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "qualifying_example": false,
+      "source_verified": false,
+      "detail_legible": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [],
+      "exclusion_note": "Browser certificate mismatch; OoCities returned 404."
+    },
+    {
+      "record_id": "banks-unavailable",
+      "artifact_id": "banks",
+      "title": "Banks Family Vacation",
+      "creator": "Banks family",
+      "original_host": "NeoSoft",
+      "date_basis": "1999-01-17 capture",
+      "source_url": "https://web.archive.org/web/19990117025019/http://www.neosoft.com/sbanks/vacation/vacation.html",
+      "media_url": "https://web.archive.org/web/19990117025019/http://www.neosoft.com/sbanks/vacation/vacation.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "qualifying_example": false,
+      "source_verified": false,
+      "detail_legible": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [],
+      "exclusion_note": "Archive returned 503."
+    },
+    {
+      "record_id": "dragon-late-unavailable",
+      "artifact_id": "dragon",
+      "title": "Later Dragons replay",
+      "creator": "Angelfire az/dragonflight keeper, name unverified",
+      "original_host": "Angelfire",
+      "date_basis": "2025-04-20 capture",
+      "source_url": "https://web.archive.org/web/20250420235000/https://www.angelfire.com/az/dragonflight/",
+      "media_url": "https://web.archive.org/web/20250420235000/https://www.angelfire.com/az/dragonflight/",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "duplicate",
+      "qualifying_example": false,
+      "source_verified": false,
+      "detail_legible": false,
+      "handling": "Link and analyze only. Display, crop, redistribution and production reuse clearance unverified.",
+      "observations": [],
+      "exclusion_note": "Replay timed out; used the 2000 capture.",
+      "duplicate_of": "dragon-view"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ subsets: []
 
 ## Scope
 
-Use the personal homepage as a model for publishing a collection. A visitor can tell who assembled the page, what they care about, and where they suggest going next. This reading draws on accounts of GeoCities neighborhoods, hand-placed links, and period HTML frames. The guidance below proposes a contemporary interpretation. The research has no measured sample of pages.
+Use the personal homepage as a model for publishing a collection. The keeper's first-person welcome and chosen destinations tell the reader where to go and why. Tim Rivera pairs each branch of his GeoCities site with a short explanation. Rob Imes's 2001 Tripod homepage uses a plain contents list and dated updates to lead readers into his music, journals and comics. Both make the keeper's judgment visible. Surviving examples are concentrated in GeoCities, and later replays vary in how much they preserve. [Tim Rivera's homepage](https://www.oocities.org/southbeach/pier/1409/) · [Rob Imes's homepage](https://web.archive.org/web/20010626112613/http://rimes12.tripod.com/)
 
 ## 7-Dimension Profile
 
@@ -26,17 +26,17 @@ Use the personal homepage as a model for publishing a collection. A visitor can 
 
 **Texture**: A small tiled motif can fill a gutter. A pixel-edged site button can carry the maker’s mark alongside a link.
 
-**Shape**: Square compartments give the contents list, page body, and links to other sites visible boundaries. An 88×31 button can identify a neighboring site.
+**Shape**: Use square compartments, simple rules or clear text headings to distinguish the keeper's own pages from outward recommendations. An 88×31 button can identify a neighboring site.
 
-**Motion**: Keep navigation and reading still. If the design uses an animated badge, give it a static alternative. Following a link is the important action.
+**Motion**: Keep navigation and reading still. The preserved pages include small animated accents alongside still text links. Use a complete still alternative for any optional loop and keep its destination label visible.
 
-**Spatial**: Put the collection index beside the selected page when space allows. Group related destinations under short, descriptive headings.
+**Spatial**: Group related destinations under descriptive headings. A linear annotated list, side index or a short set of links in prose can organize the visit. Give a page reached directly its own route back to the index.
 
 **Cultural markers**: Credit the keeper of a page. A personal recommendation beside a link, a guestbook for real visitors, or a webring connecting participating sites gives that authorship a public presence.
 
 ## Non-Negotiables
 
-**Non-negotiables**: Give the collection a named keeper and let their choices form the navigation. Gather selected destinations into a visibly bounded index, then carry the keeper’s voice into the linked pages through short annotations or onward recommendations. A visitor should be able to follow that trail with images turned off.
+**Non-negotiables**: Give the collection a named keeper and a legible route through their choices. Pair specific destinations with the keeper's reasons or commentary, and carry that authorship through to the linked page. A visitor should be able to identify the keeper, return to their collection and continue along a meaningful link with images turned off.
 
 ## Connotation
 
@@ -48,11 +48,11 @@ Let contributors write in their own register. A note about why someone saved a p
 
 Ask one question when both Early Internet and [MySpace Chaos](myspace-chaos.md) seem plausible. **Is the visitor exploring links someone chose, or getting to know that person through their friends, music, and profile skin?** Choose Early Internet for the directory and MySpace Chaos for the social profile.
 
-[Y2K](y2k.md) shares a period reference and emphasizes molded, glossy objects. [Corporate Grunge](corporate-grunge.md) shares rough surfaces and uses distress as a graphic treatment.
+For a volunteer stream notebook, Early Internet leads with a keeper's account of what to inspect and a personal recommendation to the next keeper. A period [Y2K](y2k.md) direction could give the same task a recessed monitoring surface and connected controls, using the imagined device to organize it. An [88×31 Badge & Webring Culture](88x31-badge-webring.md) direction could give each keeper a portable affiliation mark and working routes around a participating ring. [Corporate Grunge](corporate-grunge.md) shares rough surfaces and uses distress as a graphic treatment.
 
 ## Frontend / UI Guidance
 
-For a small-screen seed exchange, stack the grower’s directory above their listings. Keep the grower’s name, the linked variety name, and a short grower’s note together. Move badges below the listing when space runs out. On a variety page, provide a labeled link back to that grower’s index. A visitor arriving directly at a variety can still find who selected it and explore the rest of that collection.
+For a volunteer stream notebook, give the keeper a short welcome and pair each crossing link with what they check there. If a visitor starts on Mill Road crossing, show Rowan's byline and a labeled path back to Rowan's notebook. Put Rowan's specific reason to visit Nell's downstream notebook beside that onward link. Stack the index and peer recommendations in reading order on a phone. If a reader lands on the crossing and can only return with browser history, the page has lost the keeper's route.
 
 ## CSS Translation
 
