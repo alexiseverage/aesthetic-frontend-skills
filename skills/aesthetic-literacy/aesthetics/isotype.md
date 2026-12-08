@@ -5,6 +5,7 @@ family: historical-design-movements
 era: Vienna Method, 1920s–1930s; Isotype and later educational work through the 1960s
 aliases: ["ISOTYPE", "Vienna Method of Pictorial Statistics", "Wiener Methode der Bildstatistik", "International System of Typographic Picture Education"]
 status: canonical
+interface_tasks: ["Compare values"]
 evidence_level: standard
 related: ["swiss-international", "die-neue-typographie", "bauhaus", "flat-design", "high-performance-hmi"]
 subsets: []
