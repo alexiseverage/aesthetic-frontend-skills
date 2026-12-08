@@ -118,7 +118,15 @@ The [1993 game preservation record](https://megadrivecodex.com/games/mortal-komb
 
 A venue selector can use the square for a cropped location emblem and the long plate for the assigned venue. A red cursor and a persistent check can communicate separate preview and assignment states. These are new uses for the screen structure.
 
+### Blood Code as an optional setting
+
+Programmer Paul Carruthers describes choosing **ABACABB** for the Genesis controller during development in [his retrospective interview](https://www.timeextension.com/features/flashback-30-years-ago-mortal-kombat-defined-the-sega-and-nintendo-console-war). [Digital Eclipse’s launch FAQ](https://www.digitaleclipse.com/media/mortal-kombat-legacy-kollection-launch-faq) confirms that the collection provides direct menu settings while retaining manual code entry. The original release and the collection offer two different interaction precedents.
+
+For an arena planner, expose the option directly and let the sequence unlock the same state. Static red pixel marks can change the stage dressing while leaving saved slots untouched. These marks belong to the new application. No effects, sprites or sounds need to be extracted from the game.
+
 ## Research Updates
+
+- **2026-12-07** — Added a source-backed Blood Code option. The interview and preservation FAQ supply context and do not add visual works to the count.
 
 - **2026-12-07** — Compared five screens from the 1993 Mega Drive port. Counted their shared UI as one additional work.
 
