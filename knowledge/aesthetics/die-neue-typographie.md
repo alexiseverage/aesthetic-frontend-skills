@@ -2,8 +2,8 @@
 slug: die-neue-typographie
 label: Die Neue Typographie
 first_researched: "2026-07-15"
-last_updated: "2026-11-13"
-source: mixed text sources; no downloaded image corpus
+last_updated: "2026-12-08"
+source: linked interwar print objects and institutional catalogue reproductions
 image_count: 32
 evidence_level: standard
 new_aesthetic: false
@@ -12,68 +12,33 @@ aliases: ['The New Typography', "Tschichold's New Typography", 'Early Modernist 
 
 # Die Neue Typographie
 
+## Current Synthesis — 2026-12-08
+
+Interwar typographic reform gave recurring information a stable address on the page. In Jan Tschichold's 1932 DIN 676 guide (NT01), measured red fields identify where the sender, recipient and reference details belong on a reusable letter or invoice. In Ladislav Sutnar's Werkbund stationery (NT02), an offset monogram and aligned contact fields leave a large area free for the letter. Both show how unequal visual weights can support an orderly reading sequence and a practical writing surface. [Guide and stationery records](https://mcbcollection.com/a4-letterheads-of-the-1920s-and-the-1930s)
+
+Accent colors and letterforms vary within that structure. Sutnar's blue Werkbund postcard (NT06) uses a bold address line and an outlined recipient field. The Bauhaus Berlin letterhead (NT14) uses a small serif name above an asymmetrical arrangement of contact and recipient information. Its attribution to Mies van der Rohe is tentative. Sans-serif type and spare color are recurring choices, and the proportions in the stationery reflect the documented print formats. [Postcard and Bauhaus Berlin records](https://mcbcollection.com/a4-letterheads-of-the-1920s-and-the-1930s)
+
+The following synthesis draws on the earlier direct review of 32 distinct works, primarily interwar stationery and posters, with later comparisons dated in the corpus. The sample supports qualitative visual comparisons. Historical interface timing, exact font identification and population frequencies remain open.
+
 ## Source Summary
 
-Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
-
-- https://en.wikipedia.org/wiki/The_New_Typography
-- https://en.wikipedia.org/wiki/Jan_Tschichold
+The direct review links complete works in the [Merrill C. Berman Collection](https://mcbcollection.com/a4-letterheads-of-the-1920s-and-the-1930s), individually identified plates in [MoMA's exhibition catalogue](https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf) and [NGV periodical holdings](https://www.ngv.vic.gov.au/explore/collection/work/147978). Collection records and reproduction credits apply to the selected item.
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | black, white, and sparing red used to create hierarchy rather than atmosphere. | occasional gray and photo reproduction tones appear in print applications. | broader palettes are possible, but color should remain subordinate to information order. |
-| Type | geometric sans, asymmetrical composition, strong hierarchy, lower-case preference, and type treated as information architecture rather than ornament. | tabular alignment, standardized spacing, and photo-caption systems are common. | serif or decorative faces may appear only as deliberate counterpoints, not the system default. |
-| Texture | clean paper, photomechanical reproduction, thin rules, and minimal surface interference. | collage or photomontage can appear through Constructivist influence. | heavy tactile craft texture or ornamental pattern works against the movement’s modernist clarity. |
-| Shape | bars, rules, columns, asymmetrical blocks, circles used sparingly, and geometry in service of reading order. | diagonal accents and photo frames are common. | illustrative flourish should remain secondary to typographic structure. |
-| Motion | rapid but ordered hierarchy shifts, editorial reveal, and layout transitions that feel like pages being systematized. | staggered text blocks and modular sequencing are common. | decorative kinetic excess undermines the principle of functional communication. |
-| Spatial | asymmetrical grid, active white space, rational alignment, and content arranged to maximize scanning efficiency. | poster and editorial systems often emphasize dynamic but disciplined imbalance. | digital implementations may soften severity while preserving hierarchy-first layout logic. |
-| Cultural markers | Jan Tschichold, modernist book and poster design, Weimar-era typography debates, sans-serif standardization, information-first composition. | German and Swiss modernist print culture remain the main frame. | generic “minimal editorial” without the typographic reform agenda is too vague. |
+| Dimension | Observation and scope |
+| --- | --- |
+| Palette | Black-and-white contrast orders the all-black Porstmann stationery (NT12). The red fields in NT01 and blue of NT06 show how selective color can mark a role. Reproductions support relative contrast and accent placement. |
+| Type | The outline BABA heading and smaller contact details in NT03 show the work done by scale and weight. The small serif heading in NT14 qualifies the preference for sans-serif type. |
+| Texture | NT01 uses letterpress and tracing paper, and NT05 is a letterhead design in ink on paper. Folds and paper discoloration belong to the condition of surviving objects. Keep routine reading surfaces quiet in an interface translation. |
+| Shape | Recipient boxes, short rules and rectangular blocks make repeatable positions legible in NT01 and NT23. Bayer's crossed-out interior photograph in NM2 gives geometry an editorial role in a poster. |
+| Motion | The inspected works are static print. Any contemporary transition is an application choice. |
+| Spatial | The widely separated name, monogram and contact fields in NT02 leave the letter an open writing plane. Compare the open center and right-edge strip in NT07. |
+| Cultural markers | Tschichold's DIN guide and Sutnar's A4 stationery connect the formal arrangement to standardization within interwar print and office practice. |
 
 ## Image Descriptions
 
-No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
-
-## Historical / Origin Notes
-
-Die Neue Typographie is associated with Jan Tschichold’s late-1920s typographic modernism, which argued for sans-serif, asymmetrical, standardized layouts that treated typography as a rational communication system rather than historical ornament.
-
-## Notable practitioners, artifacts, regions, or institutions
-
-- Jan Tschichold, modernist posters and books, and later corporate/public information systems are the key anchors.
-- UI translation should keep the movement tied to editorial and information-design reform, not just “Swiss-ish minimal type.”
-- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
-
-## Analysis
-
-Die Neue Typographie turns typography into modern information engineering: asymmetrical, standardized, and stripped of historical display habits in favor of legibility and hierarchy.
-
-Non-negotiables for implementation: hierarchy-first typography; asymmetrical grid logic; restrained palette; sans-serif modernist discipline.
-
-Cultural sensitivity assessment: Low identity-risk but historically precise. The movement belongs to specific interwar debates about standardization, modern life, and print reform; avoid collapsing it into generic clean UI type.
-
-## Connections
-
-`constructivism` supplies a more political and diagonal visual energy; `ulm-school` extends the information-design logic into postwar systems and signage; `swiss-international` later codifies comparable typographic discipline at broader corporate scale.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
-
-## Dictionary Promotion Notes
-
-- Promote aliases into future lookup tooling: The New Typography, Tschichold's New Typography, Early Modernist Typography.
-- Scope decision: `die-neue-typographie` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
-
-
-## 2026-11-13 — Direct artifact review and corrections
-
-This dated review supersedes incompatible universal rules in the earlier synthesis; historical research notes above remain as a record. 32 unique fully inspected artifacts passed source, legibility and observation review against a minimum of 10 and a working target of 30. Counts do not establish uniformly high confidence or complete historical coverage. Interwar functional printing is the core; 1937/1938 works are explicitly later comparisons. Rare serif examples are boundaries, not a reversal of the sans preference.
-
-Letterheads, invoices and posters demonstrate functional asymmetry, standards, rules, photo integration and high contrast. Black-only and blue-accent work complicate a red-only shorthand. Bauhaus Berlin stationery includes a restrained serif exception.
-
-### Inspected corpus
+The 2026-11-13 review grouped repeated crops, colorways and identity applications. Separate captioned works in a shared catalogue count individually.
 
 Counts refer to underlying works, not thumbnails or download totals. Repeated crops, colorways and identity applications were grouped. Separate captioned works in a shared PDF were reviewed individually; the document URL is a container, not a single artwork.
 
@@ -110,18 +75,74 @@ Counts refer to underlying works, not thumbnails or download totals. Repeated cr
 - [NG2] Zijeme [We live], Dec 1931 — Ladislav Sutnar. [Source](https://www.ngv.vic.gov.au/explore/collection/work/147979). A climbing figure reaches toward tall condensed 1931 numerals beside reversed lowercase title, balanced by an orange low-right rectangle; photographic cutout is a compositional element.
 - [NG3] Zijeme [We live], Nov 1931 — Ladislav Sutnar. [Source](https://www.ngv.vic.gov.au/explore/collection/work/147978). A diagonal exhibition-photo strip crosses a muted blue field above a white paper plane and two cropped heads; tiny title at top right, vertical issue information along left edge.
 
-### Claim support and confidence
+## Analysis
 
-| Dimension | Support and limit | Confidence |
-| --- | --- | --- |
-| Palette | High-contrast black and white with selective red, blue, orange or other functional accent. A red-black palette is recognizable but not mandatory; color supports information order. | Moderate within corpus; breadth caveat above |
-| Type | Sans-serif preference, strong size/weight hierarchy, standardized formats and purposeful alignment. Lowercase experiments occur, alongside capitals and mixed case. Restrained serif boundary examples exist; functional hierarchy is more durable than a sans-only prohibition. | Moderate within corpus; breadth caveat above |
-| Texture | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
-| Shape | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
-| Motion | All counted evidence is static; no source playback or live interaction timing was established. Stillness and any UI timing are application choices. | Unknown for historical timing |
-| Spatial | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
-| Cultural markers | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
+For an original correspondence or document interface, give the identity, recipient and reference fields fixed alignments. Reserve a continuous reading or writing area. When checking a narrow layout, follow the document title, recipient and first action in order and confirm that the hierarchy remains clear if the accent color is removed. This is an application of the print relationship. Reuse of a collection scan needs its own credit and terms review.
 
-### Rights and remaining work
+## Connections
 
-Source media was viewed for analysis only. Copyright and trademark remain with credited creators and institutions; this review grants no redistribution or production-use clearance. No source artwork is bundled here. Exact pixel colors, typefaces, easing and durations are not established unless the cited creator explicitly documents them. Interwar functional printing is the core; 1937/1938 works are explicitly later comparisons. Rare serif examples are boundaries, not a reversal of the sans preference.
+`constructivism` supplies a more political and diagonal visual energy; `ulm-school` extends the information-design logic into postwar systems and signage; `swiss-international` later codifies comparable typographic discipline at broader corporate scale.
+
+## Research Updates
+
+- 2026-07-15: Initial contextual and text-source pass.
+- 2026-11-13: Recorded the direct review of 32 works and corrected the initial assumptions about red accents, sans-serif type and motion.
+- 2026-12-08: Placed the current evidence and synthesis first. Replaced unmeasured prevalence bands in the active account with work-specific observations. Retained the initial pass below as research history.
+
+## Earlier Research — 2026-07-15
+
+This archived text-source pass predates the current corpus. Its evidence statements, suggested prevalence bands and application guidance describe that stage of research.
+
+### Source Summary
+
+Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+
+- https://en.wikipedia.org/wiki/The_New_Typography
+- https://en.wikipedia.org/wiki/Jan_Tschichold
+
+### Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | black, white, and sparing red used to create hierarchy rather than atmosphere. | occasional gray and photo reproduction tones appear in print applications. | broader palettes are possible, but color should remain subordinate to information order. |
+| Type | geometric sans, asymmetrical composition, strong hierarchy, lower-case preference, and type treated as information architecture rather than ornament. | tabular alignment, standardized spacing, and photo-caption systems are common. | serif or decorative faces may appear only as deliberate counterpoints, not the system default. |
+| Texture | clean paper, photomechanical reproduction, thin rules, and minimal surface interference. | collage or photomontage can appear through Constructivist influence. | heavy tactile craft texture or ornamental pattern works against the movement’s modernist clarity. |
+| Shape | bars, rules, columns, asymmetrical blocks, circles used sparingly, and geometry in service of reading order. | diagonal accents and photo frames are common. | illustrative flourish should remain secondary to typographic structure. |
+| Motion | rapid but ordered hierarchy shifts, editorial reveal, and layout transitions that feel like pages being systematized. | staggered text blocks and modular sequencing are common. | decorative kinetic excess undermines the principle of functional communication. |
+| Spatial | asymmetrical grid, active white space, rational alignment, and content arranged to maximize scanning efficiency. | poster and editorial systems often emphasize dynamic but disciplined imbalance. | digital implementations may soften severity while preserving hierarchy-first layout logic. |
+| Cultural markers | Jan Tschichold, modernist book and poster design, Weimar-era typography debates, sans-serif standardization, information-first composition. | German and Swiss modernist print culture remain the main frame. | generic “minimal editorial” without the typographic reform agenda is too vague. |
+
+### Image Descriptions
+
+No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+
+### Historical / Origin Notes
+
+Die Neue Typographie is associated with Jan Tschichold’s late-1920s typographic modernism, which argued for sans-serif, asymmetrical, standardized layouts that treated typography as a rational communication system rather than historical ornament.
+
+### Notable practitioners, artifacts, regions, or institutions
+
+- Jan Tschichold, modernist posters and books, and later corporate/public information systems are the key anchors.
+- UI translation should keep the movement tied to editorial and information-design reform, not just “Swiss-ish minimal type.”
+- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+
+### Analysis
+
+Die Neue Typographie turns typography into modern information engineering: asymmetrical, standardized, and stripped of historical display habits in favor of legibility and hierarchy.
+
+Non-negotiables for implementation: hierarchy-first typography; asymmetrical grid logic; restrained palette; sans-serif modernist discipline.
+
+Cultural sensitivity assessment: Low identity-risk but historically precise. The movement belongs to specific interwar debates about standardization, modern life, and print reform; avoid collapsing it into generic clean UI type.
+
+### Connections
+
+`constructivism` supplies a more political and diagonal visual energy; `ulm-school` extends the information-design logic into postwar systems and signage; `swiss-international` later codifies comparable typographic discipline at broader corporate scale.
+
+### Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
+
+### Dictionary Promotion Notes
+
+- Promote aliases into future lookup tooling: The New Typography, Tschichold's New Typography, Early Modernist Typography.
+- Scope decision: `die-neue-typographie` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.

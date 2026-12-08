@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The Bash, Java TCP and Linux exec workloads show inclusive width and nested ancestry. Mixed-mode Node and Vert.x support language-coded variants, with several workloads drawn by the same renderer.",
+  "remaining_work": "Keep renderer diversity open when extending palette claims. Compare an independently implemented flame graph before treating a color convention as general."
+}
