@@ -3,7 +3,7 @@ slug: school-fall-festival
 label: School Fall Festival
 first_researched: "2026-08-02"
 last_updated: "2026-12-08"
-source: user-provided-candidate-list
+source: school and parent-group publications, including flyers, site maps, schedules and ticket sheets
 image_count: 30
 evidence_level: standard
 new_aesthetic: false
