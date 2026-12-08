@@ -12,64 +12,70 @@ subsets: []
 
 # Autumn Field Guide Naturalism
 
-Autumn Field Guide Naturalism interprets the season through observation, classification, and field notation: measured leaves, fungi, seeds, bark, tracks, migration paths, specimen labels, habitat notes, and quiet plate hierarchy. It differs from cozy pastoral aesthetics by privileging evidence and comparison over atmosphere.
+Autumn Field Guide Naturalism applies the visual grammar of field identification to seasonal observation. A named specimen shares a plate with details a reader can compare, and the label states what the details establish. Public forestry guides, museum plates and classroom spotters show different levels of precision.
 
 ## Scope
 
-Use it for educational, collection, research, nature, or catalog interfaces that can support field-guide logic. Identify what is observed versus illustrated, keep labels tied to specimens, and avoid implying scientific certainty when species or measurements are fictional.
+Use it for educational, collection or observation interfaces where the reader has an object, partial view or illustrated example to classify. Let the date, habitat or season inform what can actually be seen. Distinguish a specimen, a crop of it and a teaching illustration. Preserve uncertainty when the relevant part is missing.
 
 ## 7-Dimension Profile
 
-**Palette**: Use warm specimen paper, lichen and olive greens, bark brown, rust, ochre, and graphite. Saturated red should mark one specimen or field flag, not wash the interface in generic fall orange.
+**Palette**: Give the comparison surface an even ground so outlines remain legible. Quiet paper, bark and olive tones work as defaults. Strong seasonal color can sit above the plate or carry a named observation. The Cook County cards combine a saturated canopy image with isolated silhouettes on white.
 
-**Type**: Pair readable old-style serif with italic scientific names, compact sans keys, monospaced specimen IDs, and tabular measurements. Hierarchy should resemble plates, captions, and marginal notes.
+**Type**: Keep the common name close to the specimen. Use italic scientific names where the record needs that identity, and pair compact feature labels with explanatory text. A basic spotting sheet can use everyday names and short clues.
 
-**Texture**: Pressed leaves, paper tooth, graphite, watercolor wash, pinholes, tape, envelope glassine, soil rub, and restrained foxing establish field handling. Avoid scrapbook glitter or heavy cozy filters.
+**Texture**: Preserve photos or line work where surface detail can disambiguate a specimen. Use a plain background at the point of comparison. A close bark or bud view earns its place by revealing a feature the silhouette misses.
 
-**Shape**: Use plate grids, specimen silhouettes, scale bars, numbered callouts, leaf-margin diagrams, sectional details, map contours, and pinned labels. Shapes stay organic inside a disciplined rectangular catalog.
+**Shape**: Put comparable edges and parts in recurring positions inside the plate. A line or note can identify the exact edge, tip or attachment under discussion. Mark drawings as illustrative unless measurement is established.
 
-**Motion**: Prefer page turns, lens/zoom inspection, annotation reveal, specimen sorting, or migration-line progress. Reduced motion keeps labels and scale visible in one plate.
+**Motion**: Keep the plate still during inspection. A native detail disclosure can expose a secondary view or an explanation. Preserve the same labels, evidence and result with reduced motion.
 
-**Spatial**: Reserve a large specimen field, then align taxonomy, habitat, date, scale, and notes in margins. White space is observational room, not luxury minimalism.
+**Spatial**: Group look-alikes before comparing parts. Attach the name, clues and result to the same record. At narrow widths, stack entire records in reading order and repeat the field labels that distinguished columns on larger screens.
 
-**Cultural markers**: Markers include field notebooks, herbaria, taxonomic plates, collection numbers, habitat/location notes, seasonal phenology, bird migration, fungi, seed pods, and leaf morphology.
+**Cultural markers**: Use documented regional names, labeled field marks, specimen plates and dated observation notes. Nearby autumn color, foliage and fruit provide seasonal context. An unresolved or group-level label can be a complete field-guide result.
 
 ## Non-Negotiables
 
-**Non-negotiables**: observed specimen focus + label/taxonomy system + scale or measurement + restrained natural-material palette.
+**Non-negotiables**: named specimen and clue in the same record, comparable parts in a repeatable order, and a visible account of what remains uncertain when evidence is incomplete.
 
 ## Connotation
 
-**Mode:** educational adaptation and historical quotation. It should encourage close looking while clearly separating scientific fact from illustrative demonstration.
+**Mode:** educational adaptation of field-guide conventions. The hierarchy invites close looking and a reviewable account of what was observed. The catalog name is a contemporary design direction informed by seasonal materials and the longer practice of illustrated identification.
 
 ## Related / Subsets
 
-Unlike Cottagecore it is classificatory rather than domestic; unlike botanical luxury branding it values field evidence over ornament; unlike Autumn Library it organizes specimens rather than reading activity.
+On an autumn-walk brief, Harvest Fair Vernacular would put the event, time and destination first. A field plate puts the specimens and their distinguishing parts first so the reader can complete an observation. The Cook County fall guide shows both roles in one booklet. Its promotional cover sets the season, and the identification spread binds each silhouette to a name and feature text. Bright seasonal color and common-name-only spotter plates are valid when those relationships remain legible.
 
 ## Frontend / UI Guidance
 
-Use specimen carousels, keys, comparison trays, filters by habitat/date, annotation layers, scale toggles, and field-note forms. Ensure color is not the only species distinction and provide text equivalents for diagrams.
+In the Field Museum’s *Common Oaks of the Chicago Region* (2012), page 2 aligns leaves, buds and acorns within named groups and ties each row to a record. The Hills/Scarlet Oak row keeps both candidates, and page 4 explains why the guide groups them.
+
+For a fictional autumn-trail observation, present two candidate shapes side by side with the same feature labels in the same order. Display the damaged specimen and the text describing its intact and missing parts together. When the distinguishing edge is missing, show both candidate names and the word “Unresolved” in that record. A separate section can explain the next evidence to look for. Check at narrow width with keyboard navigation, enlarged text, and artwork hidden. A reader should still be able to say which feature separates the reference forms and why the sample remains unresolved. Reflow fails when a wrapped caption looks as if it belongs to the next figure or when status disappears with a color or image.
+
+## Information Structure / Interaction
+
+**Source observation**: The 2012 Chicago oak guide uses a shared title and repeated specimen positions. The type hierarchy combines two candidate labels with one key number where the authors leave the comparison unresolved.
+
+**Proposed adaptation**: Give the comparison a keyboard-focusable destination. Keep every equivalent field in a fixed reading sequence and preserve the unresolved result on print and text-only views. Use the same names on an optional disclosure if it names the next useful evidence.
 
 ## CSS Translation
 
-- Roles: `--specimen-paper`, `--graphite`, `--lichen`, `--rust`, `--label-cream`, `--pin-metal`.
-- Use ruled margins, subtle paper grain, pinned labels, dashed migration paths, and thin plate keylines.
-- Keep labels square with 0-2px radius; specimen silhouettes stay organic.
-- Use a wide plate plus narrow annotation rail, or a measured modular specimen grid.
-- Motion: 300-600ms page/annotation changes; reduced motion swaps immediately.
+- Proposed colors for the teaching plate are `--paper: #f9f4e8`, `--ink: #28281f`, `--keyline: #706a52` and `--accent: #834124`. Use an accent as a text-supported cue.
+- Start with an even specimen field and thin rules around records. Stack the same record layout as columns run out of room. Keep a local textual feature label at each repeated field.
+- Show a scale only when size matters and scale is known. If views use different magnifications, label the relevant image separately. A diagram may say “illustrative scale.”
+- Keep the comparison still by default. The note, candidates and focus order work without animation or client scripting.
 
 ## Typography / Fonts
 
-Use a legible book serif, italic botanical naming, neutral sans keys, and mono IDs. Avoid ornate cottage scripts or tiny faux-scientific labels that cannot be read.
+Use a readable text serif or sans, a high-contrast label weight and italics for scientific names where appropriate. Preserve case, accents and diacritics in localized names. Nature NB shows English and French specimen accounts against one strip of images. A narrow interface can stack the language blocks and keep both names associated with the shared reference. Identify language when it changes within a record.
 
 ## Cultural / Ethical Notes
 
-Do not invent Latin names or scientific claims without labeling them fictional. Avoid collecting-location details for sensitive species and do not present Indigenous ecological knowledge without permission, attribution, and context.
+Attribute illustrations, specimens and local terminology. The Manitoba guide credits Indigenous Languages of Manitoba Inc. for several language names. Consult the relevant community and any use terms before adapting names or cultural knowledge. Use clearly fictional records for a training task that does not establish a real identity. Omit sensitive locations from public examples.
 
 ## Anti-Patterns
 
-- Pressed leaves arranged as cozy stationery.
-- No scale, label, taxonomy, or observational metadata.
-- Generic orange/brown palette with decorative acorns.
-- Unreadably tiny specimen captions.
-- Treating illustration as verified scientific identification.
+- A seasonal display that obscures the comparison features or detaches captions from specimens.
+- Presenting one portrait or one color as definitive evidence when parts vary or are missing.
+- A scale bar that describes neither the source view nor a measured specimen.
+- Carrying a selected candidate or uncertainty only in color, script or motion.
