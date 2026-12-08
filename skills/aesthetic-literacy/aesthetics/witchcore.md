@@ -52,6 +52,8 @@ An arranged cabinet can suggest private study, craft, fantasy or curiosity. The 
 
 ## Frontend / UI Guidance
 
+Lauren Gomez’s *Moss & Moon Apothecary Cabinet* groups jars and miniature books on open shelves above closed drawers. Translate that distinction into an index of named objects with optional detail beside each object.
+
 For a small museum exhibit about a fictional witch’s study, group display props by location. Give each row a common name, shelf code and text availability. Keep optional exhibit notes adjacent under native disclosures. A visitor should be able to locate the pressed leaf facsimile and see which display prop still needs returning when texture and ornamental marks are hidden. If the pages collapse into an interchangeable wall of moon graphics or the visitor must open each card to read its status, revise the organization.
 
 ## CSS Translation
