@@ -1,0 +1,119 @@
+:root {
+  background: #e4e0d5;
+  color: #232f36;
+  font: 100%/1.5 system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3, p, dd { margin: 0; }
+a { color: inherit; }
+
+main {
+  display: grid;
+  gap: 1.5rem;
+  inline-size: min(100%, 48rem);
+  margin-inline: auto;
+  padding: clamp(0.625rem, 4vw, 2rem);
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  font-family: Charter, Georgia, serif;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.1;
+  margin-block: 0.25rem 0.5rem;
+}
+
+.eyebrow, dt, .instrument-plate p {
+  font: 0.78rem/1.5 ui-monospace, Menlo, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.instrument {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+  gap: 1rem;
+  padding: clamp(0.625rem, 3vw, 1.5rem);
+  border: 2px solid #495357;
+  border-radius: 0.75rem;
+  background: #c2c8c7;
+  box-shadow: 0 0.25rem 0 #495357;
+}
+
+.instrument-plate {
+  grid-column: 1 / -1;
+  padding-block-end: 0.75rem;
+  border-block-end: 1px solid #697476;
+}
+
+fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend { margin-block-end: 0.5rem; font-weight: 700; }
+
+label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.5rem;
+  margin-block-end: 0.5rem;
+  padding: 0.625rem;
+  border: 1px solid #526265;
+  border-radius: 0.25rem;
+  background: #e6e8e4;
+  cursor: pointer;
+}
+
+label:has(:checked) {
+  border-inline-start: 0.35rem solid #305741;
+  background: #f2f4ec;
+}
+label:has(:focus-visible), a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+input {
+  margin: 0.25em 0 0;
+  accent-color: #305741;
+}
+
+.readout {
+  border: 0.2rem solid #4b5556;
+  border-radius: 0.4rem;
+  background: #1b2c29;
+  color: #eaf5dc;
+  padding: clamp(0.625rem, 2vw, 1rem);
+}
+
+.sample-diagram {
+  margin-block: 0.875rem;
+  padding: 0.5rem;
+  border: 1px solid #98a99c;
+}
+
+.sample-window {
+  block-size: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid #aebd9f;
+  background: repeating-linear-gradient(90deg, #253930 0 8%, #324c39 8% 10%);
+}
+
+.instrument:has(#windward:checked) .sample-window {
+  background: repeating-linear-gradient(90deg, #3f3828 0 8%, #5d502e 8% 10%);
+}
+
+.readout h3 { margin-block-end: 0.5rem; }
+.record, .record dl { display: grid; gap: 0.5rem; margin: 0; }
+.record dl div { border-block-start: 1px solid #98a99c; padding-block-start: 0.35rem; }
+.record dd { font-weight: 700; }
+.record p { font-size: 0.9rem; }
+
+#windward-record, .instrument:has(#windward:checked) #covered-record { display: none; }
+.instrument:has(#windward:checked) #windward-record { display: grid; }
+
+@media (max-width: 40rem) {
+  .instrument { grid-template-columns: minmax(0, 1fr); }
+}

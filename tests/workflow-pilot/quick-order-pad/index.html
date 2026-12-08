@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workshop replenishment order pad</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="order.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="account">Fieldworks Supply · Maintenance account</p>
+      <h1>Replenishment order pad</h1>
+      <p>Practice draft with a sample catalog. All edits stay on this page.</p>
+    </header>
+    <noscript><p>Enable JavaScript to edit and check this practice draft.</p></noscript>
+
+    <div class="workspace" hidden>
+      <div class="entry">
+        <form id="manual">
+          <h2>Add a stock line</h2>
+          <label for="variant">Product variant</label>
+          <select id="variant" required>
+            <option value="">Choose a variant</option>
+            <option value="FLT-100-C">Charcoal filter · FLT-100-C</option>
+            <option value="FLT-100-L">Lime filter · FLT-100-L</option>
+            <option value="GSK-20">20 mm collar gasket · GSK-20</option>
+            <option value="GSK-30">30 mm collar gasket · GSK-30</option>
+          </select>
+          <label for="new-quantity">Quantity for new line</label>
+          <input id="new-quantity" name="quantity" inputmode="numeric" value="1" aria-describedby="variant-terms" required>
+          <p class="terms" id="variant-terms"></p>
+          <button type="submit">Add line</button>
+        </form>
+        <form id="import">
+          <h2>Enter several lines</h2>
+          <p id="format">Use two unquoted columns, SKU and quantity. The header is optional.</p>
+          <label for="source">Paste CSV lines</label>
+          <textarea id="source" rows="4" placeholder="FLT-100-C,6" aria-describedby="format"></textarea>
+          <button type="submit">Add pasted lines</button>
+          <label for="file">Choose a CSV file</label>
+          <input id="file" type="file" accept=".csv,text/csv" aria-describedby="format">
+          <button id="read-file" type="button">Read CSV file</button>
+          <p id="import-result" role="status"></p>
+        </form>
+      </div>
+
+      <section aria-labelledby="draft-title">
+        <h2 id="draft-title">Draft lines</h2>
+        <p id="empty">Add a stock line or bring in a list to start.</p>
+        <ul id="lines" role="list"></ul>
+        <div class="summary">
+          <p>Ready subtotal <strong id="subtotal">$0.00</strong></p>
+          <p id="ready"></p>
+          <button id="review" type="button">Check draft</button>
+        </div>
+      </section>
+      <p id="status" role="status"></p>
+    </div>
+  </main>
+
+  <template id="line-template">
+    <li>
+      <fieldset>
+        <legend></legend>
+        <div class="line">
+          <div class="identity">
+            <strong class="name"></strong>
+            <span class="origin"></span>
+            <label>Variant SKU<input class="sku" spellcheck="false" autocomplete="off"></label>
+            <p class="sku-error message"></p>
+          </div>
+          <div class="quantity">
+            <label>Quantity<input class="count" inputmode="numeric"></label>
+            <p class="terms"></p>
+            <p class="qty-error message"></p>
+          </div>
+          <div class="amount">
+            <p>Line amount <strong class="amount-value"></strong></p>
+            <button class="remove" type="button">Remove</button>
+          </div>
+        </div>
+      </fieldset>
+    </li>
+  </template>
+</body>
+</html>

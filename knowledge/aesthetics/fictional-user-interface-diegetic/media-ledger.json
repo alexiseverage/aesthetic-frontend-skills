@@ -1,0 +1,524 @@
+{
+  "media": [
+    {
+      "record_id": "br2049-morgue-reel",
+      "artifact_id": "br2049-morgue-reader",
+      "title": "Blade Runner 2049 morgue optical reader",
+      "creator": "Territory Studio",
+      "source_url": "https://territorystudio.com/project/blade-runner-2049/",
+      "media_url": "https://player.vimeo.com/video/470928015",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "960 × 401 inspected view",
+      "locator": "LAPD: Morgue embedded clip, played and paused at the listed offsets in Chrome. 1366 × 570 decoded.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "At 00:00.7 the slanted dark monitor surrounds a soft cyan circle with a smaller central ring. At 00:03 and 00:06 successive forms are visible within the circle. The housing, curved outer boundary and a few optical marks remain in corresponding places."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Territory Studio portfolio edit of the Alcon Entertainment production. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:00.7",
+        "00:03",
+        "00:06"
+      ]
+    },
+    {
+      "record_id": "br2049-denabase-reel",
+      "artifact_id": "br2049-denabase-reader",
+      "title": "Blade Runner 2049 Denabase reader",
+      "creator": "Territory Studio",
+      "source_url": "https://territorystudio.com/project/blade-runner-2049/",
+      "media_url": "https://player.vimeo.com/video/471319727",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "960 × 401 inspected view",
+      "locator": "LAPD: Denabase embedded clip, played and paused at the listed offsets in Chrome. 1366 × 570 decoded.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The operator faces a hooded reader at 00:00.7. The edited close view shows dense code trigrams to either side of a light well at 00:03. At 00:06 two narrow, aligned text strips occupy the center. At 00:09 the same dark cyan field holds two separate profile boxes with large X marks and short labels."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Territory Studio portfolio edit of the Alcon Entertainment production. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:00.7",
+        "00:03",
+        "00:06",
+        "00:09"
+      ]
+    },
+    {
+      "record_id": "br2049-wallace-limo-reel",
+      "artifact_id": "br2049-wallace-limo",
+      "title": "Blade Runner 2049 Wallace vehicle console",
+      "creator": "Territory Studio",
+      "source_url": "https://territorystudio.com/project/blade-runner-2049/",
+      "media_url": "https://player.vimeo.com/video/471437848",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "960 × 401 inspected view",
+      "locator": "Wallace Corp: Limo and Spinner embedded clip. Played and paused in Chrome. 1366 × 570 decoded.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "At 00:03 the cockpit shell separates the central display of converging lines from panels with circles and vertical scales. By 00:06 the edited cabin view shows the same bank smaller, beyond the seats. It remains at the front of the vehicle at 00:09. The video shows cyan-blue in the installed views, while the project text describes a black-and-white design direction."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Territory Studio portfolio edit of the Alcon Entertainment production. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:03",
+        "00:06",
+        "00:09"
+      ]
+    },
+    {
+      "record_id": "duskers-gameplay-overview",
+      "artifact_id": "duskers-drone-console",
+      "title": "Duskers drone console",
+      "creator": "Misfits Attic",
+      "source_url": "https://store.steampowered.com/app/254320/Duskers/",
+      "media_url": "https://video.akamai.steamstatic.com/store_trailers/254320/40235/5cee420a290f08bb9a92c70c3100ff398f661389/1750489409/hls_264_master.m3u8?t=1734566242",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "720 × 406 inspected view",
+      "locator": "Steam movie 256655208, Duskers Gameplay Overview. 1280 × 720 HLS stream sampled every three seconds.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "texture",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The same green-on-black console shows one submitted door instruction at 00:36. At 00:39 the first line remains and a second instruction is followed by pale confirmation text naming the drone and room. At 00:33 the schematic uses short room and door labels against an almost-black field."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Misfits Attic gameplay and publisher trailer. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:33",
+        "00:36",
+        "00:39"
+      ]
+    },
+    {
+      "record_id": "iow-out-now-trailer",
+      "artifact_id": "iow-suit-interface",
+      "title": "In Other Waters dive suit",
+      "creator": "Jump Over the Age",
+      "source_url": "https://store.steampowered.com/app/890720/In_Other_Waters/",
+      "media_url": "https://video.akamai.steamstatic.com/store_trailers/890720/275879/ddd7f94a084f5b3e4c604e45dd6388e0b6cae6c9/1750594012/hls_264_master.m3u8?t=1686299930",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "720 × 406 inspected view",
+      "locator": "Steam movie 256780141, Out Now Trailer. 1280 × 720 HLS stream sampled every three seconds.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "At 00:45 the left specimen pane is blank below a circular scan, beside two ring meters and the contour map. At 00:48 the pane shows specimen properties with written labels while the map and meters remain identifiable. At 00:51 a promotional quote covers a blurred image. Its large upright headline has a different audience from the suit display."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Jump Over the Age gameplay and Fellow Traveller publisher trailer. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:45",
+        "00:48",
+        "00:51"
+      ]
+    },
+    {
+      "record_id": "observation-launch-trailer",
+      "artifact_id": "observation-sam-view",
+      "title": "Observation station camera view",
+      "creator": "No Code (now Screen Burn)",
+      "source_url": "https://store.steampowered.com/app/906100/Observation/",
+      "media_url": "https://video.akamai.steamstatic.com/store_trailers/906100/189349/9d2f366701a1bdfb6aca24f937f43d324fd941cc/1751161671/hls_264_master.m3u8?t=1576189494",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "720 × 406 inspected view",
+      "locator": "Steam movie 256731579, Launch Trailer. 1280 × 720 HLS stream sampled every three seconds. Attribution and trailer date are also on the [Devolver release](https://www.youtube.com/watch?v=FW3zuScqSHU).",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "At 00:51 the tilted camera view sits within a dark surround, with a green symbol at upper right and small 12bit and 4:3 readouts at lower right. The trailer’s preceding promotional title at 00:48 uses centered copy over pure black. The publisher describes the player as the station computer operating its cameras."
+        }
+      ],
+      "downloaded": false,
+      "handling": "No Code gameplay and Devolver Digital publisher trailer. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:48",
+        "00:51"
+      ]
+    },
+    {
+      "record_id": "martian-arm-computer-specimen",
+      "artifact_id": "martian-arm-computer",
+      "title": "The Martian arm computer",
+      "creator": "Territory Studio",
+      "source_url": "https://territorystudio.com/project/the-martian/",
+      "media_url": "https://territorystudio.com/wp-content/uploads/2018/09/Films_Martain_M_008.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1200 × 716",
+      "locator": "Arm Computer section, full 1200 × 716 portfolio still. Focus on the two right panes.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The four-pane sheet shows modules with a common title line. In the upper-right HAB AIRLOCK pane, the oxygen label and large percentage sit beside the orange action cue. In the lower-right crew pane, the short BAD PACKET message sits directly on the affected crew column."
+        }
+      ],
+      "downloaded": true,
+      "handling": "Territory Studio portfolio reproduction, with Twentieth Century Fox film credit. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08."
+    },
+    {
+      "record_id": "martian-hermes-transfer-still",
+      "artifact_id": "martian-hermes-transfer",
+      "title": "The Martian Hermes transfer display",
+      "creator": "Territory Studio",
+      "source_url": "https://territorystudio.com/project/the-martian/",
+      "media_url": "https://territorystudio.com/wp-content/uploads/2018/09/Films_Martian_L_009-1750x810.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1750 × 810",
+      "locator": "Hermes section, full 1750 × 810 picture. Compare the width of the diagnostic columns with the communications panel.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The rectangular monitor shows a large Crew Data Transfer field and a received waveform on the right. The narrower diagnostic register occupies the left. The picture bounds still show the monitor frame and surrounding structure."
+        }
+      ],
+      "downloaded": true,
+      "handling": "Territory Studio portfolio reproduction, with Twentieth Century Fox film credit. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08."
+    },
+    {
+      "record_id": "oblivion-light-table-shot",
+      "artifact_id": "oblivion-light-table",
+      "title": "Oblivion Light Table",
+      "creator": "Bradley G Munkowitz and the Crater Lake Productions graphics team",
+      "source_url": "https://gmunk.com/OBLIVION-GFX/Collect",
+      "media_url": "https://freight.cargo.site/t/original/i/82d595d6390737b6eb7e57ddcff37e13bcf33b6e7072ccd585b0d1366fb7980e/01_OBLVN_Light_Table_UI_01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 720",
+      "locator": "Light Table UI section, first 1280 × 720 still. Compare the enclosures with the operator’s reach.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "At the top edge of the table, monitor banks sit flush across a wide surface. Repeated drone units flank the center map’s red hatched region. An operator approaches the table from its lower edge. The alternate flat map artwork shows part of the same center display."
+        }
+      ],
+      "downloaded": true,
+      "handling": "GMUNK portfolio reproduction. Film copyright Universal Pictures as identified by the source. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08."
+    },
+    {
+      "record_id": "oblivion-light-table-flat-map",
+      "artifact_id": "oblivion-light-table",
+      "title": "Oblivion Light Table map artwork",
+      "creator": "Bradley G Munkowitz and the Crater Lake Productions graphics team",
+      "source_url": "https://gmunk.com/OBLIVION-GFX/Collect",
+      "media_url": "https://freight.cargo.site/t/original/i/692c1d609429b35346f4c6d1b0fa6a56d2b1c4232907c8edc03df609c7e864f4/01_OBLVN_Light_Table_UI_02.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 720",
+      "locator": "Second still in the Light Table UI section.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "The map grid and diagonally hatched red perimeter match the center panel of the in-scene still. An expanded left legend pairs distinct drone symbols and written states."
+        }
+      ],
+      "downloaded": true,
+      "handling": "GMUNK portfolio graphic reproduction. Film copyright Universal Pictures as identified by the source. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "duplicate_of": "oblivion-light-table-shot"
+    },
+    {
+      "record_id": "oblivion-bubbleship-shot",
+      "artifact_id": "oblivion-bubbleship-hud",
+      "title": "Oblivion Bubbleship cockpit HUD",
+      "creator": "Bradley G Munkowitz and team, with Pixomondo integration",
+      "source_url": "https://gmunk.com/OBLIVION-GFX/Collect",
+      "media_url": "https://freight.cargo.site/t/original/i/5528a7848bd0238c0e975bde760fc46c0ed22ee3251bbce6767398c82d438d90/02_OBLVN_Bubbleship_UI_01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1280 × 720",
+      "locator": "Bubbleship UI section, first 1280 × 720 still. Read the graphic relative to the glass and control hardware.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A faint arc and scale occupy the forward glass, above the central control hardware and right of the pilot. The designer describes Pixomondo integrating the HUD within the spherical cockpit so the pilot can use it in flight. The shot alone supplies no measured projection depth or viewing angle."
+        }
+      ],
+      "downloaded": true,
+      "handling": "GMUNK portfolio reproduction. Film copyright Universal Pictures as identified by the source. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08."
+    },
+    {
+      "record_id": "hardspace-gameplay-overview",
+      "artifact_id": "hardspace-visor-and-overlays",
+      "title": "Hardspace: Shipbreaker visor and overlays",
+      "creator": "Blackbird Interactive",
+      "source_url": "https://store.steampowered.com/app/1161580/Hardspace_Shipbreaker/",
+      "media_url": "https://video.akamai.steamstatic.com/store_trailers/1161580/288466/9d6a0693677ee99307d479b400a0181fca78e480/1750630963/hls_264_master.m3u8?t=1590586342",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "720 × 406 inspected view",
+      "locator": "Steam movie 256786837. 1280 × 720 HLS stream sampled every three seconds.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "At 00:27 and 00:33, yellow resource meters occupy the lower viewport despite a scene cut. At 01:21 colored forms fill the scanner view under an upper legend. At 00:51 a promotional headline fills the center. The fixed HUD’s exact fictional visibility is unresolved. The trailer distinguishes its headline from gameplay without settling the affiliation of every prompt."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Blackbird Interactive gameplay and credited publisher trailer. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:27",
+        "00:33",
+        "00:51",
+        "01:21"
+      ]
+    },
+    {
+      "record_id": "black-panther-tactical-table-clip",
+      "artifact_id": "black-panther-tactical-table",
+      "title": "Black Panther tactical table",
+      "creator": "John LePore at Perception for Marvel Studios",
+      "source_url": "https://johnnymotion.com/project/black-panther-future-tech",
+      "media_url": "https://johnnymotion.com/wp-content/uploads/2022/01/Black-Panther-Tech-UI-Design-title-sequence-John-LePore-TacticalTable_01.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "960 × 404 sampled view",
+      "locator": "Vibranium Sand section, 1920 × 808 Chrome playback and half-second frame samples.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "At 00:00–00:02.5 the wide view establishes a low relief on the table. The subsequent close view places the dark relief in the foreground and the operator beyond it. The brief clip leaves the relation of gesture to input and the function of individual marks ambiguous."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Clip hosted by credited Perception creative director John LePore. Marvel Studios film. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:00–00:02.5",
+        "00:03–00:05"
+      ]
+    },
+    {
+      "record_id": "br2049-ui-reel-sample",
+      "artifact_id": "br2049-ui-reel-mixed",
+      "title": "Blade Runner 2049 mixed UI reel",
+      "creator": "Territory Studio",
+      "source_url": "https://territorystudio.com/project/blade-runner-2049/",
+      "media_url": "https://www.youtube.com/watch?v=H07HumKRQKE",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "640 × 360 decoded",
+      "locator": "Verified studio upload, played and sampled in Chrome at 640 × 360.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "At 00:03 a centered series of circles fills the frame without a shown device. At 00:15, 00:24 and 00:34 the reel edits across different surfaces and graphics. Reviewed as a mixed treatment, with no extra work credited from the montage."
+        }
+      ],
+      "downloaded": false,
+      "handling": "Territory Studio portfolio edit of the Alcon Entertainment production. Viewed for analysis, with citation and original link only. Display, crop, download offering and production reuse permission unconfirmed from the source on 2026-12-08.",
+      "timestamps": [
+        "00:03",
+        "00:15",
+        "00:24",
+        "00:34"
+      ]
+    },
+    {
+      "record_id": "oblivion-montage-unavailable",
+      "artifact_id": "oblivion-montage-unavailable",
+      "title": "Oblivion GFX Process Montage",
+      "creator": "GMUNK",
+      "source_url": "https://gmunk.com/OBLIVION-GFX/Collect",
+      "media_url": "https://player.vimeo.com/video/64377100",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "review_status": "unresolved",
+      "inspection": "unavailable",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": false,
+      "notes": "Portfolio embed and direct player failed to begin playback. Linked design stills were accessible.",
+      "handling": "Original link for context only. No asset acquired or cleared."
+    },
+    {
+      "record_id": "dead-space-extended-gated",
+      "artifact_id": "dead-space-extended-gated",
+      "title": "Dead Space Extended Gameplay Walkthrough",
+      "creator": "EA Motive",
+      "source_url": "https://blog.playstation.com/2022/10/14/dead-space-hands-on-details--upgraded-and-expanded-horror-gameplay/",
+      "media_url": "https://www.youtube.com/watch?v=96yUNw2zfW4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "review_status": "unresolved",
+      "inspection": "unavailable",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": false,
+      "notes": "Official channel required sign-in to verify age. PlayStation’s embedded footage also presented an age gate.",
+      "handling": "Original link for context only. No asset acquired or cleared."
+    },
+    {
+      "record_id": "black-panther-montage-unavailable",
+      "artifact_id": "black-panther-montage-unavailable",
+      "title": "Black Panther Tech / UI Design + Title Sequence Montage",
+      "creator": "John LePore",
+      "source_url": "https://johnnymotion.com/project/black-panther-future-tech",
+      "media_url": "https://player.vimeo.com/video/668995292",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "review_status": "unresolved",
+      "inspection": "unavailable",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": false,
+      "notes": "Maker page and direct Vimeo player both failed to begin playback. The smaller direct table excerpt played and was kept as a boundary comparison.",
+      "handling": "Original link for context only. No asset acquired or cleared."
+    }
+  ]
+}

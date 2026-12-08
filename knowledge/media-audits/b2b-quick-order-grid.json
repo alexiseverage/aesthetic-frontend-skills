@@ -1,0 +1,601 @@
+{
+  "media": [
+    {
+      "record_id": "adobe-commerce-list",
+      "artifact_id": "adobe-commerce",
+      "title": "Adobe Commerce Quick Order",
+      "creator": "Adobe Commerce",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/quick-order",
+      "media_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/media_16f608005caab449e2ace678314a0b23a09d04eaf.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1489 × 367 original PNG, Method 2, populated list",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type"
+          ],
+          "observation": "Two bordered SKU inputs align with smaller quantity fields. Each product name and price stays directly beneath its identifier in a gray band."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "adobe-commerce-single",
+      "artifact_id": "adobe-commerce",
+      "title": "Adobe Commerce Quick Order",
+      "creator": "Adobe Commerce",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/quick-order",
+      "media_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/media_11f21e07224e87696e7120d6be44e2702ae3253a5.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "adobe-commerce-list",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1488 × 213 original PNG, Method 1, resolved single SKU",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "texture"
+          ],
+          "observation": "The Fusion Backpack name, thumbnail and price appear below the typed SKU while the quantity field stays aligned with the input."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "adobe-commerce-options",
+      "artifact_id": "adobe-commerce",
+      "title": "Adobe Commerce Quick Order",
+      "creator": "Adobe Commerce",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/quick-order",
+      "media_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/media_1bae8e17034bb95f9970d13c51f3976e9cb8829dd.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "adobe-commerce-list",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1490 × 264 original PNG, Method 2, unresolved options",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "The warning icon and amber band sit within the Electra Bra Top line below the identity panel. The SKU field and quantity 1 are still visible."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "adobe-commerce-paste",
+      "artifact_id": "adobe-commerce",
+      "title": "Adobe Commerce Quick Order",
+      "creator": "Adobe Commerce",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/quick-order",
+      "media_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/media_1bb1ccacfa67d4c15442df7f8e2e75296ede09929.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "adobe-commerce-list",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1381 × 222 original PNG, Method 2, pasted SKUs",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A wide multiline field holds two identifiers while the delimiter instruction and Add to List action sit underneath it."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "adobe-commerce-upload",
+      "artifact_id": "adobe-commerce",
+      "title": "Adobe Commerce Quick Order",
+      "creator": "Adobe Commerce",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/quick-order",
+      "media_url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/media_1869d2b15f5a4dc58a459f7bc23b2fe59a5e43a22.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "adobe-commerce-list",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1472 × 146 original PNG, Method 3, before file selection",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The upload label, required CSV columns, sample link and file selector are presented together."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bss-bulk-import-skipped",
+      "artifact_id": "bss-bulk-import",
+      "title": "BSS Bulk Import",
+      "creator": "BSS B2B Solutions",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://docs.bss-b2b.solutions/quote-quick-order/quick-order/csv-upload-bulk-import/",
+      "media_url": "https://docs.bss-b2b.solutions/_astro/storefront-qo-bulk-import-skipped-rows.S_x-rhVG_Pt4Jl.webp",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1600 × 1578 served WebP, section 4.2, expanded skipped-row details",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "type"
+          ],
+          "observation": "A warning and expanded list name the file and source rows for an unknown SKU, an empty SKU and a nonpositive or invalid quantity. The three accepted variants still show editable quantities below."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bss-bulk-import-choose",
+      "artifact_id": "bss-bulk-import",
+      "title": "BSS Bulk Import",
+      "creator": "BSS B2B Solutions",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://docs.bss-b2b.solutions/quote-quick-order/quick-order/csv-upload-bulk-import/",
+      "media_url": "https://docs.bss-b2b.solutions/_astro/storefront-qo-bulk-import.Drem_4NM_2vGW3F.webp",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "bss-bulk-import-skipped",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "706 × 433 served WebP, section 1, before upload",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The central drop area states accepted file formats. The example file, cancel control and unavailable cart action share the footer."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "ive-quick-order-form",
+      "artifact_id": "ive-quick-order",
+      "title": "IVE Online Store Quick Order Form",
+      "creator": "IVE Group",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://ecom.ivegrouponline.com.au/assets/Customer_UserGuide.pdf",
+      "media_url": "https://ecom.ivegrouponline.com.au/assets/Customer_UserGuide.pdf#page=8",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 8, printed page 7, rendered at 1379 × 1950. Middle import and bottom stock failure views",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "cultural-markers",
+            "spatial"
+          ],
+          "observation": "A two-column SKU/quantity spreadsheet is shown with the upload controls. In the bottom screenshot the stock banner names the same SKU as the intact size-specific row below, where quantity 1 remains visible."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "shopify-variant-list-variants",
+      "artifact_id": "shopify-variant-list",
+      "title": "Shopify Summer ’23 Quick order lists",
+      "creator": "Shopify",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.shopify.com/editions/summer2023",
+      "media_url": "https://cdn.shopify.com/s/files/1/0689/2342/4790/files/Quickorder-cards_ceef4003-8957-48fd-aa31-69535aff9ded.png?v=1690330775",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1344 × 855 original PNG under Quick order lists",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "On dark fields, six explicit color/size/width combinations align with quantity controls and per-variant amounts. A separated footer totals 30 items. The state visibly supports ordering named variants without a SKU search."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "shopware-quick-orders-blank",
+      "artifact_id": "shopware-quick-orders",
+      "title": "Shopware Quick orders",
+      "creator": "Shopware",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://docs.shopware.com/en/shopware-6/commercial/b2b-components/#quick-orders",
+      "media_url": "https://docs.shopware.com/assets/en/shopware-6/commercial/b2b-components/v1-2-6-0/1743756715_b2bcomponents_schnellbestellungen_en.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1104 × 358 original PNG, Frontend view, numbered diagram after account navigation",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A Product field shares the first line with a quantity showing zero. Upload is above the line on the left, with shopping-list and cart controls above it on the right. The numbered circles are guide annotations."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "opti-order-upload-upload",
+      "artifact_id": "opti-order-upload",
+      "title": "Optimizely B2B Commerce Order Upload",
+      "creator": "Optimizely",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://webhelp.optimizely.com/latest/en/b2b-commerce/orders/quickorderandorderupload/submitorderusingorderupload.htm",
+      "media_url": "https://webhelp.optimizely.com/latest/en/b2b-commerce/article_images/orderuploadscreen_210122533.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1044 × 381 original PNG, Order Upload Screen, before file selection",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A separate upload screen puts the chooser and optional column-header checkbox beside numbered format instructions, including an optional units column."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "magedelight-quick-order-empty",
+      "artifact_id": "magedelight-quick-order",
+      "title": "MageDelight Quick Order for Magento 2",
+      "creator": "MageDelight",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/magedelight-orderbysku-1-1-3-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/magedelight-orderbysku-1-1-3-ce/user_guides.pdf#page=4",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 4, rendered at 1238 × 1750, frontend screen",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A blank SKU with quantity 1 sits above a separate Upload File box. The box includes a file check and a sample download."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "magedelight-quick-order-detail",
+      "artifact_id": "magedelight-quick-order",
+      "title": "MageDelight Quick Order for Magento 2",
+      "creator": "MageDelight",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/magedelight-orderbysku-1-1-3-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/magedelight-orderbysku-1-1-3-ce/user_guides.pdf#page=5",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "magedelight-quick-order-empty",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 5, rendered at 1238 × 1750, expanded valid SKU",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "The populated SKU and quantity keep their positions above a large expanded picture, price and detail panel. The invalid-SKU message is described below the illustration."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "b2bmage-quick-order-form",
+      "artifact_id": "b2bmage-quick-order",
+      "title": "B2BMage Quick Order",
+      "creator": "B2BMage / APPSeCONNECT",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/appseconnect-extension-b2b-100-0-0-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/appseconnect-extension-b2b-100-0-0-ce/user_guides.pdf#page=46",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 46, rendered at 1237 × 1750, Fig. 58 in the account dashboard",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The SKU search, quantity stepper and Remove link form one compact line. The manual entry buttons and separate file tool have their own actions."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "b2bmage-quick-order-file",
+      "artifact_id": "b2bmage-quick-order",
+      "title": "B2BMage Quick Order",
+      "creator": "B2BMage / APPSeCONNECT",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/appseconnect-extension-b2b-100-0-0-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/appseconnect-extension-b2b-100-0-0-ce/user_guides.pdf#page=47",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "b2bmage-quick-order-form",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 47, rendered at 1237 × 1750, Figs. 59–60",
+      "observations": [
+        {
+          "dimensions": [
+            "cultural-markers",
+            "spatial"
+          ],
+          "observation": "An annotation frames the file tool on the same screen. The adjacent spreadsheet example shows a concrete SKU and quantity. The prose limits this version to simple products."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "ced-quick-bulk-order-blank",
+      "artifact_id": "ced-quick-bulk-order",
+      "title": "CedCommerce Quick Bulk Order",
+      "creator": "CedCommerce",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/ced-module-quick-order-0-0-2-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/ced-module-quick-order-0-0-2-ce/user_guides.pdf#page=4",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 4, rendered at 1238 × 1750, lower storefront illustration",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "A gray header organizes blank orderable lines. Row-level cart icons and the whole-list cart action have different positions."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "ced-quick-bulk-order-entry",
+      "artifact_id": "ced-quick-bulk-order",
+      "title": "CedCommerce Quick Bulk Order",
+      "creator": "CedCommerce",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/ced-module-quick-order-0-0-2-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/ced-module-quick-order-0-0-2-ce/user_guides.pdf#page=5",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "ced-quick-bulk-order-blank",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 5, rendered at 1238 × 1750, populated form and success strip",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "A dropdown is anchored under the second line’s lookup while the first line keeps its quantity and price. The success banner is shown as a separate crop."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "aheadworks-quick-order-overview",
+      "artifact_id": "aheadworks-quick-order",
+      "title": "Aheadworks Quick Order by SKU",
+      "creator": "Aheadworks",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/aheadworks-module-quick-order-1-0-1-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/aheadworks-module-quick-order-1-0-1-ce/user_guides.pdf#page=5",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 5, rendered at 1238 × 1750, annotated storefront overview",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "One populated line shows jacket options and quantity. Entry, multiple SKUs and file import share the area above the list."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "aheadworks-quick-order-file-error",
+      "artifact_id": "aheadworks-quick-order",
+      "title": "Aheadworks Quick Order by SKU",
+      "creator": "Aheadworks",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/aheadworks-module-quick-order-1-0-1-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/aheadworks-module-quick-order-1-0-1-ce/user_guides.pdf#page=8",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "aheadworks-quick-order-overview",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 8, rendered at 1238 × 1750, disallowed file type dialog",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The whole-file failure occupies a dialog with an acknowledgement control. The inline guide text separately describes data-layout rejection."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "aheadworks-quick-order-configure",
+      "artifact_id": "aheadworks-quick-order",
+      "title": "Aheadworks Quick Order by SKU",
+      "creator": "Aheadworks",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://commercemarketplace.adobe.com/media/catalog/product/aheadworks-module-quick-order-1-0-1-ce/user_guides.pdf",
+      "media_url": "https://commercemarketplace.adobe.com/media/catalog/product/aheadworks-module-quick-order-1-0-1-ce/user_guides.pdf#page=9",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "aheadworks-quick-order-overview",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "PDF page 9, rendered at 1238 × 1750, Product List and Configure Juno Jacket",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "The product list shows a configured line next to an unresolved variant with a Configure link. The lower panel shows a separate size and color configuration dialog."
+        }
+      ],
+      "handling": "Credit the named vendor or publisher. Linked analysis only. Display, crops, file redistribution, and production reuse permissions unconfirmed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "fancystudio-woocommerce-demo-catalog",
+      "artifact_id": "fancystudio-woocommerce-demo",
+      "title": "Fancy Studio WooCommerce demo",
+      "creator": "fancy|studio",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://woo.fancystudio.digital/quick-order/",
+      "media_url": "https://woo.fancystudio.digital/quick-order/",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1440 × 1000 Chrome 158 viewport",
+      "states": [
+        "Initial guest grid. Adjacent pack variants occupy distinct lines with abbreviated SKUs alongside stock, price and quantity. A muted single-pack row shows stock of zero."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Initial guest grid. Adjacent pack variants occupy distinct lines with abbreviated SKUs alongside stock, price and quantity. A muted single-pack row shows stock of zero."
+        }
+      ],
+      "handling": "Credit fancy|studio. Link and analyze the public demo only. Display, crops, redistribution and production reuse permissions unconfirmed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "fancystudio-woocommerce-demo-paste",
+      "artifact_id": "fancystudio-woocommerce-demo",
+      "title": "Fancy Studio WooCommerce demo",
+      "creator": "fancy|studio",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://woo.fancystudio.digital/quick-order/",
+      "media_url": "https://woo.fancystudio.digital/quick-order/",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "duplicate",
+      "duplicate_of": "fancystudio-woocommerce-demo-catalog",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1440 × 1000 Chrome 158 viewport",
+      "states": [
+        "Quick paste with auto-detect and two sample lines, one known pack variant at quantity 2 and a fabricated unknown SKU at quantity 4. The settled result keeps both original entries visible, displays the matched quantity in its own row and names the unknown SKU in a warning below."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Quick paste with auto-detect and two sample lines, one known pack variant at quantity 2 and a fabricated unknown SKU at quantity 4. The settled result keeps both original entries visible, displays the matched quantity in its own row and names the unknown SKU in a warning below."
+        }
+      ],
+      "handling": "Credit fancy|studio. Link and analyze the public demo only. Display, crops, redistribution and production reuse permissions unconfirmed.",
+      "downloaded": false
+    }
+  ]
+}

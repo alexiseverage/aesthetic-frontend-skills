@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rain Archive sample reader</title>
+  <link rel="stylesheet" href="screen.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Rain Archive</p>
+      <h1>Sample reader</h1>
+      <p>Check which sample needs review before filing.</p>
+    </header>
+
+    <section class="instrument" aria-labelledby="desk">
+      <div class="instrument-plate">
+        <h2 id="desk">Reading desk</h2>
+        <p>Archive bench 04</p>
+      </div>
+      <fieldset>
+        <legend>Select a collection tray</legend>
+        <label><input type="radio" name="tray" id="covered" checked> Covered collection tray</label>
+        <label><input type="radio" name="tray" id="windward"> Windward roof collection after the first autumn rain</label>
+      </fieldset>
+      <section class="readout" aria-labelledby="readout">
+        <h3 id="readout">Sample readout</h3>
+        <div class="sample-diagram" aria-hidden="true">
+          <div class="sample-window"></div>
+        </div>
+        <div class="record" id="covered-record">
+          <dl>
+            <div><dt>Sample ID</dt><dd>R-016</dd></div>
+            <div><dt>Intake seal</dt><dd>Matched</dd></div>
+            <div><dt>Disposition</dt><dd>Ready to file</dd></div>
+          </dl>
+          <p>Recorded seal code matches the intake log.</p>
+        </div>
+        <div class="record" id="windward-record">
+          <dl>
+            <div><dt>Sample ID</dt><dd>R-027</dd></div>
+            <div><dt>Intake seal</dt><dd>Mismatch</dd></div>
+            <div><dt>Disposition</dt><dd>Review required</dd></div>
+          </dl>
+          <p>Recorded seal code differs from the intake log.</p>
+        </div>
+      </section>
+    </section>
+    <footer><p>Fictional archive instrument. <a href="README.md">Design evidence and source notes</a></p></footer>
+  </main>
+</body>
+</html>
