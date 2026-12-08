@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night post — Lanterns for the moths</title>
+  <style>
+    :root {
+      --stock: #fbefd3;
+      --ink: #183b3c;
+      --second-ink: #943e2e;
+      --rule: #8c6b50;
+      font: 100%/1.55 Georgia, serif;
+      color: var(--ink);
+      background: #e7dec7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-inline-size: 48rem; margin-inline: auto; padding: clamp(.5rem, 4vw, 1.75rem); overflow-wrap: anywhere; }
+    .eyebrow, .edition, .side-label { font: 700 .85rem/1.4 system-ui, sans-serif; }
+    .eyebrow { letter-spacing: .05em; }
+    .face, .verso, summary {
+      padding: clamp(.6rem, 4vw, 1.5rem);
+      background: var(--stock);
+      border: 1px solid var(--ink);
+    }
+    .face { display: grid; gap: .6rem; align-items: center; border: 4px double var(--ink); }
+    h1 { font-size: clamp(1.4rem, 5.5vw, 2.9rem); line-height: 1.06; margin: .2em 0; }
+    .face p { margin: .45em 0; }
+    .edition, .side-label { color: var(--second-ink); }
+    svg { display: block; inline-size: 100%; max-block-size: 15rem; }
+    details { margin-block-start: .6rem; }
+    summary { cursor: pointer; font-family: system-ui, sans-serif; font-weight: 650; min-block-size: 44px; }
+    summary:focus-visible { outline: 3px solid var(--second-ink); outline-offset: -5px; }
+    .verso { border-block-start: 0; display: grid; gap: .9rem; }
+    .verso section:last-child { border-block-start: 1px solid var(--rule); padding-block-start: .8rem; }
+    .verso h2 { margin: 0; }
+    .verso p { margin: .35em 0 0; }
+    .stamp { display: inline-block; border: 1px dashed currentColor; padding: .25em .45em; color: var(--second-ink); }
+    @media (min-width: 38rem) {
+      .face { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+      .verso { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .verso section:last-child { border: 0; border-inline-start: 1px solid var(--rule); padding: 0 0 0 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Night post · Original design study</p>
+    <article aria-labelledby="greeting">
+      <header class="face">
+        <div>
+          <p class="edition">October night mail · Design no. 02</p>
+          <h1 id="greeting">Lanterns for the moths</h1>
+          <p>A rooftop greeting for the last night of October.</p>
+        </div>
+        <svg data-art aria-hidden="true" viewBox="0 0 180 144" xmlns="http://www.w3.org/2000/svg">
+          <path fill="none" stroke="#943e2e" stroke-width="7" d="M34 116V64a56 56 0 0 1 112 0v52z"/>
+          <path fill="#183b3c" d="M87 68 38 40l17 42 32 11-25 4 12 20 14-11 2 12 2-12 14 11 12-20-25-4 32-11 17-42-49 28-3-10z"/>
+          <path fill="none" stroke="#943e2e" stroke-width="3" d="M26 128h128M16 136h148"/>
+        </svg>
+      </header>
+      <details>
+        <summary>Read message and address for the rooftop moth lantern watch</summary>
+        <div class="verso">
+          <section aria-labelledby="message-label">
+            <h2 class="side-label" id="message-label">Message</h2>
+            <p>Tie a blue ribbon to the lantern rail before dusk. Leave the bottom step dark for the moths.</p>
+          </section>
+          <section aria-labelledby="address-label">
+            <h2 class="side-label" id="address-label">Address</h2>
+            <p class="stamp" aria-hidden="true">Night route · 02</p>
+            <p><strong>After-Dark Pollinator Correspondence Desk</strong><br>North stair, Community Rooftop Garden</p>
+          </section>
+        </div>
+      </details>
+    </article>
+  </main>
+</body>
+</html>
