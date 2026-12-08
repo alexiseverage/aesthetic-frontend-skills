@@ -2,7 +2,7 @@
 slug: pop-art
 label: Pop Art
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 source: direct museum media and collection records; previous text synthesis retained
 image_count: 30
 evidence_level: standard
@@ -12,66 +12,20 @@ aliases: ["Pop", "Pop Art Movement"]
 
 # Pop Art
 
+## Current Synthesis — 2026-12-08
+
+Pop Art reworks images and objects familiar from advertising, consumer goods, news and other mass media. In Roy Lichtenstein's *Alka Seltzer* (pa-06), a regular dot field and dark contours translate a product illustration into a print. Richard Hamilton's *My Marilyn* (pa-19) preserves the sequence and editing marks of celebrity contact sheets. Claes Oldenburg's *Soft Light Switches– “Ghost Version” II* (pa-15) makes a household fitting sag and wrinkle in fabric. Each work changes how a familiar subject is reproduced, cropped, repeated or made. [Art Institute of Chicago](https://www.artic.edu/artworks/122054) · [V&A](https://collections.vam.ac.uk/item/O1038209/) · [Art Institute of Chicago](https://www.artic.edu/artworks/238642)
+
+Those relationships carry more weight than any one palette or printing effect. Tom Wesselmann's *TV Still Life* (pa-28) sets a monochrome screen image against a flat pear and tiled ground. Andy Warhol's *Big Electric Chair* (pa-04) uses granular color around a dark subject. A contemporary interface can place an original everyday object in several crops for comparison and keep its labels and controls stable. The linked audit covers British and US work, chiefly prints, and supplies evidence about composition and material. Interaction timing is a design choice for the new interface. [Smithsonian American Art Museum](https://americanart.si.edu/artwork/tv-still-life-portfolio-11-pop-artists-volume-iii-27550) · [Art Institute of Chicago](https://www.artic.edu/artworks/229360)
+
 ## Source / Evidence Links
-
-- https://www.tate.org.uk/art/art-terms/p/pop-art
-- https://www.theartstory.org/movement/pop-art/
-- https://www.britannica.com/art/Pop-art
-
-The original text-only table remains as history. Its percentage labels were not measured statistics; the dated direct-media synthesis corrects its flat-primary/comic/dot-only and no-painterly/no-volume absolutes.
-
-## Dimension Synthesis
-
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | flat primaries, comic-book yellow/red/blue, black-and-white structure, and occasional neon accent. | Ben-Day-dot-derived halftone color blocks and product-packaging brights. | subtle tonal modeling or moody atmospheric gradients. |
-| Type | bold display lettering, comic captions, speech-bubble logic, and heavy outline treatment. | tabloid and ad-derived sans/serif mixes. | quiet neutral typography with no performative mass-media signal. |
-| Texture | halftone dots, flat screenprint fields, crisp outlines, and poster-surface smoothness. | newsprint grain and offset-print reference. | soft painterly blending or tactile craft texture as the main event. |
-| Shape | comic panels, speech balloons, product silhouettes, celebrity portrait crops, and sign-like framing. | packaging blocks and ray-burst motifs. | ornamental arabesque or organic psychedelic flow. |
-| Motion | staccato cut-in energy, panel reveals, and ad-like punch. | caption pop and repeat-frame transitions. | slow dreamy drift or solemn ceremonial pacing. |
-| Spatial | panel-based composition, repeated motifs, and poster-like frontal impact. | split-frame storytelling and ad-layout borrowing. | deep immersive perspective worlds. |
-| Cultural markers | consumer goods, celebrity, comics, advertising, Warhol/Lichtenstein/Hamilton lineages, and mass-media repetition. | camp commerciality and witty irony. | generic bright fun without media-critique context. |
-
-## Image Descriptions
-
-No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
-
-## Analysis
-
-Pop Art’s provenance is inseparable from postwar consumer culture and fine-art engagement with advertising, comics, and celebrity imagery. Tate, Britannica, and TheArtStory all anchor it in mass-media quotation rather than in free-floating colorful play.
-
-Representative visual evidence includes comic panels, speech bubbles, hard outlines, flat print color, and repeated product or celebrity imagery. In digital translation, the style is strongest when the interface feels like mediated publicity rather than merely colorful illustration.
-
-Ethical and usage note: Pop Art often borrows from branded and copyrighted media ecosystems; contemporary use should avoid lazy infringement-by-vibe or flattening the movement into empty retro cheerfulness. Its critical relation to consumer spectacle is part of the provenance.
-
-## Connections
-
-- `psychedelic` — both peak in the 1960s, but Pop Art is flat, commercial, and ironic where psychedelic is immersive, curved, and ecstatic.
-- `memphis` — both use loud color, but Memphis is abstract-geometric postmodern design; Pop Art is media-representational.
-- `wartime-propaganda` — both are poster-strong, but propaganda is directive and moralized while Pop Art is media-reflexive and commercially ambivalent.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.
-
-## Direct Media Audit
-
-### 2026-11-12 — beyond one comic-print recipe
-
-Thirty full-size, individually inspected museum records yield **30 unique still artworks/designs**: Art Institute of Chicago 16, V&A 10 and Smithsonian American Art Museum 4. The 10-item floor and 30-item target are met. Zero confirmed duplicate versions, unresolved identities, generated references, thumbnail-only records or moving media are included. Artist/title/accession and composition checks distinguish independently authored works: Warhol's Marilyn, Hamilton's My Marilyn and Warhol's Jackie I do not share one underlying composition or photograph. One colorway of each selected work is counted. This is a British/US, largely print-focused corpus; its author/region coverage is not a global survey.
-
-The pool began with six artist queries in AIC, five V&A creator queries and Smithsonian collection/exhibition leads. Generic keyword searches also returned unrelated pop music, later design and artists' namesakes, which were not promoted into evidence. Tate text access returned 403 and was not used as new inspected media. A small Smithsonian exhibition image was followed through to its IDS original; V&A IIIF and AIC's accessible 843px viewer images were inspected at their useful supplied resolution. Printed photographic blur/grain is retained, not falsely sharpened. Dates follow collection records: a later print edition of an earlier collage is not automatically dated to the source motif's invention.
-
-Rights remain with institutions, artists/estates and credited photographers. Analytical references remain outside delivery; no protected celebrity likeness, comic panel, brand mark or traced artwork is incorporated into the application. People, nude forms and historic discriminatory wording appear in some source artifacts and were examined as evidence, not adopted as contemporary product imagery or language. The new interface uses original everyday objects only.
-
-### Context / source triangulation
 
 - [MoMA's movement account](https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/themes/pop-art/) connects British/US work with consumer goods, popular media and blurred boundaries between commercial methods and art. It supports ironic quotation and multiples without requiring one comic branch for every work.
 - [Smithsonian's Pop Art Prints](https://americanart.si.edu/exhibitions/pop) explains the relation between commercial printing, editioned multiples and wider circulation; its 37-work exhibition is context, not a claimed 37-artifact inspection count. The four selected full originals are separately described below.
 - [Government Art Collection's Hamilton account](https://artcollection.dcms.gov.uk/person/hamilton-richard/) situates This Is Tomorrow in 1956 and his earlier work around technology and mass culture. Only the source's historical account is summarized; no claim that a letter's description is a rigid UI token specification.
 - Institution records for Warhol's chair/news imagery, Oldenburg's clothespin/soft switches, Hamilton's technical tyre print and Rosenquist's billboard-derived collage provide deliberate counterexamples to a single cheerful flat comic formula.
 
-### Current synthesis / claim map
+## Dimension Synthesis
 
 | Dimension | Observed support and exceptions | Confidence / limits |
 |---|---|---|
@@ -83,7 +37,7 @@ Rights remain with institutions, artists/estates and credited photographers. Ana
 | Spatial | Repeated serial fields, cropped publicity and mismatched scale; quiet technical white space (21), isolated three-dimensional object (14–15). | High for edited image/object relationships; broad frontal impact is common rather than compulsory density. |
 | Cultural markers | Commercial reproduction, consumer goods, celebrity, political news, technology and British collage/US seriality. | High for this selected lineage, moderate for wider international practice. The same methods can be seductive, critical, grave or playful. |
 
-### Individually inspected image descriptions
+## Image Descriptions
 
 - **pa-01 — Mao (1972)**, Andy Warhol
 American, 1928-1987. [Source](https://www.artic.edu/artworks/47149); [inspected media](https://www.artic.edu/iiif/2/97cb5c4b-cce5-c4d8-f303-613ce92832c7/full/843,/0/default.jpg), 843×1094, accessed 2026-11-12. A familiar photographic portrait becomes an orange/yellow face over a pale blue ground, with coarse black screen texture and visibly brushed pink, olive and yellow paint. Pop imagery here permits painterly marks and political subject matter, not only clean flat comics.
@@ -139,10 +93,73 @@ British (1924-2005). [Source](https://www.artic.edu/artworks/124718); [inspected
 - **pa-29 — Jackie I, 1966**, Andy Warhol. [Source](https://americanart.si.edu/artwork/jackie-i-portfolio-11-pop-artists-volume-i-26708); [inspected media](https://ids.si.edu/ids/deliveryService?id=SAAM-1966.29.2_1&max=1600), 1330×1600, accessed 2026-11-12. A celebrity/news photograph is sharply cropped into black and pale paper with fine halftone texture. Little midtone survives and the uneven edges show reproduction; no bright color or speech text is present.
 - **pa-30 — Cut out Nude, 1965**, Tom Wesselmann. [Source](https://americanart.si.edu/artwork/cut-out-nude-portfolio-11-pop-artists-volume-i-27551); [inspected media](https://ids.si.edu/ids/deliveryService?id=SAAM-1966.29.1_1&max=1600), 1600×1256, accessed 2026-11-12. A shaped pale pink/orange vinyl form floats on broad white paper, using flat yellow hair, red lips and a few soft contours. Die-cut edge and low relief are part of the print object, so a rectangular flat panel is not universal.
 
-### Dated analysis and application guidance
+## Direct Media Audit
+
+### 2026-11-12 — beyond one comic-print recipe
+
+Thirty full-size, individually inspected museum records yield **30 unique still artworks/designs**: Art Institute of Chicago 16, V&A 10 and Smithsonian American Art Museum 4. The 10-item floor and 30-item target are met. Zero confirmed duplicate versions, unresolved identities, generated references, thumbnail-only records or moving media are included. Artist/title/accession and composition checks distinguish independently authored works: Warhol's Marilyn, Hamilton's My Marilyn and Warhol's Jackie I do not share one underlying composition or photograph. One colorway of each selected work is counted. This is a British/US, largely print-focused corpus; its author/region coverage is not a global survey.
+
+The pool began with six artist queries in AIC, five V&A creator queries and Smithsonian collection/exhibition leads. Generic keyword searches also returned unrelated pop music, later design and artists' namesakes, which were not promoted into evidence. Tate text access returned 403 and was not used as new inspected media. A small Smithsonian exhibition image was followed through to its IDS original; V&A IIIF and AIC's accessible 843px viewer images were inspected at their useful supplied resolution. Printed photographic blur/grain is retained, not falsely sharpened. Dates follow collection records: a later print edition of an earlier collage is not automatically dated to the source motif's invention.
+
+Rights remain with institutions, artists/estates and credited photographers. Analytical references remain outside delivery; no protected celebrity likeness, comic panel, brand mark or traced artwork is incorporated into the application. People, nude forms and historic discriminatory wording appear in some source artifacts and were examined as evidence, not adopted as contemporary product imagery or language. The new interface uses original everyday objects only.
+
+## Analysis
 
 The useful invariant is an explicit relation to reproduced mass culture or ordinary commodities, with deliberate shifts in scale, repetition, framing, material or media treatment. A bright interface alone is insufficient. A printed dot pattern need not be called Ben-Day unless the particular technique is established. Monochrome political photographs and soft fabric switches are not failures to conform to a cartoon stereotype.
 
 For a contemporary quotation, use original recognizable household/work objects, repeated image panels and typography drawn from commercial print categories. Let the interaction actually use repetition or comparison rather than merely attach a borrowed famous image. Stable controls, readable captions and a still composition can preserve the metaphor. Exact transition durations, font names and breakpoints remain proposed values. A matching game is a new application of serial recognition, not a claim that historic artists authored this web interaction.
 
+## Connections
+
+- `psychedelic` shares period context with selected Pop work and uses perceptual distortion and immersive composition as its own organizing devices.
+- `memphis` also uses emphatic color. Its geometric object and interior systems draw on a distinct postmodern design context.
+- `wartime-propaganda` gives mass-produced graphics an institutional persuasion role. The Pop works here bring media imagery and distribution methods into art practice.
+
+## Research Updates
+
+- 2026-12-08 — Moved the direct-media synthesis and named comparisons to the opening. Reviewed the July account alongside the November evidence.
 - 2026-11-12: Added 30 directly viewed museum works across three collections; updated current evidence/count and appended corrections. Expanded texture, color, type, material and spatial variants; retained unknown historical interaction timing and print/geographic sampling limits without erasing prior notes.
+
+## Historical Profile — 2026-07-15
+
+This text-only backfill predates the November direct-media audit. Its percentage headings were descriptive labels. The table and zero-work statement document the July review.
+
+### Source / Evidence Links
+
+- https://www.tate.org.uk/art/art-terms/p/pop-art
+- https://www.theartstory.org/movement/pop-art/
+- https://www.britannica.com/art/Pop-art
+
+### Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | flat primaries, comic-book yellow/red/blue, black-and-white structure, and occasional neon accent. | Ben-Day-dot-derived halftone color blocks and product-packaging brights. | subtle tonal modeling or moody atmospheric gradients. |
+| Type | bold display lettering, comic captions, speech-bubble logic, and heavy outline treatment. | tabloid and ad-derived sans/serif mixes. | quiet neutral typography with no performative mass-media signal. |
+| Texture | halftone dots, flat screenprint fields, crisp outlines, and poster-surface smoothness. | newsprint grain and offset-print reference. | soft painterly blending or tactile craft texture as the main event. |
+| Shape | comic panels, speech balloons, product silhouettes, celebrity portrait crops, and sign-like framing. | packaging blocks and ray-burst motifs. | ornamental arabesque or organic psychedelic flow. |
+| Motion | staccato cut-in energy, panel reveals, and ad-like punch. | caption pop and repeat-frame transitions. | slow dreamy drift or solemn ceremonial pacing. |
+| Spatial | panel-based composition, repeated motifs, and poster-like frontal impact. | split-frame storytelling and ad-layout borrowing. | deep immersive perspective worlds. |
+| Cultural markers | consumer goods, celebrity, comics, advertising, Warhol/Lichtenstein/Hamilton lineages, and mass-media repetition. | camp commerciality and witty irony. | generic bright fun without media-critique context. |
+
+### Image Descriptions
+
+No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
+
+### Analysis
+
+Pop Art’s provenance is inseparable from postwar consumer culture and fine-art engagement with advertising, comics, and celebrity imagery. Tate, Britannica, and TheArtStory all anchor it in mass-media quotation rather than in free-floating colorful play.
+
+Representative visual evidence includes comic panels, speech bubbles, hard outlines, flat print color, and repeated product or celebrity imagery. In digital translation, the style is strongest when the interface feels like mediated publicity rather than merely colorful illustration.
+
+Ethical and usage note: Pop Art often borrows from branded and copyrighted media ecosystems; contemporary use should avoid lazy infringement-by-vibe or flattening the movement into empty retro cheerfulness. Its critical relation to consumer spectacle is part of the provenance.
+
+### Connections
+
+- `psychedelic` — both peak in the 1960s, but Pop Art is flat, commercial, and ironic where psychedelic is immersive, curved, and ecstatic.
+- `memphis` — both use loud color, but Memphis is abstract-geometric postmodern design; Pop Art is media-representational.
+- `wartime-propaganda` — both are poster-strong, but propaganda is directive and moralized while Pop Art is media-reflexive and commercially ambivalent.
+
+### Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.

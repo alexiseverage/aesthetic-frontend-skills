@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "OpenMPT’s numbered rows and order list and Furnace’s per-channel pattern matrix show different interfaces for arranging simultaneous voices down a shared tick axis. The audit identifies its newer desktop emphasis.",
+  "remaining_work": "Compare a period executable or manual with the clones before attributing exact key sequences or playback conventions to an original release."
+}
