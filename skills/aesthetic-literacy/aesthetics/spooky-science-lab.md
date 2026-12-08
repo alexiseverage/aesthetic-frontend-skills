@@ -12,64 +12,63 @@ subsets: []
 
 # Spooky Science Lab
 
-Spooky Science Lab is a classroom STEM system that uses seasonal framing to teach observable phenomena: chemiluminescence, gas production, static charge, temperature, color change, density, and material properties. Beakers, goggles, worksheets, timers, labels, and safety protocols must remain more important than mad-scientist theatrics.
+Spooky Science Lab is a seasonal teaching format. A curious specimen, eerie question, or Halloween figure invites an observation. A separate, plainly labeled work area shows what to compare, record, or check.
 
 ## Scope
 
-Use it for age-appropriate lessons, demonstrations, worksheets, lab stations, or science-event interfaces. State the question, materials, procedure, observation, and safety boundary. Seasonal language must never blur real hazards or imply that household-looking substances are safe to mix.
+Use it for classroom activities, museum discovery stations, and fictional observation or sorting lessons. Give the learner a question, an observable feature, and an outcome they can describe or check. For a digital fiction, state what is simulated. When an institution supplies real safety instructions, give them plain language and their own place before the relevant action.
 
 ## 7-Dimension Profile
 
-**Palette**: Use chalkboard charcoal, lab white, cyan glass, safety yellow, indicator magenta, and chemiluminescent green as measured accents. Reserve red for hazards or stop states.
+**Palette**: Give the seasonal frame more latitude than the work surface. An amber or violet accent can sit around a pale sheet with dark labels. A monochrome classification sheet can carry the same relationship.
 
-**Type**: Use clear classroom sans, mono measurement/timer data, chalk-like display headings, worksheet labels, and tabular observations. Chemical names, units, and warnings stay conventional and highly legible.
+**Type**: Let a short display title set the mood. Set instructions, category names, safety copy and conclusions in a conventional legible face. Keep specimen IDs beside the name or description they refer to.
 
-**Texture**: Chalk dust, ruled worksheets, glass reflections, condensation, label tape, rubber stoppers, metal stands, goggle plastic, and spill-tray surfaces establish the station. Avoid cinematic slime covering instructions.
+**Texture**: Use clean paper fields, thin sheet rules and simple outlines. Keep texture outside small type and fine evidence marks. Smooth paper works with no surface effects.
 
-**Shape**: Use beakers, cylinders, droppers, timers, observation grids, molecule/particle diagrams, hazard diamonds only when accurate, striped safety rails, and numbered stations.
+**Shape**: Use contours or diagrams that reveal the property the learner will compare. Give choices a conventional labeled control. Keep regulated symbols within their actual safety use and let the specimen carry the Halloween motif.
 
-**Motion**: Use measured bubbling, timer progress, temperature/glow comparison, data plotting, or observation reveal. Reduced motion replaces bubbles with a static level and displays numeric status.
+**Motion**: Begin with a readable fixed state. A native disclosure can expose the reference result instantly and keep focus on the disclosure. Keep the same steps and information in reduced motion.
 
-**Spatial**: Organize as a lab station: question and safety first, apparatus center, observation/data panel adjacent, cleanup last. Keep decorative formulas separate from real procedure.
+**Spatial**: Put the premise and activity scope first. Place the specimen and its description beside the choice on a wide screen. On a phone, stack inspection, choice, and result in that order.
 
-**Cultural markers**: Markers include goggles, station numbers, hypotheses, variables, units, observation sheets, RAMP-style risk planning, cleanup, teacher supervision, glow sticks, dry ice, pumpkins, and other age-appropriate seasonal demonstrations.
+**Cultural markers**: Classroom handouts, science-event activities, labeled observations and approachable seasonal mystery. The Bell Museum's Bones and Fishes program uses a specimen itself to create curiosity, so an investigation can work without ornamental pumpkins, potion props, or novelty type.
 
 ## Non-Negotiables
 
-**Non-negotiables**: real learning question + apparatus/measurement + visible safety protocol + observation or conclusion workflow.
+**Non-negotiables**: A seasonal premise that points to an observable feature, a legible choice or recording step, and an outcome the learner can verify. Any applicable real safety message stays independent and comes before the relevant action.
 
 ## Connotation
 
-**Mode:** contemporary classroom adaptation. Playfulness should increase engagement without trivializing chemical safety or fabricating scientific results.
+**Mode:** contemporary classroom and museum adaptation. The mystery invites closer inspection and resolves through visible evidence. It suits short, approachable investigations whose scope stays clear throughout.
 
 ## Related / Subsets
 
-Unlike generic mad science it uses structured inquiry and safety; unlike Classroom Bulletin Board it centers an experiment station; unlike dark laboratory aesthetics it is educational and child-facing.
+On the same mystery-pattern brief, Classroom Bulletin Board Halloween could display both patterns with names on reusable slips for group review. Spooky Science Lab gives the learner one specimen to inspect, a classification to choose, and a reference record to check against their choice.
 
 ## Frontend / UI Guidance
 
-Use station cards, material checklist, teacher gate, timer, variable controls, observation log, graph, conclusion prompt, and cleanup confirmation. Disable unsafe combinations and provide text alternatives to animation.
+On Science Sparks' *Shadow Puppet*, the pumpkin outline occupies the work area and plain headings identify supplies, directions and explanation below it. In Little Bins for Little Hands' monochrome *Label a Skeleton*, the empty worksheet and filled key use corresponding positions. Bring the distinction between work and reference into a fictional specimen desk. Give the abstract mark an ID and a literal text description, offer two labeled categories, and show the expected classification with its reason in a separate disclosure. Keep the learner's selection visible when the reference opens.
+
+The design fails if the learner has to infer a category from color alone, loses the selected answer when checking the record, or mistakes the reference for their own selection. With artwork hidden, the text observation must still support a decision. Test a wrapped label, keyboard selection and reveal, and the same result at larger type and narrow width.
 
 ## CSS Translation
 
-- Roles: `--chalkboard`, `--glass-cyan`, `--glow-green`, `--safety-yellow`, `--hazard-red`, `--worksheet`.
-- Use ruled grids, glass highlights, label tape, restrained chalk texture, and accurate measurement ticks.
-- Apparatus may round naturally; panels and safety labels remain square.
-- Use question/safety header, apparatus field, observation rail, and cleanup footer.
-- Motion follows data/timing; reduced motion replaces continuous bubbles with static state and values.
+- Give the outer field and reading sheet distinct roles. For the specimen desk, use #231731 for the title field, #f8c37c for the title accent, and #fffdf7 with #231d30 type for the sheets. These values are screen proposals.
+- Pair thin borders or ruled fields with content-sized panels. Keep the classification label and its control together when they wrap. Use a persistent checked state and a visible outline for keyboard focus.
+- Use an original simple line diagram and adjacent live text. Render the core lesson without animation, drag interaction or an asset request.
 
 ## Typography / Fonts
 
-Use a legible humanist sans with mono numbers and a restrained chalk display for short headings. Never use novelty horror lettering for chemicals, hazards, units, or procedures.
+Use an expressive serif or bold display for the feature heading and a sturdy system sans for labels and descriptions. Allow category names such as “Branching lines with a shared stem” to wrap with their control in view. Keep the identifying code beside the feature in reading order.
 
 ## Cultural / Ethical Notes
 
-Follow current school and chemical-safety guidance, age appropriateness, PPE, teacher supervision, disposal, allergies, and accessibility. Do not provide hazardous real-world procedures merely for visual authenticity.
+Make a simulated lesson visibly fictional, with age-appropriate copy and original, benign figures. Use the responsible instructor's actual safety language for real lessons and keep it easy to find and read. Preserve the task if the seasonal banner is replaced by a neutral subject line.
 
 ## Anti-Patterns
 
-- Green bubbling flask with no learning objective.
-- Fake hazard symbols or joking warning labels.
-- Decorative formulas presented as real chemistry.
-- Autoplay bubbling/flashing with no reduced-motion state.
-- Procedure text obscured by slime, glow, or chalk texture.
+- A glowing flask as the sole evidence that the lesson concerns science.
+- Mock warning labels, emergency colors or hazard pictograms used as clues.
+- Animated reveals that delay the result or text that relies on a hue or icon alone.
+- Decorative apparatus that eclipses the observation, choice or recorded outcome.
