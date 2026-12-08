@@ -2,10 +2,10 @@
 slug: memphis
 label: Memphis / Post-Modern
 family: historical-design-movements
-era: 1981–1988 (revival 2013–2018)
+era: 1981–1988 (later revivals include the 2010s and 2020s)
 aliases: ["Memphis-Milano", "Memphis Design", "Memphis Group"]
 status: canonical
-evidence_level: limited
+evidence_level: "standard"
 related: ["corporate-memphis", "pop-art", "italian-radical-design"]
 subsets: []
 ---
@@ -28,7 +28,7 @@ Use Memphis for campaign pages, playful product launches, design-history feature
 
 **Shape**: Triangles, circles, squiggles, oblique cuts, stacked blocks, totemic furniture silhouettes, checkerboards, toy-like object forms, and geometric interruptions. Organic hand-drawn curves without geometric tension are off-model.
 
-**Motion**: Playful but stiff: sliding pattern panels, object-piece assembly, confetti-like entrance accents, and stagey reveals. Ultra-smooth luxury motion makes it feel too tasteful.
+**Motion**: The period catalog and posters are still evidence. A short, optional panel reveal is a contemporary adaptation. It leaves a stable reading order and a fully visible final state.
 
 **Spatial**: Object-on-stage composition, pattern fields, segmented planes, modular blocks, and room-like graphic collage. Whitespace can exist, but not as quiet minimalist calm.
 
@@ -36,7 +36,7 @@ Use Memphis for campaign pages, playful product launches, design-history feature
 
 ## Non-Negotiables
 
-**Non-negotiables**: clashing pastel/primary palette; abstract geometric pattern mixing; squiggle/dot/zigzag surface language; postmodern object-stage composition; and anti-harmonious humor. Flat startup blob people alone are Corporate Memphis, not Memphis.
+**Non-negotiables**: make the object or interface plane read as a composition in its own right. Give color and pattern distinct jobs, such as marking a plinth, face or edge; a narrow palette works when the silhouette and spacing carry the wit.
 
 ## Connotation
 
@@ -51,7 +51,7 @@ Memphis connotes postmodern play, graphic irreverence, anti-functional wit, and 
 
 ## Frontend / UI Guidance
 
-Use Memphis as a controlled art-direction layer: patterned hero backgrounds, modular product cards, decorative object panels, sticker-like labels, and stage-like layouts. Keep interactive controls, form fields, and explanatory text on stable high-contrast surfaces. Separate Memphis the design movement from Corporate Memphis in copy and metadata.
+On an exhibition listing, let the hero behave as a staged object: one off-axis plane, a contrasting patterned edge and solid surfaces for the date and visitor controls. For a mixed exhibition, set plain labels for **group designs** and **later public projects**, then show the designer and date on each record. The major fields should survive as the page stacks on a phone.
 
 ## CSS Translation
 
