@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>街巷新印 · Street Print Sessions</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      --paper: #f9f4e6;
+      --white: #fffdf7;
+      --ink: #122e2d;
+      --teal: #0b5754;
+      --blue: #164898;
+      --rule: #637a70;
+      --amber: #ffad59;
+      --green: #387c63;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    [lang="en"] { font-family: system-ui, sans-serif; }
+    h1, p { margin: 0; }
+    p { line-height: 1.6; }
+    h1, p, legend, button, label, output { overflow-wrap: anywhere; }
+    header, main { padding-inline: clamp(1rem, 6vw, 4rem); }
+    .wrap { max-inline-size: 56rem; margin-inline: auto; }
+
+    header {
+      padding-block: clamp(1.75rem, 7vw, 4rem) clamp(1.5rem, 5vw, 3rem);
+      background: var(--ink);
+      color: var(--white);
+      border-block-end: .4rem solid var(--amber);
+    }
+    h1 {
+      font-size: clamp(2.25rem, 8vw, 4.75rem);
+      line-height: 1.08;
+      font-weight: 850;
+    }
+    .title-en {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--amber);
+      margin-block: .375rem 1.25rem;
+    }
+    header p > span { display: block; }
+    main { padding-block: 1.5rem 3rem; }
+
+    fieldset { margin: 0; border: 0; min-inline-size: 0; padding: 0; }
+    legend { max-inline-size: 100%; padding: 0; font-size: 1.25rem; font-weight: 750; }
+    legend span { display: block; font-size: .875em; font-weight: 600; }
+    .options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+      gap: 1rem;
+      margin-block: 1rem;
+    }
+    label {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      grid-template-rows: 1fr;
+      gap: .75rem;
+      padding: 1rem;
+      background: var(--white);
+      border: 2px solid var(--rule);
+      cursor: pointer;
+    }
+    label:has(input:checked) { border-color: var(--teal); box-shadow: inset 0 0 0 2px var(--teal); }
+    input { margin: .25rem 0 0; inline-size: 1.1rem; block-size: 1.1rem; accent-color: var(--teal); }
+    label:has(input:focus-visible) { outline: 3px solid var(--blue); outline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+    .session-name { display: block; line-height: 1.35; font-weight: 800; font-size: 1.18rem; }
+    .session-name [lang="en"] { display: block; font-size: .84em; font-weight: 650; margin-block-start: .25rem; }
+    .schedule { display: block; margin-block: .75rem; color: var(--teal); font-weight: 750; }
+    .process, .process [lang="en"] { display: block; line-height: 1.55; }
+    .process [lang="en"] { margin-block-start: .25rem; }
+
+    .impression {
+      grid-column: 1 / -1;
+      position: relative;
+      min-block-size: 6rem;
+      block-size: clamp(6rem, 20vw, 9rem);
+      overflow: hidden;
+      background: var(--paper);
+      isolation: isolate;
+    }
+    .registration::before,
+    .registration::after {
+      content: "";
+      position: absolute;
+      inset-block-start: 15%;
+      inline-size: 64%;
+      block-size: 68%;
+      transform: skew(-18deg);
+    }
+    .registration::before { inset-inline-start: 10%; background: var(--amber); }
+    .registration::after { inset-inline-end: 10%; background: var(--green); mix-blend-mode: multiply; }
+    .space::before {
+      content: "";
+      position: absolute;
+      inset: 15% 9%;
+      background: var(--teal);
+      clip-path: polygon(0 0, 100% 0, 100% 20%, 42% 20%, 42% 45%, 83% 45%,
+        83% 66%, 24% 66%, 24% 100%, 0 100%);
+    }
+    .space::after {
+      content: "";
+      position: absolute;
+      inset: 15% 9%;
+      background: var(--teal);
+      clip-path: polygon(44% 84%, 87% 84%, 87% 64%, 100% 64%, 100% 100%, 44% 100%);
+    }
+
+    button {
+      background: var(--teal);
+      color: var(--white);
+      border: 2px solid var(--teal);
+      padding: .65rem .9rem;
+      text-align: start;
+      max-inline-size: 100%;
+      font: inherit;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    button:hover { background: var(--ink); border-color: var(--ink); }
+    button span, output span { display: block; }
+    button [lang="en"] { font-size: .875em; }
+    output { display: block; line-height: 1.55; }
+    output:not(:empty) {
+      border-inline-start: .25rem solid var(--teal);
+      background: var(--white);
+      margin-block-start: 1rem;
+      padding: .75rem 1rem;
+    }
+    .notice { color: var(--ink); margin-block-start: 1rem; font-size: .82rem; }
+    .notice span { display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>街巷新印<span class="title-en" lang="en">Street Print Sessions</span></h1>
+      <p>木版印刷体验课<span lang="en">Hands-on woodblock printing workshops</span></p>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <form id="booking">
+        <fieldset>
+          <legend>选择一场体验课<span lang="en">Choose a workshop</span></legend>
+          <div class="options">
+            <label>
+              <input type="radio" name="session" checked aria-labelledby="registration-name" aria-describedby="registration-time registration-process">
+              <span>
+                <span class="session-name" id="registration-name">套色木版印刷对位练习<span lang="en">Registering two woodblocks</span></span>
+                <span class="schedule" id="registration-time"><time>10:30</time> · 45 分钟 <span lang="en">/ 45 minutes</span></span>
+                <span class="process" id="registration-process">对齐两块印版，观察两色重叠的部分。<span lang="en">Line up two blocks and see where the inks overlap.</span></span>
+              </span>
+              <span class="impression registration" aria-hidden="true"></span>
+            </label>
+            <label>
+              <input type="radio" name="session" aria-labelledby="space-name" aria-describedby="space-time space-process">
+              <span>
+                <span class="session-name" id="space-name">单色木版印刷的留白练习<span lang="en">Negative space in one-block printing</span></span>
+                <span class="schedule" id="space-time"><time>14:30</time> · 60 分钟 <span lang="en">/ 60 minutes</span></span>
+                <span class="process" id="space-process">用一块印版，看看未着墨的纸面怎样形成图案。<span lang="en">Print with one block and see how bare paper helps form the pattern.</span></span>
+              </span>
+              <span class="impression space" aria-hidden="true"></span>
+            </label>
+          </div>
+        </fieldset>
+        <button type="submit" hidden>预览所选场次<span lang="en">Preview selected session</span></button>
+        <output role="status" aria-live="polite" aria-atomic="true"></output>
+      </form>
+      <p class="notice">演示页面，不提交报名。<span lang="en">Prototype. No booking is submitted.</span></p>
+    </div>
+  </main>
+  <script>
+    const form = document.querySelector('#booking');
+    const button = form.querySelector('button');
+    const summary = form.querySelector('output');
+    button.hidden = false;
+
+    form.addEventListener('change', () => {
+      summary.replaceChildren();
+    });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const selected = form.querySelector('input:checked');
+      const name = document.getElementById(selected.getAttribute('aria-labelledby'));
+      const time = selected.closest('label').querySelector('time').textContent;
+      const chinese = document.createElement('span');
+      const english = document.createElement('span');
+      chinese.textContent = `所选场次：${name.firstChild.textContent} · ${time}`;
+      english.lang = 'en';
+      english.textContent = `Selected session: ${name.querySelector('[lang="en"]').textContent} · ${time}`;
+      summary.replaceChildren(chinese, english);
+    });
+  </script>
+</body>
+</html>

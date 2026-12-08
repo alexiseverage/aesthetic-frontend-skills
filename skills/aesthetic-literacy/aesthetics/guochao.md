@@ -12,84 +12,71 @@ subsets: []
 
 # Guochao
 
-Guochao is a contemporary Chinese heritage-branding and China-chic commerce movement translated into frontend systems through premium product clarity, script-aware typography, ceremonial framing, and selective heritage ornament. Existing evidence is limited but source-grounded in marketing, cultural press, and design research that frame Guochao as present-tense cultural confidence rather than generic historic decoration.
+Guochao (国潮, guócháo) names several contemporary Chinese cultural and commercial trends. This entry covers the visual practice of reworking a specific Chinese cultural, local or material reference for a contemporary product, place or campaign. In the 2022 CAFA × JD T-shirt series, the illustrated subjects change the composition around them, while the sheet title and reference line stay readable in familiar positions. That distinction between a shared information structure and an expressive change is useful on the web.
 
 ## Scope
 
-Use Guochao for premium retail, tea, cosmetics, collectibles, cultural institutions with contemporary branding, festival campaigns, product launches, and heritage-aware commerce. It works when modern product hierarchy can be integrated with Chinese visual identity rather than decorated after the fact.
-
-Avoid it for generic international SaaS, contexts that cannot support script-aware typography, or implementations that reduce Chinese identity to dragons, red/gold floods, and surface ornament.
+Use Guochao when the identity of a product, place, practice or campaign can explain a real design decision. Relevant surfaces include shop launches, festival merchandise, studio workshop booking and cultural collaborations. Ask which place, practice or work supplies the reference and what that reference does for the new audience. Broad uses of the term also cover domestic consumer trends and streetwear brands, with different implications for visual design. The inspected evidence is concentrated in brand campaigns and product photography.
 
 ## 7-Dimension Profile
 
-**Palette**: Premium Chinese heritage palette: lacquer red, vermilion, imperial gold, jade, ink black, porcelain white, and deep indigo. Color should be ceremonial and disciplined, not a generic red/gold flood.
+**Palette**: Give the reference, reading surface and action distinct color roles. Shanghai’s red-on-black launch poster and the ochre and lavender CAFA sheets show different approaches. Choose tones that serve the product, venue or process and check text and controls on their actual backgrounds.
 
-**Type**: Script-aware hierarchy. Use refined serif or premium sans for body and product information, with calligraphic, seal-script, brush-script, or vertical-label accents reserved for titles, stamps, and brand moments. Chinese typographic identity should be structural: vertical labels, seal marks, bilingual balance, and script-sensitive spacing matter more than decorative font swapping.
+**Type**: Let the job of each text role determine its weight and arrangement. The CAFA campaign gives expressive Chinese lettering room inside the artwork, with a plain heading and a separate source line. Use live Chinese for names, dates and controls on Chinese-first interfaces. A material-led product can carry the expression with quieter text.
 
-**Texture**: Premium material references: embossed foil, paper or fabric fibers, ink-wash gradients, lacquer sheen, carved seal impressions, and subtle brocade or cloud-pattern accents. Texture is selective and ceremonial; all-over ornament weakens product focus.
+**Texture**: Put surface detail where the material explains the work. CLOT’s blue silk shoe uses a nearly tonal repeat that follows textile panels. A quiet field isolates the detail and gives live text contrast.
 
-**Shape**: Framed heritage geometry: medallions, seals, fans, arches, layered borders, moon-gate or card frames, centered product shrines, and balanced symmetry. Frames should feel intentional and crafted.
+**Shape**: Derive one useful silhouette or joining rule from the reference. In the 2021 Xi’an Li-Ning posters, a consistent roof outline holds its place as diagonal sport forms change behind it. The CAFA tiger graphic uses a triangle where the horse uses a disc. Choose geometry that distinguishes this subject.
 
-**Motion**: Restrained ceremonial motion: scroll or processional reveals, seal-stamp impacts, foil glints, and slow parallax of layered patterns. Motion should feel luxurious and deliberate, never meme-like or hyperactive.
+**Motion**: The cited examples are still views. Keep offer, selection and confirmation available as settled states. Static changes in outlines and text can do the work of an animation, including in reduced motion.
 
-**Spatial**: Premium commerce and story-panel structure. Center-weighted heroes, generous negative space around products, framed story sections, dense ornamental accent zones, and disciplined product grids keep heritage detail subordinate to scanning.
+**Spatial**: Put the expressive element and the thing it identifies next to each other. Keep dates, variant names and purchase or booking information in stable slots across the comparison. Let the reading order survive without artwork.
 
-**Cultural markers**: Contemporary Chinese brand confidence, seals and stamps, calligraphy or brush accents, festival and gift packaging, jade/red/gold symbolism, opera, court, folk, cloud, wave, and paper-cut motifs used with restraint, plus boxed-set product ceremony.
+**Cultural markers**: Name the locality, practice, material or maker and use the relevant local name. Attribute the source where the connection helps someone understand the work. Treat co-branded calls to cultural pride as evidence of the campaign's stated positioning.
 
 ## Non-Negotiables
 
 **Non-negotiables**:
 
-- Integrated contemporary Chinese heritage references.
-- Ceremonial premium product framing.
-- Typography carrying Chinese identity through script-aware structure.
-- Selective, disciplined ornament that supports product clarity.
+- A specific, explainable cultural or local relationship shapes a present-day offer, identity or act of participation.
+- The expressive element belongs to the component's hierarchy. Its role stays legible when the interface reflows or the image is removed and the relevant labels remain.
+- Give each script and language an appropriate role. Keep the contemporary actions directly operable.
 
 ## Connotation
 
 **Mode:** contemporary revival.
 
-Guochao should read as present-tense cultural confidence filtered through premium retail and culture-tech branding. It should not feel like museum nostalgia, orientalist fantasy, ironic pastiche, or a generic luxury skin.
+The campaign or product gives a familiar material, image, lettering practice or place a present-day use. Audiences and emphases vary across the narrower streetwear sense and the broader cultural-consumption sense of 国潮. The product relationship can be playful, sporty, quiet or ceremonial.
 
 ## Related / Subsets
 
-- `maximalism` can share density, but Guochao uses structured ceremonial ornament rather than abundance for its own sake.
-- `art-deco` can share luxury and symmetry, but Guochao’s grammar is Chinese heritage and contemporary commerce rather than interwar Euro-American geometry.
-- `city-pop` is retro Japanese leisure nostalgia; Guochao is current Chinese identity branding.
-
-No canonical subsets are defined yet.
+- **Art Deco** can share an assertive title and exact frame. On a print-workshop booking, common stepped geometry could unify the event and mark each slot equally. A Guochao version can make each slot’s concrete local printing practice determine its graphic and descriptive copy.
+- **Maximalism** can share graphic density. The CLOT × Nike 2019 blue silk shoe uses a nearly tonal repeat across a familiar shoe silhouette and provides a quieter, material-led exception.
+- **City Pop** shares the possibility of mixing cultural reference with present-day promotion. Its Japanese music and leisure imagery gives that blend a different context.
 
 ## Frontend / UI Guidance
 
-Use Guochao where the product, institution, or campaign can carry heritage context. Strong surfaces include hero product shrines, festival campaign pages, gift-box builders, premium packaging previews, cultural storytelling sections, collection pages, seals/badges, and framed editorial modules.
+For a bilingual print studio, let each workshop’s outcome organize its session card. In the CAFA/JD horse sheet, the glazed-horse reference contributes the silhouette and the surrounding letters help anchor it, while the source line sits separately. Translate that interplay into original workshop artwork: use two intersecting bands for a color registration session and a cutout through a solid field for a session on paper left bare. Use live headings, such as `套色木版印刷对位练习` and `单色木版印刷的留白练习`, an English equivalent beside each, and one plain sentence describing what the participant does. Keep date, availability and selection in the same reading positions across cards.
 
-Keep shopping, forms, product data, and accessibility behavior modern and direct. Heritage cues should live in hierarchy, framing, typography, material finish, and story rhythm rather than obscuring price, availability, navigation, or labels.
+Use a native radio group and distinguish checked state from keyboard focus. Confirm the selected process and time in text. The design fails if the ornament is the only way to choose the right session, if the process and time separate on a narrow screen, or if a general luxury frame flattens both processes into one visual promise. Test at 320 CSS pixels with 200% text, longer translated labels, keyboard input, art hidden and reduced motion.
 
 ## CSS Translation
 
-- Color roles: `--bg-porcelain`, `--surface-paper`, `--accent-lacquer`, `--accent-vermilion`, `--accent-gold`, `--accent-jade`, `--text-ink`, and `--line-seal`.
-- Borders/dividers: layered frames, seal rings, moon-gate outlines, fine gold rules, fan-like separators, and cloud/wave accent bands.
-- Radius language: square to low-radius product cards, with arched or medallion frames for ceremonial moments.
-- Effects: subtle foil gradients, lacquer sheen, carved seal emboss, paper fibers, ink-wash overlays, and restrained pattern masks.
-- Layout: center-weighted heroes, framed story panels, product shrines, boxed-set modules, and disciplined commerce grids.
-- Motion: processional reveal, seal-stamp confirmation, slow foil glint, and reduced-motion states that keep framing intact.
+- Use a neutral text surface and choose one accent per session for its diagram or paper sample. Keep option text readable in every state, with a separate focus outline.
+- Use an intrinsic grid whose children can shrink and wrap. At narrow widths put the illustration next to or below its associated text in reading order and keep date and availability attached to the option.
+- Reproduce a process relation with original layered shapes or negative space, maintaining a shared illustration scale. A solid line and native indicator can show selection without relying on an accent hue. Keep state changes still.
 
 ## Typography / Fonts
 
-Use refined support typography for readability, then introduce calligraphic, seal-script, brush, or vertical-label accents only where the identity needs emphasis. Bilingual layouts should respect line length, spacing, reading direction, and script contrast.
-
-Avoid treating Chinese identity as a font swap. If the type system is not structural and script-aware, the aesthetic loses its center.
+Use language-appropriate CJK and Latin fallbacks. For a simplified-Chinese project, mark `zh-Hans` and choose an available CJK sans such as Noto Sans CJK SC, PingFang SC, or Microsoft YaHei before the generic sans fallback. Give Latin equivalents their own appropriate `lang` and heading relation. Check phone-width wrapping, punctuation and names with local readers. Reserve licensed display faces or commissioned lettering for expressive roles whose equivalent appears in live text.
 
 ## Cultural / Ethical Notes
 
-Use cultural motifs with specificity and restraint. Do not collapse Chinese heritage into a shallow dragon/red/gold shorthand or borrow motifs without context. Guochao is contemporary brand confidence, not a generalized “Asian” visual costume.
-
-Because the current profile has no reviewed image corpus, keep canonical claims tied to the cited marketing/design synthesis and avoid inventing unsupported regional or motif-specific substyles.
+Retain credit and context for each specific practice and regional source. For a community’s current graphic or naming, use the community or maker's account where available. Brand positioning gives one account of a cross-cultural campaign. Use original graphics for the application and keep sampled art and marks as source citations unless the requested reuse is cleared.
 
 ## Anti-Patterns
 
-- Red/gold flooding without product hierarchy or script-aware type.
-- Orientalist fantasy, tourist symbols, or shallow dragon decoration.
-- Generic Art Deco luxury with Chinese motifs pasted on top.
-- Hyperactive kawaii, game, or meme motion.
-- Dense ornament that buries commerce information and accessibility.
+- A shared red-and-gold, cloud, dragon or seal kit applied to unrelated stories.
+- Decorative Chinese characters that substitute for translated labels or cover a weak cultural relationship.
+- Tint, movement or ornament carrying the entire selected state.
+- A hero that pushes ordinary price, time, location or availability out of the component’s reading order.
