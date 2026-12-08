@@ -1,0 +1,561 @@
+diff --git a/badges/library-cargo.png b/badges/library-cargo.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..f94cc47847134a55f263b92069bc7566ac97ebce
+GIT binary patch
+literal 1120
+zcmV-m1fTnfP)<h;3K|Lk000e1NJLTq003A30018d0ssI2?5dr&000ChNkl<Zc${PO
+zP_$tf1q=)<3=9n0?;U0s*}zlD78DQ+k9G{SO9mc*0|E>@9a<Tv2eu!mW*Aa{X`mf2
+zSiopNU}O!Ng4Ea<vlnMza$`a!=^M&_{rXc|S2i@#5+b5!D9^ya@a@Y_Z9S-9N7MR0
+zfBw}p1w*u>sL_=@b>enuwZE7+|ND1e+8Wn)_Qx<WF%Hszzy&xt*-ESZfByKLku(e9
+zXHHJGvTA<@28Qq7ewE}c3XQb<^zj=D3-jN<|37~C#xKBysV1-3bH?P|buA(DX6;W(
+zb0Q-Yum{9;BFZ^xm8{>t|LX17{Py+d@MvqeNPE-ze}Dg9z5KX)Vk`p#!@k{D99*=&
+ze))N5|25x06HGPIvO@g)oQvijWMO8~)RrdCB`gH}x&1&jnzxZd3Ykqt=x}nf6<7E&
+zFfe@m`g7B|(|$pwoSbZxb%6{F3|lswJ$d|gkgWOP1J@-a1^)f}|MtyiNI+n!NlbH0
+zik?1iX(q!!6_%b3tq??^IZTX<+cup?7ST79zjN#PgL|)(RK!cG{mW|u1ciB?KYNd<
+zhJk^BkDp6WkeiPmlyS%d)F~sjW2721@csL*uGWnZc4&kpnm7{^<EM|`6Vn}$wMa?{
+zK6?0e&(2FWb{Y^7TL;bkyRSsW+oGwViWlfqST0$Uhs=f7AZX&qQY@^@Q)VY4OMyZJ
+z94J`TAlFI*(~j6qC^-xXFxsG^Qb24U7Rdo;8L=I;DKX@FP}B(sPgo4Y{f{foA<2QD
+zvLOM8YFTc_og$F42Ci)K=l9<Qa}IoX|Ml<Re|&tL>A7x@RxrLEgr010xW%fa$DTZS
+z%kZD!<A-m_na&D|qCbB8o-=*#_isNz%_=VTluTz14ps)*rHJj=T9cTbL=(iSk%56>
+z`I4hj(t;_O&I}9;E0-SIv-6Uhr#`_R#J_+4**REBD*YH37;avF+SRgQ+T7H|^A2ii
+zNjtmiGB7ag-FbP*{DUc(F0={=s)G|pZcUn%1Yw6pTK@U-mzW+zTjRQkGoZTEHKm(7
+zBN!MM&YiiRoB;|@1_lO4SDm$~C#dB}dIZG3fBzU65j{dCCQwyHum|z)-+zeuJv%O4
+zIRD`F%TJvXVi^8I1t9>HM}z9q6R8Nqllh5MW@w_cXXhmdd*Pe|r;gtyrUzkauDpHo
+zIR*v>7Y{ubcfE%XUPFx9zxxVA+5X*E42=~TXq_TFiK`BXQ5KtIH*?DF3uo^$FffRT
+z^IO@f&zZi5U=O08)MxI@eVxr4m|2*Fgn4**IUz>Pp0?-QnR^Tj4D1}Nsae!1AQ%`J
+z7(EniAU+w!gSU%P=EluQ#>4h>XdMwv>^PXu@vuikKoA2)0|KM4+&-9c^}qzgqLjG<
+m?To<@5X<kp7-(k<JOBW72p};TOGAkO0000<MNUMnLSTYZ1`E#s
+
+literal 0
+HcmV?d00001
+
+diff --git a/badges/north-wheel.png b/badges/north-wheel.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..de82a0405886f702584cb8938853890928b2ade7
+GIT binary patch
+literal 930
+zcmV;T16}-yP)<h;3K|Lk000e1NJLTq003A30018d0ssI2?5dr&000ANNkl<Zc${Mt
+z(e+>$1q=)<3=9mfFKuTS*+5j!6BH0P-~AqFmkc}r1q1}xIQTJ84;(qLiD5_qrh#_A
+zU;(26fsr*xP3k0NCBMKpdwZ+mf(!-*hN#%gWs9f(`0-=v^!eYueP>``;Ns%U&P?Rs
+z;0O#!G&Iy@U|{(2<*T}y^3!K87#J9i9y?`iWyZk3kdu{^lUKQH@pOop5OWyl77#~p
+z<aW3?F(Jak!~N;g=jYE~N=k}DMCQy}rmdy!;qJu1z_4TIzB%)k<zyyta&pvF7cnp}
+zeEar2JFjy7oCy#QLj-9G2n56t+`c8XI82O-n7?pERYg98d-}}ztc(N*+s)Nsd1?X3
+z|KGpYH+BE}`|slAYf~q-VHyHa0B1AMCm@ax7w1O~Y$7I6C@9GOXZZi%!D9&b|9@0z
+zFrSN)v$3v}fq`NDhHXcWpN^1~Ml%Gi0FqJ|=ulW5!5az?&%>pNOdW}F5epWrfUr$X
+z40i240AcUieZa)n09mD>q3+FFcNqp@VTlXaIQS8tN2H`AczJogeEG`2z>ty@J$c&P
+z(`PO)Ffg!lu;*qaBde5_l6?3Ons(>|7)5kFAU;8kd1Mi+vS`T!mkC1!*f{tRP7yXp
+z!GSC?LK{>z!_o7|V6<gPR$*y_qtqBdDdGrH0ST!%hgNY&W<c1W7LZt*Oz^NEm_VA_
+z`Y&I(&cMKM^7J`J*C0s$V&&?MyZ0PKYZt-Ufgy=at$h&m^5tu+BGheA5pH7J;PxSr
+z>B7v^@ce}<x;mPt&s=bEw!3igij}45g$q|I%5rgOfp<Fah)@^c3<w*f2*(u`MCJ}N
+z6T_CaeukLPM~|MSCP#1EvDd=f_~)-*{QP{lx)0yK|7h(1^|-h=IScdCv5HU^;7buU
+zc*BDD-lw1-|Mwq1UcY%ODk`j^ta$I<qZ>Ex=;~<V={|6Ba#UA<x?ymDDKc2bBOrjt
+zx<f}>W69Dr7G_3_jEus<g1h$~baQcF7)*dbK-l2!R*_VFnwuF`RJW$5#(}z9#s;(J
+zEy>MF!K42B_a9BIeGqnZM3Azw0x=>CRPSq04hB`_8rL{?QGGHVwvB_|hzJORz{bIE
+zw22J`qXB_YSRNTtiJ2w=5!X0(pq(-B0905qi~<G*01gq9nY`GhT>t<807*qoM6N<$
+Eg3vs(Pyhe`
+
+literal 0
+HcmV?d00001
+
+diff --git a/badges/rain-garden.png b/badges/rain-garden.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..127f4eabad113899b8dfd0868d1906064f12b43e
+GIT binary patch
+literal 991
+zcmV<510ei~P)<h;3K|Lk000e1NJLTq003A30018d0ssI2?5dr&000A~Nkl<Zc${NY
+zu+d}~1q=)<3=9nS4_{*#*+9`&3ltD{Uu_#`mkc}r1q1}R1eY*S5A0dn!!V=((?C05
+z$Ogoop%&GY2E-m59>$u32!>8XYIFO<W$hD})wIuBxnVy<u(f|lL-#_sn#9~r2qQGP
+zankH{Xo3S45H6&6m|*$B$-!2cA61zjRaFqZ@5p%u28NHHzOpbgGchuL{PYD)F%K8V
+zr_bMByn4q#N5Djf<iNnd@a@OXmcAuTJ&O`@I%<nz85kJ$9zN$}YiMhsci`wnO!cv0
+zu8UXgW*CrK0~wH1gAk*bi-WzUD29Q7VbhLdC(d3Ak+MH{?4qQY@V|fm-n{?h?`e&u
+zUS3B0|Ns9FpS)xk*nl7gpd|z%!_GiQdC8hR_a8o2R*=d|4PszmXz5$>?8RFt31Kvq
+zv0<+BmThMkBmuDpw{Km7OZKeoA+_}(B_Z<Y$*Wxl&e&S$K}77W^!6S;7aQt|rczQ|
+zn1`F|%eNm4bODSCHkuIM;_?#2w^;p*Cm@DaE$b3oLQ#Xt1sp&O!vYYMHTEEp!xi8Q
+zh&`xT23PJNqof#wfI!x8!6+S(Wrs%)5N=|-V0dyk6$;dBN4S7PieNqZ@87@W>-Rl*
+z_J-mA{|}$OrpNgx$Vot?TKkv${`0q?G#<i@NNv{FQD$IZ`1<XKuBKvmfMY~zvw@Dv
+zpTB=uS(vku0(f~i;c6Hd7?PvC#6$!_lN)U<bRn&h#N5vLlgp_V5PNWYjEv^P$_)oN
+z*x1T*BN!MMuHSytHeu<kzG8TH<L}>pA3uHJ=i`BQNkC2V?>`G`r-lbOa&oX$<VP|v
+zFdR8?dDf!M#aUr+HJE)92{9oCasipu=N{Csz@KFf9J}D}1#LuYs>-$3q(a!3-3`nx
+z2^?6P>s-6}kb!~W`;T8;lUH<2UNL3PdMfr!u%w7R#8sBW7Z(5i{f97i9XNCT@|{<&
+z-}g3UGB7Y;b~iA)B*^A4GlQaylY^}coVcjlH^CARF4V3F%nUWQ?mFS`Y3=4<A}Y+^
+z(zg^eVvM)D0qK$;8?yKCITHhQJho8SHzB{UBp$?tyUkv_wXJ_CGYhk@ATJ*eCnR;?
+z>25%}B#?~IK5^Oa-+%acxib^|;35!Z;Q@|H@{&~Pn-K16kOu};En7Qja&ulT9yX<Y
+zjiCbIKF7lz5dlFA7!3%F!g9}G%GCoC5Veyg541A|9)M~MhEc%4001CHyyXo9ssR81
+N002ovPDHLkV1h@Q$nF3D
+
+literal 0
+HcmV?d00001
+
+diff --git a/badges/ring.png b/badges/ring.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..6a0c0074babf49a285b7063859ff38e176f30012
+GIT binary patch
+literal 668
+zcmV;N0%QG&P)<h;3K|Lk000e1NJLTq001-q001-y1^@s6#dsU*0007GNkl<Zc%1E;
+zy=}xW425MQr3bhh;Hs-UMu6;-8E&5d86(wIH^5~8^$AqSP#95sq$C?K{7PFA`GFLz
+zA3JyG(5f1G4C=q$e~@<5d~0rhSR0}@+|UCAb*`o_Cv#`&OsylW#v5vlbB3i9MEXqz
+zC{+i^SnhpzhPKtb=L9z_8Hn#V$0Uci{@wtkp1kS6C6KgD>HYb1&8Ft_`@TdtXPeVY
+z4NPqz2r!S&w?EG=uOBWvo96psGx~to98u$I!Gy@95J4JSMW9?t^@5>Fq0Xo4VpFP~
+zqZY<hii3&KNuN#gZAj-B0tKgBj0{bOUNEKhC1ru6>Qw`kQ*fGAyA<Y;yqBT`MJP9K
+zA{4SBK;ToSEs<e?kZ((rHU&dkh4hl3kb>cuD2Wk5s#?nwEX^?w*no?Iq}KCFDi{!u
+zCfzJhHFE<^JMqJ+h2x5a1?EDcgJglYma~X%9pd_o6IUpnid5?gM8EVBjK%TpMIooP
+zVY&is0n-I2%$u!Xn$DqEeUJjs3#J-~Zo<&WwAfRbfMVT84n;I+#*Hh<Yq#Li(mZ}J
+z<D%38(`u>YnN<yxa-}6vO#w)uTBYD9HHe0+FvwN_iIxXb^dAs<7}2^kYf{h`qB>fP
+zQ5d=wvzBHK$}0*;7D$Q`-FZ^Dn(vGhDKE^q(P}8Soo@Bf)Si~Y%I#}%`<%Gk;l{u%
+zmiv0(P^K9a;*i#^6a1(?Xe_0l&RyA-^~83R8gK)n=W-gQD-q77+w#H-ozSaacv-Iz
+zOF)}nN$&E}c(>R3yZrHjYB#^e)WG%Hh95fQ*3&ONCDRA2fP*3c0000<MNUMnLSTZF
+C@i@`|
+
+literal 0
+HcmV?d00001
+
+diff --git a/index.html b/index.html
+index 7d16153..1233ade 100644
+--- a/index.html
++++ b/index.html
+@@ -6 +6 @@
+-  <title>Listening room settings</title>
++  <title>Rain Garden Frame Shop · The Spoke &amp; Spanner Ring</title>
+@@ -8 +7,0 @@
+-  <script src="settings.js" defer></script>
+@@ -10,17 +9,62 @@
+-<body>
+-  <main class="settings-panel" aria-labelledby="settings-title">
+-    <h1 id="settings-title">Listening room settings</h1>
+-    <form>
+-      <label class="setting">
+-        Playback quality
+-        <select name="quality">
+-          <option value="standard">Standard</option>
+-          <option value="high">High</option>
+-        </select>
+-      </label>
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
+-      </label>
+-      <button class="save-button" type="submit">Save preferences</button>
+-      <output aria-live="polite"></output>
+-    </form>
++<body class="rain-garden">
++  <main class="exchange">
++    <header class="masthead">
++      <img src="badges/ring.png" width="52" height="52" alt="">
++      <div>
++        <p class="ring-name">The Spoke &amp; Spanner Ring</p>
++        <p class="tagline">An exchange of independent bicycle repair notebooks</p>
++      </div>
++    </header>
++
++    <section class="notebook" aria-labelledby="notebook-name">
++      <div class="notebook-copy">
++        <p class="eyebrow">Ring member <span>02 / 03</span></p>
++        <h1 id="notebook-name">Rain Garden Frame Shop</h1>
++        <p class="description">Frame alignment, rust treatment, and steel bikes brought back from wet winters.</p>
++      </div>
++      <figure class="badge-specimen">
++        <img src="badges/rain-garden.png" width="88" height="31" alt="">
++        <figcaption>Notebook badge · 88×31</figcaption>
++      </figure>
++    </section>
++
++    <nav class="ring-nav" aria-labelledby="ring-nav-title">
++      <h2 id="ring-nav-title">Around the ring</h2>
++      <div class="directions">
++        <a href="north-wheel.html" rel="prev">
++          <span class="direction"><span aria-hidden="true">←</span> Previous</span>
++          <span>North Wheel Bench</span>
++        </a>
++        <a href="library-cargo.html" rel="next">
++          <span class="direction">Next <span aria-hidden="true">→</span></span>
++          <span>Library Cargo Bike Workbench</span>
++        </a>
++      </div>
++      <details class="directory">
++        <summary>Member notebooks</summary>
++        <ol>
++          <li>
++            <a href="north-wheel.html">
++              <img src="badges/north-wheel.png" width="88" height="31" alt="">
++              <span>North Wheel Bench</span>
++            </a>
++          </li>
++          <li>
++            <a href="index.html" aria-current="page">
++              <img src="badges/rain-garden.png" width="88" height="31" alt="">
++              <span>Rain Garden Frame Shop <span class="current">Current notebook</span></span>
++            </a>
++          </li>
++          <li>
++            <a href="library-cargo.html">
++              <img src="badges/library-cargo.png" width="88" height="31" alt="">
++              <span>Library Cargo Bike Workbench</span>
++            </a>
++          </li>
++        </ol>
++      </details>
++    </nav>
++
++    <footer class="exchange-footer">
++      <p>Link back with the <a href="badges/rain-garden.png" download>Rain Garden Frame Shop badge</a>.</p>
++    </footer>
+diff --git a/library-cargo.html b/library-cargo.html
+new file mode 100644
+index 0000000..89ae946
+--- /dev/null
++++ b/library-cargo.html
+@@ -0,0 +1,73 @@
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>Library Cargo Bike Workbench · The Spoke &amp; Spanner Ring</title>
++  <link rel="stylesheet" href="theme.css">
++</head>
++<body class="library-cargo">
++  <main class="exchange">
++    <header class="masthead">
++      <img src="badges/ring.png" width="52" height="52" alt="">
++      <div>
++        <p class="ring-name">The Spoke &amp; Spanner Ring</p>
++        <p class="tagline">An exchange of independent bicycle repair notebooks</p>
++      </div>
++    </header>
++
++    <section class="notebook" aria-labelledby="notebook-name">
++      <div class="notebook-copy">
++        <p class="eyebrow">Ring member <span>03 / 03</span></p>
++        <h1 id="notebook-name">Library Cargo Bike Workbench</h1>
++        <p class="description">Brake service, rack repairs, and the hard-working parts of shared cargo bikes.</p>
++      </div>
++      <figure class="badge-specimen">
++        <img src="badges/library-cargo.png" width="88" height="31" alt="">
++        <figcaption>Notebook badge · 88×31</figcaption>
++      </figure>
++    </section>
++
++    <nav class="ring-nav" aria-labelledby="ring-nav-title">
++      <h2 id="ring-nav-title">Around the ring</h2>
++      <div class="directions">
++        <a href="index.html" rel="prev">
++          <span class="direction"><span aria-hidden="true">←</span> Previous</span>
++          <span>Rain Garden Frame Shop</span>
++        </a>
++        <a href="north-wheel.html" rel="next">
++          <span class="direction">Next <span aria-hidden="true">→</span></span>
++          <span>North Wheel Bench</span>
++        </a>
++      </div>
++      <details class="directory">
++        <summary>Member notebooks</summary>
++        <ol>
++          <li>
++            <a href="north-wheel.html">
++              <img src="badges/north-wheel.png" width="88" height="31" alt="">
++              <span>North Wheel Bench</span>
++            </a>
++          </li>
++          <li>
++            <a href="index.html">
++              <img src="badges/rain-garden.png" width="88" height="31" alt="">
++              <span>Rain Garden Frame Shop</span>
++            </a>
++          </li>
++          <li>
++            <a href="library-cargo.html" aria-current="page">
++              <img src="badges/library-cargo.png" width="88" height="31" alt="">
++              <span>Library Cargo Bike Workbench <span class="current">Current notebook</span></span>
++            </a>
++          </li>
++        </ol>
++      </details>
++    </nav>
++
++    <footer class="exchange-footer">
++      <p>Link back with the <a href="badges/library-cargo.png" download>Library Cargo Bike Workbench badge</a>.</p>
++    </footer>
++  </main>
++</body>
++</html>
+diff --git a/north-wheel.html b/north-wheel.html
+new file mode 100644
+index 0000000..68225d5
+--- /dev/null
++++ b/north-wheel.html
+@@ -0,0 +1,73 @@
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>North Wheel Bench · The Spoke &amp; Spanner Ring</title>
++  <link rel="stylesheet" href="theme.css">
++</head>
++<body class="north-wheel">
++  <main class="exchange">
++    <header class="masthead">
++      <img src="badges/ring.png" width="52" height="52" alt="">
++      <div>
++        <p class="ring-name">The Spoke &amp; Spanner Ring</p>
++        <p class="tagline">An exchange of independent bicycle repair notebooks</p>
++      </div>
++    </header>
++
++    <section class="notebook" aria-labelledby="notebook-name">
++      <div class="notebook-copy">
++        <p class="eyebrow">Ring member <span>01 / 03</span></p>
++        <h1 id="notebook-name">North Wheel Bench</h1>
++        <p class="description">Wheel truing, spoke replacement, and hubs brought back into adjustment.</p>
++      </div>
++      <figure class="badge-specimen">
++        <img src="badges/north-wheel.png" width="88" height="31" alt="">
++        <figcaption>Notebook badge · 88×31</figcaption>
++      </figure>
++    </section>
++
++    <nav class="ring-nav" aria-labelledby="ring-nav-title">
++      <h2 id="ring-nav-title">Around the ring</h2>
++      <div class="directions">
++        <a href="library-cargo.html" rel="prev">
++          <span class="direction"><span aria-hidden="true">←</span> Previous</span>
++          <span>Library Cargo Bike Workbench</span>
++        </a>
++        <a href="index.html" rel="next">
++          <span class="direction">Next <span aria-hidden="true">→</span></span>
++          <span>Rain Garden Frame Shop</span>
++        </a>
++      </div>
++      <details class="directory">
++        <summary>Member notebooks</summary>
++        <ol>
++          <li>
++            <a href="north-wheel.html" aria-current="page">
++              <img src="badges/north-wheel.png" width="88" height="31" alt="">
++              <span>North Wheel Bench <span class="current">Current notebook</span></span>
++            </a>
++          </li>
++          <li>
++            <a href="index.html">
++              <img src="badges/rain-garden.png" width="88" height="31" alt="">
++              <span>Rain Garden Frame Shop</span>
++            </a>
++          </li>
++          <li>
++            <a href="library-cargo.html">
++              <img src="badges/library-cargo.png" width="88" height="31" alt="">
++              <span>Library Cargo Bike Workbench</span>
++            </a>
++          </li>
++        </ol>
++      </details>
++    </nav>
++
++    <footer class="exchange-footer">
++      <p>Link back with the <a href="badges/north-wheel.png" download>North Wheel Bench badge</a>.</p>
++    </footer>
++  </main>
++</body>
++</html>
+diff --git a/theme.css b/theme.css
+index 25d7ff4..ecb1066 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,5 +2,5 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
++  --canvas: #e4e1f1;
++  --panel: #fffae9;
++  --ink: #19182b;
++  --accent: #f4cf77;
++  --edge: #514870;
+@@ -7,0 +8 @@
++  --mono: "Courier New", monospace;
+@@ -10 +11,3 @@
+-  background: var(--canvas);
++  background-color: var(--canvas);
++  background-image: radial-gradient(#a39ab7 1px, transparent 1px);
++  background-size: 12px 12px;
+@@ -13,5 +16,120 @@
+-body { margin: 0; padding: var(--space); }
+-.settings-panel {
+-  max-width: 28rem;
+-  margin: 8vh auto;
+-  padding: calc(1.5 * var(--space));
++* { box-sizing: border-box; }
++
++body {
++  margin: 0;
++  padding: clamp(.75rem, 5vw, 4rem) clamp(.75rem, 4vw, 2rem);
++  overflow-wrap: anywhere;
++}
++
++.north-wheel { --member-paper: #d8edfa; --member-ink: #142d48; }
++.rain-garden { --member-paper: #dce9b5; --member-ink: #203c29; }
++.library-cargo { --member-paper: #ffe1b7; --member-ink: #48213c; }
++
++.exchange {
++  max-inline-size: 54rem;
++  margin-inline: auto;
++  background: var(--panel);
++  border: 2px solid var(--ink);
++  box-shadow: 6px 6px 0 var(--edge);
++}
++
++.masthead {
++  display: flex;
++  flex-wrap: wrap;
++  align-items: center;
++  gap: var(--space);
++  padding: 1.25rem clamp(1rem, 4vw, 2.5rem);
++  background: var(--ink);
++  color: var(--panel);
++  border-block-end: 4px double var(--accent);
++}
++
++.masthead div { flex: 1 1 14rem; min-inline-size: 0; }
++.masthead img { image-rendering: pixelated; }
++
++p, h1, h2, figure { margin: 0; }
++.ring-name {
++  color: var(--accent);
++  font: 700 clamp(1.5rem, 1.15rem + 1.8vw, 2.25rem)/1.1 Georgia, serif;
++}
++.tagline { margin-block-start: .35rem; }
++
++.notebook {
++  display: flex;
++  flex-wrap: wrap;
++  align-items: center;
++  gap: clamp(1.25rem, 4vw, 2.5rem);
++  padding: clamp(1rem, 6vw, 3.5rem) clamp(1rem, 4vw, 2.5rem);
++}
++
++.notebook-copy { flex: 1 1 18rem; min-inline-size: 0; }
++
++.eyebrow, .direction, .badge-specimen figcaption {
++  font: 700 .875rem/1.4 var(--mono);
++  letter-spacing: .06em;
++  text-transform: uppercase;
++}
++
++.eyebrow {
++  display: inline-block;
++  padding: .2rem .5rem;
++  border: 1px solid var(--member-ink);
++  background: var(--member-paper);
++  color: var(--member-ink);
++}
++
++.eyebrow span { margin-inline-start: .45em; }
++
++h1 {
++  margin-block: .6rem .65rem;
++  font: 700 clamp(2rem, 1.35rem + 3vw, 3.75rem)/1.05 Georgia, serif;
++  letter-spacing: -.025em;
++}
++
++.description { font-size: 1.125rem; max-inline-size: 36ch; }
++
++.badge-specimen {
++  flex: 0 1 13.5rem;
++  min-inline-size: 0;
++  padding: 1.25rem .75rem .85rem;
++  background: var(--member-ink);
++  color: var(--member-paper);
++  border: 3px double var(--member-paper);
++  outline: 1px solid var(--member-ink);
++  text-align: center;
++}
++
++.badge-specimen img {
++  display: block;
++  inline-size: 176px;
++  max-inline-size: 100%;
++  block-size: auto;
++  aspect-ratio: 88 / 31;
++  margin-inline: auto;
++  image-rendering: pixelated;
++}
++
++.badge-specimen figcaption { margin-block-start: .75rem; }
++
++.ring-nav {
++  padding: 1rem clamp(1rem, 4vw, 2.5rem) 1.25rem;
++  background: #eae5f4;
++  border-block: 1px solid var(--edge);
++}
++
++h2 { font: 700 1.3rem/1.25 Georgia, serif; }
++
++.directions {
++  display: grid;
++  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
++  gap: .75rem;
++  margin-block: .75rem;
++}
++
++a { color: inherit; text-underline-offset: .17em; }
++
++.directions a {
++  display: grid;
++  align-content: start;
++  gap: .25rem;
++  padding: .65rem .8rem;
+@@ -19,0 +138,41 @@ body { margin: 0; padding: var(--space); }
++  box-shadow: 2px 2px 0 var(--edge);
++}
++
++.direction { color: #514870; }
++
++.directory { border: 1px solid var(--edge); background: var(--panel); }
++.directory summary {
++  padding: .65rem .8rem;
++  cursor: pointer;
++  font-weight: 700;
++}
++
++.directory ol {
++  margin: 0;
++  padding: .6rem .8rem .8rem 2.4rem;
++  border-block-start: 1px solid var(--edge);
++}
++
++.directory li + li { margin-block-start: .25rem; }
++
++.directory a {
++  display: flex;
++  flex-wrap: wrap;
++  align-items: center;
++  gap: .35rem .75rem;
++  padding: .4rem;
++}
++.directory img { display: block; max-inline-size: 100%; object-fit: contain; }
++.directory a > span { flex: 1 1 12rem; min-inline-size: 0; }
++.current { display: block; font-weight: 700; }
++
++.directions a:hover, .directory a:hover, summary:hover { background: var(--accent); }
++
++a:focus-visible, summary:focus-visible {
++  outline: 3px solid #332068;
++  outline-offset: 2px;
++}
++
++.exchange-footer {
++  padding: .9rem clamp(1rem, 4vw, 2.5rem);
++  font-size: .9375rem;
+@@ -21,12 +179,0 @@ body { margin: 0; padding: var(--space); }
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
+-form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
+-select, button { font: inherit; }
+-.save-button {
+-  justify-self: start;
+-  border: 1px solid var(--accent);
+-  background: var(--accent);
+-  color: white;
+-  padding: .45rem .9rem;
+-}
+-output { min-height: 1.5em; }

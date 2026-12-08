@@ -119,14 +119,19 @@ def test_reviewed_limitation_exits_the_queue_and_retains_residual_work(tmp_path)
         (tmp_path / path).parent.mkdir(exist_ok=True)
         shutil.copyfile(ROOT / path, tmp_path / path)
     manifest_path = Path("skills/aesthetic-literacy/references/aesthetic-manifest.json")
-    manifest = json.loads((ROOT / manifest_path).read_text(encoding="utf-8"))
+    manifest = json.loads(subprocess.check_output(
+        ["git", "show", f"{BASELINE}:{manifest_path}"], cwd=ROOT,
+    ))
     entries = [entry for entry in manifest["entries"] if entry["slug"] in {"xlyk", "y2k"}]
     (tmp_path / manifest_path).parent.mkdir(parents=True)
     (tmp_path / manifest_path).write_text(json.dumps({"entries": entries}), encoding="utf-8")
     profile_dir = tmp_path / "knowledge/aesthetics"
     profile_dir.mkdir(parents=True)
     for slug in ("xlyk", "y2k"):
-        shutil.copyfile(ROOT / "knowledge/aesthetics" / f"{slug}.md", profile_dir / f"{slug}.md")
+        profile = subprocess.check_output(
+            ["git", "show", f"{BASELINE}:knowledge/aesthetics/{slug}.md"], cwd=ROOT,
+        )
+        (profile_dir / f"{slug}.md").write_bytes(profile)
     review = {
         "disposition": "documented-limitation",
         "rationale": "Several early interfaces are only available as unreadable thumbnails.",

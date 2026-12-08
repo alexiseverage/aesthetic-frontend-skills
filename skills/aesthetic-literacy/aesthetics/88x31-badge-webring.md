@@ -2,10 +2,10 @@
 slug: 88x31-badge-webring
 label: 88×31 Badge & Webring Culture
 family: digital-internet-native
-era: 1990s old-web culture
+era: 1990s web badges and webrings, with later personal-web revivals
 aliases: ["88x31 button", "web badge", "webring", "88x31 badge"]
 status: canonical
-evidence_level: limited
+evidence_level: standard
 related: ["early-internet", "8-bit-pixel", "browser-chrome-netscape"]
 subsets: []
 ---
@@ -14,57 +14,58 @@ subsets: []
 
 ## Scope
 
-88×31 Badge & Webring Culture is the old-web micro-system of tiny rectangular affiliation buttons, "best viewed" badges, link exchange graphics, and previous/next webring navigation. Use it when the fixed badge format, footer strip, or ring-navigation grammar is the subject. It is narrower than `early-internet`, which includes many homepage conventions beyond badges.
-
-Evidence is limited and source-based but the format itself is strongly constrained. Reference old badge archives as provenance; do not copy badge artwork unless reuse rights are clear.
+A visiting site can recognize another site by a tiny, owner-specific image and carry that image home as a link. In a webring, each participating page supplies a way to continue to other members. Badges can also mark a tool, standard or cause. Use this direction for hand-curated affiliations, reciprocal links or an actual ring of independently authored pages.
 
 ## 7-Dimension Profile
 
-**Palette**: Limited bitmap palettes, often two to four high-contrast colors per badge, plus small saturated highlights, browser-era blues, and dithered bevel gradients. Full photographic color is uncommon and usually compressed.
+**Palette**: Keep the mark readable on its own tile. Neighboring tiles can use incompatible palettes. Shared dimensions and alignment keep the row together.
 
-**Type**: Tiny pixel lettering, Silkscreen-style bitmap fonts, condensed labels, anti-aliased-at-most display words, and micro slogans. Body text does not belong inside the badge; text must be short.
+**Type**: Give each badge room for one short name, initialism or recognizable emblem. Bitmap lettering is one option. Set the full destination name in legible, wrapping page text.
 
-**Texture**: Pixelated edges, 1px borders, bevels, dithered gradients, GIF compression, hard aliasing, and occasional blinking or animated GIF frames.
+**Texture**: Keep each bitmap's edges intentional at the native scale. Flat color, antialiased illustration, gradients and beveled button faces all appear in the references.
 
-**Shape**: The fixed 88×31 rectangle is the key shape. Variants such as 80×15 exist, but arbitrary responsive cards are outside the system.
+**Shape**: Use an 88×31-pixel artboard for the exchange badge and preserve its proportions. A ring's larger emblem or plain text controls can stand outside that format.
 
-**Motion**: Mostly static; some badges animate with simple GIF frame changes, blinking, or tiny scrolling effects. Animation should be optional and reduced-motion safe.
+**Motion**: A looping badge can move a motif behind or beside its sign. A still can carry the complete identity. Keep the link name and target stable throughout.
 
-**Spatial**: Footer badge strips, clustered button collections, webring rows, previous/next/random links, and compact affiliation shelves. The badge is read in multiples.
+**Spatial**: Arrange equal-size art in a wrapping shelf or beside annotated links. Place the ring name between or above the two directions. Give a direct member list its own clear route.
 
-**Cultural markers**: GeoCities and old-web homepages, IndieWeb and Neocities revivals, "Best viewed in..." badges, browser-wars buttons, link exchange, webring membership, and archive culture.
+**Cultural markers**: Personal-site exchange, small-web communities, browser or validator badges and named ring membership. A link-back offer gives the visitor a way to participate.
 
 ## Non-Negotiables
 
-**Non-negotiables**: fixed 88×31 canvas; tiny bitmap type; badge/button border grammar; footer or webring placement; affiliation/link-exchange meaning. Without the fixed micro-format, it becomes generic pixel art.
+**Non-negotiables**: The 88×31 surface carries an identifiable affiliation, with a meaningful destination when it is a link. In a ring, the member page supplies working onward links. Retain the name, destination and route when artwork is hidden.
 
 ## Connotation
 
-This reads as nostalgic quotation or old-web revival. It signals hand-curated affiliation, decentralized navigation, and small-site community rather than modern social sharing.
+The size makes an exchange easy to accommodate across different personal pages. Each owner can keep their own lettering and color. Grouping those signs together makes the host's affiliations visible.
 
 ## Related / Subsets
 
-`early-internet` includes these badges but also page backgrounds, tables, guestbooks, and homepage content. `8-bit-pixel` shares bitmap constraints but not the web-affiliation format. `browser-chrome-netscape` is the application frame around pages.
+On [Key's Klubhouse Links](https://keysklubhouse.com/links), look at the offer to link back above the differently drawn 88×31 badges and the separate links and webrings section. The same link identity fits different miniature pictures. The preserved [Dating Dilemma](https://www.oocities.org/heartland/prairie/5894/webring.html) uses larger ring emblems and a row of text links. The ring is recognizable through its name and onward paths.
+
+On an observatory exchange brief, [Early Internet / Web 1.0](early-internet.md) could lead with a keeper's index of annotated observing reports. For 88×31 Badge & Webring Culture, lead with the host's transferable site badge and a route to the next participating log. [8-bit Pixel](8-bit-pixel.md) shares the option of raster lettering. [Browser Chrome / Netscape-Era Browser UI](browser-chrome-netscape.md) concerns the browser's own frame and controls.
 
 ## Frontend / UI Guidance
 
-Use badges for footer affiliations, easter-egg link shelves, webring navigation, retro catalogs, or small calls-to-action. Keep modern accessible link text and hit targets around the tiny visual badge.
+For three local observatories exchanging observing logs, give each log its own identity and transferable badge. On a member page put its short badge beside its full name, for example “Marsh Observatory.” Below it, show the name of the ring, labeled Previous and Next links to the neighboring logs and a working Member list. The member list also identifies the current log in text. A visitor should be able to follow Next through all three logs and return to the starting log with the art hidden. A dead arrow, a mismatched badge destination or a route recoverable only from an animation frame breaks the exchange.
 
 ## CSS Translation
 
-Use exact 88px by 31px artboards or scaled replicas, 1px borders, pixel fonts, nearest-neighbor image rendering, dithered gradients, and grid strips. If visually scaling up, preserve the original ratio and pixel steps.
+Give original badge images width and height attributes of 88 and 31. Use nearest-neighbor scaling for hard pixel edges when an enlarged specimen is useful. Keep controls and focus outlines outside the tiny artboard. Put art and its visible destination in the same anchor when they share a target. In narrow or large-text layouts, wrap the text and let the member links form a single column. Preserve reading and tab order.
+
+Start with a still badge. When offering an optional loop, keep a complete still alternative behind the same link and give the visitor a way to stop the motion. Use the still when reduced motion is requested. Keep motion inside the badge and avoid rapid flashing.
 
 ## Typography / Fonts
 
-Use bitmap/pixel fonts, tiny condensed labels, and short words. Provide adjacent accessible text because 88×31 lettering can be too small for many users.
+Try hand-drawn or bitmap lettering for a short badge sign. Use ordinary text with suitable script coverage for the full name. Let a long name such as “Asociación de Observación Astronómica del Valle” wrap next to or below the unchanged art.
 
 ## Cultural / Ethical Notes
 
-Badge archives may contain copyrighted, personal, adult, political, or abandoned-site material. Link as research; do not redistribute or scrape badges into public products without rights review.
+Share original art or use a member's explicitly offered artwork within the stated terms. Keep historical and revival references attributable. Check destination health and retain a direct member list when a ring service or member disappears.
 
 ## Anti-Patterns
 
-- Making a modern responsive button and calling it 88×31.
-- Enlarging pixel art with smoothing.
-- Copying archived badges without permission.
-- Treating webring navigation as decorative if links do not work.
+- A shelf of interchangeable buttons whose artwork conveys no affiliation.
+- A decorative Next arrow that leaves the visitor on the same page.
+- Resizing the badge art to fit a full name and losing the shared format.

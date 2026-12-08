@@ -1,0 +1,382 @@
+diff --git a/index.html b/index.html
+index 7d16153..156e208 100644
+--- a/index.html
++++ b/index.html
+@@ -6 +6 @@
+-  <title>Listening room settings</title>
++  <title>HydroDock · Probe Loan Desk</title>
+@@ -11,15 +11,34 @@
+-  <main class="settings-panel" aria-labelledby="settings-title">
+-    <h1 id="settings-title">Listening room settings</h1>
+-    <form>
+-      <label class="setting">
+-        Playback quality
+-        <select name="quality">
+-          <option value="standard">Standard</option>
+-          <option value="high">High</option>
+-        </select>
+-      </label>
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
+-      </label>
+-      <button class="save-button" type="submit">Save preferences</button>
+-      <output aria-live="polite"></output>
++  <main class="instrument" aria-labelledby="desk-title">
++    <header class="instrument-header">
++      <div class="brand"><span class="lens" aria-hidden="true"></span>HydroDock</div>
++      <p class="lab">Community Water Laboratory</p>
++    </header>
++
++    <div class="display">
++      <h1 id="desk-title">Probe loan desk</h1>
++      <section aria-label="Probe operating ranges" class="probes">
++        <article class="probe creek">
++          <div class="probe-art" aria-hidden="true"><span></span></div>
++          <div class="probe-spec">
++            <h2>Creek probe</h2>
++            <p>0–35 °C</p>
++          </div>
++        </article>
++        <article class="probe spring">
++          <div class="probe-art" aria-hidden="true"><span></span></div>
++          <div class="probe-spec">
++            <h2>Spring probe</h2>
++            <p>15–50 °C</p>
++          </div>
++        </article>
++      </section>
++      <p class="range-note">Both ranges include their endpoints.</p>
++    </div>
++
++    <form novalidate>
++      <label for="temperature">Expected water temperature (°C)</label>
++      <div class="controls">
++        <input id="temperature" name="temperature" type="number" inputmode="decimal" step="any" required aria-describedby="compatibility">
++        <button type="submit">Check compatibility</button>
++      </div>
++      <output id="compatibility" for="temperature" aria-live="polite" aria-atomic="true"></output>
+@@ -26,0 +46 @@
++    <div class="grip" aria-hidden="true"></div>
+diff --git a/settings.js b/settings.js
+index d72d75d..e598bed 100644
+--- a/settings.js
++++ b/settings.js
+@@ -2,2 +2,6 @@ const form = document.querySelector('form');
+-const { quality, autoplay } = form.elements;
+-const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
++const temperatureInput = form.elements.temperature;
++const result = form.querySelector('output');
++const probes = [
++  { name: document.querySelector('.creek h2').textContent, min: 0, max: 35 },
++  { name: document.querySelector('.spring h2').textContent, min: 15, max: 50 },
++];
+@@ -5,4 +9,5 @@ const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
+-if (saved) {
+-  quality.value = saved.quality;
+-  autoplay.checked = saved.autoplay;
+-}
++temperatureInput.addEventListener('input', () => {
++  temperatureInput.removeAttribute('aria-invalid');
++  result.textContent = '';
++  delete result.dataset.state;
++});
+@@ -12,5 +17,18 @@ form.addEventListener('submit', (event) => {
+-  localStorage.setItem('listening-room', JSON.stringify({
+-    quality: quality.value,
+-    autoplay: autoplay.checked,
+-  }));
+-  form.querySelector('output').textContent = 'Preferences saved.';
++
++  const temperature = temperatureInput.valueAsNumber;
++  if (!Number.isFinite(temperature)) {
++    result.dataset.state = 'error';
++    result.textContent = temperatureInput.validity.badInput || temperatureInput.value
++      ? 'Enter a valid temperature in °C.'
++      : 'Enter the expected water temperature in °C.';
++    temperatureInput.setAttribute('aria-invalid', 'true');
++    temperatureInput.focus();
++    return;
++  }
++
++  temperatureInput.removeAttribute('aria-invalid');
++  const matches = probes.filter(({ min, max }) => temperature >= min && temperature <= max);
++  result.dataset.state = matches.length ? 'match' : 'unsupported';
++  result.textContent = matches.length
++    ? `Compatible: ${matches.map(({ name }) => name).join(', ')}.`
++    : 'Unsupported temperature. Neither probe covers this temperature.';
+diff --git a/theme.css b/theme.css
+index 25d7ff4..12180cf 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,6 +2,13 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
+-  --space: 1rem;
++  color-scheme: light;
++  --canvas: #0b1430;
++  --screen: #101c38;
++  --ink: #12263d;
++  --ice: #effaff;
++  --aqua: #80f5f2;
++  --lavender: #d1baff;
++  --acid: #d7ff77;
++  --shell: linear-gradient(152deg, #f2fdff 0%, #95ebe9 13%, #3aa3bc 36%,
++    #438bb5 52%, #99d9fa 72%, #b4a9ef 88%, #e5efff 100%);
++  --chrome: linear-gradient(#fff 0%, #d1e9ff 25%, #7d91b6 48%, #3f5277 52%,
++    #a4b6dc 75%, #f0faff 100%);
++  --ease: cubic-bezier(.2, .75, .3, 1);
+@@ -13,20 +20,231 @@
+-body { margin: 0; padding: var(--space); }
+-.settings-panel {
+-  max-width: 28rem;
+-  margin: 8vh auto;
+-  padding: calc(1.5 * var(--space));
+-  background: var(--panel);
+-  border: 1px solid var(--edge);
+-}
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
+-form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
+-select, button { font: inherit; }
+-.save-button {
+-  justify-self: start;
+-  border: 1px solid var(--accent);
+-  background: var(--accent);
+-  color: white;
+-  padding: .45rem .9rem;
+-}
+-output { min-height: 1.5em; }
++* { box-sizing: border-box; }
++
++body {
++  margin: 0;
++  min-height: 100vh;
++  display: grid;
++  place-items: center;
++  padding: clamp(12px, 4vw, 56px);
++  background:
++    radial-gradient(ellipse at 50% 4%, #345584, transparent 65%),
++    radial-gradient(ellipse at 80% 100%, #352953, transparent 65%);
++}
++
++.instrument {
++  width: min(100%, 58rem);
++  min-width: 0;
++  padding: clamp(12px, 3vw, 28px);
++  border: 1px solid #c4faff;
++  border-radius: clamp(28px, 5vw, 58px);
++  background: var(--shell);
++  box-shadow: inset 0 3px 4px #fff, inset 0 -8px 18px #204a786e,
++    0 22px 64px #03091cba;
++  overflow-wrap: anywhere;
++}
++
++.instrument-header {
++  display: flex;
++  flex-wrap: wrap;
++  align-items: center;
++  justify-content: space-between;
++  gap: 8px 24px;
++  padding: 4px 12px 20px;
++}
++
++.brand {
++  display: flex;
++  align-items: center;
++  gap: 12px;
++  font: 700 clamp(1.65rem, 4vw, 2.5rem)/1.08 "Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif;
++  letter-spacing: -.045em;
++}
++
++.lens {
++  flex: 0 0 32px;
++  height: 32px;
++  border: 2px solid #214669;
++  border-radius: 50%;
++  background: radial-gradient(circle at 36% 25%, #fff 4%, #bbfffa 13%, #42cde1 35%, #234370 67%, #adcaff 86%);
++  box-shadow: 0 2px 0 #dcffff;
++}
++
++.lab {
++  margin: 0;
++  font-size: .78rem;
++  font-weight: 750;
++  letter-spacing: .09em;
++  text-transform: uppercase;
++}
++
++.display {
++  color: var(--ice);
++  padding: clamp(16px, 4vw, 34px);
++  border: 2px solid #192c51;
++  border-radius: clamp(20px, 4vw, 38px);
++  background: radial-gradient(ellipse at 90% 0%, #293b69, transparent 65%), var(--screen);
++  box-shadow: 0 2px 0 #c8faff, inset 0 5px 16px #060c21a6;
++}
++
++h1 {
++  margin: 0 0 20px;
++  font-size: clamp(1.65rem, 4vw, 2.65rem);
++  line-height: 1.1;
++  letter-spacing: -.035em;
++}
++
++.probes {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  gap: 12px;
++}
++
++.probe {
++  --probe-color: var(--aqua);
++  --probe-dark: #257792;
++  min-width: 0;
++  padding: 12px 16px 16px;
++  border: 1px solid #5d7195;
++  border-radius: 22px;
++  background: linear-gradient(145deg, #2a4264, #172745 76%);
++  box-shadow: inset 0 1px 0 #9ab9e44d;
++}
++
++.spring {
++  --probe-color: var(--lavender);
++  --probe-dark: #7460af;
++}
++
++.probe-art {
++  display: flex;
++  align-items: center;
++  height: 64px;
++  max-width: 260px;
++  margin: 0 auto 6px;
++  filter: drop-shadow(0 6px 5px #070d21);
++}
++
++.probe-art::before {
++  content: "";
++  flex: 1;
++  height: 9px;
++  border-radius: 9px 0 0 9px;
++  background: var(--chrome);
++}
++
++.probe-art span {
++  width: 64%;
++  height: 37px;
++  border: 1px solid var(--probe-color);
++  border-radius: 12px 26px 26px 12px;
++  background:
++    radial-gradient(ellipse at 60% 12%, #ffffffcf, transparent 48%),
++    repeating-linear-gradient(90deg, transparent 0 10px, #18294a33 11px 13px),
++    linear-gradient(var(--probe-color), var(--probe-dark) 68%, var(--probe-color));
++  box-shadow: inset 0 -4px 6px #152f6277;
++}
++
++.probe-spec h2 { margin: 0; font-size: 1rem; font-weight: 650; }
++
++.probe-spec p {
++  margin: 1px 0 0;
++  color: var(--probe-color);
++  font-size: clamp(1.35rem, 3vw, 2rem);
++  font-weight: 750;
++  font-variant-numeric: tabular-nums;
++  line-height: 1.15;
++}
++
++.range-note { margin: 12px 0 0; color: #d5e4ff; font-size: .875rem; }
++
++form {
++  margin-top: 16px;
++  padding: clamp(14px, 3vw, 24px);
++  border: 1px solid #678bae;
++  border-radius: 24px;
++  background: var(--ice);
++  box-shadow: inset 0 2px 4px #c0d6ec, 0 1px 0 #ecffff;
++}
++
++label { display: block; margin-bottom: 8px; font-weight: 700; }
++
++.controls {
++  display: grid;
++  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
++  gap: 12px;
++}
++
++input, button {
++  min-width: 0;
++  min-height: 50px;
++  font: inherit;
++  color: inherit;
++}
++
++input {
++  width: 100%;
++  padding: 8px 14px;
++  border: 1px solid #5f7b98;
++  border-radius: 14px;
++  background: #fff;
++  box-shadow: inset 0 2px 5px #dee8f3;
++}
++
++input[aria-invalid="true"] { border: 2px solid #9a2835; }
++
++button {
++  padding: 10px 18px;
++  border: 1px solid #566c2e;
++  border-radius: 28px;
++  background: linear-gradient(#f6ffd9, var(--acid) 44%, #a8d457 72%, #c6ee72);
++  box-shadow: inset 0 2px 0 #ffffffe0, 0 3px 0 #536d3c;
++  font-weight: 750;
++  line-height: 1.25;
++  overflow-wrap: anywhere;
++  cursor: pointer;
++  transition: filter 140ms var(--ease), transform 140ms var(--ease);
++}
++
++button:hover { filter: brightness(1.06); }
++button:active { transform: translateY(2px); }
++
++:focus-visible { outline: 3px solid #4932a0; outline-offset: 3px; }
++
++output {
++  display: block;
++  margin-top: 12px;
++  min-height: 1.5em;
++  font-weight: 650;
++}
++
++output[data-state="match"] { color: #205527; }
++output[data-state="error"], output[data-state="unsupported"] { color: #8a2330; }
++
++.grip {
++  width: 64px;
++  height: 8px;
++  margin: 16px auto 0;
++  border-radius: 10px;
++  background: repeating-linear-gradient(90deg, #315779 0 3px, #bfe4ff 4px 7px, transparent 7px 9px);
++}
++
++@media (max-width: 34rem) {
++  .controls { grid-template-columns: minmax(0, 1fr); }
++}
++
++@media (max-width: 25rem) {
++  .probes { grid-template-columns: minmax(0, 1fr); }
++  .probe {
++    display: grid;
++    grid-template-columns: minmax(0, .65fr) minmax(0, 1fr);
++    align-items: center;
++    gap: 12px;
++    padding: 12px;
++  }
++  .probe-art { width: 100%; height: 42px; margin: 0; }
++  .probe-art span { height: 26px; }
++}
++
++@media (prefers-reduced-motion: reduce) {
++  button { transition: none; }
++  button:active { transform: none; }
++}
