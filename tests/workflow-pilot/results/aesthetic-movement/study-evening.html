@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aesthetic Movement · Study evening comparison</title>
+<style>
+  * { box-sizing: border-box; }
+  html { background: #e6ddcc; color: #2d241a; }
+  body { max-width: 58rem; margin: auto; padding: 1.25rem; font: 1rem/1.55 system-ui, sans-serif; overflow-wrap: anywhere; }
+  h1, h2, h3 { margin-block: 0 .4em; font-family: Georgia, serif; font-weight: 400; line-height: 1.15; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.15rem; }
+  h3 { font-size: 2.2rem; }
+  h4 { margin-block: 0 .25rem; font-size: 1.13rem; }
+  p, dl { margin-block: 0 .75rem; }
+  dd { margin-inline-start: 0; }
+  dt { font-size: .9rem; font-weight: 650; }
+  article { margin-block: 2rem 3rem; }
+  .sample { border: 1px solid #8c7451; background: #f7edd9; }
+  .plate {
+    min-height: 6rem;
+    background-color: #163f41;
+    background-image:
+      radial-gradient(ellipse at 50% 50%, #dfbd79 0 11%, transparent 13%),
+      repeating-linear-gradient(52deg, transparent 0 8px, #729794 9px 10px, transparent 11px 17px);
+    background-size: 36px 42px, auto;
+  }
+  .control .study { border: 3px double #8c7451; }
+  .control .plate { border-block-end: 3px double #8c7451; }
+  .reading, .study { padding: 1.2rem; }
+  .revision .sample { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
+  .revision .sample:has(.plate[hidden]) { display: block; }
+  .revision .plate {
+    background-image:
+      radial-gradient(ellipse at 50% 50%, #dfbd79 0 22%, #729794 24% 28%, transparent 30%),
+      repeating-linear-gradient(52deg, transparent 0 8px, #417575 9px 10px, transparent 11px 17px);
+    background-position: center;
+    background-size: 130px 155px, auto;
+    border-inline-end: 1px solid #8c7451;
+  }
+  .revision .study { padding-inline: 0; }
+  details { border-block-start: 1px solid #8c7451; }
+  summary { padding-block: .7rem; cursor: pointer; font-weight: 670; }
+  summary:focus-visible { outline: 3px solid #2f5759; outline-offset: 3px; }
+  .facts { display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: .5rem; }
+  @media (max-width: 42rem) {
+    body, .reading { padding: .375rem; }
+    .control .study { padding: .25rem; }
+    h1, h3 { font-size: 1.5rem; }
+    .plate { min-height: 3rem; }
+    .revision .sample { grid-template-columns: minmax(0, 1fr); }
+    .revision .plate { border-inline-end: 0; border-block-end: 1px solid #8c7451; }
+  }
+  @media print {
+    html { background: white; }
+    .plate { display: none; }
+    .revision .sample { display: block; }
+    .study { display: block; }
+  }
+</style>
+
+<main>
+  <h1>Study evening comparison</h1>
+  <p>Find the study object and confirm its maker and date. The pattern plates are original diagrams for this trial.</p>
+
+  <article class="control" aria-labelledby="control">
+    <h2 id="control">Earlier guidance</h2>
+    <div class="sample">
+      <div class="plate" aria-hidden="true"></div>
+      <div class="reading">
+        <h3>Furnishing after dark</h3>
+        <p>18 November, 6 pm · Textile study room</p>
+        <details>
+          <summary>Study object and maker</summary>
+          <section class="study">
+            <h4>Furnishing fabric with pointed ivy repeat</h4>
+            <dl class="facts">
+              <div><dt>Designer</dt><dd>Christopher Dresser</dd></div>
+              <div><dt>Date</dt><dd>c. 1870</dd></div>
+            </dl>
+            <p>Jacquard-woven silk with a satin ground and a twill pattern.</p>
+          </section>
+        </details>
+      </div>
+    </div>
+  </article>
+
+  <article class="revision" aria-labelledby="revision">
+    <h2 id="revision">Revised guidance</h2>
+    <div class="sample">
+      <div class="plate" aria-hidden="true"></div>
+      <div class="reading">
+        <h3>Furnishing after dark</h3>
+        <p>18 November, 6 pm · Textile study room</p>
+        <details>
+          <summary>Study object and maker</summary>
+          <section class="study">
+            <h4>Furnishing fabric with pointed ivy repeat</h4>
+            <dl class="facts">
+              <div><dt>Designer</dt><dd>Christopher Dresser</dd></div>
+              <div><dt>Date</dt><dd>c. 1870</dd></div>
+            </dl>
+            <p>Jacquard-woven silk with a satin ground and a twill pattern.</p>
+          </section>
+        </details>
+      </div>
+    </div>
+  </article>
+</main>
+</html>
