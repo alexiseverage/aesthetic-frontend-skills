@@ -66,7 +66,7 @@
       "title": "Net2Phone desktop keypad",
       "creator": "Net2Phone / Impress period product screenshot",
       "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
-      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3&viewrect=38,92,206,154",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
       "accessed_at": "2026-11-30",
       "media_type": "artifact",
       "inspection": "full-artifact",
@@ -88,7 +88,8 @@
       "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
       "generated": false,
       "downloaded": false,
-      "resolution": "Complete product screenshot within scan"
+      "resolution": "Complete product screenshot within scan",
+      "media_item": "Net2Phone caption, left screenshot above Table 1"
     },
     {
       "record_id": "vocaltec-archive-duplicate",
@@ -96,7 +97,7 @@
       "title": "VocalTec Internet Phone, Impress review",
       "creator": "VocalTec software / Impress internet archive",
       "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
-      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3&viewrect=300,90,234,146",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
       "accessed_at": "2026-11-30",
       "media_type": "artifact",
       "inspection": "full-artifact",
@@ -118,7 +119,8 @@
       "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
       "generated": false,
       "downloaded": false,
-      "resolution": "Complete product screen within scan"
+      "resolution": "Complete product screen within scan",
+      "media_item": "VocalTec Internet Phone caption, center screenshot above Table 1"
     },
     {
       "record_id": "netmeeting-1997",
@@ -126,7 +128,7 @@
       "title": "Microsoft NetMeeting workspace",
       "creator": "Microsoft NetMeeting / Impress internet archive",
       "source_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
-      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3&viewrect=40,417,392,204",
+      "media_url": "https://iwparchives.jp/wp-content/themes/twentytwelve/bn/pdf/im199708-346-denwa.pdf#page=3",
       "accessed_at": "2026-11-30",
       "media_type": "artifact",
       "inspection": "full-artifact",
@@ -148,7 +150,8 @@
       "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
       "generated": false,
       "downloaded": false,
-      "resolution": "Complete product screenshot within scan"
+      "resolution": "Complete product screenshot within scan",
+      "media_item": "Microsoft NetMeeting caption, right screenshot above Table 1"
     },
     {
       "record_id": "skype-stanford-versions",
@@ -238,7 +241,8 @@
       "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
       "generated": false,
       "downloaded": false,
-      "resolution": "Complete product screenshot at top of printed page"
+      "resolution": "Complete product screenshot at top of printed page",
+      "media_item": "FreeTel chat-window caption, wide top screenshot"
     },
     {
       "record_id": "netspeak-webphone",
@@ -268,7 +272,8 @@
       "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
       "generated": false,
       "downloaded": false,
-      "resolution": "Complete product screenshot at left of printed page"
+      "resolution": "Complete product screenshot at left of printed page",
+      "media_item": "NetSpeak WebPhone caption, narrow left screenshot"
     },
     {
       "record_id": "intel-video-phone",
@@ -358,7 +363,8 @@
       "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
       "generated": false,
       "downloaded": false,
-      "resolution": "Complete screenshot pair at upper right of printed page"
+      "resolution": "Complete screenshot pair at upper right of printed page",
+      "media_item": "DigiPhone Direct caption, upper-right screenshot"
     },
     {
       "record_id": "vocaltec-mac-context",
@@ -388,7 +394,8 @@
       "handling": "Original artifact view. Analytical reference only. Publication and reuse rights were not assumed.",
       "generated": false,
       "downloaded": false,
-      "resolution": "Complete workspace screenshot at left of page"
+      "resolution": "Complete workspace screenshot at left of page",
+      "media_item": "Let Your Mac Do the Walking caption, lower-left screenshot"
     },
     {
       "record_id": "vocaltec-internet-phone",

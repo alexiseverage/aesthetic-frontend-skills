@@ -24,7 +24,7 @@ Japanese timber assembly as seen in construction specimens, measured diagrams an
 
 ## Direct Media Audit
 
-The 2026-11-30 inspection covers 25 distinct ledger records, including 23 qualifying artifacts and 2 boundary or contextual examples. The qualifying minimum is 10 and the working target of 30 remains open. A document-level URL count collapses these to 10. The artifact count uses identified PDF pages or regions for separately authored works or distinct products in the same source. The [media ledger](kigumi-timber-joinery/media-ledger.json) records the inspection mode, provenance and individual observations. Linked imagery remains analytical reference material.
+The 2026-11-30 inspection covers 25 ledger records, including 23 qualifying artifacts and 2 boundary or contextual examples. The qualifying minimum is 10 and the working target of 30 remains open. The ledger records named diagram rows and separately photographed specimens on their shared pages, alongside inspection mode, provenance and individual observations. Linked imagery remains analytical reference material. [Media ledger](kigumi-timber-joinery/media-ledger.json), [count reconciliation](../../docs/media-count-reconciliation.md#kigumi-timber-joinery).
 
 ## Dimension Synthesis
 
@@ -107,3 +107,4 @@ Assembly and visual clarity also matter in Shaker and Mingei objects. This small
 ## Research Updates
 
 - 2026-11-30. Compared physical specimens, exhibition reproductions, historical figures and full creator diagrams. Grouped repeated representations by design.
+- 2026-12-08. Verified 11 named joinery diagrams on the proceedings page and four distinct specimens on the exhibition leaflet. The page-level audit yielded 10 works. With the diagram and specimen locators, the checker reproduces 23.
