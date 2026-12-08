@@ -5,14 +5,14 @@ family: contemporary-lifestyle
 era: 2021–present contemporary interiors, fashion, and digital design
 aliases: ["quiet luxury", "warm minimal", "stealth wealth", "silent luxury", "clean girl aesthetic", "calm interface"]
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related: ["wabi-sabi-slow-living", "coastal-grandmother", "scandinavian-modern", "mid-century-modern"]
 subsets: []
 ---
 
 # Warm Minimalism / Quiet Luxury
 
-Warm Minimalism / Quiet Luxury is a contemporary restraint aesthetic built from warm neutrals, generous empty space, tactile natural materials, and understated quality signals. It should feel calm, edited, and materially confident rather than cold minimal, noisy luxury, or algorithmic beige filler.
+Warm Minimalism / Quiet Luxury is a contemporary restraint aesthetic built from edited space, tactile materials, and deliberate light. The palette can be dark, green or cool-toned when it preserves these relationships. It should feel calm, edited, and materially confident rather than cold minimal, noisy luxury, or algorithmic beige filler.
 
 ## Scope
 
@@ -20,7 +20,7 @@ Use Warm Minimalism for luxury fashion and beauty, wellness, boutique hospitalit
 
 ## 7-Dimension Profile
 
-**Palette**: warm white, cream, stone, beige, taupe, camel, soft greige, muted brown, warm charcoal, nature-derived low-contrast neutrals, muted olive, terracotta, and brushed-metal warmth. Pure white, pure black, cool gray, neon, and sharp contrast weaken the signal.
+**Palette**: Use quiet fields that give material and light room to read. Charcoal brick, dark green or cool cement can carry warmth with appropriate light and tactile detail. Use higher contrast for every reading or action surface.
 
 **Type**: restrained serif or refined sans hierarchy, editorial spacing, narrow weight range, generous line-height, quiet confidence, and no playful or experimental display behavior unless used with extreme restraint.
 
@@ -36,7 +36,7 @@ Use Warm Minimalism for luxury fashion and beauty, wellness, boutique hospitalit
 
 ## Non-Negotiables
 
-**Non-negotiables**: warm neutral palette + edited uncluttered space + tactile natural materials + soft visual stillness + quality signals that whisper instead of advertise. Without warmth and tactility, it collapses into generic cold minimalism; with loud wealth-signaling, it becomes luxury cosplay.
+**Non-negotiables**: edited space, visible material character and a clear hierarchy of light and use. Essential text and controls need strong contrast even when the surrounding surfaces are quiet.
 
 ## Connotation
 
@@ -52,16 +52,16 @@ Warm Minimalism is a 2020s consolidation rather than a single historical movemen
 
 ## Frontend / UI Guidance
 
-Build with warm backgrounds, low-contrast surfaces, generous spacing, refined type, and few but well-proportioned components. Let quality come from spacing, material color, copy restraint, and image curation rather than shadows, gradients, effects, badges, or loud animation. Keep interfaces calm but not inaccessible: contrast and affordances still matter.
+On a reservation page, place the seat name, availability, access note and primary action together. A deep green ground and pale fabric or warm timber detail can create material depth. Give controls distinct, high-contrast surfaces and keep grain outside reading areas.
 
 ## CSS Translation
 
 - Color roles: `--bg-warm-white`, `--surface-cream`, `--surface-stone`, `--accent-camel`, `--accent-olive`, `--text-warm-charcoal`, `--border-soft-taupe`.
-- Borders/dividers: hairline warm-neutral rules, material seams, quiet editorial dividers, and low-contrast affordance lines.
+- Borders/dividers: hairline warm-neutral rules, material seams, quiet editorial dividers, and sufficiently distinct control outlines.
 - Radius language: mostly rectangular or subtly softened forms; avoid pills, bubbles, and novelty geometry.
 - Effects: matte finishes, natural-light softness, subtle material grain, and restraint; avoid heavy gradients, glassmorphism, neon, bounce, and decorative shadows.
 - Layout: one- or two-column editorial grids, wide margins, sparse object groupings, generous section padding, and curated image/text pairings.
-- Motion: slow fades, subtle opacity/translate reveals, gentle light shifts, and static reduced-motion alternatives.
+- Motion: an optional short reveal with a static equivalent; keep key states visible immediately.
 
 ## Typography / Fonts
 

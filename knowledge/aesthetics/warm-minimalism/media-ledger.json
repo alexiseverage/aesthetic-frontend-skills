@@ -1,0 +1,472 @@
+{
+  "media": [
+    {
+      "record_id": "kinfolk-01",
+      "artifact_id": "kinfolk",
+      "title": "Kinfolk Gallery",
+      "creator": "Norm Architects",
+      "provenance": "2016, Copenhagen; studio gallery credits Monica Grue Steffensen",
+      "source_url": "https://normcph.com/project/kinfolk-gallery/",
+      "media_url": "https://normcph.com/wp-content/uploads/2024/03/Norm-Architects_KINFOLK-GALLERY_2016_JBP_19-Gendannet-kopier-3.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1091×1500",
+      "view": "pale partitions and deep reveals",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Side light drops across broad repeated openings and a low plaster plinth, with wood underfoot."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "kinfolk-02",
+      "artifact_id": "kinfolk",
+      "title": "Kinfolk Gallery",
+      "creator": "Norm Architects",
+      "provenance": "2016, Copenhagen; studio gallery credits Monica Grue Steffensen",
+      "source_url": "https://normcph.com/project/kinfolk-gallery/",
+      "media_url": "https://normcph.com/wp-content/uploads/2024/03/Close-Contact2271-kopier-2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1091×1500",
+      "view": "gallery lettering",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture"
+          ],
+          "observation": "A small sign has ample clearance on a lightly marked wall with a few objects concentrated below it."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "kinfolk-01"
+    },
+    {
+      "record_id": "vigi-01",
+      "artifact_id": "vigi",
+      "title": "Vigi House",
+      "creator": "Norm Architects",
+      "provenance": "2022; photograph Sandie Lykke Nolsøe",
+      "source_url": "https://normcph.com/project/vigi-house/",
+      "media_url": "https://normcph.com/wp-content/uploads/2023/08/NormArchitects_VigiHouse_Photocredits_SandieLykkeNolsoe38_web.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "800×1100",
+      "view": "oak stair",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Sharp light across broad treads makes timber grain and changes in level legible."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "heatherhill-01",
+      "artifact_id": "heatherhill",
+      "title": "Heatherhill Beach House",
+      "creator": "Norm Architects",
+      "provenance": "2024 project listing; image collection filename dated 2023; Jonas Bjerre-Poulsen",
+      "source_url": "https://normcph.com/project/heatherhill/",
+      "media_url": "https://normcph.com/wp-content/uploads/2024/03/wwwNorm-Architects_HEATHERHILL-BEACH-HOUSE_2023_JBP_16.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1063×1462",
+      "view": "timber interior and horizon",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "palette"
+          ],
+          "observation": "The long horizontal aperture interrupts timber on walls and ceiling and brings the cool exterior line into the room."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "forest-01",
+      "artifact_id": "forest",
+      "title": "Forest Retreat",
+      "creator": "Norm Architects",
+      "provenance": "2022 project listing, Sweden; photography credited to Jonas Bjerre Poulsen and Karl Tranberg Knudsen",
+      "source_url": "https://normcph.com/project/forest-retreat/",
+      "media_url": "https://normcph.com/wp-content/uploads/2025/09/Norm-Architects_FOREST-RETREAT_JBP_KTK_27.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1091×1500",
+      "view": "living room full view",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "palette"
+          ],
+          "observation": "The light wall and oak floor form a sparse field around dark green foliage through panoramic glazing."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "forest-02",
+      "artifact_id": "forest",
+      "title": "Forest Retreat",
+      "creator": "Norm Architects",
+      "provenance": "2022 project listing, Sweden; photography credited to Jonas Bjerre Poulsen and Karl Tranberg Knudsen",
+      "source_url": "https://normcph.com/project/forest-retreat/",
+      "media_url": "https://normcph.com/wp-content/uploads/2025/09/Norm-Architects_FOREST-RETREAT_2025_JBP_06.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1091×1500",
+      "view": "joint detail",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A close-up isolates the junction of end grain and long grain in a plain object."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "forest-01"
+    },
+    {
+      "record_id": "k-house-01",
+      "artifact_id": "k-house",
+      "title": "K House",
+      "creator": "Norm Architects",
+      "provenance": "2018, Sri Lanka; photographer Jonas Bjerre-Poulsen",
+      "source_url": "https://normcph.com/project/k-house/",
+      "media_url": "https://normcph.com/wp-content/uploads/2024/01/Norm-Architects_K-HOUSE_2018_JBP_07-1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1091×1500",
+      "view": "covered cement wall and timber doors",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette"
+          ],
+          "observation": "Dappled light reveals cool mottled cement and warm teak. Light is visible on the material in this still."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "k-house-02",
+      "artifact_id": "k-house",
+      "title": "K House",
+      "creator": "Norm Architects",
+      "provenance": "2018, Sri Lanka; photographer Jonas Bjerre-Poulsen",
+      "source_url": "https://normcph.com/project/k-house/",
+      "media_url": "https://normcph.com/wp-content/uploads/2024/01/Norm-Architects_K-HOUSE_2018_JBP_55-1-scaled.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1855×2560",
+      "view": "sheltered wash area",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A stack of broad surfaces and a gray masonry boundary contrasts with small warm wood inserts."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "k-house-01"
+    },
+    {
+      "record_id": "lakeshore-01",
+      "artifact_id": "lakeshore",
+      "title": "Lakeshore Barn House",
+      "creator": "Norm Architects",
+      "provenance": "2026 project listing; studio lists Jonas Bjerre-Poulsen; gallery filename dated 2025",
+      "source_url": "https://normcph.com/project/the-lakeshore-barn-house/",
+      "media_url": "https://normcph.com/wp-content/uploads/2026/02/Norm-Architects_Lakeshore-Barn-House-_JBP_2025_15-1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1091×1500",
+      "view": "sheer curtain at wood floor",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette"
+          ],
+          "observation": "Filtration leaves the weave visible as broad light and the timber edge free of clutter."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "life-01",
+      "artifact_id": "life",
+      "title": "Life House",
+      "creator": "John Pawson and project team",
+      "provenance": "2011–2016, Wales; photographer Gilbert McCarragher",
+      "source_url": "https://www.johnpawson.com/project-2016-life-house",
+      "media_url": "https://www.johnpawson.com/images/2016-life-house-06.jpg?v=d4582a7664",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1335×1780",
+      "view": "dark interior alcove",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture"
+          ],
+          "observation": "Charcoal brick and paving occupy the entire view. A low shelf, pale cushions and grazing light reveal enough depth to distinguish use."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "life-02",
+      "artifact_id": "life",
+      "title": "Life House",
+      "creator": "John Pawson and project team",
+      "provenance": "2011–2016, Wales; photographer Gilbert McCarragher",
+      "source_url": "https://www.johnpawson.com/project-2016-life-house",
+      "media_url": "https://www.johnpawson.com/images/2016-life-house-03.jpg?v=7e074dae2f",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1335×1780",
+      "view": "light corridor",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A bright opening and pale brick form a long narrow corridor, with mortar courses marking depth."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "life-01"
+    },
+    {
+      "record_id": "home-farm-01",
+      "artifact_id": "home-farm",
+      "title": "Home Farm",
+      "creator": "John Pawson and project team",
+      "provenance": "2013–2019, Oxfordshire; photographer Gilbert McCarragher",
+      "source_url": "https://www.johnpawson.com/project-2019-home-farm",
+      "media_url": "https://www.johnpawson.com/images/2019-home-farm-02.jpg?v=09841f4ba3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "3000×2250",
+      "view": "room with central stove and trusses",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "texture"
+          ],
+          "observation": "Daylight reaches the low wall behind a small stove, while timber trusses retain the scale of the taller volume."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "giessen-01",
+      "artifact_id": "giessen",
+      "title": "Giessen House",
+      "creator": "John Pawson and project team",
+      "provenance": "2017–2022, Germany; photographer Harry Crowder",
+      "source_url": "https://www.johnpawson.com/project-2022-giessen-house",
+      "media_url": "https://www.johnpawson.com/images/2022-giessen-house-05.jpg?v=e04e77f7c1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2987×2240",
+      "view": "indoor pool",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Edge lighting separates the dark green water, slatted timber wall and a narrow path."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "wooden-chapel-01",
+      "artifact_id": "wooden-chapel",
+      "title": "Wooden Chapel",
+      "creator": "John Pawson and project team",
+      "provenance": "2017–2018, Germany; photographer Felix Friedmann",
+      "source_url": "https://johnpawson.com/works/wooden-chapel",
+      "media_url": "https://johnpawson.com/images/2018-wooden-chapel-05.jpg?v=35a86632cc",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2250×3000",
+      "view": "interior toward narrow apertures",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "A tall, dark timber interior admits light at a slender overhead opening and short side opening."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hackney-01",
+      "artifact_id": "hackney",
+      "title": "St John at Hackney Church",
+      "creator": "John Pawson Ltd with Thomas Ford & Partners",
+      "provenance": "2017–2020, London; gallery credits Gilbert McCarragher and Jason Orton",
+      "source_url": "https://www.johnpawson.com/project-2020-st-john-at-hackney-church",
+      "media_url": "https://www.johnpawson.com/images/2020-st-john-at-hackney-05.jpg?v=6dab72b10e",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2000×2667",
+      "view": "ribbed timber beside pale column",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette"
+          ],
+          "observation": "Raking light marks out the vertical lines in a dark screen beside a white fluted support."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "pawson-house-01",
+      "artifact_id": "pawson-house",
+      "title": "Pawson House",
+      "creator": "John Pawson and project team",
+      "provenance": "1997–1999, London; photographer Todd Eberle",
+      "source_url": "https://www.johnpawson.com/project-1999-pawson-house",
+      "media_url": "https://www.johnpawson.com/images/1999-pawson-house-02.jpg?v=9952a429fd",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2000×1500",
+      "view": "kitchen with integrated light",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "A linear concealed light gives the continuous worktop a visible boundary, with the table parallel to it."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    }
+  ]
+}
