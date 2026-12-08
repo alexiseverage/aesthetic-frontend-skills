@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Weir After Dusk · Reading evening</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #25221b;
+      --paper: #f5ecdc;
+      --stock: #ded0b7;
+      --night: #172520;
+      --moon: #f3ddac;
+      --rust: #87401e;
+      --rule: #85785f;
+      --display: Georgia, Cambria, serif;
+      --body: system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--stock); color: var(--ink); font: 1rem/1.5 var(--body); }
+    main { inline-size: min(calc(100% - 1.5rem), 64rem); margin: min(5vw, 3rem) auto; }
+    h1, h2, p { margin-block: 0; }
+    .cover {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 1rem;
+      padding: clamp(1rem, 6vw, 4rem);
+      color: var(--paper);
+      background: var(--night);
+    }
+    .cover::before {
+      content: "";
+      position: absolute;
+      inset: .5rem;
+      border: 1px solid #b9a476;
+      pointer-events: none;
+    }
+    .cover::after {
+      content: "";
+      position: absolute;
+      inset: .7rem;
+      border: 1px solid #75684c;
+      pointer-events: none;
+    }
+    h1 { margin-block: .25em; max-inline-size: 11ch; font: 500 clamp(2rem, 6.3vw, 4.6rem)/1.02 var(--display); }
+    .cover p:first-child { color: var(--moon); font-size: .9rem; }
+    .cover p:last-child { max-inline-size: 28ch; }
+    .cover-art {
+      position: relative;
+      align-self: center;
+      justify-self: end;
+      inline-size: min(100%, 18rem);
+      aspect-ratio: 11 / 12;
+      overflow: hidden;
+      border: 1px solid #94845e;
+      border-radius: 48% 48% 3px 3px / 38% 38% 3px 3px;
+      background:
+        radial-gradient(ellipse at 63% 21%, #c2a673 0 6%, transparent 7%),
+        repeating-linear-gradient(140deg, #22372d 0 1px, transparent 1px 6px),
+        linear-gradient(#101b17 28%, #273e32 70%);
+    }
+    .weir {
+      position: absolute;
+      inset: 35% 0 0;
+      background: repeating-linear-gradient(142deg, #253a2e 0 1px, transparent 1px 6px), #09130f;
+      clip-path: polygon(0 18%, 32% 12%, 32% 20%, 42% 16%, 42% 72%, 60% 68%, 60% 10%, 77% 16%, 77% 8%, 100% 0, 100% 100%, 0 100%);
+    }
+    .lantern {
+      position: absolute;
+      inset: 40% auto auto 46%;
+      inline-size: 10%;
+      aspect-ratio: 3 / 5;
+      border: 3px double #ecbc69;
+      background: #f3ddac;
+      box-shadow: 0 0 1rem #bd834784;
+      transform: skewY(-9deg);
+    }
+    .water {
+      position: absolute;
+      inset: 76% 5% 8%;
+      background: repeating-linear-gradient(176deg, transparent 0 5px, #997249 6px 7px, transparent 7px 9px);
+      clip-path: polygon(40% 0%, 53% 9%, 78% 65%, 90% 92%, 3% 100%, 22% 60%);
+    }
+    .details { padding: clamp(1rem, 6vw, 3.3rem); border: 1px solid var(--rule); background: var(--paper); }
+    form { display: grid; gap: 1rem; }
+    fieldset { min-inline-size: 0; padding: 0; border: 0; margin: 0; }
+    legend { max-inline-size: 100%; padding: 0 0 .45rem; font: 600 1.65rem/1.2 var(--display); }
+    label {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: .75rem;
+      align-items: baseline;
+      min-block-size: 2.75rem;
+      padding: .8rem .65rem;
+      border-block-end: 1px solid var(--rule);
+      cursor: pointer;
+    }
+    label:first-of-type { border-block-start: 1px solid var(--rule); }
+    label:has(:checked) { background: #eee0c7; }
+    label:has(:focus-visible) { outline: 2px solid var(--rust); outline-offset: 2px; }
+    input { accent-color: var(--rust); inline-size: 1em; block-size: 1em; margin: 0; }
+    label strong { color: var(--ink); }
+    time { font-variant-numeric: tabular-nums; }
+    button {
+      justify-self: start;
+      padding: .65em .9em;
+      min-block-size: 2.75rem;
+      max-inline-size: 100%;
+      border: 1px solid var(--night);
+      border-radius: 3px;
+      background: var(--night);
+      color: var(--paper);
+      font: 600 1rem/1.3 var(--body);
+      text-align: start;
+      cursor: pointer;
+    }
+    button:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
+    [role="status"]:empty { min-block-size: 0; margin-block-start: 0; padding: 0; border: 0; }
+    [role="status"] { padding-inline-start: .7rem; border-inline-start: .18rem solid var(--rust); margin-block-start: 1rem; }
+    @media (max-width: 38rem) {
+      .cover { grid-template-columns: minmax(0, 1fr); }
+      .cover-art { justify-self: start; inline-size: min(68%, 12rem); }
+    }
+    @media (max-width: 28rem) {
+      main { inline-size: calc(100% - 1rem); }
+      .cover { padding: max(.65rem, 4vw); }
+      .cover::before { inset: .25rem; }
+      .cover::after { inset: .37rem; }
+      h1 { font-size: 1.48rem; }
+      .details { padding: .5rem; }
+      legend { font-size: 1.32rem; }
+      label { grid-template-columns: auto minmax(0, 1fr); gap: .32rem; padding-inline: .3rem; }
+      time { grid-column: 2; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="cover">
+      <div>
+        <p>Marsh Library reading evening</p>
+        <h1>The Weir After Dusk</h1>
+        <p>Two original tales read aloud in the East Room.</p>
+      </div>
+      <div class="cover-art" data-ornament aria-hidden="true">
+        <div class="weir"></div><div class="lantern"></div><div class="water"></div>
+      </div>
+    </header>
+    <section class="details" aria-label="Reading selection">
+      <form>
+        <fieldset>
+          <legend>Choose a reading</legend>
+          <label>
+            <input name="reading" type="radio" value="bell" aria-labelledby="bell-title" aria-describedby="bell-time" checked>
+            <strong id="bell-title">The Iron Bell Below the Waterline</strong>
+            <time id="bell-time" datetime="18:30">Half past six</time>
+          </label>
+          <label>
+            <input name="reading" type="radio" value="gate" aria-labelledby="gate-title" aria-describedby="gate-time">
+            <strong id="gate-title">The Keeping of the Blackthorn Gate</strong>
+            <time id="gate-time" datetime="19:00">Seven in the evening</time>
+          </label>
+        </fieldset>
+        <button type="submit">Keep reading choice</button>
+      </form>
+      <p role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script>
+    const form = document.querySelector('form');
+    const status = document.querySelector('[role="status"]');
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const { value } = form.elements.reading;
+      const title = document.getElementById(`${value}-title`).textContent;
+      const time = document.getElementById(`${value}-time`).textContent;
+      status.textContent = `${title}. ${time}, East Room.`;
+    });
+  </script>
+</body>
+</html>
