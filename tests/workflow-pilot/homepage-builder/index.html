@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob:; connect-src 'none'; form-action 'none'">
+    <title>Moth Watch Page Kit</title>
+    <link rel="stylesheet" href="kit.css">
+    <script src="kit.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header class="kit-header">
+        <h1>Moth Watch Page Kit</h1>
+        <p>Assemble a field-notes page for your observing group.</p>
+      </header>
+      <ol class="steps" aria-label="Draft steps">
+        <li aria-current="step">Layout</li>
+        <li>Draft</li>
+        <li>Preview</li>
+        <li>Export</li>
+      </ol>
+      <noscript><p>The page kit needs JavaScript to assemble your draft and export it locally.</p></noscript>
+      <section data-step id="layout">
+        <h2>Choose a layout</h2>
+        <fieldset>
+          <legend>Page layout</legend>
+          <label class="layout-choice"><input type="radio" name="template" id="template" value="field" checked> Field log</label>
+          <label class="layout-choice"><input type="radio" name="template" id="template-night" value="night"> Night watch</label>
+        </fieldset>
+        <div class="actions">
+          <button type="button" id="edit-draft" class="primary">Start draft</button>
+        </div>
+      </section>
+      <section data-step id="draft" hidden>
+        <h2>Edit draft</h2>
+        <form id="draft-form">
+          <label for="draft-title">Page title</label>
+          <input type="text" id="draft-title" maxlength="200" required>
+          <label for="draft-note">Page note</label>
+          <textarea id="draft-note" rows="5" maxlength="4000"></textarea>
+          <div class="actions">
+            <button id="show-preview" class="primary">Open local preview</button>
+            <button type="button" id="change-layout">Change layout</button>
+          </div>
+        </form>
+      </section>
+      <section data-step id="preview" hidden>
+        <h2 id="preview-heading" tabindex="-1">Local preview</h2>
+        <div class="preview-frame">
+          <p id="preview-layout"></p>
+          <article id="preview-sheet" class="sheet">
+            <h3 id="preview-title"></h3>
+            <p id="preview-note"></p>
+          </article>
+        </div>
+        <div class="actions">
+          <button type="button" id="return-to-draft">Back to draft</button>
+          <button type="button" id="review-export" class="primary">Review export</button>
+        </div>
+      </section>
+      <section data-step id="export" hidden>
+        <h2 id="export-heading" tabindex="-1">Export a local copy</h2>
+        <p>Download one HTML file to this device. Your draft lives in this tab and the file stays local.</p>
+        <div class="actions">
+          <button type="button" id="cancel-export">Back to preview</button>
+          <button type="button" id="download" class="primary">Download HTML</button>
+        </div>
+      </section>
+      <p id="status" role="status"></p>
+    </main>
+  </body>
+</html>
