@@ -5,7 +5,7 @@ family: "historical-design-movements"
 era: "c. 1893–1920 American Midwest"
 aliases: ["Prairie style", "Prairie architecture", "Frank Lloyd Wright Prairie style"]
 status: "canonical"
-evidence_level: "limited"
+evidence_level: "standard"
 related: ["scandinavian-modern", "mid-century-modern"]
 subsets: []
 ---
@@ -30,7 +30,7 @@ Origin context: Prairie School developed in the late 19th and early 20th-century
 
 **Shape**: long horizontal bands, low hipped roofs, broad eaves, ribbon windows, rectilinear rooms, geometric plant motifs, hearth-centered blocks.
 
-**Motion**: slow horizontal reveal, window-band parallax, plan unfolding, warm light changes; motion should feel architectural and grounded.
+**Motion**: still plans show continuity and thresholds. Use immediate state changes by default. An animated path is a modern proposal.
 
 **Spatial**: open flowing rooms, hearth/center anchors, terraces and thresholds, horizontal zoning, integration with garden/landscape, built-in furnishings.
 
@@ -41,9 +41,8 @@ Origin context: Prairie School developed in the late 19th and early 20th-century
 **Non-negotiables**:
 
 - strong horizontal continuity.
-- low sheltering roof/eave logic.
-- earth-material palette.
-- architecture-landscape integration.
+- a real threshold, change in use or interruption within the shared composition.
+- site and material decisions tied to the particular commission.
 
 ## Connotation
 
@@ -60,7 +59,7 @@ Arts-and-crafts shares craft integration but is less horizontally landscape-boun
 
 ## Frontend / UI Guidance
 
-Works for architecture studios, landscape planning, home systems, longform editorial, maps, and calm portfolio sites. Include horizontal bands, warm materials, art-glass geometry, and threshold layering. Avoid MCM clichés, ranch-house real-estate gloss, generic Craftsman woodiness, or unexamined frontier mythology.
+At Robie House the living and dining rooms align on the long window wall with the hearth between them. Treat the wall and hearth as a rule about a shared direction and a meaningful change along it. For a library trail put South gate, Reading room and Garden terrace in one ordered route, with the covered route back attached to Reading room. A continuous band or rule joins the stations while each destination remains named. A mobile reader must still find the first stop and the route back. A civic project may pair a long base with a tall focal feature, as at the Woodbury County Courthouse. [Robie plan](https://www.loc.gov/resource/hhh.il0039.sheet/?sp=3) · [Woodbury history](https://www.siouxcitymuseum.org/history-website/woodbury-county-courthouses)
 
 ## CSS Translation
 
@@ -68,7 +67,7 @@ Works for architecture studios, landscape planning, home systems, longform edito
 - Surfaces and borders should translate the texture dimension: brick, stucco, oak, leaded glass, copper, limestone, plaster stencil, textile panels; tactile but disciplined craft surfaces.
 - Shape language should follow the source geometry: long horizontal bands, low hipped roofs, broad eaves, ribbon windows, rectilinear rooms, geometric plant motifs, hearth-centered blocks.
 - Layout should preserve the spatial convention before adding ornament: open flowing rooms, hearth/center anchors, terraces and thresholds, horizontal zoning, integration with garden/landscape, built-in furnishings.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: slow horizontal reveal, window-band parallax, plan unfolding, warm light changes; motion should feel architectural and grounded.
+- Reflow the route to a vertical ordered list without breaking the visible connection to the return action. A styled rule can follow the reading direction. Preserve linked text and a clear focus indicator.
 
 ## Typography / Fonts
 
