@@ -12,67 +12,59 @@ subsets: []
 
 # MySpace Chaos
 
-MySpace Chaos is the folk/platform aesthetic of mid-2000s profile customization: user-injected CSS, glitter graphics, tiled backgrounds, auto-playing music, Top 8 social hierarchy, blinkies, custom cursors, and clashing personal identity layers. Its identity comes from amateur abundance and rule-breaking, not from a designer-imposed system.
-
 ## Scope
 
-Use MySpace Chaos for nostalgia projects, music/fan pages, retro-social experiments, Y2K/2000s party pages, web-art pieces, and short-lived personal expression modules. Avoid it for corporate sites, government services, accessibility-critical applications, professional portfolios, e-commerce, or any interface where trust depends on visual coherence, silence, and predictable navigation.
+Use this profile vernacular when contributors should make a shared social space feel like their own. The host supplies recurring ways to visit, contact or read contributions. Each keeper can dress or rearrange those parts to show their own tastes and affiliations. In Terramodo Design’s 2007 profile, contact actions read like a handwritten to-do list and the comment box sits on faux notebook paper. Kristin Andrus’s 2005 profile keeps contact, comments, family and friends in a sparse side column. Both visibly personalize social functions. The surviving examples favor public English-language profiles, with gaps in their media and playback. [Terramodo Design](https://www.flickr.com/photos/terramodo/456007748/) · [Kristin Andrus](https://www.flickr.com/photos/wiphey/65860921/)
 
 ## 7-Dimension Profile
 
-**Palette**: intentionally incoherent user-selected clashes: hot pink, electric blue, neon green, glitter gold, black or deep-purple grounds, rainbow gradients, and image-derived colors fighting each other. Lack of palette discipline is part of the signal.
+**Palette**: Let a contributor choose their own panel colors. Keep a solid reading surface under controls and prose. Surviving skins range from black and hot pink to near-white with muted headings.
 
-**Type**: Comic Sans-like casual faces, Impact, Courier, pixel fonts, cursive displays, glitter text generators, tiny and huge sizes on the same page, and mismatched system fallbacks. Hierarchy is violated as a form of expression.
+**Type**: Put the personal voice in a custom heading or hand-lettered label. Keep component names and long content readable in a system face. Surviving profiles mix platform labels with contributor-selected display type.
 
-**Texture**: tiled star fields, zebra stripes, skulls, hearts, roses, band logos, glitter GIFs, flame animations, sparkle loops, skins from layout sites, and decorative background repeats. Texture should feel pasted-on and personal.
+**Texture**: Place a repeat, clipped image or pasted-paper texture where the contributor is speaking. A quiet panel can carry the same authorship through spacing and lettering.
 
-**Shape**: hard rectangular platform modules broken by absolute-positioned widgets, iframes, music players, photo slideshows, badges, stamps, and floating boxes. Pre-CSS3 square corners and default box models are part of the period feel.
+**Shape**: Keep recognizable destinations such as a contact link, note or media slot. Their containers may read as a rigid box, a tab or a scrap a contributor made. Give controls real text and native semantics.
 
-**Motion**: auto-playing songs, GIF sparkles, blinking text, cursor trails, marquees, flames, butterflies, and decorative loops. Contemporary use should quote this energy without reproducing hostile autoplay defaults.
+**Motion**: Use stillness for browsing and reading. A song or clip can have visible play and pause controls if it serves the profile. Player frames and missing embeds in historic captures establish placement. Playback starts and timing require other evidence.
 
-**Spatial**: maximal density, overlapping modules, conquered whitespace, broken two-column layouts, friend-photo grids, and Top 8 ranking as a social-spatial signal. Order exists as platform scaffolding under personal chaos.
+**Spatial**: Keep stable public navigation, then let contributors choose what leads in their own area. Separate a heavily patterned header from the action it leads to. Stack each heading, action and note together on narrow screens.
 
-**Cultural markers**: Glitter Graphics, Blingee, WhateverLife/CreateBlog-style skins, blinkies, stamps, embedded music players, profile songs, custom cursors, Top 8 drama, SpaceHey revival references, and DIY HTML/CSS as teen social craft.
+**Cultural markers**: Name the keeper or group. Show a concrete taste, recommendation or relationship beside a usable contact, comment or peer route. Period keepers used hand-edited code and supplied layouts. A friend grid may express affiliation, and its size varied.
 
 ## Non-Negotiables
 
-**Non-negotiables**: user-generated CSS chaos; glitter or animated decoration; tiled busy backgrounds; embedded media/widget culture; and visible profile/social hierarchy. A tidy retro page with one glitter sticker is not MySpace Chaos.
+**Non-negotiables**: Give people a recognizable shared profile action and meaningful control over the visual field around it. A visitor should be able to identify who authored an area and visit a related person, crew or contribution from it. Keep the action readable and reachable in both loud and quiet skins.
 
 ## Connotation
 
-MySpace Chaos reads today as nostalgic quotation, usually affectionate rather than cynical. It celebrates amateur self-presentation and the creativity of users working through platform affordances, while acknowledging that many original techniques were inaccessible, noisy, and hostile to modern usability.
+**Mode:** nostalgic quotation.
+
+Treat amateur publishing and template reuse as forms of authorship. The profile can communicate a relationship through a chosen link or selected body of work, with room for both maximal and deliberately restrained presentation.
 
 ## Related / Subsets
 
-- `early-internet` is the predecessor: GeoCities and Web 1.0 pages were publishing-centered and table-heavy, while MySpace Chaos is social-network-native and CSS-injection-driven.
-- `y2k` shares the era but is sleeker and more techno-futurist; MySpace Chaos is folk, messy, and personal.
-- `rave-flyer` shares neon density and event energy but lacks the profile-platform and Top 8 grammar.
-- Scene/emo profile skins are important internal variants, but no canonical subset entry is defined here.
+On a volunteer radio handoff brief, [Early Internet / Web 1.0](early-internet.md) would send visitors through an annotated directory kept by the station or a host. MySpace Chaos gives each crew a visibly authored area and carries the same handoff action into every area. [Y2K](y2k.md) could turn the schedule into a single imagined receiver with inset controls and a shared material language. [Rave Flyer](rave-flyer.md) uses graphic intensity to promote an event. The crew board uses separate voices to help visitors find the right participant during the event.
 
 ## Frontend / UI Guidance
 
-Use MySpace Chaos as a deliberately bounded nostalgia layer: themed profile cards, music microsites, event splash pages, optional personalization modes, or web-art easter eggs. Do not reproduce autoplay audio, inaccessible contrast, cursor hijacking, or unreadable animation in core flows. Give users pause/mute controls and a stable navigation escape.
+Build a station schedule with links to the crews working each slot. Let the switchboard crew own a striped poster and the access crew own a dotted door slip. Under both skins, place the time, a worded disclosure for handoff notes and a link to the next crew. A volunteer at 22:15 needs to find the access crew and read the entrance instruction by keyboard at phone width. The design fails if the themed header replaces the text action or if reflow separates an instruction from the crew that wrote it. Keep the same route when decoration and media are unavailable.
 
 ## CSS Translation
 
-- Color roles: intentionally clashing tokens such as `--ms-hot-pink`, `--ms-electric-blue`, `--ms-neon-green`, `--ms-glitter-gold`, and `--ms-blacklight`.
-- Effects: repeating tiled backgrounds, animated GIF-like sparkle layers, marquee references, sticker badges, hard borders, and mismatched widget boxes.
-- Layout: broken profile grids, floating badges, overlapping absolute-positioned modules, and Top 8-style avatar grids.
-- Motion: decorative loops only when pausable; avoid real autoplay audio in production.
-- Assets: use fictional or licensed band/profile imagery; do not scrape old users' personal profiles.
+Scope skin variables and decoration to the contributor section. Keep the schedule, focus treatment and disclosure styles shared. Use wrapping headings and links, a single-column reading order on narrow screens, and an opaque background behind functional text. Avoid decorative layers that intercept input or compete with action labels.
 
 ## Typography / Fonts
 
-Use deliberate mismatch: Comic Neue, Press Start 2P, Monoton, Cedarville Cursive, Courier, Impact-like display, or equivalent system fallbacks. Keep essential navigation and legal copy in a readable fallback layer so the nostalgic typography does not become accessibility-hostile imitation.
+Try a Georgia display and a monospace display on different contributors’ headers. Keep handoff text in a legible system stack. Allow a long name such as “Evening Access and Equipment Exchange” to wrap while its destination remains a single focused link.
 
 ## Cultural / Ethical Notes
 
-This is a folk/platform aesthetic built by users, many of them young, not a polished design trend to sanitize. Contemporary use should avoid exposing real old profiles, mocking amateur users, or bringing back hostile behaviors such as forced audio, unreadable contrast, or seizure-prone blinking. Quote the creativity without reproducing the harm.
+Credit the person or crew that authors a panel. Use consented or fictional names and original graphics for a new interface. SpaceHey reintroduced profile customization in 2020 as a later project. Surviving MySpace captures can inform design research through links with credit. [SpaceHey’s founder on its launch](https://blog.spacehey.com/entry?id=982920)
 
 ## Anti-Patterns
 
-- Turning the aesthetic into a tidy Y2K moodboard with no platform chaos.
-- Auto-playing audio or hijacking cursors in real product flows.
-- Using unreadable glitter text for essential content.
-- Mocking amateur users instead of respecting the folk-web context.
-- Applying the style to trust-critical commerce, civic, or healthcare interfaces.
+- Put the only action label inside a sticker or poster image.
+- Copy the proprietary template or carry an old user’s assets into a new profile.
+- Start decorative audio on arrival or use active cursor effects over reading and controls.
+- Apply the same theme to every participant until ownership becomes indistinguishable.

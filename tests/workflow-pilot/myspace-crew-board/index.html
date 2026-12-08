@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Night Relay crew board</title>
+    <link rel="stylesheet" href="board.css">
+  </head>
+  <body>
+    <main>
+      <header class="heading">
+        <p>Patchbay Radio · Saturday relay</p>
+        <h1>Night Relay crew board</h1>
+      </header>
+
+      <nav aria-label="Relay shifts">
+        <ol>
+          <li><a href="#signal-check"><time datetime="21:30">21:30</time> · Signal Check</a></li>
+          <li><a href="#evening-access"><time datetime="22:15">22:15</time> · Evening Access and Equipment Exchange</a></li>
+        </ol>
+      </nav>
+
+      <div class="crew">
+        <article id="signal-check" tabindex="-1" class="signal" aria-labelledby="signal-title">
+          <header class="skin">
+            <h2 id="signal-title">Signal Check</h2>
+            <p>Worksheet by the switchboard crew</p>
+          </header>
+          <div class="handoff">
+            <p><time datetime="21:30">21:30</time> · Line test</p>
+            <details>
+              <summary>Read patch notes</summary>
+              <p>Test channel two with the spare lead.</p>
+            </details>
+            <p><a href="#evening-access">On to the Evening Access crew</a></p>
+          </div>
+        </article>
+
+        <article id="evening-access" tabindex="-1" class="access" aria-labelledby="access-title">
+          <header class="skin">
+            <h2 id="access-title">Evening Access and Equipment Exchange</h2>
+            <p>Door slip by the late crew</p>
+          </header>
+          <div class="handoff">
+            <p><time datetime="22:15">22:15</time> · Door check</p>
+            <details>
+              <summary>Read door and equipment notes</summary>
+              <p>Use the side entrance on Alder Lane.</p>
+              <p>Leave the spare lead in the marked tray by the switchboard.</p>
+            </details>
+            <p><a href="#signal-check">Back to the Signal Check crew</a></p>
+          </div>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
