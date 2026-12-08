@@ -48,7 +48,7 @@ On a visitor route page, Gothic Revival can establish place through architectura
 
 ## Frontend / UI Guidance
 
-For an optional signal-room preview, put “Read the quiet exit route” in the first focus position with the destination already in real text. Let a second control disclose the optional scene. In [Moon Works](../../../docs/examples/moon-works/index.html), a fixed, faceted bay frames an abstract disk behind a shutter. In the reduced-motion view, the same disclosure settles instantly. A visitor can name East Ramp immediately without opening the preview. A blocked exit, displaced link or scenic cue mistaken for instructions fails the design.
+For an optional signal-room preview, put “Read the quiet exit route” in the first focus position with the destination already in real text. Let a second control disclose the optional scene. In [Moon Works](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/main/docs/examples/moon-works), a fixed, faceted bay frames an abstract disk behind a shutter. In the reduced-motion view, the same disclosure settles instantly. A visitor can name East Ramp immediately without opening the preview. A blocked exit, displaced link or scenic cue mistaken for instructions fails the design.
 
 ## CSS Translation
 

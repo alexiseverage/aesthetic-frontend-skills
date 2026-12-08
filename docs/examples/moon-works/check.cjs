@@ -6,12 +6,16 @@ const { chromium, expect } = require("@playwright/test");
 const fixture = pathToFileURL(join(__dirname, "index.html")).href;
 const destination = "East Ramp leads directly to the boardwalk.";
 
-async function checkImmediateRoute(page, largeText) {
+async function openFixture(page, largeText) {
   await page.goto(fixture);
   if (largeText) {
     await page.evaluate(() => { document.documentElement.style.fontSize = "200%"; });
+    await expect(page.locator("html")).toHaveCSS("font-size", "32px");
   }
+}
 
+async function checkImmediateRoute(page, largeText) {
+  await openFixture(page, largeText);
   const direct = page.getByRole("link", { name: "Read the quiet exit route" });
   await page.keyboard.press("Tab");
   await expect(direct).toBeFocused();
@@ -30,8 +34,8 @@ function documentBounds(locator) {
   });
 }
 
-async function checkOptionalReveal(page, duration, showsScenery = true) {
-  await page.goto(fixture);
+async function checkOptionalReveal(page, { duration, showsScenery = true, largeText = false }) {
+  await openFixture(page, largeText);
   const direct = page.getByRole("link", { name: "Read the quiet exit route" });
   const reveal = page.getByText("Reveal the signal", { exact: true });
   await expect(page.getByText("The blue disc marks East Ramp.", { exact: true })).toBeHidden();
@@ -57,6 +61,7 @@ async function checkOptionalReveal(page, duration, showsScenery = true) {
     assert.deepEqual(await documentBounds(scene), sceneBefore);
   }
   assert.deepEqual(await documentBounds(direct), directBefore);
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), page.viewportSize().width);
   await page.keyboard.press("Enter");
   await expect(page.getByText("The blue disc marks East Ramp.", { exact: true })).toBeHidden();
   if (showsScenery) {
@@ -71,14 +76,14 @@ async function main() {
   try {
     const wide = await browser.newPage({ viewport: { width: 1200, height: 900 }, offline: true });
     await checkImmediateRoute(wide, false);
-    await checkOptionalReveal(wide, "0.18s");
+    await checkOptionalReveal(wide, { duration: "0.18s" });
 
     const reduced = await browser.newPage({
       viewport: { width: 320, height: 800 },
       reducedMotion: "reduce",
       offline: true,
     });
-    await checkOptionalReveal(reduced, "0s");
+    await checkOptionalReveal(reduced, { duration: "0s" });
 
     const narrow = await browser.newPage({
       viewport: { width: 320, height: 800 },
@@ -88,7 +93,7 @@ async function main() {
       offline: true,
     });
     await checkImmediateRoute(narrow, true);
-    await checkOptionalReveal(narrow, "0s", false);
+    await checkOptionalReveal(narrow, { duration: "0s", showsScenery: false, largeText: true });
 
     console.log("Quiet exit and optional staged reveal passed at 1200 px and at 320 px with 200% text, forced colors, reduced motion and scripts off.");
   } finally {
