@@ -1,0 +1,1552 @@
+{
+  "media": [
+    {
+      "record_id": "enys-stone",
+      "artifact_id": "enys-men",
+      "title": "Enys Men",
+      "creator": "Mark Jenkin, writer, director and cinematographer",
+      "date": "2022",
+      "location": "West Penwith, Cornwall, UK; fictional island",
+      "medium": "Colour 16 mm film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BFI / Sight and Sound",
+      "source_url": "https://www.bfi.org.uk/sight-and-sound/features/island-lost-souls-mark-jenkin-enys-men",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2022-09/enys-men-2022-mary-woodvine-next-to-standing-stone.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1572 × 1080 px source file",
+      "locator": "Standing-stone still, horizon and figure",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "2275aa47d84a993dc5863bfffa08642330fe1fce24e6ef734c35c2970c56a8d6",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Across the low bracken ridge, the tall dark standing stone interrupts the pale sky beside a smaller saturated red raincoat. Grain is visible in the large sky field."
+        }
+      ],
+      "handling": "BFI / Sight and Sound reproduces three attributed Enys Men production images. The article separately credits a behind-the-scenes photograph to Steve Tanner, which is outside these three views. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "enys-coast",
+      "artifact_id": "enys-men",
+      "title": "Enys Men",
+      "creator": "Mark Jenkin, writer, director and cinematographer",
+      "date": "2022",
+      "location": "West Penwith, Cornwall, UK; fictional island",
+      "medium": "Colour 16 mm film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BFI / Sight and Sound",
+      "source_url": "https://www.bfi.org.uk/sight-and-sound/features/island-lost-souls-mark-jenkin-enys-men",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2023-01/enys-men-2022-woodvine-coast.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1572 × 1080 px source file",
+      "locator": "Coastal landing still, stone steps and cliff",
+      "review_status": "duplicate",
+      "duplicate_of": "enys-stone",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "90374be6a11307af0bf06533bf1980597796146ba82d2e855db9e0771114fa79",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A small red coat and right-hand masonry landing sit against a wall of rock and blue-green water. Steps form a clear geometry of access inside a vast natural enclosure."
+        }
+      ],
+      "handling": "BFI / Sight and Sound reproduces three attributed Enys Men production images. The article separately credits a behind-the-scenes photograph to Steve Tanner, which is outside these three views. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "enys-flowers",
+      "artifact_id": "enys-men",
+      "title": "Enys Men",
+      "creator": "Mark Jenkin, writer, director and cinematographer",
+      "date": "2022",
+      "location": "West Penwith, Cornwall, UK; fictional island",
+      "medium": "Colour 16 mm film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BFI / Sight and Sound",
+      "source_url": "https://www.bfi.org.uk/sight-and-sound/features/island-lost-souls-mark-jenkin-enys-men",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2022-08/enys-men-2022-woman-with-flowers.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1920 × 1080 px source file",
+      "locator": "Flower survey still, specimen and rock face",
+      "review_status": "duplicate",
+      "duplicate_of": "enys-stone",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "80c67003b0d6b10dabe7c4b0f2440c7584b3dd25bb95d724b659ffa208450017",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "At close range, white flowers interrupt the dark rock field and sit just below a bright red sleeve. The same terrain becomes a site of ordinary close observation."
+        }
+      ],
+      "handling": "BFI / Sight and Sound reproduces three attributed Enys Men production images. The article separately credits a behind-the-scenes photograph to Steve Tanner, which is outside these three views. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "penda",
+      "artifact_id": "pendas-fen",
+      "title": "Penda’s Fen",
+      "creator": "David Rudkin, writer; Alan Clarke, director",
+      "date": "1974",
+      "location": "Malvern Hills, England, UK",
+      "medium": "BBC Play for Today television play",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BBC / BFI",
+      "source_url": "https://www.bfi.org.uk/features/play-today-50-folk-horror",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2020-10/pendas-fen-1974-boy-reading.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1280 × 844 px source file",
+      "locator": "Reading outdoors, paper at the lower edge",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "fed7096c74286284ee033e87a9bea6bda1c63b24eef9e572bb1adac138d9a543",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Pale paper and regular brown-and-white cloth stand out against dense hedge shadow. The small part of the sheet that is visible has no legible wording. A close framing can hold an ordinary act of reading within the rural setting."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BBC / BFI. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "wicker",
+      "artifact_id": "the-wicker-man",
+      "title": "The Wicker Man",
+      "creator": "Robin Hardy, director; Anthony Shaffer, screenwriter",
+      "date": "1973",
+      "location": "Scotland, UK; fictional Summerisle",
+      "medium": "Colour feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BFI curated production still",
+      "source_url": "https://www.bfi.org.uk/features/where-begin-with-folk-horror",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2021-07/the-wicker-man-1973-stone-circle-dancers.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "3600 × 2357 px source file",
+      "locator": "Wide stone-circle still, upper landscape and stone silhouettes",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "c8de8263533e6fbdc123fb8951ce92f14f3f5565df97788e1436830a5de90a58",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Dark upright stones interrupt bright, depth-layered green lawns. The tall squared opening provides an orientation point, and long shadows reinforce the slope. The sample supports a daylight variation."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BFI curated production still. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "witchfinder",
+      "artifact_id": "witchfinder-general",
+      "title": "Witchfinder General",
+      "creator": "Michael Reeves, director and co-screenwriter; Tom Baker, co-screenwriter",
+      "date": "1968",
+      "location": "Rural England, UK",
+      "medium": "Colour feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BFI curated production still",
+      "source_url": "https://www.bfi.org.uk/features/where-begin-with-folk-horror",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2021-03/witchfinder-general-1968-woman-chased-in-open-field.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1399 × 1019 px source file",
+      "locator": "Upper sky, village and land divisions in field still",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "6048b2c0d284995bc1a28a2600d78d82fc2158f6653ba4429baf92f65b4fa766",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An open blue sky occupies the upper half; white village buildings and bands of field and hedge distinguish near settlement from distant agricultural land. The landscape detail is separable from the foreground action."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BFI curated production still. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "reindeer",
+      "artifact_id": "valkoinen-peura",
+      "title": "Valkoinen peura (The White Reindeer)",
+      "creator": "Erik Blomberg, director, co-writer and cinematographer; Mirjami Kuosmanen, co-writer",
+      "date": "1952",
+      "location": "Northern Finland",
+      "medium": "Black-and-white feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BFI curated production still",
+      "source_url": "https://www.bfi.org.uk/lists/10-great-lesser-known-folk-horror-films",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2021-09/the-white-reindeer-1952-snow-antlers.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1168 × 876 px source file",
+      "locator": "Snow, low tree line and dark foreground shapes",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "8aa8c7760ab4096dd2fbc00eb7ba9528f3669d84ef1e957b29afdcb9a4efdf93",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The still makes depth through dark organic silhouettes on three planes above a white snow field. The far horizon and tiny vertical figure supply scale, with no earth-green palette or building needed."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BFI curated production still. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "red-shift",
+      "artifact_id": "red-shift",
+      "title": "Red Shift",
+      "creator": "Alan Garner, writer; John Mackenzie, director",
+      "date": "1978",
+      "location": "Cheshire, England, UK",
+      "medium": "BBC Play for Today television play",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BBC / BFI",
+      "source_url": "https://www.bfi.org.uk/features/play-today-50-folk-horror",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2020-10/red-shift-1978-couple-blowing-dandelions.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1280 × 839 px source file",
+      "locator": "Field still, dandelions and pair close to ground",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "f5674c5de9e2c6130143786fb979b0bf2495808a3827b7f78d390438dc6265d0",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "Sharp dandelion stems and seed heads break up the foreground around two smiling figures. The tight, pastoral still looks companionable in isolation. BFI’s program history supplies the context of the same place recurring in different eras."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BBC / BFI. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "rainy-day",
+      "artifact_id": "rainy-day-women",
+      "title": "Rainy Day Women",
+      "creator": "David Pirie, writer; Ben Bolt, director",
+      "date": "1984",
+      "location": "Rural England, UK",
+      "medium": "BBC Play for Today television play",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BBC / BFI",
+      "source_url": "https://www.bfi.org.uk/features/play-today-50-folk-horror",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2020-10/rainy-day-women-1984-charles-dance-army-uniform-truck-women.jpg/1300x0/rainy-day-women-1984-charles-dance-army-uniform-truck-women.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1300 × 871 px source file",
+      "locator": "Field still, hedge line, truck rails and uniform",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "3fad5297ae8ebc1922aa5c2201f01d26452639d1ceb3b2f932d7300495f28d59",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A low hedge and cloudy sky open up the rear plane; the dark horizontal slats of the truck and upright uniform bring a public authority into the field. Neither a historic manor nor a supernatural figure appears in this view."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BBC / BFI. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "starve",
+      "artifact_id": "starve-acre-film",
+      "title": "Starve Acre (feature)",
+      "creator": "Daniel Kokotajlo, writer and director",
+      "date": "2023 festival premiere; 2024 UK release",
+      "location": "Yorkshire, England, UK",
+      "medium": "Colour feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BFI Distribution",
+      "source_url": "https://www.bfi.org.uk/news/starve-acre-uk-irish-cinemas",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2024-04/starve-acre-2023-arthur-shaw-matt-smith-morfydd-clark.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1000 × 1231 px source file",
+      "locator": "Publicity portrait, field and background tree line",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "b552c74194b287f73e8817924ec4e51a3106cb700c111315ae9592cce6c5773c",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "An overcast sky and even meadow sit behind a frontal family grouping. Muted gold and green set a domestic field tone. BFI’s description supplies the history of the oak and household; the portrait alone shows neither."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BFI Distribution. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "november-1",
+      "artifact_id": "november-film",
+      "title": "November",
+      "creator": "Rainer Sarnet, writer and director; Mart Taniel, cinematographer",
+      "date": "2017",
+      "location": "Estonia; fictional 19th-century village",
+      "medium": "Black-and-white feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Oscilloscope Laboratories",
+      "source_url": "https://november.oscilloscope.net/",
+      "media_url": "https://dr56wvhu2c8zo.cloudfront.net/novemberfilm/assets/f756da8d-b087-48d9-96d5-69fcc9d0feae.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1920 × 1357 px source file",
+      "locator": "Publicity image of white figure in dark woodland",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "9da8ae83ad563b2b957dfebbad24a70d6656607135710faf08af5438747339c0",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Three thick trunks divide a nearly black width into intervals. One small white figure appears near the base of the far-right trunk. Bark and leaf litter are legible close enough to place the small high-contrast interruption."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Oscilloscope Laboratories. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "november-10",
+      "artifact_id": "november-film",
+      "title": "November",
+      "creator": "Rainer Sarnet, writer and director; Mart Taniel, cinematographer",
+      "date": "2017",
+      "location": "Estonia; fictional 19th-century village",
+      "medium": "Black-and-white feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Oscilloscope Laboratories",
+      "source_url": "https://november.oscilloscope.net/",
+      "media_url": "https://dr56wvhu2c8zo.cloudfront.net/novemberfilm/assets/ad226eb6-0738-4054-b82f-96813cddb3bd.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "2200 × 1469 px source file",
+      "locator": "Gallery still of doorway and tray",
+      "review_status": "duplicate",
+      "duplicate_of": "november-1",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "471fa23c3bdec8bda50bffcc18aadb88c01a5f58fa0fb7fc20cdbdde7e93839f",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "The doorway cuts a vertical black rectangle around a white apron and small reflective tray. The close interior alternative to the tree composition shows ordinary material and service work as the visible subject."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Oscilloscope Laboratories. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "hagazussa-48",
+      "artifact_id": "hagazussa",
+      "title": "Hagazussa – Der Hexenfluch",
+      "creator": "Lukas Feigelfeld, writer and director; Mariel Baqueiro, cinematographer",
+      "date": "2017",
+      "location": "Alpine setting; German and Austrian production",
+      "medium": "Colour feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "German Film and Television Academy Berlin (DFFB)",
+      "source_url": "https://www.dffb.de/films/hagazussa/",
+      "media_url": "https://www.dffb.de/wp-content/uploads/2018/10/Hagazussa-Still_48.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1920 × 798 px source file",
+      "locator": "Production still 48, forest ground and lighter snow band",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "a9c9ca4017441c3a41e81a03d4c2994dfd71e706979548d19d8129bb7997518a",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A wider frame has a blue-gray upper band of snow beyond a near-black layer of wet leaves and branching tree roots. Read the ground transition; detail in the very darkest area is indeterminate."
+        }
+      ],
+      "handling": "Linked reproduction supplied through German Film and Television Academy Berlin (DFFB). Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "hagazussa-51",
+      "artifact_id": "hagazussa",
+      "title": "Hagazussa – Der Hexenfluch",
+      "creator": "Lukas Feigelfeld, writer and director; Mariel Baqueiro, cinematographer",
+      "date": "2017",
+      "location": "Alpine setting; German and Austrian production",
+      "medium": "Colour feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "German Film and Television Academy Berlin (DFFB)",
+      "source_url": "https://www.dffb.de/films/hagazussa/",
+      "media_url": "https://www.dffb.de/wp-content/uploads/2018/10/Hagazussa-Still_51.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1920 × 798 px source file",
+      "locator": "Production still 51, warm side light and dark interior",
+      "review_status": "duplicate",
+      "duplicate_of": "hagazussa-48",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "88543cda55126dd2d585f15e4459d7dba73b9fb4f26c9668923dd537828a917c",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "A close, dark domestic view isolates a small warm-lit area against green-black space. This is another compositional register of the same production, with no broad landscape in frame."
+        }
+      ],
+      "handling": "Linked reproduction supplied through German Film and Television Academy Berlin (DFFB). Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "guide-avebury",
+      "artifact_id": "hellebore-occult-britain",
+      "title": "The Hellebore Guide to Occult Britain",
+      "creator": "Maria J. Pérez Cuervo, editor; Nathaniel Hébert, art director; Chris Esson, map editor; Janina Reinhard, icons and map design",
+      "date": "First published 2021; current publisher sample edition date unconfirmed",
+      "location": "UK regions including Northern Ireland",
+      "medium": "Illustrated field guide and maps",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Hellebore",
+      "source_url": "https://helleborezine.com/products/occult-britain",
+      "media_url": "https://helleborezine.com/cdn/shop/files/OccultBritain_Avebury.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1800 × 1125 px source file",
+      "locator": "Avebury spread pp. 48–49; map field, panels and right sidebar",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "f824ac178d3b53d49b2572d14f7c76d25534f70225105610adf9a48ae3d449c4",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A large grayscale plan with handwritten marks crosses the gutter. Caption panels place a site name, location reference and photo alongside the plan, while a separate narrower sidebar gives an account about Alexander Keiller. The compiled stories remain readable by location."
+        }
+      ],
+      "handling": "Hellebore supplies the catalog photographs of the cover and spreads. Individual reproduction photographer and underlying archive-image holders unconfirmed. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "guide-fens",
+      "artifact_id": "hellebore-occult-britain",
+      "title": "The Hellebore Guide to Occult Britain",
+      "creator": "Maria J. Pérez Cuervo, editor; Nathaniel Hébert, art director; Chris Esson, map editor; Janina Reinhard, icons and map design",
+      "date": "First published 2021; current publisher sample edition date unconfirmed",
+      "location": "UK regions including Northern Ireland",
+      "medium": "Illustrated field guide and maps",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Hellebore",
+      "source_url": "https://helleborezine.com/products/occult-britain",
+      "media_url": "https://helleborezine.com/cdn/shop/files/OccultBritain_Fens.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1800 × 1125 px source file",
+      "locator": "East Anglia spread pp. 16–17; church entries and Spirits of the Fens",
+      "review_status": "duplicate",
+      "duplicate_of": "guide-avebury",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "e3c6d09474929172b462f4fe3f5f17a064f6ca420b1fadd22c1220eb7e1db419",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The left page groups uppercase named church entries and a church photo. The essay facing it has its own title and columns. Both sides share an orange tab, so related material is easy to recognize while differing in editorial function."
+        }
+      ],
+      "handling": "Hellebore supplies the catalog photographs of the cover and spreads. Individual reproduction photographer and underlying archive-image holders unconfirmed. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "guide-4",
+      "artifact_id": "hellebore-occult-britain",
+      "title": "The Hellebore Guide to Occult Britain",
+      "creator": "Maria J. Pérez Cuervo, editor; Nathaniel Hébert, art director; Chris Esson, map editor; Janina Reinhard, icons and map design",
+      "date": "First published 2021; current publisher sample edition date unconfirmed",
+      "location": "UK regions including Northern Ireland",
+      "medium": "Illustrated field guide and maps",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Hellebore",
+      "source_url": "https://helleborezine.com/products/occult-britain",
+      "media_url": "https://helleborezine.com/cdn/shop/files/OccultBritain_4.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1800 × 1125 px source file",
+      "locator": "Lowlands spread pp. 54–55, photographed beside the front cover",
+      "review_status": "duplicate",
+      "duplicate_of": "guide-avebury",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "fb700f47783ebd2e689b7ca08f3e784c92d6925f402ffec0f74efc2f9f3e4255",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Small white locator boxes with subheadings and monochrome photos remain readable on a dark landscape ground. The separate cover adds symmetrical frames and icons with a different job."
+        }
+      ],
+      "handling": "Hellebore supplies the catalog photographs of the cover and spreads. Individual reproduction photographer and underlying archive-image holders unconfirmed. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "guide-5",
+      "artifact_id": "hellebore-occult-britain",
+      "title": "The Hellebore Guide to Occult Britain",
+      "creator": "Maria J. Pérez Cuervo, editor; Nathaniel Hébert, art director; Chris Esson, map editor; Janina Reinhard, icons and map design",
+      "date": "First published 2021; current publisher sample edition date unconfirmed",
+      "location": "UK regions including Northern Ireland",
+      "medium": "Illustrated field guide and maps",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Hellebore",
+      "source_url": "https://helleborezine.com/products/occult-britain",
+      "media_url": "https://helleborezine.com/cdn/shop/files/OccultBritain_5.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1800 × 1125 px source file",
+      "locator": "London foldout map in publisher product photo",
+      "review_status": "duplicate",
+      "duplicate_of": "guide-avebury",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "fac30a453133c3a051778a78d50db2c46c95e66e5b3007aca558367516fbd5d7",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A pale-yellow map runs through a fold, with small black place symbols and a key grouped at the left above the Thames. Map hierarchy is legible; the page lift occludes some of the labels."
+        }
+      ],
+      "handling": "Hellebore supplies the catalog photographs of the cover and spreads. Individual reproduction photographer and underlying archive-image holders unconfirmed. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "helle-guide",
+      "artifact_id": "hellebore-occult-britain",
+      "title": "The Hellebore Guide to Occult Britain",
+      "creator": "Maria J. Pérez Cuervo, editor; Nathaniel Hébert, art director; Chris Esson, map editor; Janina Reinhard, icons and map design",
+      "date": "First published 2021; current publisher sample edition date unconfirmed",
+      "location": "UK regions including Northern Ireland",
+      "medium": "Illustrated field guide and maps",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Hellebore",
+      "source_url": "https://helleborezine.com/products/occult-britain",
+      "media_url": "https://helleborezine.com/cdn/shop/files/Occultcover.jpg?v=1743527048",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "843 × 1124 px source file",
+      "locator": "Publisher front-cover image, full cover",
+      "review_status": "duplicate",
+      "duplicate_of": "guide-avebury",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "de19e620beed4807be4d54987f7280951e337573c4c86226816877f49952c5f3",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type"
+          ],
+          "observation": "A silver and muted-gold mirrored ornament frame surrounds large off-white text, an eye, bats and freestanding icons. The cover promises an occult subject while giving no named location at this scale."
+        }
+      ],
+      "handling": "Hellebore supplies the catalog photographs of the cover and spreads. Individual reproduction photographer and underlying archive-image holders unconfirmed. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-haunted",
+      "artifact_id": "haunted-trail",
+      "title": "The Haunted Trail: Classic Tales of the Rambling Weird",
+      "creator": "Weird Walk, editors; cover artist unlisted on product page",
+      "date": "2024",
+      "location": "UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/the-haunted-trail-classic-tales-of-the-rambling-weird",
+      "media_url": "https://shop.bl.uk/cdn/shop/files/The_Haunted_Trail_Classic_Tales_of_the_Rambling_Weird_9780712355810.webp?v=1782308089",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1000 × 1000 px source file",
+      "locator": "Front cover, foreground path to central tree group",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "06b0f9cef80619d2e45bc1d87b5119d024c45bbe25cf425fc8fabf0e2713a9fc",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "High-contrast yellow and black hatching opens a pale crooked path that leads into the narrow space beside a dark tree group. The title, subheading and editors sit above the path; the travel relationship survives the unnatural yellow."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-eerie",
+      "artifact_id": "eerie-east-anglia",
+      "title": "Eerie East Anglia: Fearful Tales of Field and Fen",
+      "creator": "Edward Parnell, editor; cover artist unlisted on product page",
+      "date": "2024",
+      "location": "East Anglia, England; UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/eerie-east-anglia-fearful-tales-of-field-and-fen",
+      "media_url": "https://shop.bl.uk/cdn/shop/files/Eerie_East_Anglia_Fearful_Tales_of_Field_and_Fen_9780712355711.jpg?v=1782308115",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1250 × 1250 px source file",
+      "locator": "Front cover, waterway and horizon behind skeletal shapes",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "19bedb2413295a0823c2d4a1eb499ae157bf4567b87ee858742e92c9b7fddf40",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The title and editor credit sit in the darker top-left area. Cyan hatching shows a low distant windmill and a curving bank, with the enlarged foreground skeletons making the horror subject explicit."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-cornish",
+      "artifact_id": "cornish-horrors",
+      "title": "Cornish Horrors: Tales from the Land’s End",
+      "creator": "Joan Passey, editor; cover artist unlisted on product page",
+      "date": "2021",
+      "location": "Cornwall; UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/cornish-horrors-tales-from-the-lands-end",
+      "media_url": "https://shop.bl.uk/cdn/shop/products/Cornish_Horrors_Tales_from_the_Land_s_End_9780712353991.jpg?v=1782218067",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1000 × 1000 px source file",
+      "locator": "Front cover, title, building and bird silhouette",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "db985e28defea8048b3d8430b6a5a749a74288b37eea17508cca25740666c3b2",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A black building silhouette is tucked under the location title. A pale bird stretches diagonally across the image toward dark foreground fragments; built place and spectacle are assigned different scales."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-woods",
+      "artifact_id": "weird-woods",
+      "title": "Weird Woods: Tales from the Haunted Forests of Britain",
+      "creator": "John Miller, editor; cover artist unlisted on product page",
+      "date": "2020",
+      "location": "UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/weird-woods-tales-from-the-haunted-forests-of-britain",
+      "media_url": "https://shop.bl.uk/cdn/shop/products/Weird_Woods_Tales_from_the_Haunted_Forests_of_Britain_9780712353427.jpg?v=1782207723",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1000 × 1000 px source file",
+      "locator": "Front cover, recess between black and teal trees",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "13af7345da13f7c54e987dd35af4969cbbc7a68fdbf27d7772cb819e8b79695a",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Black trunk shapes and turquoise hatching make a slim light recess with a small figure inside. The title sits low on a dark area and leaves the tall tree forms uninterrupted."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-circles",
+      "artifact_id": "circles-of-stone",
+      "title": "Circles of Stone: Weird Tales of Pagan Sites and Ancient Rites",
+      "creator": "Katy Soar, editor; cover artist unlisted on product page",
+      "date": "2023",
+      "location": "UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/circles-of-stone-weird-tales-of-pagan-sites-and-ancient-rites",
+      "media_url": "https://shop.bl.uk/cdn/shop/files/Circles_of_Stone_Weird_Tales_of_Pagan_Sites_and_Ancient_Rites_9780712354592.jpg?v=1782213960",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1250 × 1250 px source file",
+      "locator": "Front cover, bottom edge of carved stone form",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "49769e1a792bbde445ff1eab7fea8b2f61ecc5a5beb896827ca89af875e929b9",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Blue and black tones distinguish a large carved form at ground level and dark silhouettes enclosing it. The bright title and subtitle hold a quiet area above an image that mixes site and supernatural suggestion."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-wayfarer",
+      "artifact_id": "wayfarers-weird",
+      "title": "The Wayfarer’s Weird: Wild Tales of Uncanny Rambles",
+      "creator": "Weird Walk, editors; cover artist unlisted on product page",
+      "date": "2025",
+      "location": "UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/the-wayfarers-weird-wild-tales-of-uncanny-rambles",
+      "media_url": "https://shop.bl.uk/cdn/shop/files/The_Wayfarer_s_Weird_Wild_Tales_of_Uncanny_Rambles_9780712355483.jpg?v=1782304898",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1250 × 1250 px source file",
+      "locator": "Front cover, wall and rambling equipment below skulls",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "069085d655c10c9d1e02c3f3ace23b24d61d8f87026b559ea27e39ec9d694a39",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Pink hatching joins the close wall, straps and rambling equipment into one plane, with scale emphasizing the skull forms above them. No trail recedes into the distance. This is a material- and object-led example from the same editors as The Haunted Trail."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "ww-issue-five",
+      "artifact_id": "weird-walk-five",
+      "title": "Weird Walk No. 5",
+      "creator": "Weird Walk, editorial collective and publisher; cover image credit unlisted on stockist page",
+      "date": "Samhain 2021, printed cover date",
+      "location": "UK",
+      "medium": "Zine front-cover artwork",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Weird Walk; cover reproduction via 50 Watts Books",
+      "source_url": "https://50wattsbooks.com/products/weird-walk-zine-issue-five",
+      "media_url": "https://50wattsbooks.com/cdn/shop/products/Weird-Walk-Zine-Issue-Five.jpg?v=1646330456",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "700 × 700 px source file",
+      "locator": "Complete cover, masthead, holed stone and contents band",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "3c471247a9f7785252706348e9e0a4c44c5442f888e9f77713b35455d44b4ebe",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A single dark stone with a central hole sits below an enlarged masthead in an acid-yellow-green sky. A black ground band carries the small type identifying rambling and folk horror among the subjects."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Weird Walk; cover reproduction via 50 Watts Books. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "ww-ritual",
+      "artifact_id": "ritual-zine-one",
+      "title": "Ritual No. 1",
+      "creator": "Weird Walk, editorial collective and publisher; cover image credit unlisted on stockist page",
+      "date": "2023",
+      "location": "UK",
+      "medium": "Folk-horror film zine cover",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Weird Walk; cover reproduction via 50 Watts Books",
+      "source_url": "https://50wattsbooks.com/products/ritual-zine",
+      "media_url": "https://50wattsbooks.com/cdn/shop/files/Ritual-Zine.jpg?v=1727828388",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "700 × 700 px source file",
+      "locator": "Complete cover, masthead, subtitle and dark stone form",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "7a9f2de9b880bc6e8868342c389cb8d400f72cee4acaeb478f332afefef9c552",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A black stone opening frames a high-contrast figure and divides open cream from dark land. The ornate masthead and smaller straight subtitle reserve separate bands above the image; only the subtitle identifies Summerisle."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Weird Walk; cover reproduction via 50 Watts Books. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "ww-ritual-two",
+      "artifact_id": "ritual-zine-two",
+      "title": "Ritual No. 2",
+      "creator": "Weird Walk, editorial collective and publisher; cover image credit unlisted on stockist page",
+      "date": "Issue 2; date unconfirmed",
+      "location": "UK",
+      "medium": "Folk-horror film and television zine cover",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Weird Walk; cover reproduction via 50 Watts Books",
+      "source_url": "https://50wattsbooks.com/products/ritual-zine-2-wicker-man",
+      "media_url": "https://50wattsbooks.com/cdn/shop/files/RitualZine2-Weird-Walk.jpg?v=1775669368",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "700 × 700 px source file",
+      "locator": "Complete cover, skyline silhouette and two text bands",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "b8338d9ab4f57913eedae375b40a2bd6e1d1f4f7ac177c892b9ea91695c05b7a",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A dark, geometric upright overshadows a low grass line against a grainy gray sky. The title remains at the top and the list of screen topics is isolated in the bottom black field."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Weird Walk; cover reproduction via 50 Watts Books. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "severin",
+      "artifact_id": "all-the-haunts-box",
+      "title": "All the Haunts Be Ours (Vol. 1 box)",
+      "creator": "Severin Films, publisher; Kier-La Janisse, compendium curator; packaging artist unconfirmed",
+      "date": "2021",
+      "location": "US publisher; international films",
+      "medium": "15-disc Blu-ray box design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Severin Films",
+      "source_url": "https://severinfilms.com/products/folk-horror-box",
+      "media_url": "https://severinfilms.com/cdn/shop/products/AlltheHauntsBoxSet.jpg?v=1754415434",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "2138 × 2301 px source file",
+      "locator": "Front and spine in publisher’s box presentation",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "34336ebe180e35ae5cf03a074e1fc97b1f6a57a3633143c09300cb971dfcbaa4",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "A dark upright stone-like shape contains the white lettering. Gold-brown roots and a circular bird insert replace a literal landscape. The stand-alone box is counted once; its photo does not add any enclosed productions."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Severin Films. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "novel-starve",
+      "artifact_id": "starve-acre-cover",
+      "title": "Starve Acre (John Murray audiobook cover)",
+      "creator": "Andrew Michael Hurley, author; cover artist unlisted on edition page",
+      "date": "2019 novel; pictured edition ISBN 9781529387292",
+      "location": "Yorkshire setting; UK publisher",
+      "medium": "Square audiobook cover artwork",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "John Murray Press",
+      "source_url": "https://www.johnmurraypress.co.uk/titles/andrew-michael-hurley/starve-acre/9781529387292/",
+      "media_url": "https://www.johnmurraygroup.co.uk/wp-content/uploads/2019/05/hbg-title-starve-acre-5-6.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1250 × 1250 px source file",
+      "locator": "Full square cover, silhouette and title position",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "sha256": "3d0e548e562d1c94f9c14cd91752621425e5769edd36800222b21f44b21eca2a",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "texture"
+          ],
+          "observation": "A large red hare silhouette sits on a pale paper-like field, its body split between plain fill and a light skeletal pattern. The title and author line have their own clear space. The publisher’s brief supplies the field and oak; this cover carries the mood through one object."
+        }
+      ],
+      "handling": "Linked reproduction supplied through John Murray Press. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "edge-3",
+      "artifact_id": "edge-of-the-knife",
+      "title": "SGaawaay K’uuna (Edge of the Knife)",
+      "creator": "Gwaai Edenshaw and Helen Haig-Brown, co-directors; Athena Theny, costume designer",
+      "date": "2018",
+      "location": "Haida Gwaii, British Columbia, Canada",
+      "medium": "Haida-language feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Athena Theny’s production portfolio",
+      "source_url": "https://www.athena-theny.com/narrative/edge-of-the-knife",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/621f0362a354ce4fda4fa553/1646255095196-023ZD2KQ88MWI9K86D6R/EdgeofTheKnife_1200x600.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1200 × 600 px source file",
+      "locator": "Wide interior still, hanging material and work area",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "8da5d43f5105138ff4fd0cd8b58770a11789f8d72538706044da65a89d2e8ebf",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Backlit strips hang across the top of an interior. An everyday working surface and timber plane recede behind them. Use as a boundary comparison on practical material and production agency, without turning the costume or task into a motif library."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Athena Theny’s production portfolio. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "edge-4",
+      "artifact_id": "edge-of-the-knife",
+      "title": "SGaawaay K’uuna (Edge of the Knife)",
+      "creator": "Gwaai Edenshaw and Helen Haig-Brown, co-directors; Athena Theny, costume designer",
+      "date": "2018",
+      "location": "Haida Gwaii, British Columbia, Canada",
+      "medium": "Haida-language feature film",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Athena Theny’s production portfolio",
+      "source_url": "https://www.athena-theny.com/narrative/edge-of-the-knife",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/621f0362a354ce4fda4fa553/16e2335c-48e0-40aa-8735-31bf1f15b34c/__Screen+Shot+2023-10-30+at+12.08.56+PM.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1920 × 1080 px source file",
+      "locator": "Costume portfolio still, table corner and exterior ground",
+      "review_status": "duplicate",
+      "duplicate_of": "edge-3",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "54a9e239e6f92cde7b127b820d4f9f2db7e03fb3769dd9c56676b5827bf3511d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A stone bowl and wooden forms occupy a work surface in the lower-left foreground. Background greenery and the nearer woven material remain distinct. Same film as the interior still."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Athena Theny’s production portfolio. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "ww-book",
+      "artifact_id": "weird-walk-book",
+      "title": "Weird Walk: Wanderings and Wonderings Through the British Ritual Year",
+      "creator": "Weird Walk, authors; Watkins Publishing, publisher; cover image credit unlisted on stockist page",
+      "date": "2023",
+      "location": "UK",
+      "medium": "Hardback cover artwork",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Watkins / Weird Walk; reproduction via 50 Watts Books",
+      "source_url": "https://50wattsbooks.com/products/weird-walk-wanderings-and-wonderings-through-the-british-ritual-year",
+      "media_url": "https://50wattsbooks.com/cdn/shop/files/Weird-Walk-Book.jpg?v=1695170703",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "700 × 700 px source file",
+      "locator": "Full front cover, sun point through the stone opening",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "9c6518b7d94e8b06967e30034eb4411a0f834495bebeba8a8a754231ed620701",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A bright yellow sky and the sun between the stones direct attention into the open field. The authors describe their walking brief as hopeful. Rural stones and folklore can also support welcome and curiosity."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Watkins / Weird Walk; reproduction via 50 Watts Books. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-yorkshire",
+      "artifact_id": "haunted-yorkshire",
+      "title": "Haunted Yorkshire: Ghostly Tales from God’s Own County",
+      "creator": "Elizabeth Dearnley, editor; cover artist unlisted on product page",
+      "date": "2026",
+      "location": "Yorkshire; UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/haunted-yorkshire-ghostly-tales-from-gods-own-county",
+      "media_url": "https://shop.bl.uk/cdn/shop/files/Haunted_Yorkshire_Ghostly_Tales_from_God_s_Own_County_9780712369459.jpg?v=1783427927",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "2200 × 2200 px source file",
+      "locator": "Front cover, ruined silhouette and ghost figures",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "92ef44bdd72e83308a76062754fa22baa80bf3d7b904dad8463b933978d24c37",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A ruin and settlement sit in the upper half. Lighter blue processional silhouettes take visual precedence over the hillside route. Useful Gothic and regional ghost-story overlap."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "bl-holy",
+      "artifact_id": "holy-ghosts",
+      "title": "Holy Ghosts: Classic Tales of the Ecclesiastical Uncanny",
+      "creator": "Fiona Snailham, editor; cover artist unlisted on product page",
+      "date": "2023",
+      "location": "UK publisher",
+      "medium": "Paperback anthology jacket design",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "British Library Publishing, Tales of the Weird",
+      "source_url": "https://shop.bl.uk/products/holy-ghosts",
+      "media_url": "https://shop.bl.uk/cdn/shop/files/Holy_Ghosts_Classic_Tales_of_the_Ecclesiastical_Uncanny_9780712354134.jpg?v=1782308654",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1250 × 1250 px source file",
+      "locator": "Front cover, upper book title and lower luminous forms",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "d5cf5fd4199400f3e0a81d24475d488bcd94da16eae96f0d9d8467a6365bc9f2",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Warm orange hatching on black and upper white titles repeat the series construction. The dark interior and centrally staged figures give no reason to read the page as a path or local record."
+        }
+      ],
+      "handling": "Linked reproduction supplied through British Library Publishing, Tales of the Weird. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "helle-unearthed",
+      "artifact_id": "hellebore-five",
+      "title": "Hellebore No. 5: The Unearthing Issue",
+      "creator": "Maria J. Pérez Cuervo, editor; issue credits Courtney Brooke (Lightwitch), Isa Bancewicz and Nathaniel Winter-Hébert for artwork",
+      "date": "Beltane 2021, printed cover date",
+      "location": "UK",
+      "medium": "A5 silk-coated zine cover, reported by publisher",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Hellebore",
+      "source_url": "https://helleborezine.com/products/unearthing",
+      "media_url": "https://helleborezine.com/cdn/shop/files/05cover.jpg_PORTRAIT.jpg?v=1743527616",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1536 × 2048 px source file",
+      "locator": "Publisher cover image, masthead and red figure",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "ecaf18711cee50adae7d858b345c5fbfbc111239f5351ed9823b17e91358d73e",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Rounded, thick display capitals and fine dotted image grain frame a centered red figure and skull. Woodland shapes behind the title are subordinate to the cover’s theatrical promise. Same subject can lead with a different visual relationship."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Hellebore. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "helle-story",
+      "artifact_id": "hellebore-twelve",
+      "title": "Hellebore No. 12: The Storytelling Issue",
+      "creator": "Maria J. Pérez Cuervo, editor; individual cover-image credit unconfirmed",
+      "date": "Samhain 2024, printed cover date",
+      "location": "UK",
+      "medium": "A5 zine cover",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "Hellebore",
+      "source_url": "https://helleborezine.com/products/storytelling",
+      "media_url": "https://helleborezine.com/cdn/shop/files/12cover.jpg_PORTRAIT.jpg?v=1743527562",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "1536 × 2048 px source file",
+      "locator": "Publisher cover image, dark interior and inset rule",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "722ea0b9e998eab5223224a247b1f3d15bb2ba2204c8410dfbd75467e6eab84c",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A reader with an open book crosses a thin arched border under a very large masthead. The red editorial vignette has little sense of geography at cover scale. Genre-focused publication serves as a close design contrast."
+        }
+      ],
+      "handling": "Linked reproduction supplied through Hellebore. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "novel-loney",
+      "artifact_id": "the-loney-cover",
+      "title": "The Loney (John Murray paperback cover)",
+      "creator": "Andrew Michael Hurley, author; cover artist unlisted on edition page",
+      "date": "2016 paperback ISBN 9781473619838",
+      "location": "UK publisher",
+      "medium": "Paperback cover artwork",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "John Murray Press",
+      "source_url": "https://www.johnmurraypress.co.uk/titles/andrew-michael-hurley/the-loney/9781473619838/",
+      "media_url": "https://www.johnmurraygroup.co.uk/wp-content/uploads/2025/02/hbg-title-the-loney-2-4.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "782 × 1250 px source file",
+      "locator": "Full white cover, house and rotated title",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "d8274ba310d41d7b05c331e7e2222e9a1f9679b69ca4f1c413c02ad48bb43783",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Bare branches wrap around a large rotated title and a small house. The house and author name organize the cover more directly than a visible terrain or record. Useful Gothic overlap within the same author’s list."
+        }
+      ],
+      "handling": "Linked reproduction supplied through John Murray Press. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "lost-hearts",
+      "artifact_id": "lost-hearts",
+      "title": "Lost Hearts",
+      "creator": "Lawrence Gordon Clark, director; Robin Chapman, adapter of M. R. James",
+      "date": "1973",
+      "location": "England, UK",
+      "medium": "BBC Ghost Story for Christmas television play",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BBC / BFI",
+      "source_url": "https://www.bfi.org.uk/features/where-begin-with-folk-horror",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2021-03/lost-hearts-1973-children-behind-window.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "2375 × 1585 px source file",
+      "locator": "Window still, painted frame and reflected tree",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "295c621d0bbda5180d5fb45f8e6aba250be16c02775cb50bbec8b5aa8df9c2a8",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Pale window bars section the faces and reflected branches. The threshold is domestic and the near portrait supplies its visual tension. Use as an adjacent Gothic composition."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BBC / BFI. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "photograph",
+      "artifact_id": "a-photograph",
+      "title": "A Photograph",
+      "creator": "John Bowen, writer; John Glenister, director",
+      "date": "1977",
+      "location": "UK production",
+      "medium": "BBC Play for Today television play",
+      "version": "Production view or edition identified below",
+      "collection_or_publisher": "BBC / BFI",
+      "source_url": "https://www.bfi.org.uk/features/play-today-50-folk-horror",
+      "media_url": "https://core-cms.bfi.org.uk/sites/default/files/2022-02/a-photograph-1977-man-with-paper-slip.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "resolution": "6000 × 4403 px source file",
+      "locator": "Studio publicity image, small paper object and black backdrop",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "sha256": "9fa3d0c1046097fa8095363b7b8f04f5aa08969aff0d7787bc744aad5c4d5bde",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The pale paper rectangle draws the eye in a tightly framed black-and-white image. The still has no visible landscape, and the BFI curator identifies studio video production. A paper object alone is an insufficient marker."
+        }
+      ],
+      "handling": "Linked reproduction supplied through BBC / BFI. Individual reproduction creator and rights holder unconfirmed where uncredited. Source checked 2026-12-08. Link and analyze only. No confirmed permission for display, crop, download distribution or production reuse.",
+      "rights_checked": "2026-12-08"
+    },
+    {
+      "record_id": "novel-folk",
+      "artifact_id": "unavailable-novel-folk",
+      "title": "Folk",
+      "source_url": "https://www.bloomsbury.com/uk/folk-9781408884379/",
+      "media_url": "https://www.bloomsbury.com/uk/folk-9781408884379/",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "accessed_at": "2026-12-08",
+      "observations": [],
+      "handling": "Discovery only. Publisher page returned 403 for acquisition. Excluded."
+    },
+    {
+      "record_id": "hill-placeholder",
+      "artifact_id": "unavailable-hill-placeholder",
+      "title": "The Hill in the Dark Grove",
+      "source_url": "https://www.panmacmillan.com/authors/liam-higginson/the-hill-in-the-dark-grove/9781035069446",
+      "media_url": "https://www.panmacmillan.com/authors/liam-higginson/the-hill-in-the-dark-grove/9781035069446",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "accessed_at": "2026-12-08",
+      "observations": [],
+      "handling": "Discovery only. Publisher returned a placeholder, not the jacket. Excluded."
+    },
+    {
+      "record_id": "isuma-player",
+      "artifact_id": "unavailable-isuma-player",
+      "title": "SGaawaay K’uuna (Edge of the Knife)",
+      "source_url": "https://www.isuma.tv/movies/eotk",
+      "media_url": "https://www.isuma.tv/movies/eotk",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "accessed_at": "2026-12-08",
+      "observations": [],
+      "handling": "Discovery only. Isuma fetch returned 504. The portfolio stills are separately recorded as comparison media."
+    },
+    {
+      "record_id": "iffr-wind",
+      "artifact_id": "unavailable-iffr-wind",
+      "title": "The Wind",
+      "source_url": "https://iffr.com/en/iffr/2019/films/the-wind",
+      "media_url": "https://iffr.com/en/iffr/2019/films/the-wind",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "accessed_at": "2026-12-08",
+      "observations": [],
+      "handling": "Discovery only. Festival page returned 403 for acquisition. Excluded."
+    },
+    {
+      "record_id": "eureka-reindeer",
+      "artifact_id": "unavailable-eureka-reindeer",
+      "title": "Valkoinen peura (The White Reindeer)",
+      "source_url": "https://eurekavideo.co.uk/movie/the-white-reindeer-dual-format/",
+      "media_url": "https://eurekavideo.co.uk/movie/the-white-reindeer-dual-format/",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "accessed_at": "2026-12-08",
+      "observations": [],
+      "handling": "Discovery only. Eureka media acquisition stopped at certificate verification. The BFI still is the representative record."
+    }
+  ]
+}

@@ -416,7 +416,6 @@ def test_wave_1_zero_image_profiles_do_not_label_text_sources_as_image_descripti
     wave_1_slugs = [
         "ulm-school",
         "shaker-design",
-        "high-tech-architecture",
         "prairie-school",
     ]
     for slug in wave_1_slugs:

@@ -5,85 +5,74 @@ family: "historical-design-movements"
 era: "1970s–1990s late modern architecture"
 aliases: ["Structural Expressionism", "High-tech architecture", "Hi-tech architecture"]
 status: "canonical"
-evidence_level: "limited"
+evidence_level: "standard"
 related: ["cyberpunk", "brutalism"]
 subsets: []
 ---
 
 # High-Tech Architecture / Structural Expressionism
 
-Late-modern architectural language of exposed structure, visible services, lightweight industrial materials, modular bays, and building-as-machine legibility.
-
 ## Scope
 
-Use this aesthetic only where its full visual system supports the product, editorial, cultural, or institutional context. Keep the translation anchored in the source profile instead of extracting isolated decorative motifs.
+High-Tech architecture makes the relationship between the building's structure, occupied spaces and services visible in its form. At Centre Pompidou in Paris, a glazed escalator climbs across the plaza-side frame while ductwork is grouped on the opposite face. At Lloyd's in London, the external lift and service towers stand apart from the galleries around the underwriting room. The arrangement tells visitors what carries, serves or connects the main space.
 
-Origin context: High-tech architecture emerged in the 1970s as late modernism began expressing industrial technology, lightweight materials, and construction systems as the visible language of buildings.
+Foster Associates' Sainsbury Centre in Norwich is a quieter example. The main volume stays open because servicing is in the depth of its shell and basement. Set-back glazing reveals the frame at the ends. Treat the visible distinction between assembly, service and use as the transferable idea.
 
 ## 7-Dimension Profile
 
-**Palette**: steel silver, glass blue, concrete grey, safety yellow/red, black rubber, white structural members, coded service colors; accents mark systems and circulation.
+**Palette**: White and grey members make a quiet frame. Pompidou uses distinct hues for services, Fleetguard's red identifies its structural masts, and Lloyd's distinguishes parts largely through material and profile. Choose accent roles for the individual interface and repeat each role as text.
 
-**Type**: engineered sans-serif, condensed technical labels, wayfinding numerals, stencil or DIN-like labeling; type supports infrastructure legibility.
+**Type**: Use a readable sans serif and clear hierarchy for spaces, services and state. Compact keys may distinguish repeated bays. The period examples establish no shared display typeface.
 
-**Texture**: brushed metal, glass curtain wall, exposed bolts, trusses, ducts, cable stays, grating, rubber seals, concrete cores.
+**Texture**: Use joints, panel seams, ribs or a change of surface to mark an actual boundary. Glazing, concrete, sheet cladding and fabric all appear in the source work. On screen a single rule can do the work of a seam.
 
-**Shape**: external frames, triangulated trusses, tubes, gantries, pods, service rails, modular bays, visible joints and mechanical repetition.
+**Shape**: Use repeated bays and one recognizable connection where a working part joins the frame. A route can cross a band or branch at a joint. Rounded ducts or truss sections are useful where their geometry communicates a role.
 
-**Motion**: mechanical reveal, lift/slide panels, status lights, gantry travel, service-line pulse; timing can be precise and engineered.
+**Motion**: Architectural circulation can be visible at rest. Settle route selections immediately and preserve the same outcome under reduced motion. Any animation is a contemporary choice.
 
-**Spatial**: inside-out organization, expressed circulation, layered section cuts, atria, service zones separated by color, large-span modular grids.
+**Spatial**: Distinguish a stable frame, shared services and the stations they serve. Leave the working area quiet enough to read. Use an edge rail, a middle spine or a compact labeled section according to the dependency.
 
-**Cultural markers**: Centre Pompidou, Lloyd’s building, Rogers, Piano, Foster, late-modern corporate/institutional engineering, building-as-machine optimism.
+**Cultural markers**: Late-modern collaboration across architecture, engineering and fabrication. Credit project teams and the museum, workplace, transit or domestic context that shaped their decisions. Keep public access and institutional claims specific to the work.
 
 ## Non-Negotiables
 
-**Non-negotiables**:
-
-- exposed structure/services.
-- industrial steel-glass materiality.
-- modular/mechanical legibility.
-- color-coded systems.
+**Non-negotiables**: Use a stable arrangement to identify which parts change. Tie every expressed service path, seam or joint to a real relationship. Keep that relationship readable in words and document order without relying on imagery, color recognition or motion.
 
 ## Connotation
 
-**Mode:** contemporary revival.
-
-- **Origin context**: High-tech architecture emerged in the 1970s as late modernism began expressing industrial technology, lightweight materials, and construction systems as the visible language of buildings.
-- **Contemporary reading**: Contemporary revival works best when it preserves the movement's structural logic rather than borrowing surface cues only.
-- **Audience resonance**: Designers, historians, and visually literate audiences read the reference through its institutions, artifacts, and social context; general audiences usually notice the spatial rhythm, materials, and typography first.
-- **Fatigue / misuse risk**: The main risk is flattening the tradition into a moodboard shorthand or using its historical conditions as decorative atmosphere.
+**Mode**: Contemporary revival. Use when a page should convey how a shared system is put together and where a local change takes effect. The civic invitation of the Pompidou piazza and the trading continuity of Lloyd's came from different briefs. A project credit or case note can explain which logic guided the interface.
 
 ## Related / Subsets
 
-High-performance-hmi shares exposed control-surface intensity at interface scale; brutalism shares structural presence but uses mass and concrete rather than lightweight services and steel/glass; cyberpunk shares infrastructure visibility but adds dystopian street-level narrative.
+On a media-room status brief, a Brutalist treatment can give each station a heavy, deeply inset panel and use the massing of the panels to establish hierarchy. High-Tech draws attention to which stations share a service, with a legible join between service and served spaces. Westminster Underground Station combines heavy concrete with visibly separate struts, bridges and escalators, so concrete by itself will not settle the comparison. High-Performance HMI foregrounds abnormal state and operator decisions on the same brief. Cyberpunk uses exposed infrastructure to establish a particular social world. None of these visual approaches inherently requires a dark palette.
 
 ## Frontend / UI Guidance
 
-Works for infrastructure dashboards, devtools, logistics, engineering portfolios, transit, robotics, and operations centers. Include structural grids, coded service lines, exposed system diagrams, and mechanical transitions. Avoid generic sci-fi chrome, cyberpunk grime unless intentionally hybridized, or glamorizing surveillance/security architecture.
+A library staff member needs to tell visitors what still works when scan sharing is paused. Keep audio playback independent and mark local editing and local scanning as available under the affected stations. Show one service heading connected to the stations that use it, following the way the plant, circulation and working bays can be distinguished in the Inmos sectional perspective.
+
+## Information Structure / Interaction
+
+**Source observation**: At Inmos, an extendable spine concentrates service and circulation alongside long working wings. In the sectional perspective, color and placement distinguish the plant and distribution runs from the slender roof structure and usable spaces.
+
+**Proposed adaptation**: For the library register, pair each named service rail with its station rows. Selecting a service emphasizes the rail and writes “On selected service” by every station it serves. Keep row order and availability stable while switching selection. Use native radio controls and a distinct keyboard focus indicator. At narrow widths stack service heading, state and stations together. The design fails if switching to audio makes the unrelated scanning pause disappear, or if a reader takes a paused shared service to mean the whole station is closed.
 
 ## CSS Translation
 
-- Color roles should be drawn from the palette dimension: steel silver, glass blue, concrete grey, safety yellow/red, black rubber, white structural members, coded service colors; accents mark systems and circulation.
-- Surfaces and borders should translate the texture dimension: brushed metal, glass curtain wall, exposed bolts, trusses, ducts, cable stays, grating, rubber seals, concrete cores.
-- Shape language should follow the source geometry: external frames, triangulated trusses, tubes, gantries, pods, service rails, modular bays, visible joints and mechanical repetition.
-- Layout should preserve the spatial convention before adding ornament: inside-out organization, expressed circulation, layered section cuts, atria, service zones separated by color, large-span modular grids.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: mechanical reveal, lift/slide panels, status lights, gantry travel, service-line pulse; timing can be precise and engineered.
+- Starter values for this brief: an opaque `#fdfdfb` working surface, `#152528` ink and `#5c6b6f` seams. Try `#174d80` for scan sharing and `#20604d` for audio playback with distinct text labels and single versus double rules. These colors are design proposals.
+- Use `grid-template-columns: minmax(10rem, 1fr) minmax(0, 2fr)` for service and destination where width allows. Switch to a single column without changing document order when the station name needs the space. Keep rule ends inside the section they identify.
+- Position no explanatory or emergency text in a background image or CSS-generated content. Preserve a native selected state and immediate text result. Set no motion by default.
 
 ## Typography / Fonts
 
-Use the type system as a hierarchy, not a blanket font costume. engineered sans-serif, condensed technical labels, wayfinding numerals, stencil or DIN-like labeling; type supports infrastructure legibility. Reserve the most characteristic display treatment for logos, headlines, labels, or section markers, and pair it with readable body/support type for dense interface text.
+System sans is sufficient. Let the service heading establish the context with a stronger weight than status or notes. Allow “Large-print and oversize image scan station” to wrap next to its status in larger type. Use the platform's script-appropriate sans fallback when localizing names.
 
 ## Cultural / Ethical Notes
 
-- **Context:** Low identity-risk but real power-context risk: many icons are corporate, museum, airport, or institutional projects. Avoid presenting infrastructure as automatically neutral or democratic.
-- **Use with care:** Keep the historical community, geography, and institutional setting visible in rationale and copy.
-- **Safer translation:** Translate structural principles — rhythm, material logic, hierarchy, and spatial behavior — rather than copying symbols or reducing people/history to décor.
-- **Avoid:** Stereotypes, fake heritage claims, sacred/community-specific motifs used generically, and vague labels that erase the specific movement.
+The architecture draws on work by named engineers, fabricators, designers and clients. Preserve those roles when documenting a reference. Use fictional noncritical services for demonstrations and label the scenario as such. Copying a building's exact elevation or inventing safety guidance adds no information to this task.
 
 ## Anti-Patterns
 
-- Using only the palette while ignoring the type, texture, shape, and spatial system; that reduces High-Tech Architecture / Structural Expressionism to a color theme.
-- Copying source motifs as generic decoration without the origin, practitioner, regional, or institutional context recorded in the knowledge profile.
-- Applying the strongest ornamental or material cues to every component, which makes navigation, forms, and content hierarchy harder to use.
-- Flattening the entry into a neighboring aesthetic named in Related / Subsets instead of preserving the boundary conditions above.
+- Unlabeled pipes or diagonal braces as a backdrop.
+- Assigning Pompidou's service colors to every project or using status color as the sole key.
+- Moving an entire panel for a local state change, or dropping unchanged stations from view.
+- Treating aircraft or ship imagery as evidence of how a building was constructed.

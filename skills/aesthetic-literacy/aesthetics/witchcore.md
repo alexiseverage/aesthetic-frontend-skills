@@ -12,69 +12,68 @@ subsets: []
 
 # Witchcore
 
-Witchcore is a contemporary esoteric lifestyle aesthetic of ritual objects, apothecary logic, dark natural palettes, candlelit warmth, and occult-symbol framing. It should feel ceremonial and domestic rather than Halloween novelty.
+Witchcore is a contemporary label for witch-associated visual styling in illustration, clothing, domestic objects and fictional worlds. An object-led interpretation pairs the recognizable order of shelves, boxes, labels or books with esoteric or fictional cues that tell a reader what kind of collection they have entered.
 
 ## Scope
 
-Use Witchcore for ritual journaling, lunar trackers, boutique storefronts, fantasy-adjacent editorial, apothecary catalogs, and wellness-adjacent tools where symbolism is consensual and contextual. Tone symbols down for clinical, emergency, or evidence-sensitive flows.
+Use this interpretation for a fictional prop inventory, reading room, archive, or boutique catalog. Creator-tagged work also includes bright seasonal art and character illustration. Treat the cabinet and apothecary approach as a specific interface direction. The catalog era is a broad label and the reviewed examples document uses from 2022 onward.
 
 ## 7-Dimension Profile
 
-**Palette**: Black, charcoal, forest green, plum, oxblood, amber candlelight, bone, dried herb greens, and tarnished brass (`#111111`, `#2A1F2D`, `#263B2A`, `#5B1E33`, `#C07A2D`, `#E8DEC8`). Color contrast should feel nocturnal but readable.
+**Palette**: Walnut, deep ink and warm paper suit the cabinet form. Bright window light, pink and periwinkle, or ochre and cream occur in other work. Choose a stable reading surface and use contrast to distinguish the object front and its surroundings.
 
-**Type**: Apothecary serif labels, engraved occult caps, small chart annotations, and readable sans support copy. Use high-contrast serif display sparingly, title case for ritual headings, and letterspaced caps for talismanic labels.
+**Type**: Use a readable serif for title and filing labels with unobtrusive supporting type. Keep a decorative alias below the plain item name. Give availability, location and links the weight and contrast they need for scanning.
 
-**Texture**: Smoke, wax, velvet, dried botanicals, parchment, etched star charts, ink bleed, candle glow, and glass jar translucency. CSS textures can use radial shadow pools, subtle noise, botanical line art, and amber glow.
+**Texture**: Cork, painted timber, textured papers and glass help distinguish the photographed forms. Use a quiet surface or stipple around the content and leave solid fields under text. A flat version can preserve the hierarchy.
 
-**Shape**: Circles, crescent moons, pentacles, jars, talismans, altar trays, arched cards, and framed correspondences. Radii range from squared apothecary labels to soft jar/card corners (`6–16px`).
+**Shape**: Use a consistent card or label shape for comparable objects. One crescent, thin arch or bookplate can identify a collection. Meaning remains in the collection name and item text.
 
-**Motion**: Candle flicker, smoke drift, slow reveal, lunar phase progressions, and orbiting celestial marks. Motion is patient (`500–1200ms`) and ritualistic, never bouncy SaaS delight.
+**Motion**: Begin with stillness. Use instant disclosure or ordinary control feedback, and keep location and availability visible. Reference stills establish composition and leave pacing unknown.
 
-**Spatial**: Altar/tabletop framing, cabinet-of-curiosity clustering, ritual grids, inventory drawers, moon-calendar rows, and central object focus. Dense symbolic clusters should still leave a clear primary action.
+**Spatial**: Pair a plain shelf or drawer index with related item groups. Leave room between categories and maintain the same name, location and status order across records. Keep one stable detail area or a disclosure attached to each record.
 
-**Cultural markers**: Tarot, crystals, moon phases, spell bottles, ravens, herbs, candles, grimoires, apothecary labels, altar cloths, correspondences, protective symbols.
+**Cultural markers**: A pictured lunar chart, bound notebook, bell jar or plant drawing can set a fictional or styled context. A maker’s own account can describe the specific meaning of an object. Symbols and colors have different uses across people and communities.
 
 ## Non-Negotiables
 
-**Non-negotiables**: occult-symbol framing + ritual/apothecary object logic + dark natural palette with candlelight warmth + ceremonial pacing. If these are removed, the result becomes a generic adjacent style rather than Witchcore.
+**Non-negotiables**: For an object-led interface, keep recognizable object forms, repeatable organization and context that explains the displayed collection. Make meaning legible through a combination of filing, labels and a small number of cues. A shelf full of unrelated decoration gives the reader little basis for finding or comparing objects.
 
 ## Connotation
 
-Witchcore reads as a source-backed aesthetic system whose meaning depends on the cultural frame as much as the surface treatment.
+An arranged cabinet can suggest private study, craft, fantasy or curiosity. The interpretation depends on the object, task and source. Treat Witchcore as a styling label when referring to visual work and name individual or community practices using attributed context.
 
 ## Related / Subsets
 
-- `dark-academia` is a related or contrastive dictionary entry; compare the boundary notes in this profile before borrowing cues.
-- `cottagecore` is a related or contrastive dictionary entry; compare the boundary notes in this profile before borrowing cues.
-- `storybook-gothic` is a related or contrastive dictionary entry; compare the boundary notes in this profile before borrowing cues.
-- `gothic-revival` is a related or contrastive dictionary entry; compare the boundary notes in this profile before borrowing cues.
-- `whimsigothic` shares celestial ornament and some materials, but centers eccentric decorative objects, playful Gothic forms and expressive consumer graphics. Witchcore remains organized by ritual/apothecary purpose and correspondence; a sun-faced mirror or curled metal chair alone does not establish it.
-- No canonical subsets are defined for this entry yet.
+- **Whimsigothic** shares celestial and ornate shapes. On an inventory brief, Whimsigothic can lead with a decorative moon or eccentric furnishings. Witchcore’s object-led approach makes the shelf, item names and notes work as a collection.
+- **Cottagecore** can share jars, books and greenery. Lead with household comfort for Cottagecore and make the fictional chart or curiosity collection the organizing context for Witchcore.
+- **Dark Academia**, **Storybook Gothic** and **Gothic Revival** may share dark reading rooms, imported motifs and old-looking frames. Compare what the interface is about before borrowing those forms.
+- **Autumn Field Guide Naturalism** uses date, place and specimen identifiers where real natural-history records call for them. A fictional herbarium-like layout can use the filing cues with plainly fictional objects.
+- No canonical subsets are defined.
 
 ## Frontend / UI Guidance
 
-Frame flows like altar tables, apothecary drawers, moon calendars, correspondence charts, and spellbook sections. Keep a clear primary action inside the dense symbolic field and include reduced-motion alternatives for flicker, smoke, or orbiting marks.
+Lauren Gomez’s *Moss & Moon Apothecary Cabinet* groups jars and miniature books on open shelves above closed drawers. Translate that distinction into an index of named objects with optional detail beside each object.
+
+For a small museum exhibit about a fictional witch’s study, group display props by location. Give each row a common name, shelf code and text availability. Keep optional exhibit notes adjacent under native disclosures. A visitor should be able to locate the pressed leaf facsimile and see which display prop still needs returning when texture and ornamental marks are hidden. If the pages collapse into an interchangeable wall of moon graphics or the visitor must open each card to read its status, revise the organization.
 
 ## CSS Translation
 
-- Color roles: `--bg-night`, `--surface-apothecary`, `--accent-candle`, `--accent-plum`, `--accent-forest`, `--text-bone`.
-- Borders/dividers: moon phases, talisman rings, apothecary labels, altar trays, and chart correspondences.
-- Radius language: arched cards, jar softness, squared labels, and circular ritual marks.
-- Effects: candle glow, smoke, wax, parchment, ink bleed, etched star charts, and glass translucency.
-- Layout: altar/tabletop framing, cabinet drawers, moon-calendar rows, correspondence grids, and central focal objects.
-- Motion: candle flicker, smoke drift, slow reveal, lunar progression, orbiting marks, and reduced-motion static phases.
+- **Proposed palette.** Use warm paper such as `#f3e8d1`, dark ink such as `#302134`, and brown accent such as `#745026` on the reading field. Test the actual contrast wherever a token is used.
+- **Frame and fields.** Use separated solid fields, fine rules and repeated label boxes. Confine selective texture to the larger frame.
+- **Responsive layout.** Keep the title, location and status in reading order on narrow widths. Let the item name and status wrap. Provide a visible focus outline and expose the same content in a script-free view.
 
 ## Typography / Fonts
 
-Pair apothecary serifs, engraved occult caps, chart annotations, and readable sans support. Keep decorative faces for headings, seals, and talismanic labels; long copy should remain calm and legible.
+Use a sturdy book serif for display and a readable sans for controls and descriptions. Keep decorative lettering to a short name or seal and use real text for the item name and status.
 
 ## Cultural / Ethical Notes
 
-Use esoteric and spiritual symbols respectfully. Avoid flattening living religious or magical practices into decoration, and do not use Witchcore to sell medical, safety, or evidence-sensitive claims without clear boundaries.
+Describe botanical, magical and devotional imagery through attributed sources and specific uses. Use fictional collection marks for generic demos. For a brief about an actual living practice, work with relevant creators or communities, use their terminology and respect permission boundaries. A motif or label cannot establish belief or cultural identity. Keep a stylistic demo free of practice instructions and medical, plant-safety or other claims about outcomes.
 
 ## Anti-Patterns
 
-- Halloween novelty with pumpkins, jump scares, or costume-store occult marks.
-- Dark academia bookshelves with no ritual/apothecary object logic.
-- Cottagecore herb imagery without omen, correspondence, or ceremonial framing.
-- Sacred or living-practice symbols used as generic decoration.
+- Decorative motifs repeated where a visible location, group or status would help.
+- Dense grain or narrow engraved faces behind long or critical text.
+- A color-only state or a delayed reveal of important information.
+- Fake hazard labels when the reader needs to recognize actual contents.
+- Universal claims about religion or practice based on sale or portfolio imagery.
