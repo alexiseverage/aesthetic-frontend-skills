@@ -5,74 +5,72 @@ family: historical-design-movements
 era: 1939–1945
 aliases: ["WWII Propaganda", "Propaganda Poster", "War Poster Design"]
 status: canonical
-evidence_level: limited
+evidence_level: standard
 related: ["wpa-poster-style", "new-objectivity", "pop-art", "constructivism"]
 subsets: []
 ---
 
 # Wartime Propaganda Poster Design
 
-Wartime Propaganda Poster Design is a historically heavy poster-scale graphic language of state persuasion, mobilization, morale, rationing, recruitment, and direct public instruction. It is not a neutral vintage style and should never be used to hide coercive or militarized rhetoric inside decorative nostalgia.
+Wartime Propaganda Poster Design describes public print issued to interpret wartime events, seek labor or enlistment, raise funds, maintain morale or direct daily behavior. The entry centers on 1939–1945, with First World War comparisons that show earlier uses of the form. Period works differ by publisher, purpose and audience.
 
 ## Scope
 
-Use this aesthetic only for poster-native hero sections, campaign or activist pages, archival/editorial storytelling, cause-based calls to action, museum framing, and deliberate political communication where authoritative collective address is intended. Avoid it for corporate SaaS, e-commerce, healthcare, civic neutrality, data-dense apps, or contexts where manipulative persuasion or militarized connotation would be inappropriate.
+Use attributed archival or museum framing to study how a wartime issuer connects a conspicuous statement or image with a request, explanation or source. For a contemporary exercise, adapt the separation between the first read and the supporting detail to an original, mundane notice. Give the reader a real reason for the notice, clear directions and an accountable sender. Keep the historical use of coercion, exclusion and fear visible in archival interpretation.
 
 ## 7-Dimension Profile
 
-**Palette**: Flat red, navy, black, white, cream, khaki, and limited two-to-four-color regional systems: US red/white/navy, UK khaki/cream/red, or Soviet red/black/white. Gradients and decorative abundance weaken the print-economy urgency.
+**Palette**: Contrast can separate type roles, as with red numbers and dark text on warm stock. Other period sheets use several colors or shaded painting. Give the accent an editorial job and keep that role identifiable in monochrome.
 
-**Type**: Condensed bold sans, imperative poster headlines, short slogans, commanding hierarchy, all-caps tracking, and text readable at distance. Long subtle body-led typography is off-model.
+**Type**: Scale distinguishes the first read from the details. Historical examples range from blackletter and condensed capitals to mixed case and handwriting. Give the first read priority while keeping explanatory text and the imprint readable.
 
-**Texture**: Silkscreen or lithographic flatness, paper grain, ink coverage variation, aged poster wear, brush illustration surfaces, and archival reproduction texture. Glossy digital polish erases the poster materiality.
+**Texture**: Lithography, offset and photolithography occur in the cited collections. A reproduction can show aging, color targets and photographic surrounds. Keep those separate from the author’s arrangement. A clean paper field works for an original notice.
 
-**Shape**: Hero figures, pointing arms, flags, hands, workers, soldiers, factory silhouettes, badges, diagonals, emphatic frames, and simplified central icons. Neutral decoration detached from message urgency is wrong.
+**Shape**: Large words, a still life, small cartoons or a central figure can carry the first read. A rule, frame or reserved area can hold the supporting text.
 
-**Motion**: Static poster authority translated into deliberate reveals, hard cuts, panel swaps, or march-like transitions. Playful bounce, shimmer, or gamified delight conflicts with the tone.
+**Motion**: The print is still. A slanted word or repeated shape can suggest direction in one composition. Keep the notice still and use ordinary controls for any supporting web detail.
 
-**Spatial**: Single-message hero composition, tall poster proportion, bold CTA hierarchy, figure-ground drama, footer slogan bands, dramatic cropping, and short copy blocks. It offers little for sustained navigation, forms, or tables.
+**Spatial**: Give the dominant statement a distinct area and reserve another for information people act on. Typeset more detail when the source or current task warrants it. Landscape sheets and sparse portrait sheets both occur.
 
-**Cultural markers**: Recruitment, rationing, morale, national duty, wartime labor, “We Can Do It,” “I Want You,” “Keep Calm and Carry On,” archive/museum framing, Soviet constructivist propaganda variants, and direct “YOU” address.
+**Cultural markers**: The issuer, audience, purpose and setting establish historical identity. Caption who published the work, whom it addresses and what the collection documents about its campaign or production.
 
 ## Non-Negotiables
 
-**Non-negotiables**: flat limited palette; poster-scale imperative type; iconic central figure or emblem; short directive copy; dramatic figure-ground contrast; and explicit acknowledgment of persuasion history. Generic bold vintage posters are not enough.
+**Non-negotiables**: A clear first read, readable support and an identifiable issuer. Preserve the historical relationship between wartime circumstances and the specific campaign when interpreting objects. On an original notice, make the factual change and its exact scope visible.
 
 ## Connotation
 
-Wartime propaganda connotes collective urgency, authoritative address, sacrifice, moral declaration, and behavioral steering under crisis. Contemporary reuse is politically charged; it should make the borrow explicit rather than pretending the mode is neutral inspiration.
+Government, military and affiliated issuers used posters to attach ordinary choices to wartime obligations. Humor, reassurance and practical details occur alongside heroic and threatening imagery. Read each appeal as evidence of the publisher’s perspective. Claims about reception need independent evidence.
 
 ## Related / Subsets
 
-- `wpa-poster-style` is also flat and poster-native but civic-educational and less militarized.
-- `new-objectivity` is critical and observational where propaganda is directive and mobilizing.
-- `pop-art` shares poster force, but Pop Art reflects on mass media while propaganda attempts to steer behavior directly.
-- `constructivism` informs some Soviet propaganda geometry but remains a broader prewar avant-garde movement.
-- No canonical subsets are listed; US Home Front, British Keep Calm, and Soviet variants are treated as internal variants here.
+- `wpa-poster-style` shares strong poster hierarchy. The Illinois Art Project's [March reading poster](https://www.loc.gov/item/98507722/) foregrounds an illustration and calendar word for a library program. On the room-change brief below, that treatment would lead with the program and put the destination in an information strip. The notice instead makes the room change the first read. Read the purpose of each work individually, including wartime WPA work.
+- `new-objectivity` and `pop-art` can share assertive scales or print techniques. Read the author, production context and specific address before classifying.
+- `constructivism` also uses diagonals or strong blocks in some work. These are useful formal comparisons across different historical contexts.
 
 ## Frontend / UI Guidance
 
-Use the style for high-impact hero panels, archive cards, campaign CTAs, poster series, and editorial spreads. Keep donation, consent, policy, safety, navigation, and explanatory content outside the manipulative poster voice in clear accessible UI.
+Frederic G. Cooper’s [Food Administration print](https://www.loc.gov/item/2002708936/) puts one large word above ruled, separately numbered details and credits the agency at the foot. A [Fougasse security poster](https://www.awm.gov.au/sites/default/files/3060_awm_hearts_minds_educationresource_r9_final_approved_0.pdf#page=18) puts a small scene and its script caption above a campaign line repeated across the series. The [Australian recruiting broadside](https://www.awm.gov.au/collection/C103819) gives a dense practical layer its own columns and table. Set the hierarchy and density to fit the specific notice.
+
+For a fictional library room change, lead with “Reading group moved to Room B” or place “Room B” below “Today’s reading group”. Put the scheduled time immediately below the destination. Name the Facilities Office as sender and offer directions in a native disclosure. The event, destination and scope must stay readable with the accent removed, the disclosure closed and at 320 px with 200% type. With a long room name, the notice fails if the name clips, the date detaches or the directions can only be opened with a pointer.
 
 ## CSS Translation
 
-- Color tokens: `--wp-red: #cc3333; --wp-navy: #1a3c6d; --wp-cream: #f5f0dc; --wp-khaki: #8b7355; --wp-black: #000000; --wp-white: #ffffff`.
-- Texture: paper grain, multiply-blended ink fields, silkscreen masks, and subtle archival wear.
-- Shape: portrait hero frames, central figure silhouettes, badge/flag motifs, hard slogan bands, and dramatic crops.
-- Motion: weighty fades, hard cuts, panel reveals, and reduced-motion static poster states.
+- Use live HTML headings and prose, flexible inline padding and a maximum reading width. Use `rem` for type and let the block grow.
+- Proposed screen values are warm paper `#f9f3e7`, dark text `#252720` and dark green accent `#245b4c`. Test the chosen pairs at normal text sizes.
+- Use a rule and type weight to rank heading, details and issuer. Keep keyboard focus clearly visible. Preserve the same content under reduced motion.
 
 ## Typography / Fonts
 
-Use Bebas Neue, Oswald, Anton, Archivo Black, Franklin Gothic Condensed-like faces, Alternate Gothic-like faces, and other condensed bold display typography. Set imperative headlines in short all-caps bursts with generous tracking; use readable support type for context and disclaimers.
+Give the destination the strongest weight. Keep supporting content legible and permit wrapping. Choose system sans fallbacks with suitable language coverage. Preserve accents and test long labels such as “Bibliothèque annexe — salle de lecture”.
 
 ## Cultural / Ethical Notes
 
-This aesthetic is bound to war, state persuasion, coercion, sacrifice, and national mobilization. Avoid manipulating users through false emergency, laundering militarized messaging into commerce, or borrowing iconic propaganda structures without acknowledging the violence and persuasion context.
+Credit the historical artist, publisher and holding collection. Discuss discrimination and social pressure in context. Use fresh copy for benign applications. Leave military symbols, fictional adversaries, manufactured emergency and loyalty tests out of the contemporary exercise.
 
 ## Anti-Patterns
 
-- Treating propaganda as harmless “bold vintage” decoration.
-- Using state-mobilization tone to sell ordinary consumer products.
-- Hiding coercive or manipulative copy under nostalgic poster styling.
-- Applying the style to trust-sensitive public services without strong ethical framing.
-- Confusing all flat poster art with wartime propaganda.
+- Making artificial aging or flag-derived colors the primary identification cue.
+- Treating a famous poster’s modern circulation as evidence of its reach during a war.
+- Flattening recruiting, practical instruction and public financing into one formula.
+- Using a notice to pressure people or burying the details needed to verify it.

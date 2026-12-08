@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading group room change • Alder Lane Library</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f9f3e7;
+      --ink: #252720;
+      --accent: #245b4c;
+      background: #e4e6d5;
+      color: var(--ink);
+      font-family: system-ui, sans-serif;
+      line-height: 1.45;
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(0.6rem, 4vw, 2.5rem);
+    }
+
+    main {
+      max-inline-size: 40rem;
+      margin-inline: auto;
+    }
+
+    article {
+      background: var(--paper);
+      border: 1px solid var(--ink);
+      border-block-start: 0.55rem solid var(--accent);
+      padding: clamp(0.65rem, 4vw, 2.5rem);
+      overflow-wrap: anywhere;
+    }
+
+    p, h1 { margin: 0; }
+
+    header { padding-block: 0.3rem 1.25rem; }
+
+    .event {
+      font-size: clamp(1rem, 0.9rem + 1vw, 1.4rem);
+      font-weight: 720;
+    }
+
+    h1 {
+      margin-block: 0.2em;
+      color: var(--accent);
+      font-family: "Arial Black", Arial, system-ui, sans-serif;
+      font-size: clamp(2.15rem, 1.75rem + 6vw, 5.5rem);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.025em;
+    }
+
+    .schedule { font-weight: 650; }
+
+    .information {
+      padding-block: 1rem;
+      border-block: 1px solid currentColor;
+    }
+
+    .information p { max-inline-size: 34ch; }
+    details { margin-block-start: 0.65rem; }
+
+    summary {
+      inline-size: fit-content;
+      min-block-size: 2.75rem;
+      display: list-item;
+      align-content: center;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 0.17em;
+      cursor: pointer;
+    }
+
+    summary:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 0.22em;
+    }
+
+    details p { padding-block-end: 0.4rem; }
+
+    footer { margin-block-start: 1rem; }
+    .sender { font-weight: 700; }
+    .specimen { margin-block-start: 0.65rem; font-size: 0.875rem; }
+
+    @media print {
+      body { padding: 0; }
+      article { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article aria-labelledby="destination">
+      <header>
+        <p class="event">Reading group moved</p>
+        <h1 id="destination">Room B</h1>
+        <p class="schedule"><time datetime="2026-05-14T18:00">Thursday, May 14 · 6 pm</time></p>
+      </header>
+      <div class="information">
+        <p>The usual room is being repainted. This change applies to the May 14 meeting only.</p>
+        <details>
+          <summary>Directions to Room B</summary>
+          <p>Use the lift beside the front desk to reach the first floor. Room B is next to the reference shelves.</p>
+        </details>
+      </div>
+      <footer>
+        <p class="sender">Alder Lane Library Facilities Office</p>
+      </footer>
+    </article>
+    <p class="specimen">Fictional notice for a design study.</p>
+  </main>
+</body>
+</html>
