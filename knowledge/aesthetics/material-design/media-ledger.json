@@ -1,0 +1,2051 @@
+{
+  "media": [
+    {
+      "record_id": "gmail-lollipop-inbox",
+      "artifact_id": "gmail-lollipop",
+      "title": "Gmail for Android (Lollipop-era)",
+      "creator": "Google, app maker and guide publisher",
+      "edition": "2014-era rollout; guide and build dates unmarked. Android phone and tablet. Google Apps support archive.",
+      "source_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "media_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "application/pdf",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 1, bottom left, inbox and compose control",
+      "resolution": {
+        "width": 1275,
+        "height": 1650
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google, app maker and guide publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The red app bar and red circular compose button bound a white inbox. Sender initials, type weight and right-side date metadata structure the list."
+        }
+      ]
+    },
+    {
+      "record_id": "gmail-lollipop-drawer",
+      "artifact_id": "gmail-lollipop",
+      "title": "Gmail for Android (Lollipop-era)",
+      "creator": "Google, app maker and guide publisher",
+      "edition": "2014-era rollout; guide and build dates unmarked. Android phone and tablet. Google Apps support archive.",
+      "source_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "media_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "application/pdf",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 2, bottom left, open drawer",
+      "resolution": {
+        "width": 1275,
+        "height": 1650
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google, app maker and guide publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "An opaque navigation drawer overlaps the inbox and leaves a darkened strip of the content and the compose button at the right."
+        }
+      ],
+      "duplicate_of": "gmail-lollipop-inbox"
+    },
+    {
+      "record_id": "gmail-lollipop-tablet",
+      "artifact_id": "gmail-lollipop",
+      "title": "Gmail for Android (Lollipop-era)",
+      "creator": "Google, app maker and guide publisher",
+      "edition": "2014-era rollout; guide and build dates unmarked. Android phone and tablet. Google Apps support archive.",
+      "source_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "media_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "application/pdf",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 4, top, selected conversation",
+      "resolution": {
+        "width": 1275,
+        "height": 1650
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google, app maker and guide publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "The red app bar spans both the inbox and reading pane. The selected inbox row has a blue tint and a conversation appears to its right."
+        }
+      ],
+      "duplicate_of": "gmail-lollipop-inbox"
+    },
+    {
+      "record_id": "asana-2016-task-list",
+      "artifact_id": "asana-2016",
+      "title": "Asana: Team Tasks & Projects",
+      "creator": "Asana, app maker; Google Design, archive publisher",
+      "edition": "2016 award view. Android app. Build unmarked. Material Design Awards 2016.",
+      "source_url": "https://design.google/library/material-design-awards-2016",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/25cd8eec-32b9-487c-a83c-91b8b3e1edb2.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left and middle, expanded creation controls and settled task list",
+      "resolution": {
+        "width": 4960,
+        "height": 2790
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2016",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "White task rows recede under a tinted layer when the coral action opens into a vertical group of circular controls. Category labels appear beside those controls."
+        }
+      ],
+      "sha256": "0e586cc1e8b987554173cf37dc7347d0d9644b30647f25cf817176f78ada80e2"
+    },
+    {
+      "record_id": "fabulous-2016-journey",
+      "artifact_id": "fabulous-2016",
+      "title": "Fabulous: Motivate Me!",
+      "creator": "TheFabulous, app maker; Google Design, archive publisher",
+      "edition": "2016 award view. Android app. Build unmarked. Material Design Awards 2016.",
+      "source_url": "https://design.google/library/material-design-awards-2016",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/668641d9-4b54-4688-a4de-f4142df3e07f.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Middle and right, Select your journey and Meditate",
+      "resolution": {
+        "width": 4960,
+        "height": 2790
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2016",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "A pink app bar and repeated rectangular cards organize bright, oversized illustrations. White titles and small progress values establish the order of reading."
+        }
+      ],
+      "sha256": "d4ed7fe368019b6c0cdc024e7e882607496c98394dc31d8df1355b3f723f6c49"
+    },
+    {
+      "record_id": "c-channel-2016-feed-search",
+      "artifact_id": "c-channel-2016",
+      "title": "C Channel",
+      "creator": "C Channel Corporation, app maker; Google Design, archive publisher",
+      "edition": "2016 Japanese-language award view. Android app. Build unmarked. Material Design Awards 2016.",
+      "source_url": "https://design.google/library/material-design-awards-2016",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/46e1d0d5-2689-4bbb-98b0-b42f4bd0d001.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Middle feed and right search panel",
+      "resolution": {
+        "width": 4960,
+        "height": 2790
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2016",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A yellow app bar ties the feed and Japanese search views together. The selected category has an underline, and the search state uses small yellow term blocks above a neutral results list."
+        }
+      ],
+      "sha256": "fee091e4977036078160b0c92528321fc5ffb59b4bd3ad7c4df5171cca2f73a6"
+    },
+    {
+      "record_id": "kitchen-stories-2016-phone-tablet",
+      "artifact_id": "kitchen-stories-2016",
+      "title": "Kitchen Stories",
+      "creator": "Kitchen Stories, app maker; Google Design, archive publisher",
+      "edition": "2016 award view. Android phone and tablet. Builds unmarked. Material Design Awards 2016.",
+      "source_url": "https://design.google/library/material-design-awards-2016",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/9601af1c-bb13-4cbc-a301-245330e65858.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left phone, right tablet recipe grid",
+      "resolution": {
+        "width": 4960,
+        "height": 2790
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2016",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "type",
+            "spatial"
+          ],
+          "observation": "Recipe tiles retain the image over title and metadata. On the wider device there are more columns and a broader photographic lead."
+        }
+      ],
+      "sha256": "dd2653b735705aaca1f9797e30bab4881604a8c89b99cb2d880ee5b42822caba"
+    },
+    {
+      "record_id": "airbnb-2016-listing-chat",
+      "artifact_id": "airbnb-2016",
+      "title": "Airbnb",
+      "creator": "Airbnb, app maker; Google Design, archive publisher",
+      "edition": "2016 award view. Android app. Build unmarked. Material Design Awards 2016.",
+      "source_url": "https://design.google/library/material-design-awards-2016",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/e8881a10-e2c1-4655-b203-fb3afc26de9e.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Center listing footer and right message screen",
+      "resolution": {
+        "width": 4960,
+        "height": 2790
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2016",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The listing uses a coral booking bar spanning the width. Messaging uses a restrained teal send action and teal bubbles over a white sheet."
+        }
+      ],
+      "sha256": "6db3a2ffe472fadc19380a457117d674458c7f2150655c349fadc26b77db9494"
+    },
+    {
+      "record_id": "kptncook-2018-recipe-favorites",
+      "artifact_id": "kptncook-2018",
+      "title": "KptnCook",
+      "creator": "KptnCook, app maker; Google Design, archive publisher",
+      "edition": "2018 award view. Android app. Build unmarked. Material Design Awards 2018.",
+      "source_url": "https://design.google/library/material-design-awards-2018",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/54197d63-022b-4654-90ef-55c69d96209a.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left recipe step and middle favorites grid",
+      "resolution": {
+        "width": 2000,
+        "height": 1333
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2018",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "The recipe-step bar sits over photography. Favorites uses a solid red-orange header above dark caption blocks and square food images."
+        }
+      ],
+      "sha256": "07dab728136b4cdc42368caa6a107f7069c56d2e5ed08622ccb40087cac7b025"
+    },
+    {
+      "record_id": "lyft-2018-ride-sheet",
+      "artifact_id": "lyft-2018",
+      "title": "Lyft",
+      "creator": "Lyft, app maker; Google Design, archive publisher",
+      "edition": "2018 award view. Android app. Build unmarked. Material Design Awards 2018.",
+      "source_url": "https://design.google/library/material-design-awards-2018",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/cee64075-d9a7-4e1e-a908-8fafeed3afce.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Middle ride tier selection and right driver arrival",
+      "resolution": {
+        "width": 2000,
+        "height": 1333
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2018",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The route remains visible above a white lower sheet. The selected ride tier has a purple boundary and a filled purple Select Shared button. The arrival sheet keeps the map while changing the controls."
+        }
+      ],
+      "sha256": "0d1a66498faed3510680c25bbb1d243153ac093e1401af0ae0cca571de93d2ee"
+    },
+    {
+      "record_id": "simple-habit-2018-activity-picker",
+      "artifact_id": "simple-habit-2018",
+      "title": "Simple Habit Meditation",
+      "creator": "Simple Habit, app maker; Google Design, archive publisher",
+      "edition": "2018 award view. Android app. Build unmarked. Material Design Awards 2018.",
+      "source_url": "https://design.google/library/material-design-awards-2018",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/a39bd60b-0a8f-4c59-af26-9636c136877b.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left goal selection and middle activity picker",
+      "resolution": {
+        "width": 2000,
+        "height": 1333
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2018",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The onboarding image tiles use checkmarks for selected goals. The main view uses a divided teal wheel over a dark blue base, with duration choices and a darker navigation bar below."
+        }
+      ],
+      "sha256": "37cd84dfe4045169c6d8340d35e379bb5c1ec93d69443cfa48cbc36eff1d23fd"
+    },
+    {
+      "record_id": "anchor-2018-cover-editor",
+      "artifact_id": "anchor-2018",
+      "title": "Anchor",
+      "creator": "Anchor, app maker; Google Design, archive publisher",
+      "edition": "2018 award view. Android app. Build unmarked. Material Design Awards 2018.",
+      "source_url": "https://design.google/library/material-design-awards-2018",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/916c3943-5df1-4662-a7b8-979406296bcb.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left Add text editor and middle publishing view",
+      "resolution": {
+        "width": 2000,
+        "height": 1333
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-awards-2018",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A white Center choice stands against outlined Top and Bottom on purple. Publishing uses white episode rows on a dark canvas with a purple circular add action."
+        }
+      ],
+      "sha256": "a6360a2cde1f6a4e27b274044c2ed18338844129e2944f632fd3bfdbd7f5202b"
+    },
+    {
+      "record_id": "photos-dark-2019-photos-grid",
+      "artifact_id": "photos-dark-2019",
+      "title": "Google Photos dark theme",
+      "creator": "Google Photos team, app maker; Google Design, archive publisher",
+      "edition": "2019 case study. Android app. Build unmarked. Into the Dark, Imagery.",
+      "source_url": "https://design.google/library/material-design-dark-theme",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/3876cc71-8f66-44c0-9932-3829e53bc6b9.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left grid and lower navigation, right search surface",
+      "resolution": {
+        "width": 720,
+        "height": 1154
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-dark-theme",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Near-black and charcoal surround the photo grid. The selected tab uses soft blue while adjacent tabs remain gray. Search and individual imagery receive different amounts of surrounding UI."
+        }
+      ],
+      "sha256": "ae1bb512962f7b24dc7c0541c8dd906bce777221fdf8d45e990ac58f514219b6"
+    },
+    {
+      "record_id": "calendar-dark-2019-calendar-editorial-loop",
+      "artifact_id": "calendar-dark-2019",
+      "title": "Google Calendar dark theme",
+      "creator": "Google Calendar team, app maker; Google Design, archive publisher",
+      "edition": "2019 case study. Android app. Build unmarked. Into the Dark, Color.",
+      "source_url": "https://design.google/library/material-design-dark-theme",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/57bafb44-00fa-45b6-a5c2-098d04594331.799a99c1196c2fd4.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "media_mime": "image/gif",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "0.0–4.0 s, agenda, split calendar and month views in the source animation",
+      "resolution": {
+        "width": 1300,
+        "height": 1201
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-dark-theme",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Green and blue event rectangles carry labels and times against charcoal. The media pans whole screens side by side, so the pan is an editorial comparison and establishes no Calendar navigation behavior."
+        }
+      ],
+      "timestamps": [
+        "0.0–4.0 s"
+      ],
+      "playback_conditions": "Source GIF timeline, inspected sequential decoded frames at 0.5 s intervals. The apparent movement is an editorial pan.",
+      "sha256": "2748fddb7d87d55f83242457ab4edaa751af1bd6ae40eb6404672d1b88eada99"
+    },
+    {
+      "record_id": "news-dark-2019-briefing-scroll",
+      "artifact_id": "news-dark-2019",
+      "title": "Google News dark theme",
+      "creator": "Google News team, app maker; Google Design, archive publisher",
+      "edition": "2019 case study. Android app. Build unmarked. Into the Dark, Content.",
+      "source_url": "https://design.google/library/material-design-dark-theme",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/8735903e-39f0-4b7f-8d9b-c2b592790da8.799a99c1196c2fd4.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "media_mime": "image/gif",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "0.0–2.0 s, Amy’s briefing and feed below headline 1",
+      "resolution": {
+        "width": 960,
+        "height": 1757
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-dark-theme",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Lower thumbnails align to headlines atop a continuous charcoal feed separated by fine lines. The source illustrates the scroll while keeping the shell tones stable."
+        }
+      ],
+      "timestamps": [
+        "0.0–2.0 s"
+      ],
+      "playback_conditions": "Source GIF timeline, inspected sequential decoded frames at 0.5 s intervals. Publisher demonstration.",
+      "sha256": "be7756c8b9fd881ebd1420e8ce6d79945fb3c022a9385311989d74ff19878f09"
+    },
+    {
+      "record_id": "auto-dark-2019-navigation-strip",
+      "artifact_id": "auto-dark-2019",
+      "title": "Android Auto dark theme",
+      "creator": "Android Auto team, product maker; Google Design, archive publisher",
+      "edition": "2019 case study. In-car display. Build unmarked. Into the Dark, Hierarchy.",
+      "source_url": "https://design.google/library/material-design-dark-theme",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/d8b714e6-e53d-40e1-abc5-cb059a455388.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left column, audio, notifications and app launcher",
+      "resolution": {
+        "width": 720,
+        "height": 1154
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, archive publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/material-design-dark-theme",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette",
+            "spatial"
+          ],
+          "observation": "A dark navigation strip persists below different views. The selected launcher icon has a bright blue outline. Shallow, large touch regions replace a deep stack of panels."
+        }
+      ],
+      "sha256": "fe5aa9fca3f111abdb7dec5d6a161196176271fd38640c8a3cc9997563e7bcd1"
+    },
+    {
+      "record_id": "android-12-pixel-privacy-playback",
+      "artifact_id": "android-12-pixel",
+      "title": "Android 12 on Google Pixel",
+      "creator": "Android team, OS maker; The Keyword, publisher",
+      "edition": "19 October 2021 launch. Android 12 for Pixel 3 and above during initial rollout.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Privacy_Dashboard_Animation_2.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "media_mime": "image/png",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "2.5–3.5 s privacy overview to Location usage; 5.0–6.0 s usage scroll",
+      "resolution": {
+        "width": 980,
+        "height": 620
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The overview ring gives way to a Location usage list on the same cream field. The sequence changes the content inside a stationary phone view, and the settled view can then scroll."
+        }
+      ],
+      "timestamps": [
+        "2.5–3.5 s; 5.0–6.0 s"
+      ],
+      "playback_conditions": "Native GIF loop replayed in Chrome at normal speed. Positions checked using file frame delays. Publisher demonstration.",
+      "sha256": "bf2fcce35d683a783f6a0d2103c3c6902de19185146dfdb63c89d15b3ac48224"
+    },
+    {
+      "record_id": "android-12-pixel-system-palette",
+      "artifact_id": "android-12-pixel",
+      "title": "Android 12 on Google Pixel",
+      "creator": "Android team, OS maker; The Keyword, publisher",
+      "edition": "19 October 2021 launch. Android 12 for Pixel 3 and above during initial rollout.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Material_Surfaces.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/jpeg",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Four devices, lock screen, home, Quick Settings and timer",
+      "resolution": {
+        "width": 8000,
+        "height": 4670
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type"
+          ],
+          "observation": "Mint recurs in the lock-screen numerals, active tiles and timer controls. Inactive tiles stay dark gray and the timer ring has its own lighter steps."
+        }
+      ],
+      "duplicate_of": "android-12-pixel-privacy-playback",
+      "sha256": "8bd3c5b84b92265d290dc0f2a69ccf8761d91f09d84580ea79eea7efe291dff1"
+    },
+    {
+      "record_id": "android-12-pixel-launcher-variants",
+      "artifact_id": "android-12-pixel",
+      "title": "Android 12 on Google Pixel",
+      "creator": "Android team, OS maker; The Keyword, publisher",
+      "edition": "19 October 2021 launch. Android 12 for Pixel 3 and above during initial rollout.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Widget_Overview_Raven.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Three phones over one floral wallpaper",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Multiple widget sizes share pale yellow-green tones and dark foreground accents. Clock, map actions and email list use different proportions."
+        }
+      ],
+      "duplicate_of": "android-12-pixel-privacy-playback",
+      "sha256": "a5954c73622d95f727d65ef967f3dbb40861aa1987215d7248594c7ae4d0b653"
+    },
+    {
+      "record_id": "drive-widget-2021-resize-playback",
+      "artifact_id": "drive-widget-2021",
+      "title": "Google Drive Android widget",
+      "creator": "Google Drive team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Drive-Resize.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "media_mime": "image/png",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "0.0–6.3 s, outline handles and changes of widget form",
+      "resolution": {
+        "width": 980,
+        "height": 620
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion"
+          ],
+          "observation": "Against fixed wallpaper the small pill at 0–1.0 s becomes a strip with search and camera by 1.53 s, then a lobed cluster by 3.57 s. By 5.61 s it is a pill again. Drive identity and upload action recur while the container and density change."
+        }
+      ],
+      "timestamps": [
+        "0.0–6.3 s"
+      ],
+      "playback_conditions": "Native GIF loop replayed in Chrome at normal speed. Positions checked using file frame delays. Publisher demonstration.",
+      "sha256": "1e360dc82131dde9b8416fd0b07fe8e7ec9a58a0cf918181fcd8637a0a259dc8"
+    },
+    {
+      "record_id": "drive-widget-2021-toolbar-files",
+      "artifact_id": "drive-widget-2021",
+      "title": "Google Drive Android widget",
+      "creator": "Google Drive team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Drive-Functionality.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Center, quick toolbar and suggested files",
+      "resolution": {
+        "width": 1200,
+        "height": 562
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Dark desaturated green is shared across forms. The wider list puts content in separate rounded rows with lighter marks and labeled filenames."
+        }
+      ],
+      "duplicate_of": "drive-widget-2021-resize-playback",
+      "sha256": "141cea9afd74d97c3d424db296357607bde153d0dbec27a75dcb6cff1bbfb9ec"
+    },
+    {
+      "record_id": "maps-widget-2021-search-actions",
+      "artifact_id": "maps-widget-2021",
+      "title": "Google Maps Android widget",
+      "creator": "Google Maps team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Maps_J5BfNxl.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Center, search surface and two rows of shortcuts",
+      "resolution": {
+        "width": 1200,
+        "height": 500
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A rounded search strip and six labeled tiles use light steps of the same warm scheme. Search and the common destinations have different shapes."
+        }
+      ],
+      "sha256": "487b47032b48aeaf13c46055d71aeb1e4973aa24a8033fdc46df7a24587866cb"
+    },
+    {
+      "record_id": "keep-widget-2021-list-and-quick-actions",
+      "artifact_id": "keep-widget-2021",
+      "title": "Google Keep Android widgets",
+      "creator": "Google Keep team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget family. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keep_ZLG3LPx.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Middle, list and action cluster",
+      "resolution": {
+        "width": 1200,
+        "height": 500
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A green note list and a clover-shaped shortcut group both keep a light mint add action distinct from surrounding icons."
+        }
+      ],
+      "sha256": "4cec727e3595a059b6f1bc620331a0d9f6ba7c1a964f9b7598f8e3a3eb433daf"
+    },
+    {
+      "record_id": "photos-widget-2021-photo-masks",
+      "artifact_id": "photos-widget-2021",
+      "title": "Google Photos Memories widget",
+      "creator": "Google Photos team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget family. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Photos_PspoORZ.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Center, six photo frames",
+      "resolution": {
+        "width": 1200,
+        "height": 500
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Circle, pill, rounded rectangle and lobed frames define content silhouettes. The images, rather than interface chrome, supply almost all the interior color."
+        }
+      ],
+      "sha256": "7ade3eed6a848f1b4de725329acbda043a428d208ca29bf860fec3f5cabd1e4d"
+    },
+    {
+      "record_id": "ytmusic-widget-2021-player-forms",
+      "artifact_id": "ytmusic-widget-2021",
+      "title": "YouTube Music Android widgets",
+      "creator": "YouTube Music team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget family. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Youtube_Music.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Center, album disk and horizontal player",
+      "resolution": {
+        "width": 1200,
+        "height": 500
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The compact disk form carries detached play and like controls. The larger player places the same actions in a bar above a horizontal strip of album art."
+        }
+      ],
+      "sha256": "c0384cd9cda3307797b843a7c9de6fcdbda08f0bdc1da3b0b2c56cdf5dd694c4"
+    },
+    {
+      "record_id": "fi-widget-2021-data-meter",
+      "artifact_id": "fi-widget-2021",
+      "title": "Google Fi Android widget",
+      "creator": "Google Fi team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Fi.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Center, circular meter",
+      "resolution": {
+        "width": 1200,
+        "height": 500
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "A blue arc wraps the pale circular face. A large usage number, smaller unit and days-left label carry the reading even when the arc’s color is unavailable."
+        }
+      ],
+      "sha256": "cabf152d66ede878aee200af25f0e5e20babd2ee887a64db59087560d25af372"
+    },
+    {
+      "record_id": "clock-widget-2021-analog-shapes",
+      "artifact_id": "clock-widget-2021",
+      "title": "Google Clock Android analog widget",
+      "creator": "Google Clock team, app maker; The Keyword, publisher",
+      "edition": "28 October 2021 launch. Android 12 home-screen widget family. App build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Clock-2.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Three clock faces in the middle",
+      "resolution": {
+        "width": 1200,
+        "height": 608
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/widgets-just-got-better-android-12/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "Two circles and a lobed face use dark hands on cream. Large numerals, a date tile and bare hands vary density across the forms."
+        }
+      ],
+      "sha256": "c575b19e8bb188491a2129ec49c1bf7ee874f118f344792f81d01d7e14c5c871"
+    },
+    {
+      "record_id": "wear-os-6-expressive-intro-playback",
+      "artifact_id": "wear-os-6-expressive",
+      "title": "Wear OS 6 on Google Pixel Watch",
+      "creator": "Android platform team, OS maker; The Keyword, publisher",
+      "edition": "13 May 2025 preview, with later October Pixel Watch rollout. Wear OS 6. Preview build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/material-3-expressive-android-wearos-launch/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Keyword_Wear_Intro_1.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "media_mime": "image/gif",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "0.5–1.5 s watch face into quick settings; 6.5–8.5 s notification scroll",
+      "resolution": {
+        "width": 1080,
+        "height": 608
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/material-3-expressive-android-wearos-launch/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion"
+          ],
+          "observation": "The Quick Settings layer descends over the watch face. In the later notification sequence, central cards show details while neighbors compress toward the circular boundary."
+        }
+      ],
+      "timestamps": [
+        "0.5–1.5 s; 6.5–8.5 s"
+      ],
+      "playback_conditions": "Native GIF loop replayed in Chrome at normal speed. Positions checked using file frame delays. Edited prerelease demonstration.",
+      "sha256": "b1839ca46522053e3e568a4ff2d7a9b4fe4be2c3892d0a10664514a2b0c53c35"
+    },
+    {
+      "record_id": "wear-os-6-expressive-notification-comparison",
+      "artifact_id": "wear-os-6-expressive",
+      "title": "Wear OS 6 on Google Pixel Watch",
+      "creator": "Android platform team, OS maker; The Keyword, publisher",
+      "edition": "13 May 2025 preview, with later October Pixel Watch rollout. Wear OS 6. Preview build unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/material-3-expressive-android-wearos-launch/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Keyword_Wear_Notifications_1.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "media_mime": "image/gif",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "0.0–4.0 s, notification rail left and circular preview right",
+      "resolution": {
+        "width": 1080,
+        "height": 608
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/platforms/android/material-3-expressive-android-wearos-launch/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "At 1.5 s the Calendar card occupies the center of the watch while adjacent cards reduce into its edges. At 3.0 s a broad curved Clear all control fills the lower part of the round screen. The editorial rail on the left is explanatory."
+        }
+      ],
+      "timestamps": [
+        "0.0–4.0 s"
+      ],
+      "playback_conditions": "Source GIF timeline, inspected sequential decoded frames at 0.5 s intervals. Editorial comparison with an on-watch sequence.",
+      "duplicate_of": "wear-os-6-expressive-intro-playback",
+      "sha256": "1af5881d75d13bf0b9775b16c30f622fe0a257ce79e54e8d1d8e5931f240e3d1"
+    },
+    {
+      "record_id": "pixel-2025-shade-phone-shade",
+      "artifact_id": "pixel-2025-shade",
+      "title": "Google Pixel Android 16 shade and lock screen",
+      "creator": "Pixel team, OS integrator; The Keyword, publisher",
+      "edition": "3 September 2025 Pixel Drop, Material 3 Expressive. Pixel 9 Pro and Pixel Tablet.",
+      "source_url": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Pixel_9_Pro_Material-Expressive_02.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Phone, Wi-Fi tile and open stack of notifications",
+      "resolution": {
+        "width": 523,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "The largest active tile is lavender while neighboring controls sit on darker tonal containers. The expanded message has text actions and its card edges are distinct from the groups around it."
+        }
+      ],
+      "sha256": "741655828c3c15aed3beccf2912fb4574e91ae8af771d6e99f82de45953169d2"
+    },
+    {
+      "record_id": "pixel-2025-shade-tablet-shade",
+      "artifact_id": "pixel-2025-shade",
+      "title": "Google Pixel Android 16 shade and lock screen",
+      "creator": "Pixel team, OS integrator; The Keyword, publisher",
+      "edition": "3 September 2025 Pixel Drop, Material 3 Expressive. Pixel 9 Pro and Pixel Tablet.",
+      "source_url": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Pixel_Tablet_Material-Expressive_04.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Tablet quick settings left and notification pane right",
+      "resolution": {
+        "width": 1701,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two broad panes keep toggles and notifications side by side. The softened backdrop remains visible around the light yellow-green containers."
+        }
+      ],
+      "duplicate_of": "pixel-2025-shade-phone-shade",
+      "sha256": "2481c57b00cb19f10414d7b4d3cb399a41a2d9a63e0e9b9bd4cd54e8b06e482c"
+    },
+    {
+      "record_id": "pixel-2025-shade-lock-screen",
+      "artifact_id": "pixel-2025-shade",
+      "title": "Google Pixel Android 16 shade and lock screen",
+      "creator": "Pixel team, OS integrator; The Keyword, publisher",
+      "edition": "3 September 2025 Pixel Drop, Material 3 Expressive. Pixel 9 Pro and Pixel Tablet.",
+      "source_url": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Pixel_9_Pro_Material-Expressive_03.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Pixel 9 Pro lock screen, clock and unlock control",
+      "resolution": {
+        "width": 523,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "A pastel display clock sits above a large curved photo mask. The circular unlock control crosses the boundary between the mask and green field."
+        }
+      ],
+      "duplicate_of": "pixel-2025-shade-phone-shade",
+      "sha256": "456a6495d909598b232c0e0e779678f3829b61436e8d9d32d73f1dc3ce3a981f"
+    },
+    {
+      "record_id": "phone-by-google-2025-incoming-call",
+      "artifact_id": "phone-by-google-2025",
+      "title": "Phone by Google calling card on Pixel",
+      "creator": "Phone by Google and Pixel teams, app and integration makers; The Keyword, publisher",
+      "edition": "September 2025 Pixel Drop. Android 16 on Pixel 9 Pro, version unmarked.",
+      "source_url": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Pixel_9_Pro_Material-Expressive_01.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Phone, large caller name and call response region",
+      "resolution": {
+        "width": 523,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "The Keyword, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://blog.google/products-and-platforms/devices/pixel/september-2025-pixel-drop/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "A large peach name sits over a photo. Small labeled white pills and a wide pale translucent response surface are separate from the image."
+        }
+      ],
+      "sha256": "885e1efed68132169840a92cbb21e16d7861dc60a2d60887f88a24894103eeb1"
+    },
+    {
+      "record_id": "fossify-gallery-phone-folders",
+      "artifact_id": "fossify-gallery",
+      "title": "Fossify Gallery",
+      "creator": "Fossify contributors, app makers; F-Droid, listing publisher",
+      "edition": "Current listing accessed December 2026. Android phone and tablet. Screenshot build dates unmarked.",
+      "source_url": "https://f-droid.org/en/packages/org.fossify.gallery/",
+      "media_url": "https://f-droid.org/repo/org.fossify.gallery/en-US/phoneScreenshots/1_en-US.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Phone, search and two-column folder grid",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "F-Droid, listing publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://f-droid.org/en/packages/org.fossify.gallery/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A pale cyan search pill shares a light surface with the surrounding shell. Folder photos stay nearly edge to edge, with text and counts on each tile."
+        }
+      ],
+      "sha256": "959dde863e4e6255d45016f5eef26f5a0d89c541c7f534c707e8223406b26af1"
+    },
+    {
+      "record_id": "fossify-gallery-tablet-folders",
+      "artifact_id": "fossify-gallery",
+      "title": "Fossify Gallery",
+      "creator": "Fossify contributors, app makers; F-Droid, listing publisher",
+      "edition": "Current listing accessed December 2026. Android phone and tablet. Screenshot build dates unmarked.",
+      "source_url": "https://f-droid.org/en/packages/org.fossify.gallery/",
+      "media_url": "https://f-droid.org/repo/org.fossify.gallery/en-US/tenInchScreenshots/1_en-US.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Tablet, search and four-column folder grid",
+      "resolution": {
+        "width": 1800,
+        "height": 2880
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "F-Droid, listing publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://f-droid.org/en/packages/org.fossify.gallery/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The search and action strip extends above four columns. Pale lavender is prominent in the strip and absent from the photos."
+        }
+      ],
+      "duplicate_of": "fossify-gallery-phone-folders",
+      "sha256": "060f5727ec710e26bdd2787ccdab22cbc38f0652091c8510addf0ed0e4970c24"
+    },
+    {
+      "record_id": "fossify-gallery-settings",
+      "artifact_id": "fossify-gallery",
+      "title": "Fossify Gallery",
+      "creator": "Fossify contributors, app makers; F-Droid, listing publisher",
+      "edition": "Current listing accessed December 2026. Android phone and tablet. Screenshot build dates unmarked.",
+      "source_url": "https://f-droid.org/en/packages/org.fossify.gallery/",
+      "media_url": "https://f-droid.org/repo/org.fossify.gallery/en-US/phoneScreenshots/4_en-US.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Phone, Color customization and settings groups",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "F-Droid, listing publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://f-droid.org/en/packages/org.fossify.gallery/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "Quiet blue-green section labels and neutral rows support the settings. Outlined checkboxes and preset values carry independent semantics."
+        }
+      ],
+      "duplicate_of": "fossify-gallery-phone-folders",
+      "sha256": "f73b3fd774b9c5d5a046929d779e2c4223f7e901eba866a4f8fbd2534f9e229d"
+    },
+    {
+      "record_id": "material-files-phone-folders",
+      "artifact_id": "material-files",
+      "title": "Material Files",
+      "creator": "Hai Zhang, developer; F-Droid, listing publisher",
+      "edition": "Listing accessed December 2026. Android phone and tablet. Screenshots undated; adjacent release history records a Material 2 theme.",
+      "source_url": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
+      "media_url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/1.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Phone, file breadcrumb and round action control",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "F-Droid, listing publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The directory names align below a breadcrumb. A blue circular add action floats away from the monochrome rows. Exact M2/M3 theme is untagged."
+        }
+      ],
+      "sha256": "5c1c3a4c47b4f2b41fca882139a7feed076445a6a025980a2b56fce2378b3b40"
+    },
+    {
+      "record_id": "material-files-tablet-folders",
+      "artifact_id": "material-files",
+      "title": "Material Files",
+      "creator": "Hai Zhang, developer; F-Droid, listing publisher",
+      "edition": "Listing accessed December 2026. Android phone and tablet. Screenshots undated; adjacent release history records a Material 2 theme.",
+      "source_url": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
+      "media_url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/tenInchScreenshots/1.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Tablet, persistent storage rail and directory list",
+      "resolution": {
+        "width": 2560,
+        "height": 1800
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "F-Droid, listing publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A blue selection pill identifies Internal shared storage in a fixed-looking left rail. Folder order and primary add action are recognizable on both device views."
+        }
+      ],
+      "duplicate_of": "material-files-phone-folders",
+      "sha256": "ce85eb7abaaacce7ec5a01f8283a90c3383bdc8c66e18c03bbc1f35a0a742739"
+    },
+    {
+      "record_id": "material-files-settings",
+      "artifact_id": "material-files",
+      "title": "Material Files",
+      "creator": "Hai Zhang, developer; F-Droid, listing publisher",
+      "edition": "Listing accessed December 2026. Android phone and tablet. Screenshots undated; adjacent release history records a Material 2 theme.",
+      "source_url": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
+      "media_url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/4.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Phone, Settings under Interface",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "F-Droid, listing publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://f-droid.org/en/packages/me.zhanghai.android.files/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "motion",
+            "type"
+          ],
+          "observation": "The text labels include Theme color, Night mode and File list animation. The frame shows an enabled animation choice, with behavior unavailable."
+        }
+      ],
+      "duplicate_of": "material-files-phone-folders",
+      "sha256": "88cf14fe5372f77ffcecc85efa2158b7889b0967f32d4d9f335ae7c74b9f344c"
+    },
+    {
+      "record_id": "workspace-docs-2023-doc-comments",
+      "artifact_id": "workspace-docs-2023",
+      "title": "Google Docs web refresh",
+      "creator": "Google Workspace team, app maker and publisher",
+      "edition": "6 March 2023 rollout notice. Desktop web. Build unmarked.",
+      "source_url": "https://workspaceupdates.googleblog.com/2023/03/refreshed-ui-google-drive-docs-sheets-slides.html",
+      "media_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg42ywXZDpzmx_JdYcf9k_lg-001lsKKI81JVkaAYw6EhpuiAx6MfmQ_9e7t9_-ZB8Djk5vuRQeoVzp8ZlXp3P61q-lsaCikzrjuhr0dcWVnC7EZ0gyNqsyTk3UPtLsZSBluUtXnhupiYaIsWxWPFgbiy7sKAtQER5v2d4ZzCaR2lORGrsvXU9qZYj1/s16000/Meeting%20template.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/jpeg",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Toolbar above Team Meeting and comments to the right",
+      "resolution": {
+        "width": 2560,
+        "height": 1600
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Workspace team, app maker and publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://workspaceupdates.googleblog.com/2023/03/refreshed-ui-google-drive-docs-sheets-slides.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "The white document rectangle sits on a near-white field. Comments and rounded toolbar have a pale blue-gray fill, while high-emphasis Share uses a clearer blue."
+        }
+      ],
+      "sha256": "7ae0e3b66eac6b37bef8bf2f9b00e3c4109201ff5e2331d16520b75531968344"
+    },
+    {
+      "record_id": "workspace-drive-2023-drive-grid",
+      "artifact_id": "workspace-drive-2023",
+      "title": "Google Drive web refresh",
+      "creator": "Google Workspace team, app maker and publisher",
+      "edition": "6 March 2023 rollout notice. Desktop web. Build unmarked.",
+      "source_url": "https://workspaceupdates.googleblog.com/2023/03/refreshed-ui-google-drive-docs-sheets-slides.html",
+      "media_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjo6LavkuHiL8WVfKHzp14QiPdC4tIuk5kaK31vGK-X9YsLMAb_-0pVU7oP1L5jXYxIlnLZUP8YN1uB4ZM75GHdG5s3tt3x6iCNqFuH18MakSOpAr_1Y3jIF-CGmXemFPX8RTeiJW3s9olkIEooU1O-ZwqCK7YPYz19kC-3wcI8OIX4-2wVpOqOl3XY/s16000/filters%20%282%29.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/gif",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Opening frame, My Drive selected rail, Suggested cards and file list",
+      "resolution": {
+        "width": 2082,
+        "height": 1289
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Workspace team, app maker and publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://workspaceupdates.googleblog.com/2023/03/refreshed-ui-google-drive-docs-sheets-slides.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The blue rail selection and light suggested cards establish roles. File rows below use fine separators instead of treating every file as an elevated card."
+        }
+      ],
+      "sha256": "dff0cf8517169bd57c7f93ef0e1db680c816682e0d0c602737899eb9f06527de"
+    },
+    {
+      "record_id": "antennapod-material-3-home",
+      "artifact_id": "antennapod-material-3",
+      "title": "AntennaPod",
+      "creator": "AntennaPod contributors, app makers and metadata publisher; release account credits Freehive for brand update",
+      "edition": "Material 3 adoption documented in 3.0 in 2023; the inspected store images are undated. Android app.",
+      "source_url": "https://github.com/AntennaPod/AntennaPod/blob/develop/README.md",
+      "media_url": "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/00.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Home screen, mini-player and active Home tab",
+      "resolution": {
+        "width": 1120,
+        "height": 1920
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "AntennaPod project, publisher of the linked StoreMetadata screenshot. Individual capture credit unconfirmed.",
+      "rights_source": "https://github.com/AntennaPod/AntennaPod/blob/develop/README.md",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Blue controls attach to album tiles. The player remains above navigation and a pale blue-gray pill differentiates the selected Home role."
+        }
+      ],
+      "sha256": "bd019d2bb69347da8069d9c101e0536438537e5450f28d14ead37487399fc86d"
+    },
+    {
+      "record_id": "antennapod-material-3-subscriptions",
+      "artifact_id": "antennapod-material-3",
+      "title": "AntennaPod",
+      "creator": "AntennaPod contributors, app makers and metadata publisher; release account credits Freehive for brand update",
+      "edition": "Material 3 adoption documented in 3.0 in 2023; the inspected store images are undated. Android app.",
+      "source_url": "https://github.com/AntennaPod/AntennaPod/blob/develop/README.md",
+      "media_url": "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/01.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Subscriptions view and add action",
+      "resolution": {
+        "width": 1120,
+        "height": 1920
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "AntennaPod project, publisher of the linked StoreMetadata screenshot. Individual capture credit unconfirmed.",
+      "rights_source": "https://github.com/AntennaPod/AntennaPod/blob/develop/README.md",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The familiar player and tab strip remain. A rounded-square add button casts a soft shadow over the white subscriptions surface."
+        }
+      ],
+      "duplicate_of": "antennapod-material-3-home",
+      "sha256": "03d09ee0ea6f3b75b652277454747e0b241ade98f85d340c2bb314d818be246a"
+    },
+    {
+      "record_id": "material-1-transform-expand-collapse-specimen",
+      "artifact_id": "material-1-transform",
+      "title": "Material 1 transforming material specimen",
+      "creator": "Google Material team, spec author and publisher",
+      "edition": "Archived first-generation Material guidance, Transforming material. Publication year of this edit unmarked. HTML and WebM.",
+      "source_url": "https://m1.material.io/motion/transforming-material.html",
+      "media_url": "https://storage.googleapis.com/material-io-design/m1/assets/0B14F_FSUCc01SUd3dERyU3hsQWM/rect-01-expandoffset-v6-remapped.webm",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "media_mime": "image/png",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "0.0–3.5 s, Expand and Collapse with width and height timing tracks",
+      "resolution": {
+        "width": 980,
+        "height": 620
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Material team, spec author and publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://m1.material.io/motion/transforming-material.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The published specimen animates an offset between width and height during expansion and reverses their order on collapse. The annotated axes are part of the guidance."
+        }
+      ],
+      "timestamps": [
+        "0.0–3.5 s"
+      ],
+      "playback_conditions": "Original 60 fps WebM replayed in Chrome at 1×. Timeline specimens are illustrated guidance.",
+      "sha256": "21ca5ad5fa60a5e0fa205b839faf1280c139c10af0e272ffaf2066b0ebaf5107"
+    },
+    {
+      "record_id": "expressive-email-concept-email-control",
+      "artifact_id": "expressive-email-concept",
+      "title": "Material 3 Expressive email research comparison",
+      "creator": "Google Material team, study author; Google Design, publisher",
+      "edition": "2025 research mock-up pair. Concept interface illustrations, matched brief.",
+      "source_url": "https://design.google/library/expressive-material-design-google-research",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/14f564f3-4c8f-4fc1-a111-0e78ee2a6b1a.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Comparison, non-expressive mock-up",
+      "resolution": {
+        "width": 3840,
+        "height": 4800
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/expressive-material-design-google-research",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The send icon sits in the same thin toolbar as the attachment and other options."
+        }
+      ],
+      "sha256": "2569b61f66b10f5dbecbf711cf0ff09a209edc920ced9aedda9d93d2b5110db1"
+    },
+    {
+      "record_id": "expressive-email-concept-expressive-study",
+      "artifact_id": "expressive-email-concept",
+      "title": "Material 3 Expressive email research comparison",
+      "creator": "Google Material team, study author; Google Design, publisher",
+      "edition": "2025 research mock-up pair. Concept interface illustrations, matched brief.",
+      "source_url": "https://design.google/library/expressive-material-design-google-research",
+      "media_url": "https://storage.googleapis.com/gd-prod/images/d651bb02-a503-448d-b70e-968ecfaa266c.799a99c1196c2fd4.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "media_mime": "image/webp",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Comparison, M3 Expressive concept mock-up",
+      "resolution": {
+        "width": 3840,
+        "height": 4800
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "reproduction_credit": "Google Design, publisher, publisher-linked reproduction. Individual capture credit unconfirmed.",
+      "rights_source": "https://design.google/library/expressive-material-design-google-research",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Send is a large pink circle separated from a small cluster of editing controls. The adjacent speed badge belongs to the study graphic."
+        }
+      ],
+      "duplicate_of": "expressive-email-concept-email-control",
+      "sha256": "3110fa287b1a9623112c4ffdd279e75a49acbd752d3fa53de91bd1db63e951e0"
+    },
+    {
+      "record_id": "material-1-elevation-text",
+      "artifact_id": "material-1-elevation",
+      "title": "Material 1 elevation and shadows",
+      "creator": "Google, source publisher",
+      "edition": "Archived first-generation guidance. Web document.",
+      "source_url": "https://m1.material.io/material-design/elevation-shadows.html",
+      "media_url": "https://m1.material.io/material-design/elevation-shadows.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Elevation (Android), resting and responsive elevation",
+      "downloaded": false,
+      "generated": false,
+      "handling": "Contextual text only. Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "rights_source": "https://m1.material.io/material-design/elevation-shadows.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial"
+          ],
+          "observation": "The chapter specifies resting and responsive elevation and uses differing shadows to distinguish the planes. The Android example lists 6 dp resting and 12 dp pressed for a FAB."
+        }
+      ]
+    },
+    {
+      "record_id": "material-1-easing-text",
+      "artifact_id": "material-1-easing",
+      "title": "Material 1 duration and easing",
+      "creator": "Google, source publisher",
+      "edition": "Archived first-generation guidance. Web document.",
+      "source_url": "https://m1.material.io/motion/duration-easing.html",
+      "media_url": "https://m1.material.io/motion/duration-easing.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Common durations, Desktop and Standard curve",
+      "downloaded": false,
+      "generated": false,
+      "handling": "Contextual text only. Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "rights_source": "https://m1.material.io/motion/duration-easing.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion"
+          ],
+          "observation": "The chapter gives 150–200 ms for simpler desktop transitions and defines the standard CSS curve as cubic-bezier(0.4, 0, 0.2, 1). It advises adjusting duration to travel and surface change."
+        }
+      ]
+    },
+    {
+      "record_id": "material-eras-text",
+      "artifact_id": "material-eras",
+      "title": "Material Design eras and Material 2 theming",
+      "creator": "Google, source publisher",
+      "edition": "Retrospective interviews with the Material teams. Google Design. Web document.",
+      "source_url": "https://design.google/library/material-design-eras",
+      "media_url": "https://design.google/library/material-design-eras",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Material 1 and Material 2 sections, including the Material Theming discussion",
+      "downloaded": false,
+      "generated": false,
+      "handling": "Contextual text only. Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "rights_source": "https://design.google/library/material-design-eras",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "cultural-markers",
+            "shape"
+          ],
+          "observation": "The makers distinguish 2014’s paper metaphor from the 2018 generation’s modular components and more adaptable branding. The 2018 award record names Material Theming alongside specific product adaptations."
+        }
+      ]
+    },
+    {
+      "record_id": "material-3-compose-text",
+      "artifact_id": "material-3-compose",
+      "title": "Material Design 3 in Compose",
+      "creator": "Google, source publisher",
+      "edition": "Material 3 implementation guidance. Android Developers. Web document.",
+      "source_url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "media_url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Dynamic color schemes, Color usage, Typography, Shapes and Elevation",
+      "downloaded": false,
+      "generated": false,
+      "handling": "Contextual text only. Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "rights_source": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The platform guidance describes Android 12+ dynamic schemes with static fallbacks, role-dependent colors, role-based type and shape scales, and tonal overlays as the main elevation cue in Material 3."
+        }
+      ]
+    },
+    {
+      "record_id": "material-3-motion-scheme-text",
+      "artifact_id": "material-3-motion-scheme",
+      "title": "Material 3 MotionScheme in Compose",
+      "creator": "Google, source publisher",
+      "edition": "Material 3 API reference. Android Developers. Web document.",
+      "source_url": "https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme",
+      "media_url": "https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Standard and expressive schemes and fast/default/slow specs",
+      "downloaded": false,
+      "generated": false,
+      "handling": "Contextual text only. Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "rights_source": "https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "shape"
+          ],
+          "observation": "The reference distinguishes spatial changes from effects such as color, recommends standard motion for recurring utility and expressive motion for prominent interactions."
+        }
+      ]
+    },
+    {
+      "record_id": "wear-os-6-rollout-text",
+      "artifact_id": "wear-os-6-rollout",
+      "title": "October 2025 Pixel Watch update",
+      "creator": "Google, source publisher",
+      "edition": "Google Pixel Watch Community. October 2025 announcement.",
+      "source_url": "https://support.google.com/googlepixelwatch/thread/379145383/google-pixel-watch-update-october-2025?hl=en",
+      "media_url": "https://support.google.com/googlepixelwatch/thread/379145383/google-pixel-watch-update-october-2025?hl=en",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Release note, eligible devices and build numbers",
+      "downloaded": false,
+      "generated": false,
+      "handling": "Contextual text only. Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "rights_source": "https://support.google.com/googlepixelwatch/thread/379145383/google-pixel-watch-update-october-2025?hl=en",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "The release note documents the rollout of Wear OS 6 to eligible Pixel Watches. The May announcement separately identifies Material 3 Expressive for Wear OS 6."
+        }
+      ]
+    },
+    {
+      "record_id": "antennapod-release-3-text",
+      "artifact_id": "antennapod-release-3",
+      "title": "AntennaPod 3.0 release account",
+      "creator": "AntennaPod contributors, source publisher",
+      "edition": "AntennaPod project, release publisher. 2023. PDF.",
+      "source_url": "https://forum.antennapod.org/uploads/short-url/bH4EwPhohn3Att9s3mwE7azI3Tt.pdf#page=1",
+      "media_url": "https://forum.antennapod.org/uploads/short-url/bH4EwPhohn3Att9s3mwE7azI3Tt.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Page 1, design update and Android personalization paragraph",
+      "downloaded": false,
+      "generated": false,
+      "handling": "Contextual text only. Link and analyze only. Permission for display, cropping, download publication and production reuse was unconfirmed on the source page.",
+      "rights_source": "https://forum.antennapod.org/uploads/short-url/bH4EwPhohn3Att9s3mwE7azI3Tt.pdf#page=1",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "The app’s maintainers describe adopting Material Design 3 with Android dynamic color in the 3.0 release."
+        }
+      ]
+    }
+  ]
+}
