@@ -1,0 +1,1052 @@
+{
+  "media": [
+    {
+      "artifact_id": "buenos-valedores",
+      "record_id": "buenos-valedores-munag",
+      "title": "Aquí la Calavera está, Señores, de toditos los buenos valedores",
+      "creator": "Museo Nacional de las Artes Gráficas attributes the catalog record to José Guadalupe Posada",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-040-02291.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-040-02291-1.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "texture",
+            "shape"
+          ],
+          "observation": "The printed heading (distinct from the museum's item label) and short central stanza introduce several vignettes set between narrow columns. A border contains the sheet. The darker lower-left picture and lighter upper scene differ in ink density on this photographed copy. Torn folds and edges are condition evidence."
+        }
+      ]
+    },
+    {
+      "artifact_id": "calaveras-de-ocasion",
+      "record_id": "calaveras-de-ocasion-munag",
+      "title": "Calaveras de ocasión que están fuera del montón",
+      "creator": "Luis Vázquez (name printed at foot); image maker uncredited in the catalog",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-040-02294.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-040-02294-1.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "shape"
+          ],
+          "observation": "The diminutive crossbones emblem sits beside the condensed headline. Three columns of verses are divided by rules; short bold names such as Amalia and Vicente Vela provide internal entry points. The unfilled margins leave room around the dense body. There is no large central illustration."
+        }
+      ]
+    },
+    {
+      "artifact_id": "purgatorio-artistico",
+      "record_id": "purgatorio-artistico-munag",
+      "title": "El purgatorio artístico",
+      "creator": "José Guadalupe Posada, attributed by The Met on another impression; Vanegas Arroyo imprint",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-043-02436.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-043-02436-1.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "shape",
+            "texture"
+          ],
+          "observation": "Tall headline words and small corner engravings sit above a continuous scene of skeletonized trades; in the lower section individual skull-and-tool vignettes punctuate paired rows of short verses in columns. A printed price occupies the bottom band. The horizontal crease belongs to this copy."
+        }
+      ]
+    },
+    {
+      "artifact_id": "periodicos-y-partidos",
+      "record_id": "periodicos-y-partidos-munag",
+      "title": "Hoja de calaveras de periódicos y partidos",
+      "creator": "Imprenta de Antonio Vanegas Arroyo (visible imprint); illustration attribution unresolved",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-043-02437.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-043-02437-1.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "shape"
+          ],
+          "observation": "A boxed offer and small verses occupy the upper field, an action scene fills the center, and an isolated front-facing skull interrupts the lower columns. Repeated smaller ornaments sit inside the printed outer border."
+        }
+      ]
+    },
+    {
+      "artifact_id": "valedore-plate",
+      "record_id": "valedore-plate-munag",
+      "title": "Calavera couple, metal relief plate",
+      "creator": "José Guadalupe Posada, attributed by Museo Nacional de las Artes Gráficas",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-011-00567.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-011-00567-6.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The two faces are cut into distinct areas against hat and bodice shapes. In the upper half the faces read at smaller scale than the hatching on the clothing. Reflected gray values on the metal do not tell us the colors of an impression."
+        }
+      ]
+    },
+    {
+      "artifact_id": "dancers-plate",
+      "record_id": "dancers-plate-munag",
+      "title": "Calavera couple, mounted metal relief plate",
+      "creator": "José Guadalupe Posada, attributed by Museo Nacional de las Artes Gráficas",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-036-01905.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-036-01905-1.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Diagonals between raised arms organize the pair. The broad pleats fan from the body at left while short directional lines separate the figure on the right. The highlight across the block is a photographic reflection."
+        }
+      ]
+    },
+    {
+      "artifact_id": "munag-small-plate-c",
+      "record_id": "munag-small-plate-c-munag",
+      "title": "Mounted relief plate candidate 036-01910",
+      "creator": "José Guadalupe Posada, attributed by Museo Nacional de las Artes Gráficas",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-036-01910.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-036-01910-5.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "200 x 200 complete serving; relief details too small",
+      "observations": []
+    },
+    {
+      "artifact_id": "munag-small-plate-d",
+      "record_id": "munag-small-plate-d-munag",
+      "title": "Mounted relief plate candidate 036-01912",
+      "creator": "José Guadalupe Posada, attributed by Museo Nacional de las Artes Gráficas",
+      "source_url": "https://www.museodeartesgraficas.com/pieza/munag-036-01912.html",
+      "media_url": "https://www.museodeartesgraficas.com/fotos/g/munag-036-01912-2.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "200 x 200 complete serving; relief details too small",
+      "observations": []
+    },
+    {
+      "artifact_id": "purgatorio-artistico",
+      "record_id": "purgatorio-met",
+      "title": "El purgatorio artístico",
+      "creator": "José Guadalupe Posada; The Metropolitan Museum of Art, The Elisha Whittelsey Collection",
+      "source_url": "https://www.metmuseum.org/art/collection/search/746680",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/746680/1659810/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "810 x 1200 source; 513 x 760 full view",
+      "duplicate_of": "purgatorio-artistico-munag",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The headline ornaments, central trades scene and eight lower vignette blocks match the MUNAG design line for line. The image lacks the MUNAG copy's horizontal fold across the center."
+        }
+      ]
+    },
+    {
+      "artifact_id": "en-prueba-de-puro-amor",
+      "record_id": "en-prueba-met",
+      "title": "En prueba de puro amor, disputas de un aguador",
+      "creator": "José Guadalupe Posada (central scene), Manuel Manilla (corner angels), Antonio Vanegas Arroyo (publisher); The Met",
+      "source_url": "https://www.metmuseum.org/art/collection/search/729644",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/729644/1608939/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "913 x 1200 source; 578 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "At the top the largest outlined line names the conceit, with matching angel ornaments at the corners. The exchanged gestures of the two central figures lead into four columns of verse. The blue cast belongs to this digitized sheet rather than a recipe for all calavera printing."
+        }
+      ]
+    },
+    {
+      "artifact_id": "calavera-couple-met",
+      "record_id": "calavera-couple-met-vignette",
+      "title": "Elegantly dressed skeletons arm in arm",
+      "creator": "José Guadalupe Posada; The Metropolitan Museum of Art, Gift of Jean Charlot, 1930",
+      "source_url": "https://www.metmuseum.org/art/collection/search/717597",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/717597/1629023/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "879 x 1078 source; 620 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The top hats, sleeves and linked arms define the pair without lettering in the surviving impression; fine uninked lines distinguish two kinds of cloth from the large solid clothing masses. This pose and clothing differ from the two MUNAG plate designs."
+        }
+      ]
+    },
+    {
+      "artifact_id": "nahual-2024-call",
+      "record_id": "nahual-2024-banner",
+      "title": "VI Tzompantli Gráfico Monumental call",
+      "creator": "Taller de Gráfica Nahual and contributors (installation); Taller de Gráfica Nahual (calls)",
+      "source_url": "https://tallernahual.com/tzompantli-2024/",
+      "media_url": "https://tallernahual.com/wp-content/uploads/2024/07/tzompantli-2024-01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "5208 x 1302 source; 680 x 170 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "shape",
+            "texture"
+          ],
+          "observation": "Black uppercase title fills a very wide yellow field. A skull replaces the O and a horizontal rule traverses the type; the workshop name remains on its own line above the date, whose zero repeats the substitution."
+        }
+      ]
+    },
+    {
+      "artifact_id": "nahual-2025-call",
+      "record_id": "nahual-2025-banner",
+      "title": "VII Tzompantli Gráfico Monumental call",
+      "creator": "Taller de Gráfica Nahual and contributors (installation); Taller de Gráfica Nahual (calls)",
+      "source_url": "https://tallernahual.com/tzompantli-2025/",
+      "media_url": "https://tallernahual.com/wp-content/uploads/2025/07/convocatoria-vii-tzompantli-2025-01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "5198 x 3432 source; 680 x 449 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A taller design retains the skewered O and separate workshop line but adds a red call heading and alternating red and white type on charcoal. Speckles are visible in the graphic; the image alone does not establish its production method."
+        }
+      ]
+    },
+    {
+      "artifact_id": "nahual-wall",
+      "record_id": "nahual-oaxaca-wall",
+      "title": "Tzompantli Gráfico Monumental at Casa de la Ciudad",
+      "creator": "Taller de Gráfica Nahual and contributors (installation); Taller de Gráfica Nahual (calls)",
+      "source_url": "https://tallernahual.com/tzompantli-2024/",
+      "media_url": "https://tallernahual.com/wp-content/uploads/2024/07/casa-de-la-ciudad-oaxaca.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1536 x 2048 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Light gutters maintain equal-looking cells across the cloth field. Both light-on-dark and dark-on-light crania appear, and the lower field bends near the floor without rearranging the grid. The installation is the single counted work; individual contributors are not identifiable in this view."
+        }
+      ]
+    },
+    {
+      "artifact_id": "nahual-wall",
+      "record_id": "nahual-oaxaca-repost",
+      "title": "Casa de la Ciudad wall photograph, alternate upload",
+      "creator": "Taller de Gráfica Nahual and contributors (installation); Taller de Gráfica Nahual (calls)",
+      "source_url": "https://tallernahual.com/tzompantli-2025/",
+      "media_url": "https://tallernahual.com/wp-content/uploads/2023/09/tzompantli-grafico-monumental.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1536 x 2048 source; 570 x 760 full view",
+      "duplicate_of": "nahual-oaxaca-wall",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "The ceiling beams, diagonal framing, tile floor, cloth crease and arrangement match the Casa de la Ciudad photograph. The changed filename and encoding do not identify a new wall."
+        }
+      ]
+    },
+    {
+      "artifact_id": "nahual-san-carlos-display",
+      "record_id": "nahual-san-carlos-wide",
+      "title": "San Carlos presentation view",
+      "creator": "Taller de Gráfica Nahual and contributors (installation); Taller de Gráfica Nahual (calls)",
+      "source_url": "https://tallernahual.com/tzompantli-2024/",
+      "media_url": "https://tallernahual.com/wp-content/uploads/2024/07/tzompantli-grafico-en-academia-de-san-carlos.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1600 x 1066 source; 680 x 453 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "texture"
+          ],
+          "observation": "Several cloth sections hang from the upper balcony as a continuous field at room distance. No single tile becomes a hero. The individual matrix identities and relationship to the Oaxaca edition cannot be resolved at this scale."
+        }
+      ]
+    },
+    {
+      "artifact_id": "mondragon-workshop",
+      "record_id": "mondragon-decorating",
+      "title": "Feria del Alfeñique workshop",
+      "creator": "Arturo Mondragón (workshop leader and cast techniques); Ayuntamiento de Toluca (publisher, photographer unnamed)",
+      "source_url": "https://www2.toluca.gob.mx/comparte-don-arturo-su-conocimiento-y-experiencia-en-el-arte-de-decorar-calaveritas/",
+      "media_url": "https://www2.toluca.gob.mx/wp-content/uploads/2022/11/com-num-493-2022-4.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1280 x 853 source; 680 x 453 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "In the foreground one small white skull is held upright. Small pink spots and green areas accent a pale molded form while another is decorated at the right; the color occupies selected local areas rather than the whole form."
+        }
+      ]
+    },
+    {
+      "artifact_id": "mondragon-workshop",
+      "record_id": "mondragon-finished",
+      "title": "Feria del Alfeñique workshop group frame",
+      "creator": "Arturo Mondragón (workshop leader); Ayuntamiento de Toluca (publisher, photographer unnamed)",
+      "source_url": "https://www2.toluca.gob.mx/comparte-don-arturo-su-conocimiento-y-experiencia-en-el-arte-de-decorar-calaveritas/",
+      "media_url": "https://www2.toluca.gob.mx/wp-content/uploads/2022/11/com-num-493-2022-5.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1280 x 853 source; 680 x 453 full view",
+      "duplicate_of": "mondragon-decorating",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The same workshop participants show the decorated forms in front of the municipal festival sign. The display typography and the scale of the sugar objects belong to different surfaces."
+        }
+      ]
+    },
+    {
+      "artifact_id": "yucatan-offering",
+      "record_id": "janal-pixan-first-photo",
+      "title": "Janal Pixan offering, state gallery first photograph",
+      "creator": "Gobierno del Estado de Yucatán (publisher); photographer and household unidentified",
+      "source_url": "https://www.yucatan.gob.mx/?p=janal_pixan",
+      "media_url": "https://www.yucatan.gob.mx/docs/galerias/janal_pixan/janal_pixan1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "720 x 480 source; 680 x 453 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Food, candles and flowers fill a long leaf-covered surface. Cup openings face the viewer at the front. A participant attends it from the side. No central graphic skull is visible in this view."
+        }
+      ]
+    },
+    {
+      "artifact_id": "decoramec-craneo",
+      "record_id": "decoramec-craneo-catalog",
+      "title": "Tira Papel China Cráneo 1/16 catalog panel",
+      "creator": "Decoramec (publisher and product attribution)",
+      "source_url": "https://www.papelpicadodecoramec.com/catalogos/dia-de-muertos",
+      "media_url": "https://api.papelpicadodecoramec.com/uploads/products/vip/tt4mzeb1nnjovxchwz09.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1802 x 1067 source; 680 x 403 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Colored skull cutouts repeat in strings and as product swatches. An orange price tag and product header retain the power to sell even while the other half depicts a staged ofrenda, whose portrait and makers are unverified."
+        }
+      ]
+    },
+    {
+      "artifact_id": "decoramec-catrina",
+      "record_id": "decoramec-catrina-catalog",
+      "title": "Catrina Nueva catalog panel",
+      "creator": "Decoramec (publisher and product attribution)",
+      "source_url": "https://www.papelpicadodecoramec.com/catalogos/dia-de-muertos",
+      "media_url": "https://api.papelpicadodecoramec.com/uploads/products/vip/aksplh0xe2pgojsiejtp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1802 x 1067 source; 680 x 403 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Purple and orange figures use dense cut patterns above expanded honeycomb skirts. The figures are silhouetted against a staged floral setting, with the separate item name across the top. The composition shows a product usage scene."
+        }
+      ]
+    },
+    {
+      "artifact_id": "decoramec-calabaza",
+      "record_id": "decoramec-calabaza-catalog",
+      "title": "Calabaza Bruja catalog panel",
+      "creator": "Decoramec (publisher and product attribution)",
+      "source_url": "https://www.papelpicadodecoramec.com/catalogos/dia-de-muertos",
+      "media_url": "https://api.papelpicadodecoramec.com/uploads/products/vip/wpezwbhci7mdmn7n8ghr.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1802 x 1067 source; 680 x 403 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Three orange honeycomb jack-o'-lantern variants sit on the same purple seasonal catalog ground. Triangular eyes, zigzag mouths and witch hats identify the item before any account of people, place or dates."
+        }
+      ]
+    },
+    {
+      "artifact_id": "victoria-labels",
+      "record_id": "victoria-bottles",
+      "title": "Victoria Día de los Muertos limited edition bottles",
+      "creator": "AMP Agency and Victoria; The Posada Art Foundation collaboration documented by AMP",
+      "source_url": "https://www.ampagency.com/case-studies/victoria-dia-de-los-muertos",
+      "media_url": "https://www.ampagency.com/wp-content/uploads/2025/09/AWARD_SUBMISSION_0001_Layer-Comp-2-1-1313x978.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1313 x 978 source; 680 x 507 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A Victoria wordmark crowns each red label. Each central calavera raises the branded bottle. Marigolds sit outside the pair and the small attribution ribbon stays below the label's brand-first hierarchy."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-program",
+      "record_id": "taxco-santo000",
+      "title": "El inmortal Santo vs… event program",
+      "creator": "Facultad de Artes y Diseño plantel Taxco and Museo Guillermo Spratling (organizers); designer uncredited",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo000.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "794 x 1219 source; 495 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Blue-to-red headings and banded times order four activities within a pale, perforation-like border. Small skull devices repeat along the bottom near the organizer line. The date, place and performers remain separate from that ornament."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-hammock",
+      "record_id": "taxco-santo-07",
+      "title": "El Santo vs… print Santo_07",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_07.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "719 x 571 source; 680 x 540 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "A hammock arcs across a dark oval between a reclining masked figure and a skeleton. Broad blank ink center and short pale stars distinguish the sky from cut marks on the tree trunks; the image contains no lettering."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-bats",
+      "record_id": "taxco-santo-06",
+      "title": "El Santo vs… print Santo_06",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_06.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "705 x 569 source; 680 x 549 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A skeleton costume reads in pale ribs on solid ink, framed by flat black bat silhouettes and tight sky cuts. The regular rectangular border sits apart from the dense internal texture. Halloween-adjacent motifs occur here in a documented Taxco event."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-laugh",
+      "record_id": "taxco-santo-17",
+      "title": "El Santo vs… print Santo_17",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_17.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "572 x 712 complete source",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A small laughing skeleton appears above the large masked figure. Cut laughter occupies the space just outside the skeleton's head while an explosive white shape directs attention to the larger figure."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-halo",
+      "record_id": "taxco-santo-20",
+      "title": "El Santo vs… print Santo_20",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_20.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "570 x 719 complete source",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "The radiating cut lines center a masked figure and a circular object without a calavera or caption. The technique and event are shared with the other prints, but this frame alone does not identify a calavera image."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-wordmark",
+      "record_id": "taxco-santo-09",
+      "title": "El Santo vs… print Santo_09",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_09.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "715 x 570 source; 680 x 542 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "An upright serif EL and a sweeping Santo occupy a quiet black field to the right of the mask. The word-art relationship supports reading in this impression, while its skull-free design gives a boundary case."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-verse",
+      "record_id": "taxco-santo-19",
+      "title": "El Santo vs… print Santo_19",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_19.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "564 x 726 complete source",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "Dense pale cuts and a large hand-cut word balloon surround the masked figure. There is a small skull-like mark at the lower edge of the pose, but it is subordinate to the wrestler and the exclamation."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-night",
+      "record_id": "taxco-santo-11",
+      "title": "El Santo vs… print Santo_11",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_11.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "570 x 703 complete source",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Sweeping open cuts and uneven lettering occupy the same black plane around the mask. The article supplies the occasion, while the image reads as a wrestler and a title."
+        }
+      ]
+    },
+    {
+      "artifact_id": "taxco-santo-poster-pastiche",
+      "record_id": "taxco-santo-16",
+      "title": "El Santo vs… print Santo_16",
+      "creator": "FAD Taxco students and faculty (series); individual maker uncredited at this gallery position",
+      "source_url": "https://revista925taxco.fad.unam.mx/index.php/6o-taller-de-grafica-movil-el-santo-vs/",
+      "media_url": "https://revista925taxco.fad.unam.mx/wp-content/uploads/2017/11/Santo_16.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "569 x 708 complete source",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "An inset circle and faces frame a masked figure above a stack of carved film-poster lettering. A fictive credit printed in the composition does not identify the printmaker."
+        }
+      ]
+    },
+    {
+      "artifact_id": "tlayudona-skeleton-workshop",
+      "record_id": "tlayudona-impression",
+      "title": "Tlayudona Día de Muertos print workshop",
+      "creator": "Tlayudona (publisher and workshop attribution); individual printmaker and photographer uncredited",
+      "source_url": "https://tlayudona.com.mx/es/experiencias/engraving-and-printmaking-workshop-dia-de-muertos-edition/",
+      "media_url": "https://cdn.sanity.io/images/10wj5x7j/production/5563f61071a3c6e71e1f7ff823eb63869271e080-1200x1600.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An upright impression places a compact black field within broad white margins. The nose hole, ribs and pulled-back lower leg are visible within its inked square. The publisher presents the workshop as a visitor experience."
+        }
+      ]
+    },
+    {
+      "artifact_id": "tlayudona-skeleton-workshop",
+      "record_id": "tlayudona-matrix",
+      "title": "Tlayudona Día de Muertos print workshop",
+      "creator": "Tlayudona (publisher and workshop attribution); individual printmaker and photographer uncredited",
+      "source_url": "https://tlayudona.com.mx/es/experiencias/engraving-and-printmaking-workshop-dia-de-muertos-edition/",
+      "media_url": "https://cdn.sanity.io/images/10wj5x7j/production/cec853515d5832d6878ec5603ac475af15dfd8c6-1200x1600.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 1600 source; 570 x 760 full view",
+      "duplicate_of": "tlayudona-impression",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A roller is held above a matrix. Skull profile, rib arc and leg angle match the finished print after accounting for reversal and orientation. The matrix color is not the intended paper color."
+        }
+      ]
+    },
+    {
+      "artifact_id": "romero-mumedi-crop",
+      "record_id": "romero-crop",
+      "title": "Calaveras MUMEDI project image strip",
+      "creator": "Yoshio Romero (designer; Museo Mexicano del Diseño contest entry by creator's account)",
+      "source_url": "https://www.behance.net/gallery/58929881/Calaveras",
+      "media_url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/34752a58929881.5a0e7b3c9c764.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "resolution": "1200 x 375 source; a complete serving of a detail, not the poster",
+      "observations": []
+    },
+    {
+      "artifact_id": "garbancera-munae-impression",
+      "record_id": "munae-flickr-inaccessible",
+      "title": "Regalo de calaveras, obsequio las garbanceras…",
+      "creator": "José Guadalupe Posada (artist); Museo Nacional de la Estampa (catalog entry)",
+      "source_url": "https://www.flickr.com/photos/188203902@N03/50887969131/",
+      "media_url": "https://live.staticflickr.com/65535/50887969131_63618e23a4.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "observations": []
+    },
+    {
+      "artifact_id": "janitzio-recordando",
+      "record_id": "janitzio-cid-metadata-only",
+      "title": "Recordando, CF/1°/129",
+      "creator": "Mariana Iturriaga Gómez (photographer); Centro de Información y Documentación Alberto Beltrán",
+      "source_url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fototeca/recordando/",
+      "media_url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fototeca/recordando/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Link and analyze only. No display, cropping, download offer or production reuse in AFS.",
+      "observations": []
+    }
+  ]
+}
