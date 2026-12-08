@@ -4,7 +4,7 @@ The starting page is a small web project with two persistent audio preferences. 
 
 The [selective fix pilot](selective-fix.md) follows one listening-room brief from Choose through Apply, Audit, a single numbered fix and a repeat review.
 
-The [Y2K and Early Internet comparison](y2k-early-internet.md) checks which cues Choose, Apply and Audit assign to the settings panel and its Save preferences button.
+The [Y2K and Early Internet comparison](y2k-early-internet.md) checks which cues Choose, Apply and Audit assign to the settings panel and its Save preferences button. The [probe loan-desk trial](y2k-probe.md) compares rendered designs for a new task and tests whether the aesthetic survives without a decorative lens.
 
 The [DTCG JSON export trial](tokens.md) checks the worked example and a machine-readable handoff for this page.
 
@@ -59,5 +59,7 @@ The [Y2K typography comparison](typography.md) covers a separate paired-brief pi
 The [cross-agent comparison](cross-agent.md) includes edits to both the settings page and a separate event schedule, the rendered results and the corresponding developer handoffs.
 
 The [Risograph bracket fit trial](risograph-fit.md) uses a new product brief to check a two-ink design in the browser, with each ink isolated and at narrow widths.
+
+The [88×31 notebook exchange trial](88x31-badge-webring.md) compares badge exchange, ring traversal and the combined keyboard, narrow-screen, large-text and missing-image fallback.
 
 The [Split-Flap dispatch trial](split-flap-dispatch.md) compares two installations on a museum depot board and checks the changed door, an interrupted update, keyboard access and reduced motion.

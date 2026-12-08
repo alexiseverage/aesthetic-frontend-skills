@@ -1,0 +1,1033 @@
+{
+  "media": [
+    {
+      "record_id": "fullerene-capture",
+      "artifact_id": "fullerene",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/fullerene-productions-1998",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/fullerene-productions-1998.png",
+      "title": "Fullerene Productions",
+      "creator": "Fullerene Productions (publisher)",
+      "work_date": "1998",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 1070
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Teal slab, vermilion rules and a band of stacked lime waves wrap the portfolio list. Expanded geometric lettering pairs with molecular nodes and numbered index marks. A technical diagram supplies the visual logic without a metallic shell."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "nrg-capture",
+      "artifact_id": "nrg",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/nrg-1998",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/nrg-1998.png",
+      "title": "NRG.BE",
+      "creator": "NRG.BE (publisher)",
+      "work_date": "1998",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 600
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "type"
+          ],
+          "observation": "A contoured yellow wordmark and rounded tilted tile share a heavy black rim. The two utility labels sit in a gray inset below the logo. A darker crescent on the tile suggests volume without an icy or iridescent palette."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "spice-world-capture",
+      "artifact_id": "spice-world",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/spice-world-1998",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/spice-world-1998.png",
+      "title": "Spice World, The Bridge",
+      "creator": "Spice Girls / Spice World (publisher)",
+      "work_date": "1998",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 1540,
+        "height": 900
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A segmented four-color capsule gives the attractions a common housing. A blueprint-style station rail and orbital lines frame the sectors. Explanatory copy sits in plain columns. The still shows a sideways-scroll instruction and cannot confirm behavior."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "2advanced-v1-capture",
+      "artifact_id": "2advanced-v1",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/2advanced-studios-v1-2000",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2advanced-2000.png",
+      "title": "2Advanced Studios v1",
+      "creator": "Eric Jordan / 2Advanced Studios",
+      "work_date": "2000",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 600
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Two thin strips of squared black navigation enclose a deep blue image field with wire outlines and scan-like streaks. Thin silver separators and spaced capitals establish a technical console, with flat rectangular navigation."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "factory512-capture",
+      "artifact_id": "factory512",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/factory512-2000",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/factory512-2000.png",
+      "title": "Factory512",
+      "creator": "Factory512 (publisher)",
+      "work_date": "2000",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 760
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "type"
+          ],
+          "observation": "The pink concentric and wireframe forms intersect a silvery extruded emblem. A dot-matrix title and boxed Enter link keep the display graphic apart from the action."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "matinee-capture",
+      "artifact_id": "matinee",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/matinee-sound-vision-2000",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/matinee-2000.png",
+      "title": "Matinee Sound & Vision",
+      "creator": "Matinee Sound & Vision (publisher)",
+      "work_date": "2000",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 600
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Four silver capsules diminish along a diagonal across an ice-blue field. Each has a white upper highlight, colored inset and separate soft shadow below. Bright linear tracks cross behind them. Their roles and timing cannot be determined from the still."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "electric-sheep-capture",
+      "artifact_id": "electric-sheep",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/electric-sheep-in-2001",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2001/electric-sheep-2001.png",
+      "title": "Electric Sheep, Spring 2001",
+      "creator": "Patrick S. Farley",
+      "work_date": "2001",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 700
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "An outlined, expanded wordmark and orange reflective sphere sit above a plain set of linked webcomic thumbnails and a browser-style select. A coming-soon note and ordinary text links share the page with the futurist masthead."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "fly-tv-capture",
+      "artifact_id": "fly-tv",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/fly-tv-2001",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/fly-tv-2001.png",
+      "title": "Fly TV",
+      "creator": "Australian Broadcasting Corporation (publisher)",
+      "work_date": "2001",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 880
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Mint, aqua and citrus disks, diagonals and visible arcs organize the graphic field around two columns of legible program listings. Soft inflated headings carry the display style while body links use ordinary underlines."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "futurefarmers-capture",
+      "artifact_id": "futurefarmers",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/future-farmers-2001",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/future-farmers-2001.png",
+      "title": "Future Farmers",
+      "creator": "Futurefarmers (publisher)",
+      "work_date": "2001",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 750
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Pale green cylinders sit next to largely empty white space. Low-key side shading gives them depth, with little mirror sheen. A small outlined Enter box and boxed plugin requirements sit apart from the rendered scene."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "here-and-now-capture",
+      "artifact_id": "here-and-now",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/here-and-now-2001",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/here-and-now-2001.png",
+      "title": "Here and Now, vol. 2.9",
+      "creator": "Fragments of a Hologram Rose, Inc. (publisher)",
+      "work_date": "2001",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 780
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A hot magenta diagonal and square display letters organize a video-community entrance around a black Enter plane. A gray block holds the schedule. The design depends on hard flat polygons, with no shine on the entrance. Museum dating gives the capture year; the footer gives earlier copyright years."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "microsoft-games-capture",
+      "artifact_id": "microsoft-games",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/microsoft-games-2001",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/microsoft-games-2001.png",
+      "title": "Microsoft Games",
+      "creator": "Microsoft (publisher)",
+      "work_date": "2001",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 1050
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Blue and orange continuous tracks visually join rounded nav tabs and the main panels. Headline links remain short, underlined rows on white. The page uses mostly flat color with device-like framing."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "modjo-capture",
+      "artifact_id": "modjo",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/modjo-2001",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/modjo-2001.png",
+      "title": "Modjo discography",
+      "creator": "Modjo Music (publisher)",
+      "work_date": "2001",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 600
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Purple and red rings overlap the disc imagery on a dark warm field. An orbit of short labels sits above the separate track list. This version relies on discs and depth rather than an icy palette."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "identikal-capture",
+      "artifact_id": "identikal",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/identikal-foundry-2002",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/identikal-foundry-2002.png",
+      "title": "Identikal Foundry Online 1.0",
+      "creator": "Identikal Foundry (publisher)",
+      "work_date": "2002",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 700
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Orange and gray compartments with clipped corners contain a specimen and release notes. The specimen uses rounded-letter construction while the small navigation and release text stay conventional. The connective frame is angular and flat."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "swift3d-capture",
+      "artifact_id": "swift3d",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/swift-3d-2002",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/swift-3d-2002.png",
+      "title": "Swift 3D v3 product website",
+      "creator": "Electric Rain (publisher)",
+      "work_date": "2002",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 630
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A lime frame has chamfered outer corners, a dark inset and a soft reflection below. Four products sit on readable light panels inside the rim. The depth comes from the edge, inset and reflected silhouette, not pills."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "electric-sheep-aug-capture",
+      "artifact_id": "electric-sheep",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/electric-sheep-2003",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/electric-sheep-2003.png",
+      "title": "Electric Sheep, August 2003",
+      "creator": "Patrick S. Farley",
+      "work_date": "2003",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "electric-sheep-capture",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 740
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The later masthead trades horizontal bands and a rendered sphere for diagonal lettering, orange hexagons and sharp-tipped story windows. A basic story select and links remain below."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "fluxen-capture",
+      "artifact_id": "fluxen",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/fluxen-2003",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/fluxen-2003.png",
+      "title": "Fluxen, Ego view",
+      "creator": "Sang Han / Fluxen",
+      "work_date": "2003",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 650
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Blush, blue-white and dark red planes cascade diagonally with softly lit edge shading. Rounded cross motifs repeat into the flat black index strip where small, light labels indicate series and works."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "greencapsule-capture",
+      "artifact_id": "greencapsule",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/greencapsule-2003",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/green-capsule-2003.png",
+      "title": "GREENCapsule v0.7",
+      "creator": "GREENCapsule (publisher)",
+      "work_date": "2003",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Numbered magenta buttons, yellow beveled wells and green tendrils frame a personal news feed, affiliations and message form. The author's visible introduction identifies a personal webspace. The same page offers a useful hybrid with publishing conventions."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "radio-disney-capture",
+      "artifact_id": "radio-disney",
+      "source_url": "https://www.webdesignmuseum.org/exhibitions/radio-disney-in-2003",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2003/radio-disney-2003.png",
+      "title": "Radio Disney",
+      "creator": "Disney Online / Radio Disney (publisher)",
+      "work_date": "2003",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": {
+        "width": 830,
+        "height": 760
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Saturated, thick rounded module rims group a codeword field, station selector and poll. The bottom housing contains small icon buttons. Largely flat colored panels with visible nested borders resemble a plastic control surface without chrome."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture, underlying work credited above. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "expansions-period",
+      "artifact_id": "2advanced-v3-expansions",
+      "source_url": "https://www.webdesignmuseum.org/gallery/2advanced-studios-v3-2001",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2advanced-2002.png",
+      "title": "2Advanced Studios V3 Expansions",
+      "creator": "Eric Jordan / 2Advanced Studios",
+      "work_date": "2001",
+      "date_note": "Release 2001 per creator and gallery record. The capture file and visible news point to a 2002 state of that release.",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 830,
+        "height": 700
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Slate-blue rules, condensed technical labels and three small data bays frame a deep view of elevated roadways and clouds. Straight rails and a common grid organize the console as a machine. Early dated news snippets are visible below the hero."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum archival capture. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "expansions-rebuild",
+      "artifact_id": "2advanced-v3-expansions",
+      "source_url": "https://www.ericjordan.com/portfolios/2advanced-v3-rive/",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/fullscreen/2024/2advanced-studios-2024.jpg",
+      "title": "2Advanced Studios V3 Expansions, Rive rebuild",
+      "creator": "Eric Jordan and Tony Novak / 2Advanced Studios",
+      "work_date": "2024",
+      "era": "revival",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "expansions-period",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1280,
+        "height": 870
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The slate-blue roadways scene, faux terminal bars, data bays and condensed label hierarchy persist. The recent archive capture swaps the Flash MX-era feature for Rive and the period equipment items for current community and event links. The creator identifies the modern rebuild as Rive and React."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum capture of the creator-authored recreation. Grouped with the original Expansions design for the count. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "expansions-rebuild-live",
+      "artifact_id": "2advanced-v3-expansions",
+      "source_url": "https://www.ericjordan.com/portfolios/2advanced-v3-rive/",
+      "media_url": "https://v3.2advanced.com/",
+      "title": "2Advanced Studios V3 Expansions, Rive rebuild entry",
+      "creator": "Eric Jordan and Tony Novak / 2Advanced Studios",
+      "work_date": "2024",
+      "era": "revival",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "duplicate",
+      "duplicate_of": "expansions-period",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "states": [
+        "1280 x 720 opening canvas with Enter",
+        "activated opening link",
+        "transmission standby"
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The slate-blue technical entry view recedes on activation and changes to a compact transmission standby message. The main console did not finish loading in this session. Sequence and onset were observed, with timings and easing unmeasured."
+        }
+      ],
+      "handling": "Link-only visual analysis. Creator site, public opening states only. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "sequence-archive",
+      "artifact_id": "2advanced-sequence",
+      "source_url": "https://2advanced.com/sequence/",
+      "media_url": "https://2advanced.com/sequence/",
+      "title": "Sequence, experimental Flash suite",
+      "creator": "Eric Jordan / 2Advanced Studios",
+      "work_date": "2001",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "states": [
+        "1280 x 720; launch, emulated display and close for Quotient, Maneuvers and Integrator"
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "type",
+            "spatial",
+            "shape"
+          ],
+          "observation": "In the restored Quotient, a pale gray playback field changes from left-aligned lines of machine text to centered INIT.SEQUENCE lettering and dark framing bars. Maneuvers swaps in bright bars around disrupted central type. Integrator uses subdued ochre labeling and dense thin horizontal rules. Timing is unmeasured. The Launch and Close controls belong to the modern wrapper."
+        }
+      ],
+      "handling": "Link-only visual analysis. Creator-hosted playback in a modern browser. Treat the three companion scenes as one suite and the emulator wrapper as a viewing aid. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "geocities-westhollywood-capture",
+      "artifact_id": "geocities-westhollywood",
+      "source_url": "https://www.webdesignmuseum.org/gallery/geocities-westhollywood-neighborhood-in-1996",
+      "media_url": "https://www.webdesignmuseum.org/uploaded/exhibitions/geocities-neighborhoods/geocities-westhollywood-neighborhood-1996.png",
+      "title": "GeoCities WestHollywood Neighborhood",
+      "creator": "GeoCities (publisher)",
+      "work_date": "1996",
+      "era": "boundary",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 830,
+        "height": 860
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The title and three district/join buttons are shaded rainbow forms. Their surroundings are a link-heavy neighborhood index: a side list of utilities, centered community announcements, forums and a featured homesteader list. A molded look in one area does not change the page's primary publishing role."
+        }
+      ],
+      "handling": "Link-only visual analysis. Web Design Museum archival capture. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "aibo-ers110-photo",
+      "artifact_id": "sony-aibo-ers110",
+      "source_url": "https://www.moma.org/collection/works/82163",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjIzMDE3NiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=669c7724a928d577",
+      "title": "AIBO entertainment robot ERS-110",
+      "creator": "Hajime Sorayama / Sony Corporation",
+      "work_date": "1999",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 2000,
+        "height": 1909
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Satin-silver segments, visible dark joints and a glossy inset visor make the machinery visible without bright color. Broad curves describe the head and shoulders and dark recesses separate each hinge."
+        }
+      ],
+      "handling": "Link-only visual analysis. Museum of Modern Art collection photograph, accession 1426.2001. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "aibo-ers1000-photo",
+      "artifact_id": "sony-aibo-ers1000",
+      "source_url": "https://www.sony.com/en/SonyInfo/design/gallery/aibo/",
+      "media_url": "https://www.sony.com/en/SonyInfo/design/gallery/img/099_aibo_01.jpg",
+      "title": "aibo entertainment robot ERS-1000",
+      "creator": "Sony Design",
+      "work_date": "2018",
+      "era": "boundary",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1400,
+        "height": 930
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The gray-white body has softer volumes and tightly joined surfaces, with a clear pupil replacing the first model's dark visor appearance. Sony's account describes seeking organic curves and signs of life. A relaunch of a period product can pursue a different aesthetic."
+        }
+      ],
+      "handling": "Link-only visual analysis. Use the linked creator or publisher record. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "apple-cube-web-capture",
+      "artifact_id": "apple-cube-launch-homepage",
+      "source_url": "https://msc-atlc-prod.apple.com/story/250015229",
+      "media_url": "https://appleteacher.apple.com/aws/mopac/public/250001846020/content/8a529544-4c6b-4a5e-b3ad-2d738c5d6642/c03a3e28-d4a3-463a-8f8a-7220d9daea3a.png",
+      "title": "Apple homepage, Power Mac G4 Cube launch",
+      "creator": "Apple Computer (publisher)",
+      "work_date": "2000-08",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 499,
+        "height": 549
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The architecturally square transparent enclosure sits around the silver Cube, with a clear gap underneath it. Plain serif headline, navigation tabs and abundant white space leave the featured hardware as the strongest new-millennium cue. The highest available capture supports the overall relations, with small utility labels soft."
+        }
+      ],
+      "handling": "Link-only visual analysis. Screen capture hosted by Apple Education Community. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "game-boy-color-thf91931",
+      "artifact_id": "nintendo-game-boy-color-atomic-purple",
+      "source_url": "https://www.thehenryford.org/collections/explore/artifact/293051",
+      "media_url": "https://collections-media.thehenryford.org/CollectionImages/_detail/photos/thf91931.jpg",
+      "title": "Game Boy Color (Atomic Purple), boxed",
+      "creator": "Nintendo",
+      "work_date": "1999",
+      "era": "period",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 533,
+        "height": 800
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The purple outer case lets structures around the dark controls show through. The display has a separate, opaque charcoal surround. The box repeats the clear purple unit with large colored display lettering, while the unit uses small labels."
+        }
+      ],
+      "handling": "Link-only visual analysis. The Henry Ford collection photograph THF91931. The museum dates this boxed specimen to 1999; the Game Boy Color line debuted in 1998. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "pocket-transparent-family",
+      "artifact_id": "analogue-pocket-transparent",
+      "source_url": "https://www.analogue.co/editions/pocket-transparent",
+      "media_url": "https://images.analogue.co/le_transparent.c05f9575757fcbdc9980ab8e69803aae.png?w=4000&auto=format&s=2a50994e8de29e56d6c24a06480d1d67",
+      "title": "Analogue Pocket Transparent Limited Editions",
+      "creator": "Analogue",
+      "work_date": "2023",
+      "date_note": "Analogue dates Pocket Transparent to 2023 in its 15 Years chronology.",
+      "era": "revival",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 4000,
+        "height": 3061
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The seven clear and dyed variants keep a dark rectilinear display surround. Saturation gathers at the edges of the highlighted clear shells against black. The campaign deliberately displays the enclosure material with the screen and controls as separate planes."
+        }
+      ],
+      "handling": "Link-only visual analysis. Use the linked creator or publisher record. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "boring-phone-hmd-hero",
+      "artifact_id": "hmd-boring-phone",
+      "source_url": "https://www.hmd.com/en_int/blog/heineken-and-bodega-launch-flip-phone-for-better-nights-out",
+      "media_url": "https://cdn.sanity.io/images/nsyec4mj/production/e826dc9d601b3afa72d6444ff8503f70da70590a-4000x2250.jpg?w=2147&h=1207&auto=format&q=80",
+      "title": "The Boring Phone",
+      "creator": "Heineken and Bodega, produced by Human Mobile Devices",
+      "work_date": "2024-04",
+      "era": "revival",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 2146,
+        "height": 1207
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The photograph shows a flip device as two clear rounded shells. Board detail is visible around the upper monochrome icon display, with a raised directional control and pale segmented keys below. HMD dates the launch and attributes the clear finish and sticker language to an early-2000s reference."
+        }
+      ],
+      "handling": "Link-only visual analysis. Manufacturer campaign photograph. The open device and Camera menu are visible; screenshot does not prove menu behavior. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "sntryc-logotype-cover",
+      "artifact_id": "sntryc-chrome-logotype",
+      "source_url": "https://www.behance.net/gallery/199449185/CHROME-LOGOTYPE-2024-%28-TYPOGRAPHY-Y2K-BUBBLE-METAL-%29",
+      "media_url": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/c83b91199449185.6651b4a8d3343.png",
+      "title": "Chrome Logotype 2024",
+      "creator": "Sntryc.",
+      "work_date": "2024-05-25",
+      "era": "revival",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 2800,
+        "height": 3360
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A dark spined chrome frame uses cold specular edges, tiny cyan spots and a symmetrical opening around a pale condensed serif title. The creator labels this project Y2K and death metal. It demonstrates a dark revival variant of the material idea, far from friendly metallic pills."
+        }
+      ],
+      "handling": "Link-only visual analysis. Creator-posted complete cover artwork. Publication and asset reuse require permission review."
+    },
+    {
+      "record_id": "bulitini-portfolio-live",
+      "artifact_id": "bulitini-portfolio",
+      "source_url": "https://matheusbulitini.com.br/about",
+      "media_url": "https://matheusbulitini.com.br/",
+      "title": "Matheus Bulitini art direction portfolio",
+      "creator": "Matheus Bulitini",
+      "work_date": "2026",
+      "era": "revival",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "states": [
+        "1280 x 720 opening mark and transport UI",
+        "activate Projects",
+        "settled project list with retained player"
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "texture",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A raised green monogram changes surface treatment while a compact player presents a recessed readout and a distinct round transport control. Opening Projects presents an acid-green flat index with large black names. Miniature monitor links and the player stay as constructed elements around the readable index. No transition duration was measured."
+        }
+      ],
+      "handling": "Link-only visual analysis. Use the linked creator or publisher record. Publication and asset reuse require permission review."
+    }
+  ]
+}

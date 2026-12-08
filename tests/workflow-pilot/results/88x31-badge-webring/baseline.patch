@@ -1,0 +1,455 @@
+diff --git a/index.html b/index.html
+index 7d16153..60a5604 100644
+--- a/index.html
++++ b/index.html
+@@ -6 +6 @@
+-  <title>Listening room settings</title>
++  <title>Rain Garden Frame Shop · The Spoke &amp; Spanner Ring</title>
+@@ -8 +7,0 @@
+-  <script src="settings.js" defer></script>
+@@ -10,17 +9,55 @@
+-<body>
+-  <main class="settings-panel" aria-labelledby="settings-title">
+-    <h1 id="settings-title">Listening room settings</h1>
+-    <form>
+-      <label class="setting">
+-        Playback quality
+-        <select name="quality">
+-          <option value="standard">Standard</option>
+-          <option value="high">High</option>
+-        </select>
+-      </label>
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
+-      </label>
+-      <button class="save-button" type="submit">Save preferences</button>
+-      <output aria-live="polite"></output>
+-    </form>
++<body class="rain">
++  <main class="exchange">
++    <header class="masthead">
++      <p class="ring-title">The Spoke &amp; Spanner Ring</p>
++      <p class="ring-description">An exchange of independent bicycle repair notebooks</p>
++    </header>
++
++    <article class="notebook" aria-labelledby="notebook-title">
++      <div class="notebook-copy">
++        <p class="specialty">Steel frame work</p>
++        <h1 id="notebook-title">Rain Garden Frame Shop</h1>
++        <p class="repair-line">Steel frame repairs, from rusted dropouts to seized seatposts.</p>
++      </div>
++      <div class="drawing">
++        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOAAAACACAYAAAAS2WW7AAAGDUlEQVR42u3d3a3cNhCGYWmxZaSFVJEmgvThKtJHkiZchZEOfJMq7CsBG0FaUVqKP8PnBXxh7M85h9Knj8MZDqcJAAAAAAAAAAAAAAAAAAAAvTKf/cCvv/3y4+g9375+nw0totHEvZ/ySwAEmsbDsAH1IECAAAECBECAAAECIEBgkogHpov5MEUZBIjKSWgi3OdpCHBH1cc/f/05/f7Hl/+9vxUhbv3utX43TyZkFd2aVxESIAdExpt2S3BH35HzRo9Ql8wBcepGPxLd4niv77vDBT8RMwdElxxNMUu5YEvx5PAOGOli9OR+KcK7wwWjXe9HzzfGcnPYo1iGVxGdjf88bINMQf/97+8fV6c/OM+3r9/nszvBj95/RUhRZzqP3hxv7ynMBeu64Nb453DM5bpHDTMePT2J3f5xxj7lgbkIL/K1f0R/CqP8+L8K5qoLjrK49owYj6CPBPeeyEZa2Z4jLoubrpYR1Nb47y3GpF6r0dJKz4irciNcxDtd6t1U8Wjl+dMKldEens/eY5HlZllX3xPVdFvObuv7tsb/zMNy1IKKOXKFRu0LWsulci+0fFLtklpJM2rY8IyeICaqe4sWos1COGBhFxzBpaaCRdpXXZADBnXB3ALr0aXuSr4vY8sFbUe6fBOM4lI1HOa1ksXKdeANucvFXU9v7hLXyKI6GwaYhgZ3wNcLu3ZBguprv+aILjhH3jC6/L+mwEa4oVLdjQsGc8CjuOK1P0lOESp1k5YgwCltKTzlZiCocuWBFmOmOC0pPk0hRN9rVmuqnbIFqXZ7CwIs4H5H77W1qc2H5kjX5RHd/bYEuRYhIZZzwRybdQkwsY/H679aZVApIuSGXJAD3uB+KSI0JeWCk1XQ+9zvdeVtrzrmdYVUo99+dpScbZfIAStduPUTNyUuJJP812jPBc9819mwpkQYNOQq6NlKinXKgQjvr4hJnVKmTkP3DlXZ+9dDXPm4Kw5YBiBXri3X4BFhvROUtho3XXGwdyLbE2erq95zL738c9cRHt0wNoteezCeHcszh7/kfpC3cF0fozYr4oRlxffJTChnxVKqe3LAQg2YOGH9KeeWK2112T77cO7hej1H79J8lKaQoigT72019H332Vzv4YCNtB/khPfHezlitCuialmID2cUiAlbiveOxHflu1P70hDgVPa4YyLMl9+7kmI441Q5ZlMtivDB/YiwRn4PhXrCXH1y1e4fMnpMWCLeS3VAJ+QWtv0WnOWsE0Zyw9LxXi8rlt1OQT+Ze9fsnjXinsJS8Z4jywrHgKkibO0mHmlPoXgv+CLMIsLUm7SV3pFHIux9cWZ9TfZcj/gCrIK+y8m0fONG3VNYI95DA2mIoylpi52To+0pbC3eI8CKIuxp2hZBhOK9ydkQKdOglvNtPeYKa+T3WqiC4YDTOB3AWnXCluO9rWPMai5EDSvA3k7N6UWEPcd7rRZShxBghIFtXYTiPTFgszWfkWPCVuO9WrHg3udrlsE9uF9MJ+w9v7fXgvBKrLZ8psVWhTP3i+eEvU85S7akqF0EPks9xBJhlHivRFOmFnZgzNwvhgh7jPdqblFqZfvTQ+zX/57CqPWcr7nBnAe6tLT3cOZ+bTlh7g7fEVIMa/F92mGhpbGYW439em62+qlQrpweNEJ+b29lNNf7hxPgWfHlbHHXswgjxnslwpcWx2Huyf1qxG61k+PTidK90apaIhzQWc0Brx5H3JJQc8Uk67FI+RuVlE1K0e6ahuWmVdFujcXRYZXvXic+Arx1Hj+SYN/9rWsROreCAJvNBZYQbW7B7sXG72JmwiPAEKKt7bJHC1NbrxMfAQ4r2lyCXcS0FQvu/UwC7J/nNFA52B2CvTL9LOWyIECC7WRVFgQ4hGBTRbte3eSeYkBUKFI4WgUV/xEgChcpyPtNuqKhziEwxMcBocgYBDimEAkPAKJNq7zu9ZZfnyzCAGJAndAwKbIwBfW610NMQYfpBern+/lThES8qSRQURsECOTThlVQQC0oQIAACBAgQAAECEx6wkwnl1ttmcEkzQAAAAAAAAAAAAAAAAAAAIDg/AQz4BIWpUbBjgAAAABJRU5ErkJggg==" width="224" height="128" alt="">
++      </div>
++    </article>
++
++    <nav class="ring-nav" aria-label="Around the ring">
++      <a rel="prev" href="north-wheel-bench.html">
++        <span class="direction"><span aria-hidden="true">←</span> Previous</span>
++        <span>North Wheel Bench</span>
++      </a>
++      <a rel="next" href="library-cargo-bike-workbench.html">
++        <span class="direction">Next <span aria-hidden="true">→</span></span>
++        <span>Library Cargo Bike Workbench</span>
++      </a>
++    </nav>
++
++    <footer class="affiliations">
++      <details open>
++        <summary>Member notebooks</summary>
++        <ol class="member-list" role="list">
++          <li>
++            <a href="north-wheel-bench.html">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABd0lEQVR42u1ZuxGDMAwVnFcgmyRjkJqC6SioKbMCG2QFBkidQneOzvgjW4QzYFVKsH32k/R4MlVzb6EYgAKAZZ4ujsLt8VTovd6fy6LQ9x0A1KUofqVhYCO0YRjzDLveGPW1XSUj6MmtoaovSAfW9FdpCb9JEWWVFzVn8jCMfd/h4dHBP5kR0KhRx/DpyDXK66d0M1afnwssICgExrpWyvFkI47XP7WPiyRTLA2JJzwijqD7DlKxhMZji84V3uBcz+A6GQUhFq71XavRwa7wBnci4oit+AlPLikBF0Ae6uEnTtXc22WeUGKvC5gfRjr35BJbyGpH1RGeAx8XCw9HKA54xkzPo5xzYbNew6VVztxrRNG750XLVJBBZZlRryEJhYaVgmsoznx7Deb+otRnrGrcJxfCHBHEgqM+YyXGn7JDeh/hajR1SxpL12tQXH3dznlhV5aS+4iDKkuVgOVBNWW5syx3lskcAeUDTzF1Di6UW1W+hqN9ATpjRGFc9N3XAAAAAElFTkSuQmCC" width="88" height="31" alt="">
++              <span>North Wheel Bench</span>
++            </a>
++          </li>
++          <li>
++            <a href="index.html" aria-current="page">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABnklEQVR42u1Z3RHCIAxOex2jjqBL1CE893AK9/A6hFP44AJ9cwofuMMYkkAp9iyQhx5yEMnfl4+22Q89VAHoAOBxnwr3wuG468zo+RqL9cLpfAGAthbFpzSIbxbKeLv+Z9jtwfDYSikZgS1nQ9UWCAds+pflCCUv2l9HgA2CmTc/8VPZTvZKY0mnkguaIxIC3ni72mPZsdGP0UuCN7MG78U63bGk04sRneSFcF/ovYbAdTTak5Cyx5PmQ3pHO9ewuYtJxFKVN/u/Xv3xGOFWIC7FaNtIDbNKJGv1IEs6vRjR7If+cZ8MxcYrcHGym0OqMR+KLVm1OWvjeQTpW67lNg835JRIjJDs3GI6RPKI5c0it7uGC58sGks5QtiexDLxkyxzK5F0HJZlrnTXmJUOmO2xLNN1N4tHyjzLMtPfNdyk0A+tB8HLMiWm5C1ynVmmxwgbHMsv9JyUGKEUHKVhe1mcEpU07yNYohVSk8svrHiS7V/e+0VgXojMMprz5sksN90y1+AR9Z0l5PrO8gsjoH7gqdJlAIRJpKlfw428AV8bde7cbDcbAAAAAElFTkSuQmCC" width="88" height="31" alt="">
++              <span>Rain Garden Frame Shop</span>
++              <span class="here">You are here</span>
++            </a>
++          </li>
++          <li>
++            <a href="library-cargo-bike-workbench.html">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABfklEQVR42u1Z2Q2DMAw1KGvQCdqhECzAJF0AqRN0k/6xAZP0I1VqOcHkMJeSCCGjnE7s5+dQdfcGSgFQADBOc+a70D9u6id+3vnuQjsAQF2c4u8aZG8Sy/h6nvPYzcKwbEouFoE1dx5VnSEcOM0/r41g7EKlezuDLMQzzbBa1lVYxl1IG90rGoBWMUJFKxkKjUQT/GlkonCi8vIYgVdvno1gnLix7I5IYkTfDlJR1nYW++hE5vKxi3oHoNbK4PeSox4SL7wwYqMTsGX+nc7TCo/wtQt1aeK8E49gnEoWw86Qa6gcDCEVIzDC24+naTgbkxi8OiBp4IxEZGGSPEKHcachMVW2QRKaTDgC08bJO0g0IW349cTwCLwgojBTFQTauKOPZTknWmKloTyiPtBRgxB31VJ4RIvHCDtB8qla8qAgrs2fPGGoQfSfsYuquzfjNOvLW3sUPLdn1eUCjdflLbPHUtnXSXKNcmdZcg0GI6D84ClFXTSJEi9V+RuuyxcXfH1TZcPR0wAAAABJRU5ErkJggg==" width="88" height="31" alt="">
++              <span>Library Cargo Bike Workbench</span>
++            </a>
++          </li>
++        </ol>
++      </details>
++    </footer>
+diff --git a/library-cargo-bike-workbench.html b/library-cargo-bike-workbench.html
+new file mode 100644
+index 0000000..83ace89
+--- /dev/null
++++ b/library-cargo-bike-workbench.html
+@@ -0,0 +1,66 @@
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>Library Cargo Bike Workbench · The Spoke &amp; Spanner Ring</title>
++  <link rel="stylesheet" href="theme.css">
++</head>
++<body class="library">
++  <main class="exchange">
++    <header class="masthead">
++      <p class="ring-title">The Spoke &amp; Spanner Ring</p>
++      <p class="ring-description">An exchange of independent bicycle repair notebooks</p>
++    </header>
++
++    <article class="notebook" aria-labelledby="notebook-title">
++      <div class="notebook-copy">
++        <p class="specialty">Cargo bike upkeep</p>
++        <h1 id="notebook-title">Library Cargo Bike Workbench</h1>
++        <p class="repair-line">Brake tuning, rack fixes, and upkeep for bikes that haul books.</p>
++      </div>
++      <div class="drawing">
++        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOAAAACACAYAAAAS2WW7AAAE/0lEQVR42u3d4W3bMBCGYUrQGt0gSxXpAp0kC6TIAt2kf7NBBkl/BTAEW5YckuKRzwsUKOA0Vqn7eHc88pgSAAAAAAAAAAAAAAAAAAAAojId/QfPTz8+7/3Mn/ePydCiN5qw/T0PARDoPmbDBpwHAQIECBAgAAIECBAAAQIAAAAAAAAAgDTOcSQgFTwdMNpRNnVAhBctAQJEKARFW3z++3tYSL9+/h4qHOUB0RSvby9JCApACIpxcrlLzzdSGMoDogkuRTdSGLqYlfOgFeNjYzJ6lz0eECBAYEwPSYCQB8oB28pL1jOv/K7s+xg5D1yYwP2QJ4qBmCiEoN2I7/XtJVwY9Pz047NHb9KzhzRj3hBf1NwpokdcC+xaUb5X784DBhfflrcWOssBQ28EvuVZWn3mr79fPveXCOWHPKD8olD4uZ4obnnDyP/XXvPAifjier/UURlo1DxwIb77ed+10C6XQbhxeOx64EJ8L7tXFV/fXop5xt53fogo5IAPi++W8Zw1Y1/L+yL9PAYV4BHx3QovR2uZYCGGAKuEe9fEdynC1rxgsjGbAHuZPY+2QOAFk4I8AeYvN1wzAF4QBFih3HB09uUF5YEEmGnR5Z74eEF5YBqlDrjHkI82+zlS6zvqBS2/1y/I3/o8Yg65RAwr7p1Wz1Fu2DKMXz9/39xvadNzG3YU5T0s0WP5rUHPJT5esC+7GD4HLJUv3dvx/13xyQXr20WOPLDld7JEz+8eOduXe0bkBdu4yHPr97R6LnJuYZD/vH9MX3/2Dv7Wz5cUHy/YbjS0x45aezfzmYN8RHR7Z8KctT51wfPsIpcYWxfhHHmQc9b6eMFY4ts7vq2LcKo9yDmFUKLc8N3vPvqdX79n9POA67EqcUK+tD025QFbEl+JGY8XLLsJu4Qwji7cpJ5WQUvNNKV2udReEbWKOmbriznihtm9tb7Sz8UL5pkwH+3YVqJoHz4HPDP0vJZ/nfU8I12zvNcO9naeu/XucnZKayUfnCOFno8cLSo9qLzg/jLAtf6lWx29S767VibFebSjRWeGWqPmXOtJao8Qe71opqgA1wNWu9b36BI3L3jOHs89Hb1L5m+l7aILD3hmrY8XTNVbLG5dC9fjAd25t05mLdSyeMFy+aEQtGL4mfNo0VnhxuhecMsu9uaHNRcJa0+SS7QLG3Pucsl9aLOHU/Nn1nDX73ev+CJ3Ilgihp7RDG+9O0Yo+vjuoMuJrYdzmHMvF6e4kCQJdXnA/Aa8FmEpj0gsbeesvb4fV1RXMjwliTGvEE+19oLmXAWtHU4QR3xvk9Peai7o8ICVDE7jJoQR4LXd8CXqilsnJkb2KqU20Jd4j9FPmkwR9oL28GyttsUbYexbfjYhqLvvkNQBAQKMvq8uYgg0ovdnFzwgMHZjXluUkq1j7CK/AFvqvdhiI1ZhKLso7gFbNXLiM/6tPdfcq8sXegpFh74d6cyQQ+gpFI1iF1P025HO+i6wi9CNeXPPesTXRz44ml1MrdyQ29rvBbvoSoC174gnvr4WYnq1i6m3lS/CsyIayS7mnuouxKdOGM0upugzH9HxiJHtYuo1H4A8EQBizGA+93nLnyfnAYH+mGyOBgbIKYU4PheCOgHt+31/Cl2IF0oCJ2qDAIF82rAKCmjMCxAgAAIECBAAAQLJBZ3p4HKrYyFIygwAAAAAAAAAAAAAAAAAAADonP8PP3N+DlK1GQAAAABJRU5ErkJggg==" width="224" height="128" alt="">
++      </div>
++    </article>
++
++    <nav class="ring-nav" aria-label="Around the ring">
++      <a rel="prev" href="index.html">
++        <span class="direction"><span aria-hidden="true">←</span> Previous</span>
++        <span>Rain Garden Frame Shop</span>
++      </a>
++      <a rel="next" href="north-wheel-bench.html">
++        <span class="direction">Next <span aria-hidden="true">→</span></span>
++        <span>North Wheel Bench</span>
++      </a>
++    </nav>
++
++    <footer class="affiliations">
++      <details open>
++        <summary>Member notebooks</summary>
++        <ol class="member-list" role="list">
++          <li>
++            <a href="north-wheel-bench.html">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABd0lEQVR42u1ZuxGDMAwVnFcgmyRjkJqC6SioKbMCG2QFBkidQneOzvgjW4QzYFVKsH32k/R4MlVzb6EYgAKAZZ4ujsLt8VTovd6fy6LQ9x0A1KUofqVhYCO0YRjzDLveGPW1XSUj6MmtoaovSAfW9FdpCb9JEWWVFzVn8jCMfd/h4dHBP5kR0KhRx/DpyDXK66d0M1afnwssICgExrpWyvFkI47XP7WPiyRTLA2JJzwijqD7DlKxhMZji84V3uBcz+A6GQUhFq71XavRwa7wBnci4oit+AlPLikBF0Ae6uEnTtXc22WeUGKvC5gfRjr35BJbyGpH1RGeAx8XCw9HKA54xkzPo5xzYbNew6VVztxrRNG750XLVJBBZZlRryEJhYaVgmsoznx7Deb+otRnrGrcJxfCHBHEgqM+YyXGn7JDeh/hajR1SxpL12tQXH3dznlhV5aS+4iDKkuVgOVBNWW5syx3lskcAeUDTzF1Di6UW1W+hqN9ATpjRGFc9N3XAAAAAElFTkSuQmCC" width="88" height="31" alt="">
++              <span>North Wheel Bench</span>
++            </a>
++          </li>
++          <li>
++            <a href="index.html">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABnklEQVR42u1Z3RHCIAxOex2jjqBL1CE893AK9/A6hFP44AJ9cwofuMMYkkAp9iyQhx5yEMnfl4+22Q89VAHoAOBxnwr3wuG468zo+RqL9cLpfAGAthbFpzSIbxbKeLv+Z9jtwfDYSikZgS1nQ9UWCAds+pflCCUv2l9HgA2CmTc/8VPZTvZKY0mnkguaIxIC3ni72mPZsdGP0UuCN7MG78U63bGk04sRneSFcF/ovYbAdTTak5Cyx5PmQ3pHO9ewuYtJxFKVN/u/Xv3xGOFWIC7FaNtIDbNKJGv1IEs6vRjR7If+cZ8MxcYrcHGym0OqMR+KLVm1OWvjeQTpW67lNg835JRIjJDs3GI6RPKI5c0it7uGC58sGks5QtiexDLxkyxzK5F0HJZlrnTXmJUOmO2xLNN1N4tHyjzLMtPfNdyk0A+tB8HLMiWm5C1ynVmmxwgbHMsv9JyUGKEUHKVhe1mcEpU07yNYohVSk8svrHiS7V/e+0VgXojMMprz5sksN90y1+AR9Z0l5PrO8gsjoH7gqdJlAIRJpKlfw428AV8bde7cbDcbAAAAAElFTkSuQmCC" width="88" height="31" alt="">
++              <span>Rain Garden Frame Shop</span>
++            </a>
++          </li>
++          <li>
++            <a href="library-cargo-bike-workbench.html" aria-current="page">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABfklEQVR42u1Z2Q2DMAw1KGvQCdqhECzAJF0AqRN0k/6xAZP0I1VqOcHkMJeSCCGjnE7s5+dQdfcGSgFQADBOc+a70D9u6id+3vnuQjsAQF2c4u8aZG8Sy/h6nvPYzcKwbEouFoE1dx5VnSEcOM0/r41g7EKlezuDLMQzzbBa1lVYxl1IG90rGoBWMUJFKxkKjUQT/GlkonCi8vIYgVdvno1gnLix7I5IYkTfDlJR1nYW++hE5vKxi3oHoNbK4PeSox4SL7wwYqMTsGX+nc7TCo/wtQt1aeK8E49gnEoWw86Qa6gcDCEVIzDC24+naTgbkxi8OiBp4IxEZGGSPEKHcachMVW2QRKaTDgC08bJO0g0IW349cTwCLwgojBTFQTauKOPZTknWmKloTyiPtBRgxB31VJ4RIvHCDtB8qla8qAgrs2fPGGoQfSfsYuquzfjNOvLW3sUPLdn1eUCjdflLbPHUtnXSXKNcmdZcg0GI6D84ClFXTSJEi9V+RuuyxcXfH1TZcPR0wAAAABJRU5ErkJggg==" width="88" height="31" alt="">
++              <span>Library Cargo Bike Workbench</span>
++              <span class="here">You are here</span>
++            </a>
++          </li>
++        </ol>
++      </details>
++    </footer>
++  </main>
++</body>
++</html>
+diff --git a/north-wheel-bench.html b/north-wheel-bench.html
+new file mode 100644
+index 0000000..4759fbb
+--- /dev/null
++++ b/north-wheel-bench.html
+@@ -0,0 +1,66 @@
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>North Wheel Bench · The Spoke &amp; Spanner Ring</title>
++  <link rel="stylesheet" href="theme.css">
++</head>
++<body class="north">
++  <main class="exchange">
++    <header class="masthead">
++      <p class="ring-title">The Spoke &amp; Spanner Ring</p>
++      <p class="ring-description">An exchange of independent bicycle repair notebooks</p>
++    </header>
++
++    <article class="notebook" aria-labelledby="notebook-title">
++      <div class="notebook-copy">
++        <p class="specialty">Wheel &amp; hub work</p>
++        <h1 id="notebook-title">North Wheel Bench</h1>
++        <p class="repair-line">Wheel truing, spoke swaps, and hubs brought back into service.</p>
++      </div>
++      <div class="drawing">
++        <img src="data:image/png;base64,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" width="224" height="128" alt="">
++      </div>
++    </article>
++
++    <nav class="ring-nav" aria-label="Around the ring">
++      <a rel="prev" href="library-cargo-bike-workbench.html">
++        <span class="direction"><span aria-hidden="true">←</span> Previous</span>
++        <span>Library Cargo Bike Workbench</span>
++      </a>
++      <a rel="next" href="index.html">
++        <span class="direction">Next <span aria-hidden="true">→</span></span>
++        <span>Rain Garden Frame Shop</span>
++      </a>
++    </nav>
++
++    <footer class="affiliations">
++      <details open>
++        <summary>Member notebooks</summary>
++        <ol class="member-list" role="list">
++          <li>
++            <a href="north-wheel-bench.html" aria-current="page">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABd0lEQVR42u1ZuxGDMAwVnFcgmyRjkJqC6SioKbMCG2QFBkidQneOzvgjW4QzYFVKsH32k/R4MlVzb6EYgAKAZZ4ujsLt8VTovd6fy6LQ9x0A1KUofqVhYCO0YRjzDLveGPW1XSUj6MmtoaovSAfW9FdpCb9JEWWVFzVn8jCMfd/h4dHBP5kR0KhRx/DpyDXK66d0M1afnwssICgExrpWyvFkI47XP7WPiyRTLA2JJzwijqD7DlKxhMZji84V3uBcz+A6GQUhFq71XavRwa7wBnci4oit+AlPLikBF0Ae6uEnTtXc22WeUGKvC5gfRjr35BJbyGpH1RGeAx8XCw9HKA54xkzPo5xzYbNew6VVztxrRNG750XLVJBBZZlRryEJhYaVgmsoznx7Deb+otRnrGrcJxfCHBHEgqM+YyXGn7JDeh/hajR1SxpL12tQXH3dznlhV5aS+4iDKkuVgOVBNWW5syx3lskcAeUDTzF1Di6UW1W+hqN9ATpjRGFc9N3XAAAAAElFTkSuQmCC" width="88" height="31" alt="">
++              <span>North Wheel Bench</span>
++              <span class="here">You are here</span>
++            </a>
++          </li>
++          <li>
++            <a href="index.html">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABnklEQVR42u1Z3RHCIAxOex2jjqBL1CE893AK9/A6hFP44AJ9cwofuMMYkkAp9iyQhx5yEMnfl4+22Q89VAHoAOBxnwr3wuG468zo+RqL9cLpfAGAthbFpzSIbxbKeLv+Z9jtwfDYSikZgS1nQ9UWCAds+pflCCUv2l9HgA2CmTc/8VPZTvZKY0mnkguaIxIC3ni72mPZsdGP0UuCN7MG78U63bGk04sRneSFcF/ovYbAdTTak5Cyx5PmQ3pHO9ewuYtJxFKVN/u/Xv3xGOFWIC7FaNtIDbNKJGv1IEs6vRjR7If+cZ8MxcYrcHGym0OqMR+KLVm1OWvjeQTpW67lNg835JRIjJDs3GI6RPKI5c0it7uGC58sGks5QtiexDLxkyxzK5F0HJZlrnTXmJUOmO2xLNN1N4tHyjzLMtPfNdyk0A+tB8HLMiWm5C1ynVmmxwgbHMsv9JyUGKEUHKVhe1mcEpU07yNYohVSk8svrHiS7V/e+0VgXojMMprz5sksN90y1+AR9Z0l5PrO8gsjoH7gqdJlAIRJpKlfw428AV8bde7cbDcbAAAAAElFTkSuQmCC" width="88" height="31" alt="">
++              <span>Rain Garden Frame Shop</span>
++            </a>
++          </li>
++          <li>
++            <a href="library-cargo-bike-workbench.html">
++              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAIAAADsqp23AAABfklEQVR42u1Z2Q2DMAw1KGvQCdqhECzAJF0AqRN0k/6xAZP0I1VqOcHkMJeSCCGjnE7s5+dQdfcGSgFQADBOc+a70D9u6id+3vnuQjsAQF2c4u8aZG8Sy/h6nvPYzcKwbEouFoE1dx5VnSEcOM0/r41g7EKlezuDLMQzzbBa1lVYxl1IG90rGoBWMUJFKxkKjUQT/GlkonCi8vIYgVdvno1gnLix7I5IYkTfDlJR1nYW++hE5vKxi3oHoNbK4PeSox4SL7wwYqMTsGX+nc7TCo/wtQt1aeK8E49gnEoWw86Qa6gcDCEVIzDC24+naTgbkxi8OiBp4IxEZGGSPEKHcachMVW2QRKaTDgC08bJO0g0IW349cTwCLwgojBTFQTauKOPZTknWmKloTyiPtBRgxB31VJ4RIvHCDtB8qla8qAgrs2fPGGoQfSfsYuquzfjNOvLW3sUPLdn1eUCjdflLbPHUtnXSXKNcmdZcg0GI6D84ClFXTSJEi9V+RuuyxcXfH1TZcPR0wAAAABJRU5ErkJggg==" width="88" height="31" alt="">
++              <span>Library Cargo Bike Workbench</span>
++            </a>
++          </li>
++        </ol>
++      </details>
++    </footer>
++  </main>
++</body>
++</html>
+diff --git a/theme.css b/theme.css
+index 25d7ff4..3d70d9a 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,6 +2,10 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
+-  --space: 1rem;
++  --canvas: #f4f1e8;
++  --panel: #fffdf5;
++  --ink: #241830;
++  --accent: #4b2872;
++  --edge: #6b5579;
++  --lavender: #eae0fa;
++  --rule: #d2c4dc;
++  --grid: #e3dddc;
++  --space: .5rem;
++  --mono: ui-monospace, "Courier New", monospace;
+@@ -10 +14,3 @@
+-  background: var(--canvas);
++  background: var(--canvas) linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 24px 24px;
++  background-image: linear-gradient(90deg, var(--grid) 1px, transparent 1px),
++    linear-gradient(var(--grid) 1px, transparent 1px);
+@@ -13,5 +19,14 @@
+-body { margin: 0; padding: var(--space); }
+-.settings-panel {
+-  max-width: 28rem;
+-  margin: 8vh auto;
+-  padding: calc(1.5 * var(--space));
++* { box-sizing: border-box; }
++
++body {
++  margin: 0;
++  padding: clamp(.75rem, 4vw, 3.5rem);
++}
++
++.rain { --paper: #d5e9a7; --drawing-ink: #2d431c; --drawing-grid: #b4c983; }
++.north { --paper: #b8d8f5; --drawing-ink: #15354e; --drawing-grid: #96bada; }
++.library { --paper: #ffcbac; --drawing-ink: #632c1d; --drawing-grid: #e9a98a; }
++
++.exchange {
++  max-inline-size: 62rem;
++  margin-inline: auto;
+@@ -19,0 +35,169 @@ body { margin: 0; padding: var(--space); }
++  box-shadow: 4px 4px 0 var(--edge);
++  overflow-wrap: anywhere;
++}
++
++.masthead {
++  padding: 1.25rem clamp(1rem, 4vw, 2.5rem);
++  background: var(--ink);
++  color: var(--panel);
++  border-block-end: 4px solid var(--edge);
++}
++
++.ring-title {
++  margin: 0;
++  font: 700 clamp(1.15rem, 3vw, 1.5rem)/1.25 var(--mono);
++}
++
++.ring-description {
++  margin: .35rem 0 0;
++  color: var(--lavender);
++  font-size: .9rem;
++}
++
++.notebook {
++  display: grid;
++  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
++  align-items: center;
++  gap: clamp(1rem, 4vw, 2.5rem);
++  padding: clamp(1rem, 5vw, 3.5rem) clamp(1rem, 4vw, 2.5rem);
++}
++
++.specialty {
++  display: inline-block;
++  margin: 0 0 .75rem;
++  padding: .25rem .5rem;
++  border: 1px solid currentColor;
++  color: var(--drawing-ink);
++  background: var(--paper);
++  font: 700 .8125rem/1.4 var(--mono);
++  text-transform: uppercase;
++  letter-spacing: .06em;
++}
++
++h1 {
++  margin: 0;
++  font: 700 clamp(2rem, 5vw, 3.75rem)/1.04 Georgia, serif;
++  letter-spacing: -.035em;
++}
++
++.repair-line {
++  max-inline-size: 34ch;
++  margin: 1rem 0 0;
++  font-size: 1.0625rem;
++}
++
++.drawing {
++  display: grid;
++  place-items: center;
++  padding: .5rem;
++  border: 1px solid var(--drawing-ink);
++  background-color: var(--paper);
++  background-image: linear-gradient(90deg, var(--drawing-grid) 1px, transparent 1px),
++    linear-gradient(var(--drawing-grid) 1px, transparent 1px);
++  background-size: 12px 12px;
++}
++
++.drawing img {
++  display: block;
++  inline-size: 100%;
++  block-size: auto;
++  image-rendering: pixelated;
++}
++
++.ring-nav {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  border-block: 1px solid var(--edge);
++  background: var(--lavender);
++}
++
++a {
++  color: var(--accent);
++  text-decoration-thickness: 1px;
++  text-underline-offset: .2em;
++}
++
++.ring-nav a {
++  display: grid;
++  align-content: start;
++  gap: .25rem;
++  padding: 1rem clamp(.75rem, 4vw, 2.5rem);
++}
++
++.ring-nav a + a {
++  border-inline-start: 1px solid var(--edge);
++  text-align: end;
++}
++
++.direction {
++  font: 700 .875rem/1.4 var(--mono);
++  text-transform: uppercase;
++  letter-spacing: .06em;
++}
++
++.affiliations {
++  padding: .75rem clamp(1rem, 4vw, 2.5rem) 1.5rem;
++}
++
++summary {
++  padding: .6rem .25rem;
++  color: var(--accent);
++  font: 700 1rem/1.5 var(--mono);
++  cursor: pointer;
++}
++
++.member-list {
++  display: grid;
++  grid-template-columns: repeat(3, minmax(0, 1fr));
++  gap: var(--space);
++  padding: 0;
++  margin: .25rem 0 0;
++  list-style-type: none;
++}
++
++.member-list a {
++  display: grid;
++  align-content: start;
++  justify-items: start;
++  gap: .375rem;
++  min-block-size: 100%;
++  padding: .625rem;
++  border: 1px solid var(--rule);
++  font-size: .9375rem;
++}
++
++.member-list img {
++  display: block;
++  image-rendering: pixelated;
++}
++
++.member-list [aria-current="page"] {
++  border-color: var(--edge);
++  background: var(--lavender);
++}
++
++.here {
++  color: var(--ink);
++  font: 700 .75rem/1.4 var(--mono);
++}
++
++a:hover, summary:hover { background: #ded0f3; }
++
++a:focus-visible, summary:focus-visible {
++  outline: 3px solid var(--accent);
++  outline-offset: -3px;
++  background: #ded0f3;
++}
++
++@media (max-width: 42rem) {
++  .notebook, .member-list { grid-template-columns: minmax(0, 1fr); }
++  .drawing { max-inline-size: 24rem; }
++}
++
++@media (max-width: 25rem) {
++  .ring-nav { grid-template-columns: minmax(0, 1fr); }
++  .ring-nav a + a {
++    border-inline-start: 0;
++    border-block-start: 1px solid var(--edge);
++    text-align: start;
++  }
+@@ -21,12 +204,0 @@ body { margin: 0; padding: var(--space); }
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
+-form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
+-select, button { font: inherit; }
+-.save-button {
+-  justify-self: start;
+-  border: 1px solid var(--accent);
+-  background: var(--accent);
+-  color: white;
+-  padding: .45rem .9rem;
+-}
+-output { min-height: 1.5em; }
