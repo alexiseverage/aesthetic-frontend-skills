@@ -1525,28 +1525,41 @@
     {
       "record_id": "phantom-theater-official-pov",
       "artifact_id": "kings-island-phantom",
-      "title": "Phantom Theater official POV",
-      "creator": "Kings Island, publisher",
-      "place": "See credited source",
-      "edition": "See listing",
+      "title": "Phantom Theater: Opening Nightmare",
+      "creator": "Sally Dark Rides, designer and producer; Kings Island/Six Flags, operator",
+      "place": "Mason, Ohio",
+      "edition": "Opened 2026",
       "source_form": "Attraction",
       "source_url": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
       "media_url": "https://www.youtube.com/watch?v=uu5QGVvh0ns",
       "media_type": "video",
       "accessed_at": "2026-12-08",
-      "locator": "Public listing accessible; linked Chrome playback surface unavailable.",
-      "inspection": "unavailable",
-      "review_status": "unresolved",
-      "source_verified": false,
-      "detail_legible": false,
+      "locator": "Browser playback at 2×, player time 0:03–0:57, frame canvas 752 × 423 CSS px; sampled about every 3–4 seconds.",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
       "qualifying_example": false,
       "downloaded": false,
       "generated": false,
-      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
-      "rights_source": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "reproduction_credit": "Kings Island, official operator video",
+      "rights_source": "https://www.youtube.com/watch?v=uu5QGVvh0ns",
       "rights_checked": "2026-12-08",
-      "handling": "Discovery link only. Playback unverified and no use cleared.",
-      "observations": []
+      "handling": "Link and analyze only. Playback frames are inspection references. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "palette"
+          ],
+          "observation": "At 0:13–0:16 the red-curtain introduction includes a lit figure and printed posters. At 0:30–0:36 a framed miniature stage stands next to a drawn curtain. The frame at 0:43 isolates a blue door under a warm fanlight, and around 0:50 the stage imagery shifts to a blue figure beside bright organ pipes. These locators show what the camera passes and do not establish when a device triggers."
+        }
+      ],
+      "timestamps": [
+        "0:03–0:57"
+      ],
+      "duplicate_of": "kings-theater-stage"
     },
     {
       "record_id": "trimpers-ride-through-from-the-bibliography",
@@ -1599,6 +1612,84 @@
       "rights_checked": "2026-12-08",
       "handling": "Discovery link only. Playback unverified and no use cleared.",
       "observations": []
+    },
+    {
+      "record_id": "melbourne-pov-2026",
+      "artifact_id": "melbourne-ghost-train",
+      "title": "Luna Park Melbourne Ghost Train",
+      "creator": "Luna Park Melbourne, attraction operator and promotional publisher",
+      "place": "St Kilda, Australia",
+      "edition": "Historic attraction; present site imagery undated",
+      "source_form": "Attraction",
+      "source_url": "https://lunapark.com.au/rides-and-attractions/all-rides/ghost-train/",
+      "media_url": "https://www.youtube.com/watch?v=nN81QfFRN6A",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "Browser playback at 2×, player time 0:13–1:08, frame canvas 752 × 423 CSS px; sampled about every 3–4 seconds.",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Attractions 360°, footage and publication",
+      "rights_source": "https://www.youtube.com/watch?v=nN81QfFRN6A",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Playback frames are inspection references. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The front of the vehicle remains visible in several frames. At 0:17 and 0:21 the passage is dominated by a violet-blue forest with brightly marked eyes. At 0:27 most of the view is dark; at 0:31 a closely spaced row of illuminated forms appears. At 1:02 an amber vignette occupies a small recessed rectangle. These positions anchor the published recording, with no inference about independent lighting triggers."
+        }
+      ],
+      "timestamps": [
+        "0:13–1:08"
+      ],
+      "duplicate_of": "melbourne-prop"
+    },
+    {
+      "record_id": "paultons-operator-pov",
+      "artifact_id": "ghostly-manor-paultons",
+      "title": "Ghostly Manor at Paultons Park",
+      "creator": "Leisure Expert Group, show and set design; Lagotronics, integration; Mack Rides, ride system; Themics, production",
+      "place": "Hampshire, England",
+      "edition": "Opened 2025",
+      "source_form": "Attraction",
+      "source_url": "https://paultonspark.co.uk/youtube/exclusive-on-ride-pov-footage-ghostly-manor",
+      "media_url": "https://www.youtube.com/watch?v=h4xdCsiXqJg",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "Browser playback at 2×, player time 5:30–6:08, frame canvas 752 × 423 CSS px; sampled about every 3–4 seconds.",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Paultons Park, edited operator footage published 2025-05-16",
+      "rights_source": "https://www.youtube.com/watch?v=h4xdCsiXqJg",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Playback frames are inspection references. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "palette"
+          ],
+          "observation": "At 5:34–5:44 blue screens frame seated riders and their devices. At 5:54 the visible field includes a green illuminated window. The edited ride excerpt then shows a vehicle at 5:58, the EXIT sign at 6:01 and a score direction at 6:05. These film locators distinguish scene and exit information. Edits prevent measuring the ride sequence from elapsed clip time."
+        }
+      ],
+      "timestamps": [
+        "5:30–6:08"
+      ],
+      "duplicate_of": "ghostly-storyboard"
     }
   ]
 }
