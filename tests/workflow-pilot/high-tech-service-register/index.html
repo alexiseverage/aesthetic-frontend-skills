@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media room service register</title>
+  <style>
+    :root {
+      --canvas: #e9edf0;
+      --panel: #fdfdfb;
+      --ink: #152528;
+      --edge: #5c6b6f;
+      --scan: #174d80;
+      --audio: #20604d;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    main {
+      max-inline-size: 64rem;
+      margin-inline: auto;
+      padding: clamp(1rem, 4vi, 3rem);
+    }
+
+    h1, h2, h3, p { margin-block: 0; }
+    h1 { font-size: clamp(1.6rem, 4vi, 2.65rem); line-height: 1.1; }
+    h2 { font-size: 1.25rem; }
+    h3 { font-size: 1rem; }
+
+    header {
+      display: grid;
+      gap: .5rem;
+      padding-block-end: 1.25rem;
+      border-block-end: .25rem solid var(--ink);
+    }
+
+    small { font-size: .875rem; }
+
+    fieldset {
+      min-inline-size: 0;
+      margin: 1.25rem 0;
+      border: 1px solid var(--edge);
+      padding: .75rem;
+    }
+
+    legend { font-weight: 700; }
+    .choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      padding: .5rem .75rem;
+      cursor: pointer;
+    }
+
+    input { accent-color: var(--ink); margin: 0; flex-shrink: 0; }
+    input:focus-visible { outline: .18rem solid var(--ink); outline-offset: .18rem; }
+
+    .frame {
+      border: 2px solid var(--ink);
+      display: grid;
+      grid-template-columns: minmax(10rem, 1fr) minmax(0, 2fr);
+      align-items: start;
+      overflow-wrap: anywhere;
+      background: var(--panel);
+    }
+
+    .frame h2, .service, .station { padding: .85rem; }
+
+    .frame h2 {
+      grid-column: 1 / -1;
+      background: var(--ink);
+      color: var(--panel);
+    }
+
+    .service {
+      margin: .75rem;
+      border: 1px solid currentColor;
+      border-inline-start-width: .4rem;
+    }
+
+    .scan { color: var(--scan); }
+    .audio { color: var(--audio); }
+    .service.audio { border-inline-start-style: double; }
+
+    .stations {
+      border-inline-start: 1px solid var(--edge);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .station + .station { border-block-start: 1px solid var(--edge); }
+    .station b { color: var(--ink); }
+    .station p { margin-block-start: .2rem; }
+
+    .selected { display: none; }
+
+    main:has(#scan:checked) .service.scan,
+    main:has(#audio:checked) .service.audio {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    main:has(#scan:checked) .station.scan .selected,
+    main:has(#audio:checked) .station.audio .selected {
+      display: inline;
+    }
+
+    @media (max-width: 42rem) {
+      .frame { grid-template-columns: minmax(0, 1fr); }
+      .stations { border-inline-start: 0; border-block-start: 1px solid var(--edge); }
+    }
+
+    @media (forced-colors: active) {
+      .service, .frame { border-color: CanvasText; }
+      main:has(#scan:checked) .service.scan,
+      main:has(#audio:checked) .service.audio { outline-color: Highlight; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Media room service register</h1>
+      <p>Find which stations share a service before you tell visitors what is available.</p>
+      <small>Demonstration with fictional stations and services</small>
+    </header>
+
+    <fieldset>
+      <legend>Trace a shared service</legend>
+      <div class="choices">
+        <label><input type="radio" name="service" id="scan" checked> Scan sharing</label>
+        <label><input type="radio" name="service" id="audio"> Audio playback</label>
+      </div>
+    </fieldset>
+
+    <section class="frame" aria-labelledby="scan-title">
+      <h2 id="scan-title">Scan sharing</h2>
+      <p class="service scan"><strong>Paused</strong><br>Serves two stations</p>
+      <ul class="stations" role="list">
+        <li class="station scan">
+          <h3>Editing desk</h3>
+          <p><b>Scan sharing paused.</b> Local editing available.</p>
+          <small class="selected">On selected service</small>
+        </li>
+        <li class="station scan">
+          <h3>Large-print and oversize image scan station</h3>
+          <p><b>Scan sharing paused.</b> Local scanning available.</p>
+          <small class="selected">On selected service</small>
+        </li>
+      </ul>
+    </section>
+
+    <section class="frame" aria-labelledby="audio-title">
+      <h2 id="audio-title">Audio playback</h2>
+      <p class="service audio"><strong>Available</strong><br>Serves one station</p>
+      <ul class="stations" role="list">
+        <li class="station audio">
+          <h3>Local history listening booth</h3>
+          <p><b>Audio playback available.</b></p>
+          <small class="selected">On selected service</small>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
