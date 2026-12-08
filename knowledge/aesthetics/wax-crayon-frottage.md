@@ -25,7 +25,7 @@ The visual grammar of rubbing paper over relief with a wax drawing stick. Veins,
 
 ## Direct Media Audit
 
-The 2026-11-30 inspection covers 27 distinct ledger records, including 26 qualifying artifacts and 1 boundary or contextual examples. The qualifying minimum is 10 and the working target of 30 remains open. A document-level URL count collapses these to 5. The artifact count uses identified PDF pages or regions for separately authored works or distinct products in the same source. The [media ledger](wax-crayon-frottage/media-ledger.json) records the inspection mode, provenance and individual observations. Linked imagery remains analytical reference material.
+The 2026-11-30 inspection covers 27 ledger records, including 26 qualifying artifacts and one boundary example. The qualifying minimum is 10 and the working target of 30 remains open. The ledger identifies the individually composed Pelikan works by their panels on a shared page. It records inspection mode, provenance and individual observations. Linked imagery remains analytical reference material. [Media ledger](wax-crayon-frottage/media-ledger.json), [count reconciliation](../../docs/media-count-reconciliation.md#wax-crayon-frottage).
 
 ## Dimension Synthesis
 
@@ -110,3 +110,4 @@ Related dry media can produce relief transfer with a similar visual structure. T
 ## Research Updates
 
 - 2026-11-30. Inspected manufacturer lesson samples, public museum activity sheets and complete individual gallery reproductions. Recorded the gallery's mixed media and the exclusions for text-only pages, duplicate views and other rubbing materials.
+- 2026-12-08. Verified the four distinct frottage examples on Pelikan's printed page 50. The page-level audit yielded 23 works. With the individual panel locators, the checker reproduces 26.

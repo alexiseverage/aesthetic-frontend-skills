@@ -24,7 +24,7 @@ Consumer desktop Internet voice and webcam interfaces from the mid-1990s through
 
 ## Direct Media Audit
 
-The 2026-11-30 inspection covers 17 distinct ledger records, including 13 qualifying artifacts and 4 boundary or contextual examples. The qualifying minimum is 10 and the working target of 30 remains open. A document-level URL count collapses these to 8. The artifact count uses identified PDF pages or regions for separately authored works or distinct products in the same source. The [media ledger](early-desktop-calling/media-ledger.json) records the inspection mode, provenance and individual observations. Linked imagery remains analytical reference material.
+The 2026-11-30 inspection covers 17 ledger records, including 13 qualifying artifacts and 4 boundary or contextual examples. The qualifying minimum is 10 and the working target of 30 remains open. The ledger identifies product screenshots on shared PDF pages by their captions. It records inspection mode, provenance and individual observations. Linked imagery remains analytical reference material. [Media ledger](early-desktop-calling/media-ledger.json), [count reconciliation](../../docs/media-count-reconciliation.md#early-desktop-calling).
 
 ## Dimension Synthesis
 
@@ -99,3 +99,4 @@ Presence links the grammar to desktop instant messengers. A dedicated call windo
 ## Research Updates
 
 - 2026-11-30. Compared Windows and Mac product screenshots, academic demonstrations and period first-hand software captures. Grouped closely related editions unless they had separate product identity and layout.
+- 2026-12-08. Verified the captions and product identities on the Impress, *PC World*, and *Macworld* pages. The page-level audit yielded 11 works. With the product locators, the checker reproduces 13.

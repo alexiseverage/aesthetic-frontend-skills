@@ -40,7 +40,7 @@ Actual analytical downloads were **three PDFs**: the educational art compilation
 
 Original creator-hosted images were opened individually. Book pages were inspected as full published pages. The art compilation was surveyed at full page size, after which selected complete reproductions were inspected individually; smaller multi-work pages received isolated PDF renders where necessary. Unselected grids, thumbnails, quote pages and title pages are not counted. Inspection used 1432 × 1050 full-page renders and useful individual reproductions, not a claim to have examined the original production masters.
 
-Each artwork is identified separately from its container PDF. Page and `viewrect` selectors retain the actual inspected subresource. The stock URL auditor removes PDF fragments and consequently collapses the corpus to 14 URL-level identities, still above the 10-work floor. An audit preserving actual document subresource selectors verifies 30 artwork identities with the same eligibility and duplicate rules. This distinction is disclosed rather than presenting a PDF URL count as an artwork count.
+Each artwork is identified by its attribution and inspected position within the PDF. The ledger supplies named `media_item` locators for separately credited works on shared pages. Page and region selectors identify the inspected views. The checker reproduces 30 qualifying works and groups repeated views of the same work. [Count reconciliation](../../docs/media-count-reconciliation.md#otherworld-domestic).
 
 Motion inspection sampled live playback, not search thumbnails or transcripts alone:
 
@@ -150,3 +150,7 @@ Review method: source-to-claim, identity/duplicate, dimension and nearest-neighb
 ### 2026-11-06
 
 Initial proposal approved before implementation. Expanded from two original concept artworks to the audited 30-work mixed-media corpus, deduplicating reused book artwork, AWN/artbook rain-house reproductions and paired studies. Added actual motion and functional commerce inspection. Canonical promotion retains attribution, scope, confidence, rights and measurement limits; palette/font/timing prescriptions remain contemporary application choices.
+
+### 2026-12-08
+
+Verified the independent credits and compositions on compilation PDF pages 21 and 25 and compared the reused Riddell illustration across the publisher's preview pages. The page-level audit yielded 28 works. With the published work locators, the checker reproduces 30.
