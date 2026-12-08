@@ -6,7 +6,7 @@ last_updated: "2026-11-30"
 source: directly inspected original archival and creator media
 image_count: 26
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Wax relief rubbings", "Wax-crayon texture transfer"]
 ---
 

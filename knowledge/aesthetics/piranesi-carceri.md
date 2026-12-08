@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Art Institute of Chicago, Cleveland Museum of Art, Princeton University Art Museum, Museum Boijmans Van Beuningen, National Gallery of Victoria"
 image_count: 16
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Carceri Imaginary Prisons

@@ -1557,6 +1557,9 @@
       "aliases": [
         "Financial press editorial design",
         "Business newspaper editorial"
+      ],
+      "interfaceTasks": [
+        "Compare values"
       ]
     },
     {
@@ -2083,6 +2086,9 @@
         "Vienna Method of Pictorial Statistics",
         "Wiener Methode der Bildstatistik",
         "International System of Typographic Picture Education"
+      ],
+      "interfaceTasks": [
+        "Compare values"
       ]
     },
     {
@@ -3910,6 +3916,12 @@
       "status": "canonical",
       "aliases": [
         "retrowave"
+      ],
+      "variants": [
+        {
+          "name": "Outrun",
+          "emphasis": "Racing and night driving, with grid-road lines converging on a distant horizon and a stable foreground."
+        }
       ]
     },
     {

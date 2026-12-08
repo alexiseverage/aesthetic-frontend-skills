@@ -79,7 +79,7 @@
     },
     "new_aesthetic": {
       "type": "boolean",
-      "description": "true if this aesthetic is not in the aesthetic-literacy dictionary. Marks it as a candidate for promotion to the dictionary."
+      "description": "Tracks current dictionary membership. Set true for an unpublished candidate with its own slug. Set false when its canonical dictionary entry is published. Research dates, evidence levels and update history are independent of this flag."
     },
     "aliases": {
       "type": "array",

@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Metropolitan Museum of Art, Cleveland Museum of Art, Victoria and Albert Museum, Morgan Library & Museum"
 image_count: 32
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Cylinder Seal Impressions

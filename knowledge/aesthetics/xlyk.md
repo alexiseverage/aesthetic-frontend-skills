@@ -6,7 +6,7 @@ last_updated: "2026-11-30"
 source: unknown
 image_count: 0
 evidence_level: limited
-new_aesthetic: true
+new_aesthetic: false
 aliases: []
 ---
 

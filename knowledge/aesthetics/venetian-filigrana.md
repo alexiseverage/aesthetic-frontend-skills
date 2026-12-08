@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Victoria and Albert Museum, Art Institute of Chicago, Metropolitan Museum of Art, Corning Museum of Glass, The Courtauld"
 image_count: 31
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Venetian Filigrana Glass

@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "Art Institute of Chicago collection records and IIIF images"
 image_count: 31
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Pressed Pattern Glass

@@ -92,7 +92,7 @@ Every aesthetic is a system expressible along 7 formal dimensions. Always charac
 
 Each aesthetic has 2–4 non-negotiable dimensions or properties. Removing them destroys the aesthetic identity even if other dimensions are correct. Always identify non-negotiables explicitly.
 
-Example: Y2K requires metallic/chrome surface + bubbly geometry + acid/iridescent color. Remove any one and it becomes "vaguely retro digital" rather than distinctly Y2K.
+A Y2K control should read as a molded object. Pair an inflated form with reflective chrome or translucent plastic and an icy, acid, or iridescent color.
 
 ### Connotation Layer
 
@@ -162,7 +162,7 @@ Load [EXAMPLES.md](EXAMPLES.md) when uncertain about output format, ideal respon
 
 ## Gotchas
 
-- **Don't reduce an aesthetic to one dimension (usually palette).** A design with Y2K palette but flat surfaces and neutral sans-serif type will not read as Y2K. All 7 dimensions must be addressed, and non-negotiables (e.g., bubbly geometry + metallic surface for Y2K) are as important as palette.
+- **Consider all seven dimensions.** For Y2K, explain how the inflated shape and reflective or translucent material carry the identity even when labels use a plain sans serif.
 - **Don't conflate neighboring aesthetics.** Vaporwave and synthwave share palette adjacency but differ in origin, cultural loading, and formal properties. Conflating them produces a hybrid with neither aesthetic coherence nor cultural clarity.
 - **Keep the requested variant in the brief.** An Outrun request selects Synthwave with its racing and grid-road emphasis. A request for the broader Synthwave aesthetic leaves the choice of scene open. Use the entry's Related / Subsets section for comparison when the requested name has no indexed match.
 - **Don't skip disambiguation for vague descriptors.** "Retro" spans at least 5 distinct aesthetics. Ask one targeted question before producing any design decisions.

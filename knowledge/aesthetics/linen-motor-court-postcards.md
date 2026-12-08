@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "Boston Public Library and Digital Commonwealth postcard collections"
 image_count: 28
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Linen Motor-Court Postcards

@@ -7,7 +7,7 @@ source: primary-source-screenshots + behance
 analyzed: "2026-06-05"
 image_count: 9
 evidence_level: limited
-new_aesthetic: true
+new_aesthetic: false
 aliases: [sibyl-ui, institutional-brutalism, nihon-noir-tech, clinical-brutalism, diegetic-bureaucratic-ui]
 ---
 

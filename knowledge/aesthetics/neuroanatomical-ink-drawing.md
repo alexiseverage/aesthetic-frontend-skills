@@ -7,7 +7,7 @@ source: Simurg CSIC Cajal Legacy; Nobel Foundation; Oxford MRC scholarly reprodu
   MNCN-CSIC
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Neurohistological ink studies
 - Neural ink illustration

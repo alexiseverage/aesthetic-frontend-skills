@@ -7,7 +7,7 @@ source: Rompa; Experia; Worcester Snoezelen; The Sensory Room; NHS trusts; Manch
   Airport; credited room photographers
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Multisensory environments
 - Sensory room interiors

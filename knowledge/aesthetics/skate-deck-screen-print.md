@@ -6,7 +6,7 @@ last_updated: "2026-11-30"
 source: mixed text sources; no downloaded image corpus
 image_count: 0
 evidence_level: limited
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["skateboard deck art", "deck graphics", "spot-color deck print", "skate screen print"]
 ---
 

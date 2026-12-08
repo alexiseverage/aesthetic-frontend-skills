@@ -6,7 +6,7 @@ last_updated: "2026-11-06"
 source: "mixed: original photographer and magazine archives, museum collections, collector print reproductions and licensed label/artist artwork"
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["1970s New York punk graphics", "CBGB-era band graphics", "New York club punk design"]
 ---
 

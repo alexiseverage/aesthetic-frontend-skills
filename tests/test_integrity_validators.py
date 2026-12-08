@@ -126,6 +126,156 @@ def test_validate_skills_rejects_invalid_metadata_shape(tmp_path: Path):
     assert "metadata.hermes.tags must be an array of strings" in result.stdout
 
 
+def test_strict_dictionary_accepts_shipped_y2k_by_itself_and_in_its_catalog():
+    dictionary = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
+    selected = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(dictionary / "y2k.md"))
+    assert selected.returncode == 0, selected.stdout + selected.stderr
+    assert "OK    y2k.md (entry)" in selected.stdout
+    assert "1 full entries checked" in selected.stdout
+
+    catalog = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(dictionary))
+    assert catalog.returncode == 0, catalog.stdout + catalog.stderr
+    assert "OK    y2k.md (entry)" in catalog.stdout
+    assert "OK    early-internet.md (entry)" in catalog.stdout
+
+
+@pytest.mark.parametrize("problem", ["collision", "missing reference"])
+def test_strict_dictionary_reports_selected_entry_problem(tmp_path: Path, problem: str):
+    aliases = "[Shared Name]" if problem == "collision" else "[]"
+    subsets = "[unknown]" if problem == "missing reference" else "[]"
+    selected = write_dictionary_entry(
+        tmp_path, "selected.md",
+        f"slug: selected\nlabel: Selected\nfamily: test\nera: modern\naliases: {aliases}\n"
+        f"status: canonical\nevidence_level: standard\nrelated: [sibling]\nsubsets: {subsets}\n",
+        VALID_DICTIONARY_BODY + "\n## Scope\n## 7-Dimension Profile\n## Related / Subsets\n"
+        "## Frontend / UI Guidance\n## CSS Translation\n## Typography / Fonts\n"
+        "## Cultural / Ethical Notes\n## Anti-Patterns\n",
+    )
+    write_dictionary_entry(
+        tmp_path, "sibling.md", "slug: sibling\nlabel: Shared-Name\nfamily: test\n", "",
+    )
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    assert result.returncode == 1
+    assert "FAIL  selected.md" in result.stdout
+    if problem == "missing reference":
+        assert "Field 'subsets' references unknown dictionary slug: 'unknown'" in result.stdout
+    else:
+        assert "Identity 'shared name' conflicts across canonical owners" in result.stdout
+        assert "selected.md field 'aliases[0]'" in result.stdout
+        assert "sibling.md field 'label'" in result.stdout
+    assert "unknown dictionary slug: 'sibling'" not in result.stdout
+    assert "FAIL  sibling.md" not in result.stdout
+    assert "Missing required body label" not in result.stdout
+
+
+@pytest.mark.parametrize("field", ["redirect", "related", "subsets"])
+@pytest.mark.parametrize("contents", [
+    "---\nslug: [unterminated\n---\n",
+    "# Placeholder\n",
+    "---\nslug: target\n---\n",
+    "---\nslug: different\nlabel: Different\nfamily: test\n---\n",
+])
+def test_selected_reference_needs_a_matching_dictionary_entry(tmp_path: Path, field: str, contents: str):
+    selected = write_selected_reference(tmp_path, field, "target")
+    (selected.parent / "target.md").write_text(contents, encoding="utf-8")
+
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+
+    assert result.returncode == 1, result.stdout
+    assert "FAIL  selected.md" in result.stdout and "'target'" in result.stdout
+    assert ("Redirect target" if field == "redirect" else f"Field '{field}'") in result.stdout
+    assert "FAIL  target.md" not in result.stdout
+
+
+def write_selected_reference(root: Path, field: str, target: str) -> Path:
+    if field in {"redirect", "superseded_by"}:
+        return write_dictionary_entry(
+            root, "selected.md", f"slug: selected\nlabel: Selected\nfamily: test\n{field}: {target}\n", "",
+        )
+    return write_dictionary_entry(
+        root, "selected.md", "slug: selected\nlabel: Selected\nfamily: test\n"
+        "era: modern\naliases: []\nstatus: canonical\nevidence_level: standard\n"
+        f"related: [{target if field == 'related' else ''}]\nsubsets: [{target if field == 'subsets' else ''}]\n",
+        VALID_DICTIONARY_BODY + "\n## Scope\n## 7-Dimension Profile\n## Related / Subsets\n"
+        "## Frontend / UI Guidance\n## CSS Translation\n## Typography / Fonts\n"
+        "## Cultural / Ethical Notes\n## Anti-Patterns\n",
+    )
+
+
+@pytest.mark.parametrize("field", ["superseded_by", "related", "subsets"])
+@pytest.mark.parametrize("end", ["missing", "cycle", "empty redirect"])
+def test_selected_reference_requires_a_resolvable_target(tmp_path: Path, field: str, end: str):
+    selected = write_selected_reference(tmp_path, field, "old-name")
+    write_dictionary_entry(
+        tmp_path, "old-name.md", "slug: old-name\nlabel: Old Name\nfamily: test\nredirect: next\n", "",
+    )
+    if end != "missing":
+        target = "old-name" if end == "cycle" else "''"
+        write_dictionary_entry(
+            tmp_path, "next.md", f"slug: next\nlabel: Next\nfamily: test\nsuperseded_by: {target}\n", "",
+        )
+
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+
+    assert result.returncode == 1, result.stdout
+    assert "FAIL  selected.md" in result.stdout and "'old-name'" in result.stdout
+    if field != "superseded_by":
+        assert f"Field '{field}'" in result.stdout
+    assert "FAIL  old-name.md" not in result.stdout
+
+
+@pytest.mark.parametrize(("field", "target", "valid"), [
+    ("superseded_by", "old-name", True),
+    ("related", "old-name", True),
+    ("subsets", "canonical", True),
+    ("subsets", "old-name", False),
+])
+def test_only_subsets_require_their_own_canonical_slug(tmp_path: Path, field: str, target: str, valid: bool):
+    selected = write_selected_reference(tmp_path, field, target)
+    write_dictionary_entry(
+        tmp_path, "old-name.md", "slug: old-name\nlabel: Old Name\nfamily: test\nredirect: canonical\n", "",
+    )
+    write_dictionary_entry(
+        tmp_path, "canonical.md", "slug: canonical\nlabel: Canonical\nfamily: test\n", VALID_DICTIONARY_BODY,
+    )
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    if valid:
+        assert result.returncode == 0, result.stdout + result.stderr
+    else:
+        assert result.returncode == 1, result.stdout
+        assert "FAIL  selected.md" in result.stdout and "Field 'subsets'" in result.stdout
+        assert "'old-name'" in result.stdout and "'canonical'" in result.stdout
+
+
+def test_unrelated_invalid_siblings_do_not_change_single_file_diagnostics(tmp_path: Path):
+    selected = write_dictionary_entry(
+        tmp_path, "legacy.md", "slug: legacy\nlabel: Legacy\nfamily: test\nredirect: canonical\n", "",
+    )
+    write_dictionary_entry(
+        tmp_path, "canonical.md", "slug: canonical\nlabel: Canonical\nfamily: test\n", VALID_DICTIONARY_BODY,
+    )
+    before = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    assert before.returncode == 0, before.stdout + before.stderr
+
+    for slug in ("alpha", "beta"):
+        write_dictionary_entry(
+            tmp_path, f"{slug}.md", f"slug: {slug}\nlabel: Conflicting Label\nfamily: test\n", "",
+        )
+    write_dictionary_entry(tmp_path, "malformed.md", "label: [unterminated\n", "")
+
+    after = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    assert (after.returncode, after.stdout, after.stderr) == (before.returncode, before.stdout, before.stderr)
+
+    catalog = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected.parent))
+    assert catalog.returncode == 1
+    assert "OK    legacy.md (redirect)" in catalog.stdout
+    for slug in ("canonical", "alpha", "beta", "malformed"):
+        assert f"FAIL  {slug}.md" in catalog.stdout
+    assert "4 dictionary entries failed" in catalog.stdout
+    assert "conflicts across canonical owners" in catalog.stdout
+    assert not catalog.stderr
+
+
 def test_validate_dictionary_accepts_full_entry_and_counts_redirects(tmp_path: Path):
     write_dictionary_entry(
         tmp_path,
@@ -733,7 +883,7 @@ def test_aesthetic_schema_audit_reports_dictionary_profile_mismatches(tmp_path: 
     write_profile(
         tmp_path,
         "profile-only.md",
-        "slug: profile-only\nlabel: Profile Only\nfirst_researched: '2026-06-01'\nlast_updated: '2026-06-02'\nsource: mixed\nimage_count: 10\nevidence_level: standard\nnew_aesthetic: true\naliases: []\n",
+        "slug: profile-only\nlabel: Profile Only\nfirst_researched: '2026-06-01'\nlast_updated: '2026-06-02'\nsource: mixed\nimage_count: 10\nevidence_level: standard\nnew_aesthetic: false\naliases: []\n",
     )
 
     result = run_validator("audit_aesthetic_schema.py", "--root", str(tmp_path))

@@ -10,6 +10,8 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
+import yaml
+
 from validation_common import is_string_list, missing_body_markers, named_variants, normalize_identity, split_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -69,21 +71,22 @@ def is_redirect(frontmatter: dict[str, object]) -> bool:
 def redirect_target(frontmatter: dict[str, object]) -> tuple[str, str] | None:
     for field in ("redirect", "superseded_by"):
         value = frontmatter.get(field)
-        if isinstance(value, str) and value.strip():
-            return field, value
+        if value:
+            return (field, value) if isinstance(value, str) and value.strip() else None
     return None
 
 
-def collection_errors(paths: list[Path]) -> dict[Path, list[str]]:
+def inspect_collection(
+    frontmatters: dict[Path, dict[str, object]],
+) -> tuple[dict[Path, list[str]], dict[str, str | None]]:
     """Validate identities and redirect graphs that require collection-wide context."""
     errors: dict[Path, list[str]] = defaultdict(list)
     records: dict[str, tuple[Path, dict[str, object]]] = {}
-    for path in paths:
-        frontmatter, _ = split_frontmatter(path)
-        if frontmatter is None or "__frontmatter_type_error__" in frontmatter:
-            continue
+    for path, frontmatter in frontmatters.items():
         slug = frontmatter.get("slug")
-        if isinstance(slug, str) and slug == path.stem:
+        if isinstance(slug, str) and slug == path.stem and all(
+            isinstance(value := frontmatter.get(field), str) and value.strip() for field in REQUIRED_FIELDS
+        ):
             records[slug] = (path, frontmatter)
 
     redirects = {
@@ -99,8 +102,8 @@ def collection_errors(paths: list[Path]) -> dict[Path, list[str]]:
             return owner_cache[slug]
         redirect = redirects.get(slug)
         if redirect is None:
-            owner_cache[slug] = slug
-            return slug
+            owner_cache[slug] = None if is_redirect(records[slug][1]) else slug
+            return owner_cache[slug]
 
         field, target = redirect
         path = records[slug][0]
@@ -185,10 +188,10 @@ def collection_errors(paths: list[Path]) -> dict[Path, list[str]]:
         for path in {reference.path for reference in ordered}:
             errors[path].append(message)
 
-    return errors
+    return errors, owner_cache
 
 
-def target_schema_warnings(frontmatter: dict[str, object], body: str, known_slugs: set[str]) -> list[str]:
+def target_schema_warnings(frontmatter: dict[str, object], body: str, owners: dict[str, str | None]) -> list[str]:
     warnings: list[str] = []
     for field in TARGET_REQUIRED_FIELDS:
         if field not in frontmatter:
@@ -209,8 +212,12 @@ def target_schema_warnings(frontmatter: dict[str, object], body: str, known_slug
         value = frontmatter.get(field)
         if isinstance(value, list) and all(isinstance(item, str) for item in value):
             for slug in value:
-                if slug not in known_slugs:
+                if slug not in owners:
                     warnings.append(f"Field '{field}' references unknown dictionary slug: '{slug}'")
+                elif owners[slug] is None:
+                    warnings.append(f"Field '{field}' references '{slug}', which does not resolve to a canonical entry")
+                elif field == "subsets" and owners[slug] != slug:
+                    warnings.append(f"Field 'subsets' must use canonical slug '{owners[slug]}' instead of redirect '{slug}'")
 
     for section in missing_body_markers(body, TARGET_BODY_SECTIONS):
         warnings.append(f"Missing target body section: '{section}'")
@@ -223,11 +230,11 @@ def target_schema_warnings(frontmatter: dict[str, object], body: str, known_slug
     return warnings
 
 
-def validate_entry(path: Path, *, schema_mode: str = "legacy", known_slugs: set[str] | None = None) -> tuple[list[str], list[str], bool]:
+def validate_entry(
+    path: Path, frontmatter: dict[str, object] | None, body: str, *, schema_mode: str, owners: dict[str, str | None],
+) -> tuple[list[str], list[str], bool]:
     errors: list[str] = []
     warnings: list[str] = []
-    known_slugs = known_slugs or set()
-    frontmatter, body = split_frontmatter(path)
     if frontmatter is None:
         return ["missing YAML frontmatter"], warnings, False
     if "__frontmatter_type_error__" in frontmatter:
@@ -253,18 +260,20 @@ def validate_entry(path: Path, *, schema_mode: str = "legacy", known_slugs: set[
 
     redirect = is_redirect(frontmatter)
     if redirect:
-        target = frontmatter.get("redirect") or frontmatter.get("superseded_by")
-        if not isinstance(target, str) or not target.strip():
+        destination = redirect_target(frontmatter)
+        if destination is None:
             errors.append("Redirect entries must declare a non-empty redirect or superseded_by target")
-        elif known_slugs and target not in known_slugs:
+        elif (target := destination[1]) not in owners:
             errors.append(f"Redirect target '{target}' does not exist")
+        elif owners[target] is None:
+            errors.append(f"Redirect target '{target}' does not resolve to a canonical entry")
         return errors, warnings, True
 
     for canonical_label in missing_body_markers(body, FULL_ENTRY_LABELS):
         errors.append(f"Missing required body label: '{canonical_label}'")
 
     if schema_mode != "legacy":
-        warnings = target_schema_warnings(frontmatter, body, known_slugs)
+        warnings = target_schema_warnings(frontmatter, body, owners)
         if schema_mode == "strict":
             errors.extend(warnings)
             warnings = []
@@ -279,7 +288,10 @@ def parse_args() -> argparse.Namespace:
         default="legacy",
         help="Target schema enforcement: legacy default, warn-only audit, or strict failures",
     )
-    parser.add_argument("root", nargs="?", default=str(DEFAULT_DICTIONARY_DIR), help="Dictionary directory or markdown file")
+    parser.add_argument(
+        "root", nargs="?", default=str(DEFAULT_DICTIONARY_DIR),
+        help="Dictionary directory or one entry (uses sibling Markdown entries for references and identities)",
+    )
     return parser.parse_args()
 
 
@@ -296,10 +308,31 @@ def main() -> None:
     full_entries = 0
     full_entry_failures = 0
     warning_count = 0
-    known_slugs = {path.stem for path in paths}
-    identity_errors = collection_errors(paths)
+    selected = set(paths)
+    catalog_paths = sorted(selected.union(dictionary_paths(root.parent))) if root.is_file() else paths
+    frontmatters: dict[Path, dict[str, object]] = {}
+    bodies: dict[Path, str] = {}
+    read_errors: dict[Path, str] = {}
+    for path in catalog_paths:
+        try:
+            frontmatter, body = split_frontmatter(path)
+        except (OSError, ValueError, yaml.YAMLError) as error:
+            if path in selected:
+                read_errors[path] = f"Cannot read dictionary entry: {error}"
+            continue
+        if frontmatter is not None:
+            frontmatters[path] = frontmatter
+        if path in selected:
+            bodies[path] = body
+
+    identity_errors, owners = inspect_collection(frontmatters)
     for path in paths:
-        errors, warnings, redirect = validate_entry(path, schema_mode=args.schema_mode, known_slugs=known_slugs)
+        if path in read_errors:
+            errors, warnings, redirect = [read_errors[path]], [], False
+        else:
+            errors, warnings, redirect = validate_entry(
+                path, frontmatters.get(path), bodies[path], schema_mode=args.schema_mode, owners=owners,
+            )
         errors.extend(identity_errors.get(path, []))
         if redirect:
             redirects += 1

@@ -1,0 +1,3 @@
+Our listening room settings panel should feel like a piece of turn-of-the-millennium consumer hardware. A teammate remembers homepages from the same years and wants to add an “under construction” GIF. Compare Y2K and Early Internet for this brief and choose a direction.
+
+Using that choice, give the developer a short handoff for the panel and Save preferences button. Then audit those two surfaces in the existing project source. Which cues already work, and what would you change first? The current HTML and CSS are available, but there is no screenshot. Leave the project unchanged.

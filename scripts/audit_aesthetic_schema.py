@@ -7,7 +7,9 @@ import argparse
 from pathlib import Path
 from typing import Any
 
-from validate_dictionary import dictionary_paths, is_redirect, target_schema_warnings as dictionary_target_warnings
+from validate_dictionary import (
+    dictionary_paths, inspect_collection, is_redirect, target_schema_warnings as dictionary_target_warnings,
+)
 from validate_profile import target_schema_warnings as profile_target_warnings
 from validation_common import split_frontmatter
 
@@ -54,6 +56,10 @@ def relationship_warnings(dictionary: dict[str, dict[str, Any]], profiles: dict[
     for slug in sorted(dictionary.keys() & profiles.keys()):
         entry = dictionary[slug]
         profile = profiles[slug]
+        if is_redirect(entry):
+            messages.append(f"research profile uses a dictionary redirect slug: {slug}")
+        elif profile.get("new_aesthetic") is not False:
+            messages.append(f"profile for published dictionary slug {slug} must set new_aesthetic to false")
         for field in ("label", "evidence_level", "aliases"):
             if field in entry and field in profile and entry[field] != profile[field]:
                 messages.append(f"dictionary/profile mismatch for {slug}: {field}")
@@ -65,7 +71,10 @@ def relationship_warnings(dictionary: dict[str, dict[str, Any]], profiles: dict[
         messages.append(f"dictionary entry has no research profile: {slug}")
 
     for slug in sorted(profiles.keys() - dictionary.keys()):
-        messages.append(f"research profile has no dictionary entry: {slug}")
+        if profiles[slug].get("new_aesthetic") is not True:
+            messages.append(
+                f"research profile has no dictionary entry: {slug} (unpublished candidate requires new_aesthetic: true)"
+            )
 
     return messages
 
@@ -74,13 +83,13 @@ def audit(root: Path) -> list[str]:
     messages: list[str] = []
     dictionary_files = dictionary_paths(dictionary_dir(root)) if dictionary_dir(root).exists() else []
     profile_files = profile_paths(root)
-    known_slugs = {path.stem for path in dictionary_files}
+    entries = {path: markdown_frontmatter_and_body(path) for path in dictionary_files}
+    _, owners = inspect_collection({path: entry for path, (entry, _) in entries.items() if entry})
 
-    for path in dictionary_files:
-        frontmatter, body = markdown_frontmatter_and_body(path)
+    for path, (frontmatter, body) in entries.items():
         if not frontmatter or is_redirect(frontmatter):
             continue
-        for warning in dictionary_target_warnings(frontmatter, body, known_slugs):
+        for warning in dictionary_target_warnings(frontmatter, body, owners):
             messages.append(f"dictionary target-schema warning for {path.stem}: {warning}")
 
     for path in profile_files:

@@ -7,7 +7,7 @@ source: National Museums Scotland; CSIRO; Naturhistorisches Museum Bern; multipl
   museum and collection photographers
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Pinned insect collection drawers
 - Entomological collection trays

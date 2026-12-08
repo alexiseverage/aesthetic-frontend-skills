@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "Winamp Skin Museum original-size classic skin renders"
 image_count: 23
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Classic Bitmap Player Skins

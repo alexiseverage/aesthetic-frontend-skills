@@ -6,7 +6,7 @@ last_updated: "2026-11-06"
 source: "mixed: official band archives, illustrator portfolios, institution and creator interviews, licensed release deliveries"
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Heavy Metal Sleeve Art", "Traditional Metal Graphics"]
 ---
 

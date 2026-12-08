@@ -5,6 +5,7 @@ family: vernacular-commercial
 era: 20th century–present
 aliases: ["Financial press editorial design", "Business newspaper editorial"]
 status: canonical
+interface_tasks: ["Compare values"]
 evidence_level: standard
 related: ["bloomberg-terminal-monochrome", "swiss-international", "desktop-publishing"]
 subsets: []

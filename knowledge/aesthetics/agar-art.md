@@ -6,7 +6,7 @@ last_updated: '2026-10-30'
 source: American Society for Microbiology; Tal Danino; Simon Park and Sarah Roberts
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Microbial agar art
 - Petri-dish art

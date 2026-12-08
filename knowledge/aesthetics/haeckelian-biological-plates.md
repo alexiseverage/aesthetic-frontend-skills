@@ -7,7 +7,7 @@ source: University Hamburg facsimile; Smithsonian Ocean; Wellcome Collection; Un
   Jena
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Haeckelian natural-history plates
 - Kunstformen-inspired biological plates

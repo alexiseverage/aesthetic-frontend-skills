@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Art Institute of Chicago, Cleveland Museum of Art, Metropolitan Museum of Art"
 image_count: 32
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Figured American Coverlets

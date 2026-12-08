@@ -1,13 +1,14 @@
 from pathlib import Path
 import sys
 
+import pytest
 import yaml
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from validate_dictionary import dictionary_paths, target_schema_warnings
+from validate_dictionary import dictionary_paths, inspect_collection, target_schema_warnings
 SELECTED_AESTHETICS = {
     "magical-girl": "Magical Girl",
     "witchcore": "Witchcore",
@@ -244,9 +245,15 @@ def test_entertainment_speculative_batch_uses_canonical_dictionary_schema():
             assert section in text, f"{slug} missing {section}"
 
 
-def test_profile_backed_noncanonical_batch_has_no_target_schema_warnings():
+@pytest.fixture(scope="module")
+def dictionary_owners():
+    root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
+    _, owners = inspect_collection({path: _frontmatter(path) for path in dictionary_paths(root)})
+    return owners
+
+
+def test_profile_backed_noncanonical_batch_has_no_target_schema_warnings(dictionary_owners):
     dictionary_root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
-    known_slugs = {path.stem for path in dictionary_paths(dictionary_root)}
 
     for slug in PROFILE_BACKED_NONCANONICAL_BATCH:
         path = dictionary_root / f"{slug}.md"
@@ -259,12 +266,11 @@ def test_profile_backed_noncanonical_batch_has_no_target_schema_warnings():
         assert isinstance(metadata["subsets"], list)
         for section in CANONICAL_ENTRY_SECTIONS:
             assert section in text, f"{slug} missing {section}"
-        assert target_schema_warnings(metadata, text, known_slugs) == []
+        assert target_schema_warnings(metadata, text, dictionary_owners) == []
 
 
-def test_digital_system_batch_has_no_target_schema_warnings():
+def test_digital_system_batch_has_no_target_schema_warnings(dictionary_owners):
     dictionary_root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
-    known_slugs = {path.stem for path in dictionary_paths(dictionary_root)}
 
     for slug in DIGITAL_SYSTEM_CANONICAL_BATCH:
         path = dictionary_root / f"{slug}.md"
@@ -277,12 +283,11 @@ def test_digital_system_batch_has_no_target_schema_warnings():
         assert isinstance(metadata["subsets"], list)
         for section in CANONICAL_ENTRY_SECTIONS:
             assert section in text, f"{slug} missing {section}"
-        assert target_schema_warnings(metadata, text, known_slugs) == []
+        assert target_schema_warnings(metadata, text, dictionary_owners) == []
 
 
-def test_historical_avant_garde_batch_has_no_target_schema_warnings():
+def test_historical_avant_garde_batch_has_no_target_schema_warnings(dictionary_owners):
     dictionary_root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
-    known_slugs = {path.stem for path in dictionary_paths(dictionary_root)}
 
     for slug in HISTORICAL_AVANT_GARDE_CANONICAL_BATCH:
         path = dictionary_root / f"{slug}.md"
@@ -295,12 +300,11 @@ def test_historical_avant_garde_batch_has_no_target_schema_warnings():
         assert isinstance(metadata["subsets"], list)
         for section in CANONICAL_ENTRY_SECTIONS:
             assert section in text, f"{slug} missing {section}"
-        assert target_schema_warnings(metadata, text, known_slugs) == []
+        assert target_schema_warnings(metadata, text, dictionary_owners) == []
 
 
-def test_commercial_modernism_and_civic_print_batch_has_no_target_schema_warnings():
+def test_commercial_modernism_and_civic_print_batch_has_no_target_schema_warnings(dictionary_owners):
     dictionary_root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
-    known_slugs = {path.stem for path in dictionary_paths(dictionary_root)}
 
     for slug in COMMERCIAL_MODERNISM_AND_CIVIC_PRINT_BATCH:
         path = dictionary_root / f"{slug}.md"
@@ -313,12 +317,11 @@ def test_commercial_modernism_and_civic_print_batch_has_no_target_schema_warning
         assert isinstance(metadata["subsets"], list)
         for section in CANONICAL_ENTRY_SECTIONS:
             assert section in text, f"{slug} missing {section}"
-        assert target_schema_warnings(metadata, text, known_slugs) == []
+        assert target_schema_warnings(metadata, text, dictionary_owners) == []
 
 
-def test_digital_and_web_native_batch_has_no_target_schema_warnings():
+def test_digital_and_web_native_batch_has_no_target_schema_warnings(dictionary_owners):
     dictionary_root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
-    known_slugs = {path.stem for path in dictionary_paths(dictionary_root)}
 
     for slug in DIGITAL_AND_WEB_NATIVE_CANONICAL_BATCH:
         path = dictionary_root / f"{slug}.md"
@@ -331,12 +334,11 @@ def test_digital_and_web_native_batch_has_no_target_schema_warnings():
         assert isinstance(metadata["subsets"], list)
         for section in CANONICAL_ENTRY_SECTIONS:
             assert section in text, f"{slug} missing {section}"
-        assert target_schema_warnings(metadata, text, known_slugs) == []
+        assert target_schema_warnings(metadata, text, dictionary_owners) == []
 
 
-def test_music_print_and_youth_subculture_batch_has_no_target_schema_warnings():
+def test_music_print_and_youth_subculture_batch_has_no_target_schema_warnings(dictionary_owners):
     dictionary_root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
-    known_slugs = {path.stem for path in dictionary_paths(dictionary_root)}
 
     for slug in MUSIC_PRINT_AND_YOUTH_SUBCULTURE_BATCH:
         path = dictionary_root / f"{slug}.md"
@@ -349,12 +351,11 @@ def test_music_print_and_youth_subculture_batch_has_no_target_schema_warnings():
         assert isinstance(metadata["subsets"], list)
         for section in CANONICAL_ENTRY_SECTIONS:
             assert section in text, f"{slug} missing {section}"
-        assert target_schema_warnings(metadata, text, known_slugs) == []
+        assert target_schema_warnings(metadata, text, dictionary_owners) == []
 
 
-def test_sensitive_expressive_and_regional_batch_has_no_target_schema_warnings():
+def test_sensitive_expressive_and_regional_batch_has_no_target_schema_warnings(dictionary_owners):
     dictionary_root = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
-    known_slugs = {path.stem for path in dictionary_paths(dictionary_root)}
 
     for slug in SENSITIVE_EXPRESSIVE_AND_REGIONAL_BATCH:
         path = dictionary_root / f"{slug}.md"
@@ -367,7 +368,7 @@ def test_sensitive_expressive_and_regional_batch_has_no_target_schema_warnings()
         assert isinstance(metadata["subsets"], list)
         for section in CANONICAL_ENTRY_SECTIONS:
             assert section in text, f"{slug} missing {section}"
-        assert target_schema_warnings(metadata, text, known_slugs) == []
+        assert target_schema_warnings(metadata, text, dictionary_owners) == []
 
 
 def test_aesthetic_literacy_index_includes_selected_aesthetics():

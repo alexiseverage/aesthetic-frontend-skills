@@ -6,7 +6,7 @@ last_updated: "2026-11-30"
 source: directly inspected original archival and creator media
 image_count: 19
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Visual block coding editors", "Visual programming block workspaces"]
 ---
 

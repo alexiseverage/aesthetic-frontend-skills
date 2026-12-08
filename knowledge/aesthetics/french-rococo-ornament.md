@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Getty, Metropolitan Museum of Art, and Victoria and Albert Museum collection images"
 image_count: 35
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # French Rococo Ornament

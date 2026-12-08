@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "Piñatas.com product images and Louisiana Folklife Program workshop documentation"
 image_count: 24
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Crepe-Paper Piñata Fringe
