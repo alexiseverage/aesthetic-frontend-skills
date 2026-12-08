@@ -53,16 +53,17 @@ def test_installed_schema_lists_the_two_supported_evidence_levels():
     assert {value.strip() for value in levels[1].split("|")} == {"limited", "standard"}
 
 
-@pytest.mark.parametrize(("foreground", "background", "ratio"), [
-    ("#C0C0C0", "#FFFFFF", "1.82"),
-    ("#FFD600", "#FFFFFF", "1.41"),
-    ("#000000", "#FFD600", "14.87"),
+@pytest.mark.parametrize(("foreground", "background", "ratio", "verdict"), [
+    ("#C0C0C0", "#FFFFFF", "1.82", r"below|fails"),
+    ("#FFD600", "#FFFFFF", "1.41", r"below|fails"),
+    ("#000000", "#FFD600", "14.87", r"passes"),
 ])
-def test_application_examples_give_the_contrast_of_text_on_its_background(foreground, background, ratio):
+def test_application_examples_give_the_contrast_and_normal_text_verdict(foreground, background, ratio, verdict):
     examples = (AESTHETIC_APPLICATION / "EXAMPLES.md").read_text()
-    pair = re.search(rf"{foreground}[^#\n]*{background}[^#\n]*?([\d.]+):1\b", examples, re.IGNORECASE)
+    pair = re.search(rf"{foreground}[^#\n]*{background}[^#\n]*?([\d.]+):1\b([^#\n]*)", examples, re.IGNORECASE)
     assert pair, f"missing contrast ratio for {foreground} text on {background}"
     assert pair[1] == ratio
+    assert re.search(rf"\b(?:{verdict})\b.*?\bAA\b.*?\bnormal text\b", pair[2], re.IGNORECASE), pair[2]
 
 
 def test_installed_family_summary_matches_the_public_catalog():
