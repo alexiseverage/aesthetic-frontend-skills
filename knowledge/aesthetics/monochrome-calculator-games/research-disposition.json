@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "MegaMan 83 uses one-pixel rules to distinguish icons and Cuberunner keeps score anchored through a shifting horizon. Their authors and verified media support a constrained graphic grammar.",
+  "remaining_work": "Identify the exact calculator model, key layout and title build before attributing a particular behavior or screen size to all calculator games."
+}

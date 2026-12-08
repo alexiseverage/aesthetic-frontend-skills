@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The OBF wheel uses unequal sectors, and SerpentStar documents a Southern Hemisphere mapping. Solar and cross-quarter relationships recur across the credited public teaching diagrams.",
+  "remaining_work": "Ask the community publishing a calendar to verify its festival names, starting point and hemisphere convention before applying this arrangement to its practice."
+}

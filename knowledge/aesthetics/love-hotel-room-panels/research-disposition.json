@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The Kansai board sets tariff durations beside room cells. Re:stay keeps the addressable room number visible on an occupied photograph. Together they support a visible relation among choice, availability and tariff.",
+  "remaining_work": "Consult operating footage or a maker manual before claiming how availability refreshes or how a selected room and tariff are confirmed."
+}
