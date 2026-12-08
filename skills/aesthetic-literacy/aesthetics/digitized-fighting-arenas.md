@@ -54,6 +54,12 @@ Use a low-relief stone surface for the menu. In the [original game screens](http
 
 The match display has two thin green rails edged in yellow, with a light number between them. Give that number a real job, such as showing the number of slots filled. Reserve saturated color for the rails, cursor and distant scenery. On The Pit, silver cloud tops and black cloud undersides read clearly against ultramarine even at the size of a thumbnail. Use these relationships to design original stages.
 
+#### Optional Blood Code
+
+The Genesis button sequence is **A B A C A B B**. [Digital Eclipse’s preservation FAQ](https://www.digitaleclipse.com/media/mortal-kombat-legacy-kollection-launch-faq) documents both manual entry and an on/off menu option for its reissue. A contemporary interface can offer a visible **Blood Code** switch alongside an optional three-button pad for visitors who remember the sequence.
+
+Start with the effect off. When enabled, a few stepped crimson drops can mark a foreground ledge or an assigned round. Keep the type, slot labels and focus cursor readable in both modes. Turning the option off clears the marks and preserves the tournament order. Restrict letter-key entry to the code pad, and provide the same A, B and C keys for touch.
+
 ## Information Structure / Interaction
 
 **Source observation**: On the reverse of Midway's 1993 flyer, small screenshots retain paired rails and a central count across very different rooms. In the native selection screen, a bright border and a player number identify one cell in a close-packed matrix.
