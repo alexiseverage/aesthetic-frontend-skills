@@ -2,7 +2,7 @@
 slug: split-flap-departure-boards
 label: Split-Flap Departure Boards
 first_researched: "2026-12-02"
-last_updated: "2026-12-02"
+last_updated: "2026-12-08"
 source: "Transport photographs, timed recordings of original hardware, and museum and owner documentation"
 image_count: 23
 evidence_level: standard
@@ -12,6 +12,48 @@ new_aesthetic: false
 # Split-Flap Departure Boards
 
 On split-flap railway and airport boards, a schedule is divided into separately replaceable mechanical fields. A thin center hinge, finite leaf inventory and settled texture carry the identity of the display. The method works for single characters and for units carrying entire words and pictograms. The published field order makes the result readable both during and after successive updates. [Solari manufacturer description](https://www.solari.it/en/products-type/eng-display-a-palette/) · [MoMA collection record](https://www.moma.org/collection/works/91954?page=1&sov_referrer=package)
+
+## Current Synthesis — 2026-12-08
+
+A split-flap update changes a leaf unit within a fixed information field. The [Secaucus clip](#secaucus-hoboken-display) shows minute characters settling at different points while track letters remain readable. The [Philadelphia close-up](#philadelphia-30th-street-board) shows a whole destination turning on one hinge. The [Shima-Isobe clip](#shima-isobe-platform-display) shows movement at the scale of a service label alongside a stationary track marker. The sampled intervals locate events in the recordings. A full update can take more or fewer steps depending on the starting and target leaves. The Shima-Isobe source is slowed down by an unknown factor. Application timing is a separate design choice.
+
+## Work and Claim Record (v1)
+
+### Secaucus Hoboken display
+
+- **Work ID:** `secaucus-junction-solari-hoboken-time-track`. Solari mechanical time-and-track module used by NJ Transit at Secaucus Junction, New Jersey. Installation date unknown. 4300streetcar recorded the module on 2026-06-03 and published the clip on Wikimedia Commons.
+- **Inspected view:** `secaucus-hoboken-time-track-2026-video`. Original 3840 × 2160 WebM at 30000/1001 encoded frames per second. Reviewed the full 7.73 s as encoded with quarter-second samples on 2026-12-08. The 0–1.5 s interval establishes the initial arrangement and 2.25–7.50 s shows staggered activity and rest. The uploader's title identifies the Hoboken board, while the visible heading of the sampled bank reads “To New York City.” The visible bank identifies the claim's scope. [File record](https://commons.wikimedia.org/wiki/File:To_Hoboken_Solari_board_at_Secaucus_Junction_flipping_June_2026_2.webm) · [Inspected media](https://upload.wikimedia.org/wikipedia/commons/c/c8/To_Hoboken_Solari_board_at_Secaucus_Junction_flipping_June_2026_2.webm)
+- **Handling:** Solari display operated by NJ Transit. Recording © 4300streetcar, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), checked 2026-12-08. Linked as research.
+
+### Philadelphia 30th Street board
+
+- **Work ID:** `philadelphia-30th-street-amtrak-flipboard`. Amtrak station departure display, Philadelphia, Pennsylvania. Jack Ramsdale Photography recorded its final operating days and published the film in 2019. Wikimedia Commons hosts a copy of the edited film.
+- **Inspected view:** `philadelphia-flipboard-2019-destination-closeup`. Original Commons 1920 × 1080 WebM at 24000/1001 encoded frames per second. Inspected the 79.5–82.25 s close-up with roughly one-sixth-second visual samples on 2026-12-08. The cut into the close-up limits the use of the interval for timing a complete update. [Original film](https://www.youtube.com/watch?v=2pMdfpn-Tk0) · [File record](https://commons.wikimedia.org/wiki/File:Amtrak_Flipboard_Philadelphia_video.webm) · [Inspected media](https://upload.wikimedia.org/wikipedia/commons/e/e3/Amtrak_Flipboard_Philadelphia_video.webm)
+- **Handling:** Amtrak display. Recording © Jack Ramsdale Photography, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), checked 2026-12-08. Linked as research.
+
+### Shima-Isobe platform display
+
+- **Work ID:** `shima-isobe-platform-one-flap-display`. Mechanical platform 1 display at Shima-Isobe Station, Mie, Japan. Maker and installation date unknown. MihailJP recorded and published the clip on Wikimedia Commons on 2017-08-03.
+- **Inspected view:** `shima-isobe-2017-slowed-video`. Current 640 × 360 Ogg video, nominal encoded 30 frames per second. Inspected the full 5.5 s with quarter-second samples on 2026-12-08. The source is slowed by an unspecified factor. At 1.5–3.5 s the service-label unit changes, with a settled label visible at 4.5–5 s. [File record](https://commons.wikimedia.org/wiki/File:Split-flap_display_at_Shima-Isobe_Station.ogv) · [Inspected media](https://upload.wikimedia.org/wikipedia/commons/e/ed/Split-flap_display_at_Shima-Isobe_Station.ogv)
+- **Handling:** Recording by MihailJP, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), checked 2026-12-08. Linked as research.
+
+### Melbourne Airport still
+
+- **Work ID:** `melbourne-airport-main-departures-board`. Mechanical departure display at Melbourne Airport, Australia. Board maker and installation date unverified here. Marek Ślusarczyk photographed the display, dated 2009 by the Wikimedia Commons file description.
+- **Inspected view:** `melbourne-departures-marek-slusarczyk-still`. Original 1920 × 1280 still, inspected at the center Destination column and upper Dep. Time heading on 2026-12-08. The dark rectangular slots have seams on both lettered and blank leaves. [File record](https://commons.wikimedia.org/wiki/File:48_Aviation_industry_in_Australia_-_Melbourne_Airport_departures_board.jpg) · [Inspected media](https://upload.wikimedia.org/wikipedia/commons/9/98/48_Aviation_industry_in_Australia_-_Melbourne_Airport_departures_board.jpg)
+- **Handling:** Photograph © Marek Ślusarczyk, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), checked 2026-12-08. Linked as research.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+| --- | --- | --- |
+| `selective-update` · Observed | In the [Secaucus clip](#secaucus-hoboken-display) at 2.25–7.50 s, minute cells cycle through different glyphs and settle at different points under stationary headings and beside unchanged track letters. | High within the sampled bank. Other boards can sequence longer or larger groups. |
+| `horizontal-hinge` · Observed | In the [Philadelphia close-up](#philadelphia-30th-street-board) at 79.5–82.25 s, the destination leaf falls around the horizontal center seam. Part of the next word appears above the hinge while a portion of the prior word is still below it. | High for the motion path and whole-word width. The filmed close-up and sampled frames support qualitative order. |
+| `whole-word-unit` · Observed | In the [Shima-Isobe clip](#shima-isobe-platform-display) at 1.5–3.5 s, a wide service-kind field cycles through colored labels as a unit, under a fixed track number. The service-kind field is settled by the 4.5–5 s sample. | High for field scale and visible order. The source's unknown slow-down factor prevents converting these intervals to hardware timing. |
+| `settled-construction` · Observed | The [Melbourne photograph](#melbourne-airport-still) shows a seam in blank and printed cells under a fixed heading. | High for these visible details. One exposure cannot establish motion order, duration, easing or rest between changes. |
+| `departure-bulletin` · Proposed | A ferry bulletin updates the changed cell's real text and status immediately. Let a decorative leaf make one 180 ms hinge transition. If interrupted, discard it and show the latest value directly. | The duration and interruption rule are interface choices informed by selective motion. |
+
+The playback intervals use the file timeline at 1× as encoded. Sample spacing and encoded frame rate describe the review conditions. The intervals are approximate locators for qualitative observations, with no per-leaf duration derived from them.
 
 ## Dimension Synthesis
 
@@ -68,3 +110,5 @@ Airline Timetable Modernism uses stationary typographic tables and navigable rou
 ## Research Updates
 
 2026-12-02. Compared eighteen still installations with five native temporal recordings. Expanded the still sample with Japanese station modules and a Pragotron installation. Observed field alignment, partial glyphs, effects of hinge geometry and sequencing of changed modules.
+
+2026-12-08. Rechecked three recorded apparatuses and a still from the existing sample. Added timestamped work and claim records for selective motion, whole-label units and hinge geometry, with the limits of the slowed recording and the construction photograph.
