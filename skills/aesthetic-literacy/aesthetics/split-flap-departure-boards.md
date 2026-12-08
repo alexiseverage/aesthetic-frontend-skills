@@ -58,6 +58,14 @@ Use this for a compact schedule or a visible service-status update. Limit the nu
 
 Use fixed table geometry, tabular type, and consistent module widths. Divide each visible cell into upper and lower faces. Rotate the outgoing upper face about its bottom edge and settle the incoming lower face about its top edge. Keep semantic text separate from decorative repeated fragments. A reduced-motion branch can hide the active leaves while preserving the entire final field.
 
+## Motion chapter
+
+**Evidence.** In the Secaucus time-and-track module at 2.25–7.50 s, several minute cells advance independently while the headings and track cells hold their positions. In the Philadelphia close-up at 79.5–82.25 s, an entire destination leaf tips forward and down around a horizontal hinge while neighboring rows remain readable. The slowed Shima-Isobe clip at 1.5–3.5 s shows a changing whole service label. These are playback intervals as encoded in the files. The Melbourne still shows construction at rest. See the [work and claim record](../../../knowledge/aesthetics/split-flap-departure-boards.md#work-and-claim-record-v1) for inspection and timing limits.
+
+**Proposed ferry bulletin.** A visitor applies a new bulletin. Keep the header, time, unchanged rows and field layout in place. Update the semantic schedule cell and a single polite status message with the new destination in that action. Keep duplicated leaf text out of the accessibility tree. A decorative overlay can carry the outgoing top half into the hinge while the old lower half holds, then bring the incoming lower half down from the hinge to meet its new upper half. Anchor the outgoing piece at its bottom edge and the incoming piece at its top edge. Start with 180 ms total, using 90 ms ease-in and then 90 ms ease-out, with zero stagger for a single field. These are proposed interface values. Settle with both new halves aligned and rest until a bulletin changes the value.
+
+**Interruption and still use.** Keep the keyboard control available during the flip. If another bulletin arrives during motion, discard the old overlay and settle visually on the latest value immediately. Cancel queued effects and any completion callback that might restore the previous value. Show the current destination directly when motion is reduced, skipped or unavailable. If the preference switches mid-flip, clear the overlay. A static Airline Timetable Modernism page can carry the same information through aligned time and destination columns, while the split-flap version uses the split leaf to show where the update occurred.
+
 ## Typography / Fonts
 
 Use a robust tabular mono or narrow sans with comfortable widths and high contrast. A wider word module may use a regular sans serif. Reserve all capitals for labels and content where they remain legible, and prefer short route names that fit at a readable size.

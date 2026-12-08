@@ -1,0 +1,64 @@
+diff --git a/index.html b/index.html
+index 7b12321..54a2926 100644
+--- a/index.html
++++ b/index.html
+@@ -19 +19 @@
+-        <table aria-label="Dispatch schedule">
++        <table role="table" aria-label="Dispatch schedule">
+@@ -21,2 +21,2 @@
+-          <thead>
+-            <tr><th scope="col">Time</th><th scope="col">Destination</th><th scope="col">Door</th></tr>
++          <thead role="rowgroup">
++            <tr role="row"><th role="columnheader" scope="col">Time</th><th role="columnheader" scope="col">Destination</th><th role="columnheader" scope="col">Door</th></tr>
+@@ -24,5 +24,5 @@
+-          <tbody>
+-            <tr>
+-              <td><time class="module" datetime="09:10">09:10</time></td>
+-              <th scope="row"><span class="module">Prints Study Room</span></th>
+-              <td><span class="module door">2</span></td>
++          <tbody role="rowgroup">
++            <tr role="row">
++              <td role="cell"><time class="module" datetime="09:10">09:10</time></td>
++              <th role="rowheader" scope="row"><span class="module">Prints Study Room</span></th>
++              <td role="cell"><span class="module door">2</span></td>
+@@ -30,4 +30,4 @@
+-            <tr>
+-              <td><time class="module" datetime="09:30">09:30</time></td>
+-              <th scope="row"><span class="module">Mineral Store</span></th>
+-              <td><span class="module door" id="mineral-door"><span id="door-value">3</span></span></td>
++            <tr role="row">
++              <td role="cell"><time class="module" datetime="09:30">09:30</time></td>
++              <th role="rowheader" scope="row"><span class="module">Mineral Store</span></th>
++              <td role="cell"><span class="module door" id="mineral-door"><span id="door-value">3</span></span></td>
+@@ -35,4 +35,4 @@
+-            <tr>
+-              <td><time class="module" datetime="10:05">10:05</time></td>
+-              <th scope="row"><span class="module">Regional Collections and Conservation Annex</span></th>
+-              <td><span class="module door">1</span></td>
++            <tr role="row">
++              <td role="cell"><time class="module" datetime="10:05">10:05</time></td>
++              <th role="rowheader" scope="row"><span class="module">Regional Collections and Conservation Annex</span></th>
++              <td role="cell"><span class="module door">1</span></td>
+diff --git a/theme.css b/theme.css
+index a52a4b2..5b88b76 100644
+--- a/theme.css
++++ b/theme.css
+@@ -159,0 +160,18 @@ button[aria-disabled="true"] { background: var(--slots); color: var(--muted); bo
++  table, thead, tbody { display: block; }
++  colgroup { display: none; }
++  table { padding: 4px; }
++  tr {
++    display: grid;
++    grid-template-columns: minmax(0, 1fr) max(3.75rem, 26%);
++    grid-template-areas:
++      "time door"
++      "destination destination";
++    gap: 4px;
++  }
++  tr + tr { margin-top: 10px; }
++  tr > :first-child { grid-area: time; }
++  tr > :nth-child(2) { grid-area: destination; }
++  tr > :last-child { grid-area: door; }
++  thead th { padding-block: 4px; }
++  tbody td .module { position: relative; height: 100%; }
++  time.module { white-space: nowrap; }
