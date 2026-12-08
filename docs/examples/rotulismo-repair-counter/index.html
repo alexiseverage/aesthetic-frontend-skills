@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taller del Pasaje | Servicios de costura</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --field: #f3dfb1;
+      --board: #fff4d5;
+      --ink: #202a38;
+      --red: #8c2425;
+      --blue: #16446c;
+      --paint: #ebaf44;
+      --focus: #163b7a;
+      font: 100%/1.46 system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--field);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100%, 65rem); margin-inline: auto; padding: clamp(.75rem, 4vw, 2.5rem); }
+    h1, h2, p, dl, dd, ul { margin: 0; }
+    h1, h2, a, dd { overflow-wrap: anywhere; }
+    a:focus-visible, [tabindex="-1"]:focus { outline: 3px solid var(--focus); outline-offset: 4px; }
+    .cover {
+      background: var(--board);
+      border-block: .22rem solid var(--blue);
+      padding: clamp(.75rem, 4vw, 2rem);
+      text-align: center;
+    }
+    .trade {
+      font-size: clamp(1.65rem, 5vw + .5rem, 4.5rem);
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -.035em;
+      color: var(--red);
+      text-shadow: .035em .045em var(--paint);
+    }
+    h1 {
+      margin-block-start: .25rem;
+      font: italic 700 clamp(1.12rem, 2.7vw + .45rem, 2.2rem)/1.2 Georgia, serif;
+      color: var(--blue);
+    }
+    .stitch {
+      display: block;
+      margin: .75rem auto 0;
+      width: min(5rem, 55%);
+      border-block-start: .18rem dashed var(--red);
+    }
+    .services, .details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: .85rem;
+      padding: 0;
+    }
+    .services { margin-block: 1rem; list-style: none; }
+    .services li { display: flex; min-width: 0; }
+    .services a {
+      flex: 1;
+      display: block;
+      padding: .65rem .85rem;
+      border: .125rem solid currentColor;
+      background: var(--board);
+      color: var(--blue);
+      font-weight: 800;
+      line-height: 1.25;
+      text-decoration-thickness: .08em;
+      text-underline-offset: .15em;
+    }
+    .services a:hover { background: #ffebac; }
+    section {
+      min-width: 0;
+      padding: clamp(.65rem, 4vw, 1rem);
+      border-block-start: .25rem solid var(--red);
+      background: var(--board);
+    }
+    h2 {
+      margin-block-end: .6rem;
+      color: var(--red);
+      font-size: clamp(1.08rem, 3vw, 1.2rem);
+      line-height: 1.2;
+      scroll-margin-block: 1rem;
+    }
+    dl div + div { margin-block-start: .45rem; }
+    dt { color: var(--blue); font-size: .84rem; font-weight: 800; }
+    footer { margin-block-start: 1rem; font-size: .84rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="cover">
+      <p class="trade">Arreglos de ropa</p>
+      <h1>Taller del Pasaje</h1>
+      <span class="stitch" aria-hidden="true"></span>
+    </header>
+
+    <nav aria-label="Servicios del taller">
+      <ul class="services">
+        <li><a href="#cierres">Reparación de cierres y cremalleras</a></li>
+        <li><a href="#ajustes">Ajustes y composturas de ropa</a></li>
+      </ul>
+    </nav>
+
+    <div class="details">
+      <section aria-labelledby="cierres">
+        <h2 id="cierres" tabindex="-1">Reparación de cierres y cremalleras</h2>
+        <dl>
+          <div><dt>Horario</dt><dd>Martes a sábado, 10:00–14:00</dd></div>
+          <div><dt>Dónde</dt><dd>Mostrador 2, entrada por el pasaje</dd></div>
+          <div><dt>Antes de venir</dt><dd>Trae la prenda limpia para revisar el cierre.</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="ajustes">
+        <h2 id="ajustes" tabindex="-1">Ajustes y composturas de ropa</h2>
+        <dl>
+          <div><dt>Horario</dt><dd>Jueves a sábado, 16:00–18:00</dd></div>
+          <div><dt>Dónde</dt><dd>Mostrador 1, junto a la escalera</dd></div>
+          <div><dt>Antes de venir</dt><dd>Trae los zapatos que usarás con la prenda.</dd></div>
+        </dl>
+      </section>
+    </div>
+    <footer>Ejemplo de diseño. El taller y sus horarios son ficticios.</footer>
+  </main>
+</body>
+</html>
