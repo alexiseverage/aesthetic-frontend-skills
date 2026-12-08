@@ -52,61 +52,61 @@ Reviewed an original stargazing club task: recognize that completing a constella
 
 - **Work ID:** `sailor-usagi`. Naoko Takeuchi / Toei Animation; VIZ Media clip. 1992 Sailor Moon production; VIZ publication June 30, 2020.
 - **Inspected view:** `sailor-usagi-01` · Playable. 854×480, Normal-speed Chrome playback and frame checks at 0:04, 0:10, 0:17, 0:23 and 0:30. A raised hand and jewel-colored ground precede a close-up, a centered emblem against the silhouette and pink sparkling ribbons. Deep blue fills the later sampled stage. Accessed 2026-12-08. [Source](https://www.youtube.com/watch?v=JYjDxZ_ct1o) · [Inspected view](https://www.youtube.com/watch?v=JYjDxZ_ct1o)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. VIZ Media published this clip; original animation credited to Toei Animation. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Sailor Neptune’s Transformation
 
 - **Work ID:** `sailor-neptune`. Naoko Takeuchi / Toei Animation; VIZ Media clip. Original Sailor Moon television series, 1990s; VIZ publication March 6, 2020.
 - **Inspected view:** `sailor-neptune-01` · Playable. 640×360, Normal-speed Chrome playback and frame checks at 0:04, 0:10 and 0:17. A hand holds a green device before blue streams surround the upright figure. The later pose has a green-and-white collar and darker blue costume. Accessed 2026-12-08. [Source](https://www.youtube.com/watch?v=nCKoIi7qkW0) · [Inspected view](https://www.youtube.com/watch?v=nCKoIi7qkW0)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. VIZ Media published this clip; original animation credited to Toei Animation. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Winx Club: The Magic is Back — All New Transformations
 
 - **Work ID:** `winx-2026`. Rainbow / Winx Club official channel. The Magic is Back reboot; official compilation accessed December 2026.
 - **Inspected view:** `winx-2026-01` · Playable. 854×480, Normal-speed Chrome playback and frame checks at 0:07, 0:18, 0:28, 0:37 and 0:50. Glowing lines contour a boot in the opening segment. A wide pose with lit wings follows. Later shots use blue light and a separate gold field, and a white frame appears at a cut. Accessed 2026-12-08. [Source](https://www.youtube.com/watch?v=lR1cU183XcU) · [Inspected view](https://www.youtube.com/watch?v=lR1cU183XcU)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Rainbow published the clip through the official Winx Club channel. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Sally, the Witch
 
 - **Work ID:** `toei-sally`. Toei Animation. 1966–1968 television series; current studio archive artwork, still production date unspecified.
 - **Inspected view:** `toei-sally-01` · Still. 590×442, full studio archive image. The studio archive artwork uses an ordinary classroom and clean color areas with no emblem staging around the central child. Accessed 2026-12-08. [Source](https://lineup.toei-anim.co.jp/ja/tv/sally/) · [Inspected view](https://lineup.toei-anim.co.jp/upload/save_image/79/story_img_1.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Himitsu no Akko-chan (first series)
 
 - **Work ID:** `toei-akko`. Toei Animation. 1969–1970 television series; current studio archive artwork, still production date unspecified.
 - **Inspected view:** `toei-akko-01` · Still. 590×442, full studio archive image. Everyday surroundings and a cast of different silhouettes establish an ensemble in bright colors. Accessed 2026-12-08. [Source](https://lineup.toei-anim.co.jp/ja/tv/akko/) · [Inspected view](https://lineup.toei-anim.co.jp/upload/save_image/44/story_img_1.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Maco, the Mermaid
 
 - **Work ID:** `toei-mako`. Toei Animation. 1970–1971 television series; current studio archive artwork, still production date unspecified.
 - **Inspected view:** `toei-mako-01` · Still. 270×181, full studio archive image. The reference groups a face, floral decoration and small companion within a colored circular vignette. Fine visual details are limited by the published resolution. Accessed 2026-12-08. [Source](https://lineup.toei-anim.co.jp/ja/tv/mako/) · [Inspected view](https://lineup.toei-anim.co.jp/upload/save_image/74/story_img_1.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Megu, the Little Witch
 
 - **Work ID:** `toei-megu`. Toei Animation. 1974–1975 television series; current studio archive artwork, still production date unspecified.
 - **Inspected view:** `toei-megu-01` · Still. 304×291, full studio archive image. A flower and earring accent the central person, while a triangular roof and varied supporting cast occupy the side. Accessed 2026-12-08. [Source](https://lineup.toei-anim.co.jp/ja/tv/megu/) · [Inspected view](https://lineup.toei-anim.co.jp/upload/save_image/57/story_img_1.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Hana no Ko Lunlun
 
 - **Work ID:** `toei-lunlun`. Toei Animation. 1979–1980 television series; current studio archive artwork, still production date unspecified.
 - **Inspected view:** `toei-lunlun-01` · Still. 590×460, full studio archive image. Flowers make a strong foreground and identify the figure's place within a distinct courtyard setting. Accessed 2026-12-08. [Source](https://lineup.toei-anim.co.jp/ja/tv/runrun/) · [Inspected view](https://lineup.toei-anim.co.jp/upload/save_image/81/story_img_1.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Magical Girl Lalabel
 
 - **Work ID:** `toei-lalabel`. Toei Animation. 1980–1981 television series; current studio archive artwork, still production date unspecified.
 - **Inspected view:** `toei-lalabel-01` · Still. 590×442, full studio archive image. Pink clothing, a circular chest accent and a yellow mascot contrast with an everyday neighborhood. Accessed 2026-12-08. [Source](https://lineup.toei-anim.co.jp/ja/tv/lalabel/) · [Inspected view](https://lineup.toei-anim.co.jp/upload/save_image/76/story_img_1.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Ojamajo Doremi
 
 - **Work ID:** `toei-doremi`. Toei Animation. 1999–2000 television series; current studio archive artwork, still production date unspecified.
 - **Inspected view:** `toei-doremi-01` · Still. 590×438, full studio archive image. Repeated costume shapes and pointed hats carry a shared identity, while warm pink, yellow and blue help distinguish each person. Accessed 2026-12-08. [Source](https://lineup.toei-anim.co.jp/ja/tv/doremi/) · [Inspected view](https://lineup.toei-anim.co.jp/upload/save_image/28/story_img_1.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Claims
 

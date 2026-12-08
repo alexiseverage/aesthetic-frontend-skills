@@ -23,7 +23,7 @@ Cheminformatics Map Explorer pairs a labeled chemical-space or materials overvie
 
 On a ceramics collection map, give a selected sample a named detail view and a list link. Keep the legend unit and dataset description visible when the detail changes. Check the same selection using the list and with color absent.
 
-For the same ceramics lookup, a card catalog can match Body 07 by name. The map design also lets the volunteer compare its point with nearby samples and cross-check the named property scale.
+For the same ceramics lookup, a High-Performance HMI treatment can identify Body 07 as the active record in a stable status row. The map design also lets the volunteer compare its point with nearby samples and cross-check the named property scale.
 
 ## Scope
 

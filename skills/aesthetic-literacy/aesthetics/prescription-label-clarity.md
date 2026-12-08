@@ -24,7 +24,7 @@ Prescription Label Clarity is a patient-safety aesthetic built from oversized me
 
 Use dummy identity text and a visibly marked training specimen. Ask the reader to locate the item name, the named recipient and the contact field at actual scale, in grayscale and with a long recipient name. Preserve approved content and applicable field requirements for a real dispensing project.
 
-In the same training identity task, a shipping label can put contact routing and a machine-readable code first. This proof puts the named item role and recipient first, then places contact information in a separate section.
+On the same training identity task, Material Design can use an expandable detail surface to access supporting record fields. The label treatment keeps the active name role and recipient visible together on the small printable surface, with contact information in its own area.
 
 ## Scope
 

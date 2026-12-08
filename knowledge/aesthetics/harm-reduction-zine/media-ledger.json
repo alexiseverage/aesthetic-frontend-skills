@@ -30,10 +30,12 @@
           "observation": "Black type uses size and weight to flag headings. The contents links to numbered inner pages while the facing imposition panel is already numbered 23."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "parkdale-zine-02",
@@ -65,11 +67,13 @@
           "observation": "The About Us page uses independent headings to separate community, author and production credits within a stable column."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
       "duplicate_of": "parkdale-zine-01",
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://thepublicstudio.ca/files/Harm-Reduction-Zine-FINAL-PRINT.pdf",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "dope-grief-01",
@@ -101,10 +105,12 @@
           "observation": "The cover and colophon are on one row; interior panels on the opposite row turn 180 degrees. The resource panel uses typed-out addresses and a distinct content-warning heading."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Gaia Wxyz; digital sheet supplied by the National Harm Reduction Coalition. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Gaia Wxyz; digital sheet supplied by the National Harm Reduction Coalition.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://harmreduction.org/issues/grieving-overdose-zine-your-grief-matters-and-so-do-you/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "action-zine-01",
@@ -136,10 +142,12 @@
           "observation": "Dark outlined title and light body boxes stay distinct against monochrome halftone and cutout graphics. Section number appears as display type."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.substanceusehealth.ca/zine",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "action-zine-02",
@@ -171,11 +179,13 @@
           "observation": "The same title and body reading blocks retain their hierarchy. Two imposed copies share the same print sheet."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
       "duplicate_of": "action-zine-01",
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.substanceusehealth.ca/zine",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "folklore-one-01",
@@ -207,10 +217,12 @@
           "observation": "Paper textures occupy the edge and an isolated rough white sheet holds the small type. The issue date and contact sit below the mission paragraphs."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.folklorezine.com/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "folklore-two-01",
@@ -242,10 +254,12 @@
           "observation": "The regular body type is consistently centered over a light grid. The date and publisher address stay together below the larger body block."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.folklorezine.com/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "folklore-three-01",
@@ -277,10 +291,12 @@
           "observation": "White paper, edge collage and centered text isolate the publication date and editor information in a distinct area."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://www.folklorezine.com/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "ri-hcv-01",
@@ -312,10 +328,12 @@
           "observation": "The inner panels follow consistent heading sizes. The resource panel pairs a QR block with a named site and the nearby panel prints a local list."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "ri-xyla-01",
@@ -347,10 +365,12 @@
           "observation": "Dark section headings and single-column paragraphs distinguish the repeated page structure. Fold rotation changes opposite rows."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "ri-spot-01",
@@ -382,10 +402,12 @@
           "observation": "A plain typed contact address sits next to round marks on the back panel. Page numbers and headings carry order after conversion to grayscale."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "ri-spot-02",
@@ -417,11 +439,13 @@
           "observation": "Translated headings wrap while the manual fold guides, page numbers and visible contact lines stay in corresponding places."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
       "duplicate_of": "ri-spot-01",
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     },
     {
       "record_id": "ri-wound-01",
@@ -453,10 +477,12 @@
           "observation": "A round dark cover badge contrasts with the white paper. Numbered alternating panels use reverse headings, high-contrast pictograms, and regular text blocks."
         }
       ],
-      "handling": "Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.",
+      "handling": "Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.",
       "downloaded": true,
-      "reproduction_credit": "Linked publisher or studio; separate capture credit unspecified where not named in the view.",
-      "rights_checked": "2026-12-08"
+      "reproduction_credit": "Separate reproduction maker uncredited in this record; see the named work credit and delivery source above.",
+      "rights_checked": "2026-12-08",
+      "rights_source": "https://preventoverdoseri.org/social-media-toolkit/",
+      "rights_terms": "Permission for the reproduced media unconfirmed; the linked record identifies the source checked."
     }
   ]
 }

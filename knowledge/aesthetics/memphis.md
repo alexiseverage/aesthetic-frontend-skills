@@ -45,225 +45,225 @@ Italian Radical Design shares enlarged domestic forms and artificial surfaces. I
 
 - **Work ID:** `casablanca`. Ettore Sottsass. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `casablanca-01` · Still. 802×1169 PDF page render, PDF page 3, full object. Red laminate rails project past two patterned door faces. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=3) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=3)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Malabar
 
 - **Work ID:** `malabar`. Ettore Sottsass. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `malabar-01` · Still. 802×1169 PDF page render, PDF page 4, upper view. A briar silhouette and broad gold-toned face sit against staggered dark shelves and a wavy support. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Suvretta
 
 - **Work ID:** `suvretta`. Ettore Sottsass. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `suvretta-01` · Still. 802×1169 PDF page render, PDF page 4, lower view. Pale green diagonal and upright dividers alternate inside a mostly white case. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=4)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Carlton
 
 - **Work ID:** `carlton`. Ettore Sottsass. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `carlton-01` · Still. 802×1169 PDF page render, PDF page 5, full object. A strong horizontal green shelf anchors diagonals, openings and red drawers above a speckled plinth. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=5) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=5)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Gritti
 
 - **Work ID:** `gritti`. Andrea Branzi. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `gritti-01` · Still. 802×1169 PDF page render, PDF page 6, upper view. Thin shelves extend past two unequal uprights with triangular dividers arranged in intervals. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Le Palme
 
 - **Work ID:** `le-palme`. Gerard Taylor. Designed 1983; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `le-palme-01` · Still. 802×1169 PDF page render, PDF page 6, lower view. The border has contrasting uprights and an upper rail while shelves stop and start at different positions. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=6)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Plaza
 
 - **Work ID:** `plaza`. Michael Graves. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `plaza-01` · Still. 802×1169 PDF page render, PDF page 7, full object. A circular mirror and triangular cap turn a stack of cupboards into a miniature elevation. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=7) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=7)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Crest
 
 - **Work ID:** `crest`. Gerard Taylor. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `crest-01` · Still. 802×1169 PDF page render, PDF page 8, upper view. A small pale shelf projects off a blue support beside a taller rectangular mirror. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Castilian
 
 - **Work ID:** `castilian`. Aldo Cibic. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `castilian-01` · Still. 802×1169 PDF page render, PDF page 8, lower view. Dark shelving and orange interiors produce an alternating rhythm along open edges. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=8)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Coral
 
 - **Work ID:** `coral`. Nathalie Du Pasquier. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `coral-01` · Still. 802×1169 PDF page render, PDF page 9, full object. Short pale organic strokes cover the tall back while the darker base uses a different pattern. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=9) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=9)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Atlantic
 
 - **Work ID:** `atlantic`. Michele De Lucchi. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `atlantic-01` · Still. 802×1169 PDF page render, PDF page 12, upper view. Repeated yellow arcs interrupt glass drawer fronts above a vertically striped base. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Imperial
 
 - **Work ID:** `imperial`. Shiro Kuramata. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `imperial-01` · Still. 802×1169 PDF page render, PDF page 12, lower view. Three displayed finishes share a clean long-legged outline with a darker rounded top. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=12)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Brazil
 
 - **Work ID:** `brazil`. Peter Shire. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `brazil-01` · Still. 802×1169 PDF page render, PDF page 14, upper view. The yellow wedge top is supported by a green curved fin and a contrasting pink foot. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Peninsula
 
 - **Work ID:** `peninsula`. Peter Shire. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `peninsula-01` · Still. 802×1169 PDF page render, PDF page 14, lower view. A glass plane spans a lavender wedge, orange right angle and thin green wave. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=14)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Sebastopole
 
 - **Work ID:** `sebastopole`. Michele De Lucchi. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `sebastopole-01` · Still. 802×1169 PDF page render, PDF page 15, upper view. The caption specifies marble and stone. The photograph shows a striped cylinder below a shallow brown oval. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Fortune
 
 - **Work ID:** `fortune`. Michele De Lucchi. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `fortune-01` · Still. 802×1169 PDF page render, PDF page 15, lower view. Angular blue and green pairs carry a thin glass surface on contrasting pale stems. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=15)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Hyatt
 
 - **Work ID:** `hyatt`. Ettore Sottsass. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `hyatt-01` · Still. 802×1169 PDF page render, PDF page 18, upper view. Shiny posts separate two thick briar disks without a high-chroma palette. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Mimosa
 
 - **Work ID:** `mimosa`. Ettore Sottsass. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `mimosa-01` · Still. 802×1169 PDF page render, PDF page 18, lower view. A hollow cube breaks into pale colored edge blocks around a reflective central square. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=18)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Continental
 
 - **Work ID:** `continental`. Michele De Lucchi. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `continental-01` · Still. 802×1169 PDF page render, PDF page 19, upper view. A green shelf crosses a large disk with an orange panel on the opposite plane. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Kristall
 
 - **Work ID:** `kristall`. Michele De Lucchi. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `kristall-01` · Still. 802×1169 PDF page render, PDF page 19, lower view. A yellow disk is raised over a patterned cube with thin blue feet. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=19)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Lucrezia
 
 - **Work ID:** `lucrezia`. Marco Zanini with fabric by Ettore Sottsass. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `lucrezia-01` · Still. 802×1169 PDF page render, PDF page 26, upper view. Tight green speckle on seat and back is framed by wide curving aluminum tubes. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Oberoi
 
 - **Work ID:** `oberoi`. George J. Sowden with fabric by Nathalie Du Pasquier. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `oberoi-01` · Still. 802×1169 PDF page render, PDF page 26, lower view. Large blue shapes on black meet tighter orange marks on arms and seat. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=26)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Bel Air
 
 - **Work ID:** `bel-air`. Peter Shire. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `bel-air-01` · Still. 802×1169 PDF page render, PDF page 27, main photograph. An oversize curved red back towers above a blue cushion between unequal arms. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 - **Inspected view:** `bel-air-02` · Still. 802×1169 PDF page render, page 27 upper-left colorway inset. The wool variant changes the colors while preserving the unequal arms and high back. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=27)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Agra
 
 - **Work ID:** `agra`. Ettore Sottsass with fabric by Nathalie Du Pasquier. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `agra-01` · Still. 802×1169 PDF page render, PDF page 28, upper view. Veined rectangular marble encloses a dark zigzag seat fabric and sculptural arms. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Royal
 
 - **Work ID:** `royal`. Nathalie Du Pasquier with fabric by George J. Sowden. Designed 1983; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `royal-01` · Still. 802×1169 PDF page render, PDF page 28, lower view. Different patterned bands remain attached to distinct upholstery, back panel and thick laminated base. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=28)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Dublin
 
 - **Work ID:** `dublin`. Marco Zanini. Designed 1981; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `dublin-01` · Still. 802×1169 PDF page render, PDF page 30, main upper photograph. Warm orange, yellow and red sections read as separate cushions on a long pale platform. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Century
 
 - **Work ID:** `century`. Andrea Branzi. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `century-01` · Still. 802×1169 PDF page render, PDF page 30, lower view. A raised blue end panel and angled black cushion break a long low orange edge. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=30)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Diva
 
 - **Work ID:** `diva`. Ettore Sottsass. Designed 1984; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `diva-01` · Still. 802×1169 PDF page render, PDF page 36, upper view. Circles and a central triangle crown a rectangular mirror on a narrow colored plinth. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Metropole
 
 - **Work ID:** `metropole`. George J. Sowden. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `metropole-01` · Still. 802×1169 PDF page render, PDF page 36, lower view. Visible yellow indices are grouped on the clock face above a stepped, patterned body. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=36)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Santa Ana
 
 - **Work ID:** `santa-ana`. Matteo Thun. Designed 1983; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `santa-ana-01` · Still. 802×1169 PDF page render, PDF page 38, top right. A pale ceramic dish has low relief knobs against a dark ground. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Astor
 
 - **Work ID:** `astor`. Thomas Bley. Designed 1982; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `astor-01` · Still. 802×1169 PDF page render, PDF page 38, bottom left. Two straight pale tubes top a speckled tower with two round side elements. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Santa Fe
 
 - **Work ID:** `santa-fe`. Matteo Thun. Designed 1983; photographed in the 1984 Memphis furniture catalog.
 - **Inspected view:** `santa-fe-01` · Still. 802×1169 PDF page render, PDF page 38, bottom right. A jagged orange band rises behind the pale central disk and curved wire. Accessed 2026-12-08. [Source](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38) · [Inspected view](https://memphis.it/wp-content/uploads/2023/04/Catalogue_Memphis-Furniture-Milano_1984.pdf#page=38)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Memphis: Milan–Bordeaux
 
 - **Work ID:** `bordeaux-1983`. Nathalie Du Pasquier. 1983 period exhibition poster; Triennale Milano collection.
 - **Inspected view:** `bordeaux-1983-01` · Still. 834×1271, full poster. A wide white title on a red strip and a small date panel remain separate from mesh, stripe and zigzag fields. Accessed 2026-12-08. [Source](https://triennale.org/en/magazine/a-graphic-story-about-the-italian-design-collective) · [Inspected view](https://images.prismic.io/triennale/44f0a819-64cb-442b-b218-a992e3a1b408_MEM_08_.png)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Memphis in Memphis
 
 - **Work ID:** `brooks-1984`. Eddie Tucker. 1984 period exhibition poster; Triennale Milano collection.
 - **Inspected view:** `brooks-1984-01` · Still. 722×1183, full poster. Small display shapes interrupt the title. Dates and venue occupy a simpler left text area within a dark field. Accessed 2026-12-08. [Source](https://triennale.org/en/magazine/a-graphic-story-about-the-italian-design-collective) · [Inspected view](https://images.prismic.io/triennale/1ed807ad-27d4-450d-ad1f-9a75e9b232bc_MEM_11_.png)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Walala Lounge
 
 - **Work ID:** `walala-lounge`. Camille Walala / Walala Studio. 2019 project; later visual comparator from the studio’s portfolio.
 - **Inspected view:** `walala-lounge-01` · Still. 2500×1668, designer-published site photograph. Wide color panels follow the dimensions of a functional public bench while thin stripes mark back and base. Accessed 2026-12-08. [Source](https://www.camillewalala.com/projects/walala-lounge) · [Inspected view](https://cdn.sanity.io/images/17yojp5c/production/23376c79607518a206bc9f2c50b675d06d7bbaf1-2500x1668.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### House of DOTS
 
 - **Work ID:** `house-of-dots`. Camille Walala / Walala Studio. 2020 project; later visual comparator from the studio’s portfolio.
 - **Inspected view:** `house-of-dots-01` · Still. 2500×1668, designer-published site photograph. The striped base and dotted walls pass through separate room planes around a solid colored doorway. Accessed 2026-12-08. [Source](https://www.camillewalala.com/projects/lego-x-walala-house-of-dots) · [Inspected view](https://cdn.sanity.io/images/17yojp5c/production/d004101d02dab7a7a01e037486c06e75aeca985c-2500x1668.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Walala Parade
 
 - **Work ID:** `walala-parade`. Camille Walala / Walala Studio. 2020 project; later visual comparator from the studio’s portfolio.
 - **Inspected view:** `walala-parade-01` · Still. 900×1200, designer-published site photograph. Contrasting fields align to window bays, above retained shop names and their shutters. Accessed 2026-12-08. [Source](https://www.camillewalala.com/projects/walala-parade) · [Inspected view](https://cdn.sanity.io/images/17yojp5c/production/6ee54e9166b133ee14d27332dcf149e36b3f41f0-900x1200.jpg)
-- **Handling:** Link and analyze only. Reproduction credited to the linked publisher or the named photographer where given. Display, cropping, offering a download and production reuse are treated as uncleared. Handling reviewed 2026-12-08.
+- **Handling:** Link and analyze only. Separate reproduction maker uncredited in this record; see the named work credit and delivery source above. Reproduction permission terms unconfirmed as of 2026-12-08. Display, cropping, offering a download and production reuse are uncleared.
 
 ### Claims
 
