@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Risograph — Aesthetic Frontend Skills</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #f5edda;
+    --ink: #192846;
+    --pink: #ec86a6;
+    --pink-light: #f7cccf;
+    --line: #8d897f;
+    --sans: system-ui, sans-serif;
+    --serif: Georgia, serif;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.62 var(--sans);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; overflow-wrap: anywhere; }
+  a { color: inherit; text-decoration-thickness: .08em; text-underline-offset: .2em; }
+  a:hover { text-decoration-thickness: .15em; }
+  :focus-visible { outline: .19rem solid var(--ink); outline-offset: .2rem; background-color: var(--pink-light); }
+  :target { scroll-margin-block-start: 1rem; }
+  .skip { position: absolute; top: .75rem; left: 1rem; transform: translateY(-200%); padding: .5rem; }
+  .skip:focus { transform: none; }
+  .wrap { width: min(100% - 2rem, 76rem); margin-inline: auto; }
+  .masthead { padding-block: 1.3rem .85rem; border-bottom: .2rem double var(--ink); }
+  .masthead .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1.5rem; }
+  .masthead p { margin: 0; }
+  .masthead p:first-child { font-weight: 750; }
+  .layout {
+    display: grid;
+    grid-template-areas: "contents title" "contents reading";
+    grid-template-columns: minmax(10rem, 1fr) minmax(0, 4.2fr);
+    column-gap: 2rem;
+  }
+  nav { grid-area: contents; align-self: start; margin-block: 3rem 1rem; }
+  nav h2 { margin-bottom: .55rem; }
+  nav ul, .separations, .timing, .claims, .facet-index ul, .history { list-style: none; padding: 0; }
+  nav li { padding-block: .26rem; }
+  .reading { grid-area: reading; min-width: 0; padding-bottom: 3rem; }
+  h1, h2, h3 { margin: 0; line-height: 1.05; }
+  h1 { font-size: clamp(2.25rem, 10vw, 8rem); letter-spacing: -.055em; font-weight: 875; }
+  h2 { font: bold clamp(1.7rem, 4vw, 2.75rem)/1.09 var(--serif); }
+  h3 { font: bold 1.45rem/1.12 var(--serif); }
+  .small-heading, .edition, .permission, .separations {
+    font: 750 .79rem/1.4 var(--sans);
+    letter-spacing: .045em;
+  }
+  .small-heading, .edition { text-transform: uppercase; }
+  .lead { max-width: 33ch; margin-block: .8rem 0; font: 1.4rem/1.3 var(--serif); }
+  .hero { grid-area: title; position: relative; margin-block: 2.45rem 0; padding-block: .75rem 1.5rem; isolation: isolate; }
+  .hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto 0;
+    height: clamp(3rem, 9vw, 7rem);
+    background:
+      radial-gradient(circle, #be5275 1px, transparent 1.4px) 0 0 / 5px 5px,
+      var(--pink);
+    clip-path: polygon(0 54%, 100% 4%, 100% 65%, 0 100%);
+    opacity: .48;
+  }
+  section { border-top: 1px solid var(--ink); padding-block: 1.4rem 2.1rem; }
+  section > h2 { margin-bottom: 1rem; }
+  section > p { max-width: 72ch; }
+  .synthesis p:not(.edition) { max-width: 67ch; font-size: 1.06em; }
+  .timing, .history { margin: 1.1rem 0; }
+  .timing li, .history li {
+    display: grid; grid-template-columns: minmax(5.8rem, .65fr) minmax(0, 3fr);
+    gap: .75rem; align-items: baseline; border-top: 1px solid var(--line); padding-block: .75rem;
+  }
+  .timing p, .history p { margin: 0; }
+  .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35rem; }
+  .work { align-self: start; min-width: 0; border-top: .25rem solid var(--ink); padding-block: .8rem; }
+  .work:target, .claims li:target { box-shadow: inset .2rem 0 var(--pink); padding-inline-start: .6rem; }
+  .work header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem; }
+  .permission { display: inline-block; padding: .15rem .4rem; background: var(--pink-light); }
+  .display-cleared {
+    display: grid; grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    column-gap: 1.5rem;
+  }
+  .display-cleared header, .display-cleared > p { grid-column: 1 / -1; }
+  .display-cleared img { width: min(100%, 17rem); }
+  .original { grid-column: 1 / -1; }
+  .original img { width: 100%; }
+  figure { margin: .85rem 0; }
+  figure img { display: block; max-width: 100%; height: auto; }
+  figcaption, .caption { margin-top: .6rem; font: 1.13rem/1.45 var(--serif); }
+  .separations {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center; margin-block: .4rem 1rem;
+  }
+  .metadata { font-size: .94rem; }
+  .metadata dt { font-weight: 750; }
+  .metadata dd { margin: 0 0 .5rem; }
+  .claims { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .claims li { border-top: 1px solid var(--line); }
+  .claims li > p { margin-block: .55rem; }
+  .limit { font-size: .92em; }
+  table { width: 100%; border-collapse: collapse; text-align: left; font-size: .94rem; }
+  caption { text-align: left; padding-bottom: .6rem; }
+  tr { border-bottom: 1px solid var(--line); }
+  th, td { padding: .55rem .65rem; vertical-align: top; }
+  thead { background: var(--pink-light); }
+  tbody th { width: 23%; }
+  .facet-index { display: grid; gap: 1.25rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .facet-index dt { font-weight: 750; border-bottom: 1px solid var(--line); }
+  .facet-index dd { margin: 0; }
+  .facet-index ul { margin-top: .6rem; }
+  .facet-index li { margin-bottom: .6rem; }
+  .facet-index span { display: block; font-size: .91em; }
+  .sources { padding-inline-start: 1.25em; }
+  .sources li { padding-block: .25rem; }
+  .sources li p { margin: .15rem 0 .6rem; }
+  summary { font-weight: 750; cursor: pointer; }
+  .license { white-space: pre-wrap; }
+  @media (max-width: 51rem) {
+    .layout { display: block; }
+    nav { margin-top: 1rem; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 0 1.05rem; margin-bottom: 0; }
+    .hero { margin-top: 1.2rem; }
+  }
+  @media (max-width: 39rem) {
+    .work-grid, .claims, .facet-index { grid-template-columns: minmax(0, 1fr); }
+    .display-cleared { display: block; }
+    .timing li, .history li { grid-template-columns: minmax(0, 1fr); gap: .12rem; }
+    th, td { padding-inline: .35rem; }
+  }
+  @media print {
+    .wrap { width: 100%; }
+    .layout { display: block; }
+    nav { display: none; }
+    .work, figure, .claims li { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to reading view</a>
+<header class="masthead">
+  <div class="wrap">
+    <p>Aesthetic Frontend Skills</p>
+    <p>Research preview · Reviewed $reviewed_on</p>
+  </div>
+</header>
+<main class="wrap layout" id="main" tabindex="-1">
+  <header class="hero">
+    <h1>Risograph</h1>
+    <p class="lead">A stencil duplicator, its impressions on paper, and the publishing practices built around it.</p>
+  </header>
+  <nav aria-labelledby="contents">
+    <h2 id="contents" class="small-heading">Contents</h2>
+    <ul>
+      <li><a href="#synthesis">Synthesis</a></li>
+      <li><a href="#context">Timeline and context</a></li>
+      <li><a href="#works">Works and permissions</a></li>
+      <li><a href="#claims">Claim evidence</a></li>
+      <li><a href="#compare">Comparison</a></li>
+      <li><a href="#discover">Discover</a></li>
+      <li><a href="#bibliography">Bibliography</a></li>
+      <li><a href="#corrections">Corrections</a></li>
+    </ul>
+  </nav>
+  <div class="reading">
+
+    <section id="synthesis" class="synthesis">
+      <h2>Current synthesis</h2>
+      $synthesis
+      <p><a href="#claim-riso-pencils-stock">Trace the paper and ink claim to its source</a></p>
+    </section>
+
+    <section id="context">
+      <h2>Timeline and context</h2>
+      <p>Risograph takes its name from RISO’s duplicators. RISO describes a perforated master wrapped around an ink drum. In the work sampled here, small editions, artist books and studio publishing put that production method to different uses.</p>
+      <ol class="timing">$history</ol>
+      <p>Glasgow’s RISOTTO Studio and London’s Hato Press account for most of the inspected works. Their examples explain uses of the process in independent publishing. The <a href="#inside-of-risograph">equipment photograph</a> gives context outside the 37-work print corpus.</p>
+    </section>
+
+    <section id="works">
+      <h2>Works and permissions</h2>
+      <p>The records identify the work and separately credit its reproduction. Each record gives its preview display status and the terms that apply to production reuse.</p>
+      <div class="work-grid">$works</div>
+    </section>
+
+    <section id="claims">
+      <h2>Claim evidence</h2>
+      <ul class="claims">$claims</ul>
+    </section>
+
+    <section id="compare">
+      <h2>Comparison</h2>
+      <table>
+        <caption>How two editions use ink and open paper</caption>
+        <thead>
+          <tr><th scope="col">Detail</th><th scope="col"><a href="#pencils">Pencils</a></th><th scope="col"><a href="#face">Face</a></th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Printed ink</th><td>Aqua Blue and Black</td><td>Black</td></tr>
+          <tr><th scope="row">Open paper</th><td>Green stock joins the channels in the shafts to the area around them.</td><td>Uncoated stock frames a continuous black contour.</td></tr>
+          <tr><th scope="row">Division of work</th><td>Dark lines carry the drawing. Aqua picks out certain tips and caps.</td><td>One ink carries the drawing and edition marks.</td></tr>
+          <tr><th scope="row">Visible limit</th><td>The photograph leaves exact masters and layer order unknown.</td><td>The model and paper finish come from Hato’s specification.</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Related aesthetics.</strong> A <a href="https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/punk-zine.md">Punk Zine / DIY</a> handout can emphasize the composition’s paste-up and annotation. It can also be Riso printed. <a href="https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/desktop-publishing.md">Desktop Publishing</a> centers the page-making tools used before printing. <a href="https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/grunge-typography.md">Grunge Typography</a> can put the abrasion in the letters themselves.</p>
+    </section>
+
+    <section id="discover">
+      <h2>Discover works by facet</h2>
+      <dl class="facet-index">$facets</dl>
+    </section>
+
+    <section id="bibliography">
+      <h2>Bibliography</h2>
+      <ul class="sources">$bibliography</ul>
+    </section>
+
+    <section id="corrections">
+      <h2>Editorial history and corrections</h2>
+      <p>Research and preview by $editorial_credit. Preview reviewed $reviewed_on.</p>
+      <ol class="history">$research_updates</ol>
+      <p>Include a work, view or claim ID, a proposed correction and a source with a page or image locator. $correction_link.</p>
+    </section>
+
+    <section>
+      <h2>Diagram license</h2>
+      <details id="diagram-license" open>
+        <summary>MIT License for the original mailer closure diagram</summary>
+        <p class="license">$license_text</p>
+      </details>
+    </section>
+  </div>
+</main>
+</body>
+</html>
