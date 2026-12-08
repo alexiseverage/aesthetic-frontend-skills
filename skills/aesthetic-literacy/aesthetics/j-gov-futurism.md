@@ -23,79 +23,80 @@ subsets: []
 
 # J-Gov Futurism
 
-J-Gov Futurism is a diegetic bureaucratic interface aesthetic drawn from warm institutional panels, monospace field registers, chamfered hardware bezels, teal status accents, and dense Japanese/Latin administrative data layouts. It feels like a matte government-processing terminal from a speculative public-security system, not generic cyber UI.
+A catalog direction derived from the fictional Public Safety Bureau workstations in the 2012 Japanese anime *PSYCHO-PASS*. Small register marks give each file a place in the system, while rules and larger evidence establish what to read on the current record. That relationship makes the screen read as an administrative instrument.
 
 ## Scope
 
-Use it for fictional government systems, case files, risk scoring, anime-inspired institutional dashboards, dossier panels, and speculative civic/medical/security interfaces where bureaucracy is part of the worldbuilding. Avoid it for real public-service UX unless the form density, scoring, and surveillance implications are intentionally addressed.
+Use it for fictional archives, processing desks, case registers and speculative institutional workflows. The closely inspected sample is concentrated in season one. It shows a language of fictional recordkeeping. Its visual relationship can travel to a new service without borrowing personal scoring or the original screens.
 
 ## 7-Dimension Profile
 
-**Palette**: Warm off-white or beige bases, near-black charcoal section headers, near-black text, vivid teal as the primary accent, amber/gold chart lines, mid-gray rules, and rare dark oscilloscope sub-panels. Teal is a signal color, not a text background.
+**Palette**: Warm light records, dark rules and restrained pockets of saturated color. Cyan and teal identify some active fields. The Rainy Blue avatar view uses stronger blue for an embedded media layer.
 
-**Type**: Monospace/tabular `# FIELD : VALUE` registers, all-caps data labels, large ultra-heavy numerals for primary metrics, dense bilingual Japanese/Latin body text, bold kanji labels, romanized subtitles, and compact status chips.
+**Type**: Small aligned field labels, stable tabular identifiers and a larger name, result or destination in the same bounded record. Japanese name and narrative, romanization, and Latin register values perform different jobs in the Tokitou profile.
 
-**Texture**: Flat matte surfaces, no gradients, no gloss, no blur, single/double-pixel rule lines, dashed chart grids, crosshatch bottom strips, and occasional banded header textures.
+**Texture**: Broad, matte-looking fields and a fine gridded band at the edge. Use a simple divider or hardware cue at the perimeter so the text surface remains quiet.
 
-**Shape**: `border-radius: 0` panels, chamfered 45-degree outer bezels, strict rectangular sub-panels, thin teal left-edge stripes, small status chips, and tightly bounded hardware-like containers.
+**Shape**: Thin rails, framed regions and occasional chamfered graphics inside a monitor surround. The episode 7 case board uses staggered image cards with linked evidence while retaining the outer frame.
 
-**Motion**: Linear progress/loading bars, binary loaded/not-loaded transitions, deterministic state changes, and no springy easing. Motion should feel procedural and bureaucratic.
+**Motion**: Production timing is unverified. Let the changed record or status settle immediately. Keep its identifier and labels legible throughout. A written status can carry the whole interaction with reduced motion.
 
-**Spatial**: High information density, simultaneous sub-panels, persistent top/bottom address bars, strict grid logic, large dominant score numerals, and record-in-hierarchy path strings.
+**Spatial**: Align record addresses, fields and evidence in bounded regions. Put the larger reading next to its label and under the current record name. Keep the file identity visible through a change in state or arrangement.
 
-**Cultural markers**: `# FIELD : VALUE` labels, `TS No` session IDs, barcode serials, chamfered bezels, crosshatch hardware strips, teal status chips, bilingual kanji/romanized person records, score numerals, and oscilloscope-like sub-panels.
+**Cultural markers**: File paths, dense administrative labels and quantified readings make the show's speculative institution tangible. Preserve the distinction between a fictional agency's visual voice and the reality of Japanese public services.
 
 ## Non-Negotiables
 
 **Non-negotiables**:
 
-- Warm institutional beige/charcoal base with vivid teal signal accents.
-- Monospace bureaucratic field-register typography.
-- Chamfered hardware bezel or strict rectangular panel system.
-- Dense record hierarchy with score/status semantics.
+- A persistent file identity and grouped, labeled evidence on the same work surface.
+- Typographic scale contrast and visible rules to guide reading through the record.
+- A quiet near-neutral field with restrained signals that carry identifiable state or data.
 
 ## Connotation
 
 **Mode:** speculative institutional interface.
 
-It suggests clinical bureaucracy, surveillance-adjacent scoring, and anime noir government systems. The mood is controlled, procedural, and administrative rather than hacker, military, or consumer futuristic.
+A register makes agency procedures feel established and routine. In the source that clarity gives a dystopian system institutional authority. A lower-stakes adaptation can use the same relationship to make the next step legible.
 
 ## Related / Subsets
 
-- `brutalism` shares exposed function, but J-Gov Futurism is matte institutional polish rather than deliberate ugliness.
-- `swiss-international` shares grid rigor, but this uses form-dense bilingual bureaucracy instead of editorial whitespace.
-- `flat-design` shares flat surfaces, but the warm beige, chamfering, and field-register typography are more specific.
-- `neubrutalism` shares visible system logic, but not thick playful borders or high-contrast poster color.
-- `early-internet` overlaps through monospace registers, but the skin is polished and institutional.
-- `skeuomorphism` appears only as structural hardware cues, not glossy material imitation.
+- A `swiss-international` map-return desk can use clear columns and headings. For J-Gov Futurism, carry the same accession code from the selected row through its destination and final receipt so it feels like a filed transaction.
+- `skeuomorphism` overlaps where graphic rails and a perforation pattern suggest the casing. Those details are optional when a register and its evidence are clearly bound.
+- `brutalism` and `neubrutalism` can show their structures with rows and borders. Here the borders give each piece of evidence a place inside an institution's files.
+- `flat-design` can use a similarly quiet surface. The repeated register structure and reading hierarchy give the administrative variant its character.
+- `early-internet` can share compact code-like lettering and paths. Here paths organize a dense record and appear alongside its current evidence.
 
 No canonical subsets are defined yet.
 
 ## Frontend / UI Guidance
 
-Use dense dossier cards, record paths, field/value rows, score panels, status chips, teal severity stripes, chart strips, and fixed address/status bars. Make the scoring and surveillance semantics explicit in fictional contexts; for real products, avoid opaque risk labels.
+The Tokitou workstation places a small session and file address above the profile. A large reading and its named fields sit beneath. The avatar layer keeps the earlier identifier visible. Use the relationship in a fictional archive desk by placing the accession on the selected register row, in the details beside the counter and on the final acknowledgement. Give the active row a visible rule and a text label. A reader should be able to match the receipt to the row, verify the counter and confirm without relying on hue or motion.
+
+## Information Structure / Interaction
+
+**Source observation**: Season one episode 5 distinguishes record identity from the currently prominent evidence. Episode 7 uses grouped and overlapping evidence within a case board. Still views reveal bounds and hierarchy and leave the loading behavior unknown.
+
+**Proposed adaptation**: Follow the row → details → acknowledgement reading order at wide and narrow sizes. Keep the accession next to its name in the register and with its destination in the details. Use keyboard-operable controls, visible focus and a written confirmation. Let long names wrap at word boundaries. The adaptation fails if a user can open a record but can no longer identify which accession it belongs to, or if the selected row disappears when color is removed.
 
 ## CSS Translation
 
-- Color roles: `--bg-institution`, `--surface-panel`, `--bar-charcoal`, `--accent-teal`, `--accent-amber`, `--line-gray`, and `--panel-dark`.
-- Borders/dividers: 1–2px grid rules, header bars, chamfered bezels via `clip-path`, and crosshatch strips.
-- Radius language: square panels; at most tiny status-chip rounding.
-- Effects: matte fills, dashed grids, linear progress, and no drop shadows/glass.
-- Layout: dense bounded sub-panels, persistent address bars, large metric anchor, and strict grids.
-- Motion: linear progress and binary state changes with reduced-motion equivalents.
+- Proposed roles for a fictional desk include paper `#EFEDE1`, fields `#FBFAF1`, ink `#172327`, and a line `#687277`. Pair `#005954` with light text on a confirmation button. Repeat selected state in text on a pale field.
+- Use thin rules and straight-sided panels. Limit decorative cuts to a shell when they add a useful layer boundary. Keep focus rings and long labels clear of any clipped geometry.
+- Use a two-column layout when both sides fit. Stack panels in reading order and keep each field label with its value as space shrinks.
+- Replace visible data and the status text together at activation. No duration, easing or animated count is necessary for a still desk.
 
 ## Typography / Fonts
 
-Pair a monospace data register with heavy sans numerals and readable bilingual body text. Preserve tabular figures and colon-spaced field alignment.
+Use a readable sans for titles and body. A monospace face and tabular figures help align the accession column. Use the language’s ordinary typography for full record names. If publishing Japanese content, mark the language, provide a Japanese sans fallback and allow the labels to wrap. Treat a translated label such as `移管先の窓口` as a real field label with its own value. Keep reading order and label-value grouping at enlarged sizes.
 
 ## Cultural / Ethical Notes
 
-The source language is surveillance-adjacent. Do not use opaque scoring, biometric, or public-security cues in real civic products without accountability, consent, appeal, and accessibility safeguards.
+The source uses the authority of official forms to depict surveillance and control. For a benign fictional service, record the bundle and its destination. Explain the status and what action changes it. Japanese script, an ID format or a clipped monitor corner alone carries little of this relationship.
 
 ## Anti-Patterns
 
-- Neon cyberpunk, hacker terminals, or military HUD clichés.
-- Cool gray glassmorphism instead of warm matte institutional panels.
-- Rounded consumer cards and soft SaaS shadows.
-- Teal text on teal backgrounds with poor contrast.
-- Decorative Japanese text without real language support or context.
+- A matrix of decorative codes with no relationship to a record or an action.
+- A status communicated by hue alone or a large numeral with no label.
+- Radial targeting graphics that displace the administrative record.
+- Fixed-width forms, tiny typesetting, or copied agency insignia and interface assets.

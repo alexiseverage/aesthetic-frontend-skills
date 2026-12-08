@@ -1,0 +1,817 @@
+{
+  "media": [
+    {
+      "record_id": "fox-world-series-2024-g1-clip",
+      "artifact_id": "fox-world-series-2024-g1",
+      "title": "Yankees at Dodgers, World Series Game 1",
+      "creator": "FOX Sports broadcast",
+      "date": "2024-10-25",
+      "location": "Dodger Stadium, Los Angeles, United States",
+      "edition": "2024 World Series",
+      "publisher": "MLB highlight edit",
+      "source_url": "https://www.mlb.com/video/freddie-freeman-hits-a-grand-slam-1-to-right-field-chris-taylor-scores-to",
+      "media_url": "https://mlb-cuts-diamond.mlb.com/FORGE/2024/2024-10/25/1f63eb4b-5d716856-889ba75a-csvm-diamondgcp-asset_1280x720_59_4000K.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Lower right. FOX World Series mark is separately at upper right.",
+      "timestamps": [
+        "00:05–00:07",
+        "00:14–00:16",
+        "00:20–00:24"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "2f5652ab2617c0c9a6bac1cf71b58f676521188b413320a2af6aad1de654459c",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "MLB highlight edit",
+      "rights_source": "https://www.mlb.com/video/freddie-freeman-hits-a-grand-slam-1-to-right-field-chris-taylor-scores-to",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "palette",
+            "type",
+            "shape",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "At 00:05 both team panels bracket the inning and outs, with three yellow base diamonds. At 00:14 the score is still 3–2. At 00:15 the right score shows 6, the center shows Final/10, and the diamonds have gone neutral. At 00:16 the right team label is back under the grand-slam topper. A hitter callout replaces the bug in the samples at 00:20 and 00:22. The final core is back at 00:24."
+        }
+      ]
+    },
+    {
+      "record_id": "bally-twins-2024-05-03-clip",
+      "artifact_id": "bally-twins-2024-05-03",
+      "title": "Red Sox at Twins, pitch-clock violation",
+      "creator": "Bally Sports North broadcast",
+      "date": "2024-05-03",
+      "location": "Target Field, Minneapolis, United States",
+      "edition": "2024 MLB regular season",
+      "publisher": "MLB highlight edit",
+      "source_url": "https://www.mlb.com/video/twins-score-a-run-on-a-pitch-clock-violation",
+      "media_url": "https://mlb-cuts-diamond.mlb.com/FORGE/2024/2024-05/03/7980b360-c2ea72db-1c49c7a8-csvm-diamondx64-asset_1280x720_59_4000K.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Persistent bottom bar. Left group holds the game state and the right strip carries unrelated sports promotions and scores.",
+      "timestamps": [
+        "00:00–00:02",
+        "00:05–00:10"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "da5df99e23efd7c22ca18644576395b27ef0b7b6702db8d42a6bc1ea01703734",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "MLB highlight edit",
+      "rights_source": "https://www.mlb.com/video/twins-score-a-run-on-a-pitch-clock-violation",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "At 00:00 the small central pitch timer reads 2 inside the occupied-base diagram. That timer is gone at 00:02, with score still 0–2 and count 3–1. At 00:05–00:08 a splitter and pitch-speed tag briefly takes the inning cell. The base diamonds and score columns stay put. In the inspected score-bearing interval the bug shows 0–2. MLB describes a subsequent run, which this excerpt does not show in the bug."
+        }
+      ]
+    },
+    {
+      "record_id": "apple-brewers-2024-04-12-clip",
+      "artifact_id": "apple-brewers-2024-04-12",
+      "title": "Brewers at Orioles, Sánchez two-run homer",
+      "creator": "Apple TV+ Friday Night Baseball broadcast",
+      "date": "2024-04-12",
+      "location": "Oriole Park at Camden Yards, Baltimore, United States",
+      "edition": "2024 Friday Night Baseball",
+      "publisher": "MLB/Brewers highlight edit",
+      "source_url": "https://www.mlb.com/brewers/video/gary-sanchez-s-two-run-homer-1",
+      "media_url": "https://mlb-cuts-diamond.mlb.com/FORGE/2024/2024-04/12/d2b2f6f1-cb81457d-4aa289c1-csvm-diamondx64-asset_1280x720_59_4000K.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Upper-left two-line bug. Secondary predictive statistic is at the opposite bottom edge.",
+      "timestamps": [
+        "00:00–00:07",
+        "00:11–00:15",
+        "00:21–00:23"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "c323590e4dd076123b68cb83ee04ccfb252e3030f313a79adb8d754a83ab3615",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "MLB/Brewers highlight edit",
+      "rights_source": "https://www.mlb.com/brewers/video/gary-sanchez-s-two-run-homer-1",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "shape",
+            "type",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "At 00:00–00:02 the same lower-right cell reads :06, :05 and :04. It reads 92 MPH at 00:05 and P:28 at 00:07. The score separately changes from 0–0 at 00:11 to 2–0 at 00:12, with the base diagram cleared and the count reset. The top-of-second label, team order and module position hold across those states. A replay removes the bug at 00:21 and the 2–0 bug returns by 00:23."
+        }
+      ]
+    },
+    {
+      "record_id": "boston-home-2023-04-03-clip",
+      "artifact_id": "boston-home-2023-04-03",
+      "title": "Pirates at Red Sox, Yoshida two-run homer",
+      "creator": "Boston home telecast attributed to NESN",
+      "date": "2023-04-03",
+      "location": "Fenway Park, Boston, United States",
+      "edition": "2023 MLB regular season",
+      "publisher": "MLB highlight edit",
+      "source_url": "https://www.mlb.com/video/masataka-yoshida-homers-1-on-a-fly-ball-to-left-center-field-justin-turne",
+      "media_url": "https://mlb-cuts-diamond.mlb.com/FORGE/2023/2023-04/03/a5351a4e-e765fa77-5d6df00d-csvm-diamondx64-asset_1280x720_59_4000K.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Upper-left grid. MLB also labels this source feed as home.",
+      "timestamps": [
+        "00:00–00:03",
+        "00:08.50–00:09.50"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "634f5fdd44362facced27f3ac5a5f2fe0861a00901e914abfe08c2b1eea0f409",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "MLB highlight edit",
+      "rights_source": "https://www.mlb.com/video/masataka-yoshida-homers-1-on-a-fly-ball-to-left-center-field-justin-turne",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The lower right reads :06 in a red cell at 00:00, P:9 at 00:01, and 96 MPH at 00:03. At 00:08.50 BOS reads 1. A bright horizontal wipe blurs the BOS score and count at 00:09. At 00:09.50 the stable cells read PIT 3, BOS 3, count 0–0, and empty bases. An attached home-run notice appears below."
+        }
+      ]
+    },
+    {
+      "record_id": "sportsnet-cup-2024-g7-clip",
+      "artifact_id": "sportsnet-cup-2024-g7",
+      "title": "Sportsnet feed, Oilers at Panthers, Stanley Cup Final Game 7",
+      "creator": "Sportsnet Canadian broadcast",
+      "date": "2024-06-24",
+      "location": "Amerant Bank Arena, Sunrise, United States",
+      "edition": "2024 Stanley Cup Final on Sportsnet",
+      "publisher": "NHL recap edit using Sportsnet and ESPN game feeds",
+      "source_url": "https://www.nhl.com/news/topic/playoffs/2024/2024-series-o-news/top-10-moments-from-2024-stanley-cup-final",
+      "media_url": "https://players.brightcove.net/6415718365001/default_default/index.html?videoId=6355637309112",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Recap video titled SCF, Gm7: EDM @ FLA Recap. Read the upper left.",
+      "timestamps": [
+        "00:23–00:28",
+        "00:28–00:31"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "735d62c5bf46a3a92880f964507a4ba44256222693dcb4d85769479e3bd7a004",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "NHL recap edit using Sportsnet and ESPN game feeds",
+      "rights_source": "https://www.nhl.com/news/topic/playoffs/2024/2024-series-o-news/top-10-moments-from-2024-stanley-cup-final",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type",
+            "palette",
+            "shape"
+          ],
+          "observation": "EDM and FLA stay side by side beside a right-hand period and clock at 17:43 at 00:23 and 17:39 at 00:28. Shots are on a separate row. At 00:29 the score components have cleared and the Sportsnet mark remains. The edit then presents a different broadcaster overlay."
+        }
+      ],
+      "media_item": "Sportsnet feed at 00:23–00:28"
+    },
+    {
+      "record_id": "espn-cup-2024-g7-clip",
+      "artifact_id": "espn-cup-2024-g7",
+      "title": "ESPN on ABC feed, Oilers at Panthers, Stanley Cup Final Game 7",
+      "creator": "ESPN graphics on the ABC telecast",
+      "date": "2024-06-24",
+      "location": "Amerant Bank Arena, Sunrise, United States",
+      "edition": "2024 Stanley Cup Final on ABC",
+      "publisher": "NHL recap edit using Sportsnet and ESPN game feeds",
+      "source_url": "https://www.nhl.com/news/topic/playoffs/2024/2024-series-o-news/top-10-moments-from-2024-stanley-cup-final",
+      "media_url": "https://players.brightcove.net/6415718365001/default_default/index.html?videoId=6355637309112",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Same edited recap as the Sportsnet view. Read the alternate feed at upper left.",
+      "timestamps": [
+        "00:31–00:32",
+        "00:34–00:40",
+        "00:43–00:49"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": false,
+      "generated": false,
+      "sha256": "735d62c5bf46a3a92880f964507a4ba44256222693dcb4d85769479e3bd7a004",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "NHL recap edit using Sportsnet and ESPN game feeds",
+      "rights_source": "https://www.nhl.com/news/topic/playoffs/2024/2024-series-o-news/top-10-moments-from-2024-stanley-cup-final",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The period and clock sit left of vertically stacked team rows at 00:31–00:32. At 00:34–00:35 the power-play countdown goes 0:02 to 0:01 while the game clock goes 15:41 to 15:40. The same lower band reads FULL STRENGTH at 00:36–00:38 and is absent at 00:40. At 00:43 the 0–0 score shows time 15:33. A Florida goal graphic replaces the core at 00:44–00:47. The restored score is still 0–0 at 00:48 and shows Florida 1 at 00:49, with clock 15:33 at both checkpoints."
+        }
+      ],
+      "media_item": "ESPN on ABC feed at 00:31–00:49"
+    },
+    {
+      "record_id": "sportsnet-cup-2025-g2-clip",
+      "artifact_id": "sportsnet-cup-2025-g2",
+      "title": "Panthers at Oilers, Stanley Cup Final Game 2",
+      "creator": "Sportsnet Canadian broadcast",
+      "date": "2025-06-06",
+      "location": "Rogers Place, Edmonton, Canada",
+      "edition": "2025 Stanley Cup Final on Sportsnet",
+      "publisher": "Edmonton Oilers highlight edit on NHL.com",
+      "source_url": "https://www.nhl.com/oilers/news/game-recap-panthers-5-oilers-4-2ot-game-2-06-06-25",
+      "media_url": "https://players.brightcove.net/6415718365001/default_default/index.html?videoId=6373971215112",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "HIGHLIGHTS | Draisaitl Goal 06.06.25. Read the upper-left score and power-play strip.",
+      "timestamps": [
+        "00:01–00:15",
+        "00:16–00:20"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "de9e6864f2cb5aff00c40126945fec48c90eaa32aaf8d01187f41ade6a754a5b",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "Edmonton Oilers highlight edit on NHL.com",
+      "rights_source": "https://www.nhl.com/oilers/news/game-recap-panthers-5-oilers-4-2ot-game-2-06-06-25",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "At 00:01 both teams show 2, the first-period clock reads 7:37 and the separate Edmonton power-play timer reads 1:50. At 00:15 those clocks read 7:23 and 1:36. At 00:16 the fixed Sportsnet mark stays while an Oilers graphic replaces the team and clock cells. An orange POWER PLAY GOAL panel is present at 00:17–00:19. At 00:20 the score is back as FLA 2, EDM 3 at the stopped 7:23. The power-play strip has cleared."
+        }
+      ]
+    },
+    {
+      "record_id": "sportsnet-cup-2025-g4-clip",
+      "artifact_id": "sportsnet-cup-2025-g4",
+      "title": "Oilers at Panthers, Stanley Cup Final Game 4",
+      "creator": "Sportsnet Canadian broadcast",
+      "date": "2025-06-12",
+      "location": "Amerant Bank Arena, Sunrise, United States",
+      "edition": "2025 Stanley Cup Final on Sportsnet",
+      "publisher": "Edmonton Oilers highlight edit on NHL.com",
+      "source_url": "https://www.nhl.com/oilers/news/game-recap-oilers-5-panthers-4-ot-game-4-06-12-25",
+      "media_url": "https://players.brightcove.net/6415718365001/default_default/index.html?videoId=6374214128112",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "HIGHLIGHTS | Walman Goal 06.12.25. Read score, shots and clock at upper left.",
+      "timestamps": [
+        "00:02–00:06",
+        "00:12–00:17"
+      ],
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "c5cf35972bcede8542ebe1faeb277c3e883e3b4269da257d3e2549ee43877f54",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "Edmonton Oilers highlight edit on NHL.com",
+      "rights_source": "https://www.nhl.com/oilers/news/game-recap-oilers-5-panthers-4-ot-game-4-06-12-25",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type",
+            "palette",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "EDM shots go from 27 at 00:02 to 28 at 00:06 while the 3–3 score holds and the clock counts down. At 00:12 the score is 3–3 at 6:24. At 00:13 a blue transition covers the core. The Oilers wordmark at 00:14 gives way to an orange GOAL panel at 00:15–00:16. At 00:17 only the Sportsnet mark remains."
+        }
+      ]
+    },
+    {
+      "record_id": "nbc-texans-steelers-2026-clip",
+      "artifact_id": "nbc-texans-steelers-2026",
+      "title": "Texans at Steelers, Sunday Night Football",
+      "creator": "NBC Sports Sunday Night Football broadcast",
+      "date": "2026-12-06",
+      "location": "Acrisure Stadium, Pittsburgh, United States",
+      "edition": "2026 NFL Week 13 on NBC/Peacock",
+      "publisher": "NBC Sports highlight edit",
+      "source_url": "https://www.nbcsports.com/watch/nfl/nfl-highlights-pittsburgh-steelers-13-houston-texans-10",
+      "media_url": "https://www.nbcsports.com/watch/nfl/nfl-highlights-pittsburgh-steelers-13-houston-texans-10",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Centered lower-edge scorebug. Compare the tabs directly beneath each team and the clock in the central disc.",
+      "timestamps": [
+        "00:11–00:12",
+        "00:24–00:26",
+        "00:40–00:48"
+      ],
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "f9a42a043658f73396b655a845729e92c861a0baa999ad12ace0926c4d951cab",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "NBC Sports highlight edit",
+      "rights_source": "https://www.nbcsports.com/watch/nfl/nfl-highlights-pittsburgh-steelers-13-houston-texans-10",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "At 00:11 the down-and-distance tab is below Pittsburgh. At 00:12 it is below Houston after an edit to the next quarter. In the fourth quarter it sits below Houston at 00:24–00:25 and under Pittsburgh at 00:26, with 10–10 throughout that second comparison. The change is across edited plays. At 00:40 the game clock reads 0:03 and at 00:43 it reads 0:00. With the clock still at 0:00 the Pittsburgh digits show 10 at 00:46, a transient 12 at 00:47, then 13 at 00:48. Houston, Pittsburgh and the clock keep their positions."
+        }
+      ]
+    },
+    {
+      "record_id": "nbc-texans-steelers-2026-interception",
+      "artifact_id": "nbc-texans-steelers-2026",
+      "title": "Texans at Steelers, Lassiter interception",
+      "creator": "NBC Sports Sunday Night Football broadcast",
+      "date": "2026-12-06",
+      "location": "Acrisure Stadium, Pittsburgh, United States",
+      "edition": "2026 NFL Week 13 on NBC/Peacock",
+      "publisher": "NBC Sports separate highlight edit",
+      "source_url": "https://www.nbcsports.com/watch/nfl/kamari-lassiter-intercepts-mason-rudolph-late-in-texans-vs-steelers",
+      "media_url": "https://www.nbcsports.com/watch/nfl/kamari-lassiter-intercepts-mason-rudolph-late-in-texans-vs-steelers",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Same game and graphics feed as the recap. The tab under Pittsburgh is readable at the bottom edge.",
+      "timestamps": [
+        "00:00–00:06",
+        "00:14–00:18"
+      ],
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "c6fa18a37320ceff6ec0eaa4c681bb9af7bd468171e4c365e1259a72a3cb3ec7",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "NBC Sports separate highlight edit",
+      "rights_source": "https://www.nbcsports.com/watch/nfl/kamari-lassiter-intercepts-mason-rudolph-late-in-texans-vs-steelers",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "At 00:00–00:02 the play clock goes from 03 to 01 while the game clock holds 4:51. At 00:04 the play clock has reset to 40 and game clock has started moving. The Pittsburgh down-and-distance tab is still present at 00:14. It is gone at 00:16 after the interception, with score still 10–10 and the game clock stopped at 4:38. The clip does not reach Houston’s next offensive snap. Field-tracked graphics and yard markers move with the camera while the HUD stays fixed."
+        }
+      ],
+      "duplicate_of": "nbc-texans-steelers-2026-clip"
+    },
+    {
+      "record_id": "fox-dolphins-broncos-2026-clip",
+      "artifact_id": "fox-dolphins-broncos-2026",
+      "title": "Dolphins at Broncos, Harvey touchdown",
+      "creator": "FOX Sports NFL broadcast",
+      "date": "2026-12-06",
+      "location": "Empower Field at Mile High, Denver, United States",
+      "edition": "2026 NFL Week 13 on FOX",
+      "publisher": "FOX Sports short highlight",
+      "source_url": "https://www.denverbroncos.com/video/qb-bo-nix-delivers-touchdown-pass-to-rb-rj-harvey-broncos-vs-dolphins",
+      "media_url": "https://statics.foxsports.com/mediacloud/fmc-8qopv120eab9oz2h/HARVEY_TD_lowres.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Watch the separated lower-center scores with the third-down tab above Denver. Source page identifies the play. Inspected file is the FOX edit.",
+      "timestamps": [
+        "00:00–00:03",
+        "00:09–00:11"
+      ],
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "2c77b7a0187a786bf1f299811f97d53ffe2a6dd38beda83ad5773ac2b5cd2f49",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "FOX Sports short highlight",
+      "rights_source": "https://www.denverbroncos.com/video/qb-bo-nix-delivers-touchdown-pass-to-rb-rj-harvey-broncos-vs-dolphins",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "palette",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Game clock ticks 5:42 to 5:39 between 00:00 and 00:03. The play-clock suffix goes from :01 through :00 then disappears from the right edge of the 3RD & 12 tab. The wide fixed numerals keep positions without a full backing plate. At 00:10–00:11 the clock holds 5:32 with Miami 3 and Denver 27 still visible. This edit ends before the score updates."
+        }
+      ]
+    },
+    {
+      "record_id": "pl-newcastle-sunderland-2026-clip",
+      "artifact_id": "pl-newcastle-sunderland-2026",
+      "title": "Newcastle United v Sunderland, Premier League Matchweek 14",
+      "creator": "Premier League broadcast graphics as shown on NBC Sports",
+      "date": "2026-12-06",
+      "location": "St. James’ Park, Newcastle upon Tyne, England",
+      "edition": "2026–27 Premier League Matchweek 14",
+      "publisher": "NBC Sports extended highlights from the NBCSN feed",
+      "source_url": "https://www.nbcsports.com/soccer/live/newcastle-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-6",
+      "media_url": "https://link.theplatform.com/s/BxmELC/media/wGOAO6ZQbXZg?formats=MPEG4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Extended HLs: Newcastle v. Sunderland Matchweek 14. Read the upper-left score and elapsed clock.",
+      "timestamps": [
+        "00:42–00:47",
+        "04:15–04:28",
+        "05:29–05:36"
+      ],
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "a3c3b57d1e7635ee799c3416d35e64c1cb8ca2561e844e7d49818427ad75d03f",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "NBC Sports extended highlights from the NBCSN feed",
+      "rights_source": "https://www.nbcsports.com/soccer/live/newcastle-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-6",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type",
+            "palette",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The elapsed clock grows from 0:05 at 00:42 to 0:10 at 00:47. The score remains 0–0 at 04:15 and is 0–1 by 04:28. At 05:29 Sunderland already leads 1–0. The bug is replaced by a player-and-goal band from 05:30 through the 05:34 sample and restores the 0–1 core by 05:36, with the clock now 51:14. This presentation does not encode which team currently has the ball."
+        }
+      ]
+    },
+    {
+      "record_id": "nesn-2021-football-specimen",
+      "artifact_id": "nesn-2021-football",
+      "title": "NESN football scorebug",
+      "creator": "Daktronics, graphics supplier for NESN",
+      "date": "2021",
+      "location": "United States, NESN package",
+      "edition": "Support Document for NESN 2021 Graphics",
+      "publisher": "Daktronics support PDF",
+      "source_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=4",
+      "media_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=4",
+      "media_mime": "application/pdf",
+      "media_item": "NESN football scorebug",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 4, upper horizontal scorebug",
+      "resolution": {
+        "width": 3467,
+        "height": 1950
+      },
+      "downloaded": true,
+      "generated": false,
+      "sha256": "db0a251ec05ae229b6ee49e30173fdf2a0e0ca065920baa91a6513a3532a11cf",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "Daktronics support PDF",
+      "rights_source": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=4",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "Adjacent colored team fields place paired labels and scores before neutral period, clock and down-and-distance cells. The sponsor sits in a separate strip above."
+        }
+      ]
+    },
+    {
+      "record_id": "nesn-2021-basketball-specimen",
+      "artifact_id": "nesn-2021-basketball",
+      "title": "NESN basketball scorebug",
+      "creator": "Daktronics, graphics supplier for NESN",
+      "date": "2021",
+      "location": "United States, NESN package",
+      "edition": "Support Document for NESN 2021 Graphics",
+      "publisher": "Daktronics support PDF",
+      "source_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=5",
+      "media_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=5",
+      "media_mime": "application/pdf",
+      "media_item": "NESN basketball scorebug",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 5, two upper views of one scorebug",
+      "resolution": {
+        "width": 3467,
+        "height": 1950
+      },
+      "downloaded": false,
+      "generated": false,
+      "sha256": "db0a251ec05ae229b6ee49e30173fdf2a0e0ca065920baa91a6513a3532a11cf",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "Daktronics support PDF",
+      "rights_source": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=5",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Basic and expanded states both stack team rows with larger aligned scores and a dark clock strip below. In the expanded example, timeouts append to the left and bonus states to the right of the team rows."
+        }
+      ]
+    },
+    {
+      "record_id": "nesn-2021-hockey-specimen",
+      "artifact_id": "nesn-2021-hockey",
+      "title": "NESN hockey scorebug",
+      "creator": "Daktronics, graphics supplier for NESN",
+      "date": "2021",
+      "location": "United States, NESN package",
+      "edition": "Support Document for NESN 2021 Graphics",
+      "publisher": "Daktronics support PDF",
+      "source_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=6",
+      "media_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=6",
+      "media_mime": "application/pdf",
+      "media_item": "NESN hockey scorebug",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 6, upper-left scorebug",
+      "resolution": {
+        "width": 3467,
+        "height": 1950
+      },
+      "downloaded": false,
+      "generated": false,
+      "sha256": "db0a251ec05ae229b6ee49e30173fdf2a0e0ca065920baa91a6513a3532a11cf",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "Daktronics support PDF",
+      "rights_source": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=6",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two team cells are level with each other. Period and single clock sit above those cells. The example does not show a separate timeout or possession field."
+        }
+      ]
+    },
+    {
+      "record_id": "nesn-2021-lacrosse-specimen",
+      "artifact_id": "nesn-2021-lacrosse",
+      "title": "NESN lacrosse scorebug",
+      "creator": "Daktronics, graphics supplier for NESN",
+      "date": "2021",
+      "location": "United States, NESN package",
+      "edition": "Support Document for NESN 2021 Graphics",
+      "publisher": "Daktronics support PDF",
+      "source_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=6",
+      "media_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=6",
+      "media_mime": "application/pdf",
+      "media_item": "NESN lacrosse scorebug",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 6, upper-right scorebug",
+      "resolution": {
+        "width": 3467,
+        "height": 1950
+      },
+      "downloaded": false,
+      "generated": false,
+      "sha256": "db0a251ec05ae229b6ee49e30173fdf2a0e0ca065920baa91a6513a3532a11cf",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "Daktronics support PDF",
+      "rights_source": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=6",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "This separately titled variant keeps the same sample team scores as the hockey specimen and inserts a different center numeric cell in the upper strip. Its role is not labeled in the still."
+        }
+      ]
+    },
+    {
+      "record_id": "nesn-2021-baseball-specimen",
+      "artifact_id": "nesn-2021-baseball",
+      "title": "NESN baseball scorebug",
+      "creator": "Daktronics, graphics supplier for NESN",
+      "date": "2021",
+      "location": "United States, NESN package",
+      "edition": "Support Document for NESN 2021 Graphics",
+      "publisher": "Daktronics support PDF",
+      "source_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=7",
+      "media_url": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=7",
+      "media_mime": "application/pdf",
+      "media_item": "NESN baseball scorebug",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Page 7, upper-left scorebug",
+      "resolution": {
+        "width": 3467,
+        "height": 1950
+      },
+      "downloaded": false,
+      "generated": false,
+      "sha256": "db0a251ec05ae229b6ee49e30173fdf2a0e0ca065920baa91a6513a3532a11cf",
+      "handling": "Use-specific permission and individual rights holder unconfirmed on the source page. Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "reproduction_credit": "Daktronics support PDF",
+      "rights_source": "https://www.daktronics.com/web-documents/guides/nesn%20insert%20graphic%20package.pdf#page=7",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two stacked team scores pair with an outs/count column and an inning/base diagram column. Occupied bases are yellow. Pitch count and pitch speed are in their own row."
+        }
+      ]
+    }
+  ],
+  "exclusions": [
+    "NBC Sports published two edits of the December 2026 NBC football game. Both are linked under one broadcast artifact and the interception clip does not raise the count.",
+    "The NHL Game 7 recap contains distinct publisher-attributed Sportsnet and ESPN on ABC graphics feeds. The two source time ranges identify the distinct broadcast works in a single downloaded file.",
+    "The two views of the Daktronics basketball bug count once. Each other named NESN specimen is counted by its distinct sport-specific insert design. The GoToBreak cards are outside the live-bug sample.",
+    "The 2025 FOX Super Bowl LIX clips returned missing media and an older NBC January 2026 Steelers–Ravens clip returned an expired-content response. The NBA 2024 Finals landing page was checked as a lead but its highlight asset did not resolve. No time or visual claim relies on those leads.",
+    "The June 2026 profile’s two citations are archived as context rather than identified works. The original Dockside Cup prototype is a proposed application and adds no broadcast evidence."
+  ]
+}

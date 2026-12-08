@@ -2,195 +2,107 @@
 slug: j-gov-futurism
 label: J-Gov Futurism
 first_researched: "2026-06-05"
-last_updated: "2026-06-05"
-source: primary-source-screenshots + behance
-analyzed: "2026-06-05"
-image_count: 9
+last_updated: "2026-12-08"
+source: attributed production stills + photographed frames + maker documentation
+analyzed: "2026-12-08"
+image_count: 2
 evidence_level: limited
+evidence_limitations: Two attributed season-one episode works, with no verified timing for the workstation transitions and additional photographs still awaiting shot attribution.
 new_aesthetic: false
+authoring_format: 1
 aliases: [sibyl-ui, institutional-brutalism, nihon-noir-tech, clinical-brutalism, diegetic-bureaucratic-ui]
 ---
 
 # J-Gov Futurism
 
-> **Origin**: Diegetic UI aesthetic derived from the Sibyl System interface in the anime *Psycho-Pass* (2012–). Sits at the intersection of bureaucratic brutalism, surveillance infrastructure, and specifically Japanese governmental record-keeping aesthetics. The reference triangle: between the holographic maximalism of *Minority Report*, the terminal-green minimalism of classic cyberpunk, and the paper-form density of a real Japanese government document — and deliberately rejects the glamour of the first two in favor of the banality of the third.
+## Current Synthesis — 2026-12-08
 
----
+J-Gov Futurism names the catalog's reading of the fictional Public Safety Bureau's administrative displays in *PSYCHO-PASS* (サイコパス). The 2012 series gives case identity and evidence different scales on the same bounded work surface. Look at the small session and path marks above the Tokitou profile, then the named fields and oversized current reading. The later avatar view lets blue platform graphics overlay that surface while the file identifier is still visible. The same approach accommodates a linked-image case board in episode 7. This is a reading of two attributable episodes of one production, checked against a later licensed companion app and exhibition, with no verified motion timing for the workstation transitions.
+
+## Work and Claim Record (v1)
+
+### Season one episode 5 — Nobody Knows Your Face
+
+- **Work ID:** `psycho-pass-s1-e05`. Production I.G, animation. Japan, 2012, original television episode 5 (誰も知らないあなたの顔). Production I.G credits Sōichi Masui with storyboards, Kaoru Suzuki with episode direction and Kōji Etō with art direction. AllCinema identifies Kanako Yamada as monitor graphics for the season. Individual shot assignments remain unknown.
+- **Inspected view:** `e05-profile-capture` · Still. Full private 1536 × 2048 photograph 08. The player is visible at 10:25 of a 22:57 presentation at 1×. In the display, find the session strip above the Japanese title, the romanized name, the aligned Latin values, the large 26.3 below the title bar and the identifier under the portrait. [Production listing](https://www.production-ig.co.jp/works/psycho-pass/episodes/05.html) · [Licensed episode locator](https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face)
+- **Inspected view:** `e05-profile-partial` · Still. Full private 1536 × 2048 photograph 06 with empty right frame, and photograph 07 cropped at right. Same name, session stamp, reading and graph as 08. These photographs do not establish whether the right panel enters during the shot. [Licensed episode locator](https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face)
+- **Inspected view:** `e05-avatar-capture` · Still. Full private 1536 × 2048 photograph 09. The player reads 10:28 of 22:57 at 1×. The right inset is vivid blue, layers over the portrait region and retains the earlier identifier below it. Cyan highlights the neighboring analytics controls. [Official series timeline, Original Episode 5](https://psycho-pass.com/archive/story/) · [Licensed episode locator](https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face)
+- **Inspected view:** `e05-shion-recap` · Source text. Lilian Min’s recap locates Shion’s Rainy Blue investigation just before the team cross-references avatar visits. Open the Rainy Blue paragraph and its following discussion. [The Mary Sue recap](https://www.themarysue.com/psycho-pass-newbie-recap-ep-5/)
+- **Inspected view:** `s1-monitor-credit` · Source text. Read the 2012 row marked モニターグラフィック in Yamada’s filmography and compare the studio’s season staff page. [AllCinema filmography](https://www.allcinema.net/person/pdf/881292#page=1) · [Production I.G staff](https://www.production-ig.co.jp/works/psycho-pass/staff-cast.html)
+- **Handling:** Work © PSYCHO-PASS Production Committee. Private reproduction credit and native video capture settings are unknown. Metadata and public access checked 2026-12-08. Link to the work and discuss the views. Display, cropping, downloads and production reuse are uncleared.
+
+### Season one episode 7 — The Language of the Chinese Orchid
+
+- **Work ID:** `psycho-pass-s1-e07`. Production I.G, animation. Japan, 2012, original television episode 7 (紫蘭の花言葉). The studio credits Yūichi Nihei with storyboards, Yukio Nishimoto with episode direction and Kōji Etō with art direction. Individual monitor shot assignments remain unknown.
+- **Inspected view:** `e07-case-board-recap` · Still. 320 × 179 episode recap image, inspected at its full published size on 2026-12-08. In the first office briefing following the discovery, compare the three staggered image cards on the left, network linkage dots and the Kuzuhara name and 29.4 on the right. [Studio episode listing](https://www.production-ig.co.jp/works/psycho-pass/episodes/07.html) · [Japanese recap](https://natusola.blog105.fc2.com/blog-entry-626.html) · [Specific reproduced still](https://blog-imgs-54.fc2.com/n/a/t/natusola/pp71b.jpg)
+- **Inspected view:** `e07-board-and-detail` · Still. Full private 1536 × 2048 photographs 01–02 inspected 2026-12-08. Photograph 02 matches the right half of the recap view by the same foreground cable locations, board joints, Kuzuhara portrait, serial and large numeral. Photograph 01 shows the same bezel, staggered cards and network nodes with the right area in a different visible state. Neither photo gives a media timecode.
+- **Handling:** Work © PSYCHO-PASS Production Committee. Recap reproduction by the publisher of 空 と 夏 の 間. Private reproduction credit unknown. Licenses checked 2026-12-08. Link and analyze both. Display, cropping, downloads and production reuse are uncleared.
+
+### Cerevo companion app — licensed adaptation
+
+- **Work ID:** `cerevo-dominator-companion`. Cerevo, app design and publication, Japan. Companion app for the licensed toy launched in 2016. Screenshot app version unspecified.
+- **Inspected view:** `cerevo-settings-view` · Still. Manufacturer’s 1334 × 750 settings still, inspected full size on 2026-12-08. The settings paper sits over the rail and parent file marks. Teal with black fill identifies a current value beside a black-outlined light alternative. A large percentage sits in a circular connection badge. [Manufacturer manual, section 3-7](https://cerevo.com/en/manual/dominator/index.html#3-7-settings) · [Specific screenshot](https://cerevo.com/images/cerevo/blog-Dominator/image05.png)
+- **Inspected view:** `cerevo-adaptation-note` · Source text. Sections 1-2 and 3-7 identify differences from the fiction and describe settings. Consult the manual for the manufacturer's account. [Manufacturer manual](https://cerevo.com/en/manual/dominator/)
+- **Handling:** App graphics credited to PSYCHO-PASS Committee by Cerevo. Manufacturer reproduced screen. Checked the manual and [press credit](https://cerevo.com/en/press/) on 2026-12-08. Link and analyze the exact manual screenshot. Separate display, cropping, download and production reuse of this screenshot are uncleared. Boundary comparison only.
+
+### Chromesthesia Scope — licensed exhibition adaptation
+
+- **Work ID:** `nadia-chromesthesia-scope`. Nadia, exhibition and experience production, Japan, 2024. Takehito Ogawa credited as creative director and Lea Nagano as art director and experience planner (renderings of the names vary).
+- **Inspected view:** `nadia-installations-view` · Still. Maker’s 2560 × 867 composite installation photograph, opened at full size 2026-12-08. The left image puts dark framed screens into physical gates. The right image shows luminous radial graphics projected at room scale in the separate Dominator experience. [Nadia production account, digital experiences](https://nadia.bz/works/psycho-pass/) · [Specific photograph](https://nadia.bz/wp/wp-content/uploads/2024/07/PSYCHO-PASS1-scaled.png)
+- **Handling:** Exhibition credited to Nadia and the anniversary exhibition committee. Nadia published the photograph. Individual photographer and reuse permissions unknown as of 2026-12-08. Link and analyze. Display, cropping, downloads and production reuse are uncleared. Boundary comparison only.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `record-and-result` · Observed | The small session and file marks sit above labeled fields and a much larger numerical result in `e05-profile-capture`. The evidence and the file it belongs to are visible together. | High for the one settled shot. `e07-case-board-recap` places the result inside one overlaid card on a larger case board. |
+| `matte-and-signal` · Observed | Warm light fields and thin dark rules anchor `e05-profile-capture` and `e07-board-and-detail`. The profile reading carries a blue marker, the case reading has a red-looking mark, and cyan appears in other field and panel marks. | Moderate for the visible roles across these views. Display photographs cannot establish original hex colors or calibration. |
+| `reuse-and-exception` · Observed | The session and record identifiers survive the avatar layer in `e05-avatar-capture` and `e05-profile-capture`. Nodes and staggered image tiles also share the case surface in `e07-board-and-detail`. | High for the repeated identifiers and visible layering. The photos do not establish transitions or input. |
+| `production-credit` · Documented | `s1-monitor-credit` identifies a season-level monitor graphics role. The 2024 exhibition has a credited production team and distinct media in `nadia-installations-view`. | Moderate for attribution. A season or installation credit cannot assign individual shots. |
+| `licensed-translation` · Observed | In `cerevo-settings-view` the route marker, rows and selected value share a bounded panel, while a large round indicator and shaded field coexist with rails and clipped edges. `nadia-installations-view` gives a separate example of radial graphics in an experience with a different task. | High for these inspected reproductions. They document variations in later derivatives, with no implication about prevalence or timing in the series. |
+| `bureaucratic-reading` · Inferred | `e05-profile-capture` and `e07-case-board-recap` use repeated file markers and bounded evidence to imply institutional authority. | Moderate as an interpretation. Real Japanese public-service design influence and the first independent use of the English catalog label are unverified. |
+| `returns-desk-adaptation` · Proposed | Carry a stable accession from a register row into the details and handoff receipt. Use a rule and a written selection label so color is redundant. Settle updates immediately. [Original map returns desk](../../tests/workflow-pilot/j-gov-returns-desk.md) | Verify through keyboard handoff and long records at narrow width with enlarged type and color removed. A test of design guidance. |
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| **Palette** | warm off-white/beige base (~`#EDEAE5`); dark charcoal section headers (~`#232323`); near-black text (~`#1A1A1A`); vivid teal sole accent (~`#00C8C0`) | amber/gold for scientific chart data lines (~`#C8900A`); white reversed on dark header bars; mid-gray rule lines (~`#7A8890`) | dark-background oscilloscope sub-panels (~`#141820`); light-blue avatar panel background |
-| **Type** | monospace/tabular `# FIELD : VALUE` all-caps data register; large ultra-heavy numerals (weight 800–900) for primary metric; dense small body in Japanese + Latin bilingual | bold kanji primary name label; lighter-weight romanized subtitle; dark filled section header bars with white/light label | small monospace status pill chips; Japanese tab navigation row |
-| **Texture** | flat matte surface; no gradients, no gloss, no blur; single/double-pixel rule lines in mid-gray | repeating crosshatch strip at full-width bezel bottom (ventilation grille motif); faint dashed grid lines in chart areas | banded/striped texture on some section header bars; diamond watermark motif on avatar panel background |
-| **Shape** | `border-radius: 0` throughout; chamfered 45° corner cuts on outer bezels via `clip-path`; strict bounded rectangular sub-panels; no drop shadows | small teal status chips (~2px radius); thin vertical teal left-edge severity stripe on metric panel | slightly fanned/overlapping profile cards on case board (the single organic exception) |
-| **Motion** | linear fill for progress/loading bars; binary loaded/not-loaded state transitions; no easing, no spring | — | — |
-| **Spatial** | high information density; multiple simultaneous sub-panels; persistent address bars top and bottom; strict non-overlapping grid; spatial logic of form/spreadsheet not canvas | large dominant metric numeral anchoring panel; record-in-hierarchy address/path logic (`/ID_STJ/00547_ASJU0056`) | fanned overlapping case board exception |
-| **Cultural markers** | `# FIELD : VALUE` colon-spaced monospace labels; `TS No : 000000-0000` session IDs; barcode serial `00000 - XXXX - 00000 - 0` at bottom bar; chamfered bezel hardware; crosshatch bottom strip | teal status chips; large dramatic score numeral as sole expressive element; bilingual kanji + romanized subtitle for person records; anime portrait in bordered sub-panel | real-time oscilloscope sub-panel; platform watermark diamond motif |
-
----
+| Dimension | Current reading |
+| --- | --- |
+| Palette | Warm near-neutral fields with charcoal rules, denser dark and cyan pockets. The blue avatar layer and blue record marker limit a teal-only reading. |
+| Type | Small repeated file and field marks, a prominent full name and an even larger metric. Clear Latin alignment and Japanese text play separate roles. Exact series fonts and spacing remain unidentified. |
+| Texture | Matte-looking interiors and a rhythmic gridded bezel band. Photography of a display introduces moiré, spill and contrast shifts. Use visible geometry and relative contrast as the dependable cues. |
+| Shape | Rails, framed fields and chamfered graphic edges within a rounded monitor surround. Some cards overlap. The companion app adds a round connection dial. |
+| Motion | The photographed episode 5 states are three player seconds apart. The start, end, interpolation, hold and any editorial cut inside that interval were unverified. |
+| Spatial | Small repeated identifiers place the record in a larger system. Ruled regions relate an identifier, readings and supplementary evidence. Overlays sometimes leave the underlying file marker visible. |
+| Cultural markers | The Japanese and Latin record roles and quantified readings belong to a Japanese speculative television production’s representation of administrative surveillance. They provide context for the aesthetic rather than a prescription for civic design. |
 
 ## Image Descriptions
 
-1. **Case board / overview screen** — The single organic moment in the entire UI: profile image cards slightly fanned and overlapping, evoking a physical evidence board. Faint thin gray connecting lines between card elements with small filled circle nodes — a sparse relationship/network diagram layered behind card content. Everywhere else in the system: zero overlap, zero bleed, zero layering. This exception proves the rule. Confirms warm beige base, chamfered corner bezels, dark charcoal header bars throughout.
+- Episode 5 profile views 06–08 show the same name, path, large reading and miniature comparison chart. View 09 shares the record and adds a vivid platform-branded analytics overlay. The two clock readouts are positional markers from one player presentation.
+- Episode 7 views 01–02 and the recap still show the same board, with staggered frames and connection dots behind the data.
+- Unresolved view 03 shows a dark area-level readout above a light matrix. Views 04–05 are of one lab screen. The graph and parameter table at left and stacked progress sheets at right match across the frontal image and oblique view. The former shows a partially filled progress strip. Neither yields progress motion or a textually confirmed episode.
+- The Cerevo app screenshot compares volume and mutually exclusive choices in a settings ledger with visibly layered panels. Nadia’s actual exhibition separates lined physical gates from a luminous projection. Those adapted contexts are separate from production imagery.
 
-2. **User profile card, full view** — Confirms: chamfered corner bezel with crosshatch hatching strip at full-width bottom edge; `TS No : 001145-0003` session identifier and `/ID_STJ/00547_ASJU0056` path string in small monospace at top status bar; dark filled section header bars ("PROFILE", "LAST RECORDED", "RESULT") with white label text; solid teal-fill on active/linked address fields (flat, no gradient, no border-radius); PSYCHOPASS score panel with large ultra-heavy type, "Clear Color" label, mini histogram of historical score distribution; `00475 - AFTE - 34575 - 3` barcode serial number at bottom status bar.
+## Direct Media Audit
 
-3. **Area Level monitor — dual-register screen** — Left sub-panel: dark background, vertical teal bar chart, "Area Level: 20.3" in large white type — oscilloscope/live-readout instrument aesthetic. Right sub-panel: off-white background, large tabular numerals in bold weight (87.9, 25.8 visible), teal-filled cell highlights for active records. The two modes — dark instrument panel and light form panel — co-exist on one screen without visual tension, unified by the same teal accent and hard sub-panel borders.
+The [ledger](j-gov-futurism/media-ledger.json) counts two production works via inspected stills. Of nine private views, six belong to the two attributed works (two in episode 7 and four in episode 5), and three belong to two unresolved screen groups. One public recap reproduction corroborates the episode 7 attribution and belongs to that work. Nine small episode 5 archive stills from the franchise and studio (278 × 160 and 230 × 128) show scene context, including three composition matches between the two publishers. They yield no additional legible workstation record. Four episode 6 recap files produced no readable match to the unresolved lab screens. Two full-size licensed-derivative views give boundary comparisons. The temporary analysis retained sixteen public image files, with zero historical files or footage published. The two original desk readings are application assets.
 
-4. **Forensics analysis / progress screen** — Vertical checklist of items (MLC-01 through MLC-10), each with a horizontal teal fill bar indicating completion state — no checkboxes, no icons, just fill level. Master progress bar: large teal fill on the left, dark unfilled on the right, "COMPLETE 65%" in large type. Terminal/command-line application logic applied to a visual GUI. Confirms teal as the active/progress color.
-
-5. **Raman spectroscopy chart** — Amber/gold thin data line plotted on the same off-white background as the rest of the UI — no contrasting dark chart area. Faint dotted/dashed grid lines. Axis labels tiny. Reads as a scientific instrument printout or lab report reproduced on paper. Confirms amber as the sole scientific-data chart color, distinct from the teal accent.
-
-6. **Scientific/data composite screen** — Additional forensics data and scientific chart panels. Confirms consistency of amber chart lines, beige background, small monospace labels, and thin ruled table lines across multiple data types on a single screen. Dual panel layout confirms the sub-panel grid logic.
-
-7. **User profile, close crop** — Clearest available view of the `# FIELD : VALUE` label format: `# NAME : YUICHI TOKITOU`, `# DATE OF BIRTH : 19 FEB 2098`. All-caps, spaced colon separators, monospace alignment — reads as a config file or database dump rendered as a visual interface. PSYCHOPASS/FIXED POINT OBSERVATION sub-panel: thin vertical teal left-edge stripe, score 26.3 in large ultra-heavy type, "Clear Color" label, mini vertical-bar histogram of historical score distribution, "RECORDED AVERAGE" secondary label with smaller number.
-
-8. **User profile, full panel view** — Shows complete layout: anime-style illustrated portrait in clearly bordered rectangular sub-panel (left); Japanese tab navigation row as small dark pills; barcode-format serial number at bottom status bar; small mode chip. Confirms warm beige base throughout, bilingual Japanese/Latin field labels, multiple simultaneous sub-panels without overlap.
-
-9. **Melancholia / virtual avatar screen** — Virtual avatar displayed against a light-blue background with small scattered diamond shapes — the only decorative element in the entire UI system, and even here it reads as platform branding/watermark rather than aesthetic choice. Selected avatar panel has vivid teal border treatment; unselected panels are borderless or thin-ruled. "Rainy Blue" platform badge in small pill format. Analytics sub-panel with teal-filled data bars and large numeric value. Confirms teal as the active/selected state color throughout the system.
-
----
+The 10-work floor and 30-work working target remain unmet. The best evidence is concentrated in two monitor sequences from one animation studio and one season. Japanese terms モニターグラフィック and 画面デザイン, the studio’s episode and credit pages, the production committee’s archive, recaps with identified scenes, and artist-side records found useful leads with uneven visibility. The publisher’s [on-demand index](https://psycho-pass.com/ondemand/), [season-one promos](https://psycho-pass.com/archive/trailer/index.php), [licensed episode 5 stream](https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face), [Crunchyroll’s first-episode upload](https://www.youtube.com/watch?v=g6CrXYzbWXU), [official later-film trailer](https://www.youtube.com/watch?v=9GVMoxhtrY8) and [Mountain Studio’s later credits](https://mountain-st.com/2019/10/24/psycho-pass/) identify plausible playback/production leads. Playback could not be verified through the available browser connection. Zero durations, easing curves, or interaction policies were established. The three independent playable-work target remains open. The creator listings for Yedio’s *Unofficial Wellness App* and Kae Oh’s *Daily UI #6* are fan concept leads. Their gallery records provide no production or timing evidence. [Yedio portfolio discovery](https://www.behance.net/search/projects/fui%20ui%20design) · [Kae Oh portfolio](https://www.behance.net/kaeveeoh)
 
 ## Analysis
 
-_Analyzed: 2026-06-05 | Images reviewed: 9 | Analyst: visual analysis workflow_
+For a representative detail, compare the small file identifier with the large reading in episode 5 before looking at the avatar inset that covers part of the same screen. This relationship survives if the primary reading changes from a score to a place or text state and moves closer to its own label on a narrow interface. Carry the file identity into the destination, use visible dark rules to hold the groups together, and give the foreground selection an ordinary label. The stage prop’s case cards and image layering are examples of a visual relationship, independent of any timing claim.
 
-### Color
-
-| Role | Hex | Notes |
-|---|---|---|
-| Background / bezel base | `#EDEADF` | Warm off-white, HSL ~42°, 15%, 90%; slight yellow-tan undertone; never grey |
-| Section header bars | `#232220` | Near-black warm charcoal, HSL ~45°, 5%, 14%; white text reversed out |
-| Primary text | `#1E1C18` | Warm near-black, HSL ~45°, 10%, 11%; used for all body + label copy |
-| Teal accent (primary) | `#00B8BF` | Vivid cyan-teal, HSL ~182°, 100%, 37%; sole chromatic accent across all light panels |
-| Teal accent (dark panel variant) | `#00D4D8` | Slightly lighter/brighter rendering of same teal on dark oscilloscope backgrounds |
-| Amber / gold chart lines | `#C8900A` | Warm amber, HSL ~42°, 91%, 41%; used exclusively for scientific data line plots |
-| Rule / border lines | `#9A9890` | Warm medium gray, HSL ~42°, 5%, 59%; used for all 1–2px sub-panel dividers |
-| Faint chart grid lines | `#CCCAC4` | Near-invisible warm light gray; used for dashed axis grid in chart areas only |
-| Header bar text | `#F0EEEA` | Slightly warm white; reversed out of charcoal header bars |
-| Dark panel background | `#16181A` | Very dark cool near-black, HSL ~210°, 10%, 10%; oscilloscope / live-readout sub-panels only |
-| Avatar background / diamond motifs | `#88C0CC` | Muted cyan-blue; decorative only, used on virtual avatar platform background |
-
-**Palette cluster 1 — Institutional base**: `#EDEADF`, `#9A9890`, `#232220`, `#1E1C18`
-**Palette cluster 2 — Active accent**: `#00B8BF`, `#00D4D8`
-**Palette cluster 3 — Data channels**: `#C8900A`, `#CCCAC4`
-**Palette cluster 4 — Exception surfaces**: `#16181A`, `#88C0CC`
-
-Contrast pairs:
-- `#1E1C18` text on `#EDEADF` background: ~17:1 (WCAG AAA pass)
-- `#F0EEEA` text on `#232220` header bar: ~14:1 (WCAG AAA pass)
-- `#EDEADF` text reversed on `#00B8BF` teal: ~2.8:1 (WCAG AA fail — teal used as fill/indicator, not readable text background; white `#FFFFFF` on `#00B8BF` is ~3.1:1, borderline AA for large text only)
-- `#00D4D8` bars on `#16181A` dark panel: ~8:1 (WCAG AA pass)
-
-### Shape
-
-- **Outer bezel corners**: 45° chamfered cut, NOT CSS `border-radius`. CSS implementation: `clip-path: polygon(12px 0%, calc(100% - 12px) 0%, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0% calc(100% - 12px), 0% 12px)` (chamfer ~12px estimated from screen proportions; exact value may be 10–14px)
-- **All interior sub-panels**: `border-radius: 0` — hard right angles throughout
-- **Small status chips / tab labels**: `border-radius: 0` (no rounding, or at most 1–2px)
-- **"Rainy Blue" platform badge (virtual avatar screen)**: `border-radius: 12px–14px` (pill/capsule — exception; platform branding element only)
-- **Teal left-edge severity stripe**: 4–6px wide vertical bar, `border-radius: 0`, solid fill
-- **Geometry**: rectilinear throughout; chamfered only on outermost hardware bezel
-- **Silhouette energy**: compact, contained; nothing bleeds, nothing overlaps (except case board cards in 01.jpg)
-
-### Typography
-
-- **Data register type** (`# FIELD : VALUE` labels, status bar IDs, serial numbers): monospace category; geometric mono style; weight ~400; tracking normal ~0em; all-caps; tabular figures; letter-spacing on colon separators creates readable column alignment
-- **Large kanji name** (時任雄一 and equivalents): sans-serif; weight ~800–900; tracking tight ~−0.01em to 0em; the largest expressive typographic element after the score numeral
-- **Score numeral** (26.3, 29.4, etc.): sans-serif; weight ~800–900; scale dramatically larger than all surrounding type — estimated 5–6× body size; zero tracking
-- **Romanized subtitle** (Yuichi Tokitou, etc.): sans-serif; weight ~300–400; tracking normal; set smaller and lighter beneath kanji
-- **Section headers** (PROFILE, LAST RECORDED, RESULT, PSYCHOPASS): sans-serif; weight ~600–700; tracking wide ~0.06–0.08em; uppercase; rendered as white text reversed into filled dark header bar
-- **Body/form text** (Japanese narrative fields, biographical records): sans-serif; weight ~400; tracking normal; small — approximately 10–12px equivalent screen size; bilingual Japanese/Latin
-- **"RECORDED AVERAGE", "Clear Color", secondary labels**: sans-serif; weight ~400; tracking wide ~0.05em; very small
-- **Scale contrast**: high — score numeral (display-size) vs. all surrounding text (very small body). Exactly two sizes dominate: very large (score + primary kanji name) and very small (everything else). Nothing in between
-
-### Spacing & Density
-
-- **Baseline unit** (estimated): 8px
-- **Top status bar height**: ~24px
-- **Section header bar height**: ~28–32px
-- **Bottom status bar height**: ~28px
-- **Internal sub-panel padding**: ~16px (horizontal); ~12px (vertical)
-- **Gaps between section header bars and content**: ~8px
-- **Rule/divider lines between fields**: 1px at `#9A9890`; vertical rhythm every ~24px in dense form areas
-- **Score numeral sub-panel left-edge stripe width**: 4–6px
-- **Tab navigation pill height**: ~20–22px; gap between pills: ~4px
-- **Mini histogram bar width**: ~2–3px each; gap ~1px; total histogram width ~80px estimated
-- **Density**: compact — multiple simultaneous sub-panels, no decorative whitespace; all space is either occupied by content or is functional data gap
-
-### Texture
-
-| Technique | CSS implementation | Opacity / strength |
-|---|---|---|
-| Flat matte base surface | `background-color: #EDEADF; box-shadow: none;` | — no texture; flatness is the effect |
-| Bottom bezel crosshatch grip strip | `background: repeating-linear-gradient(45deg, #9A9890 0px, #9A9890 1px, transparent 1px, transparent 4px), repeating-linear-gradient(-45deg, #9A9890 0px, #9A9890 1px, transparent 1px, transparent 4px)` on a `#EDEADF` base; height ~20–24px | Lines at ~25% opacity of rule-gray on base |
-| Chart grid lines (dashed) | `border: none; background-image: repeating-linear-gradient(90deg, #CCCAC4 0px, #CCCAC4 1px, transparent 1px, transparent [interval]px)` | ~40% opacity |
-| Teal solid fill (active state) | `background-color: #00B8BF; border-radius: 0; box-shadow: none; backdrop-filter: none;` | Fully flat, no overlay |
-| Dark oscilloscope panel | `background-color: #16181A;` | Fully flat, no gradient or noise |
-
-No blur, no `backdrop-filter`, no `box-shadow`, no gradients, no grain, no noise anywhere. Every surface is completely flat.
-
-### Motion (inferred)
-
-The characters in *Psycho-Pass* interact with the Sibyl System fluidly and without friction — panels materialize, data populates, records load — all with the effortless precision of a system that was designed to be used, not admired. Motion is purposeful and fast, never decorative. The easing vocabulary is smooth and confident: quick-start / smooth-settle, not bounce or spring. Nothing overshoots. Nothing hesitates.
-
-- **Panel entry / reveal**: scan-line wipe top-to-bottom, or opacity fade with subtle upward translate (`translateY(-6px) → translateY(0)`); `duration: 180–280ms`; `cubic-bezier(0.16, 1, 0.3, 1)` (fast start, smooth settle — no bounce)
-- **Data field population**: sequential reveal — fields appear in reading order, each delayed by ~30–40ms stagger; individual field `duration: 100–150ms`; `transition: opacity linear`
-- **Score / large numeral**: animated count-up from 0 to final value; `duration: 400–600ms`; `timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94)` (ease-out deceleration as it approaches the real value)
-- **Progress bar fill**: `transition: width 300ms linear` per segment — no ease-in or ease-out; each MLC bar fills independently at uniform rate; master bar fills proportionally as items complete
-- **Teal active-state highlight**: instant snap — `transition-duration: 0ms`; selected cells/fields switch state with no fade; the system acknowledges input immediately
-- **Tab / section navigation**: `transition: opacity 80ms linear` crossfade — near-instant; no slide, no push
-- **Mini histogram bars**: stagger-reveal left-to-right; each bar `duration: 60ms`; `delay: [index] * 20ms`; `transition: height linear`
-- **Implied easing (default)**: `cubic-bezier(0.16, 1, 0.3, 1)` for all panel-level transitions (fast acceleration, smooth deceleration, no overshoot). `linear` for fills and progress. `cubic-bezier(0.25, 0.46, 0.45, 0.94)` for count-up numerals
-- **Pace character**: fast and precise — total time from "record requested" to "record displayed" feels under 500ms; the system responds at the speed of a professional tool, not a consumer app
-- **Reduced-motion dependency**: low — all motion is additive enhancement; the static layout is fully legible without any animation; `@media (prefers-reduced-motion: reduce)` can set all durations to `0ms` without loss of meaning
-
-### Layout (UI screenshots)
-
-- **Outer bezel model**: full-screen panel with persistent top + bottom status bars; content area between them
-- **Top status bar**: full width; ~24px tall; contains session ID left + file path right; separated from content by single 1px rule
-- **Bottom status bar**: full width; ~28px tall; contains barcode serial number + mode chip left; crosshatch grip strip occupies bottom ~20–24px of bezel
-- **Main content layout (profile screens)**: two-column; left ~60% data/form column + right ~40% portrait column; `grid-template-columns: 3fr 2fr` approximate
-- **Section headers**: full width of content area; `width: 100%; background: #232220; color: #F0EEEA; padding: 6px 16px`
-- **Sub-panels**: hard-bordered rectangular regions; `border: 1px solid #9A9890; padding: 12px 16px; border-radius: 0`
-- **PSYCHOPASS score sub-panel**: approximately half-width of content area; sits below "LAST RECORDED" header; `display: grid; grid-template-columns: 6px 1fr 1fr` (left stripe + score area + histogram area)
-- **Tab navigation row (bottom of content)**: full-width row of small dark-filled pill chips; `display: flex; gap: 4px; padding: 4px 16px; background: transparent`
-- **Min layout width**: ~600px (estimated; designed for fixed terminal-style display, not responsive)
-- **Max layout width**: unconstrained / full-screen
-- **Z-axis layers**: 2 layers — bezel frame + content panels; no floating elements, no overlapping (except case board overview screen)
-- **Scroll behavior**: inferred as non-scrolling; each screen is a complete record view filling the full panel; navigation via tab chips, not scroll
-
----
+The unaffiliated map returns desk makes one selection and one written acknowledgement. All values, typography choices and layout dimensions are design proposals. Its still update has no animation, delay or interruption policy to infer from the source. The record helps readers track a map packet and requires no data about a person. [Fixture and test](../../tests/workflow-pilot/j-gov-returns-desk.md)
 
 ## Connections
 
-- **`brutalism`** — shares exposed function, no ornament, structural honesty. Differs: background is warm institutional beige not raw browser defaults; the aesthetic is matte government polish not deliberate ugliness; content is high-density professional data not bare HTML.
-- **`swiss-international`** — shares grid rigor, typographic austerity, information-first hierarchy. Differs: warm-toned base not cool modernist white; form-dense bilingual content not editorial Swiss columns; no aesthetic whitespace as design statement; chamfered hardware casing not graphic poster logic.
-- **`flat-design`** — shares no gradients, no drop shadows, hard surface geometry. Differs: warm beige base not clean white or bright primaries; chamfered not right-angle only; monospace data-register typography not clean marketing sans; purpose is bureaucratic processing not approachable consumer UI.
-- **`neubrutalism`** — shares structural honesty and visible system logic. Differs: institutional restraint not deliberately raw/crude; teal sole accent not high-contrast primary color palette; no thick decorative black borders or oversized UI elements.
-- **`early-internet`** — shares monospace data registers and the terminal logic of `# FIELD : VALUE` format. Differs: visually polished matte institutional skin over the data logic; warm beige not terminal green/black; form-panel density not sparse hyperlink-era pages.
-- **`skeuomorphism`** — chamfered bezel geometry and crosshatch bottom strip suggest physical hardware texture, overlapping slightly. Differs: no wood grain, no leather, no chrome reflections — the hardware suggestion is structural/functional, not ornamental.
-
----
+- **Swiss International Style** may use equally strong labels and a well-spaced two-column grid for the same handoff. Here the stable accession appears in both the register and the selected details as a filed and explicitly active record. The visible rule at the selected row and repeated identifier carry the same relationship when the layout stacks.
+- **Fictional User Interface / Diegetic Screens** is a broader practice spanning device overlays, projections and displays. Nadia’s radial installation illustrates the wider range. The work-surface hierarchy of the in-world records is the narrower direction.
+- **Skeuomorphism** overlaps where the bezel, rail or stacked sheets suggest a physical device or folder. The underlying record still reads when those structural ornaments are omitted.
 
 ## Research Updates
 
-*2026-06-05 — Initial profile created from primary-source anime screenshots (9 images from a local reference set, all capturing the Sibyl System interface in *Psycho-Pass*). Research analysis notes provide full dimension breakdown, typographic analysis, panel-element inventory, and thematic reading. New aesthetic — not currently in the 56-entry aesthetic-literacy dictionary. `new_aesthetic: true` — candidate for promotion after cross-source evidence is gathered.*
+- 2026-06-05: Initial analysis and fan concept search. [Preserved earlier profile](j-gov-futurism/2026-06-05-research.md).
+- 2026-12-08: Rechecked the nine declared views at useful scale. Grouped the repeated record, board and lab views, anchored the first two to episodes 5 and 7, and distinguished derivative work. The earlier frequencies, timing estimates and categorical claims about hue, overlap and corners are superseded by the scoped observations above. The installed direction was retained with revised guidance. [Disposition](j-gov-futurism/research-disposition.json).
 
-## Research Update 2026-06-05
-
-*Web research pass: Behance searches for `psycho pass design`, `psycho pass art`, `sci-fi institutional UI`, `surveillance dashboard UI design`.*
-
-**FUI as the design community label**: Psycho-Pass UI is recognized and tagged in the design community as **FUI** (Fictional User Interface) — an established practice of studying, recreating, and designing in the style of fictional screen interfaces. Related tags applied by other designers: `FUI`, `futuristic`, `sci-fi`, `concept art`. This is the community vocabulary most likely to surface adjacent real-world design work.
-
-**Fan design projects confirming the aesthetic**:
-- *PSYCHO-PASS — The Unofficial Wellness App Design* (Yedio 地方{設}畜, Taiwan, 2021; Behance 116846591) — A concept design explicitly evoking "an app issued by the Public Safety Bureau, incorporating the Sibyl System." The designer names health quantification + mental wellness tracking as the institutional logic that maps to the aesthetic. Confirms the governmental/surveillance-apparatus reading is the central identity that other designers recognize and adopt. Tagged FUI, futuristic, sci-fi.
-- *Daily UI #6 - User Profile (Psycho Pass)* (Kae Oh, SF, 2017; Behance 49020253) — A profile card UI reinterpretation. Tagged anime, psycho pass, Sci Fi, futuristic. Confirms durability of the aesthetic — designers were replicating it as early as 2017.
-- *DOMINATOR - Website Concept* (Thu D, 2022; Behance 135941125) — Website concept for the Dominator weapon from the Psycho-Pass world. Tagged anime, landing page, ui design, website. Confirms the aesthetic extends beyond the Sibyl System specifically to the broader show's visual design language.
-
-**Brutalism cross-corroboration**: Two independent designers created Brutalism-framed Psycho-Pass work ("Brutalism Style Psycho-Pass Poster" and "Diseño Brutalista de Psycho-Pass"). This independently validates the research doc's placement of this aesthetic in close proximity to Brutalism — and is consistent with the `## Connections` section in this profile.
-
-**Real-world institutional UI adjacency**: Behance's "Road video surveillance software" (125065023) — a real CCTV/road monitoring dashboard — surfaces near the top of `surveillance dashboard UI` searches and exhibits similar vocabulary: beige/light base, hard sub-panel grid, functional information density, minimal accent color. Confirms that J-Gov Futurism reads as adjacent to real-world institutional infrastructure UI, not as generic cyberpunk.
-
-**Summary**: The aesthetic has stable recognition in the FUI design subculture, has been independently recreated since at least 2017, and its brutalist/institutional character is the consistent anchor point for how other designers interpret and apply it.
+For corrections, open a [catalog issue](https://github.com/alexiseverage/aesthetic-frontend-skills/issues/new) with the episode or edition, underlying work or view ID, original link and a shot locator.

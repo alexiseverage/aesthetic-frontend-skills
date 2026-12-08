@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map returns desk · Cairn City Archive</title>
+  <link rel="stylesheet" href="desk.css">
+  <script src="desk.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div class="office">Cairn City Archive</div>
+      <div class="intro">
+        <div>
+          <p class="specimen">Fictional service demonstration</p>
+          <h1>Map returns desk</h1>
+          <p>Match the accession on your receipt, then check which counter takes the bundle.</p>
+        </div>
+        <dl class="register">
+          <div><dt>Register</dt><dd>MAP / RETURNS</dd></div>
+          <div><dt>Location</dt><dd>North Annex</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <div class="desk">
+      <section class="index" aria-labelledby="index-title">
+        <h2 id="index-title">Transfer register</h2>
+        <ul class="records"></ul>
+      </section>
+
+      <section class="details" aria-labelledby="detail-title">
+        <h2 id="detail-title">Record details</h2>
+        <div class="detail-content">Select a bundle from the register.</div>
+      </section>
+    </div>
+
+    <p class="receipt" role="status"></p>
+    <noscript>This local demonstration needs JavaScript to select bundles and record a handoff.</noscript>
+  </main>
+</body>
+</html>
