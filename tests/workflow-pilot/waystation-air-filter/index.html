@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waystation 08 · Air filter service</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background: #121917;
+      color: #f0f4e9;
+      font: 1rem/1.55 system-ui, sans-serif;
+      margin: 0;
+    }
+    main { max-width: 53rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+    header { border-block: 1px solid #4c6d62; padding-block: 0.9rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(1.5rem, 4vw, 2.15rem); line-height: 1.2; }
+    h2 { font-size: 1.12rem; }
+    .station, .serial { font-family: ui-monospace, monospace; }
+    .station { color: #a6dec5; }
+    .board { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.9rem; margin-block: 1.35rem; }
+    section { padding: 1rem; border: 1px solid #719184; background: #1e2c28; min-width: 0; }
+    section h2, .serial { margin-bottom: 0.55rem; }
+    .active { border-inline-start: 0.35rem solid #e8b875; }
+    .summary { margin-block-end: 0.65rem; }
+    button {
+      border: 1px solid #b5d7c8; background: #a6dec5; color: #15211b;
+      font: inherit; padding: 0.55rem 0.7rem; min-block-size: 2.75rem;
+    }
+    :focus-visible { outline: 3px solid #f3bf75; outline-offset: 4px; }
+    [aria-disabled="true"] { border-style: dashed; background: transparent; color: inherit; }
+    .result { margin-block: 0.7rem; font-weight: 700; }
+    [hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="station">WAYSTATION 08</p>
+      <h1>Air filter service</h1>
+    </header>
+    <div class="board">
+      <section class="active" aria-labelledby="bay-a">
+        <p class="serial">MODULE A04</p>
+        <h2 id="bay-a">Common room filter</h2>
+        <p class="summary" id="filter-state">Inspection due. Scan the service tag.</p>
+        <div id="controls" hidden>
+          <button type="button" id="advance">Scan service tag</button>
+        </div>
+        <noscript>
+          <p>Offline handoff: check the service tag on A04 and record the service in the paper log.</p>
+        </noscript>
+      </section>
+      <section aria-labelledby="bay-b">
+        <p class="serial">MODULE B17</p>
+        <h2 id="bay-b">Galley filter</h2>
+        <p>In service. No action due.</p>
+      </section>
+    </div>
+    <p class="result" id="receipt" role="status"></p>
+  </main>
+  <script>
+    const button = document.querySelector("#advance");
+    const filterState = document.querySelector("#filter-state");
+    const receipt = document.querySelector("#receipt");
+    const steps = [
+      { state: "Tag verified. A replacement is ready.", action: "Record filter replacement" },
+      { state: "Filter replaced. Next inspection is in the service log.", action: "Service recorded" },
+    ];
+    let nextStep = 0;
+    document.querySelector("#controls").hidden = false;
+    button.addEventListener("click", () => {
+      if (nextStep === steps.length) return;
+      const { state, action } = steps[nextStep];
+      nextStep += 1;
+      filterState.textContent = state;
+      button.textContent = action;
+      receipt.textContent = "Common room filter A04. " + state;
+      if (nextStep === steps.length) button.setAttribute("aria-disabled", "true");
+    });
+  </script>
+</body>
+</html>

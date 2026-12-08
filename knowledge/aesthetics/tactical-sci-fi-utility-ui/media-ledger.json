@@ -1,0 +1,370 @@
+{
+  "media": [
+    {
+      "record_id": "nms-drop-pod-01",
+      "artifact_id": "nms-drop-pod",
+      "title": "Drop pod repair objective scene",
+      "creator": "Hello Games",
+      "provenance": "2022 Waypoint release",
+      "source_url": "https://www.nomanssky.com/waypoint-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2022/10/drop-pod-missions-1-1040w.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1040×585",
+      "view": "Field scene, labeled in publisher guide",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A cyan outline localizes a service object against irregular terrain. The announcement documents a marker and guide mission. The image itself has no readable status copy."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nms-inventory-01",
+      "artifact_id": "nms-inventory",
+      "title": "Starship inventory overview",
+      "creator": "Hello Games",
+      "provenance": "2022 Waypoint release",
+      "source_url": "https://www.nomanssky.com/waypoint-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2022/10/inventory-redesign-1-1040w.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1040×585",
+      "view": "Whole inventory panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Dense fixed cells preserve location while a right pane carries the current starship identification and specs."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nms-inventory-02",
+      "artifact_id": "nms-inventory",
+      "title": "Starship inventory overview",
+      "creator": "Hello Games",
+      "provenance": "2022 Waypoint release",
+      "source_url": "https://www.nomanssky.com/waypoint-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2022/10/inventory-filters-1-1040w.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1040×213",
+      "view": "Separate item-filter display",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The publisher's graphic groups equal outlined filter icons while one selected category fills its circle."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "nms-inventory-01"
+    },
+    {
+      "record_id": "nms-catalogue-01",
+      "artifact_id": "nms-catalogue",
+      "title": "Catalogue and Guide — Exploration Milestones",
+      "creator": "Hello Games",
+      "provenance": "2022 Waypoint release",
+      "source_url": "https://www.nomanssky.com/waypoint-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2022/10/milestone-guidance-1-1040w.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1040×585",
+      "view": "Current category and objective panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A persistent tab and category rail identify the current area. The right pane uses a progress line, icon and task names."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nms-visor-01",
+      "artifact_id": "nms-visor",
+      "title": "Analysis Visor",
+      "creator": "Hello Games",
+      "provenance": "2018 NEXT release",
+      "source_url": "https://www.nomanssky.com/next-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2018/07/visor-1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080×608",
+      "view": "Context overlay over the landscape",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Perimeter text keeps the center of the landscape open. Selection and terrain indications share a transparent field with labels on opposing sides."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nms-appearance-01",
+      "artifact_id": "nms-appearance",
+      "title": "Appearance Customization",
+      "creator": "Hello Games",
+      "provenance": "2018 NEXT release",
+      "source_url": "https://www.nomanssky.com/next-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2018/07/character-customisation-1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080×608",
+      "view": "Appearance choice panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An upright object preview remains while segmented option groups and a persistent list occupy the right half."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nms-board-01",
+      "artifact_id": "nms-board",
+      "title": "Mission Board",
+      "creator": "Hello Games",
+      "provenance": "2017 Atlas Rises release",
+      "source_url": "https://www.nomanssky.com/atlas-rises-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2017/08/MissionBoard_2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080×608",
+      "view": "Named board and selection panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Object rows and labels sit on a blue tint. One fixed selection group remains readable beside the speaking figure."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nms-log-01",
+      "artifact_id": "nms-log",
+      "title": "Mission Log",
+      "creator": "Hello Games",
+      "provenance": "2017 Atlas Rises release",
+      "source_url": "https://www.nomanssky.com/atlas-rises-update/",
+      "media_url": "https://www.nomanssky.com/media/legacy/uploads/2017/08/MissionLog-1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "700×394",
+      "view": "Mission detail and objective list",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The active row in the left column has a distinct fill. The right side repeats the selected title and its objectives in a separate region."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nms-milestone-01",
+      "artifact_id": "nms-milestone",
+      "title": "Waypoint milestone notification",
+      "creator": "Hello Games",
+      "provenance": "2022 Waypoint release",
+      "source_url": "https://www.nomanssky.com/waypoint-update/",
+      "media_url": "https://www.youtube.com/watch?v=KWgZ2kjL4bM",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "854×480",
+      "view": "Normal-speed Chrome playback, sampled at 0:28, 0:30, 0:31, and 0:34",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same passage through the red corridor has no central toast at 0:28. By 0:30 it displays a centered badge, unlock label and progress line. The view is free of the same toast by 0:34."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": false,
+      "locator": "Normal-speed browser playback, sampled 0:28, 0:30, 0:31, and 0:34"
+    },
+    {
+      "record_id": "nms-editor-01",
+      "artifact_id": "nms-editor",
+      "title": "Orbital starship assembly interface",
+      "creator": "Hello Games",
+      "provenance": "2024 Orbital release",
+      "source_url": "https://www.nomanssky.com/orbital-update/",
+      "media_url": "https://www.youtube.com/watch?v=i3svmrkl3_M",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "854×480",
+      "view": "Normal-speed Chrome playback, sampled at 0:40, 0:43, and 0:48",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The hull preview advances from a ghosted shape to a partial assembly, then a colored model. Text commands change from designing to inserting components to selecting colors and assembling, with the preview kept in the same stage."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": false,
+      "locator": "Normal-speed browser playback, sampled 0:40, 0:43, and 0:48"
+    },
+    {
+      "record_id": "ds-settings-01",
+      "artifact_id": "ds-settings",
+      "title": "Dead Space PC gameplay settings",
+      "creator": "Motive Studio / EA Accessibility",
+      "provenance": "2023 remake, official PC accessibility documentation",
+      "source_url": "https://www.ea.com/able/resources/dead-space/dead-space/pc/gameplay",
+      "media_url": "https://media.contentapi.ea.com/content/dam/eacom/ea-accessibility/dead-space/pc/dead-space-pc-gameplay-picture-1.png.adapt.crop16x9.1920w.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1893×1041",
+      "view": "Gameplay settings, upper selection and context panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Stacked translucent panes recede into a dark scene. The active row has a pronounced outline and separate right-side text; the keyboard control strip uses both key shapes and words."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    }
+  ]
+}

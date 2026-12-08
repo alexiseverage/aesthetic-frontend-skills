@@ -5,16 +5,20 @@ family: speculative-robotics
 era: late-20th-century-present game and sci-fi HUDs
 aliases: ["tactical HUD", "sci-fi HUD", "military HUD", "game HUD overlay"]
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related: ["high-performance-hmi", "fictional-user-interface-diegetic", "j-gov-futurism"]
 subsets: []
 ---
 
 # Tactical Sci-Fi Utility UI
 
+## Design check
+
+On an original fictional maintenance board, keep the active module name visible from inspection to completion and hold adjacent controls and statuses in place. Check both state changes with a keyboard and confirm the written result stays available without motion.
+
 ## Scope
 
-Tactical Sci-Fi Utility UI is the game and speculative-military HUD overlay system built from reticles, minimaps, ammo/status modules, compasses, brackets, and translucent data frames. Use it for fictional tactical overlays, game-inspired dashboards, or sci-fi mission metaphors. Do not treat it as real military, medical, automotive, or industrial HMI guidance.
+Tactical Sci-Fi Utility UI gives fictional crews clearly named objects, anchored objectives and visible handoffs. It suits game-style navigation, equipment inspection and spacecraft service tasks. Use the researched conventions as visual references for fictional settings.
 
 The evidence is limited and text/visual-reference-source based. Motion states are noted from asset descriptions, but timing should be treated cautiously unless inspected directly.
 
@@ -28,7 +32,7 @@ The evidence is limited and text/visual-reference-source based. Motion states ar
 
 **Shape**: Center reticles, brackets, circles, crosshairs, hex frames, compass arcs, minimaps, weapon/ammo modules, health bars, objective panels, and angular edge ornaments.
 
-**Motion**: Reticle states, aim start/wide changes, data population, scan sweeps, and module in/out transitions are appropriate recommendations. Provide static reduced-motion states.
+**Motion**: Keep the changing prompt and final status readable immediately. Reserve transient emphasis for the local target and keep a persistent text record.
 
 **Spatial**: Viewport-framing HUD layout: center reticle, corner modules, edge-anchored panels, compass at top/bottom, status clusters at periphery, and transparent central field.
 
