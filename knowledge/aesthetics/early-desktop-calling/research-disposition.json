@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "Net2Phone and NetSpeak show the handset branch. Cornell, MSN and Ekiga supply a different desktop arrangement with explicit connection or presence fields. The currently checked 13 align after the shared-page reconciliation.",
+  "remaining_work": "Keep the separate VocalTec releases grouped at product-family level until their interface identity can be resolved. Use preserved playback if evaluating how call states actually change."
+}
