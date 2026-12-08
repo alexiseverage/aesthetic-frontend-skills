@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aesthetic-design.art"><img src="screenshots/aesthetic-frontend-skills-logo.gif" alt="Aesthetic Frontend Skills" width="420" /></a>
+  <a href="https://aesthetic-design.art"><img src="screenshots/aesthetic-frontend-skills-logo.webp" alt="Aesthetic Frontend Skills" width="420" /></a>
 </p>
 
 <p align="center">

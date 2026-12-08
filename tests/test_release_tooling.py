@@ -1,5 +1,6 @@
 import os
 import re
+from html.parser import HTMLParser
 from pathlib import Path
 
 
@@ -99,6 +100,32 @@ def test_readme_covers_public_positioning_and_maintainer_workflow():
 
     for phrase in required_phrases:
         assert phrase in readme
+
+
+def test_readme_brand_links_to_site_with_a_small_logo_download():
+    class BrandLogo(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.href = None
+            self.links = []
+
+        def handle_starttag(self, tag, attrs):
+            attrs = dict(attrs)
+            if tag == "a":
+                self.href = attrs.get("href")
+            elif tag == "img" and attrs.get("alt") == "Aesthetic Frontend Skills":
+                self.links.append((self.href, attrs["src"]))
+
+        def handle_endtag(self, tag):
+            if tag == "a":
+                self.href = None
+
+    logo = BrandLogo()
+    logo.feed((REPO_ROOT / "README.md").read_text(encoding="utf-8"))
+    assert logo.links, "README must include the linked project logo and its alt text"
+    for destination, source in logo.links:
+        assert destination == "https://aesthetic-design.art"
+        assert 0 < (REPO_ROOT / source).stat().st_size < 1_000_000
 
 
 def test_ci_runs_release_validation_and_skills_discovery():
