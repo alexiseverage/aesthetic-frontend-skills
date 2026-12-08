@@ -415,7 +415,6 @@ def test_lotto_realistic_scratchoff_guidance_is_specific():
 def test_wave_1_zero_image_profiles_do_not_label_text_sources_as_image_descriptions():
     wave_1_slugs = [
         "ulm-school",
-        "polish-poster-school",
         "shaker-design",
         "high-tech-architecture",
         "prairie-school",

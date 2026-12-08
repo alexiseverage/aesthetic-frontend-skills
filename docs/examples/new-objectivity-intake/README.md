@@ -1,0 +1,11 @@
+# Enamel tray intake comparison
+
+Open [the portable comparison](index.html) and match the sample to the fictional north archive intake slip. Use the reading controls to switch between two interpretations of the same data. The New Objectivity treatment makes the silhouette and location of each repair easy to compare. The New Typography treatment gives the item name and condition text priority, with a smaller corroborating drawing. Both can support the task. The narrower observation is that the first treatment keeps the decisive edge easier to compare visually.
+
+The diagram takes its cue from Kanoldt’s separation of recognizably different details on a single surface, and from Höch’s treatment of different vessels against a common ground. Renger-Patzsch’s photograph of glasses is a related example with different shadows and stronger cropping. Heinrich Jost’s type-led 1929 advertising spread grounds the neighbor comparison. The drawings, fictional records and type styling are contemporary proposals. [Work and claim record](../../../knowledge/aesthetics/new-objectivity.md#work-and-claim-record-v1)
+
+Try removing both illustrations or viewing the page on a narrow screen. The matching rule, identifying names and provenance should stay readable. The check reports Tray A and the condition that distinguishes it. Cropping both repairs free of the tray rim would erase the visual basis for that decision. A full-color image of the repaired area has the same failure if it omits location.
+
+The keyboard choice and answer worked at 1040 px and 320 px, including 320 px with 200% text, reduced motion and hidden diagrams. The same task remained available with scripts disabled and the page offline. Neither treatment had horizontal overflow in these checks. The type-led treatment could still solve the task from the recorded condition. The comparison tests this example and does not measure recognition across readers.
+
+The CSS illustrations are original to this example. Source artwork and reproductions are linked in the profile for attribution and inspection. A reader can follow the source-page links to report an object-record error or [submit a sourced correction to the catalog](https://github.com/alexiseverage/aesthetic-frontend-skills/issues/new).

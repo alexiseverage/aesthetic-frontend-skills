@@ -1,0 +1,1689 @@
+{
+  "media": [
+    {
+      "record_id": "no-kanoldt-still-life-i-view",
+      "artifact_id": "no-kanoldt-still-life-i",
+      "title": "Stillleben I",
+      "creator": "Alexander Kanoldt",
+      "work_date": "1926",
+      "medium_or_edition": "Oil on canvas, A II 629",
+      "location": "Neue Nationalgalerie, Berlin",
+      "source_form": "painting",
+      "source_url": "https://search.smb.museum/object/obj-962781",
+      "media_url": "https://search.smb.museum/media/images/originals/970/005/5970136.NG_A_II_629__001_Kilger.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 757,
+        "height": 950
+      },
+      "inspection_notes": "Plant tips, baseboard and lower-right grouping. Source rendition 4242 × 5324 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Deep green leaves cross a horizontal baseboard above clay pots. In the lower-right cluster the red book, white brush pot and slim upright brush stay individually readable through overlaps and small contrasts."
+        }
+      ],
+      "reproduction_credit": "Andres Kilger / Staatliche Museen zu Berlin",
+      "rights_source": "https://search.smb.museum/object/obj-962781",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "fd32fb7aa67c741f41a70ab6fcd9fe67d891c1d6997595e1a3535de136b8156f",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-grosz-grey-day-view",
+      "artifact_id": "no-grosz-grey-day",
+      "title": "Grauer Tag (Grey Day)",
+      "creator": "George Grosz",
+      "work_date": "1921",
+      "medium_or_edition": "Oil on canvas, B 97",
+      "location": "Neue Nationalgalerie, Berlin",
+      "source_form": "painting",
+      "source_url": "https://search.smb.museum/en/object/obj-964051",
+      "media_url": "https://search.smb.museum/media/thumbnail/images/thumbs/extra_large/805/005/5805319.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 652,
+        "height": 950
+      },
+      "inspection_notes": "Stepped brickwork, foreground lapel and receding figures. Source rendition 703 × 1024 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "The brickwork cuts the foreground official off from the man with a cane. The ribbon, briefcase and tightly drawn face make the near figure socially specific, while the factory and worker recede into blocks and smoke."
+        }
+      ],
+      "reproduction_credit": "Andres Kilger / Staatliche Museen zu Berlin. VG Bild-Kunst",
+      "rights_source": "https://search.smb.museum/en/object/obj-964051",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "1a24a4fc10d9648c96831d3a7fe153059428b957779f5ff7bc2eda96a9640116",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-schrimpf-crossing-view",
+      "artifact_id": "no-schrimpf-crossing",
+      "title": "Bahnübergang (Railway Crossing)",
+      "creator": "Georg Schrimpf",
+      "work_date": "1932",
+      "medium_or_edition": "Oil on canvas, A IV 408",
+      "location": "Neue Nationalgalerie, Berlin",
+      "source_form": "painting",
+      "source_url": "https://search.smb.museum/object/obj-959676",
+      "media_url": "https://search.smb.museum/media/images/originals/813/005/5813646.NG_A_IV_408__001_vanLinn.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 950,
+        "height": 662
+      },
+      "inspection_notes": "Rail convergences at lower left, arch and signal near center. Source rendition 1603 × 1117 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Multiple rails meet beneath a bridge with a level top edge. The small red signal interrupts restrained greens and browns while arch, bare tree and fence clarify separate depths in a landscape without a crowd."
+        }
+      ],
+      "reproduction_credit": "Christoph van Linn / Staatliche Museen zu Berlin",
+      "rights_source": "https://search.smb.museum/object/obj-959676",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "13371b69a87f6dda30434a5892f9fe442366e06fced397f1533463477986e8d3",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-grossberg-power-plant-view",
+      "artifact_id": "no-grossberg-power-plant",
+      "title": "Berlin Power Plant under Construction",
+      "creator": "Carl Grossberg",
+      "work_date": "1930",
+      "medium_or_edition": "Graphite on yellow-beige wove paper, 2002.7",
+      "location": "Cleveland Museum of Art",
+      "source_form": "drawing",
+      "source_url": "https://www.clevelandart.org/art/2002.7",
+      "media_url": "https://piction.clevelandart.org/cma/ump.di?e=AC1F19158A59550ED4CBBC9CF45E14A0160D7F721BF1362672B3612244AE7365&s=24247294&se=685090774&v=2&f=2002.7_w.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 950,
+        "height": 681
+      },
+      "inspection_notes": "Left scaffolding against finished wall and shoreline. Source rendition 1246 × 893 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Repeating narrow windows make the finished wall legible beside a lattice of exposed steel and scaffolding. A dark sweep of water lowers contrast across the foreground, leaving the difference between structures readable well above it."
+        }
+      ],
+      "reproduction_credit": "Cleveland Museum of Art reproduction. Photographer unidentified",
+      "rights_source": "https://www.clevelandart.org/art/2002.7",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "32f05ce1bf810d8110096a38d198e1d491e2169a35849ec8936e4380dbaa20e0",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-dix-roesberg-view",
+      "artifact_id": "no-dix-roesberg",
+      "title": "The Businessman Max Roesberg, Dresden",
+      "creator": "Otto Dix",
+      "work_date": "1922",
+      "medium_or_edition": "Oil on canvas, 1992.146",
+      "location": "The Metropolitan Museum of Art, New York",
+      "source_form": "painting",
+      "source_url": "https://www.metmuseum.org/art/collection/search/485934",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/485934/1005920/restricted",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 412,
+        "height": 600
+      },
+      "inspection_notes": "Calendar and clock above desk objects. Source rendition 412 × 600 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "cultural-markers",
+            "type"
+          ],
+          "observation": "A round clock and tear-off calendar sit one above the other in cool green space. The paper in the sitter’s hand is angled toward the inkstand and telephone below, putting business equipment in the same visual argument as his suit."
+        }
+      ],
+      "reproduction_credit": "The Metropolitan Museum of Art collection photograph. Photographer unidentified",
+      "rights_source": "https://www.metmuseum.org/art/collection/search/485934",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "1caae487256e0de02c15a48670c8e5291064879ff4bb940dbc2492f3dde89215",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-schrimpf-child-view",
+      "artifact_id": "no-schrimpf-child",
+      "title": "Knabenbildnis [Peter in Sizilien] (Child Portrait [Peter in Sicily])",
+      "creator": "Georg Schrimpf",
+      "work_date": "1925",
+      "medium_or_edition": "Oil on canvas, M.2013.18",
+      "location": "Los Angeles County Museum of Art",
+      "source_form": "painting",
+      "source_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=4",
+      "media_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 723,
+        "height": 1050
+      },
+      "inspection_notes": "Shoe and land beyond red railing. PDF p. 4. Source rendition 1197 × 1738 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A turquoise garment dominates the near-full-height standing portrait. Rectilinear red railings isolate the carefully outlined shoe and clothing from a narrow glimpse of a distant settlement."
+        }
+      ],
+      "reproduction_credit": "Museum Associates/LACMA, 2015",
+      "rights_source": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=4",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "9f52e3036915f7c26f9dbc4d5d2214f1cc1319900fe92c00024f68ccd59ef708",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Georg Schrimpf — Knabenbildnis [Peter in Sizilien] (Child Portrait [Peter in Sicily])",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-scholz-veterans-view",
+      "artifact_id": "no-scholz-veterans",
+      "title": "Kriegerverein (War Veterans’ Association)",
+      "creator": "Georg Scholz",
+      "work_date": "1921",
+      "medium_or_edition": "Oil on wood",
+      "location": "Staatliche Kunsthalle Karlsruhe",
+      "source_form": "painting",
+      "source_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=6",
+      "media_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1050,
+        "height": 965
+      },
+      "inspection_notes": "Lapel awards, tavern and street signs. PDF p. 6. Source rendition 1339 × 1230 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "cultural-markers",
+            "type"
+          ],
+          "observation": "Black-suited figures with enlarged bodies stand below a rich painted sign field. Legible tavern lettering and ribbons place the group in a particular civic scene, while the poster strip, factory and rural fields share the same town horizon."
+        }
+      ],
+      "reproduction_credit": "A. Fischer and H. Kohler / Staatliche Kunsthalle Karlsruhe. ARS and VG Bild-Kunst",
+      "rights_source": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=6",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "40eac50904d394b08da382edc1d17f5210d457b57846c71e3234c36d5ee5ef37",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Georg Scholz — Kriegerverein (War Veterans’ Association)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-renger-allotment-view",
+      "artifact_id": "no-renger-allotment",
+      "title": "Schrebergartenlandschaft (Allotment Garden Landscape)",
+      "creator": "Albert Renger-Patzsch",
+      "work_date": "1929",
+      "medium_or_edition": "Gelatin silver print",
+      "location": "Galerie Berinson, Berlin",
+      "source_form": "photograph",
+      "source_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=8",
+      "media_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1050,
+        "height": 768
+      },
+      "inspection_notes": "Gate, beds and industrial skyline. PDF p. 8. Source rendition 1429 × 1045 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A dark gate opens visually into parallel tracks between plots. The faint factory chimneys at the horizon echo the upright posts, keeping cultivation and industry connected in one sharply described view."
+        }
+      ],
+      "reproduction_credit": "Galerie Berinson. Albert Renger-Patzsch Archiv / Ann and Jürgen Wilde / ARS",
+      "rights_source": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=8",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "b05bc11aaec9e20bd964ac81ecfcd0d8efcc45a8fdcfb533336b6daf62e992ec",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Albert Renger-Patzsch — Schrebergartenlandschaft (Allotment Garden Landscape)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-dix-beauty-view",
+      "artifact_id": "no-dix-beauty",
+      "title": "An die Schönheit (To Beauty)",
+      "creator": "Otto Dix",
+      "work_date": "1922",
+      "medium_or_edition": "Oil and collage on canvas",
+      "location": "Von der Heydt-Museum, Wuppertal",
+      "source_form": "painting",
+      "source_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=10",
+      "media_url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=10",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 903,
+        "height": 1050
+      },
+      "inspection_notes": "Telephone, drum and column bays. PDF p. 10. Source rendition 1430 × 1663 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "The suited central figure grasps a telephone part while the drum blocks the lower-right passage. Placed in tight bays beneath gold capitals, objects and bodies interrupt the impression of a smoothly ordered nightclub."
+        }
+      ],
+      "reproduction_credit": "Von der Heydt-Museum. ARS and VG Bild-Kunst",
+      "rights_source": "https://www.lacma.org/sites/default/files/module-uploads/E4E_UnflinchingRealismConsolidated.pdf#page=10",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "fa0b47b6d6fc0c033b83acf2034948bc7096065dead1713a25d15cb1f1ce2658",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Otto Dix — An die Schönheit (To Beauty)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-biermann-onion-view",
+      "artifact_id": "no-biermann-onion",
+      "title": "Winterzwiebel (Winter Onion)",
+      "creator": "Aenne Biermann",
+      "work_date": "c. 1926–1928",
+      "medium_or_edition": "Gelatin silver print",
+      "location": "Stiftung Ann und Jürgen Wilde, Bayerische Staatsgemäldesammlungen, Munich",
+      "source_form": "photograph",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 325,
+        "height": 423
+      },
+      "inspection_notes": "Silhouette of stem and seed head. PDF p. 29. Source rendition 325 × 423 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The smooth stem cuts diagonally into a dense mass of spines. The plain backdrop makes their irregular lengths and the deep gaps between them legible without the surrounding plant bed."
+        }
+      ],
+      "reproduction_credit": "Stiftung Ann und Jürgen Wilde. Photographer of reproduction unidentified",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "c0cd0c2cf762d9cd36dd39e542cc0d9cbf4fe708800469d0b88342d6206bb85b",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Aenne Biermann — Winterzwiebel (Winter Onion)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-renger-irons-view",
+      "artifact_id": "no-renger-irons",
+      "title": "Bügeleisen für Schuhfabrikation (Irons for Shoe Manufacture)",
+      "creator": "Albert Renger-Patzsch",
+      "work_date": "1928",
+      "medium_or_edition": "Gelatin silver print",
+      "location": "Bayerische Staatsgemäldesammlungen, Munich",
+      "source_form": "photograph",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 305,
+        "height": 404
+      },
+      "inspection_notes": "Ranks of tips, handles and specular patches. PDF p. 29. Source rendition 305 × 404 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Staggered rows of dark metal heads sit on pale curved handles. A few bright reflections interrupt the repetitions and describe the common surface shape without separating the objects from their production arrangement."
+        }
+      ],
+      "reproduction_credit": "Albert Renger-Patzsch Archiv / Stiftung Ann und Jürgen Wilde. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "06c6724f0316c90378b59a636f80451ee30230b6000bf42393e2831f3d170010",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Albert Renger-Patzsch — Bügeleisen für Schuhfabrikation (Irons for Shoe Manufacture)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-raederscheidt-gloves-view",
+      "artifact_id": "no-raederscheidt-gloves",
+      "title": "Junger Mann mit gelben Handschuhen (Young Man with Yellow Gloves)",
+      "creator": "Anton Räderscheidt",
+      "work_date": "1921",
+      "medium_or_edition": "Oil on wood",
+      "location": "Galerie Berinson, Berlin",
+      "source_form": "painting",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 348,
+        "height": 483
+      },
+      "inspection_notes": "Gloves at lower center and window grids. PDF p. 29. Source rendition 348 × 483 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Pale yellow gloves nearly meet under a dark bow tie. Elbows create a conspicuous polygon around the torso while window grids and a largely empty square recede behind the figure."
+        }
+      ],
+      "reproduction_credit": "Galerie Berinson. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "6dfcfaf596efe193e8669cdaeb8577e161a34c2f941b2031333b605eb3cf73af",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Anton Räderscheidt — Junger Mann mit gelben Handschuhen (Young Man with Yellow Gloves)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-sander-painter-view",
+      "artifact_id": "no-sander-painter",
+      "title": "Maler [Anton Räderscheidt] (Painter [Anton Räderscheidt])",
+      "creator": "August Sander",
+      "work_date": "1926",
+      "medium_or_edition": "Gelatin silver print, original print",
+      "location": "Die Photographische Sammlung/SK Stiftung Kultur, Cologne",
+      "source_form": "photograph",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=29",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 331,
+        "height": 479
+      },
+      "inspection_notes": "Figure on right, broad street and details of façades. PDF p. 29. Source rendition 331 × 479 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The dark overcoat is a sharply bounded vertical near the right edge. Street perspective and ornamented façades occupy the rest of the frame, giving this portrait a more materially specific setting than Räderscheidt’s painted square."
+        }
+      ],
+      "reproduction_credit": "Die Photographische Sammlung/SK Stiftung Kultur – August Sander Archiv. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "d6e8d33c6a95da29f049745d2c3d5775a7921c7c30531775e0f37afb6d8c1951",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "August Sander — Maler [Anton Räderscheidt] (Painter [Anton Räderscheidt])",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-grossberg-self-view",
+      "artifact_id": "no-grossberg-self",
+      "title": "Selbstbildnis (Self-Portrait)",
+      "creator": "Carl Grossberg",
+      "work_date": "1928",
+      "medium_or_edition": "Oil on wood",
+      "location": "Private collection, Germany",
+      "source_form": "painting",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=30",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 396,
+        "height": 481
+      },
+      "inspection_notes": "Brush, red tie and machinery behind shoulders. PDF p. 30. Source rendition 396 × 481 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The diagonal painted brush crosses the sitter’s red tie, while the perpendicular steel and window shapes make a different order immediately behind him. Sharp teal and red details contradict a uniformly gray reading."
+        }
+      ],
+      "reproduction_credit": "Grisebach GmbH",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "fb300a9dc8f054bc1c3b65d03bcb6805c13668859f513074ad70ae293a9df9f0",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Carl Grossberg — Selbstbildnis (Self-Portrait)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-dix-flechtheim-view",
+      "artifact_id": "no-dix-flechtheim",
+      "title": "Bildnis des Kunsthändlers Alfred Flechtheim (Portrait of the Art Dealer Alfred Flechtheim)",
+      "creator": "Otto Dix",
+      "work_date": "1926",
+      "medium_or_edition": "Oil on wood",
+      "location": "Neue Nationalgalerie, Berlin",
+      "source_form": "painting",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=30",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 287,
+        "height": 420
+      },
+      "inspection_notes": "Paper and frame beneath hands. PDF p. 30. Source rendition 287 × 420 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The ringed fingers, striated jacket and open papers are discrete textures against dark space. The dealer’s angular outline and enlarged hands are paired with framed art at both edges."
+        }
+      ],
+      "reproduction_credit": "Jörg P. Anders, bpk / Nationalgalerie, via RMN–Grand Palais. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "e2a6215aff4a5f857ac8d34f212c6ba25bc0dfbbfbf414fc9b823b7aff8e14a3",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Otto Dix — Bildnis des Kunsthändlers Alfred Flechtheim (Portrait of the Art Dealer Alfred Flechtheim)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-sander-painters-view",
+      "artifact_id": "no-sander-painters",
+      "title": "Malerehepaar [Martha und Otto Dix] (Painter Couple)",
+      "creator": "August Sander",
+      "work_date": "1925–1926",
+      "medium_or_edition": "Gelatin silver print, modern print",
+      "location": "Die Photographische Sammlung/SK Stiftung Kultur, Cologne",
+      "source_form": "photograph",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=30",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 392,
+        "height": 329
+      },
+      "inspection_notes": "Shoulder overlap and gaze against blank field. PDF p. 30. Source rendition 392 × 329 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A nearly empty backdrop foregrounds the difference between a direct gaze and turned profile. Pale collar edges connect the pair visually without making their poses match."
+        }
+      ],
+      "reproduction_credit": "Die Photographische Sammlung/SK Stiftung Kultur – August Sander Archiv. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "28fe6376b255a7de3067e290a68ad41557ecac5cd70da4efd7b28dab889c4db3",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "August Sander — Malerehepaar [Martha und Otto Dix] (Painter Couple)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-hoech-glasses-view",
+      "artifact_id": "no-hoech-glasses",
+      "title": "Gläser (Glasses)",
+      "creator": "Hannah Höch",
+      "work_date": "1927",
+      "medium_or_edition": "Oil on canvas",
+      "location": "Hessen Kassel Heritage",
+      "source_form": "painting",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 316,
+        "height": 320
+      },
+      "inspection_notes": "Vessel rims, diamond support and upper-right flower. PDF p. 31. Source rendition 316 × 320 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The tilted tabletop holds glass bases on a common plane, but each vessel preserves its distinctive silhouette. A single red-orange flower sits apart from the blue-gray reflections and shadows."
+        }
+      ],
+      "reproduction_credit": "bpk / Museumslandschaft Hessen Kassel, via RMN–Grand Palais. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "b2ff1f4c6a3dab43ed0734d412edcf09518a70743bd4b40c84ee9f5a20b5ff2e",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Hannah Höch — Gläser (Glasses)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-renger-glasses-view",
+      "artifact_id": "no-renger-glasses",
+      "title": "Gläser (Glasses)",
+      "creator": "Albert Renger-Patzsch",
+      "work_date": "1926–1927",
+      "medium_or_edition": "Photograph, print process unspecified in dossier",
+      "location": "Galerie Berinson, Berlin",
+      "source_form": "photograph",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 312,
+        "height": 223
+      },
+      "inspection_notes": "Overlapping rims and elliptical light patterns. PDF p. 31. Source rendition 312 × 223 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Hard light throws layered ellipses across the bright surface. Several glasses are cut by the frame yet stay identifiable through their distinct rims, stems, and traced shadows."
+        }
+      ],
+      "reproduction_credit": "Albert Renger-Patzsch Archiv / Ann and Jürgen Wilde. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "c32e688a07e3ff04bf62aa57c8431440611107b2fe1447b993f1552d759e69cc",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Albert Renger-Patzsch — Gläser (Glasses)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-renger-locomotive-view",
+      "artifact_id": "no-renger-locomotive",
+      "title": "Triebwerk einer Lokomotive (Locomotive Drive Mechanism)",
+      "creator": "Albert Renger-Patzsch",
+      "work_date": "1925",
+      "medium_or_edition": "Photograph, vintage print",
+      "location": "Galerie Berinson, Berlin",
+      "source_form": "photograph",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 300,
+        "height": 241
+      },
+      "inspection_notes": "Rods meeting the drive wheel and bearings. PDF p. 31. Source rendition 300 × 241 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The crop makes diagonal rods prominent, while bolts, joints and spokes remain recognizable. Oblique geometry can coexist with an identifiable assembly and says nothing about an animated cycle."
+        }
+      ],
+      "reproduction_credit": "Albert Renger-Patzsch Archiv / Ann and Jürgen Wilde. ADAGP",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "b8bdc1d81f2d5cb1b5f786c9c18d7eaaf37c505734459d5d12b67e4d8bd0d018",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Albert Renger-Patzsch — Triebwerk einer Lokomotive (Locomotive Drive Mechanism)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-schoenberg-headlights-view",
+      "artifact_id": "no-schoenberg-headlights",
+      "title": "Scheinwerferlicht (Headlight Beam)",
+      "creator": "Ewald Schönberg",
+      "work_date": "c. 1930",
+      "medium_or_edition": "Painting, support unspecified in brochure",
+      "location": "Städtische Sammlungen Freital",
+      "source_form": "painting",
+      "source_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=5",
+      "media_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 323,
+        "height": 425
+      },
+      "inspection_notes": "Vehicle silhouette and edge of the illuminated road. PDF p. 5. Source rendition 323 × 425 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Headlight falloff exposes a turn, trunks and ground texture while a dark fender remains legible in front. A dramatic light source can locate concrete surroundings without making the scene an empty mood image."
+        }
+      ],
+      "reproduction_credit": "Franz Zadniček / Städtische Sammlungen Freital",
+      "rights_source": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=5",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "e43b15ec3320b47a52cd2544907ceb77ee8942806f8b43738e963de06cd1f6a4",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Ewald Schönberg — Scheinwerferlicht (Headlight Beam)",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-grosz-herrmann-neisse-view",
+      "artifact_id": "no-grosz-herrmann-neisse",
+      "title": "Porträt des Schriftstellers Max Herrmann-Neiße",
+      "creator": "George Grosz",
+      "work_date": "1925",
+      "medium_or_edition": "Painting, Kunsthalle Mannheim portrait version",
+      "location": "Kunsthalle Mannheim",
+      "source_form": "painting",
+      "source_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=5",
+      "media_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 326,
+        "height": 324
+      },
+      "inspection_notes": "Hands on wood armrests and patterned cushion. PDF p. 5. Source rendition 326 × 324 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Pale hands and spectacles draw attention against the black suit. Bright small flowers behind the head and the sloped, sharply delineated chair lend the writer his own setting and resist reducing the portrait to a hostile caricature."
+        }
+      ],
+      "reproduction_credit": "Cem Yücetas / Kunsthalle Mannheim. Estate of George Grosz and VG Bild-Kunst",
+      "rights_source": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=5",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "292aae931546816f9e296c757d9c461fc5626241da38bbb28a6277e3c7512355",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "George Grosz — Porträt des Schriftstellers Max Herrmann-Neiße",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-heise-spring-view",
+      "artifact_id": "no-heise-spring",
+      "title": "Verblühender Frühling",
+      "creator": "Wilhelm Heise",
+      "work_date": "1926",
+      "medium_or_edition": "Painting on wood, G 1955",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/verbluehender-fruehling-30017392",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/6/4/csm_G_1955_Heise_A2_ONLINE_365c09bd51.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 800,
+        "height": 742
+      },
+      "inspection_notes": "Instrument boxes, cup, plant stems and profile. Source rendition 800 × 742 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "At the packed bench, a white cup and gleaming instrument coils stay identifiable among angular containers. Upright stems and a dark lamp hold a boundary between crowded middle distance and the rear wall."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Wilhelm Heise or successors.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/verbluehender-fruehling-30017392",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "cfd884c3f812b34da4573a27cbda6ed1b9035ae83e7f5abd4945a35813eaf043",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-kanoldt-cactus-view",
+      "artifact_id": "no-kanoldt-cactus",
+      "title": "Kaktus-Stillleben",
+      "creator": "Alexander Kanoldt",
+      "work_date": "1923",
+      "medium_or_edition": "Painting, G 14222",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/kaktus-stillleben-30007821",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/c/3/csm_G_14222__Kanoldt_ONLINE_9bba28a24c.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 660,
+        "height": 950
+      },
+      "inspection_notes": "Jagged cactus tips and colored boxes. Source rendition 800 × 1151 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Each cactus arm has a precise serrated edge against the rectilinear walls. Blue and yellow boxes define edges on the tabletop below, with orange buds providing small warmer interruptions."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Rights holder unconfirmed.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/kaktus-stillleben-30007821",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "dec22906ae42a228de4f68d80cdb2fbe524cd864686a0338de0bb622f5ee8dd1",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-schrimpf-still-life-view",
+      "artifact_id": "no-schrimpf-still-life",
+      "title": "Stillleben",
+      "creator": "Georg Schrimpf",
+      "work_date": "1929",
+      "medium_or_edition": "Painting on canvas, G 13609",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/stillleben-30019395",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/b/5/csm_G_13609__SchrimpfG_ONLINE_71cb8c3751.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 710,
+        "height": 950
+      },
+      "inspection_notes": "Rounded jug and vase against a small opening. Source rendition 800 × 1070 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A large blue rounded jug overlaps a tapered ochre vase, while the house and hillside are visible through a narrow opening. The broad tonal modeling stays smooth even where the boundaries clearly identify every object."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Record states CC0 for the reproduction.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/stillleben-30019395",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "41e8bd24a93c4697f7601e674d29c2fb70d9c93992cc2440ec96d61017d8d7a5",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-unold-chair-view",
+      "artifact_id": "no-unold-chair",
+      "title": "Küchenstuhl",
+      "creator": "Max Unold",
+      "work_date": "1929",
+      "medium_or_edition": "Painting on canvas, G 16200",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/kuechenstuhl-30013271",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/1/f/csm_G_16200__UnoldM_scan_A2_ONLINE_5a634c27fd.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 716,
+        "height": 950
+      },
+      "inspection_notes": "Rim, knife, basket weave and seat. Source rendition 800 × 1062 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The teal seat provides a single surface for food, bowl, wicker and a slender knife. Their outlines and surfaces remain distinct in the warm room even as the towel drops behind a chair rail."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Max Unold or successors.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/kuechenstuhl-30013271",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "afc8045fb7ffe288c75317e41a53930f3ed6ba10868384fc5a4a1a3c320a476f",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-mense-don-pepe-view",
+      "artifact_id": "no-mense-don-pepe",
+      "title": "Don Pepe",
+      "creator": "Carlo Mense",
+      "work_date": "1924",
+      "medium_or_edition": "Painting, G 12423",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/don-pepe-30007839",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/1/b/csm_G_12423__MenseC_scan_A2_ONLINE_fcc78c7786.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 698,
+        "height": 950
+      },
+      "inspection_notes": "Frontal hat, low wall and clasped hand. Source rendition 800 × 1089 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The level hat brim and low horizon steady a frontal portrait. A hand breaks the surrounding black coat and buildings are reduced to a few clear edges against the blue field."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Rights holder unconfirmed.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/don-pepe-30007839",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "525f2b2925a76c447bd6efc5b4c2dcc94615b009682bf33eed9fd1b44e5fbaec",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-hoch-self-view",
+      "artifact_id": "no-hoch-self",
+      "title": "Selbstbildnis",
+      "creator": "Käte Hoch",
+      "work_date": "1929",
+      "medium_or_edition": "Oil on canvas, G 17295",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/selbstbildnis-30006708",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/b/d/csm_G_17295_HochK_ONLINE_3134257c9f.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 800,
+        "height": 911
+      },
+      "inspection_notes": "Brush, palette, easel and plant. Source rendition 800 × 911 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A single angled brush continues the line of the painter’s hand across a dark palette. The narrow easel edge and serrated fern leave the painter’s working position legible in a domestic window space."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Record states CC0 for the reproduction.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/selbstbildnis-30006708",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "d293a81dfa0361356ae02615e9f6806bf3d9888adba4b900095173be1e02f865",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-ploberger-oculist-view",
+      "artifact_id": "no-ploberger-oculist",
+      "title": "Porträt eines Augenarztes",
+      "creator": "Herbert Ploberger",
+      "work_date": "c. 1928–1930",
+      "medium_or_edition": "Painting on wood, G 17335",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/portraet-eines-augenarztes-30006553",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/2/6/csm_G_17335_FH_380__PlobergerH_ok_A2_ONLINE_9732900c11.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 762,
+        "height": 950
+      },
+      "inspection_notes": "Head, wall diagram and tabletop model. Source rendition 800 × 997 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A raised pair of spectacles, the painted eye diagram and the model on the desk occupy three scales within one view. Their crisp separation keeps the profession explicit despite the visual surprise of the oversize eye."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. VG Bild-Kunst.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/portraet-eines-augenarztes-30006553",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "8c638388d893e1bcc575fc8418ec6fcd6b23972704b244d6b3878d416a60dc30",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-nueckel-funeral-view",
+      "artifact_id": "no-nueckel-funeral",
+      "title": "Begräbnis",
+      "creator": "Otto Nückel",
+      "work_date": "1928–1929",
+      "medium_or_edition": "Painting on canvas, G 10928",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/begraebnis-30015336",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/e/2/csm_G_10928__NueckelO_scan_A2_ONLINE_d55013dd98.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 800,
+        "height": 651
+      },
+      "inspection_notes": "Carriage procession and intersecting walls. Source rendition 800 × 651 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "From above, the procession moves across narrow bridges and behind fences. The black carriage roof is surrounded by ordinary gardens, storefronts and roof forms instead of occupying an isolated ceremonial backdrop."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Otto Nückel or successors.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/begraebnis-30015336",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "dc43618d7178002babb170b2bb522952a47f445837f29374c42948c59cfa8859",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-zernack-buehrle-view",
+      "artifact_id": "no-zernack-buehrle",
+      "title": "Frl. Bührle",
+      "creator": "Heinrich Zernack",
+      "work_date": "1926",
+      "medium_or_edition": "Painting on plywood, G 18406",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/frl-buehrle-30009783",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/3/0/csm_G_18406__Zernack_scan_A3_ONLINE_8d14fd9aa4.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 438,
+        "height": 950
+      },
+      "inspection_notes": "Open arched window, rug and scarf. Source rendition 800 × 1734 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The green textile and black coat have sharp silhouettes against a strong red alcove. The carpet’s dense repeated pattern remains confined beneath the figure and the small open window places the interior in a landscape."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Rights holder unconfirmed.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/frl-buehrle-30009783",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "3f596a67c0dbf69a0d0ebbc0cce5940bcc636f51d0833a74c8a7dc241f3c41e8",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-schlichter-brecht-view",
+      "artifact_id": "no-schlichter-brecht",
+      "title": "Bertolt Brecht",
+      "creator": "Rudolf Schlichter",
+      "work_date": "c. 1926",
+      "medium_or_edition": "Painting on canvas, G 12719",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/bertolt-brecht-30031909",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/8/c/csm_G_12719__Schlichter_A2_ONLINE_0b2995de5d.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 577,
+        "height": 950
+      },
+      "inspection_notes": "Leather bunching, cigar and background machinery. Source rendition 800 × 1317 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Brecht’s raised fingers and small cigar are held in front of crisply defined streaks in a glossy jacket. The dark industrial curves behind him occupy the margins without dissolving into decorative haze."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Viola Roehr v. Alvensleben.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/bertolt-brecht-30031909",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "6cc9fcd36772d0e89b3c34b0ff77bcb4d4c7e53f505aa1173f6405bf220ee0a5",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-schlichter-weigel-view",
+      "artifact_id": "no-schlichter-weigel",
+      "title": "Helene Weigel",
+      "creator": "Rudolf Schlichter",
+      "work_date": "1928",
+      "medium_or_edition": "Oil on canvas, FH 586",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/helene-weigel-30036281",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/7/f/csm_FH_586__Schlichter_ONLINE_f1264755a9.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 679,
+        "height": 950
+      },
+      "inspection_notes": "Forearms, blue clothing and street sign. Source rendition 800 × 1119 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Weigel’s wrists cross near the lower left and the vivid blue garment separates from an earthy architectural backdrop. The sign and wall edges keep the space legible while the pose and turned gaze command the foreground."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Viola Roehr v. Alvensleben.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/helene-weigel-30036281",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "02d8e6d4275a877616a74f721209ec85341e75da390cab179665ce0797aff118",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-hawel-group-view",
+      "artifact_id": "no-hawel-group",
+      "title": "Selbstbildnis als Gruppenbild",
+      "creator": "Alfred Hawel",
+      "work_date": "c. 1929",
+      "medium_or_edition": "Painting on canvas, G 17782",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/selbstbildnis-als-gruppenbild-30013827",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/7/e/csm_G_17782__Hawel_scan_A2_ONLINE_b769b17f5f.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 800,
+        "height": 550
+      },
+      "inspection_notes": "Repeated face and central lit work coat. Source rendition 800 × 550 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A pale painter’s coat and palette anchor a broad interior with the same face placed in multiple positions and outfits. Precise poses and objects support a deliberately constructed fiction in place of a literal group likeness."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. Alfred Hawel or successors.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/selbstbildnis-als-gruppenbild-30013827",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "e552f554fd378e7892db93ec8bf35d9a52a2b16a1e63f63b46e45062e4134efe",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-hofer-weeping-view",
+      "artifact_id": "no-hofer-weeping",
+      "title": "Weinende",
+      "creator": "Karl Hofer",
+      "work_date": "1929",
+      "medium_or_edition": "Painting on canvas, G 18475",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/weinende-30016646",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/8/3/csm_G_18475__HoferC_scan_A2_ONLINE_0707a99b93.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 744,
+        "height": 950
+      },
+      "inspection_notes": "Handkerchief and rough folds against dark field. Source rendition 800 × 1022 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The folded cloth closes off half a face while a seated pose and jagged strokes keep hands and garment distinct. Exposed brushwork and a subject expressing grief qualify any blanket claim of clinical finish or emotional suppression."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. VG Bild-Kunst.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/weinende-30016646",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "1bf57b8e3d935c9be0bd9f1f8332bea17a58214a33c94eb84d269d3fc584bba6",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-geiger-student-view",
+      "artifact_id": "no-geiger-student",
+      "title": "Der Korpsstudent",
+      "creator": "Willi Geiger",
+      "work_date": "1927",
+      "medium_or_edition": "Painting on canvas, G 16280",
+      "location": "Städtische Galerie im Lenbachhaus und Kunstbau München",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/der-korpsstudent-30012690",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/6/4/csm_G16280__GeigerW_ONLINE_dbe342ba7e.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 756,
+        "height": 950
+      },
+      "inspection_notes": "Red cap, facial scarring and surrounding hats. Source rendition 800 × 1005 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A bright red cap and visibly worked paint bring the foreground figure forward. Facial scars remain individuated within less settled background brushwork, showing a boundary with Expressionist handling inside an attributed Neue Sachlichkeit record."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. VG Bild-Kunst.",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/der-korpsstudent-30012690",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "277a9048794350357468499fb3d64c6356497f4cdf2dbef938a44f2f45095389",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-grosz-grey-day-mannheim",
+      "artifact_id": "no-grosz-grey-day",
+      "title": "Grauer Tag (Grey Day)",
+      "creator": "George Grosz",
+      "work_date": "1921",
+      "medium_or_edition": "Oil on canvas, B 97",
+      "location": "Neue Nationalgalerie, Berlin",
+      "source_form": "painting",
+      "source_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=3",
+      "media_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 323,
+        "height": 474
+      },
+      "inspection_notes": "Right-hand reproduction. same wall, seated-height foreground and receding factory. PDF p. 3. Source rendition 323 × 474 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "The officer’s ribbon and brick line recur in a smaller and somewhat brighter reproduction. Position of the details confirms that it is a second view of the Berlin painting."
+        }
+      ],
+      "reproduction_credit": "Jörg P. Anders / bpk / Nationalgalerie. Estate of George Grosz and VG Bild-Kunst",
+      "rights_source": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=3",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "f632e2987ccd04418c18f6681bae9fc63dec1b5d28910e38cbd870e87b957d4f",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "George Grosz — Grauer Tag (Grey Day)",
+      "media_mime": "application/pdf",
+      "duplicate_of": "no-grosz-grey-day-view"
+    },
+    {
+      "record_id": "no-bertsch-poster-view",
+      "artifact_id": "no-bertsch-poster",
+      "title": "Die Neue Sachlichkeit exhibition poster",
+      "creator": "Karl Bertsch",
+      "work_date": "1925",
+      "medium_or_edition": "Exhibition poster, printing process unspecified",
+      "location": "Kunsthalle Mannheim",
+      "source_form": "poster",
+      "source_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=3",
+      "media_url": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1361,
+        "height": 1191
+      },
+      "inspection_notes": "Full poster at upper center. title panels and tilted venue line. PDF p. 3. Source rendition 1361 × 1191 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Condensed uppercase in pale green blocks abruptly meets soft shading in the twin recesses. The uppercase venue name rises across the lower margin. One exhibition graphic does not prescribe a type system for the pictures it advertised."
+        }
+      ],
+      "reproduction_credit": "Kathrin Schwab / Kunsthalle Mannheim",
+      "rights_source": "https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=3",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "4623b635fd761c00d987c697e806cfe85ebe5560cec2199bdec648746b6add1b",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Karl Bertsch — Die Neue Sachlichkeit exhibition poster",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-jost-futura-view",
+      "artifact_id": "no-jost-futura",
+      "title": "Für Fotomontage Futura",
+      "creator": "Heinrich Jost",
+      "work_date": "1929",
+      "medium_or_edition": "Advertisement shown as one spread from a four-page Gebrauchsgraphik insert, vol. 6 no. 3",
+      "location": "Archiv der Massenpresse P. Rössler",
+      "source_form": "advertisement",
+      "source_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "media_url": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=31",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "uninspected",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1191,
+        "height": 1684
+      },
+      "inspection_notes": "Bottom left: visible spread, orange title and overlapping photo fragments. PDF p. 31. Source rendition 1191 × 1684 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "The visible spread pairs strong orange type with photos of different scales. Building and workbench views supply a typographic sales argument. The missing two pages preclude a claim about the full sequence."
+        }
+      ],
+      "reproduction_credit": "Centre Pompidou dossier with Archiv der Massenpresse P. Rössler. Individual reproduction credit not given",
+      "rights_source": "https://www.centrepompidou.fr/fileadmin/user_upload/DP_Allemagne_0205.pdf#page=28",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "87a95a4882bb224face4de5b5d3f560e6009674522860ebaf745d665eb016496",
+      "downloaded": true,
+      "generated": false,
+      "media_item": "Heinrich Jost — Für Fotomontage Futura",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "no-freundlich-tree-view",
+      "artifact_id": "no-freundlich-tree",
+      "title": "Ein Baum",
+      "creator": "Otto Freundlich",
+      "work_date": "1927",
+      "medium_or_edition": "Painting on canvas, AK 51",
+      "location": "Lenbachhaus, permanent loan from Gabriele Münter- und Johannes Eichner-Stiftung, Munich",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/ein-baum-30029715",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/f/1/csm_GMJE_AK_51__FreundlichO_pol_ONLINE_e36b8bcc52.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 800,
+        "height": 948
+      },
+      "inspection_notes": "Canvas including visible frame. lower yellow band and upper dark diagonals. Source rendition 800 × 948 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Colored, textured planes divide the whole surface. Dark branch-like diagonals run across blocks without resolving into the identifiable plant and pot boundaries in Kanoldt’s work."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction, record states CC0",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/ein-baum-30029715",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "b05442f576f22f6719052e447c703c4f5ea22ba763d4e305535d9cb1400e62f5",
+      "downloaded": true,
+      "generated": false
+    },
+    {
+      "record_id": "no-schrimpf-graf-view",
+      "artifact_id": "no-schrimpf-graf",
+      "title": "Oskar Maria Graf",
+      "creator": "Georg Schrimpf",
+      "work_date": "1918",
+      "medium_or_edition": "Painting on canvas, G 17625",
+      "location": "Lenbachhaus, Munich",
+      "source_form": "painting",
+      "source_url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/oskar-maria-graf-30014201",
+      "media_url": "https://www.lenbachhaus.de/fileadmin/_processed_/2/0/csm_G_17625__SchrimpfG_A2_ONLINE_385b699b82.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 684,
+        "height": 950
+      },
+      "inspection_notes": "Eyes, red foreground and steeply tilted backdrop. Source rendition 800 × 1111 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The blue hat and eyes set off a high-chroma red foreground. The simplified buildings at right stack at abrupt angles, offering a pre-Weimar comparison with the subdued, coherent recession of the 1932 crossing."
+        }
+      ],
+      "reproduction_credit": "Lenbachhaus collection reproduction. rights holder unconfirmed",
+      "rights_source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/oskar-maria-graf-30014201",
+      "rights_checked_at": "2026-12-08",
+      "handling": "Link only. Editorial citation and analysis in this study. Use in this contribution consists of links and original application diagrams.",
+      "sha256": "ea25d792f87bfc92481ea63cf3650a2aded8c57234f7da0b08015d4315e4ff40",
+      "downloaded": true,
+      "generated": false
+    }
+  ]
+}

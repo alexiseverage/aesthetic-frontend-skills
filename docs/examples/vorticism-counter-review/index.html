@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service counter review</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4eedf;
+      --ink: #1d1918;
+      --accent: #955044;
+      --focus: #005e73;
+      background: var(--paper);
+      color: var(--ink);
+      font: 100%/1.5 system-ui, sans-serif;
+    }
+
+    body { max-inline-size: 64rem; margin: auto; padding: clamp(1rem, 5vw, 3.5rem); }
+    header { border-block: .25rem solid; max-inline-size: 56rem; padding-block: 1rem; }
+    h1 { font-size: clamp(2.25em, 1.6em + 3vw, 4.5em); letter-spacing: -.055em; line-height: .98; }
+    h1, p { margin: 0; overflow-wrap: anywhere; }
+    h1 + p { margin-block-start: .75rem; max-inline-size: 40ch; }
+    h2 { font-size: 1.2em; }
+    .review { display: grid; gap: clamp(1rem, 4vw, 2.5rem); }
+    details { border-block-start: .125rem solid; }
+    details:last-child { border-block-end: .125rem solid; }
+    summary { display: list-item; cursor: pointer; font-weight: 760; padding: .65em .5em; overflow-wrap: anywhere; }
+    summary:focus-visible, a:focus-visible { outline: .2rem solid var(--focus); outline-offset: .1rem; }
+    details[open] summary { text-decoration: underline; text-underline-offset: .2em; }
+    details p { padding: 0 .5em .8em; }
+    details p + p { border-block-start: .0625rem solid; padding-block-start: .6em; }
+    figure { margin: 1rem 0 0; min-inline-size: 0; }
+    figcaption { margin-block-start: .5em; font-size: .875em; }
+    .plan {
+      position: relative;
+      aspect-ratio: 1.4;
+      background: #d7c1a3;
+      isolation: isolate;
+    }
+    .plan span { position: absolute; inset: 0; }
+    .flow { background: var(--ink); }
+    .structure { background: var(--accent); }
+    .joint { background: var(--paper); }
+    .flow { clip-path: polygon(0 6%, 55% 28%, 75% 52%, 49% 59%, 33% 42%, 0 34%); }
+    .structure { clip-path: polygon(100% 7%, 75% 17%, 75% 51%, 51% 59%, 50% 87%, 100% 100%); }
+    .joint { clip-path: polygon(59% 43%, 70% 50%, 65% 60%, 53% 52%); }
+    .review:has(#back-wall[open]) .flow {
+      clip-path: polygon(0 31%, 24% 16%, 46% 18%, 53% 26%, 32% 49%, 0 49%);
+    }
+    .review:has(#back-wall[open]) .structure {
+      clip-path: polygon(100% 27%, 59% 27%, 42% 45%, 39% 100%, 66% 100%, 74% 54%, 100% 54%);
+    }
+    .review:has(#back-wall[open]) .joint {
+      clip-path: polygon(43% 20%, 57% 25%, 55% 36%, 41% 32%);
+    }
+    .review:not(:has(details[open])) figure { visibility: hidden; }
+    footer { border-block-start: .125rem solid; margin-block-start: 2em; padding-block-start: .65em; }
+    a { color: var(--focus); }
+    @media (min-width: 48em) {
+      .review { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      figure { margin-block-start: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Service counter review</h1>
+      <p>Review two counter placements for a fictional repair workshop. Which gives visitors a clearer aisle from the entrance?</p>
+    </header>
+    <section class="review" aria-labelledby="options">
+      <div>
+        <h2 id="options">Counter placements</h2>
+        <details name="counter" id="loading-entrance" open>
+          <summary>Place the counter beside the loading entrance</summary>
+          <p><strong>Aisle:</strong> Deliveries cross the visitor aisle.</p>
+          <p><strong>Trade-off:</strong> Carriers have a shorter trip to the counter.</p>
+        </details>
+        <details name="counter" id="back-wall">
+          <summary>Keep the counter against the back wall to separate the visitor queue from deliveries</summary>
+          <p><strong>Aisle:</strong> Visitors keep a clear path from the entrance.</p>
+          <p><strong>Trade-off:</strong> Carriers have a longer trip to the counter.</p>
+        </details>
+      </div>
+      <figure>
+        <div class="plan" aria-hidden="true">
+          <span class="flow"></span>
+          <span class="structure"></span>
+          <span class="joint"></span>
+        </div>
+        <figcaption>Original illustration. The pale opening marks where two opposing masses meet.</figcaption>
+      </figure>
+    </section>
+    <footer><a href="README.md">Design study and source notes</a></footer>
+  </main>
+</body>
+</html>

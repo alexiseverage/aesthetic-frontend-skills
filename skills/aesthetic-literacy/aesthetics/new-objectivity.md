@@ -5,85 +5,83 @@ family: "historical-design-movements"
 era: "c. 1919–1933 (Weimar Germany)"
 aliases: ["Neue Sachlichkeit", "New Objectivity", "Verism"]
 status: "canonical"
-evidence_level: "limited"
+evidence_level: "standard"
 related: ["die-neue-typographie", "wartime-propaganda", "constructivism"]
 subsets: []
 ---
 
 # New Objectivity / Neue Sachlichkeit
 
-Weimar-era unsentimental realism: sober observation, sharp social detail, restrained typography, clinical light, and class-conscious critique that rejects expressionist mysticism and decorative escape.
+Weimar-era realism that makes ordinary objects, people and institutions available for scrutiny through selection, exact description and deliberate placement. In George Grosz’s *Grey Day*, the line of the brickwork and the foreground official’s ribbon and briefcase organize a critical comparison. In Alexander Kanoldt’s *Still Life I*, equally precise edges separate pots, a brush and a red book in a quiet domestic arrangement. [Research and attributed views](../../../knowledge/aesthetics/new-objectivity.md)
 
 ## Scope
 
-Use this aesthetic only where its full visual system supports the product, editorial, cultural, or institutional context. Keep the translation anchored in the source profile instead of extracting isolated decorative motifs.
-
-Origin context: New Objectivity emerged in Germany after World War I as artists rejected Expressionism for sober, often satirical realism attentive to war trauma, social inequality, bureaucracy, and urban modernity.
+Gustav Friedrich Hartlaub used *Neue Sachlichkeit* for a 1925 Mannheim exhibition of German painting since Expressionism. His grouping included Georg Schrimpf’s quieter, classicizing tendency as well as the socially caustic Verism of Grosz and Otto Dix. Keep **Verism** as a discovery term for the satirical branch. Later museum accounts compare painting with closely related photography, including the precise studies of objects and industry by Albert Renger-Patzsch and Aenne Biermann. [Kunsthalle Mannheim](https://www.kuma.art/sites/default/files/2024-04/Broschuere_Neue_Sachlichkeit_EN_20240403_blaettern_1.pdf#page=3)
 
 ## 7-Dimension Profile
 
-**Palette**: muted urban neutrals, tobacco brown, newsprint gray, black ink, sickly green, brick red, cream paper, and low-saturation flesh tones; contrast is hard but not glamorous.
+**Palette**: Use contrast to separate observed features from their ground. Green and brick in Kanoldt and Grosz coexist with Schrimpf’s turquoise clothing and Zernack’s vivid red interior. Restrained neutrals are one useful option.
 
-**Type**: functional serif or grotesk captions, newspaper columns, case-file labels, sober exhibition text, typewriter or bureaucratic forms where appropriate; avoid heroic propaganda lettering.
+**Type**: Keep objects, labels and provenance in a clear hierarchy. Contemporary captions and measurements are interface choices. Karl Bertsch’s 1925 exhibition poster shows one piece of period lettering, with condensed capitals in green panels alongside curved venue text.
 
-**Texture**: newsprint, dry brush, photographic grain, worn plaster, ink wash, ledger paper, municipal forms, and matte surfaces with documentary roughness.
+**Texture**: Preserve meaningful differences between surfaces, such as reflections on glass or exposed graphite hatching. Reproduction tint, paint aging and simulated paper have different causes.
 
-**Shape**: hard-edged figures, cropped frames, rectangles, case panels, sharp profiles, street windows, office forms, and observational compositions with little ornamental curvature.
+**Shape**: Distinguish forms by their actual joins, profiles and overlaps. Straight architectural frames and rounded vessels can work together. A Verist composition can exaggerate proportions while keeping the selected details sharp.
 
-**Motion**: minimal and reportorial: cut, reveal, scroll, cross-reference, or case-file expansion; motion should feel like investigation, not spectacle.
+**Motion**: A still comparison keeps each candidate easy to inspect. When someone reveals evidence, change its visibility in place and retain the position of the caption and the focused control.
 
-**Spatial**: documentary grids, dossiers, street-level observation, tight columns, evidence panels, and layouts that create social comparison rather than escapist depth.
+**Spatial**: Stage a subject against enough of its surroundings to read the relation. *Grey Day* uses distance and a boundary to build a social contrast. Schrimpf’s *Railway Crossing* uses the span, signal and converging tracks to locate a small detail in a clearly receding scene.
 
-**Cultural markers**: Weimar Republic, Otto Dix, George Grosz, Christian Schad, social realism, war trauma, urban class critique, journalism, cabaret-era unease, and anti-romantic objectivity.
+**Cultural markers**: Weimar Germany, Hartlaub’s 1925 Kunsthalle Mannheim exhibition, postwar urban life, domestic objects, transport, industrialization, portraiture and social critique. The specific subject and its setting carry the historical reference.
 
 ## Non-Negotiables
 
 **Non-negotiables**:
 
-- unsentimental observational stance.
-- Weimar social/historical context.
-- muted documentary materiality.
-- critical rather than heroic framing.
+- Keep the material, setting or evidence that gives the subject meaning close enough to inspect with it.
+- Give precision a purpose. A small detail should identify a subject, distinguish similar candidates or qualify a claim.
+- Name the Weimar sources and the chosen emphasis when presenting the result as a revival. Use satire only if the task calls for a critical juxtaposition and the target of criticism is clear.
 
 ## Connotation
 
-**Mode:** contemporary revival.
+**Mode:** contemporary revival, with a choice between quiet observation and critical juxtaposition.
 
-- **Origin context**: New Objectivity emerged in Germany after World War I as artists rejected Expressionism for sober, often satirical realism attentive to war trauma, social inequality, bureaucracy, and urban modernity.
-- **Contemporary reading**: Today it reads as investigative, severe, socially literate, and historically uneasy; it should not be reduced to “cold vintage Germany.”
-- **Audience resonance**: Art-history audiences recognize Weimar painting and print culture; broader audiences register documentary severity, case-file structure, and social critique.
-- **Fatigue / misuse risk**: Misuse risk is ideological flattening: making it look authoritarian, fascist, or merely noir while erasing Weimar trauma and class critique.
+An object intake, documentary essay or exhibition record can invite a second look at an unremarkable detail. A socially critical treatment uses the frame and its absences to ask who benefits or is overlooked. Severe incident files and nostalgic noir introduce associations that can overwhelm those decisions.
 
 ## Related / Subsets
 
-wartime-propaganda uses directive mass persuasion; New Objectivity is critical and observational. die-neue-typographie shares period modernity but focuses on typography; constructivism is revolutionary geometric abstraction rather than social realist scrutiny.
+- [The New Typography](die-neue-typographie.md) organizes attention through asymmetrical reading order, type scale and typographic blocks. On an intake screen it can lead with the names and decisive measurement, with the object views subordinate. In the New Objectivity treatment, equivalent object views and corresponding captions make the comparison first.
+- [Constructivism](constructivism.md) can organize machinery and evidence around a program of change through montage and directional composition. Compare the same recognizable industrial subject in Carl Grossberg’s *Berlin Power Plant under Construction*, where the foreground and fixed viewpoint keep the difference between scaffolding and finished masonry available for independent scrutiny.
+- [Wartime Propaganda](wartime-propaganda.md) mobilizes symbols toward a directive. The repeated awards and emblems in Georg Scholz’s *War Veterans’ Association* become clues in a satire about the represented group.
 
 ## Frontend / UI Guidance
 
-Works for investigative journalism, archival storytelling, social-history exhibits, accountability dashboards, and critical editorial interfaces. Include evidence grids, muted paper, sober captions, and observational hierarchy. Avoid authoritarian severity, propaganda red/black clichés, glamorous noir, or using Weimar trauma as edgy atmosphere.
+Pair original, equally scaled specimen views with the relevant detail, an explicit measurement and its origin. Keep a field like “not recorded” visible where the evidence is missing. Use a standard control for selection, and give the result a specific textual reason. Use crops only when readers can still locate the detail in the whole object.
+
+## Information Structure / Interaction
+
+**Source observation**: In *Still Life I*, the red book and pale brush pot retain distinct outlines where their forms converge. The shared surface leaves the difference visible without an isolated detail view.
+
+**Proposed adaptation**: A fictional archive slip describes a 24 cm tray with a repair on its front rim. Draw both trays at the same visual scale and viewpoint. One repair meets the near rim and the other lies inside. Keep each repair’s position, condition note and source together. On narrow screens, stack complete specimen records in the same reading order. The same keyboard choice and textual answer must work without diagrams. The screen fails when an enlarged repair mark loses the rim that locates it or the captions lose their connection to each tray. [Original intake comparison](../../../docs/examples/new-objectivity-intake/index.html)
 
 ## CSS Translation
 
-- Color roles should be drawn from the palette dimension: muted urban neutrals, tobacco brown, newsprint gray, black ink, sickly green, brick red, cream paper, and low-saturation flesh tones; contrast is hard but not glamorous.
-- Surfaces and borders should translate the texture dimension: newsprint, dry brush, photographic grain, worn plaster, ink wash, ledger paper, municipal forms, and matte surfaces with documentary roughness.
-- Shape language should follow the source geometry: hard-edged figures, cropped frames, rectangles, case panels, sharp profiles, street windows, office forms, and observational compositions with little ornamental curvature.
-- Layout should preserve the spatial convention before adding ornament: documentary grids, dossiers, street-level observation, tight columns, evidence panels, and layouts that create social comparison rather than escapist depth.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: minimal and reportorial: cut, reveal, scroll, cross-reference, or case-file expansion; motion should feel like investigation, not spectacle.
+- A proposed starting set is dark ink `#242522`, warm ground `#efede3`, and specimen backdrop `#d9ddd2`. Use dark green `#275a50` for focus and oxide `#832e23` for the illustrated repair, with a text description of its position.
+- Give both specimen frames the same proportions and repeat the label order. An `auto-fit` grid can collapse whole records to one column. Let long item names and values wrap within the record and keep the width with its unit.
+- Use small borders or room around the image where a boundary helps readers locate the decisive detail. Leave visible evidence and settled states readable without any animation.
 
 ## Typography / Fonts
 
-Use the type system as a hierarchy, not a blanket font costume. functional serif or grotesk captions, newspaper columns, case-file labels, sober exhibition text, typewriter or bureaucratic forms where appropriate; avoid heroic propaganda lettering. Reserve the most characteristic display treatment for logos, headlines, labels, or section markers, and pair it with readable body/support type for dense interface text.
+Proposed roles are Georgia or a readable text serif for the brief and caption, with a system sans for specimen names, metadata keys and controls. Set labels in sentence case and keep units with measurements. Reserve narrow display capitals for an application that specifically quotes a documented lettering source.
 
 ## Cultural / Ethical Notes
 
-- **Context:** New Objectivity is historically sensitive because it comes from post-WWI Germany, urban poverty, disability, veterans, sexuality, class conflict, and the fragile Weimar Republic before Nazi repression.
-- **Use with care:** Use with care when referencing war injury, poverty, gender, sex work, or political extremism; do not aestheticize suffering.
-- **Safer translation:** Translate documentary structure, sober palette, and critical observation into respectful information design.
-- **Avoid:** Avoid fascist/authoritarian visual cues, caricatured German severity, trauma-as-texture, or flattening social critique into noir mood.
+- Weimar artists represented the consequences of war, unequal power and some of the people most exposed to both. Describe a work’s historical point of view and give the depicted people and their circumstances care.
+- For present-day scrutiny, use verifiable conditions and attribution. Aim critique at practices and institutions and provide a way to report a wrong caption or source.
+- An original object study can carry the relationship. Museum reproductions linked in the research remain source references for this application.
 
 ## Anti-Patterns
 
-- Using only the palette while ignoring the type, texture, shape, and spatial system; that reduces New Objectivity / Neue Sachlichkeit to a color theme.
-- Copying source motifs as generic decoration without the origin, practitioner, regional, or institutional context recorded in the knowledge profile.
-- Applying the strongest ornamental or material cues to every component, which makes navigation, forms, and content hierarchy harder to use.
-- Flattening the entry into a neighboring aesthetic named in Related / Subsets instead of preserving the boundary conditions above.
+- Decorating unrelated content with dossiers, distress, official emblems or a compulsory gray palette.
+- Treating an exaggerated detail as a neutral measurement or reading every photograph as a political judgment.
+- Making specimen views dramatic at the cost of comparable scale, useful context or readable condition notes.
