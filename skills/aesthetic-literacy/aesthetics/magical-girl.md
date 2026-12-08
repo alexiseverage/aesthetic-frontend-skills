@@ -5,14 +5,18 @@ family: contemporary-lifestyle
 era: 1990s–present
 aliases: ["mahou shoujo", "magical heroine", "transformation heroine aesthetic"]
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related: ["decora-kei", "cute-tech", "witchcore"]
 subsets: []
 ---
 
 # Magical Girl
 
-Magical Girl is application-ready because its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: transformation iconography + jewel/gloss surface language + heart/star/moon emblem grammar + empowerment-through-ornament tone. Frontend translation should begin with the spatial/object model, then apply the palette and texture as evidence of that model.
+Magical Girl treats a change of identity as a readable event with a cue, a focused transition and a settled result. Muted, saturated and ordinary-world palettes all appear in the source works. Sailor collars, moon motifs and lit wings identify particular portrayals.
+
+## Design check
+
+In a club badge flow, invent a named emblem and show the earned name and next action immediately. Verify the result with motion disabled and with the color removed. Keep franchise imagery separate from the visual structure of a transformation.
 
 ## Scope
 
@@ -22,7 +26,7 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 ## 7-Dimension Profile
 
-**Palette**: pastel jewel palette; transformation seals; glossy charm surfaces. Common extensions include mascots, school/hero duality, ribbons, team color segmentation. Variant treatments include darker battle-mode palettes, full anime illustration backdrops; keep them secondary to the canonical signal.
+**Palette**: Use a distinctive identity accent with an independently readable baseline. Saturated or limited palettes can work as well as pastel tones.
 
 **Type**: Rounded cute sans for UI text, with emblematic display lettering for titles and badges. Common extensions include support labels and metadata tuned to the domain. Variant treatments include decorative display treatments where culturally appropriate; keep them secondary to the canonical signal.
 
@@ -30,7 +34,7 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 **Shape**: Hearts, stars, crescents, ribbons, oval gems, circular seals, scalloped cards, and compact mascot bubbles. Common extensions include repeated UI modules that reinforce the source object model. Variant treatments include softened modern component variants; keep them secondary to the canonical signal.
 
-**Motion**: Radial reveals, spark bursts, orbiting particles, transformation wipes, charm unlocks, and confident state changes. Common extensions include state transitions linked to the core workflow. Variant treatments include static print-first or reduced-motion fallbacks; keep them secondary to the canonical signal.
+**Motion**: Clarify the initial and settled states before adding a short highlight. Keep the status and controls at rest and include a still or reduced-motion flow.
 
 **Spatial**: Medallion-centered compositions, framed status cards, character/team-color segmentation, collectible inventory grids, and circular hierarchy around a central transformation object. Common extensions include secondary panes/lists that preserve scan order. Variant treatments include more spacious marketing adaptations; keep them secondary to the canonical signal.
 
@@ -40,10 +44,9 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 **Non-negotiables**:
 
-- transformation iconography.
-- jewel/gloss surface language.
-- heart/star/moon emblem grammar.
-- empowerment-through-ornament tone. If these are removed, the result becomes a generic adjacent style rather than Magical Girl.
+- An intelligible starting cue and settled identity or status.
+- A meaningful original emblem, object, or text label that relates to that identity.
+- Ornament and attention around the change, with the same status and actions available in a still view.
 
 ## Connotation
 
