@@ -1,5 +1,5 @@
 {
   "disposition": "documented-limitation",
-  "rationale": "The Kanawa scarf and Takenaka beam-and-pin specimen support complementary shapes and separate insertion directions. The reconciliation identifies thirteen distinct designs or specimens that the checker collapses into shared pages, accounting for 23 declared versus 10 checked.",
+  "rationale": "The Kanawa scarf and Takenaka beam-and-pin specimen support complementary shapes and separate insertion directions. The pinned checker collapsed thirteen designs or specimens into shared pages (23 declared, 10 checked). The current ledger checks all 23 after reconciling those work identities.",
   "remaining_work": "Keep the manual count trace attached when reporting totals. Consult a joinery demonstration or technical drawing before prescribing an exact assembly order or behavior under load."
 }
