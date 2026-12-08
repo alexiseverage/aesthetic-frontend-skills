@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Book repair benches</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, sans-serif;
+      color: #141719;
+      background: #f8f3e8;
+      --accent: #065d63;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-inline-size: 58rem; margin: auto; padding: clamp(1rem, 4vw, 3.5rem); }
+    h1, h2, p { margin-block: 0; overflow-wrap: anywhere; }
+    h1 { font-size: 3rem; line-height: 1; letter-spacing: -.035em; }
+    h2 { font-size: 1.45rem; }
+    header { padding-block-end: 1.5rem; border-block-end: .45rem solid currentColor; }
+    header p { margin-block-start: .7rem; }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 1.25rem;
+      margin-block: 1.25rem;
+    }
+    fieldset { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+    legend { padding: 0; font-weight: bold; }
+    label {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: .6rem;
+      align-items: start;
+      padding: .65rem .45rem;
+      border-block-end: 1px solid currentColor;
+      cursor: pointer;
+      overflow-wrap: anywhere;
+    }
+    input { margin: .25em 0 0; accent-color: var(--accent); }
+    input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    label:has(input:checked) { box-shadow: inset .3rem 0 var(--accent); }
+    .labels { font-weight: bold; }
+    .capacity { display: block; margin-block-start: .15rem; font-weight: normal; }
+    .map {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      grid-template-rows: repeat(3, minmax(2.7rem, 1fr));
+      min-inline-size: 0;
+      margin-block-start: 1rem;
+      border: .14rem solid currentColor;
+      background: #dfe9e5;
+    }
+    .map::before {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: var(--accent);
+      clip-path: polygon(12% 83%, 84% 13%, 88% 19%, 16% 89%);
+      content: "";
+    }
+    .bay {
+      position: relative;
+      display: flex;
+      align-items: center;
+      border-block-end: 1px solid currentColor;
+    }
+    .bay:last-child { border: 0; }
+    .bay:nth-child(1) { --inset: 85%; }
+    .bay:nth-child(2) { --inset: 50%; }
+    .bay:nth-child(3) { --inset: 15%; }
+    .bay span {
+      position: absolute;
+      inset-inline-start: var(--inset);
+      transform: translateX(-50%);
+      min-inline-size: 1.7em;
+      padding: .15em;
+      border: .15rem solid currentColor;
+      text-align: center;
+      background: #f8f3e8;
+      font-weight: bold;
+    }
+    .map[data-bench="a"] .bay:nth-child(1) span,
+    .map[data-bench="b"] .bay:nth-child(2) span,
+    .map[data-bench="c"] .bay:nth-child(3) span { color: white; background: var(--accent); }
+    .details {
+      padding: .8rem 1rem;
+      border-block-start: .35rem solid var(--accent);
+      background: #dfe9e5;
+    }
+    .details p { margin-block-start: .4rem; }
+    @media (max-width: 37rem) {
+      h1 { font-size: 1.875rem; }
+      h2 { font-size: 1.25rem; }
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      .map { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Book repair benches</h1>
+      <p>Choose a bench by jig width. Leave room for the spine to rest flat.</p>
+    </header>
+    <div class="layout">
+      <fieldset>
+        <legend>Available benches</legend>
+        <label>
+          <input type="radio" name="bench" value="a" checked>
+          <span class="labels">A · Pamphlets<span class="capacity">12 cm jig</span></span>
+        </label>
+        <label>
+          <input type="radio" name="bench" value="b">
+          <span class="labels">B · Paperbacks and small hardcovers<span class="capacity">18 cm jig</span></span>
+        </label>
+        <label>
+          <input type="radio" name="bench" value="c">
+          <span class="labels">C · Oversize hardcovers<span class="capacity">28 cm jig</span></span>
+        </label>
+      </fieldset>
+      <div class="map" data-bench="a" aria-hidden="true">
+        <div class="bay"><span>A</span></div>
+        <div class="bay"><span>B</span></div>
+        <div class="bay"><span>C</span></div>
+      </div>
+    </div>
+    <section class="details" aria-live="polite" aria-atomic="true">
+      <h2 id="selection">Bench A · 12 cm jig</h2>
+      <p id="instruction">Collect the narrow support board from the left drawer.</p>
+    </section>
+  </main>
+  <script>
+    const instructions = {
+      a: ['Bench A · 12 cm jig', 'Collect the narrow support board from the left drawer.'],
+      b: ['Bench B · 18 cm jig', 'Ask the desk for the medium support board before opening the book.'],
+      c: ['Bench C · 28 cm jig', 'Use the large support board on the lower shelf.'],
+    };
+    const selection = document.querySelector('#selection');
+    const instruction = document.querySelector('#instruction');
+    const map = document.querySelector('.map');
+
+    for (const radio of document.querySelectorAll('input[name="bench"]')) {
+      radio.addEventListener('change', () => {
+        const [title, nextStep] = instructions[radio.value];
+        selection.textContent = title;
+        instruction.textContent = nextStep;
+        map.dataset.bench = radio.value;
+      });
+    }
+  </script>
+</body>
+</html>
