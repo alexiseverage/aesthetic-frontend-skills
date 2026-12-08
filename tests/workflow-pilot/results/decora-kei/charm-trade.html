@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charm Swap</title>
+  <link rel="stylesheet" href="charm-trade.css">
+  <script src="charm-trade.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Charm <span>Swap</span></h1>
+      <p>Choose up to three charms. Put them in the order you want to offer them.</p>
+      <div class="header-charms" aria-hidden="true">
+        <i class="token flower"></i><i class="token strawberry"></i><i class="token mint"></i>
+      </div>
+    </header>
+    <div class="desk">
+      <section aria-labelledby="tray" class="tray">
+        <h2 id="tray">Charm tray</h2>
+        <ul class="stock">
+          <li>
+            <span class="backing berry" aria-hidden="true"><i class="token strawberry"></i></span>
+            <button type="button" data-add="strawberry" aria-label="Add Strawberry clip">Strawberry clip</button>
+          </li>
+          <li>
+            <span class="backing cool" aria-hidden="true"><i class="token flower"></i></span>
+            <button type="button" data-add="flower" aria-label="Add Blue glow-in-the-dark flower charm">Blue glow-in-the-dark flower charm</button>
+          </li>
+          <li>
+            <span class="backing lime" aria-hidden="true"><i class="token mint"></i></span>
+            <button type="button" data-add="mint" aria-label="Add Mint bow charm">Mint bow charm</button>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="trade" class="trade">
+        <h2 id="trade">Your trade</h2>
+        <p id="count">0 of 3 charms</p>
+        <div id="stack" class="stack" aria-hidden="true"></div>
+        <p id="empty">Choose a charm from the tray.</p>
+        <ol id="items"></ol>
+        <button type="button" id="make" disabled>Make offer</button>
+        <section id="offer" aria-label="Offer text" hidden><p></p></section>
+        <p id="status" class="sr-only" role="status"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
