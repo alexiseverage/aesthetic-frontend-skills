@@ -1,0 +1,1051 @@
+{
+  "media": [
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "nova-human-centered",
+      "record_id": "nova-human-centered-p2",
+      "title": "NOVA Joffre human-centered interface",
+      "creator": "NOVA Chemicals, Honeywell Laboratories and Human Centered Solutions (deployment and research contributors)",
+      "locality": "Joffre, Alberta, Canada",
+      "work_date_or_version": "Applied in 2000, reported in 2005",
+      "medium": "Honeywell Total Plant System (TPS), human-centered console",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/case-studies/September%2028,%202008%20-%20Establishing%20Human%20Performance%20Improvements%20and%20Economic%20Benefit%20for%20a%20Human%20Centered%20Operator%20Interface%20An%20Industrial%20Evaluation.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/case-studies/September%2028,%202008%20-%20Establishing%20Human%20Performance%20Improvements%20and%20Economic%20Benefit%20for%20a%20Human%20Centered%20Operator%20Interface%20An%20Industrial%20Evaluation.pdf#page=2",
+      "media_item": "Fig. 1(A), upper screenshot pair",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1391 × 1800 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Pale working panes contain grey equipment, small magenta frames, and multiple colored traces below. At publication scale the color placement is visible while individual readings are soft."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "nova-legacy",
+      "record_id": "nova-legacy-p2",
+      "title": "NOVA Joffre traditional interface",
+      "creator": "NOVA Chemicals (operator), archived by Errington and co-authors",
+      "locality": "Joffre, Alberta, Canada",
+      "work_date_or_version": "Older plant operating since 1984, display generation documented in 2005",
+      "medium": "Previous-generation Honeywell TPS workstations",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/case-studies/September%2028,%202008%20-%20Establishing%20Human%20Performance%20Improvements%20and%20Economic%20Benefit%20for%20a%20Human%20Centered%20Operator%20Interface%20An%20Industrial%20Evaluation.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/case-studies/September%2028,%202008%20-%20Establishing%20Human%20Performance%20Improvements%20and%20Economic%20Benefit%20for%20a%20Human%20Centered%20Operator%20Interface%20An%20Industrial%20Evaluation.pdf#page=2",
+      "media_item": "Fig. 1(B), lower screenshot pair",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1391 × 1800 PDF page",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Black fields carry repeated bright cyan, green and yellow blocks and linework across both displays. The paper describes use of several hues for different operating conditions. Specific state codes are too soft to read."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "sasol-experion",
+      "record_id": "sasol-experion-p17",
+      "title": "Sasol Synfuels Rectisol overview and linked detail",
+      "creator": "Sasol Synfuels and Human Centered Solutions (project); Hardie Voges, Mischa Tolsma and Jamie Errington (presenters)",
+      "locality": "Secunda, South Africa",
+      "work_date_or_version": "2009 platform changeover; 2011 conference account",
+      "medium": "Experion C300 operator display",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/October%2031%202011%20-%20ASM%20Compliant%20HMI%20Graphics%20Design%20for%20Honeywell%20Experion%20at%20Sasol%20Synfuels.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/October%2031%202011%20-%20ASM%20Compliant%20HMI%20Graphics%20Design%20for%20Honeywell%20Experion%20at%20Sasol%20Synfuels.pdf#page=17",
+      "media_item": "left-hand schematic and lower-right trend within Display Coordination",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1350 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Pale linked equipment uses grey lines, small magenta boxes around some diagram objects, colored tab markers and a separate blue/red trace pane. The large green blocks and purple arrow belong to the slide annotation."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "marathon-ccr",
+      "record_id": "marathon-ccr-p18",
+      "title": "Marathon Detroit CCR level 2 display",
+      "creator": "Marathon Petroleum Detroit Refinery, Human Centered Solutions and Honeywell (team); Jeff England and Dal Vernon Reising (presenters)",
+      "locality": "Detroit, Michigan, United States",
+      "work_date_or_version": "2013 conference reproduction",
+      "medium": "Honeywell operator graphic, CCR level 2 creative layout",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/June%2019%202013%20-%20Successes%20and%20Challenges%20for%20Designing%20Effective%20L1%20and%20L2%20Displays.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/June%2019%202013%20-%20Successes%20and%20Challenges%20for%20Designing%20Effective%20L1%20and%20L2%20Displays.pdf#page=18",
+      "media_item": "Control Displays (Level 2), Creative Style",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1350 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Pale pipe routes and grey equipment recede behind numeral capsules and position scales. Upper tabs hold blue circles and amber diamonds, and a pale amber tab marks the displayed area. Scattered purple M tags and green position dots occupy smaller regions."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "marathon-fcc",
+      "record_id": "marathon-fcc-p23",
+      "title": "Marathon Detroit FCC level 1 overview",
+      "creator": "Marathon Petroleum Detroit Refinery, Human Centered Solutions and Honeywell (team); Jeff England and Dal Vernon Reising (presenters)",
+      "locality": "Detroit, Michigan, United States",
+      "work_date_or_version": "2013 conference reproduction",
+      "medium": "Honeywell operator graphic, console-level KPI canvas",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/June%2019%202013%20-%20Successes%20and%20Challenges%20for%20Designing%20Effective%20L1%20and%20L2%20Displays.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/June%2019%202013%20-%20Successes%20and%20Challenges%20for%20Designing%20Effective%20L1%20and%20L2%20Displays.pdf#page=23",
+      "media_item": "Console Overview, KPI Selection",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1350 PDF page",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "shape"
+          ],
+          "observation": "The FCC view groups dark numeric readings and short horizontal and vertical markers into named regions instead of drawing the pipe network. The purple letter marks are still visible among the grey groups."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "hfes-functional",
+      "record_id": "hfes-functional-p5",
+      "title": "Functional overview display in the HFES comparison",
+      "creator": "Anand Tharanathan, Jason Laberge, Peter Bullemer, Rich McLain and Dal Vernon Reising (Honeywell / Human Centered Solutions study team)",
+      "locality": "Simulator study reported in San Francisco conference proceedings",
+      "work_date_or_version": "2010 presentation; screenshots dated 2009",
+      "medium": "Honeywell Station study display",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/September%2030%202010%20-%20Functional%20Versus%20Schematic%20Overview%20Displays%20Impact%20on%20Operator%20Situation%20Awareness%20in%20Process%20Monitoring.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/September%2030%202010%20-%20Functional%20Versus%20Schematic%20Overview%20Displays%20Impact%20on%20Operator%20Situation%20Awareness%20in%20Process%20Monitoring.pdf#page=5",
+      "media_item": "right-hand Functional Overview Display",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1391 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The study display groups labeled gauge shapes into equipment areas. The oversized pink outlines and names are slide overlays. Its paired range illustration shows a quiet in-band fill and a high-contrast out-of-band fill and outline."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "hfes-schematic",
+      "record_id": "hfes-schematic-p5",
+      "title": "Schematic overview in the HFES comparison",
+      "creator": "Anand Tharanathan, Jason Laberge, Peter Bullemer, Rich McLain and Dal Vernon Reising (study team)",
+      "locality": "Simulator study",
+      "work_date_or_version": "2010 presentation; screenshots dated 2009",
+      "medium": "Honeywell Station schematic comparison display",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/September%2030%202010%20-%20Functional%20Versus%20Schematic%20Overview%20Displays%20Impact%20on%20Operator%20Situation%20Awareness%20in%20Process%20Monitoring.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/September%2030%202010%20-%20Functional%20Versus%20Schematic%20Overview%20Displays%20Impact%20on%20Operator%20Situation%20Awareness%20in%20Process%20Monitoring.pdf#page=5",
+      "media_item": "left-hand Schematic Overview Display",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1391 PDF page",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Grey equipment silhouettes and pipe paths give context to numeric values in this matched study comparator. The pink grouping rectangles are annotations common to both displays."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "abb-process",
+      "record_id": "abb-process-p16",
+      "title": "ABB Process Area",
+      "creator": "ABB (vendor and presenter)",
+      "locality": "Deployment unconfirmed",
+      "work_date_or_version": "2020 dated slide; capture date unconfirmed",
+      "medium": "System 800xA high-performance graphic, product example",
+      "reproduction_credit": "ABB Library (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://library.e.abb.com/public/73688a02b5124560be0bec44e7e31598/800xA%20ICSS.pdf",
+      "media_url": "https://library.e.abb.com/public/73688a02b5124560be0bec44e7e31598/800xA%20ICSS.pdf#page=16",
+      "media_item": "Process Area chart at right",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1391 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A bright red vessel fill and orange/yellow trend frames stand out against the grey process field, instruments and piping. Vessel and trend geometry repeat across the left and right halves."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "abb-analog",
+      "record_id": "abb-analog-p27",
+      "title": "ABB 800xA analog-input example",
+      "creator": "ABB (vendor and presenter)",
+      "locality": "Deployment unconfirmed",
+      "work_date_or_version": "2021 rev. C slide; HMI chrome shows 2014",
+      "medium": "System 800xA high-performance faceplate example",
+      "reproduction_credit": "ABB Library (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://library.e.abb.com/public/3ac762492bc04addb4ba7c41d1877ba3/3BSE093848_en_C_Heritage_System_Evolution_-%20SattLine%20DCS%20and%20of%20SattCon%20PLC_Ext.pdf",
+      "media_url": "https://library.e.abb.com/public/3ac762492bc04addb4ba7c41d1877ba3/3BSE093848_en_C_Heritage_System_Evolution_-%20SattLine%20DCS%20and%20of%20SattCon%20PLC_Ext.pdf#page=27",
+      "media_item": "two faceplates and accompanying color key",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1013 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Blue readings and green editable values remain on both compact grey faceplates. The right plate adds orange and red parts to the scale and a numbered red polygon beside the header."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "abb-d4",
+      "record_id": "abb-d4-p4",
+      "title": "ABB D4 distillation graphic across two clients",
+      "creator": "ABB (vendor and publisher)",
+      "locality": "Deployment unconfirmed",
+      "work_date_or_version": "2026 operations client brochure",
+      "medium": "System 800xA Operator Workplace and browser Operations Client, PG2 graphic",
+      "reproduction_credit": "ABB Library (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://library.e.abb.com/public/f82d23807c9142e588191313327fcdc1/7PAA023920%20en%20A%20System%20800xA%20-%20Operations%20Client%E2%80%8B%20overview.pdf",
+      "media_url": "https://library.e.abb.com/public/f82d23807c9142e588191313327fcdc1/7PAA023920%20en%20A%20System%20800xA%20-%20Operations%20Client%E2%80%8B%20overview.pdf#page=4",
+      "media_item": "view 01, Operator Workplace with process graphic",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1273 × 1800 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The medium-grey backdrop carries low-area yellow and green pipe lines and slim colored trends. The neighboring chrome includes a separate high-contrast alarm area. Both client views preserve the same vessel and route geometry."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "abb-heritage",
+      "record_id": "abb-heritage-p5",
+      "title": "ABB early 800xA operator workplace",
+      "creator": "ABB (vendor/publisher)",
+      "locality": "Deployment unconfirmed",
+      "work_date_or_version": "2003 document version 031127",
+      "medium": "IndustrialIT 800xA Process Portal",
+      "reproduction_credit": "ABB Library (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://library.e.abb.com/public/406372c3b8888040c1256f410033d319/AT_SystemsOperation.pdf",
+      "media_url": "https://library.e.abb.com/public/406372c3b8888040c1256f410033d319/AT_SystemsOperation.pdf#page=5",
+      "media_item": "upper operator-workplace image in the three-workplace composite",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1350 × 1800 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "The teal field, shaded metal vessels and red and green indicators are visible. Overlapping maintenance and management screenshots conceal part of the operator view, and text is soft."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "ovation-water",
+      "record_id": "ovation-water-p2",
+      "title": "Ovation WTP4 display",
+      "creator": "Emerson (vendor and publisher); site not identified in the case image",
+      "locality": "Deployment unconfirmed",
+      "work_date_or_version": "2019 timestamp; PWS_008400 [5] white paper",
+      "medium": "Emerson Ovation operator display example",
+      "reproduction_credit": "Emerson archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://www.emerson.com/is/content/emerson/en/corporate/shared-assets/documents/pws_008400-high-performance-control-room-operator-display-services.pdf",
+      "media_url": "https://www.emerson.com/is/content/emerson/en/corporate/shared-assets/documents/pws_008400-high-performance-control-room-operator-display-services.pdf#page=2",
+      "media_item": "bottom screenshot, WTP4",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1391 × 1800 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Blue traces and readouts repeat inside and beside equipment on grey. Red and yellow are confined to selected status marks and outlined navigation segments, and the outlined tabs include symbols and counts."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "ovation-hydro",
+      "record_id": "ovation-hydro-p3",
+      "title": "Ovation Unit 1 overview",
+      "creator": "Emerson (vendor and publisher); site commissioning unconfirmed",
+      "locality": "Display labels identify the Tallulah Falls / Lake Rabun context",
+      "work_date_or_version": "2020 screenshot; PWS_007998 [4] data sheet",
+      "medium": "Emerson Ovation operator display example",
+      "reproduction_credit": "Emerson archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://www.emerson.com/is/content/emerson/de/corporate/shared-assets/documents/pws_007998-high-performance-control-room-services.pdf",
+      "media_url": "https://www.emerson.com/is/content/emerson/de/corporate/shared-assets/documents/pws_007998-high-performance-control-room-services.pdf#page=3",
+      "media_item": "bottom screenshot, Unit 1 Overview",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1391 × 1800 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Blue traces, values and gauge ticks recur across muted sections. A few small yellow or magenta labels diverge from those data marks. A pale blue band runs behind some plots. The caption does not identify its meaning."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "yokogawa-centum",
+      "record_id": "yokogawa-centum-p3",
+      "title": "Yokogawa CENTUM VP full-screen and window modes",
+      "creator": "Yokogawa (vendor); Tetsuya Kawashima (technical-report author)",
+      "locality": "Japan, publishing context; deployment unconfirmed",
+      "work_date_or_version": "2008 technical report",
+      "medium": "CENTUM VP Human Interface Station on Windows Vista",
+      "reproduction_credit": "Yokogawa Technical Reports (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://web-material3.yokogawa.com/rd-tr-r00045-010.pdf",
+      "media_url": "https://web-material3.yokogawa.com/rd-tr-r00045-010.pdf#page=3",
+      "media_item": "Fig. 3 full-screen left and window mode right",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1272 × 1800 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The vendor example retains saturated equipment symbols on both pale and dark diagram fields. These are two workspace modes and the small printed reproduction supports only large-scale comparison."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": false,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "ovintiv-overview",
+      "record_id": "ovintiv-overview-p14",
+      "title": "Ovintiv webinar contact sheet",
+      "creator": "CSE ICON (integrator and slide credit)",
+      "locality": "Site unlisted in slide",
+      "work_date_or_version": "May 2025 webinar",
+      "medium": "Ignition upstream dashboard, overview and detail montage",
+      "reproduction_credit": "Inductive Automation webinar (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://assets.inductiveautomation.com/s3fs-production/2025-05/May%202025%20Webinar%20Slides%20DL.pdf?VersionId=PAgTUPkC0ZH8dXT146NdGfS1qBh1Ga7o",
+      "media_url": "https://assets.inductiveautomation.com/s3fs-production/2025-05/May%202025%20Webinar%20Slides%20DL.pdf?VersionId=PAgTUPkC0ZH8dXT146NdGfS1qBh1Ga7o#page=14",
+      "media_item": "six display thumbnails in the solutions comparison",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "resolution": "1800 × 1013 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Light and dark treatments and the level headings are visible, but the source thumbnails do not allow item-level verification of state encoding."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "emerson-config",
+      "record_id": "emerson-config-p18",
+      "title": "DeltaV Live layout configuration example",
+      "creator": "Emerson (vendor and author)",
+      "locality": "Product example; no plant named",
+      "work_date_or_version": "September 2025 white paper",
+      "medium": "DeltaV Live Engineering design tool",
+      "reproduction_credit": "Emerson archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://www.emerson.com/is/content/emerson/en/systems-and-software/deltav-distributed-control-system-dcs/white-papers/documents/welcome-to-deltav-live.pdf",
+      "media_url": "https://www.emerson.com/is/content/emerson/en/systems-and-software/deltav-distributed-control-system-dcs/white-papers/documents/welcome-to-deltav-live.pdf#page=18",
+      "media_item": "layout authoring UI",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1391 × 1800 PDF page",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The engineering layout editor shows frame and toolbar arrangement. It is evidence of the design tool, and does not supply an operator display state for this comparison."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "duplicate",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "hfes-functional",
+      "record_id": "hfes-functional-state-pair",
+      "title": "Functional overview display in the HFES comparison",
+      "creator": "Anand Tharanathan, Jason Laberge, Peter Bullemer, Rich McLain and Dal Vernon Reising (Honeywell / Human Centered Solutions study team)",
+      "locality": "Simulator study reported in San Francisco conference proceedings",
+      "work_date_or_version": "2010 presentation; screenshots dated 2009",
+      "medium": "Honeywell Station study display",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/September%2030%202010%20-%20Functional%20Versus%20Schematic%20Overview%20Displays%20Impact%20on%20Operator%20Situation%20Awareness%20in%20Process%20Monitoring.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/September%2030%202010%20-%20Functional%20Versus%20Schematic%20Overview%20Displays%20Impact%20on%20Operator%20Situation%20Awareness%20in%20Process%20Monitoring.pdf#page=8",
+      "media_item": "right column, Normal Variation and Abnormal Process Deviation diagrams",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1391 PDF page",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The authors isolate the same qualitative shape in two states. Grey fill stays inside the dashed reference area in the routine view. Black fill crosses the reference band and a bright magenta frame highlights the deviation."
+        }
+      ],
+      "duplicate_of": "hfes-functional-p5"
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "duplicate",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "abb-d4",
+      "record_id": "abb-d4-browser",
+      "title": "ABB D4 distillation graphic across two clients",
+      "creator": "ABB (vendor and publisher)",
+      "locality": "Deployment unconfirmed",
+      "work_date_or_version": "2026 operations client brochure",
+      "medium": "System 800xA Operator Workplace and browser Operations Client, PG2 graphic",
+      "reproduction_credit": "ABB Library (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://library.e.abb.com/public/f82d23807c9142e588191313327fcdc1/7PAA023920%20en%20A%20System%20800xA%20-%20Operations%20Client%E2%80%8B%20overview.pdf",
+      "media_url": "https://library.e.abb.com/public/f82d23807c9142e588191313327fcdc1/7PAA023920%20en%20A%20System%20800xA%20-%20Operations%20Client%E2%80%8B%20overview.pdf#page=4",
+      "media_item": "view 02, Operations Client with rendered graphic",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1273 × 1800 PDF page",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same yellow and green routes, vessel geometry and trace remain recognizable in the browser presentation. The header arrangement has changed."
+        }
+      ],
+      "duplicate_of": "abb-d4-p4"
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "duplicate",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "abb-d4",
+      "record_id": "abb-d4-workspace",
+      "title": "ABB D4 distillation graphic across two clients",
+      "creator": "ABB (vendor and publisher)",
+      "locality": "Deployment unconfirmed",
+      "work_date_or_version": "2026 operations client brochure",
+      "medium": "System 800xA Operator Workplace and browser Operations Client, PG2 graphic",
+      "reproduction_credit": "ABB Library (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://library.e.abb.com/public/f82d23807c9142e588191313327fcdc1/7PAA023920%20en%20A%20System%20800xA%20-%20Operations%20Client%E2%80%8B%20overview.pdf",
+      "media_url": "https://library.e.abb.com/public/f82d23807c9142e588191313327fcdc1/7PAA023920%20en%20A%20System%20800xA%20-%20Operations%20Client%E2%80%8B%20overview.pdf#page=4",
+      "media_item": "top, D4 graphic in top-right pane of four-pane workspace",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1273 × 1800 PDF page",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The D4 inset repeats the geometry of views 01 and 02. A separate trend pane uses distinct colors for series and the alarm list shows warm fills with text and priority numerals. This reuses the D4 work."
+        }
+      ],
+      "duplicate_of": "abb-d4-p4"
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "marathon-library",
+      "record_id": "marathon-library-p10",
+      "title": "Marathon Detroit icon library specimens",
+      "creator": "Marathon/Human Centered Solutions/Honeywell project team; England and Reising (presenters)",
+      "locality": "Detroit, Michigan, United States",
+      "work_date_or_version": "2013 conference reproduction",
+      "medium": "Operator-interface icon specimens in slide",
+      "reproduction_credit": "Honeywell ASM archive (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/June%2019%202013%20-%20Successes%20and%20Challenges%20for%20Designing%20Effective%20L1%20and%20L2%20Displays.pdf",
+      "media_url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/presentations/June%2019%202013%20-%20Successes%20and%20Challenges%20for%20Designing%20Effective%20L1%20and%20L2%20Displays.pdf#page=10",
+      "media_item": "Alarm Icon Presentation specimens",
+      "media_mime": "application/pdf",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1800 × 1350 PDF page",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "The slide legend assigns a square, diamond and circle to different priority marks. Their corresponding colors are red, amber and blue; the blue circle appears again on the full CCR display tabs."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "castle-key",
+      "record_id": "castle-key-video",
+      "title": "Castle & Key distillery displays",
+      "creator": "Gray AES (integrator), Castle & Key operators (design contributors)",
+      "locality": "Frankfort, Kentucky, United States",
+      "work_date_or_version": "Ignition migration case study, 2025 publication assets; exact commissioning date unverified",
+      "medium": "Ignition operator display",
+      "reproduction_credit": "Inductive Automation case film (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://links.inductiveautomation.com/resources/casestudy/castle-and-key",
+      "media_url": "https://fast.wistia.net/embed/iframe/0lt7cfa4va",
+      "media_item": "Gin Still tablet at 02:06 and 32-inch Still at 03:52",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "timestamps": [
+        "02:04–02:09 and 03:48–03:54, filmed tablet and laptop"
+      ],
+      "resolution": "1920 × 1080 publisher rendition, inspected at full frame and in chronological frame sequence",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Teal spans both scenes behind grey equipment and pipe paths. A stronger dark-blue tag and cyan control coexist with red or orange-red local items in the laptop overview. The integrator says operators asked to retain the background color."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "ashley-valley",
+      "record_id": "ashley-valley-video",
+      "title": "Ashley Valley oxidation ditch display",
+      "creator": "APCO Inc. (integrator) and Ashley Valley Water Reclamation Facility (operator)",
+      "locality": "Vernal area, Utah, United States",
+      "work_date_or_version": "2020 display capture; 2021 project-gallery asset",
+      "medium": "Ignition Perspective operator display, APCO upgrade",
+      "reproduction_credit": "Inductive Automation case film (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://inductiveautomation.com/resources/customerproject/perspective-exceeds-expectations-for-water-facility",
+      "media_url": "https://fast.wistia.net/embed/iframe/tmgbdvy4q8",
+      "media_item": "wide oxidation ditch at 01:27",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "timestamps": [
+        "01:25–01:30 and 04:30–04:35, filmed console and close-up"
+      ],
+      "resolution": "1920 × 1080 publisher rendition, inspected at full frame and in chronological frame sequence",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Two red vertical fills stand out among grey and pale-blue neighboring scales with small triangular markers. The branch layout uses thin subdued lines. A quiet top-of-page alarm table remains visually distinct from the red gauges."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "monterey-new",
+      "record_id": "monterey-new-video",
+      "title": "California American Water Monterey redesign",
+      "creator": "Flexware Innovation (integrator) and California American Water (operator)",
+      "locality": "Monterey area, California, United States",
+      "work_date_or_version": "Late-2023 screen capture period; vendor case study",
+      "medium": "Ignition operator HMI, redesigned operator display",
+      "reproduction_credit": "Inductive Automation case film (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://inductiveautomation.com/resources/casestudy/water-utility-implements-ignition-system-to-improve-efficiency-compliance-and-reporting",
+      "media_url": "https://fast.wistia.net/embed/iframe/263shtsa2y",
+      "media_item": "redesigned Toro display at 04:28",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "timestamps": [
+        "04:26–04:34, filmed redesigned display and detail overlay"
+      ],
+      "resolution": "1920 × 1080 publisher rendition, inspected at full frame and in chronological frame sequence",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Pale grey equipment and tables carry light-blue level fills and small embedded traces, while the top alarm dock uses numbered shapes in warmer or brighter hues. The details retain labels and small readouts."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "dohler-paarl",
+      "record_id": "dohler-paarl-video",
+      "title": "Döhler Paarl supervisory displays",
+      "creator": "INTEG System Integrators (integrator) and Döhler South Africa (operator)",
+      "locality": "Paarl, South Africa",
+      "work_date_or_version": "2025 interface footage",
+      "medium": "Ignition Perspective SCADA operator screens",
+      "reproduction_credit": "Inductive Automation case film (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://inductiveautomation.com/resources/casestudy/dohler",
+      "media_url": "https://fast.wistia.net/embed/iframe/q0cyqaoxlt",
+      "media_item": "bulk storage at 04:48 and alarm panel at 09:06",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "timestamps": [
+        "04:46–04:51 and 09:04–09:17, direct screen capture"
+      ],
+      "resolution": "1920 × 1080 publisher rendition, inspected at full frame and in chronological frame sequence",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "In bulk storage, one red-framed card stands out among grey cards with smaller green and amber marks. The Emulsion Production overview stays visible behind a panel with priority labels. Red fills Critical rows while a Diagnostic-only view shows light rows."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "duplicate",
+      "detail_legible": true,
+      "qualifying_example": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "ashley-valley",
+      "record_id": "ashley-valley-gauge-detail",
+      "title": "Ashley Valley oxidation ditch display",
+      "creator": "APCO Inc. (integrator) and Ashley Valley Water Reclamation Facility (operator)",
+      "locality": "Vernal area, Utah, United States",
+      "work_date_or_version": "2020 display capture; 2021 project-gallery asset",
+      "medium": "Ignition Perspective operator display, APCO upgrade",
+      "reproduction_credit": "Inductive Automation case film (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://inductiveautomation.com/resources/customerproject/perspective-exceeds-expectations-for-water-facility",
+      "media_url": "https://fast.wistia.net/embed/iframe/tmgbdvy4q8",
+      "media_item": "04:32 crop of the same oxidation ditch screen in the filmed close-up",
+      "media_type": "still",
+      "inspection": "full-size",
+      "timestamps": [
+        "01:25–01:30 and 04:30–04:35, filmed console and close-up"
+      ],
+      "resolution": "1920 × 1080 publisher rendition, inspected at full frame and in chronological frame sequence",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "The triangular marker at the bottom of the red gauge differs from a neighboring marker aligned within its pale band. A small trace and dashed limits share that gauge's local region."
+        }
+      ],
+      "duplicate_of": "ashley-valley-video"
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "monterey-legacy",
+      "record_id": "monterey-legacy-still",
+      "title": "California American Water legacy Toro display",
+      "creator": "California American Water (operator); interface designer unconfirmed",
+      "locality": "Monterey area, California, United States",
+      "work_date_or_version": "2023 on-screen timestamp; old interface shown in migration case film",
+      "medium": "Pre-migration Monterey operator graphics",
+      "reproduction_credit": "Inductive Automation case film (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://inductiveautomation.com/resources/casestudy/water-utility-implements-ignition-system-to-improve-efficiency-compliance-and-reporting",
+      "media_url": "https://fast.wistia.net/embed/iframe/263shtsa2y",
+      "media_item": "00:47 frame, previous Toro Treatment Plant interface",
+      "media_type": "still",
+      "inspection": "full-size",
+      "timestamps": [
+        "04:26–04:34, filmed redesigned display and detail overlay"
+      ],
+      "resolution": "1920 × 1080 publisher video frame",
+      "downloaded": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A cyan field carries glossy red and green equipment graphics, several green ready/in-service marks and blue tank fills. The repeated red and green equipment compete visually with the cyan field."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "seid-package",
+      "record_id": "seid-package-photo",
+      "title": "SEID compressor package display",
+      "creator": "SEID (integrator/publisher); client and photographer uncredited",
+      "locality": "Italian publishing context; deployment unconfirmed",
+      "work_date_or_version": "2026 article",
+      "medium": "Photograph of a compressor-package screen",
+      "reproduction_credit": "SEID technical article (public reproduction; individual reproduction credit unresolved)",
+      "source_url": "https://www.seid.it/insights/articles/high-performance-hmi-isa-101-guide/",
+      "media_url": "https://www.seid.it/wp-content/uploads/2026/11/007-hmi-process-graphic-compressor-package-seid.webp",
+      "media_item": "article lead photograph, middle cooling-water loop",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1920 × 1280 publisher image",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Bright blue, yellow and green route strokes cover a large share of the grey diagram. Yellow also fills certain local readings. The producer’s design article illustrates it without confirming its project or which selection state was photographed."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": false,
+      "review_status": "original",
+      "detail_legible": false,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "ashley-composite",
+      "record_id": "ashley-composite-image",
+      "title": "Unattributed HMI montage linked from the Ashley Valley case page",
+      "creator": "AUTIC slide branding; underlying displays uncredited",
+      "source_url": "https://inductiveautomation.com/resources/customerproject/perspective-exceeds-expectations-for-water-facility",
+      "media_url": "https://assets.inductiveautomation.com/s3fs-production/s3fs-public/2021-11/Mobilresponsiv%20Design_0.png",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "The file is a survey montage labeled Dagens HMI. The small composites cannot be attributed individually or treated as the Ashley Valley work."
+        }
+      ]
+    },
+    {
+      "accessed_at": "2026-12-08",
+      "source_verified": true,
+      "review_status": "original",
+      "detail_legible": true,
+      "qualifying_example": false,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction clearance checked 2026-12-08; display, crop, download offers and production reuse unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "artifact_id": "dohler-exterior",
+      "record_id": "dohler-exterior-photo",
+      "title": "Döhler case study hero photograph",
+      "creator": "Inductive Automation (publisher); photographer uncredited",
+      "source_url": "https://inductiveautomation.com/resources/casestudy/dohler",
+      "media_url": "https://assets.inductiveautomation.com/s3fs-production/s3fs-public/2025-07/Integ%3ADohler%20hero.png",
+      "media_type": "still",
+      "inspection": "full-size",
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "A photo of the facility exterior identifies the location. No operator display appears in the image."
+        }
+      ]
+    }
+  ]
+}
