@@ -1,0 +1,17 @@
+# Vintage Costume Pattern research log
+
+## 2026-12-08 · Commercial envelopes and matched directions
+
+**Researcher:** Codex for AFS #223. **Scope:** Sizing, signs and instruction placement in commercial costume patterns. The 17 historically qualifying envelopes include McCall, Simplicity and Butterick, mainly North American commercial releases from the 1950s through the 1990s. One McCall wrapper is attributed to the 1920s. The modern checks include two 2012 covers and one 2024 publisher packet.
+
+The search began with URI’s Commercial Pattern Archive and the University of North Texas envelopes. The UNT records returned mainstream non-costume garments. The URI number query for McCall 7912 returned unrelated garment records, including reused numbers. URI’s dating and numbering notes supplied context for that mismatch. A further search through seller listings produced photos of a matched McCall 7912 preparation sheet and tissue. Comparing the second photo of the same cover separated shop stamps from printing. McCall 2623 brought a separate, partially legible cap sequence and bilingual size tables. Inspecting the enlarged Simplicity 9051 photograph showed that a seller image identified by the site as instructions was the back of its envelope. Its imprint still verified the date.
+
+The second pass compared independent historical works from Foraging for Fab, three seller records and PatternVault’s collector research, and reviewed the manufacturers’ current own explanations. Foraging for Fab’s duplicated McCall 7912 face added no count. Small originals were included only where the complete face made the title, count or view relationship legible. Some alternate copies and cropped art were discovery-only. Viral posts, index thumbnails and a vendor with inaccessible archival photographs were insufficient. The 1950s Simplicity 4864 cover is legible and attributed, with conflicting date descriptions retained. PatternVault widened the sample to licensed designs and a third maker. The 2024 Sewdirect PDF supplied a reliable numbered cross-reference in a current packet. The openly visible historical instructions remained concentrated in two partial McCall views.
+
+**Boundary:** Looking like a seasonal retail sleeve is compatible with the pattern format. The strongest basis for classifying it is how the reader travels from variant identifier into making information. Brand-specific ink names, stock shades, exact dates from appearance alone and animation timing remain out of scope.
+
+**Installed entry:** The standalone guide explains view and piece references, size distinctions, a separate sign key and the material hierarchy. Its Stage Pennant Kit uses original text and diagram. An unfamiliar-brief simulation with a second agent was outside this single-author check. The author compared the older guidance to the revised outcome on the same workshop brief and ran the latter in Chrome.
+
+**Follow-up:** A historical Butterick or Simplicity full insert paired to the same dated envelope and size is the most useful next addition. Seek archival access to complete inserts from other markets and a less clown-heavy early commercial sample before assessing prevalence. Confirm separate publisher and reproduction permissions before displaying a specific reference.
+
+[Current synthesis and claim record](../vintage-costume-pattern.md) · [Media ledger](media-ledger.json) · [Original design proof](../../../docs/examples/stage-pennant-kit/README.md)
