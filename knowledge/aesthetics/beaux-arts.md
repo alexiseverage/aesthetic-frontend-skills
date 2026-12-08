@@ -242,9 +242,7 @@ The table interprets the written sources and proposes ways to adapt their subjec
 | Spatial | grand axial hierarchy, vestibule-to-hall sequencing, centered portals, layered thresholds, high ceilings, monumental margins, and content arranged like civic rooms or exhibition bays. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 | Cultural markers | École des Beaux-Arts training, civic museums, railway terminals, libraries, opera houses, World’s Columbian Exposition influence, academic classicism, and institutional inscriptions. | Related but optional variants should remain subordinate to the canonical structure. | Digital implementations may simplify this dimension when usability requires it. |
 
-#Sampled 5 × 5 pixel means on the inspected JPEGs illustrate visible contrast. For Providence, the patch starting at (300, 420) on the lit stone gives `#AEAFB1` and the one at (700, 832) on the recessed arch gives `#42413D`. The Harrisburg dome patch at (507, 155) gives `#798048`, and the Winnipeg rotunda panel at (312, 80) gives `#19282B`. Coordinates start at the upper left of each unscaled JPEG. These samples characterize those reproductions and their lighting. [Media ledger and sample coordinates](beaux-arts/media-ledger.json).
-
-## Image Descriptions
+### Image Descriptions
 
 No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
 
