@@ -1,0 +1,31 @@
+# Research inventory
+
+Run the inventory from a checkout that includes the inventory script and the catalog revision you want to examine. It reads the committed manifest, research profiles, and ledgers for that revision and prints JSON. The default revision is `HEAD`.
+
+```sh
+python3 scripts/research_inventory.py --revision 5be22c30c3ad4587174b5c0bd388a52b2a5424da > research-inventory.json
+```
+
+For a shallow clone, fetch the audit commit first with `git fetch --no-tags --depth=1 origin 5be22c30c3ad4587174b5c0bd388a52b2a5424da`.
+
+The audit revision contains 426 canonical entries, one redirect, 77 limited profiles, 101 checked ledgers, and 76 entries in the research queue. The [approved backlog](research-inventory-baseline.json) records the original next step and ticket for each of those 76 entries. Keep that file as the initial triage record. [Audit commit](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/5be22c30c3ad4587174b5c0bd388a52b2a5424da)
+
+- `declared_artifact_count` and `stated_limitation` come from the research profile. `ledger` reports the checker’s count, modalities, and validation errors for a committed JSON ledger. A `null` ledger field means the inventory found neither supported ledger path. Cited Markdown research can support a profile without a JSON ledger.
+- `editorial_signals` mark phrases and headings for review, including in older passages. `rights_review` records the work needed before displaying or reusing selected media. Check reproduction credit and terms for the specific use.
+- `queue` lists the slugs that still need research or a first review of a limited profile. Consult `review` and `recommended_next_step` on the corresponding canonical entries. Sources link to the selected commit and, where applicable, the published research ticket.
+
+Xlyk remains a canonical, discoverable entry with guidance available to Apply and eligible for a future wiki entry. The inventory retains its declared zero and limited evidence level, and the permanent exemption leaves its research queue and editorial work fields empty. Any separate choice to use an asset still requires permission for that use. [Xlyk catalog entry](../skills/aesthetic-literacy/aesthetics/xlyk.md)
+
+## Record a reviewed disposition
+
+Save the review as `knowledge/aesthetics/<slug>/research-disposition.json`. Commit it with the supporting profile or research notes and run the inventory at the resulting commit. The current revision’s review takes precedence over the approved baseline. Rerunning the same revision returns the same results regardless of working-tree edits.
+
+```json
+{
+  "disposition": "documented-limitation",
+  "rationale": "The archive preserves thumbnails but no readable views of the controls.",
+  "remaining_work": "Revisit if a legible release archive becomes available."
+}
+```
+
+Use `research` to keep an active research item in the queue. Use `synthesis` or `rights-review` when that work is still due. Use `documented-limitation` when the review can close with a recorded limit and residual work. Use `no-further-action` with `"remaining_work": null` when the review leaves no follow-up. These dispositions remain visible on the inventory entry after it leaves the research queue. A changed evidence level alone leaves an approved research ticket open until a reviewed disposition is recorded.

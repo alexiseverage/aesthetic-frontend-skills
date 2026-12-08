@@ -93,6 +93,7 @@ For integrations, `aesthetic-manifest.json` is the public machine-readable integ
 1. Use the [canonical entry template](docs/templates/canonical-aesthetic-entry.md) for dictionary changes and the [research profile schema](docs/schemas/aesthetic-profile.schema.json) for supporting evidence.
 2. After changing catalog entries, run `python3 scripts/generate_aesthetic_index.py` to refresh the family summary, Markdown index and JSON manifest.
 3. When changing a skill’s routing, update its [trigger fixtures](tests/trigger-evals/). The [workflow pilot](tests/workflow-pilot/README.md) includes examples of project edits, handoffs and repeat audits.
+4. Use the [research inventory](docs/research-inventory.md) to find open research tickets and record reviewed dispositions.
 
 ### Validation commands
 

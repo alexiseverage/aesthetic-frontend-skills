@@ -759,7 +759,8 @@
       },
       "generated": false,
       "qualifying_example": true,
-      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted."
+      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted.",
+      "media_item": "Printed page 20, top painting credited to Andy Schuhler"
     },
     {
       "record_id": "uesugi-room-pair",
@@ -792,7 +793,8 @@
       },
       "generated": false,
       "qualifying_example": true,
-      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted."
+      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted.",
+      "media_item": "Printed page 20, bottom companion paintings credited to Tadahiro Uesugi"
     },
     {
       "record_id": "klassen-basement",
@@ -825,7 +827,8 @@
       },
       "generated": false,
       "qualifying_example": true,
-      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted."
+      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted.",
+      "media_item": "Printed page 24, upper-left painting credited to Jon Klassen"
     },
     {
       "record_id": "appelhans-basement",
@@ -858,7 +861,8 @@
       },
       "generated": false,
       "qualifying_example": true,
-      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted."
+      "handling": "Analytical reference only; no permission to redistribute underlying artwork is asserted.",
+      "media_item": "Printed page 24, lower-left painting credited to Chris Appelhans"
     },
     {
       "record_id": "krall-vortex",

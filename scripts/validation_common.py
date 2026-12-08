@@ -15,7 +15,10 @@ SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
 def split_frontmatter(path: Path) -> tuple[dict[str, Any] | None, str]:
-    text = path.read_text(encoding="utf-8")
+    return parse_frontmatter(path.read_text(encoding="utf-8"))
+
+
+def parse_frontmatter(text: str) -> tuple[dict[str, Any] | None, str]:
     match = FRONTMATTER_RE.match(text)
     if not match:
         return None, text

@@ -2,7 +2,7 @@
 slug: risograph
 label: Risograph
 first_researched: "2026-06-16"
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 source: RISOTTO Studio; Hato Press; V&A / Jess Wilson; RISO and printer process documentation
 image_count: 37
 evidence_level: standard
@@ -11,6 +11,37 @@ aliases: [risography, "riso print", riso-print, "riso aesthetic", "spot-color pr
 ---
 
 # Risograph
+
+## Current Synthesis — 2026-12-08
+
+In Gabriella Marcella's [Pencils](#pencils), green stock is visible inside the black pencil outlines as well as between the figures. Aqua fills selected tips and caps. The relationship to carry forward is one sheet with a base impression that can carry the drawing and a second impression with a specific job. RISOTTO names the stock and inks, and the photo shows where the colors appear. The physical masters and registration proofs were unavailable, so their exact boundaries and any actual overprint recipe remain unknown.
+
+A two-ink interface can make its useful intersection explicit. Put labels, rules and values on the dark impression. Let the second impression meet it only where the overlap has a reading purpose. A user should still get the complete information from the base impression. [Face](#face) shows an actual quiet single-ink alternative. Visible overlap and a two-ink limit are choices for this application. Two UK printers still account for 36 of the 37 works. The record describes these works and one proposed translation without estimating how widely those choices occur.
+
+## Work and Claim Record (v1)
+
+This optional record cites views in the existing [media ledger](risograph/media-ledger.json). The [copyable template](../../docs/templates/work-and-claim-record.md) explains how to extend it.
+
+### Pencils
+
+- **Work ID:** `risotto-product-8196558749955`. Gabriella Marcella designed the print. RISOTTO Studio printed and published it in Glasgow, Scotland. A3 Risograph from the POP Collection, unframed open edition. The source gives no production date.
+- **Inspected view:** `risotto-8196558749955-1`. Complete 2000 × 3000 product photograph. Inspect the bare green between figures, the channels within a pencil shaft, and the black edge around an aqua cap in the upper left. First inspected 2026-11-12 and revisited 2026-12-08. [Studio record](https://risottostudio.com/products/pencils-pop-collection-editioned-a3-print) · [Inspected photograph](https://cdn.shopify.com/s/files/1/0549/0003/1648/files/Pencils_A3_Prints_PopCollection_PLP.jpg?v=1699356363&width=2000)
+- **Handling:** Link and analyze. RISOTTO Studio hosts the photograph and does not name its photographer on the product page. Separate image reuse terms were unconfirmed on 2026-12-08.
+
+### Face
+
+- **Work ID:** `hato-product-14611085721983`. Masanao Hirayama drew the work. Hato Press printed and published the A3 Risograph in London, England, in an edition of 50 signed prints. The pictured impression reads `1/50` and has a mark that looks like `'18`. Hato gives no production date.
+- **Inspected view:** `hato-14611085721983-1`. Complete 2000 × 1333 product photograph. Inspect the black contour against the open paper and the handwritten marks in the bottom margin. First inspected 2026-11-12 and revisited 2026-12-08. [Publisher record](https://hatopress.net/products/face-artist-print-by-masanao-hirayama) · [Inspected photograph](https://cdn.shopify.com/s/files/1/0610/6805/0502/files/HatoPress-Himaa-A3-Print-Face-3600_9b476841-a0a2-40e3-8804-c4eb39adb24d.jpg?v=1728493307&width=2000)
+- **Handling:** Link and analyze. Hato Press hosts the photograph and does not name its photographer on the product page. Separate image reuse terms were unconfirmed on 2026-12-08.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `riso-pencils-stock` · Observed | In [Pencils](#pencils), the green in the shaft channels reads as continuous with the bare green sheet. Aqua and dark contours remain visually distinct at the cap. | High for the relationship visible in the inspected photograph. Exact ink boundaries and layer order are unknown. |
+| `riso-pencils-inks` · Documented | RISOTTO specifies 160 gsm green paper, Aqua Blue and Black for [Pencils](#pencils). [RISO's process description](https://www.riso.co.jp/english/tech_portal/core/match.html) describes ink passing through a master wrapped around a drum. | High for what the maker and printer document. Physical stock finish, ink density and raw separation files for this edition have not been verified. |
+| `riso-face-exception` · Documented | Hato lists black ink on uncoated paper for [Face](#face). Its large contour and open margins demonstrate economical drawing with one ink. | High for this edition. The photo alone could not identify the Riso model or the stock finish. |
+| `riso-closure-proof` · Proposed | For a reusable mailer's closure guide, put its diagram contour, labels and rules on one master. A second marks the closure strip, overlapping the fold-down flap only at the contact area. | Review each master and the composite. The screen blend is a preview. A physical production sample is needed to evaluate the printed overlap. |
 
 ## Source Summary
 
@@ -188,6 +219,7 @@ An original two-drum proofing interface can make separation, overlap and registe
 - 2026-06-16: Initial implementation-brief synthesis created with no inspected image corpus.
 - 2026-07-15: Limited-evidence context retained; no verified visual collection added.
 - 2026-11-12: Inspected 53 full photographs, audited 37 distinct works. Grouped book views, checked apparent series duplicates, added primary process support and corrected mandatory color/drift/soy claims. No motion timing inferred.
+- 2026-12-08: Revisited *Pencils* and *Face* and transcribed their maker and printer credits. Added a current synthesis, linked work and claim records and a proposed closure guide. The existing evidence count is unchanged.
 
 ## Dictionary Promotion Notes
 
