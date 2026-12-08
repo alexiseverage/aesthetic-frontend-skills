@@ -168,6 +168,85 @@ def test_strict_dictionary_reports_selected_entry_problem(tmp_path: Path, proble
     assert "Missing required body label" not in result.stdout
 
 
+@pytest.mark.parametrize("field", ["redirect", "related", "subsets"])
+@pytest.mark.parametrize("contents", [
+    "---\nslug: [unterminated\n---\n",
+    "# Placeholder\n",
+    "---\nslug: target\n---\n",
+    "---\nslug: different\nlabel: Different\nfamily: test\n---\n",
+])
+def test_selected_reference_needs_a_matching_dictionary_entry(tmp_path: Path, field: str, contents: str):
+    selected = write_selected_reference(tmp_path, field, "target")
+    (selected.parent / "target.md").write_text(contents, encoding="utf-8")
+
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+
+    assert result.returncode == 1, result.stdout
+    assert "FAIL  selected.md" in result.stdout and "'target'" in result.stdout
+    assert ("Redirect target" if field == "redirect" else f"Field '{field}'") in result.stdout
+    assert "FAIL  target.md" not in result.stdout
+
+
+def write_selected_reference(root: Path, field: str, target: str) -> Path:
+    if field in {"redirect", "superseded_by"}:
+        return write_dictionary_entry(
+            root, "selected.md", f"slug: selected\nlabel: Selected\nfamily: test\n{field}: {target}\n", "",
+        )
+    return write_dictionary_entry(
+        root, "selected.md", "slug: selected\nlabel: Selected\nfamily: test\n"
+        "era: modern\naliases: []\nstatus: canonical\nevidence_level: standard\n"
+        f"related: [{target if field == 'related' else ''}]\nsubsets: [{target if field == 'subsets' else ''}]\n",
+        VALID_DICTIONARY_BODY + "\n## Scope\n## 7-Dimension Profile\n## Related / Subsets\n"
+        "## Frontend / UI Guidance\n## CSS Translation\n## Typography / Fonts\n"
+        "## Cultural / Ethical Notes\n## Anti-Patterns\n",
+    )
+
+
+@pytest.mark.parametrize("field", ["superseded_by", "related", "subsets"])
+@pytest.mark.parametrize("end", ["missing", "cycle", "empty redirect"])
+def test_selected_reference_requires_a_resolvable_target(tmp_path: Path, field: str, end: str):
+    selected = write_selected_reference(tmp_path, field, "old-name")
+    write_dictionary_entry(
+        tmp_path, "old-name.md", "slug: old-name\nlabel: Old Name\nfamily: test\nredirect: next\n", "",
+    )
+    if end != "missing":
+        target = "old-name" if end == "cycle" else "''"
+        write_dictionary_entry(
+            tmp_path, "next.md", f"slug: next\nlabel: Next\nfamily: test\nsuperseded_by: {target}\n", "",
+        )
+
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+
+    assert result.returncode == 1, result.stdout
+    assert "FAIL  selected.md" in result.stdout and "'old-name'" in result.stdout
+    if field != "superseded_by":
+        assert f"Field '{field}'" in result.stdout
+    assert "FAIL  old-name.md" not in result.stdout
+
+
+@pytest.mark.parametrize(("field", "target", "valid"), [
+    ("superseded_by", "old-name", True),
+    ("related", "old-name", True),
+    ("subsets", "canonical", True),
+    ("subsets", "old-name", False),
+])
+def test_only_subsets_require_their_own_canonical_slug(tmp_path: Path, field: str, target: str, valid: bool):
+    selected = write_selected_reference(tmp_path, field, target)
+    write_dictionary_entry(
+        tmp_path, "old-name.md", "slug: old-name\nlabel: Old Name\nfamily: test\nredirect: canonical\n", "",
+    )
+    write_dictionary_entry(
+        tmp_path, "canonical.md", "slug: canonical\nlabel: Canonical\nfamily: test\n", VALID_DICTIONARY_BODY,
+    )
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    if valid:
+        assert result.returncode == 0, result.stdout + result.stderr
+    else:
+        assert result.returncode == 1, result.stdout
+        assert "FAIL  selected.md" in result.stdout and "Field 'subsets'" in result.stdout
+        assert "'old-name'" in result.stdout and "'canonical'" in result.stdout
+
+
 def test_unrelated_invalid_siblings_do_not_change_single_file_diagnostics(tmp_path: Path):
     selected = write_dictionary_entry(
         tmp_path, "legacy.md", "slug: legacy\nlabel: Legacy\nfamily: test\nredirect: canonical\n", "",

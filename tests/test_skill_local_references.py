@@ -166,10 +166,18 @@ def test_installed_index_and_manifest_list_outrun_with_its_parent_and_emphasis()
 
     manifest = json.loads((AESTHETIC_LITERACY / "references" / "aesthetic-manifest.json").read_text())
     records = {entry["slug"]: entry for entry in manifest["entries"]}
-    assert records["synthwave"]["variants"] == [{"name": "Outrun", "emphasis": emphasis.strip()}]
+    assert {"name": "Outrun", "emphasis": emphasis.strip()} in records["synthwave"]["variants"]
     assert "outrun" not in records
     assert "outrun" not in [alias.lower() for alias in records["synthwave"]["aliases"]]
-    assert "variants" not in records["bauhaus"]
+
+
+def test_manifest_omits_variants_for_an_entry_without_named_variants(miniature_catalog):
+    skill, command = miniature_catalog
+    (skill / "aesthetics" / "plain.md").write_text("---\nslug: plain\nlabel: Plain\nfamily: test\n---\n")
+    subprocess.run(command, check=True)
+    manifest = json.loads((skill / "references" / "aesthetic-manifest.json").read_text())
+    [entry] = manifest["entries"]
+    assert entry["slug"] == "plain" and "variants" not in entry
 
 
 def test_index_projects_a_new_variant_with_a_multiline_emphasis(miniature_catalog):

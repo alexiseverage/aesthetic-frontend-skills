@@ -7,7 +7,9 @@ import argparse
 from pathlib import Path
 from typing import Any
 
-from validate_dictionary import dictionary_paths, is_redirect, target_schema_warnings as dictionary_target_warnings
+from validate_dictionary import (
+    dictionary_paths, inspect_collection, is_redirect, target_schema_warnings as dictionary_target_warnings,
+)
 from validate_profile import target_schema_warnings as profile_target_warnings
 from validation_common import split_frontmatter
 
@@ -81,13 +83,13 @@ def audit(root: Path) -> list[str]:
     messages: list[str] = []
     dictionary_files = dictionary_paths(dictionary_dir(root)) if dictionary_dir(root).exists() else []
     profile_files = profile_paths(root)
-    known_slugs = {path.stem for path in dictionary_files}
+    entries = {path: markdown_frontmatter_and_body(path) for path in dictionary_files}
+    _, owners = inspect_collection({path: entry for path, (entry, _) in entries.items() if entry})
 
-    for path in dictionary_files:
-        frontmatter, body = markdown_frontmatter_and_body(path)
+    for path, (frontmatter, body) in entries.items():
         if not frontmatter or is_redirect(frontmatter):
             continue
-        for warning in dictionary_target_warnings(frontmatter, body, known_slugs):
+        for warning in dictionary_target_warnings(frontmatter, body, owners):
             messages.append(f"dictionary target-schema warning for {path.stem}: {warning}")
 
     for path in profile_files:
