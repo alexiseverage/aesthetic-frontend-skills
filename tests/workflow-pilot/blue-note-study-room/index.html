@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Print Study Room · Saturday sessions</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5ebdd;
+      --ink: #211e1b;
+      --accent: #a02c1d;
+      --measure: 52rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    main {
+      inline-size: min(100% - 2rem, var(--measure));
+      margin-inline: auto;
+      padding-block: 1.5rem 3.5rem;
+    }
+
+    h1, h2, p { margin: 0; }
+
+    h1 {
+      padding-block-end: .6rem;
+      border-block-end: .125rem solid;
+      font-size: 1.2rem;
+    }
+
+    .feature {
+      margin-block: clamp(1.3rem, 6vw, 3.2rem);
+    }
+
+    .specimen {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-rows: 1fr 1fr;
+      column-gap: clamp(.7rem, 3vw, 2rem);
+      block-size: clamp(5.4rem, 16vw, 10rem);
+      margin: 0;
+      overflow: hidden;
+    }
+
+    .specimen span {
+      align-self: start;
+      block-size: 44%;
+      margin-block-start: .5rem;
+      background: repeating-linear-gradient(
+        to bottom,
+        var(--ink) 0 .14rem,
+        transparent .14rem .28rem
+      );
+      clip-path: polygon(9% 0, 100% 0, 91% 100%, 0 100%);
+    }
+
+    .specimen .book-block {
+      align-self: end;
+      block-size: 96%;
+      position: relative;
+      overflow: hidden;
+      background: var(--accent);
+      clip-path: none;
+    }
+
+    .book-block::before {
+      content: "";
+      position: absolute;
+      inline-size: 165%;
+      block-size: 56%;
+      inset: 18% auto auto -30%;
+      border-block: .4rem solid var(--ink);
+      transform: rotate(-12deg);
+      background: repeating-linear-gradient(
+        to bottom,
+        var(--paper) 0 .15rem,
+        var(--ink) .15rem .21rem,
+        var(--paper) .21rem .34rem
+      );
+    }
+
+    .feature h2 {
+      max-inline-size: 17ch;
+      color: var(--accent);
+      font-size: clamp(1.6rem, 8vw, 4.5rem);
+      line-height: 1;
+      letter-spacing: -.055em;
+      overflow-wrap: anywhere;
+    }
+
+    .feature p { margin-block-start: .65rem; }
+
+    .sessions h2 {
+      border-block-end: .125rem solid;
+      padding-block-end: .55rem;
+      font-size: 1.35rem;
+    }
+
+    details { border-block-end: .0625rem solid; }
+
+    summary {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, .6fr) minmax(0, .35fr) auto;
+      align-items: baseline;
+      gap: .75rem;
+      padding: .9rem .25rem;
+      cursor: pointer;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "";
+      inline-size: .4rem;
+      block-size: .4rem;
+      border-inline-end: .12rem solid;
+      border-block-end: .12rem solid;
+      transform: rotate(45deg);
+    }
+
+    details[open] summary::after { transform: rotate(-135deg); }
+
+    summary:focus-visible {
+      outline: .125rem solid var(--accent);
+      outline-offset: .15rem;
+    }
+
+    summary span:first-child { font-weight: 750; }
+
+    details p {
+      padding: 0 .25rem 1rem;
+      max-inline-size: 55ch;
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 36rem) {
+      summary {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: .25rem .65rem;
+      }
+
+      summary span { grid-column: 1; }
+      summary::after { grid-area: 1 / 2; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Print Study Room</h1>
+
+    <section class="feature" aria-labelledby="featured-title">
+      <figure class="specimen" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span class="book-block"></span><span></span><span></span><span></span>
+      </figure>
+      <h2 id="featured-title">Reading the Letterforms</h2>
+      <p>A close look at the edges and impressions of moveable type.</p>
+    </section>
+
+    <section class="sessions" aria-labelledby="session-list">
+      <h2 id="session-list">Saturday sessions</h2>
+
+      <details>
+        <summary>
+          <span>From Paper to Plate</span>
+          <span>Saturday, 09:30–10:30</span>
+          <span>Stairs only</span>
+        </summary>
+        <p>Take the entrance stairs to the Proof Room on the first floor.</p>
+      </details>
+
+      <details>
+        <summary>
+          <span>Reading the Letterforms / <span lang="es">Cómo se construyen las letras</span></span>
+          <span>Saturday, 11:00–12:00</span>
+          <span>Step-free</span>
+        </summary>
+        <p>Enter through the courtyard doors and take the lift to Studio 2.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
