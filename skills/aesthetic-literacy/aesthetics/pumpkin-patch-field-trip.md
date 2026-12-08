@@ -12,64 +12,67 @@ subsets: []
 
 # Pumpkin Patch Field Trip
 
-Pumpkin Patch Field Trip combines school-trip logistics with family agritourism: hayride tickets, farm maps, patch-row markers, group assignments, produce tags, safety signs, cider stops, and weather-ready route information. It should feel practical, supervised, outdoors, and warmly seasonal.
+Pumpkin Patch Field Trip gives a supervised group a way to move through a pumpkin outing. Match a visible place or activity to the group’s assignment, then show when it can proceed, who leads it and where it meets again. A trip can have an assigned rotation, a single timed wagon ride among optional activities, or a text-only plan.
 
 ## Scope
 
-Use it for booking, check-in, route, education, or family event flows. The interface must prioritize group identity, timing, terrain, weather, allergies, animal areas, and pickup instructions before decorative pumpkins. Avoid romanticizing a working farm in ways that obscure real safety rules.
+Use it for school and group bookings, chaperone sheets, driver directions, arrival, stations and departure. Keep reservation status distinct from the on-site assignment. Use the farm’s own access, terrain, animal-contact and weather policy for the relevant step.
 
 ## 7-Dimension Profile
 
-**Palette**: Use kraft and map cream with pumpkin orange, tractor green, hay gold, barn red, and overcast blue. Keep safety signs high contrast and separate from decorative plaid or harvest accents.
+**Palette**: Griffin Farms gives each station a color and repeats it on the map and schedule. Other programs use plain black print. Repeat a name or readable code alongside every important hue so the handoff works in grayscale.
 
-**Type**: Use hand-painted farm-sign display, bold route sans, ticket mono, classroom worksheet labels, and large tabular times. Avoid rustic wedding script.
+**Type**: Short hand-lettered or sign-like headings can sit above clearly set times, directions and counts. The simple forms at Pinehaven and White Post use weight, spacing and rules to carry distinct adult roles.
 
-**Texture**: Weathered wood, ticket stock, folded map paper, mud stamps, hay, galvanized metal, plaid fabric, crate labels, and laminated group cards establish the visit.
+**Texture**: The flat guide and check-in form are valid treatments. Use paper or painted-wood cues on borders or headings, leaving the schedule, safety copy and blanks clear.
 
-**Shape**: Use route lines, row grids, wagon tickets, map pins, arrow boards, gate markers, produce tags, barn silhouettes, group badges, and perforated stubs.
+**Shape**: Use labeled arrows, flags, numbered stations or ruled group fields. An arrow is a movement instruction. A pin or badge names a site or group. Indicate the difference with words as well as geometry.
 
-**Motion**: Use route checkpoint progression, ticket punch, wagon movement along a map, group check-in, or weather alert reveal. Reduced motion shows the entire route and current stop.
+**Motion**: Stillness suits the onsite handout. On screen, a changed stop or weather plan can settle immediately into a revised list. Keep all decisions available without motion.
 
-**Spatial**: Organize around a farm map with entrance, parking, barn, patch rows, animal boundary, wash station, shelter, and pickup. Keep schedule/group data in a stable side rail.
+**Spatial**: Put the group, time and entry point first. Let a map show relationships between shared places, then give each adult a self-contained route or checklist. Carry the same names through a responsive stack.
 
-**Cultural markers**: Markers include chaperones, bus/group numbers, hayrides, patch rows, cider or snack stops, handwashing, animal-zone notices, uneven terrain, ticketing, and take-home produce.
+**Cultural markers**: Timed arrivals, a teacher or chaperone checking in, bus bays, wagon loading, supervised pumpkin collection and a named regrouping point suggest a real farm program. Use project-specific rules, signs and voices.
 
 ## Non-Negotiables
 
-**Non-negotiables**: farm route/map + supervised group logistics + ticket or row-marker system + visible safety/weather information.
+**Non-negotiables**: a recognizable farm activity, a named group or responsible role, and a readable handoff from the current place or instruction to the group’s next action. Keep limits and fallbacks near the step they affect.
 
 ## Connotation
 
-**Mode:** contemporary agritourism and school vernacular. It can be nostalgic, but the working farm and visitor responsibilities must remain visible.
+**Mode:** contemporary school-trip and agritourism vernacular. Seasonal warmth comes from the actual outing and work of the host farm. The title is a catalog description.
 
 ## Related / Subsets
 
-Unlike Corn Maze Wayfinding it supports a multi-stop supervised visit rather than a single navigation puzzle; unlike Apple Orchard Educational it centers trip logistics more than plant science; unlike Harvest Fair it is experiential rather than competitive.
+On a “get Group B to its activity and back to Bus 2” brief, a harvest shop would organize offers by product and quantity. Apple Orchard Educational would put named varieties and what to observe or pick at the center. Corn Maze Wayfinding could focus on junctions within the maze. The trip plan prioritizes group timing, responsibility and recovery when a stop changes. Amazing Acres gives the same handoff without a map by assigning the ride on arrival and naming a place to collect pumpkins when the ride is missed.
 
 ## Frontend / UI Guidance
 
-Use group check-in, route progress, timed wagon slots, row assignment, weather and footwear notices, accessibility info, allergy/safety labels, and pickup confirmation. Do not rely on a picturesque map for emergency directions.
+Griffin Farms’ orange wagon flag on the site map becomes numbered station 3 on the rotation sheet, with the activity name repeated. Use this relationship for an arrival card, route list and landmark diagram. Pin the group and pickup at the edges of the itinerary and give the chaperone the specific next action at each checkpoint. Skelly’s keeps the wagon assignment separate from activities that classes choose, so distinguish fixed commitments and optional visits.
+
+## Information Structure / Interaction
+
+**Source observation**: Griffin guides each class through the same places from an assigned start. The Skelly teacher guide instead places an assigned wagon-time line beside alternative activities. Pinehaven’s weather page spells out distinct choices for different conditions.
+
+**Proposed adaptation**: On a fictional rainy-day visit, show “B · Equipment Shed Meeting Point” with its time and instructions to stay under the canopy. Show “C · Patch rows closed” where that stop would appear, with a nearby alternative. Keep Bus 2 and the departure landmark visible. Give the covered plan a named keyboard link and a complete textual route. If a chaperone loses the meeting point, mistakes a closed stop for one to visit, or cannot find the same bus without the map, the design has failed.
 
 ## CSS Translation
 
-- Roles: `--map-paper`, `--pumpkin`, `--tractor-green`, `--barn-red`, `--hay`, `--safety-blue`.
-- Use dashed routes, perforated tickets, wood-sign arrows, folded-map shadows, and stamped checkpoints.
-- Mostly square ticket/map geometry with rounded produce markers.
-- Use a dominant map plus schedule/group rail and persistent safety strip.
-- Motion: route marker advances 250-500ms; reduced motion jumps directly and retains path context.
+- Assign separate roles to paper, text, route or checkpoint ink, and restriction or closure ink. Reinforce status with words and preserve visible focus.
+- Use ruled schedule rows and repeat the checkpoint name on the map. Keep each time, place and instruction together when stacking the layout. Print an ordered list with the same key and labels.
+- Use an immediate page or state change. A still plan is the reference experience.
 
 ## Typography / Fonts
 
-Use a sturdy slab or sign-painter display paired with a neutral sans and mono ticket/time data. Avoid faux-rustic script and tiny map labels.
+Use a sturdy serif or sign-like display face for the outing name, with a readable system sans for all operating copy and tabular times. Preserve local spelling and time formats, including a long label like “Equipment Shed Meeting Point” or “Point de rassemblement au hangar à matériel.” Keep a label and its time together when wrapping.
 
 ## Cultural / Ethical Notes
 
-Represent farms as working environments, not costume backdrops. Include accessibility, allergy, weather, animal-contact, and handwashing information. Obtain permission for real farm names, maps, and photographs.
+Give safety instructions in the operator’s terminology and distinguish actual policy from illustrative logistics. Confirm accessibility and restrictions from the operator. Use group codes in public-facing material and keep attendee records in the school’s private workflow. Credit the creators of reference works and verify the terms before reproducing a map, ticket or image.
 
 ## Anti-Patterns
 
-- Pumpkin clip art with no route or group logistics.
-- Unreadable decorative farm script.
-- Hiding safety notices in rustic styling.
-- A map without entrance, pickup, shelter, or accessible route.
-- Treating farm labor and animals as scenery only.
+- Retail pumpkin options and prices carrying the page’s primary hierarchy on a group visit.
+- Route progress supplied only through color, decoration or simulated movement.
+- A posted attraction list with no named adult handoff, regrouping point or closure instructions.
+- A decorative map that omits the pickup point or becomes the only copy of a critical instruction.
