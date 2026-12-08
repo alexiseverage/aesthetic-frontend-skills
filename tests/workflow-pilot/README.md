@@ -59,3 +59,5 @@ The [Y2K typography comparison](typography.md) covers a separate paired-brief pi
 The [cross-agent comparison](cross-agent.md) includes edits to both the settings page and a separate event schedule, the rendered results and the corresponding developer handoffs.
 
 The [Risograph bracket fit trial](risograph-fit.md) uses a new product brief to check a two-ink design in the browser, with each ink isolated and at narrow widths.
+
+The [Split-Flap dispatch trial](split-flap-dispatch.md) compares two installations on a museum depot board and checks the changed door, an interrupted update, keyboard access and reduced motion.
