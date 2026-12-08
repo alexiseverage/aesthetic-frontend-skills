@@ -2,16 +2,92 @@
 slug: 8-bit-pixel
 label: 8-Bit / Pixel Aesthetic
 first_researched: "2026-07-15"
-last_updated: "2026-11-13"
+last_updated: "2026-12-08"
 source: mixed
-image_count: 31
+image_count: 43
 evidence_level: limited
-evidence_limitations: "Contemporary fantasy-console evidence; original NES, Game Boy and CGA hardware remain separate historical systems, not interchangeable palettes."
+evidence_limitations: "Twelve historical games are represented by still reproductions, concentrated in Nintendo publications and North American PC games. Original-display behavior, historical timing and some legacy PICO-8 credits remain unverified."
 new_aesthetic: false
 aliases: ["pixel art", "8-bit", "CGA aesthetic", "pixel aesthetic"]
 ---
 
 # 8-Bit / Pixel Aesthetic
+
+## 2026-12-08 — Current synthesis
+
+Low-resolution pixel construction makes a small set of marks do several jobs: repeated units build the field, a silhouette or texture sets apart what can change, and a clear readout carries the state. The relationship holds across the views below even when the screen has no border or no color. The evidence is strongest for static composition and graphics constraints. This revision studied reproductions of period games and contemporary cart labels. Physical display behavior, historical motion timing and the breadth of pixel-art practice remain open.
+
+**NES.** The NES PPU uses 8×8 background tiles in a 256×240 picture region and separate background and sprite palette groups. In *Super Mario Bros.* (NES-01), brown brick units share an edge rhythm and stand against an open sky. In *Metroid* (NES-03), repeated blue-purple platforms and walls form a much darker field with a small warm figure and corner counters. Both establish foreground against a structured background, with very different color values and screen occupancy. The picture region is a raster specification. The manual reproductions cannot supply exact TV colors or crop. [NESdev PPU programmer reference](https://www.nesdev.org/wiki/PPU_programmer_reference) · [Palette reference](https://www.nesdev.org/wiki/PPU_palettes)
+
+**Original Game Boy.** Nintendo specifies a 160×144 LCD with four shades. In *Tetris* (GB-01), the differently patterned pieces sit inside a quiet well next to boxed text. In *Kirby's Dream Land* (GB-02), dark outlines and a textured ground separate the sprites and foreground from the pale hills. Ordered values and boundary patterns do the work. The tint in a handheld photo or digital reproduction depends on the display and capture. [Nintendo hardware specifications](https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy/Game-Boy-627031.html)
+
+**IBM CGA.** IBM documents 320×200 graphics with four choices per pixel: one selectable background and three colors chosen together, with a separate 640×200 monochrome graphics mode. The 320×200 color set in *Alley Cat* and *Sopwith* (CGA-01/02) uses cyan and magenta. *Crates* and *Overkill* (CGA-03/04) use a different set with green and red. *SimCity* (CGA-05) uses the 640×200 two-color mode. IBM lists composite and direct-drive outputs. The captured colors and image proportions are those of the linked reproductions. This is a graphics adapter for the IBM PC, separate from the consoles and broader than the familiar cyan-magenta combination. [IBM Technical Reference, August 1981, pp. 2-45–2-48](https://studylib.net/doc/28105724/ibm-5150-technical-reference-6025005-aug81)
+
+**PICO-8.** Lexaloffle documents a 128×128 display and a default 16-color palette, along with cartridge data encoded in PNG files. The 160×205 PNGs of *Peak of Empires* and *Pico Backrooms* (PX03/PX04) are complete labels with a distinct outer shell and artwork window. The first is a framed scene with counters and dense small silhouettes. The second is a dithered title image that uses raster texture to suggest depth. These are contemporary authored constraints. The cart art can establish art direction even when the playable screen is unavailable for observation. [Lexaloffle user manual](https://www.lexaloffle.com/dl/docs/pico-8_manual.html)
+
+## Dimension Synthesis
+
+| Dimension | Basis and scope | Transfer to an interface |
+| --- | --- | --- |
+| Palette | **Observed, high within the sample.** NES-01 and NES-03 switch from bright to dark fields within one platform. GB-02 and GB-03 distinguish subjects within a value range. CGA-01/02 and CGA-03/04 use different four-color sets, and CGA-05 works in two colors. Hardware budgets are **documented** above. | Choose one source and assign the available colors or values to jobs. Put an outline, silhouette, pattern or label on a state that might otherwise depend on hue. |
+| Type | **Observed, moderate.** NES-01 places short light labels against sky. GB-01 pairs counters and a preview with a framed well. CGA-05 uses bitmap text for a menu and a narrow status strip. PX04 is a display title, with no evidence for body type. The precise fonts are unknown. | Try short bitmap labels beside their values. Give instructions and long labels legible, resizable text on a solid field. |
+| Texture | **Observed, moderate.** NES-02 has a repeated tiled floor. GB-02 uses a stippled ground beneath smooth-value hills. CGA-02 stages sprites over plain black sky, while CGA-05 divides two-value surfaces with alternating dots and strokes. PX04 places bands of dither across perspective planes. | Use recurrence or dither where it distinguishes a surface. Keep counters and control labels outside busy patterns. CRT scanlines require separate display evidence. |
+| Shape | **Observed, moderate.** NES-04 stages a small bike against stepped track geometry. GB-01 repeats the square unit across pieces, while GB-02 gets a round character from an irregular stepped outline. CGA-03 distinguishes boxes and target spaces with different grid marks. | Give assets a shared raster unit. Use distinguishable silhouettes on that grid for the action, destination and obstacle. |
+| Motion | **Observed states, unknown timing.** The two CGA-02 captures show differing aircraft positions and a changed score. GB-01's manual documents falling, rotation and line clearing. Neither establishes timing from inspected playback. | Update the value or selection in place. Use stillness by default. Any optional stepped animation needs a task reason, a settled state and a reduced-motion alternative. |
+| Spatial | **Observed, high within the sample.** NES-02 separates HUD and dungeon with a dark strip, while NES-01 overlays the HUD on sky. GB-01 uses a narrow vertical playfield beside its status column and GB-02 uses a bottom strip. CGA-04 reserves a side panel in a wide field, and CGA-05 has both a top readout and a tool column. | Reserve a quiet, stable status area and let active marks carry the field. On small screens, put each readout next to its corresponding label and preserve the reading order. |
+| Cultural markers | **Documented, high for the named systems.** NES-01–04 and GB-01–03 are Japanese console works. CGA-01–05 are IBM PC releases across several genres, including a city simulator. PX03 is explicitly a modern strategy demake and PX04 a contemporary horror cart. Broader cultural coverage is limited. | Name the chosen system or acknowledge a contemporary interpretation. A game-derived state display and a deliberately self-imposed pixel budget can each ground a new design. |
+
+No prevalence estimates accompany this sample. Repetition and coarse geometry are directly visible. Their potential for making a web control easier to find is an application inference.
+
+## Image Descriptions
+
+These records describe the underlying game once across reproductions, captures and states. All linked media were inspected on 2026-12-08 at the reported render or file size for analysis. Rights to reproduce the work or capture in a public interface were not established. The links are for inspection, with no source artwork embedded or copied into the repository.
+
+| ID | Work and release | Inspected view and observation |
+| --- | --- | --- |
+| NES-01 | *Super Mario Bros.*, Nintendo, Japan, 1985, NES edition | Nintendo NES Classic electronic manual, PDF p. 5, 1579×2234 render. White score, world, coin and time labels sit directly on the sky above recurring brown platform units. [Game Screen](https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NAAAE_en.pdf#page=5) |
+| NES-02 | *The Legend of Zelda*, Nintendo, Japan, NES edition, 1987 North America | Nintendo NES Classic electronic manual, PDF p. 5 at the same scale. The black HUD contains a purple radar, resource counts and hearts above an enclosed grid of teal dungeon tiles. [Game Screen](https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NAANE_en.pdf#page=5) |
+| NES-03 | *Metroid*, Nintendo, Japan, NES edition, 1987 North America | Nintendo NES Classic electronic manual, PDF p. 5 at the same scale. A small warm silhouette stands between repeated blue-purple platform pieces. Energy and missiles sit in an upper-left cluster over black. [Game Screen](https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NAAQE_en.pdf#page=5) |
+| NES-04 | *Excitebike*, Nintendo, Japan, NES edition, 1985 North America | Nintendo NES Classic electronic manual, PDF pp. 5–6 at the same scale. The rider is small against repeated lane markers and shaped ramps. Best time sits near the top and the heat meter and two timings share a lower strip. [Game Screen](https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NAAHE_en.pdf#page=5) · [Techniques](https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NAAHE_en.pdf#page=6) |
+| GB-01 | *Tetris*, designed by Alexey Pajitnov, Nintendo Game Boy edition, Japan, 1989 | Nintendo UKV instruction booklet, 1990, PDF pp. 5, 8–9, inspected at up to 1350×525. The annotated A- and B-Type screens split an open well from a score or height, level, lines and next-piece rail. The alternate two-player and pause documentation belongs to the same work. [A- and B-Type views, printed pp. 7–8](https://superluigibros.com/downloads/manuals/gameboy/Tetris_-_Manual_-_GB.pdf#page=5) |
+| GB-02 | *Kirby's Dream Land*, HAL Laboratory, published by Nintendo, Japan, 1992, Game Boy edition | Nintendo's 20th-anniversary page, 654×374 promotional image. In the inset gameplay view, hills sit behind dark-edged figures and stippled ground. Score and health use the quiet bottom edge. The pink surround belongs to the anniversary publication. [Publisher record](https://www.nintendo.co.jp/wii/s72j/kirby.html) · [Image](https://www.nintendo.co.jp/wii/s72j/img/game_kirby.jpg) |
+| GB-03 | *Super Mario Land*, Nintendo, Japan, 1989, Game Boy edition | Nintendo 3DS Virtual Console manual, PDF p. 6 (1282×1813 render). At the top of the 1-2 screen, dark counters sit above outlined scenery and a dark platform on a light ground. The orange annotation belongs to the later manual. [Game introduction](https://www.nintendo.co.jp/data/software/manual/man_raaj.pdf#page=6) |
+| CGA-01 | *Alley Cat*, Bill Williams, IBM PC release published by IBM, United States, 1984 | Title capture, 644×408; exterior view, 640×400, same work. The title screen credits Williams over magenta, cyan fence and repeated trash cans. The play view uses those colors for a facade and fence, with dark cat silhouettes and a gray dog. [Archive record](https://classicreload.com/alley-cat.html) · [Title](https://classicreload.com/sites/default/files/alley-cat.png) · [Exterior capture](https://i.imgur.com/99JuVTI.png) |
+| CGA-02 | *Sopwith*, David L. Clark, BMB Compuscience, Canada, 1984 DOS release | Two 640×400 captures of the 320×200 game from DOS Games Archive. Cyan and magenta aircraft and buildings stand out against black sky and a white ground profile. The status display has a score and thin map strip at the base. [Archive record](https://www.dosgamesarchive.com/download/sopwith/) · [First flight view](https://image.dosgamesarchive.com/screenshots/sopwith1-2.png) · [Alternate flight view](https://image.dosgamesarchive.com/screenshots/sopwith1-5.png) |
+| CGA-03 | *Crates*, Summit Software, 1991 DOS release | RGB Classic Games, native 320×200 capture labeled Mode 04h. Orange-red block courses, outlined yellow crates and green target details distinguish route, object and destination. Floor, room, step and par counters sit outside the maze. [Archive record](https://www.classicdosgames.com/game/Crates.html) · [Capture](https://www.classicdosgames.com/images/screenshots/cga04/Crates.png) |
+| CGA-04 | *Overkill*, Ste Cork / Tech-Noir Productions, published by Epic MegaGames, 1992 DOS release | RGB Classic Games, native 320×200 capture labeled Mode 04h. Green-red patterned sprites share their palette with a persistent side rail. Boxes, icons and slots place weapons and upgrades in a different region from the field. Exact capture build is unspecified. [Archive record](https://www.classicdosgames.com/game/Overkill.html) · [Capture](https://www.classicdosgames.com/images/screenshots/cga04/Overkill.png) |
+| CGA-05 | *SimCity*, Maxis, DOS release published by Brøderbund, United States, 1989 | RGB Classic Games, 640×400 capture labeled 640×200 Mode 06h. Two values encode road edges, dotted terrain, zone symbols and labels. The top menu and tool rail keep the large town map free of prose. Exact capture build is unspecified. [Archive record](https://www.classicdosgames.com/game/SimCity.html) · [Capture](https://www.classicdosgames.com/images/screenshots/cga06/SimCity.png) |
+| PX03 | *Peak of Empires*, taxicomics and oNek, PICO-8 BBS, 2025, v1.2 cart | Complete 160×205 PNG. The scene has repeated conifers and buildings in a compact field, bounded by counters above and controls and a minimap below. The bottom credit panel sits outside the artwork. [Creator post](https://www.lexaloffle.com/bbs/?pid=197699) · [Cart](https://www.lexaloffle.com/bbs/cposts/pe/peakofempires-6.p8.png) |
+| PX04 | *Pico Backrooms*, electricgryphon, PICO-8 BBS, 2026, cart rev. 1 | Complete 160×205 PNG. The orange title artwork uses dither in perspective bands, with pale titles and a black edge around the view. It serves a cover rather than a data HUD. [Creator post](https://www.lexaloffle.com/bbs/?pid=197353) · [Cart](https://www.lexaloffle.com/bbs/cposts/pi/pico_backrooms-1.p8.png) |
+
+## Direct Media Audit
+
+The revision inspected **12 new historical games** (four NES, three Game Boy and five IBM PC CGA) and reopened **two** of the earlier PICO-8 cart PNGs. The historical sample adds 12 unique works to the 31 previously recorded. PX03 and PX04 retain their original IDs and contribute zero to the increment. NES-04, GB-01, CGA-01 and CGA-02 include multiple views grouped under the same work. The cart PNGs each have one creator record and one exact image locator. The ledger audited 19 full still views from 16 source files, with five additional views grouped under four of the 14 directly reviewed works. Discovery thumbnails, the unavailable MobyGames *Test Drive* original, PCjr and EGA variants found in the CGA archives, and reposts with no usable provenance supplied no additional works. Temporary files were used to read the cited full views. No reference assets were committed.
+
+The first cross-platform batch established a dark or light working field with separately legible marks. Adding CGA-03–05 falsified a uniform magenta-cyan description, and CGA-02 plus NES-01 showed that texture can be sparse around the live state. GB-02 and PX04 helped distinguish display value from surrounding artwork. The 14 directly reviewed unique works exceed the floor of ten. The cumulative 43 combines concentrated passes and does not give 30 period examples. The technical documentation and the view variety resolve the platform confusion. Limited evidence remains appropriate for historical breadth, capture fidelity and the outstanding attribution in older cart records.
+
+## Analysis
+
+For a handheld wayfinding panel, put a route marker and the next turn in the same working area. In the Game Boy interpretation, use four ordered values and a quiet, compact readout like GB-01. In the CGA monochrome interpretation, use CGA-05's wider map with two values, making walkable areas distinguishable through repeated segments and edge marks. In both, a readable text instruction carries the route beyond the raster view. The historical examples support the relationship between field, mark and readout. The wayfinding grid, palette values, responsive rules and controls are original application proposals.
+
+In Chrome at 320px and 1120px, both editions exposed the same current stop, long destination and directions. Tab and Enter opened the directions in each edition. At 200% text size the directions stayed visible and the page stayed within the viewport. The initial 320px test exposed a heading overflow at 200%, corrected by allowing the heading to wrap. A raster pixel count found four colors in the handheld view and two in the wider view. In grayscale, the start block, destination flag and dashed path still provide distinct cues. Reduced-motion testing found no animations. This is a single same-task comparison using the installed guidance, with no participant testing or comparison of model outputs.
+
+[Original wayfinding comparison](../../docs/catalog-pilot/8-bit-pixel-comparison.html)
+
+## Connections
+
+- `early-internet` applies small graphics to linked pages, site ownership and publishing. Here the raster field gives the user the state of a map, game or tool.
+- `glitch` foregrounds broken or displaced signals. Here a deliberate coarse mark gives the state a stable position.
+- `desktop-publishing` uses a grid to compose pages and layout tools. A game-derived status display can share its bitmap lettering while organizing the grid around actions and changing state.
+
+## Research Updates
+
+- **2026-12-08 — Reviewed disposition: revised, limited evidence retained.** Adopt the distinct NES, Game Boy, CGA and PICO-8 guidance and the state/readout relationship in the installed entry. The dated synthesis supersedes the July prevalence bands and the November generic dimension summaries. The older passes remain below. Remaining research is original-display CRT/LCD/composite comparison, timed gameplay where a future motion claim depends on it, and creator verification across the rest of the 2026 cart sample. The current guidance makes no exact physical-display color or historical time claim.
+
+## Earlier research
+
+<details>
+<summary>July 2026 initial profile and November 2026 cart-label study</summary>
 
 > Origin: A low-resolution digital art language built from visible pixels, restricted palettes, and tile/sprite-era screen logic. Provenance is strongest for pixel art as a medium associated with 8-bit and 16-bit hardware; current frontend translation should be read as conservative synthesis from that technical and historical evidence.
 
@@ -121,3 +197,5 @@ Counts refer to underlying works, not thumbnails or download totals. Repeated cr
 ### Rights and remaining work
 
 Source media was viewed for analysis only. Copyright and trademark remain with credited creators and institutions; this review grants no redistribution or production-use clearance. No source artwork is bundled here. Exact pixel colors, typefaces, easing and durations are not established unless the cited creator explicitly documents them. Contemporary fantasy-console evidence; original NES, Game Boy and CGA hardware remain separate historical systems, not interchangeable palettes.
+
+</details>
