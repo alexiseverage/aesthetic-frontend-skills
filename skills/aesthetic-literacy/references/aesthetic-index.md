@@ -72,7 +72,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `demoscene` | Demoscene | Demo Scene |
 | `desktop-publishing` | Desktop Publishing / Early Mac Aesthetic | DTP aesthetic, Macintosh Bitmap Era, early Mac aesthetic, PageMaker aesthetic |
 | `digicore` | Digicore | Digicore Graphics, Digicore Visuals |
-| `digitized-fighting-arenas` | Digitized Fighting Arenas | Mortal Kombat arcade aesthetic, Midway-era fighting arenas |
+| `digitized-fighting-arenas` | Digitized Fighting Arenas | Mortal Kombat arcade aesthetic, Midway-era fighting arenas, Sega Genesis Mortal Kombat, Mega Drive Mortal Kombat |
 | `dreamcore-weirdcore` | Dreamcore / Weirdcore | dreamcore, weirdcore, liminal dream edit |
 | `dvd-menu` | DVD Menu | DVD menu screen, DVD menu interface, DVD menu design, DVD-Video menu, interactive DVD menu, disc menu |
 | `early-desktop-calling` | Early Desktop Calling | Early Internet phone interface, Desktop voice and webcam calling |
