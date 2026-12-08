@@ -54,7 +54,7 @@ Build a pocket field station for a visitor who needs to find a cultivar, decide 
 
 **Source observation**: Lathcoats puts cultivar names in row strips and dates or permissions elsewhere in its visitor system. The bright dots on its linked sign distinguish picking states by color. Star Orchard’s reverse chart separately flags a cultivar sold only in its shop. Cooler-season harvest dates or a map location do not establish permission.
 
-**Proposed adaptation**: For the next open tasting row, link a plan label and a list entry with the same named ID, such as “8C · Reine des reinettes.” Keep “Closed today” next to the affected row, with an open alternative and a route landmark. Label harvest dates as estimates and keep them outside the decision about today's picking. Put the observation prompt in the same record as its cultivar. A visitor at 320 CSS px with text enlarged should find the alternative by keyboard even when the map and color are unavailable. It fails if the visitor mistakes an estimate for permission, reads a detached label, or needs to reassemble a route across panels.
+**Proposed adaptation**: For the next open tasting row, link a plan label and a list entry with the same named ID, such as “Row 8C · Cortland.” Keep “Closed today” next to the affected row, with an open alternative and a route landmark. Label harvest dates as estimates and keep them outside the decision about today's picking. Put the observation prompt in the same record as its cultivar. A visitor at 320 CSS px with text enlarged should find the alternative by keyboard even when the map and color are unavailable. It fails if the visitor mistakes an estimate for permission, reads a detached label, or needs to reassemble a route across panels.
 
 ## CSS Translation
 
