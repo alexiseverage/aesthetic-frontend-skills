@@ -51,3 +51,21 @@ Use native controls, visible focus and labels that wrap. Stack the selector and 
 On the archive brief, a tactical HUD version can place the selected item and an objective on a persistent viewport layer. The diegetic version puts the same information into the reader or gives a credible account of its projection from a fictional sensor. A cockpit HUD can itself be diegetic. Compare the Bubbleship glass in Oblivion with the promotional headlines over In Other Waters.
 
 A high-performance HMI treatment would prioritize reliable interpretation and real operator validation. It can look similar to a fictional device. Use the device framing for the story and keep the web task independently readable. J-Gov Futurism supplies a specific bureaucratic setting when the institutional voice matters.
+
+## CSS Translation
+
+Use a parent enclosure for the fictional instrument and a nested panel for its result. Prefer ordinary layout and real text. The archive example uses a semantic fieldset, named regions and native radio state. The selected control updates the visible readout through CSS. The illustration can be hidden.
+
+## Typography / Fonts
+
+Test a short equipment ID beside the longest plausible collection label. Keep compact register type for equipment captions and choose a readable face with script coverage for the actual task. Keep each status with its ID when text wraps.
+
+## Cultural / Ethical Notes
+
+Credit screen-graphics contributors alongside the production. Build a device with original controls, graphics and setting. If a product uses a fictional instrument to present a real choice, use literal wording for that choice and its consequence.
+
+## Anti-Patterns
+
+- Add a scan effect to a screen with no defined operator or task.
+- Obscure the current sample or status while an effect finishes.
+- Treat clip timestamps as the original instrument’s response time.
