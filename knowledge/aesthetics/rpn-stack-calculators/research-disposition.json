@@ -1,0 +1,5 @@
+{
+  "disposition": "no-further-action",
+  "rationale": "The checked 11 works span two-line, four-level and expandable stacks. The boundary cases distinguish a stack of available operands from a tape of past results, so the interface guidance preserves Y minus X and leaves the answer in X.",
+  "remaining_work": null
+}

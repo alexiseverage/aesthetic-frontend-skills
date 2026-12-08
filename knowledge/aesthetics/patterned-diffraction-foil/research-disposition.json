@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "K Laser’s HP57 and HP66 demonstrate different repeat scales under a spectral field. The checked chart corpus supports stationary motif comparisons and the existing text describes the angle interaction as an approximation.",
+  "remaining_work": "Record fixed-specimen footage under controlled rotation and illumination before stating reflectance, color or timing behavior for the stock."
+}

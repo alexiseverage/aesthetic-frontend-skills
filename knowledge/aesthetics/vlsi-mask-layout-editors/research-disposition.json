@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The checked 15 independent layouts support registered layers, cell repetition and the distinct meaning of overlap at a gate. The stills and edit screens establish geometry and control placement, with a concentration in one lab gallery.",
+  "remaining_work": "Use additional documented editors before generalizing selection or layer-visibility behavior beyond the named examples."
+}

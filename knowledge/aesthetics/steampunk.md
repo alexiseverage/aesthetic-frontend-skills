@@ -2,8 +2,8 @@
 slug: steampunk
 label: Steampunk
 first_researched: "2026-07-07"
-last_updated: "2026-11-12"
-source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
+last_updated: "2026-12-08"
+source: "Direct-media vocabulary audit (2026-11-12), Eric Freitas, Wikimedia Commons, History of Science Museum Oxford"
 image_count: 19
 evidence_level: standard
 new_aesthetic: false
@@ -12,45 +12,13 @@ aliases: ["steam punk", "Victorian retrofuture", "clockwork automatons"]
 
 # Steampunk
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis
 
+The November 2026 audit found 19 qualifying works for a scoped study of Steampunk material and design. Speculative industrial-era invention appears through assembled machines whose dials, joints and mechanisms show how their parts relate. Eric Freitas’s *Perth* clock exposes its gears and weights under branching dial frames, while his Grasmere commission puts a round dial and pendulum within a riveted cabinet. Frank John-Lorenz’s fire engine fits a dial and hose coil to a repurposed red extinguisher. Dark metal, brass and red enamel serve different roles across the works. [Perth](https://www.ericfreitas.com/perth) · [The Grasmere Commission](https://www.ericfreitas.com/the-grasmere-commission)
 
-## Earlier Dimension Synthesis (2026-07-07)
+The sample concentrates on contemporary clocks and fabricated machines. It establishes visible construction and the hierarchy of an instrument, with limited coverage of community history and no timed source media. In an interface, use one instrument to show a reading or change a setting. Give the dial or scale a stable label and show its value as text. Needle movement is an application choice.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | brass, copper, sepia, dark brown, soot black, aged ivory. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Type | Victorian serif, engraved labels, cabinet typography. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Texture | gears, patina, turned wood, leather, gauges, boiler soot. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Shape | automatons, boiler torsos, monocular eyes, pistons, clockwork arms. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Motion | tick, wind, hinge, crank, piston, pressure release. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Spatial | workshops, libraries, airships, laboratories, Victorian streets. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Cultural markers | Verne/Wells, automatons, inventor culture, steam power. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-
-## Earlier Image Descriptions (2026-07-07)
-
-1. [https://en.wikipedia.org/wiki/Steampunk](https://en.wikipedia.org/wiki/Steampunk) — Source evidence retained from the robotics expansion research corpus for Steampunk.
-2. [https://www.britannica.com/art/steampunk](https://www.britannica.com/art/steampunk) — Source evidence retained from the robotics expansion research corpus for Steampunk.
-3. [https://aesthetics.fandom.com/wiki/Steampunk](https://aesthetics.fandom.com/wiki/Steampunk) — Source evidence retained from the robotics expansion research corpus for Steampunk.
-4. [https://www.pinterest.com/ideas/steampunk-robot/930220505715/](https://www.pinterest.com/ideas/steampunk-robot/930220505715/) — Source evidence retained from the robotics expansion research corpus for Steampunk.
-
-## Earlier Analysis (2026-07-07)
-
-Steampunk is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
-
-For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
-
-## Connections
-
-Related to dieselpunk as retro-industrial speculation but earlier, warmer, and more ornate; related to arts-and-crafts through material craft.
-
-## Research Updates
-
-Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
-
-## 2026-11-12 Direct-Media Correction
-
-Scope: Scoped material/design study, with exclusions retained.
+The 2009–10 Oxford exhibition documented a broader community of makers and offers a path to extend the material study. The July synthesis is preserved in Research History. [History of Science Museum exhibition](https://www.mhs.ox.ac.uk/exhibits/steampunk/index.html)
 
 ## Direct Media Audit
 
@@ -58,7 +26,7 @@ This pass inspected **32 full-media records**, yielding **19 qualifying unique v
 
 The broader discovery pool contains 59 leads. A discovery lead is not an inspection. Ledger records: 32; discovery-only unresolved records: 0; downloaded analytical reference files: 20; generated reference artifacts: 0. Qualifying modalities: {'still': 19}. Film frames and repeated views do not add independent works.
 
-Source distribution: commons.wikimedia.org: 9, www.ericfreitas.com: 10. Collections within Commons retain their individual creators/institutions. Single-creator commissions and a single game production remain concentrated evidence; domain count alone is not diversity.
+Source distribution: commons.wikimedia.org: 9, www.ericfreitas.com: 10. Collections within Commons retain their individual creators/institutions. Ten qualifying clocks are by Eric Freitas. The other nine records come from multiple makers and places, with several works by Frank John-Lorenz.
 
 ## Dimension Synthesis
 
@@ -115,8 +83,8 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 - `steampunk-50`: Excluded: General Fusion research apparatus with scientist and modern wiring is actual modern technology photographed under a playful title; not independent steampunk design. [Source](https://commons.wikimedia.org/wiki/File:Steampunk_Fusion_(8780675994).jpg).
 - `steampunk-54`: Diamond Jubilee carousel organ: pale mint/cream/gold ornamental cabinet and visible vertical pipes beneath red drape; historic machine shown at contemporary steampunk event. Antecedent/variant, not a contemporary named subculture origin claim. [Source](https://commons.wikimedia.org/wiki/File:The_Diamond_Jubilee_Carousel_Organ_at_Watch_City_Steampunk_Festival_2026.jpg).
 - `steampunk-56`: Excluded boundary: event close-up contains gas masks, goggles and appropriated Indigenous-style headdress; no useful functional instrument composition. Do not reproduce costume stereotypes. [Source](https://commons.wikimedia.org/wiki/File:Watch_City_Steampunk_Festival_2018.jpg).
-- `steampunk-freitas-th3-detail`: TH3 image inspected so far is a cropped brass monogram/numeral plaque with screws and fine pen-like ornament. Supplementary detail only; full clock not yet inspected, excluded from qualifying count. [Source](https://www.ericfreitas.com/th3).
-- `steampunk-freitas-twisted-detail`: Excluded pending full view: first TwistedTwelve image is a dark cropped clock detail in a black rectangle, not a qualifying complete independent artwork. [Source](https://www.ericfreitas.com/twistedtwelve).
+- `steampunk-freitas-th3-detail`: TH3 image inspected so far is a cropped brass monogram/numeral plaque with screws and fine pen-like ornament. Supplementary detail of the clock counted as `steampunk-freitas-th3-full`. [Source](https://www.ericfreitas.com/th3).
+- `steampunk-freitas-twisted-detail`: A dark crop of the clock counted as `steampunk-freitas-twisted-full`. The crop adds no independent work. [Source](https://www.ericfreitas.com/twistedtwelve).
 - Thirty-work target remains unmet. Source availability and complete-work identity constrain this pass; newly discovered but uninspected downloads are explicitly excluded. Further independent creator/community or motion collections would broaden representativeness.
 
 ### Context sources
@@ -128,7 +96,46 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
 
-### Additional context checked2026-11-12
+2026-12-08 — Moved the direct-media account ahead of the July notes and revised the installed scope and UI guidance. The two clock details remain supplemental views of complete works already counted.
+
+### Additional context checked 2026-11-12
 
 - [Oxford History of Science Museum exhibition record](https://www.mhs.ox.ac.uk/exhibits/steampunk/index.html). Context/history only; not additional inspected media counts.
 - [Oxford exhibition broadsheet, with individual artist statements](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/uploads/broadsheet9.pdf). Context/history only; not additional inspected media counts.
+
+## Research History
+
+The July 2026 notes are retained as an earlier account. The table’s frequency bands were editorial shorthand. The November audit’s count and observations are the basis of the current guidance.
+
+### Earlier Dimension Synthesis (2026-07-07)
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | brass, copper, sepia, dark brown, soot black, aged ivory. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Type | Victorian serif, engraved labels, cabinet typography. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Texture | gears, patina, turned wood, leather, gauges, boiler soot. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Shape | automatons, boiler torsos, monocular eyes, pistons, clockwork arms. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Motion | tick, wind, hinge, crank, piston, pressure release. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Spatial | workshops, libraries, airships, laboratories, Victorian streets. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Cultural markers | Verne/Wells, automatons, inventor culture, steam power. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+
+### Earlier Image Descriptions (2026-07-07)
+
+1. [https://en.wikipedia.org/wiki/Steampunk](https://en.wikipedia.org/wiki/Steampunk) — Source evidence retained from the robotics expansion research corpus for Steampunk.
+2. [https://www.britannica.com/art/steampunk](https://www.britannica.com/art/steampunk) — Source evidence retained from the robotics expansion research corpus for Steampunk.
+3. [https://aesthetics.fandom.com/wiki/Steampunk](https://aesthetics.fandom.com/wiki/Steampunk) — Source evidence retained from the robotics expansion research corpus for Steampunk.
+4. [https://www.pinterest.com/ideas/steampunk-robot/930220505715/](https://www.pinterest.com/ideas/steampunk-robot/930220505715/) — Source evidence retained from the robotics expansion research corpus for Steampunk.
+
+### Earlier Analysis (2026-07-07)
+
+Steampunk is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+
+For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+
+### Connections
+
+Related to dieselpunk as retro-industrial speculation but earlier, warmer, and more ornate; related to arts-and-crafts through material craft.
+
+### Research Updates
+
+Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
