@@ -8,6 +8,8 @@ The [Y2K and Early Internet comparison](y2k-early-internet.md) checks which cues
 
 The [DTCG JSON export trial](tokens.md) checks the worked example and a machine-readable handoff for this page.
 
+The [Classic Ray-Traced CGI label-backing trial](raytrace-label.md) compares fixed-view material studies and checks the 320 px version with scripts and GPU rendering disabled.
+
 ## Repeat a run
 
 Set `package` to an AFS checkout at the desired revision. Run these commands from the checkout containing this fixture. The destination project must be new.
