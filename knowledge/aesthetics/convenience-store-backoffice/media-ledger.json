@@ -1,0 +1,822 @@
+{
+  "media": [
+    {
+      "artifact_id": "cso-manual-invoice",
+      "record_id": "cso-invoice-p15",
+      "title": "CStoreOffice manual invoice receiving",
+      "creator": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "locality": "United States, Cochran example",
+      "work_date_or_version": "2020-11-30 PDF metadata, Inventory Manual v2.2",
+      "medium": "Back-office invoice form",
+      "reproduction_credit": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "source_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf",
+      "media_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf#page=15",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "center, populated merchandise invoice",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 15 at 1309 × 1850 px, center, populated merchandise invoice",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A two-level row groups item name and UPC/vendor item number, case quantity and units per case, then unit and case cost and retail. The active pale row contains inputs within the same structure as the posted line. A subtotal, tax and total block aligns below the cost block."
+        }
+      ]
+    },
+    {
+      "artifact_id": "cso-manual-invoice",
+      "record_id": "cso-invoice-p13",
+      "title": "CStoreOffice manual invoice receiving",
+      "creator": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "locality": "United States, Cochran example",
+      "work_date_or_version": "2020-11-30 PDF metadata, Inventory Manual v2.2",
+      "medium": "Back-office invoice form",
+      "reproduction_credit": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "source_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf",
+      "media_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf#page=13",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "top and lower screenshots of the same invoice entry form",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 13 at 1309 × 1850 px, top and lower screenshots of the same invoice entry form",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Store and shift identify the work context above vendor, invoice number, invoice date and purchase-order reference. The lower figure repeats the invoice form to point out the store selector."
+        }
+      ],
+      "duplicate_of": "cso-invoice-p15"
+    },
+    {
+      "artifact_id": "cso-count-ticket",
+      "record_id": "cso-count-p45",
+      "title": "CStoreOffice itemized count ticket",
+      "creator": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "locality": "United States, Cochran example",
+      "work_date_or_version": "2020-11-30 PDF metadata, Inventory Manual v2.2",
+      "medium": "Printable and editable cycle count ticket",
+      "reproduction_credit": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "source_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf",
+      "media_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf#page=45",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "upper print ticket and lower pending ticket editor",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 45 at 1309 × 1850 px, upper print ticket and lower pending ticket editor",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The paper grid preserves UPC, description and blank unit/case count cells. The editor associates the same kinds of identifiers with an editable physical count and distinct inventory time and on-hand columns. The print and edit states use different sample tickets."
+        }
+      ]
+    },
+    {
+      "artifact_id": "cso-count-ticket",
+      "record_id": "cso-count-p31",
+      "title": "CStoreOffice itemized count ticket",
+      "creator": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "locality": "United States, Cochran example",
+      "work_date_or_version": "2020-11-30 PDF metadata, Inventory Manual v2.2",
+      "medium": "Printable and editable cycle count ticket",
+      "reproduction_credit": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "source_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf",
+      "media_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf#page=31",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "lower pending-ticket selection view and instructions below it",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 31 at 1309 × 1850 px, lower pending-ticket selection view and instructions below it",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The selection list organizes pending work by ticket, date and time, creator and item count. The surrounding instructions give separate process and save-for-later actions."
+        }
+      ],
+      "duplicate_of": "cso-count-p45"
+    },
+    {
+      "artifact_id": "cso-stock-report",
+      "record_id": "cso-stock-p47",
+      "title": "CStoreOffice itemized stock by tags",
+      "creator": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "locality": "United States, Cochran example",
+      "work_date_or_version": "2020-11-30 PDF metadata, Inventory Manual v2.2",
+      "medium": "Filtered stock report",
+      "reproduction_credit": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved.",
+      "source_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf",
+      "media_url": "https://help.petrosoftinc.com/Content/Useful_Resources/Downloads/Inventory_Manual.pdf#page=47",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "lower Itemized Inventory By Tags screenshot",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 47 at 1309 × 1850 px, lower Itemized Inventory By Tags screenshot",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Petrosoft (product maker), Petrosoft LLC (manual reproduction and named copyright holder). The 2020 PDF is marked public use and all rights reserved. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Store and tag filters sit above the report. The item spine connects station, UPC, name and pack size to last physical inventory, purchases, sales, adjustments, write-offs and on-hand units. Several negative on-hand values appear in parentheses."
+        }
+      ]
+    },
+    {
+      "artifact_id": "retailz-purchase-bill",
+      "record_id": "retailz-bill-p120",
+      "title": "RetailzPOS purchase bill",
+      "creator": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "locality": "Publisher distribution location unresolved",
+      "work_date_or_version": "2023-05 PDF metadata and April 2023 sample bill",
+      "medium": "Store purchase bill form",
+      "reproduction_credit": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "source_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf",
+      "media_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf#page=120",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "purchase-bill screenshot and Ordered Item grid",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 120 at 1308 × 1850 px, purchase-bill screenshot and Ordered Item grid",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Distributor, invoice number, bill date and delivery date occupy the upper left. Lookup by item code or UPC occupies the middle. The right panel puts quantity on hand above units received, case received and units per case. Its grid separates unit quantity, case quantity, unit cost and case cost."
+        }
+      ]
+    },
+    {
+      "artifact_id": "retailz-adjust",
+      "record_id": "retailz-adjust-p133",
+      "title": "RetailzPOS inventory adjustment",
+      "creator": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "locality": "Publisher distribution location unresolved",
+      "work_date_or_version": "2023-05 PDF metadata and April 2023 sample adjustment",
+      "medium": "Inventory adjustment form and batch list",
+      "reproduction_credit": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "source_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf",
+      "media_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf#page=133",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "upper filled row and lower save confirmation",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 133 at 1308 × 1850 px, upper filled row and lower save confirmation",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An IN adjustment for the displayed SKU shows QOH 0, adjustment stock 5 and current QOH 0 before commitment. Save & Close and Commit have separate buttons. The lower inset repeats the line under a save-confirmation prompt."
+        }
+      ]
+    },
+    {
+      "artifact_id": "retailz-adjust",
+      "record_id": "retailz-adjust-p132",
+      "title": "RetailzPOS inventory adjustment",
+      "creator": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "locality": "Publisher distribution location unresolved",
+      "work_date_or_version": "2023-05 PDF metadata and April 2023 sample adjustment",
+      "medium": "Inventory adjustment form and batch list",
+      "reproduction_credit": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "source_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf",
+      "media_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf#page=132",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "upper adjustment entry and lower Add item state",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 132 at 1308 × 1850 px, upper adjustment entry and lower Add item state",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two views of the same form show date, type and reason on the left, item identity in the middle and the adjustment unit and quantity next to cost on the right."
+        }
+      ],
+      "duplicate_of": "retailz-adjust-p133"
+    },
+    {
+      "artifact_id": "retailz-adjust",
+      "record_id": "retailz-adjust-p129",
+      "title": "RetailzPOS inventory adjustment",
+      "creator": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "locality": "Publisher distribution location unresolved",
+      "work_date_or_version": "2023-05 PDF metadata and April 2023 sample adjustment",
+      "medium": "Inventory adjustment form and batch list",
+      "reproduction_credit": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder.",
+      "source_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf",
+      "media_url": "https://www.retailzpos.com/wp-content/uploads/2023/05/RetailzPOS-Back-Office-Manual_compressed.pdf#page=129",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "adjustment batch list and Add entry point",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 129 at 1308 × 1850 px, adjustment batch list and Add entry point",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "RetailzPOS (product and manual). The 2023 interface footer names RetailzPOS as copyright holder. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The batch list groups batch ID and date with number of items, sending and receiving stores, reason and status. The two figures show the same list view with a different tutorial pointer."
+        }
+      ],
+      "duplicate_of": "retailz-adjust-p133"
+    },
+    {
+      "artifact_id": "catapult-physical-count",
+      "record_id": "catapult-count-p97",
+      "title": "CATAPULT physical inventory worksheet",
+      "creator": "ECRS (product and reference guide reproduction). Reproduction terms unconfirmed.",
+      "locality": "United States, Hometown Grocer demonstration",
+      "work_date_or_version": "2018-06-12 PDF metadata, CATAPULT 5.4.X",
+      "medium": "WebOffice count worksheet",
+      "reproduction_credit": "ECRS (product and reference guide reproduction). Reproduction terms unconfirmed.",
+      "source_url": "https://www.ecrs.com/wp-content/uploads/assets/catapult_5_4_x-master-reference-guide.pdf",
+      "media_url": "https://www.ecrs.com/wp-content/uploads/assets/catapult_5_4_x-master-reference-guide.pdf#page=97",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "lower stock grid, rows below enlarged tutorial ovals",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 97 at 1430 × 1850 px, lower stock grid, rows below enlarged tutorial ovals",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "ECRS (product and reference guide reproduction). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Striped rows place linked item identifiers and receipt aliases on the left. Current on hand, an editable counted input and variance align at the right. An almond chocolate example reads 6.000, 7.000 and 1.000. The toolbar offers a variance-only view."
+        }
+      ]
+    },
+    {
+      "artifact_id": "catapult-adjust-detail",
+      "record_id": "catapult-adjust-p95",
+      "title": "CATAPULT inventory adjustment detail",
+      "creator": "ECRS (product and reference guide reproduction). Reproduction terms unconfirmed.",
+      "locality": "United States, store identity unresolved",
+      "work_date_or_version": "2018-06-12 PDF metadata, 2016 example worksheet",
+      "medium": "Back-office adjustment detail report",
+      "reproduction_credit": "ECRS (product and reference guide reproduction). Reproduction terms unconfirmed.",
+      "source_url": "https://www.ecrs.com/wp-content/uploads/assets/catapult_5_4_x-master-reference-guide.pdf",
+      "media_url": "https://www.ecrs.com/wp-content/uploads/assets/catapult_5_4_x-master-reference-guide.pdf#page=95",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "lower Inventory Adjustment Detail and metadata box above the grid",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 95 at 1430 × 1850 px, lower Inventory Adjustment Detail and metadata box above the grid",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "ECRS (product and reference guide reproduction). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Old, Adjust and New sit under the same On Hand group. Cost, retail impact, reason and employee lie to the right. In the refrigerated example the item total reads 3, −2 and 1. The header independently reports commitment status, by whom and when."
+        }
+      ]
+    },
+    {
+      "artifact_id": "it-low-stock",
+      "record_id": "it-low-stock-report",
+      "title": "IT Retail low inventory report",
+      "creator": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "locality": "United States, demonstration store identity unresolved",
+      "work_date_or_version": "2025-12-18 help article date",
+      "medium": "Back End stock report",
+      "reproduction_credit": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "source_url": "https://knowledge.itretail.com/article/low-inventory-report",
+      "media_url": "https://knowledge.itretail.com/hubfs/_Markt%20POS/Markt%20KB%20Assets/lir3.png",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "media_item": "native screenshot, vendor filters and striped report grid",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "Original 1439 × 866 px, native screenshot, vendor filters and striped report grid",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "IT Retail (product and annotated help image). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Vendor, vendor item code, UPC and description precede side-by-side on-hand and alert-threshold columns. Price, cost, last sale and recent sales follow. Negative on-hand values use ordinary minus signs and the same dark text as positive counts."
+        }
+      ]
+    },
+    {
+      "artifact_id": "it-stock-value",
+      "record_id": "it-value-departments",
+      "title": "IT Retail department inventory value report",
+      "creator": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "locality": "United States, demonstration store identity unresolved",
+      "work_date_or_version": "2025-12-12 help article date",
+      "medium": "Back End valuation report",
+      "reproduction_credit": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "source_url": "https://knowledge.itretail.com/article/inventory-value-report",
+      "media_url": "https://knowledge.itretail.com/hubfs/_Markt%20POS/Markt%20KB%20Assets/ivr04.png",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "media_item": "native screenshot, department tab and table",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "Original 1035 × 324 px, native screenshot, department tab and table",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "IT Retail (product and annotated help image). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A month-and-year field scopes a department-level table. Each row pairs a department with an aggregate product count, a cost value and a retail value. The separate Products tab indicates a second view."
+        }
+      ]
+    },
+    {
+      "artifact_id": "it-receive",
+      "record_id": "it-receive-product",
+      "title": "IT Retail receive product",
+      "creator": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "locality": "United States, demonstration store identity unresolved",
+      "work_date_or_version": "2025-12-11 help article date",
+      "medium": "Back End receive-product form and basket",
+      "reproduction_credit": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "source_url": "https://knowledge.itretail.com/article/receive-inventory",
+      "media_url": "https://knowledge.itretail.com/hubfs/_Markt%20POS/Markt%20KB%20Assets/recinv07-1.png",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "media_item": "native screenshot, left editor and right products-to-receive pane",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "Original 987 × 771 px, native screenshot, left editor and right products-to-receive pane",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "IT Retail (product and annotated help image). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The receive-type choice precedes number of cases, case count and case cost in the editor. The selected item is echoed in the right-side UPC/description/type/cost/quantity grid, with a separate submit-receive button at its foot. The editor and selected row do not show consistent cost/count values in the example."
+        }
+      ]
+    },
+    {
+      "artifact_id": "it-quick-inventory",
+      "record_id": "it-quick-receive",
+      "title": "IT Retail quick inventory",
+      "creator": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "locality": "United States, demonstration store identity unresolved",
+      "work_date_or_version": "2026-01-06 help article date",
+      "medium": "Back End single-item stock form",
+      "reproduction_credit": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "source_url": "https://knowledge.itretail.com/article/quick-inventory",
+      "media_url": "https://knowledge.itretail.com/hubfs/_Markt%20POS/Markt%20KB%20Assets/qib05.png",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "media_item": "native Receiving tab tutorial figure, lower two fields",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "Original 502 × 718 px, native Receiving tab tutorial figure, lower two fields",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "IT Retail (product and annotated help image). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The receiving tab keeps UPC, description and department together. The bottom places editable quantity-to-add beside a visually subdued on-hand field. The orange callouts are tutorial annotations."
+        }
+      ]
+    },
+    {
+      "artifact_id": "it-quick-inventory",
+      "record_id": "it-quick-adjust",
+      "title": "IT Retail quick inventory",
+      "creator": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "locality": "United States, demonstration store identity unresolved",
+      "work_date_or_version": "2026-01-06 help article date",
+      "medium": "Back End single-item stock form",
+      "reproduction_credit": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "source_url": "https://knowledge.itretail.com/article/quick-inventory",
+      "media_url": "https://knowledge.itretail.com/hubfs/_Markt%20POS/Markt%20KB%20Assets/qib02.png",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "media_item": "native Adjustment tab tutorial figure, lower field",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "Original 502 × 714 px, native Adjustment tab tutorial figure, lower field",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "IT Retail (product and annotated help image). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The adjustment tab repeats the same search and item field order. An editable on-hand value spans the same width occupied by the two receiving fields in the other state. The guide documents a direct replacement count."
+        }
+      ],
+      "duplicate_of": "it-quick-receive"
+    },
+    {
+      "artifact_id": "zkpos-stock-receiving",
+      "record_id": "zkpos-receive-p29",
+      "title": "ZKPOS supermarket stock receiving",
+      "creator": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed.",
+      "locality": "Demonstration store identity unresolved",
+      "work_date_or_version": "2021-07-15 on v4.5.5 manual title page",
+      "medium": "Supermarket Back Office receiving form",
+      "reproduction_credit": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed.",
+      "source_url": "https://forum.zktecopos.com/wp-content/uploads/2022/09/ZKPos-Supermarket-Back-Office-User-Manual4.5.5.pdf",
+      "media_url": "https://forum.zktecopos.com/wp-content/uploads/2022/09/ZKPos-Supermarket-Back-Office-User-Manual4.5.5.pdf#page=29",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "top and third frames, same receiving form before and after product selection",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 29 at 1309 × 1850 px, top and third frames, same receiving form before and after product selection",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Invoice, vendor and receiving person sit above the goods grid. The selected product fits beneath item code and description with price, count, tax and line amount. Tutorial states share the same layout and base form."
+        }
+      ]
+    },
+    {
+      "artifact_id": "zkpos-physical-stock",
+      "record_id": "zkpos-physical-p39",
+      "title": "ZKPOS supermarket physical stock report",
+      "creator": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed.",
+      "locality": "Demonstration store identity unresolved",
+      "work_date_or_version": "2021-07-15 on v4.5.5 manual title page",
+      "medium": "Supermarket Back Office movement report",
+      "reproduction_credit": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed.",
+      "source_url": "https://forum.zktecopos.com/wp-content/uploads/2022/09/ZKPos-Supermarket-Back-Office-User-Manual4.5.5.pdf",
+      "media_url": "https://forum.zktecopos.com/wp-content/uploads/2022/09/ZKPos-Supermarket-Back-Office-User-Manual4.5.5.pdf#page=39",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "third screenshot labeled Physical Stock Report",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 39 at 1309 × 1850 px, third screenshot labeled Physical Stock Report",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A zero-stock option scopes a print-style report whose item identity is followed by receiving, return, spoilage, sales and balance columns. Item-level figures are small, but column relationships are readable."
+        }
+      ]
+    },
+    {
+      "artifact_id": "zkpos-stock-value",
+      "record_id": "zkpos-inventory-p42",
+      "title": "ZKPOS supermarket inventory report",
+      "creator": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed.",
+      "locality": "Demonstration store identity unresolved",
+      "work_date_or_version": "2021-07-15 on v4.5.5 manual title page",
+      "medium": "Supermarket Back Office item cost and stock report",
+      "reproduction_credit": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed.",
+      "source_url": "https://forum.zktecopos.com/wp-content/uploads/2022/09/ZKPos-Supermarket-Back-Office-User-Manual4.5.5.pdf",
+      "media_url": "https://forum.zktecopos.com/wp-content/uploads/2022/09/ZKPos-Supermarket-Back-Office-User-Manual4.5.5.pdf#page=42",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "top screenshot labeled Inventory Report",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 42 at 1309 × 1850 px, top screenshot labeled Inventory Report",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "ZKTeco (product and technical support forum reproduction). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The stock/value-oriented report uses item code, name, cost and stock in a narrow fixed report grid under a print timestamp. The movement columns of the Physical Stock Report are absent."
+        }
+      ]
+    },
+    {
+      "artifact_id": "it-purchase-order",
+      "record_id": "it-order-items",
+      "title": "IT Retail purchase order comparison",
+      "creator": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "locality": "United States, demonstration store identity unresolved",
+      "work_date_or_version": "2026-01-05 help article date",
+      "medium": "Back End purchase-order builder, neighbor comparison",
+      "reproduction_credit": "IT Retail (product and annotated help image). Reproduction terms unconfirmed.",
+      "source_url": "https://knowledge.itretail.com/article/purchase-orders",
+      "media_url": "https://knowledge.itretail.com/hubfs/_Markt%20POS/Markt%20KB%20Assets/pob26.png",
+      "media_type": "still",
+      "media_mime": "image/png",
+      "media_item": "native screenshot, Add Product, line-item grid and totals",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "Original 704 × 489 px, native screenshot, Add Product, line-item grid and totals",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "IT Retail (product and annotated help image). Reproduction terms unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A store buyer prepares the order using UPC, item description, case count/cost, quantity and weight. Fill from Sales and Low Inventory Fill sit above a purchase total. No delivered quantity or post-receipt balance is visible in this view."
+        }
+      ]
+    },
+    {
+      "artifact_id": "save-a-lot-receiving-sop",
+      "record_id": "save-a-lot-sop-p4",
+      "title": "Save A Lot distribution-center receiving procedure",
+      "creator": "Save A Lot (operator and SOP publisher). Individual reproduction credit and rights unconfirmed.",
+      "locality": "United States",
+      "work_date_or_version": "2020-02-09 printed footer; 2021-02-10 PDF metadata",
+      "medium": "Operator's receiving procedure, contextual source text",
+      "reproduction_credit": "Save A Lot (operator and SOP publisher). Individual reproduction credit and rights unconfirmed.",
+      "source_url": "https://home.savealot.com/Docs/DC%20Receiving%20-%20SOP.pdf",
+      "media_url": "https://home.savealot.com/Docs/DC%20Receiving%20-%20SOP.pdf#page=4",
+      "media_type": "artifact",
+      "media_mime": "application/pdf",
+      "media_item": "Credit and Return Process, sections 3 and Credit Posting",
+      "accessed_at": "2026-12-08",
+      "rights_checked_at": "2026-12-08",
+      "resolution": "PDF page 4 at 1430 × 1850 px, Credit and Return Process, sections 3 and Credit Posting",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Save A Lot (operator and SOP publisher). Individual reproduction credit and rights unconfirmed. Checked 2026-12-08. Link and analyze only. Display, crop, download offers and production reuse unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "The store procedure connects a delivery discrepancy to the store number, invoice, item, quantity and reason, then to a credit memo and cross-check. It describes the workflow rather than showing the screen."
+        }
+      ]
+    },
+    {
+      "artifact_id": "baseline-petrosoft-marketing",
+      "record_id": "baseline-petrosoft-marketing",
+      "title": "Petrosoft CStoreOffice product overview",
+      "creator": "Petrosoft",
+      "source_url": "https://pro.cstoreoffice.com/",
+      "media_url": "https://pro.cstoreoffice.com/",
+      "media_type": "website",
+      "accessed_at": "2026-12-08",
+      "handling": "Legacy link; no identified production view. Link only.",
+      "inspection": "uninspected",
+      "review_status": "unresolved",
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "source_verified": true,
+      "detail_legible": false
+    },
+    {
+      "artifact_id": "baseline-irely-marketing",
+      "record_id": "baseline-irely-marketing",
+      "title": "iRely convenience store software product overview",
+      "creator": "iRely",
+      "source_url": "https://irely.com/solutions/petroleum-distribution-software/convenience-store-software",
+      "media_url": "https://irely.com/solutions/petroleum-distribution-software/convenience-store-software",
+      "media_type": "website",
+      "accessed_at": "2026-12-08",
+      "handling": "Legacy link; no identified production view. Link only.",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "source_verified": false,
+      "detail_legible": false
+    }
+  ]
+}
