@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deck fitting night</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --stock: #f4dfb4;
+      --ink: #202918;
+      --second-ink: #a02e17;
+      --focus: #174583;
+      font: 1rem/1.5 system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--stock);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+
+    main {
+      inline-size: min(100% - 2rem, 66rem);
+      margin-inline: auto;
+      padding-block: clamp(1.25rem, 5vw, 4rem);
+    }
+
+    .header {
+      position: relative;
+      isolation: isolate;
+      padding: clamp(1.25rem, 4vw, 3rem);
+      color: var(--stock);
+      background: var(--ink);
+      border-block-end: 0.55rem solid var(--second-ink);
+    }
+
+    .impression {
+      position: absolute;
+      z-index: -1;
+      inset-block: 0;
+      inset-inline: auto 0;
+      inline-size: 45%;
+      background: var(--second-ink);
+      clip-path: polygon(68% 0, 100% 0, 100% 26%, 53% 100%, 38% 100%, 68% 50%, 53% 50%, 22% 100%, 6% 100%);
+    }
+
+    h1 {
+      max-inline-size: 10ch;
+      margin: 0;
+      font: 900 clamp(2rem, 7vw, 5.8rem)/0.94 "Arial Black", system-ui, sans-serif;
+      letter-spacing: -0.055em;
+      text-transform: uppercase;
+    }
+
+    .header p, .result p { margin: 0; }
+    .header p {
+      display: inline-block;
+      margin-block-start: 1.35rem;
+      padding: 0.2rem 0.5rem;
+      color: var(--ink);
+      background: var(--stock);
+      font-weight: 750;
+    }
+
+    .guide {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      align-items: start;
+      gap: 2.5rem;
+      margin-block-start: clamp(1.75rem, 5vw, 3.5rem);
+    }
+
+    fieldset { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+    legend, h2 { margin: 0; padding: 0; font-size: 1.25rem; font-weight: 850; }
+    legend { margin-block-end: 0.55rem; }
+
+    label {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: start;
+      gap: 0.8rem;
+      padding: 0.8rem 0.6rem;
+      border-block-start: 1px solid var(--ink);
+      border-inline-start: 0.4rem solid transparent;
+      cursor: pointer;
+    }
+
+    label:last-child { border-block-end: 1px solid var(--ink); }
+    label:has(:checked) { border-inline-start-color: var(--second-ink); }
+    label:has(:focus-visible) {
+      position: relative;
+      z-index: 1;
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    input[type=radio] {
+      inline-size: 1.15rem;
+      block-size: 1.15rem;
+      margin: 0.2rem 0 0;
+      accent-color: var(--ink);
+    }
+
+    .choice strong, .choice small { display: block; overflow-wrap: anywhere; }
+    .choice small { font-size: 0.875rem; }
+
+    .result {
+      border-block-start: 0.45rem solid var(--second-ink);
+      border-block-end: 1px solid var(--ink);
+      padding: 0.9rem 0 1.2rem;
+    }
+
+    .result h2 { margin-block-end: 0.7rem; }
+    output { display: block; overflow-wrap: anywhere; }
+    output strong { display: block; margin-block-end: 0.25rem; }
+    noscript ul { padding-inline-start: 1.5em; }
+
+    @media (max-width: 46rem) {
+      .guide { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+    }
+
+    @media (max-width: 24rem) {
+      main { inline-size: calc(100% - 1rem); }
+      .header { padding: 0.75rem; }
+      h1 { font-size: clamp(1.25rem, 9vw, 2.5rem); }
+      .impression { display: none; }
+      label { gap: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="header">
+      <div class="impression" aria-hidden="true"></div>
+      <h1>Deck fitting night</h1>
+      <p>Saturday 12 June · Quarry Skate Workshop</p>
+    </header>
+
+    <div class="guide">
+      <fieldset>
+        <legend>Choose your setup</legend>
+        <label>
+          <input type="radio" name="setup" value="first" checked data-where="Bench 1 · 16:00" data-bring="Bring your new parts, or ask the bench for a loaner kit.">
+          <span class="choice"><strong>First complete setup</strong><small>Assemble a deck, trucks and wheels.</small></span>
+        </label>
+        <label>
+          <input type="radio" name="setup" value="replacement" data-where="Bench 2 · 16:30" data-bring="Bring your current deck and both trucks.">
+          <span class="choice"><strong>Replace a deck and reuse your existing trucks</strong><small>Move your hardware to another deck.</small></span>
+        </label>
+        <label>
+          <input type="radio" name="setup" value="rattle" data-where="Bench 3 · 17:00" data-bring="Bring the assembled board so the bench can check it.">
+          <span class="choice"><strong>Find a rattle</strong><small>Check a board that's already assembled.</small></span>
+        </label>
+      </fieldset>
+
+      <section class="result" aria-labelledby="bench-instructions">
+        <h2 id="bench-instructions">Where to go</h2>
+        <output>
+          <strong>Bench 1 · 16:00</strong>
+          <span>Bring your new parts, or ask the bench for a loaner kit.</span>
+        </output>
+        <noscript>
+          <ul>
+            <li>Replace a deck: Bench 2 · 16:30. Bring your current deck and both trucks.</li>
+            <li>Find a rattle: Bench 3 · 17:00. Bring the assembled board so the bench can check it.</li>
+          </ul>
+        </noscript>
+      </section>
+    </div>
+  </main>
+  <script>
+    const settings = document.querySelector("fieldset");
+    const bench = document.querySelector("output strong");
+    const preparation = document.querySelector("output span");
+
+    function showBench(selection) {
+      bench.textContent = selection.dataset.where;
+      preparation.textContent = selection.dataset.bring;
+    }
+
+    settings.addEventListener("change", event => showBench(event.target));
+    showBench(settings.querySelector(":checked"));
+  </script>
+</body>
+</html>

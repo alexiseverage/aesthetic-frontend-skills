@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Underpass Sessions chapter study</title>
+<style>
+  :root { color-scheme: dark; font: 100%/1.5 system-ui, sans-serif; background: #111414; color: #f7f4e9; }
+  * { box-sizing: border-box; }
+  body { max-inline-size: 44rem; margin: auto; padding: clamp(.75rem, 4vw, 2rem); overflow-wrap: anywhere; }
+  h1 { margin: 0; font-size: 2rem; line-height: 1.15; }
+  h2 { margin: 0; font-size: 1.35rem; line-height: 1.2; }
+  p { margin-block: .5rem 1rem; }
+  fieldset { min-inline-size: 0; padding: .75rem; border: 1px solid #9baca6; }
+  legend { padding-inline: .3em; }
+  label { display: flex; align-items: baseline; gap: .65em; padding: .45em; }
+  input { flex: none; accent-color: #efff9b; margin: 0; }
+  label:has(input:checked) { background: #283632; }
+  input:focus-visible { outline: 3px solid #efff9b; outline-offset: 3px; }
+  .chapter { display: none; margin-block: 1rem; }
+  main:has(#ramp:checked) .ramp, main:has(#yard:checked) .yard { display: block; }
+  header { border-block-end: 1px solid #9baca6; padding-block: .5rem; }
+  header p { margin: .25rem 0; }
+  .frame {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    margin-block-start: .75rem;
+    aspect-ratio: 4 / 3;
+    max-block-size: 21rem;
+    background: radial-gradient(ellipse at 58% 36%, #adbab0 0 22%, #768686 45%, #273934 78%, #111414);
+  }
+  .frame::before {
+    content: "";
+    position: absolute;
+    inset: 30% -7% -36%;
+    border-radius: 50% 55% 0 0;
+    background: repeating-linear-gradient(110deg, #5c6e66 0 6%, #6e8075 7% 13%, #7d8981 14% 15%);
+    transform: skewY(-15deg);
+  }
+  .frame::after {
+    content: "";
+    position: absolute;
+    inset: 49% -12% -12% -4%;
+    border: .6rem solid #101917;
+    border-block-start-color: #d5e0cb;
+    border-radius: 12% 54% 0 0;
+    background: radial-gradient(ellipse at 30% 15%, #68776e, #202e29 70%);
+    transform: rotate(-12deg);
+  }
+  .yard .frame { background: radial-gradient(ellipse at 22% 32%, #e1c6a3, #807c6c 55%, #273836 82%); }
+  .yard .frame::before { transform: skewY(13deg); }
+  .yard .frame::after { transform: rotate(11deg) scaleX(-1); }
+</style>
+<main>
+  <h1>Underpass Sessions</h1>
+  <p>Fictional recording. Original chapter selector and illustrations.</p>
+  <fieldset>
+    <legend>Chapters</legend>
+    <label><input id="ramp" type="radio" name="chapter" checked> Opening ramp</label>
+    <label><input id="yard" type="radio" name="chapter"> West yard after the last train</label>
+  </fieldset>
+  <section class="chapter ramp" aria-labelledby="ramp-title">
+    <header>
+      <h2 id="ramp-title">Opening ramp</h2>
+      <p>Underpass Sessions · 00:00</p>
+    </header>
+    <div class="frame" aria-hidden="true"></div>
+  </section>
+  <section class="chapter yard" aria-labelledby="yard-title">
+    <header>
+      <h2 id="yard-title">West yard after the last train</h2>
+      <p>Underpass Sessions · 01:17</p>
+    </header>
+    <div class="frame" aria-hidden="true"></div>
+  </section>
+</main>
+</html>
