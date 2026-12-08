@@ -1,0 +1,11 @@
+Replaced the listening-room screen with a working window-box bracket fit card (`index.html`) built with local HTML, CSS, and JavaScript. Both bracket names and ranges appear before interaction. The checker lists every match, including both brackets from 260–300 mm inclusive, and gives distinct feedback for unsupported, missing, or invalid widths.
+
+Thirteen scripted cases passed, covering endpoints, decimal widths, invalid entries, and feedback reset. The form supports Tab and Enter through native controls, with visible focus and live feedback. Browser rendering and keyboard behavior remain unverified because the review runner opens the page independently.
+
+### Developer handoff
+
+- **Catalog basis.** The installed Risograph entry describes a shared sheet, independently drawable ink passes, and an overprint tone where the passes meet. The card applies those principles in a contemporary revival. [Installed Risograph entry](../../../../skills/aesthetic-literacy/aesthetics/risograph.md)
+- **Proposed stock and type.** Use warm cream uncoated stock, represented on screen by `#f7efda`. A heavy system-sans title gives the card a clear entry point. System sans keeps instructions and controls legible, and Courier New makes range values and ruler ticks easy to scan.
+- **Dark navy separation.** Put all text, rules, ruler ticks, bracket outlines, and screened bar fills on the `#202849` pass. The two bars share a millimeter scale. With the coral pass removed, their endpoints, both written ranges, and the sentence naming the overlap all remain readable.
+- **Coral separation.** Use `#f47562` for the band spanning 260–300 mm and its legend swatch. The band crosses both screened bars. CSS multiply previews the overprint using the two passes, and a physical proof would establish the printed color.
+- **Narrow layout and proof.** Below 48 rem, the checker stacks under the ranges. Below 28 rem, the range labels move above the ruler to give it the full column width. The treatment earns its place if a borrower can see why 280 mm fits both brackets at a glance, then reach the same conclusion with the coral pass hidden. Print styling keeps the ranges visible and omits the interactive checker.
