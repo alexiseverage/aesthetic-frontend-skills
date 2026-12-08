@@ -1,0 +1,15 @@
+# Skate Deck Screen-Print Graphics research log
+
+## 2026-12-08 · Separations, finished impressions and neighboring formats
+
+**Evidence type:** Direct still inspection, comparative object research, practitioner accounts and technical diagrams. **Researcher:** Codex for AFS #212.
+
+Started with the 1986 Discovering the World catalog to compare recognizable independent layouts on one printed page. The render supplies a shared scale and tonal relationships among title, shapes and reproduction ground. It supplies no direct color data. The Design Museum and Dick & Betty’s Skateboard Museum show the geometry and the condition of individual examples. The 1979 *Salba Bevel* made it possible to separate a printed direction from the scratches that cross it. The 1987-era B.K. graphic supplied a cross-medium comparison, and the 2019 *Mechanical Fish* reissue documented a second production route for a recognizable design. No unused white 1986 *Mechanical Fish* from the same run could be authenticated for a controlled comparison with the worn specimen.
+
+Back & Forth's staged Ali “Banana” documentation provided the original Rubylith and press evidence the initial profile lacked. In particular, the dots are visible on a separation view, then in the same shadow area on the partially printed deck. The printer also explains why the remake retains certain untrimmed ink edges. Don Mills's *Hate* account and the newer seven- and twelve-color descriptions show why the early interface palette suggestion cannot be treated as historical prevalence. The Polish Technical Review paper confirms that registration uses repeatable positioning and supplies a clean comparison of transfer and direct-print setups.
+
+Searches also covered Madrid 1985 and other mail-order catalogs, H-Street factory tests, Crowbar progress boards and Swedish 1990s decks, other original and reissue colorways, and current maker portfolios. Some web thumbnail routes and JavaScript product pages withheld the full images. The Swedish museum's individual fixture shots were available, but at 302 × 201 px for the H-Street test row and 553 × 216 px for the nine Crowbar variations there was insufficient visible detail to prescribe exact edges or plate sequences. The older German and Swedish samples were discovery leads rather than a balancing cohort. The U.S./U.K. emphasis and thin 2000s coverage remain real.
+
+**Canonical entry impact:** Replaced the fixed palette and distress requirements with the identity-to-field relationship. Mapped it to a shop visitor's choice and named actual failure conditions. The discovery vocabulary, slug, era, family and aliases stay as recorded in the catalog. See the [dated synthesis and claim record](../skate-deck-screen-print.md) and the [original proof](../../../docs/examples/skate-deck-fitting/README.md).
+
+**Follow-up:** Seek a dated, attributable transition-era production series with its plates next to each finished print, and geographically separate makers' records, before making any frequency claim. If a particular reference is selected for display, confirm the work and reproduction permissions separately.
