@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reserve a pickup · Juniper Tool Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="pickup.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead"><div class="frame">Juniper Tool Library</div></header>
+    <main class="frame">
+      <h1>Reserve a pickup</h1>
+      <p class="loan"><strong>Hand drill kit</strong> <span>North Workshop · Thursday, 17 December</span></p>
+      <form>
+        <fieldset>
+          <legend>Choose a time</legend>
+          <label class="slot">
+            <input type="radio" name="pickup" value="10:00–10:30" required>
+            <span><strong>10:00–10:30</strong><small>Collect from the main workshop desk</small></span>
+          </label>
+          <label class="slot">
+            <input type="radio" name="pickup" value="14:30–15:00">
+            <span><strong>14:30–15:00</strong><small>Collect from the courtyard entrance on Larch Street</small></span>
+          </label>
+          <p class="unavailable"><strong>16:00–16:30</strong> · Fully booked</p>
+        </fieldset>
+        <details id="inline-guide">
+          <summary>Courtyard entrance directions</summary>
+          <p>Enter from Larch Street through the gate marked “Returns”. Ring the workshop bell beside the loading door.</p>
+        </details>
+        <button type="button" id="open-guide" class="secondary" hidden>Courtyard entrance directions</button>
+        <button type="submit" class="primary">Reserve this pickup</button>
+        <p role="status" class="result"></p>
+      </form>
+      <dialog aria-labelledby="guide-title">
+        <h2 id="guide-title">Courtyard entrance directions</h2>
+        <p>Enter from Larch Street through the gate marked “Returns”. Ring the workshop bell beside the loading door.</p>
+        <form method="dialog"><button class="secondary" autofocus>Close directions</button></form>
+      </dialog>
+    </main>
+  </body>
+</html>

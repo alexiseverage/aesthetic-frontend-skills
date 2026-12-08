@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f6f0;
+  --ink: #182b23;
+  --secondary-ink: #43594e;
+  --outline: #596d61;
+  --guide: #eef4e8;
+  --action: #15563e;
+  --focus: #9a3508;
+  background: var(--paper);
+  color: var(--ink);
+  font: 100%/1.45 system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+.frame { inline-size: min(100% - 2rem, 42rem); margin-inline: auto; }
+.masthead { background: var(--action); color: white; padding-block: 0.75rem; font-weight: 700; }
+main { padding-block: clamp(1.5rem, 6vw, 4rem) 2rem; }
+h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.06; margin: 0; }
+.loan { margin: 1.25rem 0 2rem; padding-block-end: 1rem; border-block-end: 2px solid var(--outline); }
+.loan span { display: block; color: var(--secondary-ink); }
+fieldset { padding: 0; margin: 0; border: 0; min-inline-size: 0; }
+legend { font-weight: 700; margin-block-end: 0.75rem; padding: 0; }
+
+.slot {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.75rem;
+  border: 1px solid var(--outline);
+  margin-block-end: 0.5rem;
+  padding: 0.8rem;
+  cursor: pointer;
+}
+
+.slot:has(:checked) { background: var(--guide); border-color: var(--action); }
+.slot:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 3px; }
+.slot input { accent-color: var(--action); inline-size: 1rem; block-size: 1rem; margin: 0.22em 0 0; }
+.slot small { display: block; font-size: 0.95em; color: var(--secondary-ink); }
+.unavailable { margin-block: 0.75rem 0; }
+details, #open-guide { margin-block: 1rem; }
+summary { padding-block: 0.5rem; cursor: pointer; font-weight: 650; }
+details p { margin-block: 0.25rem; }
+
+button {
+  font: inherit;
+  font-weight: 700;
+  color: inherit;
+  max-inline-size: 100%;
+  padding: 0.6em 1em;
+  cursor: pointer;
+}
+
+.primary { display: block; margin-block-start: 1.25rem; background: var(--action); border: 2px solid var(--action); color: white; }
+.primary:hover { background: var(--ink); }
+.secondary { border: 1px solid var(--outline); background: var(--paper); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.result { font-weight: 700; }
+dialog { inline-size: min(100% - 2rem, 28rem); border: 1px solid var(--outline); background: var(--paper); color: var(--ink); padding: 1.25rem; box-shadow: 0 5px 18px #182b2340; }
+dialog::backdrop { background: #182b2355; }
+h2 { margin-block: 0 0.75rem; }
+
+@media (forced-colors: active) {
+  :focus-visible, .slot:has(:focus-visible) { outline-color: Highlight; }
+  .primary { border-width: 2px; }
+}

@@ -1,0 +1,1497 @@
+{
+  "media": [
+    {
+      "record_id": "windows-phone-7-1",
+      "artifact_id": "windows-phone-7",
+      "title": "Windows Phone 7",
+      "creator": "Microsoft, platform designer and guide publisher",
+      "edition": "October 2010 launch generation, phone OS, French market supplement",
+      "source_url": "https://blogs.windows.com/windowsexperience/2010/10/11/windows-phone-7-global-portfolio-unveiled-in-new-york/",
+      "media_url": "https://download.microsoft.com/documents/France/windowsphone/2011/cahier_windows_phone-7.pdf#page=25",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Start screen, upper right of the French Microsoft supplement, PDF p. 25",
+      "resolution": {
+        "width": 1040,
+        "height": 1385
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Microsoft, platform designer and guide publisher",
+      "rights_source": "https://blogs.windows.com/windowsexperience/2010/10/11/windows-phone-7-global-portfolio-unveiled-in-new-york/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Solid blue blocks on black pair white app labels and pictograms with counts. The larger Calendar tile carries the appointment, and a separate circular arrow points out of Start. The People tile has photographs inside its boundary."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "windows-8-1",
+      "artifact_id": "windows-8",
+      "title": "Windows 8",
+      "creator": "Microsoft, platform designer and guide publisher",
+      "edition": "October 2012 launch generation, desktop and tablet OS",
+      "source_url": "https://blogs.windows.com/windowsexperience/2012/10/25/windows-reimagined-windows8/",
+      "media_url": "https://news.microsoft.com/download/presskits/windows/docs/Win8PG.pdf#page=9",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Start screen, PDF p. 9, printed p. 6",
+      "resolution": {
+        "width": 978,
+        "height": 1265
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Microsoft, platform designer and guide publisher",
+      "rights_source": "https://blogs.windows.com/windowsexperience/2012/10/25/windows-reimagined-windows8/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A broad dark ground carries separate tile groups. Square icon tiles coexist with wider mail, calendar and forecast tiles. Photography and gradients can occupy individual tiles without removing their rectangular launch targets."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "windows-8-1-1",
+      "artifact_id": "windows-8-1",
+      "title": "Windows 8.1 Update",
+      "creator": "Microsoft, platform designer and guide publisher",
+      "edition": "Windows 8.1 launch October 2013, this guide also documents the 2014 update, exact build unmarked",
+      "source_url": "https://news.microsoft.com/download/presskits/windows/docs/Windows8_1ProductGuide.pdf",
+      "media_url": "https://news.microsoft.com/download/presskits/windows/docs/Windows8_1ProductGuide.pdf#page=10",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Start screen, PDF p. 10, printed spread 10–11",
+      "resolution": {
+        "width": 1035,
+        "height": 1035
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Microsoft, platform designer and guide publisher",
+      "rights_source": "https://news.microsoft.com/download/presskits/windows/docs/Windows8_1ProductGuide.pdf",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The grid mixes small icon squares, wide booked-event and static-image tiles, and a large weather tile. A full-width group gutter separates these from the adjacent group. The lower arrow sits outside the tile grid."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "ios-7-1",
+      "artifact_id": "ios-7",
+      "title": "iOS 7",
+      "creator": "Apple, platform designer and guide publisher",
+      "edition": "September 2013 launch generation, iPhone OS, user guide revision and build unmarked",
+      "source_url": "https://www.apple.com/newsroom/2013/09/10iOS-7-With-Completely-Redesigned-User-Interface-Great-New-Features-Available-September-18/",
+      "media_url": "https://cdsassets.apple.com/live/6GJYWVAV/user/locale/en-gb/ma1681_iphone_ios7_user_guide.pdf#page=55",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Safari at a glance and Search the web, PDF p. 55",
+      "resolution": {
+        "width": 955,
+        "height": 1265
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Apple, platform designer and guide publisher",
+      "rights_source": "https://www.apple.com/newsroom/2013/09/10iOS-7-With-Completely-Redesigned-User-Interface-Great-New-Features-Available-September-18/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "palette"
+          ],
+          "observation": "On a pale toolbar, fine blue back, next, share, bookmarks and pages glyphs occupy a predictable row. The search specimen uses an explicit blue Cancel label and separates suggestions with horizontal rules."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "ios-7-2",
+      "artifact_id": "ios-7",
+      "title": "iOS 7",
+      "creator": "Apple, platform designer and guide publisher",
+      "edition": "September 2013 launch generation, iPhone OS, user guide revision and build unmarked",
+      "source_url": "https://cdsassets.apple.com/live/6GJYWVAV/user/locale/en-gb/ma1681_iphone_ios7_user_guide.pdf",
+      "media_url": "https://cdsassets.apple.com/live/6GJYWVAV/user/locale/en-gb/ma1681_iphone_ios7_user_guide.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Control Center below the Search example, PDF p. 30",
+      "resolution": {
+        "width": 955,
+        "height": 1265
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Apple, platform designer and guide publisher",
+      "rights_source": "https://cdsassets.apple.com/live/6GJYWVAV/user/locale/en-gb/ma1681_iphone_ios7_user_guide.pdf",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Translucency lets background color pass through the controls. Thin horizontal rows, circular toggle outlines and round-cornered shortcuts still delimit distinct actions. The guide documents a bottom-edge swipe, which the still does not show."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "ios-7-1"
+    },
+    {
+      "record_id": "gmail-2011-1",
+      "artifact_id": "gmail-2011",
+      "title": "Gmail web redesign",
+      "creator": "Google, maker and publisher, Jason Cornwell, designer and launch author",
+      "edition": "November 2011 public redesign, desktop web",
+      "source_url": "https://gmail.googleblog.com/2011/11/gmails-new-look.html",
+      "media_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfk6N6N956oH5jsobcruOD8nFqfAsWt7ggLVvO2-LfGqrLKt1fTF-xsMJ5GcMF92mzEEzFmdTaOyccw3yWt0tXMLrVWm5S-PRKHHGuqj5wLH2wklTVezVDId1QcfVsDqvlCICq/s1600/conversationlarge.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Conversation specimen, top labels, compressed messages and bottom reply",
+      "resolution": {
+        "width": 785,
+        "height": 565
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Google, maker and publisher, Jason Cornwell, designer and launch author",
+      "rights_source": "https://gmail.googleblog.com/2011/11/gmails-new-look.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Sender weight and pale horizontal bands distinguish short collapsed messages from expanded white regions. The labels near the subject use small solid fields. At the bottom underlined reply and forward text carries the action role."
+        }
+      ]
+    },
+    {
+      "record_id": "gmail-2011-2",
+      "artifact_id": "gmail-2011",
+      "title": "Gmail web redesign",
+      "creator": "Google, maker and publisher, Jason Cornwell, designer and launch author",
+      "edition": "November 2011 public redesign, desktop web",
+      "source_url": "https://gmail.googleblog.com/2011/11/gmails-new-look.html",
+      "media_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtdBdJiodwNUvAEV9vSgA2YsfSc32tsq77HdnCi4bNuL2Vxi7KO-yF2zHD4x80BWsucPxKxcRrT5T_aMBjwxRmLFIbUU09QxXKa5BqIwqFahDqUtyoP4-NrMKsJFqRBr656tUa/s1600/searchlarge.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Advanced search specimen, open over the mailbox",
+      "resolution": {
+        "width": 684,
+        "height": 513
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Google, maker and publisher, Jason Cornwell, designer and launch author",
+      "rights_source": "https://gmail.googleblog.com/2011/11/gmails-new-look.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Compose has a clear orange-red block and Search Mail a blue block. The advanced-search form has a faint shadow, while labels and outlined fields define its work area. The open form overlaps a mailbox that remains legible behind it."
+        }
+      ],
+      "duplicate_of": "gmail-2011-1"
+    },
+    {
+      "record_id": "google-search-2011-1",
+      "artifact_id": "google-search-2011",
+      "title": "Google Search redesign",
+      "creator": "Google, product designer and publisher",
+      "edition": "June 2011 rollout, desktop web homepage",
+      "source_url": "https://googleblog.blogspot.com/2011/06/evolving-google-design-and-experience.html",
+      "media_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnt5iXPhyphenhyphenxDnRfF3Ku4ShTST1GxQ3ilbnoBAnq4dcGGcw-6I5ESjXonNB_F3VyYECJ7vj1bMVajDyTv3qpV6DIpkqn5R6FF5ELgKttdGhGF7iIqyXUV6PX5ZvWNC9hxLkhpqKg/s1600/1sh-XXeO14DeTQS8ITF4pS_ILi41FAQM.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Published homepage, top navigation and central search",
+      "resolution": {
+        "width": 869,
+        "height": 601
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Google, product designer and publisher",
+      "rights_source": "https://googleblog.blogspot.com/2011/06/evolving-google-design-and-experience.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Black top navigation with a red line for Web sits apart from the central input and two bounded buttons. The shaded wordmark remains an illustration in a largely plain working surface."
+        }
+      ]
+    },
+    {
+      "record_id": "google-maps-2013-1",
+      "artifact_id": "google-maps-2013",
+      "title": "Google Maps mobile redesign",
+      "creator": "Google, product designer and launch publisher",
+      "edition": "July 2013 new mobile release, Android phone and tablet views",
+      "source_url": "https://blog.google/products-and-platforms/products/maps/a-new-google-maps-app-for-smartphones/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/enhanced-maps.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Incident and faster-route announcement on Android phone",
+      "resolution": {
+        "width": 1000,
+        "height": 894
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Google, product designer and launch publisher",
+      "rights_source": "https://blog.google/products-and-platforms/products/maps/a-new-google-maps-app-for-smartphones/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "The map carries most visual density. White panels use icon and title for incident, and two rule-divided text actions for a reroute. The color in the route does not also style the No thanks row."
+        }
+      ]
+    },
+    {
+      "record_id": "google-maps-2013-2",
+      "artifact_id": "google-maps-2013",
+      "title": "Google Maps mobile redesign",
+      "creator": "Google, product designer and launch publisher",
+      "edition": "July 2013 new mobile release, Android phone and tablet views",
+      "source_url": "https://blog.google/products-and-platforms/products/maps/a-new-google-maps-app-for-smartphones/",
+      "media_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google-Maps-tablet.width-1200.format-webp.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Tablet, top-left search field and Burj Khalifa result",
+      "resolution": {
+        "width": 1200,
+        "height": 714
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Google, product designer and launch publisher",
+      "rights_source": "https://blog.google/products-and-platforms/products/maps/a-new-google-maps-app-for-smartphones/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Simple white search and results fields sit above detailed satellite imagery. A divided Route column pairs an icon and label. The complex imagery remains within the map canvas."
+        }
+      ],
+      "duplicate_of": "google-maps-2013-1"
+    },
+    {
+      "record_id": "govuk-2013-1",
+      "artifact_id": "govuk-2013",
+      "title": "GOV.UK redesigned homepage",
+      "creator": "UK Government Digital Service, maker and publisher",
+      "edition": "August 2013 account of the released homepage, UK public-service web",
+      "source_url": "https://gds.blog.gov.uk/2013/08/13/how-the-new-gov-uk-homepage-is-performing/",
+      "media_url": "https://gds.blog.gov.uk/wp-content/uploads/sites/60/2013/08/welcome-to-gov-uk.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Welcome search area and Services and information links",
+      "resolution": {
+        "width": 1011,
+        "height": 1204
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "UK Government Digital Service, maker and publisher",
+      "rights_source": "https://gds.blog.gov.uk/2013/08/13/how-the-new-gov-uk-homepage-is-performing/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A blue field contains the principal search tool. Service names below are dark bold underlined text and descriptions are plain dark text. A black Contents group repeats the underline convention in white."
+        }
+      ]
+    },
+    {
+      "record_id": "wordpress-3-8-1",
+      "artifact_id": "wordpress-3-8",
+      "title": "WordPress 3.8 Parker",
+      "creator": "WordPress contributors, product team and publisher",
+      "edition": "December 2013 release, web administration",
+      "source_url": "https://wordpress.org/news/2013/12/parker/",
+      "media_url": "https://wpdotorg.files.wordpress.com/2013/12/colors.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Appearance selected in four mobile color schemes",
+      "resolution": {
+        "width": 1050,
+        "height": 574
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "WordPress contributors, product team and publisher",
+      "rights_source": "https://wordpress.org/news/2013/12/parker/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Appearance remains an icon-and-word row at the same inset in different accent palettes. A filled band and, where its edge is visible, a notch join selection to the Themes pane. Adjacent Comments keeps its own count."
+        }
+      ]
+    },
+    {
+      "record_id": "fantastical-2-1",
+      "artifact_id": "fantastical-2",
+      "title": "Fantastical 2 for iPhone",
+      "creator": "Flexibits, app designer, launch and retrospective publisher",
+      "edition": "October 2013 release, iOS app; capture published in maker retrospective",
+      "source_url": "https://flexibits.com/blog/2013/10/fantastical-2-for-iphone-has-launched/",
+      "media_url": "https://storage.googleapis.com/flexibits-wordpress-production/2026/05/3998fc3d-3.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "October 2013 calendar strip and dark agenda",
+      "resolution": {
+        "width": 367,
+        "height": 650
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Flexibits, app designer, launch and retrospective publisher",
+      "rights_source": "https://flexibits.com/blog/2013/10/fantastical-2-for-iphone-has-launched/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "The flat red bar and dark agenda replace the older cloth-like header and shaded list. Date selection keeps a visible circle and the list uses rules and distinct checkbox outlines beside event dots."
+        }
+      ]
+    },
+    {
+      "record_id": "bootstrap-3-1",
+      "artifact_id": "bootstrap-3",
+      "title": "Bootstrap 3 default buttons",
+      "creator": "Bootstrap contributors, maintainer and publisher",
+      "edition": "Version 3 introduced August 2013; archived v3.3 docs inspected with their default CSS",
+      "source_url": "https://blog.getbootstrap.com/2013/08/19/bootstrap-3-released/",
+      "media_url": "https://getbootstrap.com/docs/3.3/css/#buttons",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Buttons and Options, local Chrome render of official example, JavaScript and optional theme inactive",
+      "resolution": {
+        "width": 1152,
+        "height": 900
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Bootstrap contributors, maintainer and publisher",
+      "rights_source": "https://blog.getbootstrap.com/2013/08/19/bootstrap-3-released/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "type"
+          ],
+          "observation": "White outlined Default and solid blue Primary retain a rounded bounded shape. The default Primary has no background image or shadow and uses a darker solid blue on hover and focus. The text-only Link lacks that fill, so geometry and color express different roles."
+        }
+      ],
+      "states": [
+        "Buttons and Options, local Chrome render of official example, JavaScript and optional theme inactive",
+        "Resting, pointer-hover and programmatically focused states. The reported gradient, shadow and fill analysis concerns resting defaults."
+      ]
+    },
+    {
+      "record_id": "foundation-5-1",
+      "artifact_id": "foundation-5",
+      "title": "Foundation 5 default buttons",
+      "creator": "ZURB, framework designer and documentation publisher",
+      "edition": "Foundation 5 archive, changelog through 5.5.3, web component specimen",
+      "source_url": "https://get.foundation/sites/docs-v5/changelog.html",
+      "media_url": "https://get.foundation/sites/docs-v5/components/buttons.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Buttons through Button Sizing, local Chrome render of official archive CSS and markup",
+      "resolution": {
+        "width": 1152,
+        "height": 900
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "ZURB, framework designer and documentation publisher",
+      "rights_source": "https://get.foundation/sites/docs-v5/changelog.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "type"
+          ],
+          "observation": "A square teal Default Button uses a centered white label, with no shadow or gradient in the computed default. In the same view, navigation labels in the side rail communicate navigation without adopting the button rectangle."
+        }
+      ],
+      "states": [
+        "Buttons through Button Sizing, local Chrome render of official archive CSS and markup",
+        "Resting, pointer-hover and programmatically focused states. The reported gradient, shadow and fill analysis concerns resting defaults."
+      ]
+    },
+    {
+      "record_id": "designmodo-flat-ui-1",
+      "artifact_id": "designmodo-flat-ui",
+      "title": "Flat UI Free",
+      "creator": "Designmodo, kit designer and publisher",
+      "edition": "Launched 2013 per maker retrospective; maintained demo specimen, exact deployed revision unmarked",
+      "source_url": "https://designmodo.com/10-years/",
+      "media_url": "https://designmodo.github.io/Flat-UI/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Basic elements, Buttons and Input, local Chrome render with published stylesheets",
+      "resolution": {
+        "width": 1152,
+        "height": 900
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Designmodo, kit designer and publisher",
+      "rights_source": "https://designmodo.com/10-years/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "type"
+          ],
+          "observation": "Broad rounded fills group buttons in a fixed width; colored outlines instead define input states. Captions make the toolkit roles explicit. Missing icon font in the local render limits the glyph comparison."
+        }
+      ],
+      "states": [
+        "Basic elements, Buttons and Input, local Chrome render with published stylesheets",
+        "Resting, pointer-hover and programmatically focused states. The reported gradient, shadow and fill analysis concerns resting defaults."
+      ]
+    },
+    {
+      "record_id": "firefox-29-1",
+      "artifact_id": "firefox-29",
+      "title": "Firefox 29 desktop menu",
+      "creator": "Mozilla, browser designer and reviewer-guide publisher",
+      "edition": "April 2014 Australis redesign, desktop browser, Windows press capture",
+      "source_url": "https://blog.mozilla.org/en/mozilla/mozilla-introduces-the-most-customizable-firefox-ever-with-an-elegant-new-design/",
+      "media_url": "https://blog.mozilla.org/press-br/files/2013/10/Mozilla-Firefox_ReviewersGuide-FINAL-April-2014.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Make Firefox Yours, open menu on right, PDF p. 4",
+      "resolution": {
+        "width": 1035,
+        "height": 805
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Mozilla, browser designer and reviewer-guide publisher",
+      "rights_source": "https://blog.mozilla.org/en/mozilla/mozilla-introduces-the-most-customizable-firefox-ever-with-an-elegant-new-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Single-tone menu glyphs pair with short labels in a white grid that sits over the page. Bounded zoom controls and a distinct Customize row sit above and below the grid. The external desktop frame and brand illustration retain modeled depth."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "gnome-shell-316-1",
+      "artifact_id": "gnome-shell-316",
+      "title": "GNOME Shell 3.16",
+      "creator": "The GNOME Project, desktop shell designers and release notes publisher",
+      "edition": "March 2015 release, desktop notification menu",
+      "source_url": "https://release.gnome.org/3-16/",
+      "media_url": "https://release.gnome.org/3-16/calendar-notifications-screenshot.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Calendar and notification menu under the top-bar clock",
+      "resolution": {
+        "width": 940,
+        "height": 673
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "The GNOME Project, desktop shell designers and release notes publisher",
+      "rights_source": "https://release.gnome.org/3-16/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An outlined dark layer groups notifications on the left and calendar and clocks on the right. The calendar selection uses one blue circle. Icons in notification rows retain illustration and modeled form."
+        }
+      ]
+    },
+    {
+      "record_id": "gnome-photos-314-1",
+      "artifact_id": "gnome-photos-314",
+      "title": "GNOME Photos 3.14",
+      "creator": "The GNOME Project, app designers and release notes publisher",
+      "edition": "September 2014 release, desktop photo library",
+      "source_url": "https://release.gnome.org/3-14/",
+      "media_url": "https://release.gnome.org/3-14/photos-screenshot.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Recent photo view, segmented header and grid",
+      "resolution": {
+        "width": 940,
+        "height": 745
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "The GNOME Project, app designers and release notes publisher",
+      "rights_source": "https://release.gnome.org/3-14/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Plain charcoal gives six photos and short captions most visual weight. A subtle shaded segmented header still marks Recent, Albums and Favourites as a separate control group."
+        }
+      ]
+    },
+    {
+      "record_id": "inoreader-web-72-1",
+      "artifact_id": "inoreader-web-72",
+      "title": "Inoreader 7.2 desktop web",
+      "creator": "Inoreader team, maker and release blog publisher",
+      "edition": "February 2014 redesign announcement, desktop web; page includes revised examples",
+      "source_url": "https://www.inoreader.com/blog/2014/02/inoreader-version-70-and-new-blog.html",
+      "media_url": "https://www.inoreader.com/blog/wp-content/uploads/2014/02/pane_view_2x.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Pane view, sidebar, item list and article",
+      "resolution": {
+        "width": 1600,
+        "height": 910
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Inoreader team, maker and release blog publisher",
+      "rights_source": "https://www.inoreader.com/blog/2014/02/inoreader-version-70-and-new-blog.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The sidebar, selected story and reading region use different pale fields and shared rules. Unread entries have a narrow blue side marker. The article link is bold, blue and underlined."
+        }
+      ]
+    },
+    {
+      "record_id": "inoreader-web-72-2",
+      "artifact_id": "inoreader-web-72",
+      "title": "Inoreader 7.2 desktop web",
+      "creator": "Inoreader team, maker and release blog publisher",
+      "edition": "March 2014 follow-up to the web family above, right-to-left mode",
+      "source_url": "https://www.inoreader.com/blog/2014/03/themes-full-right-to-left-support-and.html",
+      "media_url": "https://www.inoreader.com/blog/wp-content/uploads/2014/03/ScreenShot2014-03-04at21.27.53.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Right-to-left reading specimen, right subscriptions pane and left toolbar actions",
+      "resolution": {
+        "width": 1600,
+        "height": 874
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Inoreader team, maker and release blog publisher",
+      "rights_source": "https://www.inoreader.com/blog/2014/03/themes-full-right-to-left-support-and.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The navigation column moves to the right and the article aligns with the direction of its text. The darker header, selected subscription band and narrow markers keep their roles despite the reversal."
+        }
+      ],
+      "duplicate_of": "inoreader-web-72-1"
+    },
+    {
+      "record_id": "inoreader-android-2-1",
+      "artifact_id": "inoreader-android-2",
+      "title": "Inoreader 2.0 for Android",
+      "creator": "Inoreader team, app maker and release blog publisher",
+      "edition": "September 2014 native Android redesign",
+      "source_url": "https://www.inoreader.com/blog/2014/09/inoreader-20-for-android-released.html",
+      "media_url": "https://www.inoreader.com/blog/wp-content/uploads/2014/09/Screenshot_2014-09-25-10-44-31-1.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Catalog category list, app bar and first six labels",
+      "resolution": {
+        "width": 900,
+        "height": 1600
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Inoreader team, app maker and release blog publisher",
+      "rights_source": "https://www.inoreader.com/blog/2014/09/inoreader-20-for-android-released.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A blue Catalog bar with a separate search icon frames large type and circles down a white page. Photography and color live in the categories' images, while alignment and spacing hold the list together."
+        }
+      ]
+    },
+    {
+      "record_id": "inoreader-ipad-2-1",
+      "artifact_id": "inoreader-ipad-2",
+      "title": "Inoreader 2.0 for iPad",
+      "creator": "Inoreader team, app maker and release blog publisher",
+      "edition": "November 2014 native iPad redesign",
+      "source_url": "https://www.inoreader.com/blog/2014/11/the-all-new-inoreader-for-ipad-is-here.html",
+      "media_url": "https://www.inoreader.com/blog/wp-content/uploads/2014/11/ipad-2.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Open article, left rail and top article controls",
+      "resolution": {
+        "width": 1600,
+        "height": 1200
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Inoreader team, app maker and release blog publisher",
+      "rights_source": "https://www.inoreader.com/blog/2014/11/the-all-new-inoreader-for-ipad-is-here.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A dark blue rail surrounds a white circle at the current folder icon. The article stays white, with a single line between sparse outline controls and the headline. The saturated detail sits in the article image."
+        }
+      ]
+    },
+    {
+      "record_id": "inoreader-mobile-web-2015-1",
+      "artifact_id": "inoreader-mobile-web-2015",
+      "title": "Inoreader mobile web redesign",
+      "creator": "Inoreader team, maker and release blog publisher",
+      "edition": "March 2015 mobile web redesign rather than a device-size capture of the 2014 desktop release",
+      "source_url": "https://www.inoreader.com/blog/2015/03/the-new-inoreader-mobile-web-version.html",
+      "media_url": "https://www.inoreader.com/blog/wp-content/uploads/2015/03/2015-03-172B12.34.05.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Technology feed, item actions between upper and lower toolbars",
+      "resolution": {
+        "width": 640,
+        "height": 1136
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Inoreader team, maker and release blog publisher",
+      "rights_source": "https://www.inoreader.com/blog/2015/03/the-new-inoreader-mobile-web-version.html",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A strong headline sits under an item image in a thin outline. The status-age text stays with the image, and the star, circle and menu actions occupy a regular row near the source label."
+        }
+      ]
+    },
+    {
+      "record_id": "evernote-android-2015-1",
+      "artifact_id": "evernote-android-2015",
+      "title": "Evernote for Android",
+      "creator": "Evernote, app maker; Kate Moran, comparative screenshot publisher",
+      "edition": "August 2015 in screenshot, build unmarked, Android app",
+      "source_url": "https://www.nngroup.com/articles/flat-design/",
+      "media_url": "https://s3.amazonaws.com/media.nngroup.com/media/editor/2015/09/24/1-6-7-evernote-border.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "All Notes and expanded add actions, left and right",
+      "resolution": {
+        "width": 512,
+        "height": 446
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Evernote, app maker; Kate Moran, comparative screenshot publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A green solid header and white list carry the resting screen. The circle with a plus has shallow depth. When open, the list fades and a stack of individual green actions gets text labels."
+        }
+      ]
+    },
+    {
+      "record_id": "apple-web-2015-1",
+      "artifact_id": "apple-web-2015",
+      "title": "Apple homepage, 2015",
+      "creator": "Apple, designer; Wayback Machine, source archive; Kate Moran, comparative reproduction publisher",
+      "edition": "2015 capture published September 2015, web homepage, exact day unmarked in reproduction",
+      "source_url": "https://www.nngroup.com/articles/flat-design/",
+      "media_url": "https://s3.amazonaws.com/media.nngroup.com/media/editor/2015/09/24/1-4-apple2015-border.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Apple Watch hero and global navigation strip",
+      "resolution": {
+        "width": 702,
+        "height": 370
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Apple, designer; Wayback Machine, source archive; Kate Moran, comparative reproduction publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The discrete solid dark bar contains white nav labels with no visible individual frames, over a pale hero that carries product photography. The bar's position and spacing supply a conventional nav cue."
+        }
+      ]
+    },
+    {
+      "record_id": "trader-joes-2015-1",
+      "artifact_id": "trader-joes-2015",
+      "title": "Trader Joe’s homepage, 2015",
+      "creator": "Trader Joe’s, site publisher; Kate Moran, screenshot annotator and reproduction publisher",
+      "edition": "2015 article capture, web shop homepage, build unmarked",
+      "source_url": "https://www.nngroup.com/articles/flat-design/",
+      "media_url": "https://s3.amazonaws.com/media.nngroup.com/media/editor/2015/09/24/1-traderjoes-border.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Annotated Find, View All and main navigation above the featured product shelf",
+      "resolution": {
+        "width": 699,
+        "height": 444
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Trader Joe’s, site publisher; Kate Moran, screenshot annotator and reproduction publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "texture"
+          ],
+          "observation": "Find is a red bounded action, View All is underlined and the main nav uses aligned unboxed headings. A photographed wooden shelf survives in the product presentation apart from the action chrome."
+        }
+      ]
+    },
+    {
+      "record_id": "bootstrap-2-1",
+      "artifact_id": "bootstrap-2",
+      "title": "Bootstrap 2.3.2 default buttons",
+      "creator": "Bootstrap contributors, kit designer and publisher",
+      "edition": "2013 v2.3.2 legacy web docs; antecedent in the matched component comparison",
+      "source_url": "https://getbootstrap.com/2.3.2/base-css.html#buttons",
+      "media_url": "https://getbootstrap.com/2.3.2/base-css.html#buttons",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Default buttons, local Chrome render with v2.3.2 base CSS",
+      "resolution": {
+        "width": 1152,
+        "height": 900
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Bootstrap contributors, kit designer and publisher",
+      "rights_source": "https://getbootstrap.com/2.3.2/base-css.html#buttons",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "The documented blue Primary retains a visible light-to-dark gradient, narrow highlight and slight shadow. Its compact rounded boundary and button label survive the redesign of v3."
+        }
+      ],
+      "states": [
+        "Default buttons, local Chrome render with v2.3.2 base CSS",
+        "Resting, pointer-hover and programmatically focused states. The reported gradient, shadow and fill analysis concerns resting defaults."
+      ]
+    },
+    {
+      "record_id": "fantastical-1-1",
+      "artifact_id": "fantastical-1",
+      "title": "Fantastical for iPhone",
+      "creator": "Flexibits, maker and retrospective publisher",
+      "edition": "November 2012 screen date, first iPhone edition; neighbor in release comparison",
+      "source_url": "https://flexibits.com/blog/2026/05/happy-15th-birthday-fantastical-and-flexibits/",
+      "media_url": "https://storage.googleapis.com/flexibits-wordpress-production/2026/05/1a6f4f15-2.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "November calendar strip and dark agenda",
+      "resolution": {
+        "width": 640,
+        "height": 1096
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Flexibits, maker and retrospective publisher",
+      "rights_source": "https://flexibits.com/blog/2026/05/happy-15th-birthday-fantastical-and-flexibits/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Cloth-like red header, shaded rows, modeled event dots and a circled day use physical cues. The newer work still pairs each event with its time and keeps a recognizable day selection."
+        }
+      ]
+    },
+    {
+      "record_id": "gmail-material-1",
+      "artifact_id": "gmail-material",
+      "title": "Gmail for Android, Lollipop-era",
+      "creator": "Google, product and document publisher",
+      "edition": "2014-era Material rollout, guide and build date unmarked; neighbor",
+      "source_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "media_url": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Bottom-left drawer over inbox and adjacent German-language message, PDF p. 2",
+      "resolution": {
+        "width": 978,
+        "height": 1265
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Google, product and document publisher",
+      "rights_source": "https://storage.googleapis.com/support-kms-prod/0198B37F7E72AD96CF20CEA598279D7D1E53",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An opaque drawer covers most of the main list and dims the remainder. The paper-style examples above describe systematic overlap and touch feedback. The still does not supply durations."
+        }
+      ]
+    },
+    {
+      "record_id": "govuk-alpha-1",
+      "artifact_id": "govuk-alpha",
+      "title": "Alpha.gov.uk passport assistance prototype",
+      "creator": "UK Government Digital Service alpha team, prototype maker and archival publisher",
+      "edition": "2011 public alpha, UK public-service web; prototype contrast",
+      "source_url": "https://gds.blog.gov.uk/2013/05/01/govuk-in-pictures/",
+      "media_url": "https://gds.blog.gov.uk/wp-content/uploads/sites/60/2013/05/10.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Lost passport prototype, visible country choice and Go",
+      "resolution": {
+        "width": 1400,
+        "height": 1088
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "UK Government Digital Service alpha team, prototype maker and archival publisher",
+      "rights_source": "https://gds.blog.gov.uk/2013/05/01/govuk-in-pictures/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Serif title, grain and pale sticky-note warning frame the task. The beveled blue Go sits next to its location selector. This is an earlier public-service presentation, with a different task from the 2013 homepage."
+        }
+      ]
+    },
+    {
+      "record_id": "gnome-files-316-1",
+      "artifact_id": "gnome-files-316",
+      "title": "GNOME Files 3.16",
+      "creator": "The GNOME Project, app designers and release notes publisher",
+      "edition": "March 2015 release, desktop file manager; mixed comparison",
+      "source_url": "https://release.gnome.org/3-16/",
+      "media_url": "https://release.gnome.org/3-16/files-screenshot.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Downloads grid and open sort popover",
+      "resolution": {
+        "width": 940,
+        "height": 561
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "The GNOME Project, app designers and release notes publisher",
+      "rights_source": "https://release.gnome.org/3-16/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Blue selection and a white grid reduce competing backgrounds, but file glyphs retain recognizable modeled folders and packages. The popover uses a shadow and stem to show which toolbar control owns it."
+        }
+      ]
+    },
+    {
+      "record_id": "apple-web-2012-1",
+      "artifact_id": "apple-web-2012",
+      "title": "Apple homepage, 2012",
+      "creator": "Apple, designer; Wayback Machine, source archive; Kate Moran, reproduction publisher",
+      "edition": "2012 archive view, web homepage; neighbor for navigation comparison",
+      "source_url": "https://www.nngroup.com/articles/flat-design/",
+      "media_url": "https://s3.amazonaws.com/media.nngroup.com/media/editor/2015/09/24/1-3-apple2012-border.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Global nav and inset search above iPad hero",
+      "resolution": {
+        "width": 702,
+        "height": 370
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Apple, designer; Wayback Machine, source archive; Kate Moran, reproduction publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The slate bar has highlights and a rounded outer boundary. Its search field reads as inset. Position survives in the 2015 work while these treatments recede."
+        }
+      ]
+    },
+    {
+      "record_id": "apple-web-2007-1",
+      "artifact_id": "apple-web-2007",
+      "title": "Apple homepage, 2007",
+      "creator": "Apple, designer; Wayback Machine, source archive; Kate Moran, reproduction publisher",
+      "edition": "2007 archive view, web homepage; neighbor for navigation comparison",
+      "source_url": "https://www.nngroup.com/articles/flat-design/",
+      "media_url": "https://s3.amazonaws.com/media.nngroup.com/media/editor/2015/09/24/1-2-apple2007-border.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Glossy global nav above Mac Pro hero",
+      "resolution": {
+        "width": 702,
+        "height": 559
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Apple, designer; Wayback Machine, source archive; Kate Moran, reproduction publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Light gray segmented glossy tabs have individual boundaries and rounded tops. A dark hero and separate product promos sit below the tab assembly."
+        }
+      ]
+    },
+    {
+      "record_id": "sprouts-2015-1",
+      "artifact_id": "sprouts-2015",
+      "title": "Sprouts homepage",
+      "creator": "Sprouts, site publisher; Kate Moran, screenshot publisher",
+      "edition": "2015 article capture, build unmarked; rich realism comparison",
+      "source_url": "https://www.nngroup.com/articles/flat-design/",
+      "media_url": "https://s3.amazonaws.com/media.nngroup.com/media/editor/2015/09/24/1-16-sprouts.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Store and promotion actions across the truck, blue sky and wooden shelf",
+      "resolution": {
+        "width": 700,
+        "height": 491
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Sprouts, site publisher; Kate Moran, screenshot publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "Wood and paper-style surfaces sit directly behind navigation and offers. Decorative forms dominate several work areas, in contrast with the Trader Joe’s shelf under a largely planar navigation system."
+        }
+      ]
+    },
+    {
+      "record_id": "garphee-1",
+      "artifact_id": "garphee",
+      "title": "Garphee portfolio landing",
+      "creator": "Garphee, named portfolio maker; Kate Moran, screenshot publisher",
+      "edition": "Published September 2015, original site date unmarked; decorative-depth comparison",
+      "source_url": "https://www.nngroup.com/articles/flat-design/",
+      "media_url": "https://s3.amazonaws.com/media.nngroup.com/media/editor/2015/09/24/1-5-garphee.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Center wordmark and long-shadow icon",
+      "resolution": {
+        "width": 700,
+        "height": 357
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Garphee, named portfolio maker; Kate Moran, screenshot publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-design/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "The diagonal cast shape extends from a mark and wordmark across a mint field. Its depth does not distinguish a temporary or higher-priority control area in the inspected view."
+        }
+      ]
+    },
+    {
+      "record_id": "ally-signifiers-1",
+      "artifact_id": "ally-signifiers",
+      "title": "Ally Bank page pair, NN/g study stimuli",
+      "creator": "Ally Bank, base site; Kate Moran, experimenter and author; NN/g, stimuli publisher",
+      "edition": "September 2017 experimental versions, desktop web specimens",
+      "source_url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+      "media_url": "https://media.nngroup.com/media/editor/2017/08/28/abs-abw-blank.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Both versions, body links in Highlights",
+      "resolution": {
+        "width": 2505,
+        "height": 1415
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Ally Bank, base site; Kate Moran, experimenter and author; NN/g, stimuli publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type"
+          ],
+          "observation": "Underline and cyan distinguish the left-hand textual links, while the right version uses pink without an underline. The study reports similar gaze distribution for this pair."
+        }
+      ]
+    },
+    {
+      "record_id": "hertz-signifiers-1",
+      "artifact_id": "hertz-signifiers",
+      "title": "Hertz booking pair, NN/g study stimuli",
+      "creator": "Hertz, base site; Kate Moran, experimenter and author; NN/g, stimuli publisher",
+      "edition": "September 2017 experimental versions, desktop web specimens",
+      "source_url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+      "media_url": "https://media.nngroup.com/media/editor/2017/08/28/hzs-hzw-blank.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Both versions, View/Modify/Cancel tab near the top",
+      "resolution": {
+        "width": 1400,
+        "height": 741
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "Hertz, base site; Kate Moran, experimenter and author; NN/g, stimuli publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "The left tab sits in bounded gray chrome; the right uses a pale yellow flat stripe. The gaze maps and task account in the study supply separate behavioral evidence."
+        }
+      ]
+    },
+    {
+      "record_id": "hotel-signifiers-1",
+      "artifact_id": "hotel-signifiers",
+      "title": "Cosmopolitan hotel detail pair, NN/g study stimuli",
+      "creator": "The Cosmopolitan, base site; Kate Moran, experimenter and author; NN/g, stimuli publisher",
+      "edition": "September 2017 experimental versions, desktop web specimens",
+      "source_url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+      "media_url": "https://media.nngroup.com/media/editor/2017/08/28/cos-cow-blank-1.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Both versions, Check Availability above photograph and Reserve Now beside it",
+      "resolution": {
+        "width": 1400,
+        "height": 512
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. Reproduction, cropping, redistribution and production reuse require separate clearance.",
+      "reproduction_credit": "The Cosmopolitan, base site; Kate Moran, experimenter and author; NN/g, stimuli publisher",
+      "rights_source": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "The nearly identical hotel content uses filled shaded buttons on the left and outlined buttons on the right. The graphic bracket near the title also competes more strongly with the magenta outline in the right variant."
+        }
+      ]
+    }
+  ]
+}
