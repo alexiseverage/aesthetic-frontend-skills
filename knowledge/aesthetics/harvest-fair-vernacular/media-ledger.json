@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "media": [
+    {
+      "record_id": "thurston-card-1",
+      "artifact_id": "thurston-card",
+      "title": "Thurston County Fair entry card",
+      "creator": "Washington State University Extension, publisher. Form designer unspecified",
+      "edition": "2017 guide cited in card; handout undated",
+      "place": "Thurston County, Washington",
+      "source_form": "Three-part entry card diagram",
+      "source_url": "https://s3.wp.wsu.edu/uploads/sites/2056/2023/08/Still-Live-Entry-Card-How-To.pdf",
+      "media_url": "https://s3.wp.wsu.edu/uploads/sites/2056/2023/08/Still-Live-Entry-Card-How-To.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Middle fair-office portion, attached right panel, left claim check and the lower-right callout",
+      "resolution": {
+        "width": 1584,
+        "height": 1224
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://s3.wp.wsu.edu/uploads/sites/2056/2023/08/Still-Live-Entry-Card-How-To.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Dashed divisions create a left claim check, a central office record and an attached right panel. Division, class, lot, place and points have distinct labeled positions. The office and attached panels each preserve exhibit identity."
+        }
+      ]
+    },
+    {
+      "record_id": "rosholt-tag-4",
+      "artifact_id": "rosholt-tag",
+      "title": "Rosholt Fair sample barcoded entry tag",
+      "creator": "UW–Extension Portage County, newsletter publisher. Tag designer unspecified",
+      "edition": "August–September 2017",
+      "place": "Rosholt, Wisconsin",
+      "source_form": "Computer-printed tag reproduced in the exhibitor newsletter",
+      "source_url": "https://portage.extension.wisc.edu/files/2017/08/Aug-Sep-2017-Newsletter.pdf",
+      "media_url": "https://portage.extension.wisc.edu/files/2017/08/Aug-Sep-2017-Newsletter.pdf#page=4",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Lower-left Entry Tag Details inset, crease and detachable section",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://portage.extension.wisc.edu/files/2017/08/Aug-Sep-2017-Newsletter.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "The entry and claim sections each bear a barcode. The name sits between the two. Folding and tucking are prescribed to hide that name during judging while the class and lot remain readable."
+        }
+      ]
+    },
+    {
+      "record_id": "rosholt-program-3",
+      "artifact_id": "rosholt-program",
+      "title": "Rosholt Fair judging schedule",
+      "creator": "UW–Extension Portage County, publisher",
+      "edition": "August–September 2017",
+      "place": "Rosholt, Wisconsin",
+      "source_form": "Judging program in the exhibitor newsletter",
+      "source_url": "https://portage.extension.wisc.edu/files/2017/08/Aug-Sep-2017-Newsletter.pdf",
+      "media_url": "https://portage.extension.wisc.edu/files/2017/08/Aug-Sep-2017-Newsletter.pdf#page=3",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Framed schedule and Friday judging and Monday release lines",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://portage.extension.wisc.edu/files/2017/08/Aug-Sep-2017-Newsletter.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Bright illustrated fair branding sits over a cream two-column schedule. Underlined dates, time slots and buildings organize the judging and release handoffs separately from the illustration."
+        }
+      ]
+    },
+    {
+      "record_id": "knox-tag-12",
+      "artifact_id": "knox-tag",
+      "title": "Knox County Fair sample entry tag",
+      "creator": "Purdue Extension Knox County, family-guide publisher",
+      "edition": "2019",
+      "place": "Knox County, Indiana",
+      "source_form": "Completed entry tag example and ribbon key",
+      "source_url": "https://extension.purdue.edu/news/county/knox/_docs/Family-Guide-2019.pdf",
+      "media_url": "https://extension.purdue.edu/news/county/knox/_docs/Family-Guide-2019.pdf#page=12",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Upper bordered entry tag and the ribbon glossary below",
+      "resolution": {
+        "width": 1224,
+        "height": 1568
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://extension.purdue.edu/news/county/knox/_docs/Family-Guide-2019.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The ruled card uses a small division field and a prominent printed name field. Below it, text leaders pair blue, red and white ribbon names with that guide’s definitions rather than an ordinal list."
+        }
+      ]
+    },
+    {
+      "record_id": "fortbend-tag-5",
+      "artifact_id": "fortbend-tag",
+      "title": "Fort Bend County Fair Exhibit C sample entry tag",
+      "creator": "The Fair Publishing House, tag imprint. Fort Bend County Fair, rulebook publisher",
+      "edition": "2021 rules, form production date unstated",
+      "place": "Fort Bend County, Texas",
+      "source_form": "Sample static entry tag with claim check",
+      "source_url": "https://cdn.saffire.com/files.ashx?f=2021_4H-FFA-FCCLA_Rules.pdf&rid=FortBend&t=fg",
+      "media_url": "https://cdn.saffire.com/files.ashx?f=2021_4H-FFA-FCCLA_Rules.pdf&rid=FortBend&t=fg#page=5",
+      "media_mime": "application/pdf",
+      "media_item": "Exhibit C",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Upper-right Exhibit C, above and below the perforation",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://cdn.saffire.com/files.ashx?f=2021_4H-FFA-FCCLA_Rules.pdf&rid=FortBend&t=fg",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same five-digit number appears large at the top of the form and again on the claim check. The name and club sit on a folded strip below the main entry lines."
+        }
+      ]
+    },
+    {
+      "record_id": "fortbend-preserves-5",
+      "artifact_id": "fortbend-preserves",
+      "title": "Fort Bend County Fair Exhibit D food preservation tag",
+      "creator": "Fort Bend County Fair, rulebook publisher. Form designer unspecified",
+      "edition": "2021 rules; required starting in 2018",
+      "place": "Fort Bend County, Texas",
+      "source_form": "Supplemental jar label",
+      "source_url": "https://cdn.saffire.com/files.ashx?f=2021_4H-FFA-FCCLA_Rules.pdf&rid=FortBend&t=fg",
+      "media_url": "https://cdn.saffire.com/files.ashx?f=2021_4H-FFA-FCCLA_Rules.pdf&rid=FortBend&t=fg#page=5",
+      "media_mime": "application/pdf",
+      "media_item": "Exhibit D",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Lower-right Exhibit D, product line and paired processing fields",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://cdn.saffire.com/files.ashx?f=2021_4H-FFA-FCCLA_Rules.pdf&rid=FortBend&t=fg",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A second attached paper form identifies the product and includes method and pack fields. The adjacent instruction specifies string attachment to the jar alongside the main fair tag."
+        }
+      ]
+    },
+    {
+      "record_id": "fresno-book-10",
+      "artifact_id": "fresno-book",
+      "title": "Fresno County 4-H Fair agricultural horticulture rules",
+      "creator": "Fresno County 4-H and UC Cooperative Extension, handbook publisher",
+      "edition": "2025 revision",
+      "place": "Fresno County, California",
+      "source_form": "Still exhibit handbook",
+      "source_url": "https://ucanr.edu/sites/default/files/2025-02/408054.pdf",
+      "media_url": "https://ucanr.edu/sites/default/files/2025-02/408054.pdf#page=10",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Department 1017 banner, introductory tag rules and Division C",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://ucanr.edu/sites/default/files/2025-02/408054.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A boxed department title sits above plate-display rules. Bold divisions and class numbers structure two columns; tag text is required to identify the exhibit type and variety."
+        }
+      ]
+    },
+    {
+      "record_id": "aroostook-card-7",
+      "artifact_id": "aroostook-card",
+      "title": "Northern Maine Agricultural Fair junior and senior exhibit card",
+      "creator": "University of Maine Cooperative Extension in Aroostook County, publisher",
+      "edition": "2025",
+      "place": "Presque Isle, Maine",
+      "source_form": "Exhibit card and judging explanation",
+      "source_url": "https://extension.umaine.edu/aroostook/wp-content/uploads/sites/25/2025/07/2025-4-H-Exhibit-Hall-Guidelines-.pdf",
+      "media_url": "https://extension.umaine.edu/aroostook/wp-content/uploads/sites/25/2025/07/2025-4-H-Exhibit-Hall-Guidelines-.pdf#page=7",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Printed page 6, upper-left paired fields and lower ribbon key",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://extension.umaine.edu/aroostook/wp-content/uploads/sites/25/2025/07/2025-4-H-Exhibit-Hall-Guidelines-.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "A division number sits next to its title, and a class number next to its name. A separate text key below the colorful wheel explains that ribbons correspond to meeting a standard."
+        }
+      ]
+    },
+    {
+      "record_id": "bayfield-card-1",
+      "artifact_id": "bayfield-card",
+      "title": "Bayfield County Fair canned fruit and vegetable judging score card",
+      "creator": "Bayfield County Fair, publisher of judging materials. Form maker and date unspecified",
+      "edition": "Undated edition linked at review",
+      "place": "Bayfield County, Wisconsin",
+      "source_form": "Six-up judging rubric",
+      "source_url": "https://www.bayfieldcounty.wi.gov/266/Judging-Guidelines",
+      "media_url": "https://www.bayfieldcounty.wi.gov/DocumentCenter/View/20498/Canned-Fruits-and-Vegetables#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "First score card, available and awarded columns with total rule",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.bayfieldcounty.wi.gov/266/Judging-Guidelines",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Six identical cards share a sheet. Prominent vertical rules separate fixed weights from the blank awarded values; the total row has an extra horizontal rule."
+        }
+      ]
+    },
+    {
+      "record_id": "south-dakota-book-2024",
+      "artifact_id": "south-dakota-book",
+      "title": "South Dakota State Fair horticulture exhibitor handbook",
+      "creator": "South Dakota State Fair, publisher",
+      "edition": "2024",
+      "place": "Huron, South Dakota",
+      "source_form": "Horticulture premium book",
+      "source_url": "https://www.sdstatefair.com/assets/docs/uploads/2024-books/2024-horticulture-exhibitor-book.pdf",
+      "media_url": "https://www.sdstatefair.com/assets/docs/uploads/2024-books/2024-horticulture-exhibitor-book.pdf#page=25",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Division 16 second bullet and red-headed class table",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.sdstatefair.com/assets/docs/uploads/2024-books/2024-horticulture-exhibitor-book.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A red division heading and alternating class rows tie each produce class to a length or weight key. The second bullet places the variety name on the entry tag."
+        }
+      ]
+    },
+    {
+      "record_id": "south-dakota-book-2025",
+      "artifact_id": "south-dakota-book",
+      "title": "South Dakota State Fair horticulture exhibitor handbook",
+      "creator": "South Dakota State Fair, publisher",
+      "edition": "2025 edition of the same handbook series",
+      "place": "Huron, South Dakota",
+      "source_form": "Revised horticulture premium book",
+      "source_url": "https://www.sdstatefair.com/assets/docs/uploads/2025-books/2025-horticulture-exhibitor-book.pdf",
+      "media_url": "https://www.sdstatefair.com/assets/docs/uploads/2025-books/2025-horticulture-exhibitor-book.pdf#page=25",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "duplicate_of": "south-dakota-book-2024",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Division 16 second bullet and its class table",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.sdstatefair.com/assets/docs/uploads/2025-books/2025-horticulture-exhibitor-book.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The revised table retains the same numbered hierarchy and adds an other class. The second bullet now assigns the variety name to online entry."
+        }
+      ]
+    },
+    {
+      "record_id": "south-dakota-book-program",
+      "artifact_id": "south-dakota-book",
+      "title": "South Dakota State Fair horticulture exhibitor handbook",
+      "creator": "South Dakota State Fair, publisher",
+      "edition": "2024",
+      "place": "Huron, South Dakota",
+      "source_form": "Horticulture program view inside the premium book",
+      "source_url": "https://www.sdstatefair.com/assets/docs/uploads/2024-books/2024-horticulture-exhibitor-book.pdf",
+      "media_url": "https://www.sdstatefair.com/assets/docs/uploads/2024-books/2024-horticulture-exhibitor-book.pdf#page=29",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "duplicate_of": "south-dakota-book-2024",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Ruled schedule, shaded 4 PM live judging row",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.sdstatefair.com/assets/docs/uploads/2024-books/2024-horticulture-exhibitor-book.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "One row pairs which divisions are judged, the building, time and the provision for oral reasons for placings. Neighboring rows are demonstrations rather than judging tasks."
+        }
+      ]
+    },
+    {
+      "record_id": "north-carolina-program-1",
+      "artifact_id": "north-carolina-program",
+      "title": "North Carolina State Fair general entries judging schedule",
+      "creator": "N.C. Department of Agriculture & Consumer Services, publisher",
+      "edition": "2025",
+      "place": "Raleigh, North Carolina",
+      "source_form": "General entries program",
+      "source_url": "https://www.ncagr.gov/nc-state-fair/2025-nc-state-fair-judging-schedule/open",
+      "media_url": "https://www.ncagr.gov/nc-state-fair/2025-nc-state-fair-judging-schedule/open#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Printed page 18, Fruits, Vegetables & Nuts section",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.ncagr.gov/nc-state-fair/2025-nc-state-fair-judging-schedule/open",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "A bold category separates the weigh-off from other produce judging. Dot leaders link each contest to its own date and time even though both use the same exhibition center."
+        }
+      ]
+    },
+    {
+      "record_id": "minnesota-book-3",
+      "artifact_id": "minnesota-book",
+      "title": "Minnesota State Fair Vegetable & Potato Rules and Premiums",
+      "creator": "Minnesota State Fair Competition Department, publisher",
+      "edition": "2026 edition, revision dated April 14",
+      "place": "Falcon Heights, Minnesota",
+      "source_form": "Vegetable and potato premium book",
+      "source_url": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "media_url": "https://assets.mnstatefair.org/pdf/competition/26-ahb-vegpot-pb.pdf#page=3",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Rule 6 and the five criteria blocks beneath it",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Leaders connect criterion labels to right-aligned point allowances. Each total is ruled off, while different exhibit types get different allocations. Rule 6 specifies uniform pins and variety labels."
+        }
+      ]
+    },
+    {
+      "record_id": "minnesota-book-2",
+      "artifact_id": "minnesota-book",
+      "title": "Minnesota State Fair Vegetable & Potato Rules and Premiums",
+      "creator": "Minnesota State Fair Competition Department, publisher",
+      "edition": "2026 edition, revision dated April 14",
+      "place": "Falcon Heights, Minnesota",
+      "source_form": "Earlier page of the same premium book",
+      "source_url": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "media_url": "https://assets.mnstatefair.org/pdf/competition/26-ahb-vegpot-pb.pdf#page=2",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "duplicate_of": "minnesota-book-3",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Rules 4 and 5, exhibit return and potato labeling",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Bold nested headings distinguish limited exhibit return from food-safety disposal and from the potato variety label requirements."
+        }
+      ]
+    },
+    {
+      "record_id": "minnesota-entry-1",
+      "artifact_id": "minnesota-entry",
+      "title": "Minnesota State Fair static entry instructions",
+      "creator": "Minnesota State Fair Competition Department, publisher",
+      "edition": "Undated page linked for the 2026 vegetable and potato program",
+      "place": "Falcon Heights, Minnesota",
+      "source_form": "Registration instructions with example portal state",
+      "source_url": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "media_url": "https://assets.mnstatefair.org/pdf/competition/static-entry-instructions.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Steps 4 and 8–11 in the instruction sheet",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial"
+          ],
+          "observation": "A blue selected example profile illustrates the identity step. Much farther down, a numbered sequence explicitly expands departments to subdivisions and classes before the user can select an entry."
+        }
+      ]
+    },
+    {
+      "record_id": "minnesota-pumpkin-results-1",
+      "artifact_id": "minnesota-pumpkin-results",
+      "title": "Minnesota State Fair Giant Pumpkin Contest results",
+      "creator": "Minnesota State Fair Competition Department, publisher",
+      "edition": "August 23, 2025",
+      "place": "Falcon Heights, Minnesota",
+      "source_form": "Public weigh-off results",
+      "source_url": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "media_url": "https://assets.mnstatefair.org/pdf/competition/25-ahb-giant-pumpkin-rs.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Youth and adult divisions, place and pumpkin weight columns",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Each division uses its own ranked rows and repeats a weight column labeled in pounds. The standings are readable in black and white without any ribbon artwork."
+        }
+      ]
+    },
+    {
+      "record_id": "minnesota-vegetable-results-1",
+      "artifact_id": "minnesota-vegetable-results",
+      "title": "Minnesota State Fair Vegetable Crops Group One results",
+      "creator": "Minnesota State Fair Competition Department, publisher",
+      "edition": "September 3, 2026",
+      "place": "Falcon Heights, Minnesota",
+      "source_form": "Public class results report",
+      "source_url": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "media_url": "https://assets.mnstatefair.org/pdf/competition/26-ahb-veg-1-rs.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "First two bean classes, horizontal class rules and right-hand totals",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.mnstatefair.org/competitions/ag-hort-bee/vegetable-and-potato",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Horizontal separators group the numbered class title, entry count and ranked rows. Each row starts with place; the shown public report omits criterion scores."
+        }
+      ]
+    },
+    {
+      "record_id": "scott-book-1",
+      "artifact_id": "scott-book",
+      "title": "Scott County Fair 4-H horticulture judging",
+      "creator": "Iowa State University Extension and Outreach Scott County, publisher",
+      "edition": "July 27, 2025 judging edition",
+      "place": "Scott County, Iowa",
+      "source_form": "Horticulture rules and judging program",
+      "source_url": "https://www.extension.iastate.edu/scott/files/documents/9%20Horticulture.pdf",
+      "media_url": "https://www.extension.iastate.edu/scott/files/documents/9%20Horticulture.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Top date and time and special rules 6–8, followed by fruits and vegetables",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.extension.iastate.edu/scott/files/documents/9%20Horticulture.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Yellow emphasis marks deadline and rule changes; plate and tag information is specified separately. Rules divide entries into numbered specimen and display classes, with specimen counts grouped below."
+        }
+      ]
+    },
+    {
+      "record_id": "jones-book-53",
+      "artifact_id": "jones-book",
+      "title": "Jones County 4-H and FFA horticulture premium book",
+      "creator": "Iowa State University Extension and Outreach Jones County, publisher",
+      "edition": "2025",
+      "place": "Monticello, Iowa",
+      "source_form": "Horticulture rulebook section",
+      "source_url": "https://www.extension.iastate.edu/jones/files/documents/Premium%20Book%202025_Final%20for%20Print_0.pdf",
+      "media_url": "https://www.extension.iastate.edu/jones/files/documents/Premium%20Book%202025_Final%20for%20Print_0.pdf#page=53",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Section I, guidelines 6 and 12–13",
+      "resolution": {
+        "width": 792,
+        "height": 1224
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.extension.iastate.edu/jones/files/documents/Premium%20Book%202025_Final%20for%20Print_0.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A black swallowtail banner marks the department, while numbered rules describe which fields are required on the tag, which details travel separately on an evaluation report, and the ribbon grades needed for class champion eligibility."
+        }
+      ]
+    },
+    {
+      "record_id": "southern-iowa-book-50",
+      "artifact_id": "southern-iowa-book",
+      "title": "Southern Iowa Fair 4-H horticulture judging rules",
+      "creator": "Iowa State University Extension and Outreach Mahaska County, publisher",
+      "edition": "2025",
+      "place": "Oskaloosa, Iowa",
+      "source_form": "Fair book horticulture section",
+      "source_url": "https://www.extension.iastate.edu/mahaska/files/documents/Completed%202025%20Fair%20Book.pdf",
+      "media_url": "https://www.extension.iastate.edu/mahaska/files/documents/Completed%202025%20Fair%20Book.pdf#page=50",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Top judging grid, rules 1, 3 and 4, and the plate, tray and booth classes",
+      "resolution": {
+        "width": 792,
+        "height": 1224
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.extension.iastate.edu/mahaska/files/documents/Completed%202025%20Fair%20Book.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A small ruled schedule precedes a numbered rule list and class headings. Entry tag and goal card are distinct documents, and missing variety identification affects ribbon placement."
+        }
+      ]
+    },
+    {
+      "record_id": "southern-iowa-tips-1",
+      "artifact_id": "southern-iowa-tips",
+      "title": "Southern Iowa Fair 4-H horticulture judging tips",
+      "creator": "Iowa State University Extension and Outreach Mahaska County, publisher",
+      "edition": "2021",
+      "place": "Oskaloosa, Iowa",
+      "source_form": "Exhibitor handout",
+      "source_url": "https://www.extension.iastate.edu/mahaska/files/documents/4H%20Horticulture%20Judging%20Tips%202021.pdf",
+      "media_url": "https://www.extension.iastate.edu/mahaska/files/documents/4H%20Horticulture%20Judging%20Tips%202021.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Lower half, specimen-label paragraph and pickup instructions",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.extension.iastate.edu/mahaska/files/documents/4H%20Horticulture%20Judging%20Tips%202021.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A long-form handout explains that the Class 1 tag alone may name the variety, while Classes 2 and 3 need separate vegetable labels. Below that rule is a separate pickup block."
+        }
+      ]
+    },
+    {
+      "record_id": "south-dakota-extension-3",
+      "artifact_id": "south-dakota-extension",
+      "title": "Preparing Horticultural Exhibits for South Dakota State Fair",
+      "creator": "David Graper, horticulture specialist and author. SDSU Extension, publisher",
+      "edition": "June 2019",
+      "place": "South Dakota",
+      "source_form": "Illustrated judging reference",
+      "source_url": "https://extension.sdstate.edu/sites/default/files/2019-06/P-00120.pdf",
+      "media_url": "https://extension.sdstate.edu/sites/default/files/2019-06/P-00120.pdf#page=3",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left-column variety rule and plated corn image",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://extension.sdstate.edu/sites/default/files/2019-06/P-00120.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "The PDF credits the South Dakota Board of Regents for copyright. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Bolder opening phrases index instructions; the photographed white plate isolates three ears. The text says the variety label helps viewers identify the exhibit as well as affecting judging."
+        }
+      ]
+    },
+    {
+      "record_id": "south-dakota-extension-5",
+      "artifact_id": "south-dakota-extension",
+      "title": "Preparing Horticultural Exhibits for South Dakota State Fair",
+      "creator": "David Graper, horticulture specialist and author. SDSU Extension, publisher",
+      "edition": "June 2019",
+      "place": "South Dakota",
+      "source_form": "Plate comparison view in the same judging reference",
+      "source_url": "https://extension.sdstate.edu/sites/default/files/2019-06/P-00120.pdf",
+      "media_url": "https://extension.sdstate.edu/sites/default/files/2019-06/P-00120.pdf#page=5",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "duplicate_of": "south-dakota-extension-3",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Captioned broccoli, cabbage and carrot plate photographs",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://extension.sdstate.edu/sites/default/files/2019-06/P-00120.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "The PDF credits the South Dakota Board of Regents for copyright. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same white plate and dark background make one broccoli, one cabbage or three parallel carrots comparable to the quantities specified in their captions and criteria."
+        }
+      ]
+    },
+    {
+      "record_id": "meadowlark-label-1",
+      "artifact_id": "meadowlark-label",
+      "title": "Meadowlark District static fair exhibit labels",
+      "creator": "K-State Research and Extension Meadowlark District, publisher",
+      "edition": "Undated edition published at review",
+      "place": "Northeastern Kansas",
+      "source_form": "Printable sheet of static exhibit labels",
+      "source_url": "https://www.meadowlark.k-state.edu/4-h/fair_resources.html",
+      "media_url": "https://www.meadowlark.k-state.edu/docs/4h/fair-forms-for-all-offices/fair%20static%20exhibit%20labels.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Upper left label and repeated three-column printing grid",
+      "resolution": {
+        "width": 1224,
+        "height": 1584
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual reproduction credit unstated.",
+      "rights_source": "https://www.meadowlark.k-state.edu/4-h/fair_resources.html",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "shape"
+          ],
+          "observation": "Thirty repeated blocks put class number above description, separate from name and district. The face uses serif text and simple write-in rules without ornament."
+        }
+      ]
+    },
+    {
+      "record_id": "iowa-corn-display-2016",
+      "artifact_id": "iowa-corn-display",
+      "title": "Prize corncobs at the Iowa State Fair 4-H pavilion",
+      "creator": "Carol M. Highsmith, photographer. Library of Congress, reproduction",
+      "edition": "August 11, 2016",
+      "place": "Des Moines, Iowa",
+      "source_form": "Color photograph of the corn display",
+      "source_url": "https://hdl.loc.gov/loc.pnp/highsm.39511",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/39500/39511v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Foreground yellow Farm Crops placard, green trays and upper pinned tags",
+      "resolution": {
+        "width": 1024,
+        "height": 803
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Library of Congress, Prints and Photographs Division. Digital reproduction of cataloged photograph.",
+      "rights_source": "https://hdl.loc.gov/loc.pnp/highsm.39511",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "A freestanding yellow class placard names a whole tray group. Smaller tags and colored ribbons mark individual displays on the trays. Repeated trays and cobs create a strong comparison grid."
+        }
+      ]
+    },
+    {
+      "record_id": "iowa-corn-display-wide",
+      "artifact_id": "iowa-corn-display",
+      "title": "Prize corncobs at the Iowa State Fair 4-H pavilion",
+      "creator": "Carol M. Highsmith, photographer. Library of Congress, reproduction",
+      "edition": "August 11, 2016",
+      "place": "Des Moines, Iowa",
+      "source_form": "Second view of the same corn display register",
+      "source_url": "https://loc.gov/pictures/resource/highsm.39509/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/39500/39509v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "iowa-corn-display-2016",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Foreground pair of yellow popcorn placards, then red, white and blue marks on trays",
+      "resolution": {
+        "width": 1024,
+        "height": 683
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Library of Congress, Prints and Photographs Division. Digital reproduction of cataloged photograph.",
+      "rights_source": "https://loc.gov/pictures/resource/highsm.39509/",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The wider view of the same wall racks and adjacent green trays adds two popcorn class placards and more room context. Counted with the 39511 view."
+        }
+      ]
+    },
+    {
+      "record_id": "pie-town-produce-photo",
+      "artifact_id": "pie-town-produce",
+      "title": "Exhibit of crops and vegetables at the Pie Town fair",
+      "creator": "Russell Lee, photographer. Library of Congress FSA/OWI collection, reproduction",
+      "edition": "October 1940, creator metadata",
+      "place": "Pie Town, New Mexico",
+      "source_form": "Digitized color transparency",
+      "source_url": "https://www.loc.gov/resource/fsac.1a34164/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34100/1a34164v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Foreground squash stems and rear corn grouping",
+      "resolution": {
+        "width": 794,
+        "height": 1024
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Library of Congress, Prints and Photographs Division. Digital reproduction of cataloged photograph.",
+      "rights_source": "https://www.loc.gov/resource/fsac.1a34164/",
+      "rights_checked": "2026-12-08",
+      "handling": "Library of Congress advisory states no known restrictions. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Pale slips tied to individual squash stems remain separate from long colored ribbons. Both sit directly beside the produce on wooden display boards. Slips are too small to transcribe."
+        }
+      ]
+    },
+    {
+      "record_id": "delta-ribbons-photo",
+      "artifact_id": "delta-ribbons",
+      "title": "Delta County Fair premium ribbons",
+      "creator": "Russell Lee, photographer. Library of Congress FSA/OWI collection, reproduction",
+      "edition": "October 1940",
+      "place": "Delta County, Colorado",
+      "source_form": "Digitized color slide",
+      "source_url": "https://www.loc.gov/pictures/item/2017877612/",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34200/1a34201v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Two ribbons centered in the photograph",
+      "resolution": {
+        "width": 703,
+        "height": 1024
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Library of Congress, Prints and Photographs Division. Digital reproduction of cataloged photograph.",
+      "rights_source": "https://www.loc.gov/pictures/item/2017877612/",
+      "rights_checked": "2026-12-08",
+      "handling": "Library of Congress advisory states no known restrictions. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "Dark blue and red ribbons carry printed premium terms, a circular device, the county fair name and place. The blue ribbon visibly reads first premium; no broader color rule follows from the photograph."
+        }
+      ]
+    },
+    {
+      "record_id": "casa-grande-preserves-photo",
+      "artifact_id": "casa-grande-preserves",
+      "title": "Prize-winning preserves from a state fair, Pinal County",
+      "creator": "Russell Lee, photographer. Library of Congress FSA/OWI collection, reproduction",
+      "edition": "May 1940",
+      "place": "Pinal County, Arizona, photograph location",
+      "source_form": "Digitized black-and-white negative",
+      "source_url": "https://hdl.loc.gov/loc.pnp/fsa.8b24961",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b24000/8b24900/8b24961v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Two upper jars and their attached strips",
+      "resolution": {
+        "width": 787,
+        "height": 1024
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Library of Congress, Prints and Photographs Division. Digital reproduction of cataloged photograph.",
+      "rights_source": "https://hdl.loc.gov/loc.pnp/fsa.8b24961",
+      "rights_checked": "2026-12-08",
+      "handling": "Library of Congress advisory states no known restrictions. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A short strip bearing prize lettering hangs against one jar below its lid; multiple strips wrap around the other lid. The photo shows attachment independently of color, which the negative cannot recover."
+        }
+      ]
+    },
+    {
+      "record_id": "douglas-display-photo",
+      "artifact_id": "douglas-display",
+      "title": "Douglas County exhibit at the Minnesota State Fair",
+      "creator": "Photographer unspecified. Douglas County Historical Society, reproduction",
+      "edition": "1926, date lettered on photograph",
+      "place": "Minnesota State Fair, Minnesota",
+      "source_form": "Watermarked digital reproduction of monochrome booth photograph",
+      "source_url": "https://dchsmn.org/2022/08/30/historic-photo-douglas-countys-1926-exhibit-at-the-minnesota-state-fair/",
+      "media_url": "https://dchsmn.org/wp-content/uploads/2022/08/1926-Douglas-at-the-State-Fair-WM-scaled-1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Rear cornucopia and name, tiers of produce and award at the front",
+      "resolution": {
+        "width": 2560,
+        "height": 2020
+      },
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Douglas County Historical Society, watermarked scan.",
+      "rights_source": "https://dchsmn.org/2022/08/30/historic-photo-douglas-countys-1926-exhibit-at-the-minnesota-state-fair/",
+      "rights_checked": "2026-12-08",
+      "handling": "Specific reuse permission was not sought. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A large cornucopia sits behind tiered produce tables and the county name. An award is fixed to the front pedestal, so the collective exhibit is the unit marked at the public face."
+        }
+      ]
+    },
+    {
+      "record_id": "standing-rock-scan",
+      "artifact_id": "standing-rock-display",
+      "title": "Vegetable exhibit at Standing Rock Fair",
+      "creator": "Photographer unspecified. State Historical Society of North Dakota, reproduction",
+      "edition": "Photo date unspecified",
+      "place": "Fort Yates, North Dakota",
+      "source_url": "https://www.history.nd.gov/exhibits/gardening/fairs2.html",
+      "media_url": "https://www.history.nd.gov/exhibits/gardening/images/1952-0577-Vegetable-exhibit-Standing-Rock-Fair-Fort-Yates-ND.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "locator": "State Historical Society of North Dakota 1952-0577. Full 350 × 272 px image.",
+      "resolution": {
+        "width": 350,
+        "height": 272
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "Reference only. The complete institutional web image shows broad arrangement but cannot resolve labels. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Produce extends in rows across a sloping display and additional specimens hang above. Front-edge details cannot support analysis of tags."
+        }
+      ]
+    },
+    {
+      "record_id": "bayfield-guide-4",
+      "artifact_id": "bayfield-guide",
+      "title": "Exhibiting and Judging Vegetables",
+      "creator": "University of Wisconsin Extension publication linked by Bayfield County Fair",
+      "edition": "Archive edition undated",
+      "source_url": "https://www.bayfieldcounty.wi.gov/266/Judging-Guidelines",
+      "media_url": "https://www.bayfieldcounty.wi.gov/DocumentCenter/View/475#page=4",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "locator": "PDF pages 1 and 4. Many headings render as missing font glyphs.",
+      "downloaded": true,
+      "generated": false,
+      "handling": "Context only. Partially illegible rendering. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "A two-column preparation guide uses large produce illustrations, but the individual specimen headings do not render legibly in this copy."
+        }
+      ]
+    },
+    {
+      "record_id": "florida-record-lead",
+      "artifact_id": "florida-vegetable-display",
+      "title": "Manatee County vegetable exhibit at the Florida State Fair",
+      "creator": "Karl E. Holland, photographer. Florida Memory, collection publisher",
+      "edition": "February 1963",
+      "place": "Tampa, Florida",
+      "source_url": "https://www.floridamemory.com/items/show/80810",
+      "media_url": "https://www.floridamemory.com/fpc/commerce/C621003.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Archive metadata inspected; advertised free image did not resolve in this pass. Larger paid scans were outside the collection scope. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    },
+    {
+      "record_id": "pueblo-stereograph-lead",
+      "artifact_id": "pueblo-display",
+      "title": "Vegetable and grain display, state fair, Pueblo, Colo.",
+      "creator": "Keystone View Company, publisher. Library of Congress, collection publisher",
+      "edition": "Circa 1919",
+      "place": "Pueblo, Colorado",
+      "source_url": "https://www.loc.gov/item/2018655004/",
+      "media_url": "https://www.loc.gov/resource/stereo.1s11071/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Item catalog metadata verified. Direct-image attempt did not resolve; excluded from the inspected corpus. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    },
+    {
+      "record_id": "rhs-schedule-lead",
+      "artifact_id": "rhs-show-schedule",
+      "title": "RHS Fruit and Vegetable Show Schedule",
+      "creator": "Royal Horticultural Society, publisher",
+      "edition": "File circulated 2025",
+      "source_url": "https://www.rhs.org.uk/shows-events/pdf/horticultural-competitions/fruit-and-vegetable-show-schedule.pdf",
+      "media_url": "https://www.rhs.org.uk/shows-events/pdf/horticultural-competitions/fruit-and-vegetable-show-schedule.pdf#page=6",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Text-index discovery for adjacent UK practice. The original layout was unavailable in this pass. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    },
+    {
+      "record_id": "carolina-book-lead",
+      "artifact_id": "carolina-book",
+      "title": "North Carolina State Fair Vegetable, Fruits & Nuts premium book",
+      "creator": "N.C. Department of Agriculture & Consumer Services, publisher",
+      "edition": "2025 listing",
+      "source_url": "https://www.ncagr.gov/ncsf-24-veg-premium-book/open#page=14",
+      "media_url": "https://www.ncagr.gov/ncsf-24-veg-premium-book/open#page=14",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Indexed source identified. The linked media could not be retrieved in this pass. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    },
+    {
+      "record_id": "carolina-results-lead",
+      "artifact_id": "carolina-results",
+      "title": "North Carolina State Fair Vegetables, Fruits, and Nuts results",
+      "creator": "N.C. Department of Agriculture & Consumer Services, publisher",
+      "edition": "2025",
+      "source_url": "https://www.ncagr.gov/ncsf-vegetable-results/open#page=35",
+      "media_url": "https://www.ncagr.gov/ncsf-vegetable-results/open#page=35",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Indexed source identified. The linked media could not be retrieved in this pass. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    },
+    {
+      "record_id": "hancock-lead",
+      "artifact_id": "hancock",
+      "title": "4-H at the Fair guide",
+      "creator": "University of Maine Cooperative Extension in Hancock County, publisher",
+      "edition": "2021",
+      "source_url": "https://extension.umaine.edu/hancock/wp-content/uploads/sites/29/2021/07/2021-Final-2.pdf#page=15",
+      "media_url": "https://extension.umaine.edu/hancock/wp-content/uploads/sites/29/2021/07/2021-Final-2.pdf#page=15",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Indexed source identified. The linked media could not be retrieved in this pass. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    },
+    {
+      "record_id": "rhs-entry-lead",
+      "artifact_id": "rhs-entry",
+      "title": "RHS Autumn Fruit and Vegetable Competition entry form",
+      "creator": "Royal Horticultural Society, publisher",
+      "edition": "Date unconfirmed",
+      "source_url": "https://www.rhs.org.uk/shows-events/pdf/horticultural-competitions/autumn-fruit-and-veg-application.pdf#page=1",
+      "media_url": "https://www.rhs.org.uk/shows-events/pdf/horticultural-competitions/autumn-fruit-and-veg-application.pdf#page=1",
+      "media_mime": "application/pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Indexed source identified. The linked media could not be retrieved in this pass. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    },
+    {
+      "record_id": "sherburne-lead",
+      "artifact_id": "sherburne",
+      "title": "Prize winners at Sherburne County fair, corn exhibit",
+      "creator": "Samuel L. Rank, photographer. Library of Congress, archive",
+      "edition": "1916",
+      "source_url": "https://hdl.loc.gov/loc.pnp/cph.3a46729",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a46000/3a46700/3a46729v.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "handling": "Indexed source identified. The linked media could not be retrieved in this pass. Link and analyze only in this project. No embedded display, publication crop, offered download or production reuse."
+    }
+  ]
+}
