@@ -1,0 +1,2207 @@
+{
+  "media": [
+    {
+      "record_id": "am-peacock-view",
+      "artifact_id": "am-peacock",
+      "title": "Harmony in Blue and Gold: The Peacock Room",
+      "creator": "Thomas Jeckyll, architect and shelving designer; James McNeill Whistler, decorative scheme",
+      "work_date_and_place": "1876–77; London, England",
+      "work_medium_and_collection": "Oil paint and gold leaf on canvas, leather, mosaic tile, glass and wood; Freer installation, Smithsonian National Museum of Asian Art, F1904.61",
+      "source_url": "https://asia.si.edu/interactives/symbols/peacock/harmony-in-blue-and-gold-the-peacock-room/index.html",
+      "media_url": "https://asia.si.edu/interactives/symbols/assets/Architectural%20Element-38eb416d.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 940,
+        "height": 940
+      },
+      "inspected_raster": {
+        "width": 940,
+        "height": 940
+      },
+      "view_locator": "South wall with the adjoining shelves and ceiling",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Fine gilded shelves divide the side collections into repeated cells. On the broad blue-green panel the two birds face off at unequal scales above the rail, and their scattered marks give way to tighter patterns on the lower panels and ceiling. The current display is a reinstallation."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Smithsonian National Museum of Asian Art, gift of Charles Lang Freer; photography credit unlisted on the symbol study. Collection record marks CC0. Image-specific clearance on the symbol-study reproduction unconfirmed.",
+      "rights_source_url": "https://collections.si.edu/search/detail/edanmdm:fsg_F1904.61",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "38eb416d376ff8331c4a35d5ee8181af95ddedcf7493bb9cab5f183dd32a5edd"
+    },
+    {
+      "record_id": "am-peacock-alt-view",
+      "artifact_id": "am-peacock",
+      "title": "Harmony in Blue and Gold: The Peacock Room, north wall during conservation",
+      "creator": "Thomas Jeckyll, architect and shelving designer; James McNeill Whistler, decorative scheme",
+      "work_date_and_place": "1876–77; London, England",
+      "work_medium_and_collection": "Black-and-white photograph of 1940s treatment, Smithsonian National Museum of Asian Art",
+      "source_url": "https://asia-archive.si.edu/conserving-the-peacock-room/",
+      "media_url": "https://asia-archive.si.edu/wp-content/uploads/2022/05/During-Finlayson-restoration.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 438,
+        "height": 355
+      },
+      "inspected_raster": {
+        "width": 438,
+        "height": 355
+      },
+      "view_locator": "Opposite wall, installed fireplace and shelving removed for treatment",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Vertical divisions and the fireplace remain apparent with lattice units removed. The image records one conservation state of the same interior; it cannot substantiate color or original porcelain placement."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Smithsonian National Museum of Asian Art hosts the photograph. Photographer and reuse terms for the 1940s treatment image unconfirmed.",
+      "rights_source_url": "https://asia-archive.si.edu/conserving-the-peacock-room/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "6f0b2cac30591aed7088b1ab118356bffd9e7da39a3053a7236f88e6188ce718",
+      "duplicate_of": "am-peacock-view"
+    },
+    {
+      "record_id": "am-worsham-view",
+      "artifact_id": "am-worsham",
+      "title": "Worsham-Rockefeller Dressing Room",
+      "creator": "George A. Schastey & Co., designers and makers; Arabella Worsham, patron",
+      "work_date_and_place": "1881–82; New York City, United States",
+      "work_medium_and_collection": "Satinwood, purpleheart, mother-of-pearl, silver-plated brass, mirrored glass, marble and reproduction upholstery; Met reinstallation, 2009.226.18",
+      "source_url": "https://www.metmuseum.org/ru/perspectives/old-new-york",
+      "media_url": "https://cdn.sanity.io/images/cctd4ker/production/46ff78a6993cfa92200558ec8198d050eb291525-1350x1080.jpg?auto=format&fit=max&q=75&w=3840",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1350,
+        "height": 1080
+      },
+      "inspected_raster": {
+        "width": 1350,
+        "height": 1080
+      },
+      "view_locator": "Door, mirror, frieze and wall filling",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A broad frieze of figures and swags reads above a much smaller repeating wall filling; warm wooden surrounds interrupt both with doorway, mirror and storage. The museum documents the room-specific motifs in the marquetry; the overview cannot resolve every individual motif."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "The Met hosts the installation image. Photographer and image-specific reuse terms unconfirmed.",
+      "rights_source_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "a99462c72b14692f4723bfec152e4fac2d1c8370c47fc1d457e49a90329fc767"
+    },
+    {
+      "record_id": "am-leighton-view",
+      "artifact_id": "am-leighton",
+      "title": "The Arab Hall, Leighton House",
+      "creator": "George Aitchison, architect; Frederic Leighton, patron and collaborator; William De Morgan, tile repairs and replacements; Walter Crane, mosaic frieze design",
+      "work_date_and_place": "1877–81; London, England",
+      "work_medium_and_collection": "Tiles, wood screens, mosaic, gilding and architectural materials; present museum interior, RBKC Museums",
+      "source_url": "https://www.rbkc.gov.uk/museums/arab-hall-leighton-house",
+      "media_url": "https://www.rbkc.gov.uk/museums/sites/museums/files/inline-images/Leighton%20House.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 6840,
+        "height": 4560
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 933
+      },
+      "view_locator": "Corner between tile fields, low dark perimeter and continuous gold frieze",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The gold-toned frieze crosses a corner above two separate blue-and-white tile fields. Pale columns and dark wood screen frames distinguish one panel from the next. Inscriptions and collected tile panels are legible as distinct parts of the interior, with culturally specific provenance documented separately by the museum."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Royal Borough of Kensington and Chelsea hosts this room photograph. Photographer and image-specific publication terms unconfirmed.",
+      "rights_source_url": "https://www.rbkc.gov.uk/museums/arab-hall-leighton-house",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "053a512713d602088bcfc12563aa7e7b9fdaa36745c4714b4c971813980b4db6"
+    },
+    {
+      "record_id": "am-sambourne-view",
+      "artifact_id": "am-sambourne",
+      "title": "Entrance hall and staircase, Sambourne House",
+      "creator": "Linley Sambourne, principal decorator and collector; Sambourne household",
+      "work_date_and_place": "From 1875; London, England",
+      "work_medium_and_collection": "Wallpaper, framed prints, woodwork and patterned floor; present museum interior, RBKC Museums; photograph Kevin Moran",
+      "source_url": "https://www.rbkc.gov.uk/museums/filming-and-photo-shoots-sambourne-house",
+      "media_url": "https://www.rbkc.gov.uk/museums/sites/museums/files/2022-04/18-ST-Interiors-Kevin-Moran-Photography.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2073,
+        "height": 3000
+      },
+      "inspected_raster": {
+        "width": 967,
+        "height": 1400
+      },
+      "view_locator": "Entrance hall looking toward stair",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A densely hung corridor keeps the wall repeat finer than the framed prints, with a projecting dark cornice around the pale ceiling. The broad patterned floor leads the eye toward the stairs. High object density coexists with distinct bands and functions."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Photograph credited to Kevin Moran, hosted by the Royal Borough of Kensington and Chelsea. Image-specific publication terms unconfirmed.",
+      "rights_source_url": "https://www.rbkc.gov.uk/museums/filming-and-photo-shoots-sambourne-house",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "3e22a98e01e7e6db69fecd4e89f262c5c3ef6698cb44d3018299227f79b7a28b"
+    },
+    {
+      "record_id": "am-twain-view",
+      "artifact_id": "am-twain",
+      "title": "Drawing room, Mark Twain House",
+      "creator": "Louis C. Tiffany & Co., Associated Artists, decorators; the Clemens household, patrons",
+      "work_date_and_place": "1881 redecoration; Hartford, Connecticut, United States",
+      "work_medium_and_collection": "Decorative wall and ceiling stenciling; present museum interior, Mark Twain House & Museum",
+      "source_url": "https://marktwainhouse.org/rooms/",
+      "media_url": "https://marktwainhouse.org/wp-content/uploads/2020/07/Drawing-Room-scaled.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1440,
+        "height": 934
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 908
+      },
+      "view_locator": "Wall panel around framed painting and adjoining bay",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A broad pale repeat supports a dark rectangular painting and a separate pianoforte across the bay. Ceiling and wall patterns carry related marks, with fine borders following changes in plane. The light ivory and rose treatment supplies an alternative to a dark salon palette."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "The Mark Twain House & Museum hosts the interior photograph. Photographer and image-specific publication terms unconfirmed.",
+      "rights_source_url": "https://marktwainhouse.org/rooms/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "f951bddc5e80dcc99e0d7c6a5fbfa51d4ad48aa0dac4310eb96c738d31acf903"
+    },
+    {
+      "record_id": "am-twain-hall-view",
+      "artifact_id": "am-twain-hall",
+      "title": "Front hall, Mark Twain House",
+      "creator": "Louis C. Tiffany & Co., Associated Artists, decorators; the Clemens household, patrons",
+      "work_date_and_place": "1881 redecoration; Hartford, Connecticut, United States",
+      "work_medium_and_collection": "Painted and silver-stenciled walls, ceiling and woodwork; present museum interior, Mark Twain House & Museum",
+      "source_url": "https://marktwainhouse.org/rooms/",
+      "media_url": "https://marktwainhouse.org/wp-content/uploads/2020/07/Front-Hall-scaled.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1440,
+        "height": 960
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 933
+      },
+      "view_locator": "Wainscot beside stairs, plain wall above and underside of stairs",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Silver-toned lozenges and crosses read across the low panels beneath a much calmer red wall. Dense pattern returns across the stair underside, with wood edges maintaining the route around the entrance and stairs."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "The Mark Twain House & Museum hosts the interior photograph. Photographer and image-specific publication terms unconfirmed.",
+      "rights_source_url": "https://marktwainhouse.org/rooms/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "6a0e9f1da7e553510a68d5158fdef3467bcede17678ff0a53a28741e53a431e5"
+    },
+    {
+      "record_id": "am-morris-room-view",
+      "artifact_id": "am-morris-room",
+      "title": "Green Dining Room (Morris Room), South Kensington Museum",
+      "creator": "Morris, Marshall, Faulkner & Co.; William Morris and Philip Webb, decorative design; Edward Burne-Jones, figures for stained glass",
+      "work_date_and_place": "Opened 1868; London, England",
+      "work_medium_and_collection": "Decorated plaster, painted wood, stained glass and other materials; present V&A interior",
+      "source_url": "https://www.vam.ac.uk/articles/a-first-of-its-kind-history-of-the-refreshment-rooms",
+      "media_url": "https://vanda-production-assets.s3.amazonaws.com/2017/06/26/16/05/09/387ed262-62a4-4ad3-a44f-6d7e1eac2a54/morris_room.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2560,
+        "height": 2033
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 1112
+      },
+      "view_locator": "Bullseye glass, side-wall filling, frieze and lower panelling",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A near-symmetrical window wall sets blue-green panels and gold rectangular inserts against low-contrast leafy filling and an emphatic upper band. The architectural division and medieval references also place the room close to the Arts and Crafts lineage."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "e9c6c7d6d545635daddf52c4c78d1e0202223b48aad7bd4d1f86de5592b85d05"
+    },
+    {
+      "record_id": "am-poynter-room-view",
+      "artifact_id": "am-poynter-room",
+      "title": "Grill Room (Poynter Room), South Kensington Museum",
+      "creator": "Edward J. Poynter, designer; women students of the National Art Training School, tile painters",
+      "work_date_and_place": "Opened 1868; London, England",
+      "work_medium_and_collection": "Painted glazed tiles, stained glass, timber and cast iron; present V&A interior",
+      "source_url": "https://www.vam.ac.uk/articles/a-first-of-its-kind-history-of-the-refreshment-rooms",
+      "media_url": "https://vanda-production-assets.s3.amazonaws.com/2017/06/26/15/56/26/50de59ef-263f-4126-bb28-bb1c92de6c1d/poynter_room.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "interior",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2560,
+        "height": 1940
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 1061
+      },
+      "view_locator": "Wall above and below the rail and range surround",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Tall scenic blue-and-white panels sit above a smaller grid of circular tile portraits and patterned tiles; the black range has its own repeating blue tile edge. The V&A treats its motifs as anticipating Aesthetic Movement designs."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "ac3cbb50af6a453ee5bebc1528c5a074661f825a50834f3bd7466fc2937b98b4",
+      "exclusion_note": "Adjacent, preparatory or satirical comparison."
+    },
+    {
+      "record_id": "am-hera-view",
+      "artifact_id": "am-hera",
+      "title": "Hera (Peacock Feathers)",
+      "creator": "Rossendale Printing Co., maker; Liberty & Co., retailer; design attribution debated in V&A record",
+      "work_date_and_place": "Woven design registered in 1876, printed version registered in 1900; Dublin registration and Lancashire printing",
+      "work_medium_and_collection": "Roller-printed cotton; V&A T.50-1953, printed sample",
+      "source_url": "https://collections.vam.ac.uk/item/O78872/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AM7190/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1000,
+        "height": 945
+      },
+      "inspected_raster": {
+        "width": 1000,
+        "height": 945
+      },
+      "view_locator": "Whole swatch, feather-eye clusters and crossing barbs",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Bright oval eyes are pitched at several heights across dark-blue gaps. Thin crossing barbs join the repeat while the larger eyes give it landmarks. The printed cloth shows a different scale of the motif from the painted room."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "1ac486d339f0c5342a5adc6166c09eedd2f45f6a4c2927ebd3402542fdab2683"
+    },
+    {
+      "record_id": "am-hera-alt-view",
+      "artifact_id": "am-hera",
+      "title": "Hera (Peacock Feathers), article reproduction",
+      "creator": "Rossendale Printing Co., maker; Liberty & Co., retailer; design attribution debated in V&A record",
+      "work_date_and_place": "Printed version registered in 1900; Lancashire printing",
+      "work_medium_and_collection": "Roller-printed cotton; V&A T.50-1953, same printed sample as catalog image",
+      "source_url": "https://www.vam.ac.uk/articles/furnishing-the-aesthetic-home",
+      "media_url": "https://vanda-production-assets.s3.amazonaws.com/2018/09/21/14/38/02/8eaa5f2c-4003-45f0-9e55-383ad5c33392/t.50-1953.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2560,
+        "height": 2392
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 1308
+      },
+      "view_locator": "Same arrangement of feather eyes in the editorial reproduction",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "The same individual eye shapes and overlaps appear in the same positions as the collection view. Hue and saturation appear different across the two files, so neither reproduction fixes a historical palette value."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "846f26720cb1bfdb09bc91ea6bce9b2ff2248f18b353bdc8a26537379ddd64ac",
+      "duplicate_of": "am-hera-view"
+    },
+    {
+      "record_id": "am-butterfly-view",
+      "artifact_id": "am-butterfly",
+      "title": "Butterfly Brocade",
+      "creator": "Edward William Godwin, designer; Warner and Sons, maker",
+      "work_date_and_place": "1874–76; Spitalfields, London, England",
+      "work_medium_and_collection": "Jacquard-woven silk; V&A T.152-1972",
+      "source_url": "https://collections.vam.ac.uk/item/O69537/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AW2426/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 846,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 846,
+        "height": 1000
+      },
+      "view_locator": "Full swatch, medallions and interstices",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "Large blue and pale circular magnolia compartments are linked by small rosettes. Butterflies occupy gaps in the gridded ground. The V&A traces the main magnolia motif to a Japanese crest. The mirrored repeated units are a valid alternative to free asymmetry."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "c5d5ac66470d4bc202c6aff9a23d364fcf1425cad238f86473ce1e353a454522"
+    },
+    {
+      "record_id": "am-small-syringa-view",
+      "artifact_id": "am-small-syringa",
+      "title": "Small Syringa",
+      "creator": "Edward William Godwin, designer; Warner and Sons, maker",
+      "work_date_and_place": "c. 1874; Spitalfields, London, England",
+      "work_medium_and_collection": "Woven silk; V&A T.154-1972",
+      "source_url": "https://collections.vam.ac.uk/item/O92670/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006BD5189/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1000,
+        "height": 846
+      },
+      "inspected_raster": {
+        "width": 1000,
+        "height": 846
+      },
+      "view_locator": "Medallion centres and junction motifs",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Pale sprigs sit inside brown roundels whose edges meet at small alternating hubs. Several repeats remain distinguishable in a narrow palette because scale and ground differ."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "adf990babcf6ae2e2679b9660795f6d9d1371c29fd291fa15f6d26fa4865832a"
+    },
+    {
+      "record_id": "am-daliah-view",
+      "artifact_id": "am-daliah",
+      "title": "Daliah",
+      "creator": "Edward William Godwin, designer; Warner and Sons, weaver",
+      "work_date_and_place": "1874–76; London, England",
+      "work_medium_and_collection": "Jacquard-woven silk; V&A T.148-1972",
+      "source_url": "https://collections.vam.ac.uk/item/O15295/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AC7218/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1000,
+        "height": 826
+      },
+      "inspected_raster": {
+        "width": 1000,
+        "height": 826
+      },
+      "view_locator": "Main floral clusters and finer ground",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Large yellow flower-and-leaf groups and smaller inserts alternate over tiny red-on-red flower heads. Saturation and regularity coexist with a clear hierarchy of figure and ground."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "5ef4ce58c51dabb2252e79a5f34bdd6dad2cfc15901a44fad7c307d1fdadaf97"
+    },
+    {
+      "record_id": "am-godwin-bird-view",
+      "artifact_id": "am-godwin-bird",
+      "title": "Bird",
+      "creator": "Edward William Godwin, designer; Daniel Walters & Sons, manufacturer",
+      "work_date_and_place": "1876; Great Britain",
+      "work_medium_and_collection": "Jacquard-woven silk; V&A T.166-1972",
+      "source_url": "https://collections.vam.ac.uk/item/O73032/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006BD5190/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 761,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 761,
+        "height": 1000
+      },
+      "view_locator": "Spacing between the staggered dark heart-shapes",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Pale foliage occupies staggered dark hearts, and lighter birds tuck into the interstices. The birds are secondary markers, while the larger enclosed fruit forms govern the repeat."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "b7d541845c6a0d925eb7986a24502a0ae6f709dd943cdb28d925b024703c1c6d"
+    },
+    {
+      "record_id": "am-dresser-curtain-view",
+      "artifact_id": "am-dresser-curtain",
+      "title": "Curtain, lining and cords",
+      "creator": "Christopher Dresser, designer; J. W. & C. Ward, maker",
+      "work_date_and_place": "1870; Halifax, England",
+      "work_medium_and_collection": "Jacquard-woven silk and wool with brass and cotton; V&A T.52 to C-1983",
+      "source_url": "https://collections.vam.ac.uk/item/O78879/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AL4131/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 791,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 791,
+        "height": 1000
+      },
+      "view_locator": "Curtain face detail with calibration strip",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "Staggered floral sprays occupy gold fan-shaped outlines. Small circular crosses sit at the joints. The photographed detail shows repeated cells and individual threads but supplies no evidence for total curtain height."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "47d829bb0a9fcb9a99e361a91864e31962b32e2ea896077effe39d979593852d"
+    },
+    {
+      "record_id": "am-dresser-woven-view",
+      "artifact_id": "am-dresser-woven",
+      "title": "Furnishing fabric with pointed ivy repeat",
+      "creator": "Christopher Dresser, designer; Norris & Co., maker",
+      "work_date_and_place": "c. 1870; Spitalfields, London, England",
+      "work_medium_and_collection": "Jacquard-woven silk, satin ground and twill pattern; V&A T.158-1985",
+      "source_url": "https://collections.vam.ac.uk/item/O262655/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2019LJ1853/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1000,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 1000,
+        "height": 1000
+      },
+      "view_locator": "Stylized ivy and the dark gaps between repeats",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "Gold angular leaves and fine turns sit on a near-black ground with deliberate dark pockets between adjacent sprays. The same designer's drapery sample also retains a geometric order, with much denser compound shapes."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "bd3883e2bd90f8b0ec425121c5e712d85f6c23b2d5ae195a99de3138426e02de"
+    },
+    {
+      "record_id": "am-nagasaki-textile-view",
+      "artifact_id": "am-nagasaki-textile",
+      "title": "Nagasaki",
+      "creator": "Bruce James Talbert, designer; Warner and Sons, manufacturer",
+      "work_date_and_place": "c. 1880; England",
+      "work_medium_and_collection": "Woven silk; V&A CIRC.297-1953",
+      "source_url": "https://collections.vam.ac.uk/item/O87511/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AT9500/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 666,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 666,
+        "height": 1000
+      },
+      "view_locator": "Identified fabric view 2006AT9500, below the horizontal crease",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "A tight floral repeat changes value slightly as blossoms and leaves interlock on a gold-brown ground. The crease and color target belong to the photographed specimen and documentation. The much lower contrast offers a counterweight to Talbert's tiered curtains."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "be7c78918fdacb90bc52b4c0d64fc153b5aa7a5b0b60fb52174814ece88241b1"
+    },
+    {
+      "record_id": "am-talbert-curtains-view",
+      "artifact_id": "am-talbert-curtains",
+      "title": "Pair of curtains",
+      "creator": "Bruce James Talbert, designer; James Templeton & Company, maker",
+      "work_date_and_place": "1878–80; Glasgow, Scotland",
+      "work_medium_and_collection": "Jacquard-woven silk and wool; V&A T.77&A-1976",
+      "source_url": "https://collections.vam.ac.uk/item/O62535/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AM0226/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 834,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 834,
+        "height": 1000
+      },
+      "view_locator": "Whole hanging panel, especially where the geometric lower band meets the broad field",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "An unbroken upper field of small rosettes ends at a hard line. Below it are a geometric band, larger flower heads and a dense checkered border. Changes in scale and contrast locate the cloth's finished end."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "8e15741ef113fe98d152ae93d5a59121abbbdb93192045f720ee75990e724daa"
+    },
+    {
+      "record_id": "am-jones-sutherland-view",
+      "artifact_id": "am-jones-sutherland",
+      "title": "Sutherland",
+      "creator": "Owen Jones, designer; Warner and Sons, maker",
+      "work_date_and_place": "c. 1871; Spitalfields, London, England",
+      "work_medium_and_collection": "Jacquard-woven silk; V&A T.162-1972",
+      "source_url": "https://collections.vam.ac.uk/item/O88588/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AF6499/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 583,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 583,
+        "height": 1000
+      },
+      "view_locator": "Whole panel, comparison of central rows with the edge",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Small rosettes and vertical stems interlock in rows across a continuous blue-green field. The hierarchy lies within each unit, without a large terminal border in the inspected fragment."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "6d0837bb96c4a44c0ecd06a04919ba78620ca9f2634e11e84bc55bab1a456f80"
+    },
+    {
+      "record_id": "am-morris-tulip-willow-view",
+      "artifact_id": "am-morris-tulip-willow",
+      "title": "Tulip and Willow",
+      "creator": "William Morris, designer; Morris & Co., maker",
+      "work_date_and_place": "1873; Great Britain",
+      "work_medium_and_collection": "Block-printed and indigo-discharge cotton; V&A CIRC.91-1933",
+      "source_url": "https://collections.vam.ac.uk/item/O78104/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AT7303/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1000,
+        "height": 666
+      },
+      "inspected_raster": {
+        "width": 1000,
+        "height": 666
+      },
+      "view_locator": "Pale flowers against the willows in the centre of the swatch",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Broad pale flowers sit over slender willows in a much lower-contrast underlying network. The pattern remains legible as two kinds of mark even when the gaps are densely filled. A shared case with Arts and Crafts."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "798de9be6d843f93d73c6f599a5fdc72b097a40ba8987e3ad98e6d818991b8a7"
+    },
+    {
+      "record_id": "am-morris-strawberry-view",
+      "artifact_id": "am-morris-strawberry",
+      "title": "Strawberry Thief",
+      "creator": "William Morris, designer; Morris & Co., manufacturer",
+      "work_date_and_place": "1883; England",
+      "work_medium_and_collection": "Indigo-discharged and block-printed cotton; V&A T.586-1919",
+      "source_url": "https://collections.vam.ac.uk/item/O78889/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2024NX3102/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1000,
+        "height": 633
+      },
+      "inspected_raster": {
+        "width": 1000,
+        "height": 633
+      },
+      "view_locator": "Pairs of birds and alternate vegetable forms in the repeat",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Pairs of facing birds and larger pale flowers rise from small blue leaves, curling green stems and red fruit. Dense colour and mirror pairing work together. A shared case with Arts and Crafts."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "ca723ab80d40a8e6d673305e9540c67edaa430d6907e95a0cf5e6dc3be7919c6"
+    },
+    {
+      "record_id": "am-crane-seasons-view",
+      "artifact_id": "am-crane-seasons",
+      "title": "The Four Seasons",
+      "creator": "Walter Crane, designer; Wardle & Co., maker",
+      "work_date_and_place": "1893; Britain",
+      "work_medium_and_collection": "Block-printed cotton; V&A CIRC.232-1966",
+      "source_url": "https://collections.vam.ac.uk/item/O268507/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2011ER5712/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 750,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 750,
+        "height": 1000
+      },
+      "view_locator": "Several complete medallions across the mounted textile",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An undulating pale band partitions the repeat into discrete seasonal scenes, alternating planted greens with dark grounds. On cloth the paneled scenes repeat, unlike the illustration-to-title pairing of Crane's books."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "0df9c35aa50e58cfaea4acd480f71a4a17af9d0fd77955109e19b261369f518a"
+    },
+    {
+      "record_id": "am-wheeler-tulips-view",
+      "artifact_id": "am-wheeler-tulips",
+      "title": "Tulips panel",
+      "creator": "Candace Wheeler, designer for Associated Artists; ground fabric by Cheney Brothers",
+      "work_date_and_place": "1883–87; New York and Connecticut, United States",
+      "work_medium_and_collection": "Silk and metallic cloth appliquéd with silk velvet and embroidered with silk and metal-wrapped cotton; The Met 28.34.2",
+      "source_url": "https://www.metmuseum.org/art/collection/search/15971",
+      "media_url": "https://images.metmuseum.org/CRDImages/ad/original/DT824.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2601,
+        "height": 3722
+      },
+      "inspected_raster": {
+        "width": 978,
+        "height": 1400
+      },
+      "view_locator": "Edges of blooms, looping stem and open areas of the ground",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Pale pink velvet blooms catch the eye first; narrow gold-toned lines and larger leaves curve around shallow runs of open ochre ground. Looping contours occur here within Aesthetic work, so a curve cannot define Art Nouveau by itself."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "The Met identifies this collection reproduction as public domain. Gift of the family of Mrs. Candace Wheeler, 1928.",
+      "rights_source_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "allowed by linked open-access terms",
+        "crop": "allowed by linked open-access terms",
+        "offer_download": "allowed by linked open-access terms",
+        "production_reuse": "allowed by linked open-access terms"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "03a9ed4e3dbcaa7d59c28b7d242c70a83461f9656fadb2ee7f4164f3bc600559"
+    },
+    {
+      "record_id": "am-thompson-view",
+      "artifact_id": "am-thompson",
+      "title": "A Catalogue of Blue and White Nankin Porcelain, plate IX",
+      "creator": "Sir Henry Thompson, collector and co-illustrator; James McNeill Whistler, co-illustrator; Ellis and White, publishers",
+      "work_date_and_place": "1878; London, England",
+      "work_medium_and_collection": "Autotype illustrations from drawings; University of Delaware, Mark Samuels Lasner Collection",
+      "source_url": "https://exhibitions.lib.udel.edu/whistler/exhibition-item/29-sir-henry-thompson-british-1820-1904-a-catalogue-of-blue-and-white-nankin-porcelain-forming-the-collection-of-sir-henry-thompson-illustrated-by-the-autotype-process-from-drawings-by/",
+      "media_url": "https://exhibitions.lib.udel.edu/whistler/wp-content/uploads/sites/227/2020/07/29_Thompson_Catalogue_Blue_White_Napkin_Plate_IX1.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 551,
+        "height": 750
+      },
+      "inspected_raster": {
+        "width": 551,
+        "height": 750
+      },
+      "view_locator": "Plate IX, items 26 and 31",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bulbous vessel overlaps a round plate, concentrating intricate designs in the middle of an open pale page. PLATE IX and individual item numerals identify the contents on the ground. Autotype here records Chinese porcelain in monochrome; it cannot establish the objects' photographed colors."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "University of Delaware Library, Museums and Press, Mark Samuels Lasner Collection hosts the reproduction. Further uses unconfirmed.",
+      "rights_source_url": "https://exhibitions.lib.udel.edu/whistler/home/the-butterfly-in-london/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "e110929e0698f426c903194751d0e91c4f845c9b625f0b5af095e12d0abad6e5"
+    },
+    {
+      "record_id": "am-sphinx-view",
+      "artifact_id": "am-sphinx",
+      "title": "The Sphinx",
+      "creator": "Oscar Wilde, author; Charles Ricketts, book and illustration designer",
+      "work_date_and_place": "1894; London, England",
+      "work_medium_and_collection": "Bound book with gilt-stamped cloth cover and process illustrations; V&A L.1524-1902",
+      "source_url": "https://collections.vam.ac.uk/item/O1753954/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AP0717/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 805,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 805,
+        "height": 1000
+      },
+      "view_locator": "Cover photograph, top register, left oval and right figure",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Fine gilt rules divide a cream field into offset rectangles. An enclosed figure and a long independent silhouette occupy different widths, with open ground around them. A quiet cover without an emblazoned title still achieves strong visual staging."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "04f61e3bd70a43d4b822bc6404ca9c403edbd85254b4546eb6b72239727c0f8b"
+    },
+    {
+      "record_id": "am-yellow-poster-view",
+      "artifact_id": "am-yellow-poster",
+      "title": "Sold Here: The Yellow Book",
+      "creator": "Aubrey Beardsley, artist; Elkin Mathews and John Lane, publishers",
+      "work_date_and_place": "1894; Britain",
+      "work_medium_and_collection": "Line-block and letterpress, dark blue ink on yellow paper per V&A; V&A E.1377-1931",
+      "source_url": "https://collections.vam.ac.uk/item/O78137/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AR9396/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 774,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 774,
+        "height": 1000
+      },
+      "view_locator": "Complete poster, double rule and vertical divider to right of figure",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The left picture is a tall dark strip, while title, issue date, contents and publishers sit on unillustrated yellow ground. The double rule binds the two zones; price below and availability above remain easy to locate. The ink looks near-black in the reproduction."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "57dde3dcfaf1e37d2745faaa24722909dc33cac84c045d152a67a2333cb3fd2c"
+    },
+    {
+      "record_id": "am-yellow-vol3-view",
+      "artifact_id": "am-yellow-vol3",
+      "title": "The Yellow Book, volume III",
+      "creator": "Aubrey Beardsley, illustrator and art editor; John Lane and Copeland & Day, publishers named on cover",
+      "work_date_and_place": "October 1894; London and Boston",
+      "work_medium_and_collection": "Illustrated periodical cover; V&A L.520-1987",
+      "source_url": "https://collections.vam.ac.uk/item/O1429427/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AL3660/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 802,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 802,
+        "height": 1000
+      },
+      "view_locator": "Bound front cover, before the accession image's color strip",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The title and volume sit across the full upper band above a black-dominant illustration. The same double rule and separate blocks for text survive the transition from the poster's side-by-side arrangement to a vertically stacked cover."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "025f1bdb4d7ec815abc36633db6294d8ecba3830c49dc7881be07ab9f58cc2cd"
+    },
+    {
+      "record_id": "am-yellow-vol1-view",
+      "artifact_id": "am-yellow-vol1",
+      "title": "Cover for volume I of The Yellow Book, before lettering",
+      "creator": "Aubrey Beardsley, artist; The Bodley Head, publisher",
+      "work_date_and_place": "1894; Britain",
+      "work_medium_and_collection": "Line-block impression before lettering; V&A C.22193",
+      "source_url": "https://collections.vam.ac.uk/item/O1319390/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2019MH9483/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 759,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 759,
+        "height": 1000
+      },
+      "view_locator": "Entire impression, blank upper and lower bands",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Two masked shapes occupy a sharply bounded central strip with wide clear areas above and below. Dots and linework stay inside the strip; the proof shows that those blank fields exist before lettering is applied."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "8e6ab4b4d2348ad4dbb90ec2ac5f09b5fc152c90ff846ecc4341cc620251324e"
+    },
+    {
+      "record_id": "am-crane-opera-view",
+      "artifact_id": "am-crane-opera",
+      "title": "The Baby's Opera",
+      "creator": "Walter Crane, illustrator and designer; Edmund Evans, engraver and printer; Frederick Warne & Co., publisher",
+      "work_date_and_place": "1877; London and New York imprint",
+      "work_medium_and_collection": "Color-printed wood engravings; The Met 21.36.157",
+      "source_url": "https://www.metmuseum.org/art/collection/search/344527",
+      "media_url": "https://images.metmuseum.org/CRDImages/dp/original/DP-26963-002.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 4000,
+        "height": 2329
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 815
+      },
+      "view_locator": "King Cole frontispiece and facing title page",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The King Cole illustration fills one plate. On the facing title pane rows of figures above and below bracket open ground for the words. Nearby visual detail supplies the setting for the title without passing through it."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "The Met identifies this collection reproduction as public domain.",
+      "rights_source_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "allowed by linked open-access terms",
+        "crop": "allowed by linked open-access terms",
+        "offer_download": "allowed by linked open-access terms",
+        "production_reuse": "allowed by linked open-access terms"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "a370f88668a147f2373e5dd7445fb5a42e53498b66adea953de7cec65e11d93c"
+    },
+    {
+      "record_id": "am-crane-bouquet-view",
+      "artifact_id": "am-crane-bouquet",
+      "title": "The Baby's Bouquet",
+      "creator": "Walter Crane, illustrator and designer; Lucy Crane, tunes arranged; Edmund Evans, printer; Frederick Warne & Co., publisher",
+      "work_date_and_place": "1878; London and New York imprint",
+      "work_medium_and_collection": "Color wood engravings; The Met 1970.565.590",
+      "source_url": "https://www.metmuseum.org/art/collection/search/366261",
+      "media_url": "https://images.metmuseum.org/CRDImages/dp/original/DP-26962-001.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 4000,
+        "height": 2312
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 809
+      },
+      "view_locator": "Frontispiece and facing title page",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The left image has decorated wall and dado zones. On the facing page, orange and green rules and plant repeats create a small top band, a title band and central and side cells. The flowers occupy a larger share of the reading grid than in the earlier Opera."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "The Met identifies this collection reproduction as public domain.",
+      "rights_source_url": "https://www.metmuseum.org/policies/image-resources",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "allowed by linked open-access terms",
+        "crop": "allowed by linked open-access terms",
+        "offer_download": "allowed by linked open-access terms",
+        "production_reuse": "allowed by linked open-access terms"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "526bd9f2e0529c06f42f62f2e17eb9b8c8ed28e8a3753cb92a627fe57342b12f"
+    },
+    {
+      "record_id": "am-isolde-view",
+      "artifact_id": "am-isolde",
+      "title": "Isolde",
+      "creator": "Aubrey Beardsley, artist; William Griggs, printer; The Studio, publisher",
+      "work_date_and_place": "1895; England",
+      "work_medium_and_collection": "Color lithograph on wove paper; Cleveland Museum of Art 2010.651",
+      "source_url": "https://clevelandart.org/art/2010.651",
+      "media_url": "https://openaccess-cdn.clevelandart.org/2010.651/2010.651_web.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 566,
+        "height": 893
+      },
+      "inspected_raster": {
+        "width": 566,
+        "height": 893
+      },
+      "view_locator": "Overall sheet, red field, lower-right caption",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A vivid red-orange block meets broad pale paper, with the figure cutting across the seam and much of the lower right left free. A small teal caption balances the figure diagonally. A high-chroma exception to a muted register."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Cleveland Museum of Art, Gift of John Bonebrake. The work page says its reproduction can be copied, modified and distributed. The collection API marks CC0.",
+      "rights_source_url": "https://www.clevelandart.org/art/2010.651",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "allowed by linked open-access terms",
+        "crop": "allowed by linked open-access terms",
+        "offer_download": "allowed by linked open-access terms",
+        "production_reuse": "allowed by linked open-access terms"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "380082068cc61c9e2f5212c092f90ee5c5e000f020b8d6a9d33f681c59ab4231"
+    },
+    {
+      "record_id": "am-jasmine-view",
+      "artifact_id": "am-jasmine",
+      "title": "Jasmine wallpaper specimen",
+      "creator": "William Morris, designer; Jeffrey & Co., maker",
+      "work_date_and_place": "1872; England",
+      "work_medium_and_collection": "Wallpaper specimen; V&A E.475-1919",
+      "source_url": "https://www.vam.ac.uk/articles/furnishing-the-aesthetic-home",
+      "media_url": "https://vanda-production-assets.s3.amazonaws.com/2018/09/21/14/32/28/1d47faa6-3f95-435f-b4d9-99c40abf118a/e.475-1919.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2560,
+        "height": 2768
+      },
+      "inspected_raster": {
+        "width": 1295,
+        "height": 1400
+      },
+      "view_locator": "Repeat through the center and across the side boundary",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture"
+          ],
+          "observation": "Broad light leaves sit behind thinner darker stems and compact blossom clusters. The visible two-layer repeat gives flat printed paper a foreground and background without separating it into discrete panels."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "9eb51811a6e9be848e670791902e5d03d960537c580824bb770580ef63fc9586"
+    },
+    {
+      "record_id": "am-talbert-wallpaper-view",
+      "artifact_id": "am-talbert-wallpaper",
+      "title": "Tripartite wallpaper scheme",
+      "creator": "Bruce James Talbert, designer; Jeffrey & Co., maker",
+      "work_date_and_place": "1877; England",
+      "work_medium_and_collection": "Wallpaper scheme specimen; V&A E.1842-1934",
+      "source_url": "https://www.vam.ac.uk/articles/furnishing-the-aesthetic-home",
+      "media_url": "https://vanda-production-assets.s3.amazonaws.com/2018/09/25/12/46/23/b61ef126-8fda-4c39-9187-dc6a2a00d1d0/tripartite-wallpaper.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 2560,
+        "height": 9070
+      },
+      "inspected_raster": {
+        "width": 395,
+        "height": 1400
+      },
+      "view_locator": "Top pictorial band, wide middle filling and lower geometric triangles",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Narrow meander borders separate a bright pictorial frieze, a broad quiet foliage filling, and dark triangular fans below. Compare the same maker's textile, where a calmer field also ends at stronger geometric and floral borders."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": true,
+      "sha256": "2837216e0bb063c8212cf6e4f9b662b46f9212a02761e0400a6493af62fc9030"
+    },
+    {
+      "record_id": "am-utterly-view",
+      "artifact_id": "am-utterly",
+      "title": "Quite Too Utterly Utter",
+      "creator": "Alfred Concanen, designer; Robert Coote, composer and writer; Stannard & Sons, printer; Hopwood & Crew, publisher",
+      "work_date_and_place": "c. 1881; London, England",
+      "work_medium_and_collection": "Color lithographed sheet music cover; V&A S.34-1993",
+      "source_url": "https://collections.vam.ac.uk/item/O81539/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2006AM8259/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 830,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 830,
+        "height": 1000
+      },
+      "view_locator": "Illustrated cover and top and bottom lettering zones",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Sunflowers, lilies and a blue-and-white pot are exaggerated inside a rectangular picture divided from title and attribution. Satire shows that these popular signs were recognizable enough to parody; it does not establish a rule for practiced Aesthetic composition."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "ad71397a6ae2a4aa45984bd530f365fd65bedea0282d6f6dbe49eb8b3449b79f",
+      "exclusion_note": "Adjacent, preparatory or satirical comparison."
+    },
+    {
+      "record_id": "am-patience-view",
+      "artifact_id": "am-patience",
+      "title": "The Patience Quadrille",
+      "creator": "Charles d'Albert, composer; Michael Hanhart, lithographer; Chappell & Co., publisher",
+      "work_date_and_place": "1881; London, England",
+      "work_medium_and_collection": "Color lithographed sheet music cover; V&A S.632-2010",
+      "source_url": "https://collections.vam.ac.uk/item/O1159413/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2020MP7056/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1000,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 1000,
+        "height": 1000
+      },
+      "view_locator": "Complete cover, large curved wordmark and inset figures",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "An ornate curved title sweeps around characters and a cameo scene, while a sunflower sits at the upper right. This related cover advertises a satire and shows period iconography without defining the movement's spatial method."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "b4c6b387a151fe606649a196e4db13375cde59357fb46524c0e7acd779c7db42",
+      "exclusion_note": "Adjacent, preparatory or satirical comparison."
+    },
+    {
+      "record_id": "am-toilet-view",
+      "artifact_id": "am-toilet",
+      "title": "The Toilet, from The Rape of the Lock",
+      "creator": "Aubrey Beardsley, illustrator",
+      "work_date_and_place": "c. 1895–96; Britain",
+      "work_medium_and_collection": "Pen and black ink with traces of graphite underdrawing; Cleveland Museum of Art 1953.136",
+      "source_url": "https://clevelandart.org/art/1953.136",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1953.136/1953.136_web.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "drawing",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 607,
+        "height": 893
+      },
+      "inspected_raster": {
+        "width": 607,
+        "height": 893
+      },
+      "view_locator": "Whole drawing, wallpaper at left and screen at right",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Dense marks differentiate striped paper, dotted screen and dresses within one frame. This is the preparation drawing for a print publication; counted print examples are actual impressions or books."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Cleveland Museum of Art, Gift of the Hanna Fund. The collection API marks CC0.",
+      "rights_source_url": "https://www.clevelandart.org/art/1953.136",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "allowed by linked open-access terms",
+        "crop": "allowed by linked open-access terms",
+        "offer_download": "allowed by linked open-access terms",
+        "production_reuse": "allowed by linked open-access terms"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "591009c9f58581252e84b7e516af87d7decc16bc42a3333f0c93f1ac7eae7c1d",
+      "exclusion_note": "Adjacent, preparatory or satirical comparison."
+    },
+    {
+      "record_id": "am-chaucer-view",
+      "artifact_id": "am-chaucer",
+      "title": "The Works of Geoffrey Chaucer (Kelmscott Chaucer)",
+      "creator": "William Morris, designer and publisher at Kelmscott Press; Edward Burne-Jones, illustrator",
+      "work_date_and_place": "1896; Hammersmith, London, England",
+      "work_medium_and_collection": "Paper edition, half holland binding; William Morris Gallery K20",
+      "source_url": "https://wmgallery.org.uk/object/the-works-of-geoffrey-chaucer/",
+      "media_url": "https://wmgallery.org.uk/wp-content/uploads/2026/06/10._K20_Kelmscott_Chaucer_.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 520,
+        "height": 395
+      },
+      "inspected_raster": {
+        "width": 520,
+        "height": 395
+      },
+      "view_locator": "Opening spread, both dense ornamental frames and the title",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Ornament surrounds both leaves and occupies the ground behind elaborate lettering on the left. The holder identifies handmade paper and joins the production choices to Morris's ideas about labor and mechanization. This Arts and Crafts neighbor shares careful framing but integrates ornament into the title field."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "William Morris Gallery hosts the opening spread. Photographer and reproduction terms unconfirmed.",
+      "rights_source_url": "https://wmgallery.org.uk/object/the-works-of-geoffrey-chaucer/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "46a0c2ad7af68123f0d20aed88a5c5dcd77c3c478f479d4c3d98c6cb7173b86d",
+      "exclusion_note": "Adjacent, preparatory or satirical comparison."
+    },
+    {
+      "record_id": "am-tropon-view",
+      "artifact_id": "am-tropon",
+      "title": "Tropon",
+      "creator": "Henry van de Velde, designer",
+      "work_date_and_place": "1898; Germany",
+      "work_medium_and_collection": "Lithograph on laid paper; LACMA 83.1.1356f",
+      "source_url": "https://collections.lacma.org/object/97490",
+      "media_url": "https://collections-images.lacma.org/images/97490/97490-1-primary.webp",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": {
+        "width": 1747,
+        "height": 2560
+      },
+      "inspected_raster": {
+        "width": 955,
+        "height": 1400
+      },
+      "view_locator": "Complete black-and-white collection reproduction",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Large swinging contours connect lower product wording, interior shapes and the outer border. Parallel lines also turn around the letters at top. This Art Nouveau neighbor shares stylized line and repeated outline, while the line runs through several functional zones. The catalog lists four inks, which the grayscale image cannot confirm."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Image credit © Museum Associates/LACMA. Further uses unconfirmed.",
+      "rights_source_url": "https://collections.lacma.org/object/97490",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "e01ad4ccdd44cc7b48389dd8f90091ad7ba3b74776bfe328f66c7c7df0009f06",
+      "exclusion_note": "Adjacent, preparatory or satirical comparison."
+    },
+    {
+      "record_id": "am-nagasaki-view",
+      "artifact_id": "am-nagasaki",
+      "title": "Unverified primary image attached to Nagasaki record",
+      "creator": "Unidentified vessel; catalog association insufficient",
+      "work_date_and_place": "Unknown",
+      "work_medium_and_collection": "Mismatched image attached to V&A CIRC.297-1953",
+      "source_url": "https://collections.vam.ac.uk/item/O87511/",
+      "media_url": "https://framemark.vam.ac.uk/collections/2026PM5036/full/!1000,1000/0/default.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "media_type": "still",
+      "inspection": "uninspected",
+      "resolution": {
+        "width": 750,
+        "height": 1000
+      },
+      "inspected_raster": {
+        "width": 750,
+        "height": 1000
+      },
+      "view_locator": "Primary result 2026PM5036",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The primary image shows a dark vessel dotted in gold, rather than the documented woven silk. Excluded for source mismatch; the textile itself is inspected in view 2006AT9500."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "aa7c08c25bcaedb3485fb6ccf43c6388ce5c7c87d1b471f64530b45911cf520a",
+      "exclusion_note": "Wrong object in the primary media field, no confirmed attribution for the depicted vessel."
+    },
+    {
+      "record_id": "am-moon-view",
+      "artifact_id": "am-moon",
+      "title": "The Woman in the Moon, Salome portfolio reproduction",
+      "creator": "Aubrey Beardsley, artist; Oscar Wilde, author; John Lane, publisher",
+      "work_date_and_place": "Design 1894; portfolio published 1907, London",
+      "work_medium_and_collection": "V&A article reproduction from C.221146:1",
+      "source_url": "https://www.vam.ac.uk/articles/aubrey-beardsley-decadence-desire",
+      "media_url": "https://vanda-production-assets.s3.amazonaws.com/2020/02/21/14/57/22/5c1dec08-e6e8-41b1-940b-27b742de12f8/2019MH9468.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "resolution": {
+        "width": 320,
+        "height": 199
+      },
+      "inspected_raster": {
+        "width": 320,
+        "height": 199
+      },
+      "view_locator": "Small paired plate and title page reproduction",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The scan shows off-center black and pale masses, but the small source copy does not reveal line and letter details reliably. Excluded until an equally attributable larger reproduction is inspected."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "9224b06879a7e19f7b5fd72792feca70795937b38e2b27453c6aafc334be2830",
+      "exclusion_note": "Partial or too small to substantiate the defining detail."
+    },
+    {
+      "record_id": "am-crane-swan-view",
+      "artifact_id": "am-crane-swan",
+      "title": "Swan, Rush and Iris",
+      "creator": "Walter Crane, designer",
+      "work_date_and_place": "1875; England",
+      "work_medium_and_collection": "Wallpaper design; V&A E.17-1945",
+      "source_url": "https://www.vam.ac.uk/collections/aestheticism",
+      "media_url": "https://assets-cdn.vam.ac.uk/2018/09/21/09/30/01/2241a40c-57fe-40df-b578-6bf30bb62df7/2560.jpg",
+      "accessed_at": "2026-12-08",
+      "source_form": "drawing",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "resolution": {
+        "width": 2560,
+        "height": 1440
+      },
+      "inspected_raster": {
+        "width": 1400,
+        "height": 788
+      },
+      "view_locator": "Cropped banner image across the upper swans and rushes",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "The reproduced crop shows white mirrored swans on a dark teal field. Since the banner omits the lower design and full repeat, it does not establish the design's placement or justify counting a complete print."
+        }
+      ],
+      "handling": "Temporary analytical view. Link and describe in this profile.",
+      "reproduction_credit_and_rights": "Reproduction © Victoria and Albert Museum, London. Catalog or article view reviewed for research. Image-specific permission for publication unconfirmed.",
+      "rights_source_url": "https://www.vam.ac.uk/info/va-websites-terms-conditions/",
+      "rights_checked_at": "2026-12-08",
+      "publication_uses": {
+        "display": "unconfirmed for publication",
+        "crop": "unconfirmed for publication",
+        "offer_download": "unconfirmed for publication",
+        "production_reuse": "unconfirmed for publication"
+      },
+      "downloaded": true,
+      "generated": false,
+      "qualifying_example": false,
+      "sha256": "e8740a1e6cd9abda85711fecadc47270768baa3a42587a6f556377a209128938",
+      "exclusion_note": "Partial or too small to substantiate the defining detail."
+    },
+    {
+      "record_id": "am-wheeler-daffodil-attempt",
+      "artifact_id": "am-wheeler-daffodil",
+      "title": "Curtain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/17456",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "attempted_media_route": "https://collectionapi.metmuseum.org/public/collection/v1/objects/17456",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "downloaded": false,
+      "generated": false,
+      "qualifying_example": false,
+      "exclusion_note": "The collection API supplied a record without an image."
+    },
+    {
+      "record_id": "am-wheeler-bees-attempt",
+      "artifact_id": "am-wheeler-bees",
+      "title": "Bees-and-honeycomb textile",
+      "source_url": "https://www.metmuseum.org/art/collection/search/14020",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "attempted_media_route": "https://collectionapi.metmuseum.org/public/collection/v1/objects/14020",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "downloaded": false,
+      "generated": false,
+      "qualifying_example": false,
+      "exclusion_note": "The collection API supplied a record without an image."
+    },
+    {
+      "record_id": "am-wheeler-wallpaper-attempt",
+      "artifact_id": "am-wheeler-wallpaper",
+      "title": "Bees with Honeycomb",
+      "source_url": "https://www.metmuseum.org/art/collection/search/430978",
+      "accessed_at": "2026-12-08",
+      "source_form": "print",
+      "attempted_media_route": "https://collectionapi.metmuseum.org/public/collection/v1/objects/430978",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "downloaded": false,
+      "generated": false,
+      "qualifying_example": false,
+      "exclusion_note": "The collection API supplied a record without an image."
+    },
+    {
+      "record_id": "am-wheeler-thistle-attempt",
+      "artifact_id": "am-wheeler-thistle",
+      "title": "Thistle textile",
+      "source_url": "https://www.metmuseum.org/exhibitions/listings/2001/candace-wheeler/photo-gallery",
+      "accessed_at": "2026-12-08",
+      "source_form": "textile",
+      "attempted_media_route": "https://www.metmuseum.org/-/media/images/exhibitions/imported/candace-wheeler-the-art-and-enterprise-of-american-design-18751900/1f5b8381c46211d5940a00902786bf4404jpg.jpg?mh=520&mw=893",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "downloaded": false,
+      "generated": false,
+      "qualifying_example": false,
+      "exclusion_note": "The gallery image returned HTTP 429."
+    }
+  ]
+}

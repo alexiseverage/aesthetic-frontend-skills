@@ -5,77 +5,75 @@ family: historical-design-movements
 era: c. 1860–1900 (art-for-art’s-sake decorative arts)
 aliases: ['Aestheticism', 'Art for art’s sake', 'Aesthetic style']
 status: canonical
-evidence_level: limited
+evidence_level: standard
 related: ["arts-and-crafts", "art-nouveau", "chinoiserie", "wabi-sabi-slow-living"]
 subsets: []
 ---
 
 # Aesthetic Movement
 
-The Aesthetic Movement is a late-nineteenth-century art-for-art’s-sake decorative system of cultivated interiors, refined asymmetry, rich but softened color, and sensuous surface beauty. It should feel literate, interior, and deliberately composed rather than moralizing, rustic, or generic Victorian.
+A late nineteenth-century British movement with a transatlantic counterpart. Artists, designers and publishers made visual pleasure part of daily life. Give a featured object or picture and its surrounding ornament different scales or densities. The two should read together, whether they sit on the same patterned fabric or in adjoining panels. [Research profile](../../../knowledge/aesthetics/aesthetic-movement.md)
 
 ## Scope
 
-Use Aesthetic Movement for arts journals, museum storytelling, literary products, decorative-arts archives, boutique interiors, and portfolio surfaces that can sustain cultivated surface beauty. It is not Arts and Crafts moral craft, Art Nouveau whiplash organicism, or a generic East Asian motif pack; Japonisme influence must be named and handled with attribution.
+Use for exhibitions, literary editions and collections where the visual arrangement of a work is part of the reading task. In the Peacock Room, Whistler's broad south-wall picture meets Jeckyll's finer lattice for porcelain. Talbert uses a finer field and stronger terminal bands on curtains. The *Yellow Book* poster uses a rule between an illustrated panel and clear typesetting ground. *Hera* shows that the division can happen inside an all-over repeat, where large feather eyes emerge from fine crossing barbs.
 
 ## 7-Dimension Profile
 
-**Palette**: peacock blue/green, olive, aubergine, muted gold, cream, lacquer black, dusty rose, and warm wood; color is rich but softened by interiors and decorative arts materials.
+**Palette**: Deep blue-green, cream and gilt, pale stencil tones, or a vivid red against paper. Give the focus enough contrast to hold its place in the composition.
 
-**Type**: refined serif display, Arts-and-Crafts-adjacent book typography, etched labels, exhibition captions, and literary title treatments; avoid faux East Asian letterforms.
+**Type**: Printed works set display titles, dates and small credits in distinct roles. Use a restrained serif title and plain readable labels as an application choice.
 
-**Texture**: silk, velvet, lacquer, ceramic glaze, wallpaper, gilding, embroidered pattern, book paper, etched metal, and hand-crafted decorative surfaces.
+**Texture**: Woven silk, printed cotton, gilt, tiles and smooth paper carry different scales of mark. Match the proposed surface and repeat to the size of the object or region.
 
-**Shape**: asymmetrical compositions, peacock feathers, fans, lilies, sunflowers, elongated panels, screens, picture rails, circular plates, and delicate ornament held in balanced restraint.
+**Shape**: Rectangular fields can hold irregular silhouettes. Use medallions, offset repeats or mirrored motifs where they clarify figure and ground.
 
-**Motion**: slow unfurling, screen reveal, page turn, feather shimmer, and gentle pattern drift; motion should feel interior, cultivated, and tactile.
+**Motion**: The historical evidence is still. A fixed presentation with ordinary native controls serves the reading task.
 
-**Spatial**: salon-like rooms, layered wallpapers, picture-and-object arrangements, asymmetrical but composed panels, generous ornamental borders, and curated cabinets of surface beauty.
+**Spatial**: Concentrate the larger or stronger decorative motifs where they stage a feature. Leave identification clear. Carry the grouping into a single-column layout.
 
-**Cultural markers**: art for art’s sake, Oscar Wilde, James McNeill Whistler, Liberty, peacock rooms, Japonisme, decorative arts, cultivated interiors, and late Victorian taste reform.
+**Cultural markers**: The artistic home or *House Beautiful*, Whistler, Godwin, Talbert, Wheeler, Crane, Beardsley and the period press. The label denotes a historical practice with different makers, media and trade relationships.
 
 ## Non-Negotiables
 
-**Non-negotiables**: art-for-art’s-sake connotation; cultivated decorative surface; refined asymmetry/pattern; peacock/flower/interior material cues handled with restraint.
+**Non-negotiables**: An authored arrangement of ornament and what it surrounds. A detectable change of scale, density or emphasis between the two. Legible identification when the work is presented with text.
 
 ## Connotation
 
-The movement grew in Britain and related transatlantic circles in the late nineteenth century, arguing for beauty and decorative refinement as ends in themselves and shaping interiors, books, fashion, and visual arts. Contemporary revival reads as literate, sensuous, and boutique when careful; overuse becomes costume-Victorian, class-coded salon fantasy, or uncritical Japonisme pastiche.
+Cultivated visual pleasure can be spare, densely furnished, playful or provocative. Period work includes private houses, manufactured furnishings and popular publishing. An interpretation grounded in one of those settings can explain its decoration choices.
 
 ## Related / Subsets
 
-- `arts-and-crafts` shares nineteenth-century reform context but foregrounds moral craft, labor, and material honesty rather than art-for-art’s-sake surface pleasure.
-- `art-nouveau` is more organic, whiplash-linear, and total-design oriented; Aesthetic Movement composition is more interior, asymmetrical, and decorative-arts focused.
-- `chinoiserie` and `wabi-sabi-slow-living` are distinct cultural references and should not be collapsed into Aesthetic Movement Japonisme.
-- No canonical subsets are defined for this entry yet.
+- `arts-and-crafts` shares makers and floral repeats. A Kelmscott-led program puts the maker's paper, printing and lettering into the subject of the design. The Aesthetic rendering below gives the featured study object and reader's information distinct fields.
+- `art-nouveau` shares flowing forms. In van de Velde's *Tropon*, a continuous curve joins display letters, image and perimeter. A flowing accent can still belong here when it serves a distinct field.
+- `chinoiserie` and `wabi-sabi-slow-living` have their own contexts. Credit the specific materials, places and makers that this historical movement drew on.
 
 ## Frontend / UI Guidance
 
-Works for arts journals, boutique archives, literary products, interior/design portfolios, and museum storytelling. Include peacock/flower motifs, refined serif titling, screen-like panels, rich but muted colors, and careful surface layering. Avoid fake Japanese typography, random “Oriental” motifs, Victorian clutter, and treating borrowed East Asian influence as anonymous decoration.
+Pair an illustrative plate or small repeated field with an open title and reading area. Treat the label and metadata as one unit at wide and narrow widths. A quiet cover, richly patterned band or subdued tone-on-tone field can each carry the decorative role.
+
+## Information Structure / Interaction
+
+**Source observation**: Beardsley's *Yellow Book* poster keeps title, date and contents visible in the wider typographic field beside the tall illustration. The bound third volume stacks the title field above art and places publication details below.
+
+**Proposed adaptation**: For a museum study evening, place an original pattern plate next to the program title. Put the featured object's title, maker and date together in the event details. Use a native disclosure for the study item and keep the same information and reading order when the artwork is hidden. On a phone, stack the same fields and let “Furnishing fabric with pointed ivy repeat” wrap. The layout fails if the maker or date becomes stranded across a boundary or if the label runs into the repeat.
 
 ## CSS Translation
 
-- Color roles: `--bg-salon-cream`, `--surface-lacquer`, `--accent-peacock`, `--accent-aubergine`, `--accent-muted-gold`, `--text-ink`.
-- Borders/dividers: picture rails, screen frames, etched rules, delicate wallpaper bands, and peacock-feather or floral separators used sparingly.
-- Radius language: elongated panels, circular plate motifs, and refined framed rectangles; avoid chunky novelty curves.
-- Effects: silk/velvet softness, lacquer sheen, ceramic glaze, gilded linework, book-paper grain, and subtle embroidered pattern overlays.
-- Layout: asymmetrical but balanced panels, salon-style object groupings, cabinet-of-curiosity modules, and generous ornamental margins.
-- Motion: slow screen reveals, page turns, feather shimmer, and reduced-motion static panel swaps.
+- Set ornament and type on distinct surfaces using a media slot and a flow layout. Give the reading column comfortable line length and let text reflow before shrinking it.
+- Use thin rules, unpatterned gaps or tonal differences to clarify changes of role. Give focus a visible outline independent of any gold or color accent.
 
 ## Typography / Fonts
 
-Use refined serif display, literary title treatments, exhibition captions, bookish small caps, and readable serif/sans support. Avoid faux East Asian letterforms or novelty Victorian faces that turn the movement into costume.
+Use a primary title, plain descriptive labels and readable supporting copy. Choose a display serif with the needed script coverage and a compatible fallback. Keep long names and dates in normal flow.
 
 ## Cultural / Ethical Notes
 
-- **Context:** The movement is historically tied to Japonisme and other nineteenth-century European appropriations of East Asian objects, motifs, and asymmetry. It also carries class-coded salon culture.
-- **Use with care:** Use with care when referencing Japanese objects, fans, screens, lacquer, or prints; name Japonisme as historical influence and avoid presenting borrowed motifs as generic decoration.
-- **Safer translation:** Translate asymmetry, cultivated surface, muted richness, and decorative pacing while sourcing culturally specific motifs with attribution.
-- **Avoid:** Avoid pseudo-Japanese letterforms, generic “Oriental” language, sacred or culturally specific motifs used as wallpaper, and costume-Victorian decadence.
+- Credit actual cultural sources, including Qing Chinese porcelain in Jeckyll's shelving commission and Japanese design sources documented for individual British makers. For the Arab Hall, cite its Damascene tiles and British collaborators by role. Attribute source reproductions as well as the works.
+- Use a newly drawn motif when the brief calls for an original plate. Leave historical scripts and symbols to their evidenced contexts.
 
 ## Anti-Patterns
 
-- Generic Victorian clutter without art-for-art’s-sake refinement, asymmetry, or cultivated surface.
-- Pseudo-Japanese typography, anonymous “Oriental” motifs, or uncredited cultural borrowing.
-- Arts-and-Crafts rustic morality substituted for sensuous decorative pleasure.
-- Peacock colors applied as a palette alone with no interior, literary, or decorative-arts logic.
+- A single peacock-colored pattern and border with equal visual weight in every panel.
+- Ornament running through the title or separating an object name from its attribution.
+- Generic period or cultural marks applied without a source or a function.
