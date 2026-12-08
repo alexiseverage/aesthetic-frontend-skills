@@ -107,7 +107,7 @@ Avoid:
 
 - ⚠️ Silver text (`#C0C0C0`) on white (`#FFFFFF`) has 1.82:1 contrast, below the 4.5:1 AA minimum for normal text. Keep the silver panel and use the near-black `text-primary` token for its label.
 - ⚠️ Reduced-motion: Shine sweep animation on metallic surfaces is motion-dependent. Provide static metallic gradient fallback.
-- ℹ️ Dark mode gap: Y2K is inherently light (chrome on white); dark mode equivalent not produced.
+- ℹ️ This example specifies a light theme. A dark version can use the same raised rim and inset label plane with colors checked for contrast.
 
 ---
 

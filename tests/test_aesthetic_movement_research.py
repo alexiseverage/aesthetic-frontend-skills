@@ -1,4 +1,5 @@
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -29,4 +30,8 @@ def test_aesthetic_movement_guidance_traces_the_current_comparison_to_inspected_
 
     entry = ENTRY.read_text(encoding="utf-8")
     assert "## Information Structure / Interaction" in entry
-    assert "[Research profile](../../../knowledge/aesthetics/aesthetic-movement.md" in entry
+    assert re.search(
+        r"\[Research profile\]\(https://github\.com/alexiseverage/aesthetic-frontend-skills/blob/"
+        r"[0-9a-f]{40}/knowledge/aesthetics/aesthetic-movement\.md(?:#[^)]+)?\)",
+        entry,
+    )

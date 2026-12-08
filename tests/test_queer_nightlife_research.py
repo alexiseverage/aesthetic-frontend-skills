@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 
 import yaml
@@ -31,4 +32,8 @@ def test_queer_nightlife_profile_cites_each_counted_work_and_labels_the_rave_bou
     assert "## Representative work" in entry
     assert "## Same brief, two treatments" in entry
     assert "## Cultural / Ethical Notes" in entry
-    assert "../../../knowledge/aesthetics/queer-nightlife-ephemera.md" in entry
+    assert re.search(
+        r"\[research profile\]\(https://github\.com/alexiseverage/aesthetic-frontend-skills/blob/"
+        r"[0-9a-f]{40}/knowledge/aesthetics/queer-nightlife-ephemera\.md(?:#[^)]+)?\)",
+        entry,
+    )

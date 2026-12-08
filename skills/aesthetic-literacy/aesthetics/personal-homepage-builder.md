@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Use this early consumer web authoring convention when a person needs to assemble a page and see what a visitor would see. The stable relationship is a tool surface around an editable page and a recognizable way to review it. The review may be an internal mode or a separate browser. Evidence remains limited to six inspected works, including dated stills and a partial recovery. [Research and evidence](../../../knowledge/aesthetics/personal-homepage-builder.md)
+Use this early consumer web authoring convention when a person needs to assemble a page and see what a visitor would see. The stable relationship is a tool surface around an editable page and a recognizable way to review it. The review may be an internal mode or a separate browser. Evidence remains limited to six inspected works, including dated stills and a partial recovery. [Research and evidence](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/personal-homepage-builder.md)
 
 The Personal Home Page Wizard in FrontPage Express 2.0 uses checkboxes to turn the author’s choices into named sections. Yahoo! PageBuilder instead keeps the page open behind a category-and-item picker. Composer in a Brazilian 1998 tutorial shows the separate browser path. Treat these as alternatives for setup, editing and review.
 
@@ -48,7 +48,7 @@ A beginner author gets enough direction to assemble a site and enough freedom to
 
 ## Frontend / UI Guidance
 
-Give the compact setup question a small set of useful choices, and let those choices produce clearly labelled editable regions. Anchor each changing action to its target. For a moth group page, choose Field log or Night watch, write a title and note, then open a local preview. Keep the app’s neutral green controls and the page’s serif layout distinct. Returning from preview restores focus to the control that opened it and preserves the title, note and selected layout. For export, show the destination first, then offer a named standalone HTML download that encodes content as text. See the [keyboard trial and same-brief comparison](../../../tests/workflow-pilot/homepage-builder.md).
+Give the compact setup question a small set of useful choices, and let those choices produce clearly labelled editable regions. Anchor each changing action to its target. For a moth group page, choose Field log or Night watch, write a title and note, then open a local preview. Keep the app’s neutral green controls and the page’s serif layout distinct. Returning from preview restores focus to the control that opened it and preserves the title, note and selected layout. For export, show the destination first, then offer a named standalone HTML download that encodes content as text. See the [keyboard trial and same-brief comparison](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/tests/workflow-pilot/homepage-builder.md).
 
 Failures are visible when a preview action uploads content, when Back clears a field or loses focus, or when the page preview includes authoring controls. The exported file should open by itself and show the same authored text. A design for a real publishing service would need a separate explicit commitment after destination and content review.
 

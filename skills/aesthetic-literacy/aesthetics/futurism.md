@@ -12,7 +12,7 @@ subsets: []
 
 # Italian Futurism
 
-Italian Futurism was an Italian-led avant-garde that made a passing action, light or sound affect the space around it. In Balla’s *Swifts: Paths of Movement + Dynamic Sequences*, dark wing shapes recur at different intervals along pale, bending paths. A few upright lines give the eye a fixed orientation. The painters’ 1910 technical manifesto describes the multiplication of moving forms within a conventional reading column. Marinetti’s free-word covers, by contrast, can make the letters themselves carry a direction. [Research profile](../../../knowledge/aesthetics/futurism.md#current-synthesis--2026-12-08)
+Italian Futurism was an Italian-led avant-garde that made a passing action, light or sound affect the space around it. In Balla’s *Swifts: Paths of Movement + Dynamic Sequences*, dark wing shapes recur at different intervals along pale, bending paths. A few upright lines give the eye a fixed orientation. The painters’ 1910 technical manifesto describes the multiplication of moving forms within a conventional reading column. Marinetti’s free-word covers, by contrast, can make the letters themselves carry a direction. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/futurism.md#current-synthesis--2026-12-08)
 
 ## Scope
 
@@ -56,7 +56,7 @@ A detail view can use a single active graphic beside a quiet reading field. For 
 
 **Source observation**: In Balla’s *Swifts*, wing-like forms repeat at varying intervals along pale, bent traces. In Benedetta Cappa’s *Velocità di motoscafo*, the wake grows wider nearer the viewer as small triangular shapes fan out into the water.
 
-**Proposed adaptation**: In a bird-flight comparison, give visitors two native radio choices and a text description of the selected direction. Draw several originally composed contours that grow and bend together. The low turn spreads sideways and the upward turn lifts the sequence. Keep the option and direction text in the same places as the illustration changes. Stack the abstract figure after the working text at narrow width. Keyboard navigation and the text should work with art or motion removed. If both illustrations could use the same overlaid stripes, the shape has stopped identifying the selected path. [Original comparison study](../../../docs/examples/futurism-flight-paths/README.md)
+**Proposed adaptation**: In a bird-flight comparison, give visitors two native radio choices and a text description of the selected direction. Draw several originally composed contours that grow and bend together. The low turn spreads sideways and the upward turn lifts the sequence. Keep the option and direction text in the same places as the illustration changes. Stack the abstract figure after the working text at narrow width. Keyboard navigation and the text should work with art or motion removed. If both illustrations could use the same overlaid stripes, the shape has stopped identifying the selected path. [Original comparison study](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/futurism-flight-paths/README.md)
 
 ## CSS Translation
 

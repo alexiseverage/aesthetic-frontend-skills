@@ -12,7 +12,7 @@ subsets: []
 
 # New Objectivity / Neue Sachlichkeit
 
-Weimar-era realism that makes ordinary objects, people and institutions available for scrutiny through selection, exact description and deliberate placement. In George Grosz’s *Grey Day*, the line of the brickwork and the foreground official’s ribbon and briefcase organize a critical comparison. In Alexander Kanoldt’s *Still Life I*, equally precise edges separate pots, a brush and a red book in a quiet domestic arrangement. [Research and attributed views](../../../knowledge/aesthetics/new-objectivity.md)
+Weimar-era realism that makes ordinary objects, people and institutions available for scrutiny through selection, exact description and deliberate placement. In George Grosz’s *Grey Day*, the line of the brickwork and the foreground official’s ribbon and briefcase organize a critical comparison. In Alexander Kanoldt’s *Still Life I*, equally precise edges separate pots, a brush and a red book in a quiet domestic arrangement. [Research and attributed views](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/new-objectivity.md)
 
 ## Scope
 
@@ -62,7 +62,7 @@ Pair original, equally scaled specimen views with the relevant detail, an explic
 
 **Source observation**: In *Still Life I*, the red book and pale brush pot retain distinct outlines where their forms converge. The shared surface leaves the difference visible without an isolated detail view.
 
-**Proposed adaptation**: A fictional archive slip describes a 24 cm tray with a repair on its front rim. Draw both trays at the same visual scale and viewpoint. One repair meets the near rim and the other lies inside. Keep each repair’s position, condition note and source together. On narrow screens, stack complete specimen records in the same reading order. The same keyboard choice and textual answer must work without diagrams. The screen fails when an enlarged repair mark loses the rim that locates it or the captions lose their connection to each tray. [Original intake comparison](../../../docs/examples/new-objectivity-intake/index.html)
+**Proposed adaptation**: A fictional archive slip describes a 24 cm tray with a repair on its front rim. Draw both trays at the same visual scale and viewpoint. One repair meets the near rim and the other lies inside. Keep each repair’s position, condition note and source together. On narrow screens, stack complete specimen records in the same reading order. The same keyboard choice and textual answer must work without diagrams. The screen fails when an enlarged repair mark loses the rim that locates it or the captions lose their connection to each tray. [Original intake comparison](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/new-objectivity-intake/index.html)
 
 ## CSS Translation
 

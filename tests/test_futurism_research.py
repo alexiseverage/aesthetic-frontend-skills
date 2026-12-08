@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 
 import yaml
@@ -30,4 +31,8 @@ def test_futurism_installed_guidance_is_grounded_in_auditable_print_and_painting
     entry = ROOT / "skills/aesthetic-literacy/aesthetics/futurism.md"
     guidance = entry.read_text(encoding="utf-8")
     assert "## Information Structure / Interaction" in guidance
-    assert "[Research profile](../../../knowledge/aesthetics/futurism.md" in guidance
+    assert re.search(
+        r"\[Research profile\]\(https://github\.com/alexiseverage/aesthetic-frontend-skills/blob/"
+        r"[0-9a-f]{40}/knowledge/aesthetics/futurism\.md(?:#[^)]+)?\)",
+        guidance,
+    )

@@ -12,7 +12,7 @@ subsets: []
 
 # Aesthetic Movement
 
-A late nineteenth-century British movement with a transatlantic counterpart. Artists, designers and publishers made visual pleasure part of daily life. Give a featured object or picture and its surrounding ornament different scales or densities. The two should read together, whether they sit on the same patterned fabric or in adjoining panels. [Research profile](../../../knowledge/aesthetics/aesthetic-movement.md)
+A late nineteenth-century British movement with a transatlantic counterpart. Artists, designers and publishers made visual pleasure part of daily life. Give a featured object or picture and its surrounding ornament different scales or densities. The two should read together, whether they sit on the same patterned fabric or in adjoining panels. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/aesthetic-movement.md)
 
 ## Scope
 

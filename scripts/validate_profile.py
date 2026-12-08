@@ -96,6 +96,21 @@ def target_schema_warnings(body: str) -> list[str]:
     return [f"Missing target body section: '{section}'" for section in missing_body_markers(body, TARGET_BODY_SECTIONS)]
 
 
+def without_fenced_code(body: str) -> str:
+    visible_lines: list[str] = []
+    open_fence = ""
+    for line in body.splitlines():
+        match = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line)
+        if open_fence:
+            if match and match[1].startswith(open_fence) and not match[2].strip():
+                open_fence = ""
+        elif match and (match[1][0] == "~" or "`" not in match[2]):
+            open_fence = match[1]
+        else:
+            visible_lines.append(line)
+    return "\n".join(visible_lines)
+
+
 def authoring_errors(frontmatter: dict[str, Any], body: str) -> list[str]:
     sections = re.split(r"^## (.+)$", body, flags=re.M)
     headings = sections[1::2]
@@ -161,6 +176,7 @@ def validate_file(
     if legacy_authoring and require_authoring_format:
         errors.append(adoption_message)
     if slug not in RESEARCH_EXEMPTIONS and frontmatter.get("authoring_format") == 1:
+        body = without_fenced_code(body)
         errors.extend(authoring_errors(frontmatter, body))
 
     warnings: list[str] = []
