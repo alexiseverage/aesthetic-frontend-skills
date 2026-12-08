@@ -1,0 +1,709 @@
+{
+  "media": [
+    {
+      "artifact_id": "gumroad",
+      "record_id": "gumroad-discover",
+      "title": "Gumroad storefront system",
+      "creator": "Gumroad design and engineering team",
+      "publisher": "Gumroad",
+      "work_date": "Rebrand released 2021-11-26. Controls inspected in the December 2026 public edition",
+      "location": "Public web. United States publisher",
+      "source_url": "https://sahil.gumroad.com/p/introducing-the-new-gumroad",
+      "media_url": "https://gumroad.com/discover",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Header above featured products. Compared the resting, pointer-hover and held-down Start selling and Log in links. No login or account action."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion"
+          ],
+          "observation": "Both top actions have a 1px black outline and 4px radius. Resting Start selling is black and Log in is neutral. Hover makes Start selling pink and adds an opaque 4px by 4px, zero-blur black offset. The Log in link gains the offset without the pink fill. In the held pointer-down sample both offsets disappeared."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "type"
+          ],
+          "observation": "The bordered search field, thin product grid and compact categories leave the pink product-price flags and hover actions distinct."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "gumroad",
+      "record_id": "gumroad-home",
+      "title": "Gumroad storefront system",
+      "creator": "Gumroad design and engineering team",
+      "publisher": "Gumroad",
+      "work_date": "December 2026 public edition",
+      "location": "Public web. United States publisher",
+      "source_url": "https://sahil.gumroad.com/p/introducing-the-new-gumroad",
+      "media_url": "https://gumroad.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Public home masthead, hero and marketplace search at rest."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The current home places a rounded navigation shell above a large headline. The small dark Start selling control sits to the right while a second action sits near the search."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false,
+      "duplicate_of": "gumroad-discover"
+    },
+    {
+      "artifact_id": "byooooob",
+      "record_id": "byooooob-quote",
+      "title": "Byooooob agency homepage",
+      "creator": "Byooooob agency",
+      "publisher": "Byooooob",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://www.byooooob.com/work",
+      "media_url": "https://www.byooooob.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Hero quote and masthead contact links. Compared rest and hover."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "The two rounded links have a 1px black edge, solid pale face and opaque 4px by 5px black offset with zero blur. Hover lightens the quote face. The offset remains."
+        },
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Black condensed all-caps type and white-ish action faces stay separated from the purple, orange, green and pink hero ornaments. The right masthead action still reads as a control beyond the hero."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "ekmas-components",
+      "record_id": "ekmas-button-preview",
+      "title": "Neobrutalism Components",
+      "creator": "Samuel Breznjak, maintainer",
+      "publisher": "ekmas / Neobrutalism Components",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://github.com/ekmas/neobrutalism-components",
+      "media_url": "https://www.neobrutalism.dev/docs/button",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Button page, top Preview. Compared resting and settled hover states."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "The blue preview button has a 2px black border, 5px corners and a black 4px by 4px zero-blur offset. On hover the face meets the offset and the offset disappears."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "palette"
+          ],
+          "observation": "The demo sits within a ruled grid. Blue identifies selected preview tabs, while navigation is mostly white and black."
+        }
+      ],
+      "handling": "Credit Samuel Breznjak and the project. The source repository declares MIT. The rendered site, branding and any bundled third-party media are link-only for this study. Terms reviewed 2026-12-08.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "percentage-calculator",
+      "record_id": "percentage-first-formula",
+      "title": "Percentage Calculator",
+      "creator": "Muhamad Digdaya, publisher",
+      "publisher": "Muhamad Digdaya / GitHub Pages",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://muhamaddigdaya.github.io/percentage-calculator/",
+      "media_url": "https://muhamaddigdaya.github.io/percentage-calculator/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. First formula, on the pale panel inside the coral stack. Entered 25 and 80."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Square 2px black outlines enclose both operands. Only the formula result carries a 2px by 2px opaque salmon zero-blur offset. The outer coral container has a much larger black offset."
+        },
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The bold underlined heading and related salmon tints frame a symmetrical column of separate formulas. Editing the first pair displayed 20 inside the adjacent result field."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "brutal-theme",
+      "record_id": "brutal-theme-home",
+      "title": "Brutal theme for Astro",
+      "creator": "Elian Van Cutsem, theme author",
+      "publisher": "ElianCodes",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://astro.build/themes/details/brutal",
+      "media_url": "https://brutal.elian.codes/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Home hero and recent posts. Hovered Check out the blog."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Coral, cyan and orange content boxes sit on a pink field. Hard black underlays separate the blocks. The white rectangular blog action turns lavender on hover. Its black offset is visible at rest."
+        },
+        {
+          "dimensions": [
+            "type"
+          ],
+          "observation": "Large serif headings organize two secondary panels and the recent-posts section. The main heading uses sans, and short technology labels sit in chips."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "code-in-public",
+      "record_id": "code-in-public-home",
+      "title": "Code In Public",
+      "creator": "Paul Bratslavsky, author and publisher",
+      "publisher": "Code In Public",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://github.com/PaulBratslavsky/strapi-tanstack-start-starter",
+      "media_url": "https://codeinpublic.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Homepage My Channel link, Sign In navigation and Close banner controls at rest and hover."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion"
+          ],
+          "observation": "The lavender My Channel rectangle has a 2px black border and opaque 4px by 4px offset, reduced to 3px by 3px on hover. The pale lime Sign In cell uses the masthead divisions and fill with no offset of its own."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "type"
+          ],
+          "observation": "A plain two-column biography layout and active links sit behind a separately bounded Built With panel. The panel close uses the hard offset on a round silhouette."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "peanut-public",
+      "record_id": "peanut-download",
+      "title": "Peanut public site",
+      "creator": "Peanut team / Squirrel Labs Ltd, publisher",
+      "publisher": "Peanut",
+      "work_date": "Undated current edition",
+      "location": "Public web. England and Wales registered publisher",
+      "source_url": "https://peanut.me/en/press",
+      "media_url": "https://peanut.me/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Public hero. Compared the white Download now link at rest and hover without following the destination."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type"
+          ],
+          "observation": "Large black type is paired with hand-drawn outlined lettering on pink. The white action contrasts with the surrounding pink and yellow page."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "The action is a fully rounded button shape with a 1px black edge and opaque 4px by 4px offset. The offset stays attached as the link tips slightly on hover."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "neobrutalism-component-library",
+      "record_id": "neobrutalism-component-button",
+      "title": "NeoBrutalism component library",
+      "creator": "Neobrutalism project contributors",
+      "publisher": "Neobrutalism.com",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://github.com/neobrutalism/neobrutalism",
+      "media_url": "https://neobrutalism.com/docs/components/button",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Main Base UI Button preview and Sign In action, rest and settled hover."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "The preview has a 2px black border and a 4px by 4px opaque black offset at rest. Hover expands that to 6px by 6px. The publicly documented active sink is a recipe published in the example source."
+        },
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "A compact yellow current page label and bordered framework switch sit against cream. Selected panels carry this geometry beyond call-to-action styling."
+        }
+      ],
+      "handling": "Credit the Neobrutalism project. The source repository declares MIT. The site branding, rendered pages and third-party assets are link-only for this study. Terms reviewed 2026-12-08.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "photofiltr",
+      "record_id": "photofiltr-webflow-hero",
+      "title": "PhotoFiltr Webflow edition",
+      "creator": "mamartynas, Webflow maker account",
+      "publisher": "PhotoFiltr / Made in Webflow",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://webflow.com/made-in-webflow/website/photofiltr",
+      "media_url": "https://photofiltr.webflow.io/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Public hero, Start face swapping and Log in, rest and settled hover. No image uploads."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture"
+          ],
+          "observation": "The grain and gradient are behind the hero. The purple primary control remains an opaque face with a dark edge. The secondary login uses purple ink for its edge and offset."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "Both links have a 2px solid border and small rounded corners. On hover each moves 6px down and across to occupy its former hard offset, which disappears."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "neubrutalism-guide",
+      "record_id": "neubrutalism-guide-home",
+      "title": "Neubrutalism web design guide",
+      "creator": "neubrutalism.com repository contributors",
+      "publisher": "Neubrutalism.com",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://github.com/neubrutalism/neubrutalism.com",
+      "media_url": "https://neubrutalism.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Hero and top navigation. Compared See the code and Definition at rest and hover."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The giant black display on yellow is accompanied by loose swatch-like panels. The navigation is quieter than the headline and shows a boxed hit area on hover."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "See the code is square, with a 3px edge and 5px by 5px hard black offset at rest. Hover lightens the face and increases the offset to 8px by 8px."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "study-assistant",
+      "record_id": "study-assistant-input",
+      "title": "Study Assistant",
+      "creator": "Karthik Cherukuru, repository author",
+      "publisher": "Study Assistant / Vercel",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://github.com/karthik-cherukuru/study-planner",
+      "media_url": "https://study-planner-eosin-chi.vercel.app/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Public empty input screen and History and Upload PDF hover states. No data submitted."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Bright cyan header and magenta instructions enclose a work area whose large white textarea stays quiet enough to read. The disabled yellow action is visually muted."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "At rest, History and Upload PDF use 4px black outlines and 4px by 4px opaque offsets. Hover moves their faces into the offset. The site uses Breznjak’s design system in a separate authored workflow."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "tambo-brut-studio",
+      "record_id": "tambo-brut-studio-demo",
+      "title": "BRUT.STUDIO Tambo UI Demo",
+      "creator": "Tambo UI team, demo publisher",
+      "publisher": "Tambo",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://uibase.tambo.co/",
+      "media_url": "https://uibase.tambo.co/neobrutalism",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Top demo controls Let’s talk and View work, rest and hover."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial"
+          ],
+          "observation": "The oversized heading contains a blue outlined word in a sentence. Blue also distinguishes Let’s talk from the white View work face."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "motion"
+          ],
+          "observation": "Both hero controls have 2px black outlines and 4px by 4px opaque offsets. On hover their faces shift through the offset and it disappears. This is an authored component demo and repeats the Breznjak-like displacement seen elsewhere."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": true,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "raw-web-defaults",
+      "record_id": "default-document",
+      "title": "Motherfucking Website",
+      "creator": "Barry Smith, designer and developer",
+      "publisher": "Motherfucking Website",
+      "work_date": "Published 2013. Live edition inspected 2026",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://digiday.com/marketing/web-design/",
+      "media_url": "https://motherfuckingwebsite.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Heading and prose at the top of the original web document. Native document appearance."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "shape"
+          ],
+          "observation": "The default-looking serif text, bullets and page margins set reading order by document structure. The visible heading and prose do not need deliberately colored or shadowed control faces."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": false,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "cyan-desktop",
+      "record_id": "cyan-desktop-home",
+      "title": "Cyan Banister desktop site",
+      "creator": "Cyan Banister / Ugly Duckling, publishers",
+      "publisher": "cyanbanister.com",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://cyanbanister.com/",
+      "media_url": "https://cyanbanister.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Public start desktop at rest, with two layered window panels and pixel icon buttons."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Pink and blue panes have crisp borders and deliberate layering. Pixel icons, window title bars and desktop placement establish a period desktop metaphor beyond the visual device shared with Neubrutalism."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": false,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "ramp-plainstate",
+      "record_id": "plainstate-demo",
+      "title": "Plainstate web Brutalism demo",
+      "creator": "Rampstack, template publisher",
+      "publisher": "Rampstack",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://github.com/rampstackco/brutalist-web-theme",
+      "media_url": "https://rampstackco.github.io/brutalist-web-theme/demo/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Top incident status panel and Get Alerts / Read the History links at rest."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "A stark reading hierarchy pairs huge black type and a red status label with both filled and thick-outlined actions. The action silhouettes sit in the same zero-offset plane. This shows how a designed raw-web neighbor can share forceful geometry."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": false,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "figjam",
+      "record_id": "figjam-current-marketing",
+      "title": "FigJam current product marketing page",
+      "creator": "Figma, product and publisher",
+      "publisher": "Figma",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://www.figma.com/figjam/",
+      "media_url": "https://www.figma.com/figjam/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Public hero Try FigJam for free and Contact sales actions and violet geometric illustration."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Black and white rounded calls to action sit under the explanatory copy with no opaque offset. The violet composition at the right and the canvas sample introduce color independently of the controls."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": false,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "rewardkitty",
+      "record_id": "rewardkitty-live",
+      "title": "RewardKitty current site",
+      "creator": "RewardKitty, publisher",
+      "publisher": "RewardKitty",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://neobrutalism.com/showcase",
+      "media_url": "https://rewardkitty.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. Homepage masthead and Submit a Deal rest and hover."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "The blue submit control on the live site has a 4px by 4px zero-blur offset with alpha 0.1. The mostly neutral page and transparent shadow make this a useful weak boundary case."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": false,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "sale-part-two",
+      "record_id": "sale-closed-state",
+      "title": "99% Off Sale, Part II",
+      "creator": "Cards Against Humanity, campaign publisher",
+      "publisher": "Cards Against Humanity",
+      "work_date": "Undated current edition",
+      "location": "Public web. Production location unconfirmed",
+      "source_url": "https://www.99percentoffsale.com/",
+      "media_url": "https://www.99percentoffsale.com/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Chrome desktop, 1280 × 900 CSS px. First screen and the closed sale state around 920 px down. A 2018 edition is mentioned by the publisher."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial"
+          ],
+          "observation": "The red-white display lettering and crossed diagonal closed-sale overlays are legible. The sale is over, and this view cannot verify the purchasable controls of either edition."
+        }
+      ],
+      "handling": "Credit the maker and publisher as listed. Reproduction, display, cropping, download and production reuse terms unconfirmed at review. Link and analyze only.",
+      "qualifying_example": false,
+      "downloaded": false
+    }
+  ]
+}

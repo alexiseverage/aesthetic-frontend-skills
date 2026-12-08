@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>North Yard Repair Day · Reserve a drop-off</title>
+<link rel="stylesheet" href="desk.css">
+<main>
+  <header class="masthead">
+    <p class="event">North Yard Repair Day</p>
+    <h1>Book a repair<br>drop-off.</h1>
+    <p>Bring one broken item. A volunteer will take a look and tell you what can be fixed.</p>
+  </header>
+  <div class="desk">
+    <form>
+      <fieldset>
+        <legend>Choose a drop-off</legend>
+        <label class="choice">
+          <input type="radio" name="slot" value="9:30" aria-label="Saturday, 9:30 a.m. · Clothing and bags" checked>
+          <span class="ticket">
+            <span class="time">Saturday, 9:30 a.m.</span>
+            <span>Clothing and bags</span>
+          </span>
+          <span class="availability">Available</span>
+          <span class="selected" aria-hidden="true">Selected</span>
+        </label>
+        <label class="choice">
+          <input type="radio" name="slot" value="11:45" aria-label="Saturday, 11:45 a.m. · Electrical and small appliance assessment">
+          <span class="ticket">
+            <span class="time">Saturday, 11:45 a.m.</span>
+            <span>Electrical and small appliance assessment</span>
+          </span>
+          <span class="availability">Available</span>
+          <span class="selected" aria-hidden="true">Selected</span>
+        </label>
+      </fieldset>
+      <div class="submit-row">
+        <button type="submit">Reserve drop-off <span aria-hidden="true">→</span></button>
+        <p role="status"></p>
+      </div>
+    </form>
+    <aside aria-labelledby="arrival">
+      <h2 id="arrival">On the day</h2>
+      <dl>
+        <dt>Where</dt>
+        <dd>North Yard Workshop<br>Enter through the orange gate.</dd>
+        <dt>Bring</dt>
+        <dd>Your item and any parts needed to test it.</dd>
+      </dl>
+    </aside>
+  </div>
+</main>
+<script src="desk.js"></script>
+</html>
