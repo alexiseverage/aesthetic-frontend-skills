@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "Serramonte and Florin support shared suite codes between the plan and list and a scale difference at anchors. The corpus favors Northern California print foldouts, which establishes a narrower claim than an era-wide color or format rule.",
+  "remaining_work": "Add a geographically distinct directory with an intact legend and store index if broader regional coverage is needed. Treat UI behavior as proposed."
+}
