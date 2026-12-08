@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The checked ledger agrees at 27. The removable EAI 231R board and installed TR-48 and Dornier views put visible patch endpoints on a repeated field and distinguish routing from monitoring. The photographs leave fine terminal labels unresolved.",
+  "remaining_work": "Use a legible manufacturer manual or demonstration before describing exact terminal labels, routing semantics, or historical response."
+}

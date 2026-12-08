@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The native 2.x and 3.0 client examples and Poynor's separate channel work support destination art inside a persistent service frame. The checked ledger agrees at 21 and separates CD-ROM companions from native behavior.",
+  "remaining_work": "Use dated manual walkthroughs or complete recorded client sessions before making historical timing claims about sign-on or progressive channel loading."
+}
