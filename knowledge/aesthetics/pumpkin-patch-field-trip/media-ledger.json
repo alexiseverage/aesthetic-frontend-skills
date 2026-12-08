@@ -1,0 +1,1038 @@
+{
+  "media": [
+    {
+      "record_id": "griffin-map-native",
+      "artifact_id": "griffin-map",
+      "title": "Griffin Farms Pumpkin Patch map",
+      "creator": "Griffin Farms, grower and publisher",
+      "place": "West Blocton, Alabama, USA",
+      "edition": "Visible on the 2026 program page. File undated",
+      "source_form": "station map",
+      "source_url": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "media_url": "https://img1.wsimg.com/isteam/ip/6a804ccc-85f6-423c-b521-c2aed2291577/image0%20(1).png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Left-center wagon station, arrow above it and lower-left restrictions",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "An orange flag sits by the named wagon station. Large arrows connect it with named clusters of line-drawn destinations. Asterisks mark attractions unavailable on weekdays."
+        }
+      ],
+      "resolution": {
+        "width": 2560,
+        "height": 2560
+      },
+      "sha256": "95a93602ec04f17fc637bd7874ce2e20e0ddc1d7ee13685e886dd48e28cd0b3e"
+    },
+    {
+      "record_id": "griffin-rotation-native",
+      "artifact_id": "griffin-rotation",
+      "title": "Station Rotation Order",
+      "creator": "Griffin Farms, grower and publisher",
+      "place": "West Blocton, Alabama, USA",
+      "edition": "Visible on the 2026 program page. File undated",
+      "source_form": "station schedule",
+      "source_url": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "media_url": "https://img1.wsimg.com/isteam/ip/6a804ccc-85f6-423c-b521-c2aed2291577/image1.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Rows 3–4 and wraparound example below row 7",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same orange and station name appear as a numbered star. A written example starts a group at station 3, cycles it through the last station and back to the first, and tells it to wait for another group to leave."
+        }
+      ],
+      "resolution": {
+        "width": 2560,
+        "height": 2560
+      },
+      "sha256": "9b9f7970dcc9cfae374cf89e05471c052bf370030e35d8ac1f90595223efe945"
+    },
+    {
+      "record_id": "griffin-brochure-full",
+      "artifact_id": "griffin-brochure",
+      "title": "Griffin Farms field trip brochure",
+      "creator": "Griffin Farms, grower and publisher",
+      "place": "West Blocton, Alabama, USA",
+      "edition": "Visible on the 2026 program page. File undated",
+      "source_form": "admission brochure",
+      "source_url": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "media_url": "https://img1.wsimg.com/blobby/go/6a804ccc-85f6-423c-b521-c2aed2291577/downloads/518c38e9-ad01-447d-8c86-de5c23b6879b/Ice%20Cream%20Brochure%20Menu%20Template%20-%20Made%20with%20P.jpg?ver=1793213396468",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Three panels, middle footwear and right admission/lunch blocks",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Farm-published raster with a PosterMyWall production mark. Individual design, photography and template credits are unstated.",
+      "rights_source": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An illustrated trim and faux wood frame surround three cream panels. The right panel separates group admission and lunch instructions. The middle places footwear beneath the attraction list."
+        }
+      ],
+      "resolution": {
+        "width": 900,
+        "height": 636
+      },
+      "sha256": "144f9299c511a0d217333e6c8eb28b9edb121f4dad7fcada8b5acca2c150934d"
+    },
+    {
+      "record_id": "griffin-hunt-full",
+      "artifact_id": "griffin-hunt",
+      "title": "Griffin Farms Scavenger Hunt",
+      "creator": "Griffin Farms, grower and publisher",
+      "place": "West Blocton, Alabama, USA",
+      "edition": "Visible on the 2026 program page. File undated",
+      "source_form": "activity sheet",
+      "source_url": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "media_url": "https://img1.wsimg.com/blobby/go/6a804ccc-85f6-423c-b521-c2aed2291577/downloads/6c0bc399-2b5a-4b7f-9b77-e500d6d0d46c/Christmas%20Scavenger%20Hunt%20-%20Made%20with%20PosterMyW.jpg?ver=1793213396469",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Whole sheet, wagon ride and tire mountain in the top two rows",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Farm-published raster with a PosterMyWall production mark. Individual illustration and template credits are unstated.",
+      "rights_source": "https://griffinfarmal.com/pumpkin-patch-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A grid makes each attraction, crop or animal a named picture beside an empty square that can be marked. The list recognizes sites and objects without giving a required order."
+        }
+      ],
+      "resolution": {
+        "width": 695,
+        "height": 900
+      },
+      "sha256": "38046c5b6c45d6b889dce70c2306bac03346b5ec5b076b433d4e1167c057c60f"
+    },
+    {
+      "record_id": "johnson-bus-original",
+      "artifact_id": "johnson-bus-map",
+      "title": "Johnson’s school bus field-trip map",
+      "creator": "Johnson’s Pumpkin Farm, grower and publisher",
+      "place": "Saginaw, Michigan, USA",
+      "edition": "September 2023 upload path. File undated",
+      "source_form": "bus map",
+      "source_url": "https://johnsonsgiantpumpkins.com/fieldtrip/",
+      "media_url": "https://johnsonsgiantpumpkins.com/wp-content/uploads/2023/09/school-bus-field-trip-map.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Upper-left key, pink X near center and driveway exits at right",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Farm-published aerial route overlay. Base imagery provider and overlay designer are not credited in the viewed file.",
+      "rights_source": "https://johnsonsgiantpumpkins.com/fieldtrip/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Lime, blue and red arrows assign separate entrance, parking and exit movements. A pink X and the upper-left text key locate unloading. The published arrival instructions give the map specifically to bus drivers."
+        }
+      ],
+      "resolution": {
+        "width": 886,
+        "height": 932
+      },
+      "sha256": "a210128372a9f4623debe28cee9011effc41b8ff05ec4de1a2c0e4b35396a2c1"
+    },
+    {
+      "record_id": "johnson-bus-display",
+      "artifact_id": "johnson-bus-map",
+      "title": "Johnson’s school bus field-trip map",
+      "creator": "Johnson’s Pumpkin Farm, grower and publisher",
+      "place": "Saginaw, Michigan, USA",
+      "edition": "September 2023 upload path. File undated",
+      "source_form": "bus map",
+      "source_url": "https://johnsonsgiantpumpkins.com/fieldtrip/",
+      "media_url": "https://johnsonsgiantpumpkins.com/wp-content/uploads/2023/09/school-bus-field-trip-map-761x800.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Embedded responsive derivative, upper-left key and central intersection",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Farm-published aerial route overlay. Base imagery provider and overlay designer are not credited in the viewed file.",
+      "rights_source": "https://johnsonsgiantpumpkins.com/fieldtrip/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The smaller raster preserves the same aerial field, turn sequence, labeled directions and pink unloading X."
+        }
+      ],
+      "duplicate_of": "johnson-bus-original",
+      "resolution": {
+        "width": 761,
+        "height": 800
+      },
+      "sha256": "a4ea75d9ac1e393fb5b7d63a9c29b75a46aeae094610da28f0bb62deedf168ef"
+    },
+    {
+      "record_id": "skelly-map-side",
+      "artifact_id": "skelly-map",
+      "title": "Skelly’s field-trip activity map",
+      "creator": "Skelly’s Farm Market, grower and publisher",
+      "place": "Janesville, Wisconsin, USA",
+      "edition": "Visible in the 2026 season portal. File undated",
+      "source_form": "activity map",
+      "source_url": "https://www.skellysfarmmarket.com/teacher",
+      "media_url": "https://www.skellysfarmmarket.com/_files/ugd/213c52_8e6541fae99d42948b943a7f193370eb.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Sheet p. 1, upper-right inset and yellow pins 1 and 7",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.skellysfarmmarket.com/teacher",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Yellow numbered pins index named activities and corresponding age and duration information in the inset. Green labels separate amenities. The class takes its wagon assignment from the lead teacher and can choose among the other activities."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 2605,
+        "height": 2013
+      },
+      "sha256": "c9371162c96be4c527c0265160a52f2a2ce3e6243e7f1e8480e84ea4da34f365"
+    },
+    {
+      "record_id": "skelly-guide-side",
+      "artifact_id": "skelly-guide",
+      "title": "Skelly’s Field Trip Teacher Guide",
+      "creator": "Skelly’s Farm Market, grower and publisher",
+      "place": "Janesville, Wisconsin, USA",
+      "edition": "Visible in the 2026 season portal. File undated",
+      "source_form": "teacher guide",
+      "source_url": "https://www.skellysfarmmarket.com/teacher",
+      "media_url": "https://www.skellysfarmmarket.com/_files/ugd/213c52_8e6541fae99d42948b943a7f193370eb.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Sheet p. 2, green wagon panel, blue snack panel and yellow maze panel",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.skellysfarmmarket.com/teacher",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The separately titled reverse instruction sheet gives the assigned wagon time its own writing line. The copy offers other activities if a class misses the ride. Maze options and supervised group rules occupy a separate column."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 2013,
+        "height": 2605
+      },
+      "sha256": "c9371162c96be4c527c0265160a52f2a2ce3e6243e7f1e8480e84ea4da34f365"
+    },
+    {
+      "record_id": "pine-payment",
+      "artifact_id": "pine-checkin",
+      "title": "Pinehaven field-trip payment form",
+      "creator": "Pinehaven Farm, grower and publisher",
+      "place": "Wyoming, Minnesota, USA",
+      "edition": "Undated PDF, January 2025 upload path",
+      "source_form": "check-in form",
+      "source_url": "https://www.pinehavenfarm.com/school-field-trips",
+      "media_url": "https://www.pinehavenfarm.com/wp-content/uploads/2025/01/FieldTrip-CheckIn-Form.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 2, right box and group-tally lines",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.pinehavenfarm.com/school-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The group and payment tallies sit beside a box for staff to record stickers, driver passes and receipt of the group. These are two roles on one form."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "e8a9b3d1c18a7d74c1677dbb0a216296dac60b200748d82ba8a346d39fc5c955"
+    },
+    {
+      "record_id": "pine-payment-cover",
+      "artifact_id": "pine-checkin",
+      "title": "Pinehaven field-trip payment form",
+      "creator": "Pinehaven Farm, grower and publisher",
+      "place": "Wyoming, Minnesota, USA",
+      "edition": "Undated PDF, January 2025 upload path",
+      "source_form": "check-in form",
+      "source_url": "https://www.pinehavenfarm.com/school-field-trips",
+      "media_url": "https://www.pinehavenfarm.com/wp-content/uploads/2025/01/FieldTrip-CheckIn-Form.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 1, bulleted check-in policy",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.pinehavenfarm.com/school-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Below a bright outlined wordmark, plain serif bullets describe group check-in before bus unloading and a day-specific sticker for fall trips. No sticker or issued pass is shown."
+        }
+      ],
+      "duplicate_of": "pine-payment",
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "e8a9b3d1c18a7d74c1677dbb0a216296dac60b200748d82ba8a346d39fc5c955"
+    },
+    {
+      "record_id": "pine-weather-page",
+      "artifact_id": "pine-weather",
+      "title": "Pinehaven Weather Policy for Field Trips",
+      "creator": "Pinehaven Farm, grower and publisher",
+      "place": "Wyoming, Minnesota, USA",
+      "edition": "Revision 1/25 printed in the PDF",
+      "source_form": "weather policy",
+      "source_url": "https://www.pinehavenfarm.com/school-field-trips",
+      "media_url": "https://www.pinehavenfarm.com/wp-content/uploads/2025/01/PinehavenSchoolTourPacket.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Packet PDF p. 3, branches under severe-weather bullets",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.pinehavenfarm.com/school-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Bold branch leads distinguish farm cancellation for severe conditions, a teacher’s cancellation in inclement conditions and proceeding as scheduled. An outdoor trip can continue in inclement weather."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "01a5c7866fab7bc5fec7baae7233ddf418947c71c3195b2a9f4dfdcde8192d39"
+    },
+    {
+      "record_id": "pine-guidelines",
+      "artifact_id": "pine-chaperone",
+      "title": "Pinehaven Teacher/Chaperone Guidelines and Form",
+      "creator": "Pinehaven Farm, grower and publisher",
+      "place": "Wyoming, Minnesota, USA",
+      "edition": "January 2025 packet",
+      "source_form": "chaperone form",
+      "source_url": "https://www.pinehavenfarm.com/school-field-trips",
+      "media_url": "https://www.pinehavenfarm.com/wp-content/uploads/2025/01/PinehavenSchoolTourPacket.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Packet PDF p. 5, first instruction, fall trip section and last bold instruction",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.pinehavenfarm.com/school-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Numbered instructions lead with the person responsible for checking in before unloading. The fall program lists a trolley to the patch, and the last bold instruction leads to a signed acknowledgment on the next page."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "01a5c7866fab7bc5fec7baae7233ddf418947c71c3195b2a9f4dfdcde8192d39"
+    },
+    {
+      "record_id": "pine-signature",
+      "artifact_id": "pine-chaperone",
+      "title": "Pinehaven Teacher/Chaperone Guidelines and Form",
+      "creator": "Pinehaven Farm, grower and publisher",
+      "place": "Wyoming, Minnesota, USA",
+      "edition": "Revision 1/25 printed in the PDF",
+      "source_form": "chaperone form",
+      "source_url": "https://www.pinehavenfarm.com/school-field-trips",
+      "media_url": "https://www.pinehavenfarm.com/wp-content/uploads/2025/01/PinehavenSchoolTourPacket.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Packet PDF p. 6, acknowledgment and separated signature fields",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.pinehavenfarm.com/school-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "This acknowledgment names the supervising adult and points back to the preceding guidelines. Blank lines separate identity and signature from the body copy."
+        }
+      ],
+      "duplicate_of": "pine-guidelines",
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "01a5c7866fab7bc5fec7baae7233ddf418947c71c3195b2a9f4dfdcde8192d39"
+    },
+    {
+      "record_id": "pine-consent-page",
+      "artifact_id": "pine-consent",
+      "title": "Pinehaven Parental Consent Form",
+      "creator": "Pinehaven Farm, grower and publisher",
+      "place": "Wyoming, Minnesota, USA",
+      "edition": "January 2025 packet. Form undated",
+      "source_form": "consent form",
+      "source_url": "https://www.pinehavenfarm.com/school-field-trips",
+      "media_url": "https://www.pinehavenfarm.com/wp-content/uploads/2025/01/PinehavenSchoolTourPacket.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Packet PDF p. 4, date blanks and independently titled signature section",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.pinehavenfarm.com/school-field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A distinct parent-facing form opens with the role and dated trip, then leaves wide ruled blanks for parent, school and chaperone acknowledgment. This is separate from the teacher’s acceptance of operating instructions."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "01a5c7866fab7bc5fec7baae7233ddf418947c71c3195b2a9f4dfdcde8192d39"
+    },
+    {
+      "record_id": "apple-ridge-letter",
+      "artifact_id": "apple-ridge-guide",
+      "title": "Apple Ridge Orchards Group Leader Guide",
+      "creator": "Apple Ridge Orchards, grower and publisher",
+      "place": "Warwick, New York, USA",
+      "edition": "September 2024 upload path. Letter undated",
+      "source_form": "group leader guide",
+      "source_url": "https://appleridgeorchards.com/wp-content/uploads/2024/09/Group-Leader-Guide-ARO.pdf",
+      "media_url": "https://appleridgeorchards.com/wp-content/uploads/2024/09/Group-Leader-Guide-ARO.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 1, self-guided section, check-in and departure",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://appleridgeorchards.com/wp-content/uploads/2024/09/Group-Leader-Guide-ARO.pdf",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Bold paragraph leads divide duration, check-in, lunch and departure. A separate inset recommends classroom-sized rotation and leaves the sequence to group leaders. The letter distinguishes the optional shop visit at departure from the trip."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "6f3198336300f4c5afbbf242e0840f76c30389cb228e3282407a95b8a7ceeb0b"
+    },
+    {
+      "record_id": "little-trip-sheet",
+      "artifact_id": "little-trip-info",
+      "title": "Little Munchkins Pumpkin Patch Field Trip Info",
+      "creator": "Little Munchkins Pumpkin Patch and Farm Activities LLC, grower and publisher",
+      "place": "Alma, Kansas, USA",
+      "edition": "March 2020 upload path. Sheet undated",
+      "source_form": "teacher guide",
+      "source_url": "https://littlemunchkinspumpkinpatch.com/reservations",
+      "media_url": "https://littlemunchkinspumpkinpatch.com/wp-content/uploads/2020/03/Field-Trip-Info.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 1, underlined arrival section and lower picking rules",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://littlemunchkinspumpkinpatch.com/reservations",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The reserved arrival time and contact for conditions sit among the preparation bullets. A separate arrival section says who checks in and when to form groups. The packing and picking terms are edition-specific."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "3873091f741e4d5150e04ea372d34a8c25082b4b038dbe92d4850f86a1f80832"
+    },
+    {
+      "record_id": "red-barn-form",
+      "artifact_id": "red-barn-reservation",
+      "title": "The Orchards at Red Barn Fall Field Trip Reservation",
+      "creator": "The Orchards at Red Barn, grower and publisher",
+      "place": "Lowell, Michigan, USA",
+      "edition": "Undated printable edition",
+      "source_form": "reservation form",
+      "source_url": "https://irp.cdn-website.com/7f09f798/files/uploaded/Fall_Field_Trip_Reservation_%282%29.pdf",
+      "media_url": "https://irp.cdn-website.com/7f09f798/files/uploaded/Fall_Field_Trip_Reservation_%282%29.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 1, date choices, confirmation line and departure supplies",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://irp.cdn-website.com/7f09f798/files/uploaded/Fall_Field_Trip_Reservation_%282%29.pdf",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Ruled blanks distinguish school and class counts, two possible times, and a forthcoming confirmation. Lower down, a short operational list asks for a named bag to carry the pie pumpkin home and a way to call the group into count."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "ccb5ecf97ecda25d79a5fc4152200e65e8c43e7ec14d11e6d0a1d24d57ced046"
+    },
+    {
+      "record_id": "white-post-fall",
+      "artifact_id": "white-post-form",
+      "title": "White Post Farms Field Trip Info Form – Fall",
+      "creator": "White Post Farms, operator and publisher",
+      "place": "Melville, New York, USA",
+      "edition": "September 2025 upload path. Form undated",
+      "source_form": "reservation form",
+      "source_url": "https://www.whitepostfarms.com/wp-content/uploads/2025/09/Field-Trip-Request-Form-FALL.pdf",
+      "media_url": "https://www.whitepostfarms.com/wp-content/uploads/2025/09/Field-Trip-Request-Form-FALL.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 1, requested dates, lower time row and headcounts",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.whitepostfarms.com/wp-content/uploads/2025/09/Field-Trip-Request-Form-FALL.pdf",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A plain black form separates a date request from selection of time slot and records students, parent chaperones and staff separately. The included pumpkin and hayride sit beside program terms rather than appearing as sale inventory."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "ea2dd12d9c9bd8c40cad8caedbbaf4b255c89664de0e500bf3c7940f5b9264fd"
+    },
+    {
+      "record_id": "amazing-arrival",
+      "artifact_id": "amazing-guide",
+      "title": "Amazing Acres Field Trip Guide for Teachers",
+      "creator": "Amazing Acres, grower and publisher",
+      "place": "Edwardsburg, Michigan, USA",
+      "edition": "Filename identifies 2025. The PDF itself is undated",
+      "source_form": "teacher guide",
+      "source_url": "https://www.amazingacres.com/field-trips",
+      "media_url": "https://www.amazingacres.com/pdf/field-trip-guide-2025.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 1, arrival, payment and hayride sections",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.amazingacres.com/field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Bold section labels carry the group from arrival and payment to a ride assigned on site. A rider who misses or skips the ride can collect a pumpkin at departure. The text does not need a site map to offer this fallback."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "ecffb6ef0eeae97d7b8d8322ea859421c771bad26217d50b32cfe896ea2f1eb8"
+    },
+    {
+      "record_id": "amazing-departure",
+      "artifact_id": "amazing-guide",
+      "title": "Amazing Acres Field Trip Guide for Teachers",
+      "creator": "Amazing Acres, grower and publisher",
+      "place": "Edwardsburg, Michigan, USA",
+      "edition": "Filename identifies 2025. The PDF itself is undated",
+      "source_form": "teacher guide",
+      "source_url": "https://www.amazingacres.com/field-trips",
+      "media_url": "https://www.amazingacres.com/pdf/field-trip-guide-2025.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 2, separately headed lunch and departure instructions",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://www.amazingacres.com/field-trips",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Departure instructions name a group announcement and hand-cleaning before leaving. The second page continues the first page’s itinerary and uses the same typographic hierarchy."
+        }
+      ],
+      "duplicate_of": "amazing-arrival",
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "ecffb6ef0eeae97d7b8d8322ea859421c771bad26217d50b32cfe896ea2f1eb8"
+    },
+    {
+      "record_id": "fiddlesticks-slip",
+      "artifact_id": "fiddlesticks-permission",
+      "title": "Fiddlesticks Farms Field Trip Parent Permission Slip",
+      "creator": "Fiddlesticks Farms, grower and publisher",
+      "place": "Midland, Texas, USA",
+      "edition": "November 2026 upload path. Form undated",
+      "source_form": "permission slip",
+      "source_url": "https://fiddlesticksfarms.com/field-trips/",
+      "media_url": "https://fiddlesticksfarms.com/wp-content/uploads/2026/11/Permissions.v3.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF p. 1, checkboxes under Field Trip Requirements and yellow return deadline",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://fiddlesticksfarms.com/field-trips/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An illustrated farm crest tops functional date and class blanks. Checkboxes list conditions for joining the group. A strong yellow line is reserved for the return deadline near the signature block."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "28876d03611dd89cf382f3d81fdeb258263253faef6fb4ef1c9215b41ea62a08"
+    },
+    {
+      "record_id": "oregon-sample-schedule",
+      "artifact_id": "oregon-toolkit",
+      "title": "Oregon Farm Field Trip Toolkit sample schedule",
+      "creator": "Oregon Farm to School and School Garden Network, educational publisher",
+      "place": "Oregon, USA",
+      "edition": "The linked update is undated on the viewed sheet",
+      "source_form": "contextual schedule",
+      "source_url": "https://oregonfarmtoschool.org/wp-content/uploads/OFSSGNs-Farm-Field-Trip-Toolkit-6.2021-UPDATE.pdf",
+      "media_url": "https://oregonfarmtoschool.org/wp-content/uploads/OFSSGNs-Farm-Field-Trip-Toolkit-6.2021-UPDATE.pdf#page=10",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Toolkit PDF p. 10, Appendix 3 rotations and meeting spot",
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://oregonfarmtoschool.org/wp-content/uploads/OFSSGNs-Farm-Field-Trip-Toolkit-6.2021-UPDATE.pdf",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Times align left, and bold group names identify rotations that share a meeting spot before handwashing and lunch. This is a general farm-trip planning example."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1063,
+        "height": 1375
+      },
+      "sha256": "4429ee84be277eb116444fdabacb23afec20bcb5f28f683bb6abb3de9000253e"
+    },
+    {
+      "record_id": "eckert-date-and-tallies",
+      "artifact_id": "eckert-ticket",
+      "title": "Eckert’s Belleville Farm Pumpkin Group Tour",
+      "creator": "Eckert’s Belleville Farm, grower and event publisher",
+      "place": "Belleville, Illinois, USA",
+      "edition": "2026 tour booking edition",
+      "source_form": "group ticket request",
+      "source_url": "https://eckerts.com/belleville-school-tours/",
+      "media_url": "https://eckerts.ticketspice.com/belleville-farm-pumpkin-group-tour-2026",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "1200 × 875 Chrome viewport. Location and Tickets panels, date picker and group fields",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://eckerts.com/belleville-school-tours/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bordered Tickets panel makes date selection distinct from the student, chaperone and teacher count fields and lunch pickup instructions. Opening Choose Date showed December 2026 with faded days. No date was selected, no form submitted and no issued ticket inspected."
+        }
+      ],
+      "states": [
+        "Initial date selection prompt",
+        "December 2026 date picker opened"
+      ]
+    },
+    {
+      "record_id": "proulx-weekday-fr",
+      "artifact_id": "proulx-weekday",
+      "title": "Ferme Proulx weekday visit program",
+      "creator": "Ferme Proulx et Érablière, grower and publisher",
+      "place": "Cumberland, Ottawa, Ontario, Canada",
+      "edition": "Undated bilingual web edition inspected in 2026",
+      "source_form": "weekday program and package guide",
+      "source_url": "https://proulxfarm.com/fr/citrouilles/visite-sur-semaine/",
+      "media_url": "https://proulxfarm.com/fr/citrouilles/visite-sur-semaine/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "1200 × 875 Chrome viewport. French group packages followed by individual/family packages",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://proulxfarm.com/fr/citrouilles/visite-sur-semaine/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Red rules enclose group blocks for morning, afternoon and all-day visits. French copy keeps 24-hour ranges adjacent to each package; one payment and packed-lunch conditions belong to group packages. Separate family options share the pumpkin-picking material."
+        }
+      ],
+      "states": [
+        "French weekday program loaded",
+        "English locale link opened"
+      ]
+    },
+    {
+      "record_id": "proulx-weekday-en",
+      "artifact_id": "proulx-weekday",
+      "title": "Ferme Proulx weekday visit program",
+      "creator": "Ferme Proulx et Érablière, grower and publisher",
+      "place": "Cumberland, Ottawa, Ontario, Canada",
+      "edition": "Undated bilingual web edition inspected in 2026",
+      "source_form": "weekday program and package guide",
+      "source_url": "https://proulxfarm.com/fr/citrouilles/visite-sur-semaine/",
+      "media_url": "https://proulxfarm.com/pumpkinfest/weekday-visit/",
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "interactive",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "1200 × 875 Chrome viewport. English language state reached from French site",
+      "downloaded": false,
+      "generated": false,
+      "handling": "No use-specific permission confirmed at review. Link and analyze only. No embedding, cropping for publication, offered download or production reuse.",
+      "reproduction_credit": "Publisher-supplied digital reproduction. Individual design and reproduction credits are unstated.",
+      "rights_source": "https://proulxfarm.com/fr/citrouilles/visite-sur-semaine/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The English sibling keeps the numbered visit packages and group-versus-family distinction. The all-day window differs between language versions as viewed. Treat both as evidence for grouping and localization and confirm actual times with the operator."
+        }
+      ],
+      "duplicate_of": "proulx-weekday-fr",
+      "states": [
+        "English version opened from the French locale control"
+      ]
+    }
+  ]
+}

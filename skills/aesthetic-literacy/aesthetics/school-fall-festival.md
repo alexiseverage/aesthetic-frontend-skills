@@ -5,71 +5,74 @@ family: vernacular-commercial
 era: K-12 and community event flyers; contemporary
 aliases: ["fall festival flyer", "school carnival fall"]
 status: canonical
-evidence_level: limited
+evidence_level: standard
 related: []
 subsets: []
 ---
 
 # School Fall Festival
 
-School Fall Festival is the operational paper language of a PTA or school-community event: photocopied flyers, booth forms, raffle stubs, volunteer slots, bake-sale labels, gym maps, ticket bundles, sponsor notes, and pickup/cleanup instructions. Its charm comes from organized community effort, not generic fall branding.
+School Fall Festival is the temporary visitor guide a school and its parent or community group put into circulation. An invitation tells families when and where to arrive. A map, schedule or ticket sheet gives each activity a place, time or participation rule that someone can use on the day. The label describes a design direction with local titles such as Fall Fest, Autumn Fair and 秋祭り.
 
 ## Scope
 
-Use it for event planning, volunteer coordination, booth registration, ticketing, schedules, or family information. Preserve plain-language logistics and inclusive participation. Avoid assuming every family can donate money, food, or unpaid labor.
+Use it for a family event guide, booth directory, fair schedule, ticket information or volunteer shifts. On a brief for a school leaf-rubbing activity, give a visitor the booth hours, location and how to join. A classroom bulletin board gives the class a leaf term to find or answer and keeps the prompt beside the specimen.
 
 ## 7-Dimension Profile
 
-**Palette**: Use copier white or manila, construction-paper orange/yellow, school red or blue, marker black, and one leaf green accent. Keep ticket and safety colors distinct from decoration.
+**Palette**: Set working labels and prices in dark ink on a calm field. School colors, warm accents and monochrome all have precedents. Ed White PTA uses aqua and navy for its space-themed presale. Keep the difference between free entry, paid activities and route information readable in text.
 
-**Type**: Use bold flyer sans or slab, marker subheads, mono ticket serials, form labels, and clear schedule numerals. Avoid polished event-brand script.
+**Type**: Give the event title and date distinct sizes. Use a plain face for time ranges, amounts, place names and exceptions. The Tremont map repeats the same numerals in the site drawing and legend. Use rules to keep a quantity alongside its unit and rate in print.
 
-**Texture**: Photocopy grain, staple marks, perforated tickets, cardstock, masking tape, marker, cafeteria paper, stamp ink, and bulletin-board pinholes create the event system.
+**Texture**: Flat paper and crisp rules support directions and order forms. A printed cut line has a job where a return slip leaves the notice. The plaid surrounding Kahului’s program sheets is graphic ornament. Paper stock and printing methods are unverified.
 
-**Shape**: Use booth rectangles, gym grids, raffle strips, tear-off tabs, signup lines, ticket stacks, volunteer checkboxes, table numbers, and arrows to entrances/exits.
+**Shape**: Use a labeled zone, arrow, table or numbered rectangle when it corresponds to a destination. Keep any decorative ticket silhouette away from the meaning of price or entry. A dashed rule can separate the explanation from a paper response area.
 
-**Motion**: Use ticket printing, signup confirmation, booth pinning, schedule highlighting, or raffle-stub tear. Reduced motion shows the confirmed form and printable stub.
+**Motion**: A still guide works at the gate and in print. Show new hours or a changed location in the affected row. A native disclosure can show longer directions with the same operation and settled information under reduced motion.
 
-**Spatial**: Organize as a flyer/form plus ticket or volunteer rail. Group information by before-event, during-event, and cleanup; keep date/time/location persistent.
+**Spatial**: Put event date, hours and arrival location together. Organize booths in readable rows or a legend. Repeat a place name or code on the map and its listing. Keep prices and exceptions beside their activities. On a small screen the directory can precede the sketch.
 
-**Cultural markers**: Markers include PTA/PTO communication, multipurpose gym or playground, bake sale, games, craft tables, volunteer shifts, raffle tickets, setup/cleanup, family attendance, and school policies.
+**Cultural markers**: Name the school and organizing group, local activities and how families can take part. Booths, volunteers, tickets and a reused school site express the community context. Local editions can use school-year celebrations, an autumn fair or a clearly identified Halloween event.
 
 ## Non-Negotiables
 
-**Non-negotiables**: event logistics hierarchy + booth/volunteer form + ticket or flyer material + clear date/location/schedule.
+**Non-negotiables**: Identify the event and its access conditions early. Make the activity name, place and participation details correspond wherever they recur. Keep family logistics usable independently of the seasonal art.
 
 ## Connotation
 
-**Mode:** contemporary community vernacular. It should feel accessible and collective, not like a commercial lifestyle festival.
+**Mode:** contemporary community vernacular. Let precise, welcoming information convey the work of a school community. Name donations or volunteering as separate choices wherever the organizers offer them.
 
 ## Related / Subsets
 
-Unlike Classroom Bulletin Board Halloween it coordinates a public event rather than classroom work; unlike Harvest Fair it does not judge exhibits; unlike Halloween Store it is community-run rather than retail.
+Compare Classroom Bulletin Board Halloween on the same craft brief. Its seasonal pieces organize learning prompts and answers. A fair guide relates the craft to an entrance, booth, activity window and participation rule. The monochrome Nishigōshi Minami circular keeps that relationship through named floor locations, timed stalls and a rate and activity column. An off-campus fair can preserve it too.
 
 ## Frontend / UI Guidance
 
-Use booth registration, volunteer capacity, ticket quantities, accessibility, food/allergy fields, schedule/map, setup/cleanup assignments, and printable confirmation. Support translation and do not expose volunteer contact data publicly.
+For a fictional Buttonwood School Fall Fair, say admission is free in the opening panel and put “2 activity tickets” beside the craft booth’s own hours. Give the craft room the same C2 code in the directory and the original sketch. A family arriving at the East Entrance can find step-free directions in the booth’s native disclosure. Keep the gate and hours readable after enlargement and make room for “Cardboard Lanterns and Leaf Rubbings”.
+
+## Information Structure / Interaction
+
+**Source observation**: In the [Tremont Fall Fest map](https://www.tremontpto.org/fall-fest), marker 1 at the entrance corresponds to the entry and raffle-ticket row in the legend. G Wing and M8 recur in Kahului’s [campus map](https://www.kahuluischool.k12.hi.us/apps/news/show_news.jsp?REC_ID=1037475&id=0) and [program](https://www.kahuluischool.k12.hi.us/apps/news/show_news.jsp?REC_ID=1037476&id=0). The [Rees presale sheet](https://www.aliefisd.net/o/rees/article/1863132) gives game wristbands and single food tickets separate quantities below the cut line.
+
+**Proposed adaptation**: Open “Find a booth”, identify the C2 craft room by name, then open directions with Enter or Space. The route appears with the booth while its room, hours and activity price stay in place. The guide fails if hiding the map removes the location, ticket cost looks like admission, or opening directions moves focus away from its control.
 
 ## CSS Translation
 
-- Roles: `--flyer-paper`, `--school-red`, `--ticket-yellow`, `--leaf-green`, `--marker`, `--copier-gray`.
-- Use perforations, staple dots, form rules, stamp marks, and offset photocopy texture.
-- Use square forms and tickets; circles only for stamps or booth numbers.
-- Compose flyer/form as primary and detachable ticket/volunteer rail as secondary.
-- Motion: form stamp or ticket print 150-350ms; reduced motion displays confirmation directly.
+- For the Buttonwood brief, use paper `#fff7df`, ink `#251e18`, ticket `#ffdb80` and focus `#183d93` as proposed colors. Label admission and any activity charge explicitly.
+- Use a bordered directory and companion plan on wide screens. At narrow widths, place the plan below one list and let names wrap within their rows.
+- Give the disclosure target room and a visible focus outline. Keep directions available in text when the map is hidden. Include those directions in the printed view if one is offered.
 
 ## Typography / Fonts
 
-Use a bold school-flyer sans/slab, neutral form sans, and mono serials. Keep multilingual copy readable and avoid decorative fonts for schedules or allergy information.
+A sturdy system sans is sufficient for the family guide. Keep numerals, ticket units and place names in live text. Let a longer translated booth name wrap within the row. Use the same concise place identifier on the plan and beside the full name, with script-appropriate fallback for each edition.
 
 ## Cultural / Ethical Notes
 
-Use inclusive caregiver language, accessible pricing and volunteering options, allergy-aware food labels, and privacy-safe forms. Do not assume a religious holiday or two-parent household.
+Give accessibility and cost information the organizer can verify. Use fictional data in examples and keep student names, classroom assignments and caregiver contact details out of public forms, receipts and volunteer lists. Use original diagrams or plain text in the interface.
 
 ## Anti-Patterns
 
-- Marketing hero with autumn leaves and no event operations.
-- Raffle visuals that obscure rules or costs.
-- Tiny volunteer schedules and inaccessible form controls.
-- Rustic wedding typography.
-- Publicly displaying family or volunteer personal data.
+- An autumn announcement with the entrance buried below decoration.
+- A map that identifies booths solely by color or small icons.
+- A ticket graphic that leaves families to guess what is free or what a ticket covers.
+- A task that requires hovering, a QR scan, or a spinning map to read directions.

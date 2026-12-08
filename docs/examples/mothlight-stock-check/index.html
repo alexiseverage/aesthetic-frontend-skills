@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mothlight Stock Check</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #231925;
+      --label: #fff5dc;
+      --orange: #ffb34a;
+      --bay: #3e2543;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--ink); color: var(--label); }
+    main { max-inline-size: 75rem; margin-inline: auto; padding: clamp(0.75rem, 3.5vw, 3rem); }
+    header { padding: clamp(0.8rem, 3vw, 2rem); background: var(--orange); color: var(--ink); }
+    h1, h2, p { margin: 0; }
+    h1 { font: 900 clamp(1.35rem, 4vw + 0.6rem, 3.4rem)/1.06 Georgia, serif; overflow-wrap: anywhere; }
+    header p { margin-block-start: 0.55em; }
+    .aisle { font-size: 0.85rem; font-weight: 750; letter-spacing: 0.06em; text-transform: uppercase; }
+    .brief { max-inline-size: 62ch; }
+    .stock {
+      margin: 0;
+      padding: clamp(0.5rem, 2vw, 1.1rem);
+      border: 1px solid #ab85a2;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr));
+      gap: 1rem;
+      background: var(--bay);
+    }
+
+    article {
+      min-inline-size: 0;
+      display: grid;
+      grid-row: span 3;
+      grid-template-rows: subgrid;
+      row-gap: 0;
+      border: 2px solid var(--ink);
+      background: var(--label);
+      color: var(--ink);
+    }
+
+    .pack {
+      display: grid;
+      place-items: center;
+      position: relative;
+      min-block-size: 9rem;
+      background: radial-gradient(circle, #694668 1px, transparent 2px) 0 0 / 12px 12px, var(--bay);
+    }
+
+    .sleeve {
+      position: relative;
+      display: grid;
+      place-items: center;
+      inline-size: min(75%, 9rem);
+      block-size: 6.4rem;
+      border: 2px solid #eac8a5;
+      background: linear-gradient(120deg, #fff2 9%, transparent 9% 82%, #fff2 82%), var(--pack-color, #905878);
+    }
+
+    .sleeve::before {
+      content: "";
+      position: absolute;
+      inset-block-start: -0.8rem;
+      inline-size: 2.6rem;
+      block-size: 0.8rem;
+      border: 2px solid #eac8a5;
+      border-block-end: 0;
+      border-radius: 0.25rem 0.25rem 0 0;
+      background: radial-gradient(ellipse at center, var(--bay) 20%, transparent 24%), var(--pack-color, #905878);
+    }
+
+    .object { position: relative; display: block; inline-size: 58%; block-size: 53%; background: #231925; }
+    .moth .object { border-radius: 55% 55% 45% 45%; }
+    .moth .object::before, .moth .object::after {
+      content: "";
+      position: absolute;
+      inset-block-end: 80%;
+      inline-size: 0.85rem;
+      block-size: 1.55rem;
+      border-radius: 99% 15%;
+      background: inherit;
+    }
+
+    .moth .object::before { inset-inline-start: 24%; transform: rotate(-28deg); }
+    .moth .object::after { inset-inline-end: 24%; transform: rotate(28deg) scaleX(-1); }
+    .bell { --pack-color: #b8673c; }
+    .bell .object { clip-path: polygon(4% 89%, 28% 70%, 44% 5%, 72% 13%, 76% 67%, 96% 81%, 92% 100%, 5% 100%); }
+    .paper { --pack-color: #626057; }
+    .paper .object { clip-path: polygon(0% 97%, 26% 75%, 61% 2%, 58% 65%, 100% 93%, 90% 100%); }
+    .cat { --pack-color: #a74d65; }
+    .cat .object { clip-path: polygon(2% 61%, 13% 5%, 36% 31%, 63% 28%, 86% 4%, 100% 66%, 86% 97%, 14% 97%); }
+    h2 { padding: 0.8rem 0.8rem 0.6rem; font-size: 1.05rem; line-height: 1.19; overflow-wrap: anywhere; }
+    .edge { padding: 0.65rem 0.8rem 0.9rem; border-block-start: 4px solid var(--ink); }
+    dl { margin: 0; }
+    dl > div { border-block-end: 1px solid #aa91a6; padding-block: 0.3em; overflow-wrap: anywhere; }
+    dt { font-size: 0.8rem; font-weight: 700; }
+    dd { margin: 0; }
+    .price { font-size: 1.16rem; font-variant-numeric: tabular-nums; font-weight: 800; }
+    details { margin-block-start: 0.5em; }
+    details p { padding-block-start: 0.2em; }
+    summary { min-block-size: 2em; align-content: center; cursor: pointer; text-decoration: underline; text-underline-offset: 0.15em; }
+    summary:focus-visible { outline: 3px solid #942b53; outline-offset: 3px; }
+
+    @media (forced-colors: active) {
+      body, header, article, .stock { background: Canvas; color: CanvasText; }
+      article, .stock, .edge { border-color: CanvasText; }
+      summary { color: LinkText; }
+      summary:focus-visible { outline-color: Highlight; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="aisle">Aisle 04 · Headwear and masks</p>
+      <h1>Mothlight Stock Check</h1>
+      <p class="brief">Find an in-stock adult large headpiece for under $20. Check which accessories the price covers. All stock and prices are fictional.</p>
+    </header>
+
+    <section class="stock" aria-label="Headwear assortment">
+      <article aria-labelledby="moth-title">
+        <div class="pack moth" aria-hidden="true"><span class="sleeve"><span class="object"></span></span></div>
+        <h2 id="moth-title">Moth Antenna Hood</h2>
+        <div class="edge">
+          <dl>
+            <div><dt>Base price</dt><dd class="price">$16.00</dd></div>
+            <div><dt>Fit</dt><dd>Adult large, 56–60 cm crown</dd></div>
+            <div><dt>Availability</dt><dd>In stock</dd></div>
+            <div><dt>Accessory</dt><dd>Glow charm sold separately</dd></div>
+          </dl>
+          <details>
+            <summary>Package contents</summary>
+            <p>Hood, two wired antennae and one fastener.</p>
+          </details>
+        </div>
+      </article>
+
+      <article aria-labelledby="bell-title">
+        <div class="pack bell" aria-hidden="true"><span class="sleeve"><span class="object"></span></span></div>
+        <h2 id="bell-title">Moon Bell Velvet Hat with Folded Brim</h2>
+        <div class="edge">
+          <dl>
+            <div><dt>Base price</dt><dd class="price">$12.00</dd></div>
+            <div><dt>Fit</dt><dd>Adult large, 56–60 cm crown</dd></div>
+            <div><dt>Availability</dt><dd>Sold out in adult large</dd></div>
+            <div><dt>Accessory</dt><dd>Moon bell included</dd></div>
+          </dl>
+          <details>
+            <summary>Package contents</summary>
+            <p>Hat with one stitched bell.</p>
+          </details>
+        </div>
+      </article>
+
+      <article aria-labelledby="paper-title">
+        <div class="pack paper" aria-hidden="true"><span class="sleeve"><span class="object"></span></span></div>
+        <h2 id="paper-title">Fold-flat Paper Witch Hat</h2>
+        <div class="edge">
+          <dl>
+            <div><dt>Base price</dt><dd class="price">$9.00</dd></div>
+            <div><dt>Fit</dt><dd>Child, 49–53 cm crown</dd></div>
+            <div><dt>Availability</dt><dd>In stock</dd></div>
+            <div><dt>Accessory</dt><dd>Chin strap included</dd></div>
+          </dl>
+          <details>
+            <summary>Package contents</summary>
+            <p>Paper hat and one elastic strap.</p>
+          </details>
+        </div>
+      </article>
+
+      <article aria-labelledby="cat-title">
+        <div class="pack cat" aria-hidden="true"><span class="sleeve"><span class="object"></span></span></div>
+        <h2 id="cat-title">Black Cat Ear Hood</h2>
+        <div class="edge">
+          <dl>
+            <div><dt>Base price</dt><dd class="price">$22.00</dd></div>
+            <div><dt>Fit</dt><dd>Adult large, 56–60 cm crown</dd></div>
+            <div><dt>Availability</dt><dd>In stock</dd></div>
+            <div><dt>Accessory</dt><dd>Metal collar sold separately</dd></div>
+          </dl>
+          <details>
+            <summary>Package contents</summary>
+            <p>Hood with two sewn ears.</p>
+          </details>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

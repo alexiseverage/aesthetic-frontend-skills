@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buttonwood School Fall Fair</title>
+<style>
+  :root {
+    --paper: #fff7df;
+    --ink: #251e18;
+    --edge: #553a2c;
+    --ticket: #ffdb80;
+    --gate: #bde2c2;
+    --focus: #183d93;
+    color: var(--ink);
+    background: #f4e3c5;
+    font: 100%/1.5 system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    width: min(100% - 2rem, 65rem);
+    margin: 1rem auto 3rem;
+    overflow-wrap: anywhere;
+  }
+
+  header, .directory article, figure {
+    background: var(--paper);
+    border: 2px solid var(--edge);
+  }
+
+  header {
+    padding: clamp(0.75rem, 3vw, 2rem);
+    box-shadow: 0.25rem 0.25rem var(--edge);
+  }
+
+  h1, h2, h3, p { margin: 0; }
+  h1, h2, h3 { line-height: 1.15; }
+  h1 { font-size: clamp(1.55rem, 6vw, 3.15rem); }
+  h2 { font-size: 1.55rem; }
+  h3 { font-size: 1.25rem; }
+  p { margin-block-start: 0.55em; }
+
+  .admission {
+    border-inline-start: 0.3em solid var(--edge);
+    background: var(--ticket);
+    padding: 0.5rem 0.65rem;
+    margin-block: 1rem;
+  }
+
+  a, summary {
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+  }
+
+  a {
+    display: inline-block;
+    min-block-size: 44px;
+    padding-block: 0.35em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 4px;
+  }
+
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+    margin-block-start: 1.65rem;
+  }
+
+  .directory article {
+    margin-block-start: 0.7rem;
+    padding: 0.8rem;
+  }
+
+  .zone { font-weight: 700; }
+  .cost { background: var(--ticket); padding: 0.08em 0.2em; }
+  details { border-block-start: 1px dashed var(--edge); margin-block-start: 0.65rem; }
+  summary { min-block-size: 44px; padding-block: 0.5em; cursor: pointer; }
+
+  figure {
+    margin: 0;
+    padding: 0.8rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  figcaption { font-weight: 700; }
+  .map {
+    display: grid;
+    grid-template: "yard hall" "gate hall" / 1fr 1fr;
+    gap: 0.3rem;
+  }
+
+  .map span {
+    padding: 0.5rem;
+    border: 1px solid var(--edge);
+    font-weight: 700;
+  }
+
+  .yard { grid-area: yard; }
+  .hall { grid-area: hall; background: var(--ticket); }
+  .gate { grid-area: gate; background: var(--gate); }
+
+  @media (max-width: 43rem) {
+    main { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Buttonwood School Fall Fair</h1>
+  <p>Saturday, October 16 · Noon–4 p.m.</p>
+  <p>Start at the East Entrance.</p>
+  <p class="admission"><strong>Free admission</strong><br>Some booths take activity tickets. Get tickets at the East Entrance table.</p>
+  <a href="#directory">Find a booth</a>
+</header>
+<main>
+  <section class="directory" aria-labelledby="directory">
+    <h2 id="directory" tabindex="-1">Booth directory</h2>
+    <article aria-labelledby="lanterns">
+      <h3 id="lanterns">Cardboard Lanterns and Leaf Rubbings</h3>
+      <p class="zone">C2 · Craft room</p>
+      <p>1:30–3:00 p.m. <strong class="cost">2 activity tickets</strong></p>
+      <details>
+        <summary>Directions to the craft room</summary>
+        <p>Step-free route from the East Entrance. Follow the covered hall past the ticket table. The craft room is on your right.</p>
+      </details>
+    </article>
+    <article aria-labelledby="blocks">
+      <h3 id="blocks">Block-building table</h3>
+      <p class="zone">Y1 · Covered yard</p>
+      <p>Noon–4 p.m. <strong>Free booth</strong></p>
+    </article>
+  </section>
+  <figure data-map aria-labelledby="sketch">
+    <figcaption id="sketch">Festival sketch</figcaption>
+    <div class="map" aria-hidden="true">
+      <span class="yard">Y1</span>
+      <span class="hall">C2</span>
+      <span class="gate">East Entrance</span>
+    </div>
+    <p>C2 is in the hall. Y1 is across from the East Entrance.</p>
+  </figure>
+</main>
+<footer><p>Fictional event guide for the School Fall Festival design study.</p></footer>
+</body>
+</html>

@@ -1,0 +1,1410 @@
+{
+  "media": [
+    {
+      "record_id": "whittier-map",
+      "artifact_id": "whittier-map",
+      "title": "Whittier Fall Festival map",
+      "creator": "Whittier Elementary PTA",
+      "work_date_or_version": "October 27, 2023",
+      "locality": "Seattle, Washington, US",
+      "medium": "Blacktop map",
+      "reproduction_credit": "Work and reproduction credit: Whittier Elementary PTA (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://whittierptaseattle.org/fallfestival/",
+      "media_url": "https://whittierptaseattle.org/wp-content/uploads/2023/10/Fall-Festival-Map.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 1080 × 1080 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Whittier Elementary PTA (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Navy field blocks, dotted outlines and rotated white labels place apple toss, pumpkin run and other activities on the blacktop. The glow-party graphic uses yellow and orange over brown, apart from the solid blue destination blocks."
+        }
+      ],
+      "sha256": "abcfca781409a804a89820da0709020ca6febb8fc8ffd1512bb0ae314ebf4f34"
+    },
+    {
+      "record_id": "tremont-map",
+      "artifact_id": "tremont-map",
+      "title": "Tremont Fall Fest map",
+      "creator": "Tremont Elementary PTO",
+      "work_date_or_version": "October 9, 2026",
+      "locality": "Upper Arlington, Ohio, US",
+      "medium": "Campus map and numbered legend",
+      "reproduction_credit": "Work and reproduction credit: Tremont Elementary PTO (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.tremontpto.org/fall-fest",
+      "media_url": "https://static.wixstatic.com/media/f93735_71c2aeb29146428db49427c3a0dfd16d~mv2.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 2032 × 1314 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Tremont Elementary PTO (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Find 1 at the right-side entry and 15 down by the carnival games. The same numbers appear beside entry and raffle tickets and carnival games in the right-hand legend. A pale aerial base lets red dotted booth outlines and arrows stand forward."
+        }
+      ],
+      "sha256": "d57307c4afc6c97d6f06f0c813cad9bff216b27873716a37a2557394c1c68f0a"
+    },
+    {
+      "record_id": "kahului-campus",
+      "artifact_id": "kahului-campus-map",
+      "title": "Kahului Fall Festival campus map",
+      "creator": "Kahului Elementary School",
+      "work_date_or_version": "October 2026",
+      "locality": "Kahului, Hawaiʻi, US",
+      "medium": "Aerial program map",
+      "reproduction_credit": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.kahuluischool.k12.hi.us/apps/news/show_news.jsp?REC_ID=1037475&id=0",
+      "media_url": "https://www.kahuluischool.k12.hi.us/ourpages/auto/2026/10/29/37419005/2026_fall_festival_map_with_qr_code_(1)_(1).jpg?1793318744000",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 800 × 1000 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Brown blocks call out the cafeteria, M8 punch-card sales, and G Wing crafts. White arrows point to the places on the aerial image and stars mark two entrances. The plaid border stays outside the activity labels."
+        }
+      ],
+      "sha256": "4da6dfc79b6971b3ff07175e24a14d8f89aef7887637314e117d22d271b148e5"
+    },
+    {
+      "record_id": "ps452-map",
+      "artifact_id": "ps452-map",
+      "title": "PS 452 Fall Fest footprint map",
+      "creator": "PS 452 PTA",
+      "work_date_or_version": "October 18, 2026",
+      "locality": "New York, New York, US",
+      "medium": "Illustrated street and site map",
+      "reproduction_credit": "Work and reproduction credit: PS 452 PTA (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.ps452pta.com/fall-fest",
+      "media_url": "https://framerusercontent.com/images/RRojtpmNI4Qz1dzqhE63nIT8jw.png?height=1024&width=1536",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 1536 × 1024 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: PS 452 PTA (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A dotted strip runs along West 60th Street with entrances at both ends. Named activities cluster into the schoolyard above and a playground zone below. Purple and orange illustrated destinations leave the entrances labeled green."
+        }
+      ],
+      "sha256": "cbc160d6d5093d18b9f379f13fef1b296eb22b70f3cbf2d8498dd723c47cc7dc"
+    },
+    {
+      "record_id": "edwhite",
+      "artifact_id": "edwhite-order",
+      "title": "Ed White Fall Festival presale sheet",
+      "creator": "Ed White PTA",
+      "work_date_or_version": "October 18, 2025",
+      "locality": "El Lago, Texas, US",
+      "medium": "Wristband order sheet",
+      "reproduction_credit": "Work and reproduction credit: Ed White PTA (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://edwhitepta.org/",
+      "media_url": "https://img1.wsimg.com/blobby/go/29a4479b-40c6-4295-abfb-53fd8d97336a/2025%20Fall%20Festival%20Flyers%202025%20.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Ed White PTA (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An aqua space-themed heading leads into two facing date blocks for the due date and the event. Black writing rules and a price-times-quantity arrangement keep the wristband amount beside its total. Food and raffle purchases sit below the order."
+        }
+      ],
+      "sha256": "c8caf1bcf8fc30a8f0f48b44e195e86018519641a5db232cc1ff6eed85559cea",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "jefferson",
+      "artifact_id": "jefferson-flyer",
+      "title": "Jefferson School Fall Festival ticket flyer and program",
+      "creator": "Jefferson School PTO, archived by Summit Public Schools",
+      "work_date_or_version": "October 15, 2022",
+      "locality": "Summit, New Jersey, US",
+      "medium": "Two-page ticket and station circular",
+      "reproduction_credit": "Work and reproduction credit: Jefferson School PTO, archived by Summit Public Schools (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.summit.k12.nj.us/uploaded/PRIMARY_CENTERS_FILES/JPC_Weekly_News_9-28-22scan.pdf#page=11",
+      "media_url": "https://www.summit.k12.nj.us/uploaded/PRIMARY_CENTERS_FILES/JPC_Weekly_News_9-28-22scan.pdf#page=11",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Jefferson School PTO, archived by Summit Public Schools (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two harvest illustrations flank the date, but the large underlined block below is the separate ticket sale with its own hours and school blacktop location. A rule and cut instruction separate the take-home information from the blank response portion."
+        }
+      ],
+      "sha256": "314dc12edc0d68d26bedc40df1ef719266658d90b5bee0ff8d1e41f01783980f",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "kahului-punch",
+      "artifact_id": "kahului-punch-prices",
+      "title": "Kahului Fall Festival punch-card price list",
+      "creator": "Kahului Elementary School",
+      "work_date_or_version": "October 2026",
+      "locality": "Kahului, Hawaiʻi, US",
+      "medium": "Punch-card rate and redemption sheet",
+      "reproduction_credit": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.kahuluischool.k12.hi.us/apps/news/show_news.jsp?REC_ID=1037473&id=0",
+      "media_url": "https://www.kahuluischool.k12.hi.us/ourpages/auto/2026/10/29/65289629/2026_fall_festival_punch_card_price_list_(3).jpg?1793317583000",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 800 × 1000 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "The purchase rule at the top gives the number of punches in a card. Pumpkin marks and underlined numeric headings group the goods and activities by punch cost inside a plain pale panel."
+        }
+      ],
+      "sha256": "1801d19a0752769e30f9fc8e9fb5e61f5d12a212806a10a3f8c2971b8a2de2cc"
+    },
+    {
+      "record_id": "baldwin",
+      "artifact_id": "baldwin-carnival",
+      "title": "Baldwin Elementary Carnival flyer",
+      "creator": "Baldwin Elementary PTA, published by Martha Baldwin Elementary",
+      "work_date_or_version": "October 26, 2022",
+      "locality": "Alhambra, California, US",
+      "medium": "Carnival announcement with ticket-rate panel",
+      "reproduction_credit": "Work and reproduction credit: Baldwin Elementary PTA, published by Martha Baldwin Elementary (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.baldwinelementary.org/apps/news/article/1671710",
+      "media_url": "https://4.files.edl.io/e509/10/12/22/201925-0460d1f9-9952-4a63-bfee-f43c42ee64f1.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Baldwin Elementary PTA, published by Martha Baldwin Elementary (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "A blue date ribbon under marquee lettering leads to a yellow dashed rate block. It separates wristband bundles, admission rules and food ticket prices in text. The small reproduced ticket illustration is decorative."
+        }
+      ],
+      "sha256": "1b874d57f230686e14b9a0fe7f68cd1b00620c16b34e40f188b8411f7f631d7a",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "rogers-map",
+      "artifact_id": "rogers-map",
+      "title": "Rogers Fall Festival map",
+      "creator": "I.S. Rogers Elementary PTA",
+      "work_date_or_version": "2024 edition",
+      "locality": "Frisco, Texas, US",
+      "medium": "Illustrated aerial activity map",
+      "reproduction_credit": "Work and reproduction credit: I.S. Rogers Elementary PTA (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://rogerselementarypta.membershiptoolkit.com/fallfestival",
+      "media_url": "https://rogerselementarypta.membershiptoolkit.com/assets/00102/2024-2025/2024_Fall_Festival_Map.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 2000 × 1545 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: I.S. Rogers Elementary PTA (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Orange direct labels sit next to activity illustrations on an aerial photograph. An arched entrance mark names the approach. The blue illustrated admit-one ticket in the corner has no fare or redemption task on this map."
+        }
+      ],
+      "sha256": "e9a5fca83339ae33ff2af413f1e5101b1c8d0f8ca8c68d0571803e5b9cc030ed"
+    },
+    {
+      "record_id": "kahului-vendor",
+      "artifact_id": "kahului-vendor-map",
+      "title": "Kahului Fall Festival vendor map",
+      "creator": "Kahului Elementary School",
+      "work_date_or_version": "October 2026",
+      "locality": "Kahului, Hawaiʻi, US",
+      "medium": "Schematic vendor line and parking map",
+      "reproduction_credit": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.kahuluischool.k12.hi.us/apps/news/show_news.jsp?REC_ID=1037492&id=0",
+      "media_url": "https://www.kahuluischool.k12.hi.us/ourpages/auto/2026/10/30/51872803/2026_fall_festival_vendor_map.jpg?1793355903000",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 800 × 1000 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Truck and canopy outlines accompany business names in four columns. Vertical street labels, an accessible-parking row and separate curved vendor arrows orient the layout. It maps vendor placements rather than the full campus activity route."
+        }
+      ],
+      "sha256": "cbc76f3947f541aab00b15ac29bececd954bef49b6d62c719c7bd6f4beb98a37"
+    },
+    {
+      "record_id": "nishigoshi",
+      "artifact_id": "nishigoshi-guide",
+      "title": "Nishigōshi Minami Elementary Autumn Festival guide",
+      "creator": "Nishigōshi Minami Elementary PTA festival committee, published by the school",
+      "work_date_or_version": "November 13, 2016",
+      "locality": "Kōshi, Kumamoto, Japan",
+      "medium": "Black-and-white festival circular",
+      "reproduction_credit": "Work and reproduction credit: Nishigōshi Minami Elementary PTA festival committee, published by the school (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://es.higo.ed.jp/nishigoushises/blogs/blog_entries/view/39/94efd308b2e21b655af45e6699648993?frame_id=50",
+      "media_url": "https://es.higo.ed.jp/nishigoushises/wysiwyg/file/download/1/839#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1792 × 1265 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Nishigōshi Minami Elementary PTA festival committee, published by the school (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The left section encloses date, location and hours in a bordered block and gives raffle instructions below. A separate large panel on the right groups on-site restrictions and timed stall access. The black-and-white page is already operational before the floor plan."
+        }
+      ],
+      "sha256": "4bb43a2470fa371f257f616532673d4740cba68ce2e1bd717ee780e5d6893a92",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "kahului-schedule",
+      "artifact_id": "kahului-schedule",
+      "title": "Kahului Fall Festival schedule",
+      "creator": "Kahului Elementary School",
+      "work_date_or_version": "October 2026",
+      "locality": "Kahului, Hawaiʻi, US",
+      "medium": "Family program and contest schedule",
+      "reproduction_credit": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.kahuluischool.k12.hi.us/apps/news/show_news.jsp?REC_ID=1037476&id=0",
+      "media_url": "https://www.kahuluischool.k12.hi.us/ourpages/auto/2026/10/29/41661940/2026_fall_festival_schedule_(2).jpg?1793318968000",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 800 × 1000 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Kahului Elementary School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "The main column lists ongoing activities by place including G Wing and M8. Two rope-outline boxes at right move the timed cafeteria contests into separate time-and-venue units. The same facility labels appear on the school’s campus map."
+        }
+      ],
+      "sha256": "3b9c782fa7f0bc2a3601266f715b54348c96a00a92e074789811347e8da32490"
+    },
+    {
+      "record_id": "piggott-flyer",
+      "artifact_id": "piggott-volunteer",
+      "title": "Piggott Fall Festival volunteer flyer",
+      "creator": "Clarence Piggott Elementary PTA, published by the school",
+      "work_date_or_version": "October 22, 2022",
+      "locality": "Las Vegas, Nevada, US",
+      "medium": "Volunteer recruitment sheet",
+      "reproduction_credit": "Work and reproduction credit: Clarence Piggott Elementary PTA, published by the school (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.clarencepiggott.org/apps/events/event.jsp?d=2022-10-22&eREC_ID=3651858&id=0",
+      "media_url": "https://www.clarencepiggott.org/ourpages/auto/2022/9/8/48383096/PTA%20Fall%20Festival%202022.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Clarence Piggott Elementary PTA, published by the school (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The event date sits directly below the large festival heading. The lower schedule uses adjacent green and pink cards for two workdays, with times and the same shift duration in each. A separate orange block lists donations and setup help."
+        }
+      ],
+      "sha256": "5bfe91bed762bcde2a47ef2649e1f8debb01f2a8985058c88e2cfb2f546b1253",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "twin-hickory-flyer",
+      "artifact_id": "twin-hickory-flyer",
+      "title": "Twin Hickory Fall Festival flyer",
+      "creator": "Twin Hickory Elementary School PTA",
+      "work_date_or_version": "October 22, 2026",
+      "locality": "Glen Allen, Virginia, US",
+      "medium": "Illustrated family event poster",
+      "reproduction_credit": "Work and reproduction credit: Twin Hickory Elementary School PTA (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://twinhickorypta.membershiptoolkit.com/fallfestival",
+      "media_url": "https://twinhickorypta.membershiptoolkit.com/assets/02750/a1bca5e4a14561da57b6fad23a58882c.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 1122 × 1402 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Twin Hickory Elementary School PTA (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Date and per-student price are on contrasting signs around the animal attraction illustration. Two separate framed QR tiles below the activity icons and sponsor area distinguish buying tickets from volunteering."
+        }
+      ],
+      "sha256": "850ffac6006f0cf36be64eb5cdeac9fa764c83ef40fbba23d0c9896378769b14"
+    },
+    {
+      "record_id": "hino-flyer",
+      "artifact_id": "hino-autumn-flyer",
+      "title": "Hino Daihachi Elementary PTA Aki Matsuri flyer",
+      "creator": "Hino Daihachi Elementary School PTA, published by the school",
+      "work_date_or_version": "November 21, 2026",
+      "locality": "Hino, Tokyo, Japan",
+      "medium": "Japanese-language festival announcement",
+      "reproduction_credit": "Work and reproduction credit: Hino Daihachi Elementary School PTA, published by the school (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.hino-tky.ed.jp/e-hino8/blogs/blog_entries/view/53/a20df7cde5c5186389d80694e00fd5fe?frame_id=95",
+      "media_url": "https://www.hino-tky.ed.jp/e-hino8/wysiwyg/file/download/1/14995#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1034 × 1463 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Hino Daihachi Elementary School PTA, published by the school (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Black oversized 秋祭り lettering sits above a date, yard location and a yellow free-admission circle. Repeated mushroom outlines pair named games with their host groups. The weather alternate sits beside the location in live print text."
+        }
+      ],
+      "sha256": "10d1a7ca02796faf3222e5223ff238bdb7f8ade7f8f99e1a6301edd4110c2fcb",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "rees-flyer",
+      "artifact_id": "rees-ticket-sheet",
+      "title": "Rees Fall Festival presale sheet",
+      "creator": "Rees Elementary Performing and Visual Arts Academy, published by Alief Independent School District",
+      "work_date_or_version": "November 15, 2024",
+      "locality": "Houston, Texas, US",
+      "medium": "Cut-and-return wristband and ticket sheet",
+      "reproduction_credit": "Work and reproduction credit: Rees Elementary Performing and Visual Arts Academy, published by Alief Independent School District (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.aliefisd.net/o/rees/article/1863132",
+      "media_url": "https://5il.co/30pdv#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1034 × 1463 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Rees Elementary Performing and Visual Arts Academy, published by Alief Independent School District (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The top separates the games wristband from single food and cake-walk tickets. A scissor-marked dashed line precedes distinct quantity lines and the total. Simple outlined and full-color motifs leave the writable band clear."
+        }
+      ],
+      "sha256": "95d38b57215b6026cc1794a7066a3aaa77439ca2e7a32b6921ef5969502d7056",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "fairhill",
+      "artifact_id": "fairhill-flyer",
+      "title": "Fairhill Fall Festival flyer",
+      "creator": "Fairhill Elementary PTA, published by Fairfax County Public Schools",
+      "work_date_or_version": "October 28, 2022",
+      "locality": "Fairfax, Virginia, US",
+      "medium": "Family event and participation flyer",
+      "reproduction_credit": "Work and reproduction credit: Fairhill Elementary PTA, published by Fairfax County Public Schools (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://content.govdelivery.com/attachments/VAEDUFCPS/2022/10/07/file_attachments/2292081/Fairhill%202022%20Fall%20Festival%20Spanish%20%281%29.pdf#page=1",
+      "media_url": "https://content.govdelivery.com/attachments/VAEDUFCPS/2022/10/07/file_attachments/2292081/Fairhill%202022%20Fall%20Festival%20Spanish%20%281%29.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Fairhill Elementary PTA, published by Fairfax County Public Schools (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "A white moon anchors the headline on orange. Date and a compact activity strip sit above separate purchase, volunteer and donation QR groups. The green free-admission line is well below the presale and donation lanes. The Spanish-named attachment itself is English."
+        }
+      ],
+      "sha256": "9c8e0bfbfa3db071f5dcd926f5ca6f9b364c4dc2faa420d80d934d658cfe6284",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "merwin",
+      "artifact_id": "merwin-boo-fest",
+      "title": "Merwin Boo Fest flyer",
+      "creator": "Merwin Elementary PTO",
+      "work_date_or_version": "October 26, 2018",
+      "locality": "Cincinnati, Ohio, US",
+      "medium": "Monochrome date and volunteer flyer",
+      "reproduction_credit": "Work and reproduction credit: Merwin Elementary PTO (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://merwinpto.ptboard.com/che/att/0213f645-1a91-42ae-883c-aef23f089df4/BooFestFlyer.pdf#page=1",
+      "media_url": "https://merwinpto.ptboard.com/che/att/0213f645-1a91-42ae-883c-aef23f089df4/BooFestFlyer.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Merwin Elementary PTO (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A large monochrome haunted scene and starburst are separated by rules from the date-and-place strip, followed by concrete donation and volunteer jobs. Black and white do the work without a prescribed seasonal palette."
+        }
+      ],
+      "sha256": "7c2b2cb7690247ea2e606ca258b1ba11d09bc58513ca9674a35ae920c6c070f1",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "fort-lee",
+      "artifact_id": "fort-lee-menu",
+      "title": "Fort Lee School No. 3 concessions menu",
+      "creator": "Fort Lee School No. 3 PTA, published by Fort Lee Public Schools",
+      "work_date_or_version": "November 21, 2025",
+      "locality": "Fort Lee, New Jersey, US",
+      "medium": "Concession rate card in school newsletter",
+      "reproduction_credit": "Work and reproduction credit: Fort Lee School No. 3 PTA, published by Fort Lee Public Schools (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://cdnsm5-ss13.sharpschool.com/UserFiles/Servers/Server_182330/File/2025-2026/Tiger%20Tracks%20Family%20%20Edition%2011-24-2025.pdf#page=3",
+      "media_url": "https://cdnsm5-ss13.sharpschool.com/UserFiles/Servers/Server_182330/File/2025-2026/Tiger%20Tracks%20Family%20%20Edition%2011-24-2025.pdf#page=3",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Fort Lee School No. 3 PTA, published by Fort Lee Public Schools (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The bunting stays in the header. Each concession name keeps its ticket number on its own line. The ticket-to-cash conversion and purchase routes sit beside the QR tile below the menu."
+        }
+      ],
+      "sha256": "abd1854bf7f33fec572c89c9426ef676592369ae4141e7752ffdfc305a9d6dac",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "east-worlington",
+      "artifact_id": "east-worlington-flyer",
+      "title": "East Worlington Autumn Fair flyer",
+      "creator": "East Worlington Primary School and Nursery PTFA",
+      "work_date_or_version": "October 8, 2026",
+      "locality": "Devon, England, UK",
+      "medium": "Flyer reproduced on school newsletter page",
+      "reproduction_credit": "Work and reproduction credit: East Worlington Primary School and Nursery PTFA (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.east-worlington-primary.devon.sch.uk/attachments/download.asp?file=249&type=pdf#page=18",
+      "media_url": "https://www.east-worlington-primary.devon.sch.uk/attachments/download.asp?file=249&type=pdf#page=18",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1034 × 1463 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: East Worlington Primary School and Nursery PTFA (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The right-hand flyer names an off-campus farm venue and puts the date on a green banner. The food cutoff and one-pound entry sit below the location within the pale paper area, framed by leaf and pumpkin illustrations."
+        }
+      ],
+      "sha256": "7d56bedd6da2aef5898f345a3ae1aa163bb104a082a42747fcfe9257d88e2510",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "beaudesert-programme",
+      "artifact_id": "beaudesert-leaflet",
+      "title": "Beaudesert Park School Autumn Fair programme",
+      "creator": "Beaudesert Park School",
+      "work_date_or_version": "October 31, 2026",
+      "locality": "Minchinhampton, Gloucestershire, England, UK",
+      "medium": "Two-page stallholder and event leaflet",
+      "reproduction_credit": "Work and reproduction credit: Beaudesert Park School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://beaudesert.gloucs.sch.uk/news-and-calendar/autumn-fair-charity-shopping-event/",
+      "media_url": "https://beaudesertgloucsschuk.api.rumbl.co.uk/wp-content/uploads/sites/17/2026/10/Autumn-Fair-Flyer-FINAL.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1463 × 1034 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Beaudesert Park School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The spread puts named stallholders under pale orange category labels such as Home, Fashion, and Food and Drink. Names are in green and their short descriptions align below, surrounded by a narrow double rule and sponsor marks."
+        }
+      ],
+      "sha256": "abe2115ade49aac1deec317318deee17e83da456d5ca3cd752c9b0c29c5033e2",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "collingswood",
+      "artifact_id": "collingswood-knight-park",
+      "title": "Collingswood Fall Festival in Knight Park notice",
+      "creator": "Collingswood elementary school PTAs, published by Collingswood Public Schools",
+      "work_date_or_version": "October 23, 2021",
+      "locality": "Collingswood, New Jersey, US",
+      "medium": "Upper news-sheet notice for a community fair",
+      "reproduction_credit": "Work and reproduction credit: Collingswood elementary school PTAs, published by Collingswood Public Schools (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1638353/CPS_Weekly_Update_10.22.21.pdf#page=2",
+      "media_url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/1638353/CPS_Weekly_Update_10.22.21.pdf#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Collingswood elementary school PTAs, published by Collingswood Public Schools (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "In the top section, a black slab-like title sits above the date and hours on white. Text at its right lists park activities and credits the elementary schools’ PTAs. The separate school-day festival announcement below concerns a different event."
+        }
+      ],
+      "sha256": "30b31636d9867abbbe849660732f24cd17d5e85a2b80f34fa5e0f3d7000cbdae",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "didacus",
+      "artifact_id": "didacus-ticket-order",
+      "title": "St. Didacus presale game-ticket sheet",
+      "creator": "St. Didacus Parish School",
+      "work_date_or_version": "October 19, 2019",
+      "locality": "San Diego, California, US",
+      "medium": "Paper game-ticket order sheet in school newsletter",
+      "reproduction_credit": "Work and reproduction credit: St. Didacus Parish School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://stdidacusparishschool.org/wp-content/uploads/2019/10/108-newsletter.pdf#page=9",
+      "media_url": "https://stdidacusparishschool.org/wp-content/uploads/2019/10/108-newsletter.pdf#page=9",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: St. Didacus Parish School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Two orange ticket icons sit beside the date. A bold bundle price stands above ticket-only booth rules, per-activity rates and blank lines for a ticket quantity, cost and pickup option."
+        }
+      ],
+      "sha256": "82c954c7ddaa6ecbd1666d256272b8a0126f90d0b4a786d60e48ed0baa99f4f6",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "gilbert",
+      "artifact_id": "eduprize-gilbert-notice",
+      "title": "EDUPRIZE Gilbert Fall Festival notice",
+      "creator": "EDUPRIZE Gilbert PTO, published by the school",
+      "work_date_or_version": "October 25, 2024",
+      "locality": "Gilbert, Arizona, US",
+      "medium": "School newsletter event panel",
+      "reproduction_credit": "Work and reproduction credit: EDUPRIZE Gilbert PTO, published by the school (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.eduprizeschools.net/wp-content/uploads/2024/09/K-6-Newsletter-9-20-24.pdf#page=9",
+      "media_url": "https://www.eduprizeschools.net/wp-content/uploads/2024/09/K-6-Newsletter-9-20-24.pdf#page=9",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: EDUPRIZE Gilbert PTO, published by the school (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "A large white panel at bottom left groups the date and named gate, then splits the ticket purchase and volunteer links across separate lines. Its warm title and green logistics contrast with the navy newsletter field."
+        }
+      ],
+      "sha256": "43a4731d4945fb4bb89539f522440b047faae2614612943a0e3570f0aad158ab",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "blackhall",
+      "artifact_id": "blackhall-autumn-notice",
+      "title": "Blackhall Autumn Fair notice",
+      "creator": "Blackhall Primary School",
+      "work_date_or_version": "School circular, precise date unverified",
+      "locality": "Edinburgh, Scotland, UK",
+      "medium": "School newsletter reminder",
+      "reproduction_credit": "Work and reproduction credit: Blackhall Primary School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://blackhallprimary.co.uk/wp-content/uploads/2024/10/parent-carer-info-27.9.24.pdf#page=3",
+      "media_url": "https://blackhallprimary.co.uk/wp-content/uploads/2024/10/parent-carer-info-27.9.24.pdf#page=3",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1034 × 1462 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Blackhall Primary School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bold Autumn Fair subheading and purple-orange illustration anchor a short invitation to families and friends, with card and cash guidance set in surrounding text. The relative day in the copy depends on the parent circular date. The related calendar dates conflict with the filename, so this reminder is kept as contextual evidence outside the dated sample."
+        }
+      ],
+      "sha256": "72f140dcea9a1573b759cfc9688ff9f9345414488161be931d93439e6439777d",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "steindorf-flyer",
+      "artifact_id": "steindorf-announce",
+      "title": "Steindorf Fall Festival poster",
+      "creator": "Steindorf STEAM Home and School Club",
+      "work_date_or_version": "October 24, 2026",
+      "locality": "San Jose, California, US",
+      "medium": "Event announcement",
+      "reproduction_credit": "Work and reproduction credit: Steindorf STEAM Home and School Club (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://steindorfhsc.membershiptoolkit.com/fall_festival",
+      "media_url": "https://steindorfhsc.membershiptoolkit.com/assets/08459/8ff0f287d312a11ff0ba7861bcc2b2b7.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 989 × 1280 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Steindorf STEAM Home and School Club (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Multicolor arched display letters sit within a cream collage of seasonal objects, above the date and hours. A ticket illustration stands to the side of the QR route to the detailed guide. Composition method is unverified."
+        }
+      ],
+      "sha256": "98b0e8a27260e196628c4de54d719ac3bf24b3fb9405427d1082befbd797b803"
+    },
+    {
+      "record_id": "steindorf-map",
+      "artifact_id": "steindorf-layout",
+      "title": "Steindorf Fall Festival map",
+      "creator": "Steindorf STEAM Home and School Club",
+      "work_date_or_version": "October 24, 2026",
+      "locality": "San Jose, California, US",
+      "medium": "Illustrated activity map",
+      "reproduction_credit": "Work and reproduction credit: Steindorf STEAM Home and School Club (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://steindorfhsc.membershiptoolkit.com/fall_festival",
+      "media_url": "https://steindorfhsc.membershiptoolkit.com/assets/08459/7f856d364767f682de35e624d94852e9.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 6300 × 4201 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Steindorf STEAM Home and School Club (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "At the lower edge, a large orange entry arrow points toward the nearby ticket tent and volunteer check-in. Small directly labeled attractions occupy blocks around the main route. Production method is unverified."
+        }
+      ],
+      "sha256": "6212a673eb3499622739873895777e8c35525807a19adc441e816631ec389e6b"
+    },
+    {
+      "record_id": "steindorf-menu",
+      "artifact_id": "steindorf-menu",
+      "title": "Steindorf tickets and activities menu",
+      "creator": "Steindorf STEAM Home and School Club",
+      "work_date_or_version": "October 24, 2026",
+      "locality": "San Jose, California, US",
+      "medium": "Admission packages and activity menu",
+      "reproduction_credit": "Work and reproduction credit: Steindorf STEAM Home and School Club (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://steindorfhsc.membershiptoolkit.com/fall_festival",
+      "media_url": "https://steindorfhsc.membershiptoolkit.com/assets/08459/7353df03db84b4f6eba0bd23b8f92f98.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 4800 × 3200 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Steindorf STEAM Home and School Club (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "The left table compares bundles and dollar prices. The central rows put wristband inclusion and per-activity ticket counts into different columns. A blue free-activities group stays separate from the ticket-only list."
+        }
+      ],
+      "sha256": "0ee13640bb6ce9513c54bc4bbe52838486dc7c0176935edda3cf8767aca807fe"
+    },
+    {
+      "record_id": "wellington",
+      "artifact_id": "wellington-festival",
+      "title": "Wellington Academy North Cape Fall Festival notice",
+      "creator": "Wellington Academy, North Cape campus",
+      "work_date_or_version": "October 2018 school newsletter",
+      "locality": "Cape Coral, Florida, US",
+      "medium": "School newsletter announcement",
+      "reproduction_credit": "Work and reproduction credit: Wellington Academy, North Cape campus (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://wellingtonacademyschools.com/wp-content/uploads/2018/09/North-Cape-Newsletter-October-2018.pdf#page=5",
+      "media_url": "https://wellingtonacademyschools.com/wp-content/uploads/2018/09/North-Cape-Newsletter-October-2018.pdf#page=5",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Wellington Academy, North Cape campus (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The purple outlined title and spider sit above the stated hours. Divided prose describes the classroom events and how to purchase admission in the office. A large separate raffle header follows an illustrative admit-one graphic."
+        }
+      ],
+      "sha256": "6c675fdcbec1ca0ad57631e4c172323685d62c55c178d61990eb50b4288ee530",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "woodland-map",
+      "artifact_id": "woodland-layout",
+      "title": "Woodland Elementary Fall Festival map",
+      "creator": "Woodland Elementary School, published by Person County Schools",
+      "work_date_or_version": "Fall 2026 live-feed edition",
+      "locality": "Semora, North Carolina, US",
+      "medium": "Room map with activity legend",
+      "reproduction_credit": "Work and reproduction credit: Woodland Elementary School, published by Person County Schools (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.pcsnc.org/o/woodlandes/live-feed/?page_no=1#13668460",
+      "media_url": "https://core-docs.s3.amazonaws.com/person_county_schools_ar/live_feed_image/image/31631486/large_MAP.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 1024 × 792 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Woodland Elementary School, published by Person County Schools (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Blue room outlines define the routes around an illustrated courtyard. Activity symbols appear on the plan and again with labels across the bottom. The wristband and ticket-sales marker sits near the office."
+        }
+      ],
+      "sha256": "0c129872c723d9a4b84ad58f257f59f4adb03dd3dae1e6279686228693be146b"
+    },
+    {
+      "record_id": "woodland-rates",
+      "artifact_id": "woodland-rates",
+      "title": "Woodland Elementary Carnival price list",
+      "creator": "Woodland Elementary School, published by Person County Schools",
+      "work_date_or_version": "Fall 2026 live-feed edition",
+      "locality": "Semora, North Carolina, US",
+      "medium": "Wristband comparison and individual activity rates",
+      "reproduction_credit": "Work and reproduction credit: Woodland Elementary School, published by Person County Schools (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.pcsnc.org/o/woodlandes/live-feed/?page_no=1#13668460",
+      "media_url": "https://core-docs.s3.amazonaws.com/person_county_schools_ar/live_feed_image/image/31631487/large_Updated_Carnival_Price_List.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 577 × 1024 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Woodland Elementary School, published by Person County Schools (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Two large pale panels show wristband tiers with different rules for the haunted house. Below these, independent price bars pair an item with a ticket or cash amount. The ticket-to-dollar rule sits at the bottom."
+        }
+      ],
+      "sha256": "5174d2f4bd6c8262ed62f7ce0cd367e6944c57eb65fb6ddfbf8215fcbc7c86a2"
+    },
+    {
+      "record_id": "jefferson-back",
+      "artifact_id": "jefferson-flyer",
+      "title": "Jefferson School Fall Festival ticket flyer and program",
+      "creator": "Jefferson School PTO, archived by Summit Public Schools",
+      "work_date_or_version": "October 15, 2022",
+      "locality": "Summit, New Jersey, US",
+      "medium": "Continuation and redeemable ticket coupon",
+      "reproduction_credit": "Work and reproduction credit: Jefferson School PTO, archived by Summit Public Schools (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.summit.k12.nj.us/uploaded/PRIMARY_CENTERS_FILES/JPC_Weekly_News_9-28-22scan.pdf#page=11",
+      "media_url": "https://www.summit.k12.nj.us/uploaded/PRIMARY_CENTERS_FILES/JPC_Weekly_News_9-28-22scan.pdf#page=12",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1063 × 1375 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Work and reproduction credit: Jefferson School PTO, archived by Summit Public Schools (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "At the top, a working coupon specifies who can receive tickets, the amount and the table where the coupon must be presented. The two-column station list groups activities by ticket count and puts a separate cash-only food rule along the bottom. The coupon is part of the same two-page circular."
+        }
+      ],
+      "sha256": "314dc12edc0d68d26bedc40df1ef719266658d90b5bee0ff8d1e41f01783980f",
+      "media_mime": "application/pdf",
+      "duplicate_of": "jefferson"
+    },
+    {
+      "record_id": "nishigoshi-back",
+      "artifact_id": "nishigoshi-guide",
+      "title": "Nishigōshi Minami Elementary Autumn Festival guide",
+      "creator": "Nishigōshi Minami Elementary PTA festival committee, published by the school",
+      "work_date_or_version": "November 13, 2016",
+      "locality": "Kōshi, Kumamoto, Japan",
+      "medium": "Floor plan and activity list on circular continuation",
+      "reproduction_credit": "Work and reproduction credit: Nishigōshi Minami Elementary PTA festival committee, published by the school (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://es.higo.ed.jp/nishigoushises/blogs/blog_entries/view/39/94efd308b2e21b655af45e6699648993?frame_id=50",
+      "media_url": "https://es.higo.ed.jp/nishigoushises/wysiwyg/file/download/1/839#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1792 × 1265 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Work and reproduction credit: Nishigōshi Minami Elementary PTA festival committee, published by the school (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Boxes at left group destinations by floor, with a miniature gym plan down by the stage and entry labels. The second column keeps activity names and yen prices together. Menu and floor-plan views share one circular."
+        }
+      ],
+      "sha256": "4bb43a2470fa371f257f616532673d4740cba68ce2e1bd717ee780e5d6893a92",
+      "media_mime": "application/pdf",
+      "duplicate_of": "nishigoshi"
+    },
+    {
+      "record_id": "beaudesert-outside",
+      "artifact_id": "beaudesert-leaflet",
+      "title": "Beaudesert Park School Autumn Fair programme",
+      "creator": "Beaudesert Park School",
+      "work_date_or_version": "October 31, 2026",
+      "locality": "Minchinhampton, Gloucestershire, England, UK",
+      "medium": "Outer spread of stallholder leaflet",
+      "reproduction_credit": "Work and reproduction credit: Beaudesert Park School (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://beaudesert.gloucs.sch.uk/news-and-calendar/autumn-fair-charity-shopping-event/",
+      "media_url": "https://beaudesertgloucsschuk.api.rumbl.co.uk/wp-content/uploads/sites/17/2026/10/Autumn-Fair-Flyer-FINAL.pdf#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 1463 × 1034 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Work and reproduction credit: Beaudesert Park School (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The right panel carries the venue, date, hours and adult and child admission. The center panel gives separate times for the children’s fair, drop-and-play and raffle. The beneficiary is identified at left."
+        }
+      ],
+      "sha256": "abe2115ade49aac1deec317318deee17e83da456d5ca3cd752c9b0c29c5033e2",
+      "media_mime": "application/pdf",
+      "duplicate_of": "beaudesert-programme"
+    },
+    {
+      "record_id": "baldwin-jpeg",
+      "artifact_id": "baldwin-carnival",
+      "title": "Baldwin Elementary Carnival flyer",
+      "creator": "Baldwin Elementary PTA, published by Martha Baldwin Elementary",
+      "work_date_or_version": "October 26, 2022",
+      "locality": "Alhambra, California, US",
+      "medium": "Raster reproduction of carnival announcement",
+      "reproduction_credit": "Work and reproduction credit: Baldwin Elementary PTA, published by Martha Baldwin Elementary (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.baldwinelementary.org/apps/news/article/1671710",
+      "media_url": "https://3.files.edl.io/25e6/22/10/12/201919-426adab1-fa77-4d2d-9af6-dede7121cc20.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete published image, 631 × 800 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Baldwin Elementary PTA, published by Martha Baldwin Elementary (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "The school-posted JPEG repeats the marquee, date ribbon and rates panel of the PDF with slight edge clipping. The layout, wording and event match one work."
+        }
+      ],
+      "sha256": "90d68fec692c81043a78969e31aa8b4049803c1f701dc63d255b72c2f00c752b",
+      "duplicate_of": "baldwin"
+    },
+    {
+      "record_id": "arai-chart",
+      "artifact_id": "arai-organization-chart",
+      "title": "Arai Elementary PTA organization chart",
+      "creator": "Arai Elementary School PTA headquarters",
+      "work_date_or_version": "April 2026",
+      "locality": "Ichikawa, Chiba, Japan",
+      "medium": "School PTA organization circular",
+      "reproduction_credit": "Work and reproduction credit: Arai Elementary School PTA headquarters (issuer or publisher). Individual design and component credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://ichikawa-school.ed.jp/arai-sho/wysiwyg/file/download/1/6149#page=2",
+      "media_url": "https://ichikawa-school.ed.jp/arai-sho/wysiwyg/file/download/1/6149#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF rendered at 125 dpi, 896 × 1265 px",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work and reproduction credit: Arai Elementary School PTA headquarters (issuer or publisher). Individual design and component credits unconfirmed. Rights and terms checked 2026-12-08 on the source and reproduction. Reuse permission unconfirmed. Citation and analysis only. No embedding, cropping, publication download or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The boxes show the festival committee and support relationship in an organization tree. There are no visit hours, admissions rules or descriptions of how families locate activities."
+        }
+      ],
+      "sha256": "44ceabdad48a1112396be3fa618f34aa2c574b347296f52cb7a290a669b272f2",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "barrie-map",
+      "artifact_id": "barrie-map",
+      "title": "Barrie School Fall Festival map",
+      "creator": "Barrie School",
+      "source_url": "https://www.barrie.org/campuslife/fall-festival-2026",
+      "media_url": "https://www.barrie.org/fs/resource-manager/view/5e9167fe-fe53-453f-aecd-a7a3d7010c91",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "accessed_at": "2026-12-08",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": false,
+      "generated": false,
+      "downloaded": false,
+      "handling": "Public institutional lead. No inspected reproduction or rights clearance.",
+      "notes": "The school links the map, but the resource returned HTTP 403."
+    },
+    {
+      "record_id": "teller-alt",
+      "artifact_id": "teller-alt",
+      "title": "Teller Elementary Fall Festival map",
+      "creator": "Teller Elementary School",
+      "source_url": "https://my.flyerschoolapp.com/websites/2181/384341",
+      "media_url": "https://my.flyerschoolapp.com/websites/2181/384341",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "accessed_at": "2026-12-08",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": false,
+      "generated": false,
+      "downloaded": false,
+      "handling": "Public institutional lead. No inspected reproduction or rights clearance.",
+      "notes": "The school notice names the map. Repeated origin retrievals timed out."
+    },
+    {
+      "record_id": "cold-spring",
+      "artifact_id": "cold-spring",
+      "title": "Cold Spring School 2012 festival form",
+      "creator": "Cold Spring School",
+      "source_url": "https://ftp.coldspringschool.net/sites/default/files/files/downloads/October17.pdf#page=3",
+      "media_url": "https://ftp.coldspringschool.net/sites/default/files/files/downloads/October17.pdf#page=3",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "accessed_at": "2026-12-08",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": false,
+      "generated": false,
+      "downloaded": false,
+      "handling": "Public institutional lead. No inspected reproduction or rights clearance.",
+      "notes": "The indexed school form was readable as text. The original PDF failed host verification and the screenshot did not resolve."
+    },
+    {
+      "record_id": "jbgs-map-a",
+      "artifact_id": "jbgs-map-a",
+      "title": "J. Graham Brown School festival maps",
+      "creator": "J. Graham Brown School PTSA",
+      "source_url": "https://sites.google.com/jefferson.kyschools.us/jgbs-ptsa/fall-festival-2026",
+      "media_url": "https://sites.google.com/sitesv-images-rt/APXyLQdjtyZLY5HQNgL4YNZ5aFugcIzI33qCy9Xtc4bRL2It_DKjCj-C67ZOSi59LBu8_L8lehtCEjsMYL6DpJPWzcYchVlEqzQbd7qGcegNBmgZDzHJ8AEEhtYbgNeOmB6Ry3HEYAWufOx52_GFAjxaa7MDz7aX6E2sGsRekIAhg2bP9vnQLDI5ji9eh2AccC_5z-uzqYOQ5VsEGz0kZ0wbhHH7fYNygUFSG3_ZQNmJGJg=w1280",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "accessed_at": "2026-12-08",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": false,
+      "generated": false,
+      "downloaded": false,
+      "handling": "Public institutional lead. No inspected reproduction or rights clearance.",
+      "notes": "The PTSA program page names a set of maps. Several image requests returned HTTP 403, so their visual evidence was excluded."
+    }
+  ]
+}
