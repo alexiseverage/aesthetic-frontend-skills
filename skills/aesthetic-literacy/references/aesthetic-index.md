@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 422
+- Full entries: 426
 - Redirect entries: 1
 - Families: 8
 
@@ -72,6 +72,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `demoscene` | Demoscene | Demo Scene |
 | `desktop-publishing` | Desktop Publishing / Early Mac Aesthetic | DTP aesthetic, Macintosh Bitmap Era, early Mac aesthetic, PageMaker aesthetic |
 | `digicore` | Digicore | Digicore Graphics, Digicore Visuals |
+| `digitized-fighting-arenas` | Digitized Fighting Arenas | Mortal Kombat arcade aesthetic, Midway-era fighting arenas |
 | `dreamcore-weirdcore` | Dreamcore / Weirdcore | dreamcore, weirdcore, liminal dream edit |
 | `dvd-menu` | DVD Menu | DVD menu screen, DVD menu interface, DVD menu design, DVD-Video menu, interactive DVD menu, disc menu |
 | `early-desktop-calling` | Early Desktop Calling | Early Internet phone interface, Desktop voice and webcam calling |
@@ -95,6 +96,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `lcd-virtual-pet-toys` | LCD Virtual Pet Toys | LCD pet toys, keychain virtual pets, monochrome pocket pets |
 | `liminal-space-backrooms` | Liminal Space / Backrooms | liminal spaces, Backrooms aesthetic, uncanny transitional architecture |
 | `material-design` | Material Design | Material, Material UI, MDL |
+| `matrix-digital-rain` | Matrix Digital Rain | The Matrix aesthetic, Matrix code, Digital rain, Matrix code rain |
 | `metalheart` | Metalheart | — |
 | `minitel-videotex` | Minitel Videotex | Minitel, Télétel Videotex, French Videotex |
 | `monochrome-calculator-games` | Monochrome Calculator Games | TI graphing calculator games |
@@ -393,6 +395,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `split-flap-departure-boards` | Split-Flap Departure Boards | Solari Departure Boards, Mechanical Flip Boards, Split-Flap Transport Displays, Fallblattanzeige |
 | `spooky-science-lab` | Spooky Science Lab | Halloween science lab, spooky STEM |
 | `sports-scorebug` | Sports Scorebug | score bug, broadcast score overlay, sports broadcast graphics |
+| `studded-brick-building-guides` | Studded Brick Building Guides | LEGO building instructions, Interlocking brick manuals, Stud-and-tube instruction diagrams |
 | `teletext` | Teletext | Broadcast teletext, Teletext design, Ceefax-style teletext |
 | `three-way-merge-editors` | Three-Way Merge Editors | Three-way file merge views |
 | `vlsi-mask-layout-editors` | VLSI Mask Layout Editors | Integrated circuit mask layout editors |
@@ -459,6 +462,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `roadside-mini-golf` | Roadside Mini Golf | Roadside miniature golf, Novelty miniature golf |
 | `roller-rink-graphics` | Roller Rink Graphics | Roller rink decals |
 | `school-fall-festival` | School Fall Festival | fall festival flyer, school carnival fall |
+| `sensory-squeeze-toys` | Sensory Squeeze Toys | Sensory squish toys, NeeDoh-style squeeze toys, Memory gel fidgets |
 | `sentai-roll-call-staging` | Sentai Roll-Call Staging | Super Sentai team cue staging, Color-coded tokusatsu roll calls |
 | `shanghai-calendar-posters` | Shanghai Calendar Posters | Shanghai yuefenpai, 上海月份牌, Shanghai advertising calendars |
 | `shibuya-kei-graphics` | Shibuya-kei Graphics | Shibuya kei graphic design |
@@ -486,13 +490,13 @@ These optional pilot assignments cover reviewed entries. For the full catalog, b
 | --- | --- |
 | Personal homepage | [Early Internet / Web 1.0](../aesthetics/early-internet.md) |
 | Print process | [Risograph](../aesthetics/risograph.md) |
-| Printed publication | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md) |
-| Software interface | [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
+| Printed publication | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
+| Software interface | [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Matrix Digital Rain](../aesthetics/matrix-digital-rain.md), [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
 
 | Interface task | Reviewed entries |
 | --- | --- |
-| Compare values | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md) |
-| Find a service | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md) |
+| Compare values | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
+| Find a service | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
 | Invite sign-up | [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
 | Organize a collection | [Early Internet / Web 1.0](../aesthetics/early-internet.md), [Entomological Specimen Drawers](../aesthetics/entomological-specimen-drawers.md) |
 

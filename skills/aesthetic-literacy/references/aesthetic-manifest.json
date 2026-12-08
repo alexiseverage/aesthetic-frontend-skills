@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 422,
+  "fullEntryCount": 426,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -1260,6 +1260,16 @@
       ]
     },
     {
+      "slug": "digitized-fighting-arenas",
+      "label": "Digitized Fighting Arenas",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Mortal Kombat arcade aesthetic",
+        "Midway-era fighting arenas"
+      ]
+    },
+    {
       "slug": "disco-sleeve-graphics",
       "label": "Disco Sleeve Graphics",
       "family": "vernacular-commercial",
@@ -2406,6 +2416,21 @@
       ]
     },
     {
+      "slug": "matrix-digital-rain",
+      "label": "Matrix Digital Rain",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "The Matrix aesthetic",
+        "Matrix code",
+        "Digital rain",
+        "Matrix code rain"
+      ],
+      "sourceForms": [
+        "Software interface"
+      ]
+    },
+    {
       "slug": "maximalism",
       "label": "Maximalism",
       "family": "contemporary-lifestyle",
@@ -3486,6 +3511,17 @@
       ]
     },
     {
+      "slug": "sensory-squeeze-toys",
+      "label": "Sensory Squeeze Toys",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Sensory squish toys",
+        "NeeDoh-style squeeze toys",
+        "Memory gel fidgets"
+      ]
+    },
+    {
       "slug": "sentai-roll-call-staging",
       "label": "Sentai Roll-Call Staging",
       "family": "vernacular-commercial",
@@ -3786,6 +3822,24 @@
         "Streamline",
         "Style Paquebot",
         "Ocean Liner Style"
+      ]
+    },
+    {
+      "slug": "studded-brick-building-guides",
+      "label": "Studded Brick Building Guides",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "LEGO building instructions",
+        "Interlocking brick manuals",
+        "Stud-and-tube instruction diagrams"
+      ],
+      "sourceForms": [
+        "Printed publication"
+      ],
+      "interfaceTasks": [
+        "Compare values",
+        "Find a service"
       ]
     },
     {
