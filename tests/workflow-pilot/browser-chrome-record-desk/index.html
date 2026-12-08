@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soundings Reading Desk</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #2a2435;
+    --frame: #eedee6;
+    --well: #fffbf0;
+    --accent: #752b23;
+    --rim: #7b6372;
+    --light: #fff4f6;
+    background: #ded5e4;
+    color: var(--ink);
+    font-family: system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: clamp(.4rem, 3vw, 2rem); }
+  main {
+    display: grid;
+    grid-template-areas: "title" "controls" "sheet" "status";
+    max-inline-size: 50rem;
+    margin-inline: auto;
+    border: 2px solid var(--ink);
+    padding: clamp(.5rem, 3vw, 1.35rem);
+    background: var(--frame);
+    box-shadow: inset 2px 2px var(--light);
+  }
+  h1, h2, p { margin: 0; }
+  h1 { grid-area: title; margin-block-end: .7em; font-size: 1.15rem; }
+  form { grid-area: controls; }
+  fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem .9rem;
+    margin: 0;
+    min-inline-size: 0;
+    padding: .45rem .6rem;
+    border: 1px solid var(--rim);
+  }
+  label { display: flex; align-items: baseline; gap: .35em; }
+  input { flex: none; accent-color: var(--accent); }
+  button {
+    border: 2px solid;
+    border-color: var(--light) var(--rim) var(--rim) var(--light);
+    background: #f7e9ee;
+    color: var(--ink);
+    font: inherit;
+    padding: .36em .6em;
+    min-block-size: 44px;
+  }
+  button:active { border-color: var(--rim) var(--light) var(--light) var(--rim); }
+  button[aria-disabled="true"] { border-style: solid; border-color: var(--rim); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5em; margin-block: .7rem; }
+  .activity {
+    inline-size: 1.15em;
+    block-size: 1.15em;
+    border: 1px solid var(--rim);
+    background: linear-gradient(currentColor, currentColor) center / .35em .35em no-repeat var(--well);
+    color: var(--rim);
+  }
+  main[data-loading] .activity { color: var(--accent); animation: scanning 1.2s steps(1) infinite; }
+  @keyframes scanning {
+    0% { background-position: 20% center; }
+    33% { background-position: 50% center; }
+    67% { background-position: 80% center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    main[data-loading] .activity { animation: none; }
+  }
+  article {
+    grid-area: sheet;
+    min-block-size: 8em;
+    display: grid;
+    align-content: start;
+    gap: .35em;
+    padding: .85em;
+    border: 2px solid;
+    border-color: var(--rim) var(--light) var(--light) var(--rim);
+    background: var(--well);
+    font-family: Georgia, serif;
+  }
+  h2 { font-size: 1.3em; }
+  [role="status"] { grid-area: status; margin-block-start: .6em; border-block-start: 1px solid var(--rim); padding-block-start: .45em; }
+  h1, label, button, article, [role="status"] { overflow-wrap: anywhere; }
+  @media (max-width: 480px) {
+    body { padding-inline: 6px; }
+    main { grid-template-areas: "title" "controls" "status" "sheet"; padding-inline: 8px; }
+    fieldset { padding-inline: 8px; }
+    [role="status"] { margin-block: 0 .55em; }
+  }
+</style>
+<main>
+  <h1>Soundings Reading Desk</h1>
+  <form aria-label="Open a record">
+    <fieldset>
+      <legend>Record</legend>
+      <label><input type="radio" name="record" value="pier" checked><span>Pier 12</span></label>
+      <label><input type="radio" name="record" value="river"><span lang="es">Estación de observación de la desembocadura del río</span></label>
+      <label><input type="radio" name="record" value="harbor"><span>Outer Harbor</span></label>
+    </fieldset>
+    <div class="actions">
+      <button type="submit">Open record</button>
+      <button type="button" id="stop" aria-disabled="true">Stop</button>
+      <span class="activity" aria-hidden="true"></span>
+    </div>
+  </form>
+  <p role="status" id="status">Ready. Showing Pier 12.</p>
+  <article aria-labelledby="record-heading">
+    <h2 id="record-heading">Pier 12</h2>
+    <p id="record-copy">Depth 2.4 m at the marked mooring. Timber piles checked after the morning tide.</p>
+  </article>
+</main>
+<script>
+  const records = {
+    pier: { title: 'Pier 12', text: 'Depth 2.4 m at the marked mooring. Timber piles checked after the morning tide.' },
+    river: { title: 'Estación de observación de la desembocadura del río', text: 'Profundidad de 1,8 m junto al poste del este.', lang: 'es' },
+    harbor: { title: 'Outer Harbor', text: 'Depth 6.1 m off the outer buoy. Strong swell during the afternoon reading.' },
+  };
+  const desk = document.querySelector('main');
+  const form = document.querySelector('form');
+  const stop = document.querySelector('#stop');
+  const sheet = document.querySelector('article');
+  const title = document.querySelector('#record-heading');
+  const copy = document.querySelector('#record-copy');
+  const status = document.querySelector('#status');
+  let pending;
+
+  function report(before, record, after) {
+    const name = document.createElement('span');
+    name.lang = record.lang ?? 'en';
+    name.textContent = record.title;
+    status.replaceChildren(before, name, after);
+  }
+
+  function finish() {
+    clearTimeout(pending);
+    pending = undefined;
+    desk.removeAttribute('data-loading');
+    stop.setAttribute('aria-disabled', 'true');
+  }
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    clearTimeout(pending);
+    const record = records[new FormData(form).get('record')];
+    desk.setAttribute('data-loading', '');
+    stop.setAttribute('aria-disabled', 'false');
+    report('Opening ', record, '…');
+    pending = setTimeout(() => {
+      sheet.lang = record.lang ?? 'en';
+      title.textContent = record.title;
+      copy.textContent = record.text;
+      finish();
+      report('Opened ', record, '.');
+    }, 1650);
+  });
+
+  stop.addEventListener('click', () => {
+    if (pending === undefined) return;
+    finish();
+    report('Opening stopped. Still showing ', { title: title.textContent, lang: sheet.lang }, '.');
+  });
+</script>
+</html>
