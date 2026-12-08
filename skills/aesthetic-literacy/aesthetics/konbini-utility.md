@@ -8,7 +8,7 @@ aliases:
 - konbini design
 - convenience retail packaging utility
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related:
 - city-pop
 - warm-minimalism
@@ -33,7 +33,7 @@ Use it for checkout, quick baskets, pickup flows, kiosk services, store maps, lo
 
 **Shape**: Onigiri triangles, circular product photos, rounded barcode/service chips, superellipse frames, shelf strips, coupon tabs, product tiles, and kiosk buttons.
 
-**Motion**: Scanner flashes, basket additions, queue-safe confirmations, stepwise service flows, coupon activation, and receipt printout feedback.
+**Motion**: Express service progress with named stages and confirmation. Operator guides show state order; exact UI timing is a proposed implementation choice.
 
 **Spatial**: Compressed but legible modules, shelf-as-grid logic, transactional signposting, product/service lanes, and high information density with clear wayfinding.
 
@@ -62,6 +62,8 @@ It should feel like convenient everyday infrastructure. Utility, speed, and shel
 No canonical subsets are defined yet.
 
 ## Frontend / UI Guidance
+
+For a mixed-task kiosk, show whether the next destination is the printer or staffed counter before showing the code. Name what the customer brings and what comes out. Preserve these distinctions in text even when color and icons are absent.
 
 Use service lanes, compact product modules, barcode/receipt feedback, coupon tabs, pickup status, and payment icons. Design for one-handed, queue-safe decisions and bilingual/locale-sensitive labeling when appropriate.
 
