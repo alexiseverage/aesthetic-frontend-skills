@@ -5,73 +5,76 @@ family: historical-design-movements
 era: 1909–1916
 aliases: ["Futurismo", "Futurist movement"]
 status: canonical
-evidence_level: limited
+evidence_level: standard
 related: ["constructivism", "vorticism", "atomic-age"]
 subsets: []
 ---
 
 # Italian Futurism
 
-Italian Futurism is the early twentieth-century avant-garde language of speed, machinery, rupture, and aggressive modernity. In frontend work it is useful only when velocity, conflict, and adrenaline are the point; its political and militarist history must remain visible rather than laundered into generic action styling.
+Italian Futurism was an Italian-led avant-garde that made a passing action, light or sound affect the space around it. In Balla’s *Swifts: Paths of Movement + Dynamic Sequences*, dark wing shapes recur at different intervals along pale, bending paths. A few upright lines give the eye a fixed orientation. The painters’ 1910 technical manifesto describes the multiplication of moving forms within a conventional reading column. Marinetti’s free-word covers, by contrast, can make the letters themselves carry a direction. [Research profile](../../../knowledge/aesthetics/futurism.md#current-synthesis--2026-12-08)
 
 ## Scope
 
-Use Futurism for racing, action-sports, esports, action-film, fitness, or campaign moments that need diagonal force, acceleration, and machine-age shock. Avoid it for healthcare, finance, education, civic services, accessibility-first tools, or any context requiring calm trust; the historical associations with militarism, misogyny, and later fascist politics make neutral institutional use especially risky.
+The catalog era covers the early phase of *Futurismo*. Later period book, design and painting practices help distinguish continuities into the 1920s and 1930s. Use a contemporary quotation for an exhibit, illustrated comparison or expressive title that needs to give shape to a passing action or sensory change. Reserve an upright reading area for navigation, instructions and controls.
 
 ## 7-Dimension Profile
 
-**Palette**: Racing red, ink black, optical white, metallic gray, electric blue, and Divisionist color vibration. Color should feel high-contrast, industrial, and explosive rather than nostalgic or softly retro.
+**Palette**: Use changes in value or neighboring hues to trace a form or illuminate its surroundings. Balla’s *Dynamism of a Dog on a Leash* achieves repetition in a nearly monochrome field. Rust, red, green and blue are sample possibilities.
 
-**Type**: Bold condensed grotesques, words-in-freedom scale shifts, angled headlines, mixed weights, and type used as kinetic collision rather than quiet reading. Long-form copy needs a separate stable layer.
+**Type**: Change scale, weight and baseline when a short title is part of the visual event. Printed manifestos commonly retain centered headings and horizontal prose. Keep functional or extended text upright and easy to scan.
 
-**Texture**: Lithographic ink, rough paper, Divisionist dot fields, metallic sheen, smoke, and layered print noise. Texture should amplify impact and industrial energy, not soften the composition.
+**Texture**: Let short strokes, dots or print marks follow the larger forms they describe. Painted color strokes, sequins and printing ink each do different work. The grain and stains of an archived scan say little by themselves about the original design.
 
-**Shape**: Sharp triangles, acute diagonals, arcs, thrust vectors, shattered planes, repeated limbs/forms, speed lines, and machine silhouettes. Static orthogonal order is off-model unless used as contrast.
+**Shape**: Repeat a partial contour, wedge or arc and vary its spacing, angle or scale along a path. In the dog painting the body holds still as feet, tail and leash multiply around it.
 
-**Motion**: Acceleration, fragmentation, vibration, centrifugal sweeps, and simultaneous moments compressed into one field. Digital motion should be decisive and directional, with reduced-motion static thrust compositions.
+**Motion**: Represent a path, overlap or change in a settled image. The still works offer compositional evidence. A change of selected view can be immediate.
 
-**Spatial**: Overlapping velocity planes, multiple focal directions, compressed perspective, montage, and collision fields. Space is organized by force rather than calm single-point perspective.
+**Spatial**: Carry part of the subject into adjacent space or across an edge. Compare the colored marks crossing the painted frame of Severini’s *Sea=Dancer* with the steady page margins and alignment of a manifesto.
 
-**Cultural markers**: Marinetti, Boccioni, Balla, Severini, Russolo, manifestos, automobiles, airplanes, industrial cities, machine worship, and the movement’s troubling glorification of violence and war.
+**Cultural markers**: Name the Italian movement, the publication network or makers when context matters. Marinetti, Boccioni, Balla, Carrà, Russolo, Severini, Depero and Benedetta Cappa worked through different media and phases. The movement’s politics are part of that history.
 
 ## Non-Negotiables
 
-**Non-negotiables**: speed as structure; aggressive diagonals; high-contrast industrial palette; fragmented machine-age composition; and explicit historical framing. Generic sci-fi speed lines are not Futurism.
+**Non-negotiables**: Give a repeated or intersecting form an observable job. It can show a subject changing direction, a light spreading or a sound changing its visual field. Keep the reader oriented through hierarchy, a stable boundary or preserved content. A serene subject or subdued palette can carry this relation.
 
 ## Connotation
 
-Futurism connotes avant-garde rupture, adrenaline, anti-tradition aggression, and machine-age force. Contemporary use is usually quotation or extraction: useful as a velocity vocabulary, but ethically unstable if it celebrates the movement’s politics or hides its militarist baggage.
+Use as a contemporary quotation of avant-garde perception and publishing. The energy can come from a walk, a group turning on a dance floor or a wake moving through water. Credit the period sources and state the new task in its own terms.
 
 ## Related / Subsets
 
-- `constructivism` absorbed dynamic angular energy but redirected it toward social purpose and stricter geometric discipline.
-- `vorticism` is a British machine-age counterpart, harder-edged and less romantic about pure speed.
-- `atomic-age` later commercializes technological optimism without Futurism’s prewar avant-garde militancy.
-- No canonical subsets are listed for this entry.
+- `vorticism` shares angular abstraction and expressive print. In the same flight study, a Vorticist reading would emphasize a hard-edged interlock. Take the Italian Futurist direction when the visitor should follow repeated shapes as they change along a path.
+- `constructivism` offers a related angular vocabulary for active publicity and distinct social and political uses. Compare how a particular layout directs the reader to fixed information.
+- `atomic-age` is a later comparison for technological optimism and consumer imagery. Preserve the historical specificity of the Italian work.
 
 ## Frontend / UI Guidance
 
-Translate Futurism into poster-like hero sections, racing dashboards, campaign splashes, kinetic brand moments, and action cards. Keep navigation, forms, safety text, and legal copy in stable readable regions; use the Futurist layer for impact, not as a full accessibility-critical interface system.
+A detail view can use a single active graphic beside a quiet reading field. For a free-word treatment, vary a short illustrative display phrase while keeping descriptive headings, form labels, controls and instructions in ordinary text. Allow long labels to grow vertically and keep focus visible at the card or option boundary.
+
+## Information Structure / Interaction
+
+**Source observation**: In Balla’s *Swifts*, wing-like forms repeat at varying intervals along pale, bent traces. In Benedetta Cappa’s *Velocità di motoscafo*, the wake grows wider nearer the viewer as small triangular shapes fan out into the water.
+
+**Proposed adaptation**: In a bird-flight comparison, give visitors two native radio choices and a text description of the selected direction. Draw several originally composed contours that grow and bend together. The low turn spreads sideways and the upward turn lifts the sequence. Keep the option and direction text in the same places as the illustration changes. Stack the abstract figure after the working text at narrow width. Keyboard navigation and the text should work with art or motion removed. If both illustrations could use the same overlaid stripes, the shape has stopped identifying the selected path. [Original comparison study](../../../docs/examples/futurism-flight-paths/README.md)
 
 ## CSS Translation
 
-- Color tokens: `--ft-red: #cc0000; --ft-black: #1a1a1a; --ft-metal: #8c8c8c; --ft-blue: #0047ab; --ft-white: #ffffff`.
-- Layout: skewed grids, rotated headline strips, absolute overlaps, hard crops, and diagonal section breaks.
-- Texture: lithographic grain, multiply-blended ink layers, dot fields, and flat solids rather than glossy gradients.
-- Motion: fast directional wipes, velocity trails, staggered type collisions, and `prefers-reduced-motion` alternatives that preserve diagonal composition.
+- Use local clipping for art that extends past the frame. Use normal layout and wrapping for the language and controls.
+- Give repeated contours a shared origin and a specific progression in scale or direction. The still figure can change immediately on selection.
+- For the flight brief, paper-tone `#f1ede0`, ink `#151c19`, green `#285a4a` and rust `#8d3e22` are proposed values. Keep selection and focus identifiable without relying on the illustrated colors.
 
 ## Typography / Fonts
 
-Use Bebas Neue, Anton, Oswald, Rubik Mono One, condensed grotesques, and manifesto-scale display settings. Avoid classical serif calm, friendly rounded UI type as the main voice, or paragraphs set in explosive headline treatments.
+A sturdy serif can carry an upright title with a plain sans for data and body text. For a free-word title try a condensed face beside a wider or heavier one where the relative scale has meaning. Keep accents in names such as *Carrà* and *parole in libertà*, and let longer translated labels wrap in the stable text area.
 
 ## Cultural / Ethical Notes
 
-Italian Futurism’s art-historical importance is inseparable from its anti-past ideology, misogyny, militarism, and later fascist entanglements. Use the visual language critically or narrowly; do not turn war glorification or authoritarian rupture into aspirational brand energy.
+Marinetti’s founding program advocated war and expressed misogyny. Futurists’ later entanglement with Fascism belongs in historical framing. Saint-Point publicly contested Marinetti’s treatment of women, and Benedetta Cappa was an active artist and theorist. Choose a subject that uses the movement’s compositional ideas without taking its political rhetoric as the voice of the interface.
 
 ## Anti-Patterns
 
-- Using Futurism as a synonym for generic future-tech or sci-fi.
-- Celebrating speed, violence, or machine dominance without historical caveat.
-- Applying the aggressive style to civic, healthcare, or trust-sensitive products.
-- Softening it into harmless retro racing decoration with no avant-garde rupture.
-- Letting diagonal spectacle destroy reading order, focus states, or motion safety.
+- Treating diagonal stripes or a racing palette as sufficient evidence of identity.
+- Equating an avant-garde display page with a whole usable information structure.
+- Turning a static painted rhythm into supposed historical timing guidance.
+- Quoting militarist slogans as promotional copy or suppressing their context in a historical presentation.
