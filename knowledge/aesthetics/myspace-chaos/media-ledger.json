@@ -1,0 +1,865 @@
+{
+  "media": [
+    {
+      "record_id": "tams-capture",
+      "artifact_id": "tams",
+      "title": "Tams",
+      "creator": "Tams, profile keeper",
+      "date_basis": "Québec, Canada. MySpace HTML/CSS profile, Wayback capture 2006-04-11 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20060411202310/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendID=2232347",
+      "media_url": "https://web.archive.org/web/20060411202310/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendID=2232347",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. Identity, contact panel and top of interests at initial view. A referenced fixed wallpaper and several icons are missing.",
+      "handling": "Profile credited to Tams, profile keeper. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Navy user-styled text, transparent tables and a custom scrollbar declaration sit inside the familiar Contacting, Interests and Blurbs structure."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "About Me leads into a large recipe-format self-description. Embedded audio and a video-code widget have actual source addresses in the capture; their playback is unverified."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "wendy-capture",
+      "artifact_id": "wendy",
+      "title": "WENDAAAYY",
+      "creator": "WENDAAAYY, profile keeper",
+      "date_basis": "California, USA. MySpace HTML/CSS profile, Wayback capture 2007-10-20 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20071020033525/http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=5504028",
+      "media_url": "https://web.archive.org/web/20071020033525/http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=5504028",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. Direct replay of Interests, Blurbs and Friend Space below the fold, and preserved markup for Interests and About Me. Some images are missing, Flash is unsupported, and the columns clip at the viewport edge.",
+      "handling": "Profile credited to WENDAAAYY, profile keeper. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Pink italic section labels, gray ground and dashed black panel rules unify the Interests, Blurbs and Friend Space areas while the sections remain discernible."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "Two custom embedded video targets occur within profile content. The player placeholder is a replay/browser state; the embed placement is present in the archived HTML."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "heather-capture",
+      "artifact_id": "heather",
+      "title": "Heather Rene Smith",
+      "creator": "Heather Rene Smith, profile keeper; exact skin maker unknown",
+      "date_basis": "California, USA. MySpace HTML/CSS profile, Wayback capture 2007-10-20 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20071020031135/http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=21184532",
+      "media_url": "https://web.archive.org/web/20071020031135/http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=21184532",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. Direct replay of initial identity, blog and About Me sections and preserved inline CSS. The background GIF referenced in CSS did not load in the inspected view.",
+      "handling": "Profile credited to Heather Rene Smith, profile keeper; exact skin maker unknown. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "White lettering and thin white module borders read on a black ground. Contact, blog, interests and blurbs keep their labels."
+        },
+        {
+          "dimensions": [
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "The skin references FreeCodeSource and a centered fixed background GIF; links to layout and code generators remain in the profile. The capture includes two video objects pointing to MySpace’s player."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "jill-capture",
+      "artifact_id": "jill",
+      "title": "Jill",
+      "creator": "Jill, profile keeper; generator credits visible",
+      "date_basis": "Region unverified. MySpace HTML/CSS profile, Wayback capture 2006-04-12 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20060412210321/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendID=34115685",
+      "media_url": "https://web.archive.org/web/20060412210321/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendID=34115685",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. Interests, MySpace URL, and About Me at the first scroll. External images and embeds unavailable in the local inspection.",
+      "handling": "Profile credited to Jill, profile keeper; generator credits visible. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Magenta text on black rectangular modules leaves white gutters between the URL, Interests and About Me. About Me includes MyTheme credit."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Inline rules target the Contacting panel and hide portions of the supplied Friend Space markup. A RockYou object and MySpace mini player are declared; visual content and playback are unverified."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "aisha-capture",
+      "artifact_id": "aisha",
+      "title": "aisha murderous.",
+      "creator": "aisha murderous., profile keeper",
+      "date_basis": "Region unverified. MySpace HTML/CSS profile, Wayback capture 2006-04-22 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20060422124636/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendid=5108655",
+      "media_url": "https://web.archive.org/web/20060422124636/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendid=5108655",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. Interests and About Me at the first two scroll positions, and the preserved Friend Space CSS. Images are missing and the mini player is unsupported.",
+      "handling": "Profile credited to aisha murderous., profile keeper. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The labeled Interests table holds dense first-person taste lists while the About Me column holds spaced italic excerpts and outward profile links."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Friend Space CSS suppresses parts of the supplied module. A view-all-friends link survives in the HTML. The archived state does not establish the missing images or why the styling was chosen."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "kendal-capture",
+      "artifact_id": "kendal",
+      "title": "Kendal",
+      "creator": "Kendal, profile keeper",
+      "date_basis": "Florida, USA. MySpace HTML/CSS profile, Wayback capture 2007-09-17 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20070917170027/http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=3354128",
+      "media_url": "https://web.archive.org/web/20070917170027/http://profile.myspace.com/index.cfm?fuseaction=user.viewprofile&friendid=3354128",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. Initial identity, status, Contacting and Blurbs. Inline styling survives; some platform styles, imagery and embed content do not.",
+      "handling": "Profile credited to Kendal, profile keeper. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "Thick black rims distinguish white blocks with pink display headings. Compact dark text inside the blog and About Me retains the underlying reading structure."
+        },
+        {
+          "dimensions": [
+            "cultural-markers",
+            "spatial"
+          ],
+          "observation": "A mood value, Contacting, a blog and a personal introduction occupy separate regions; the replay also exposes a duplicated identity fragment, so precise original layout is uncertain."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "steven-capture",
+      "artifact_id": "steven",
+      "title": "Steven Is AFK",
+      "creator": "Steven Is AFK, profile keeper; MsPremade credited in page",
+      "date_basis": "Region unverified. MySpace HTML/CSS profile, Wayback capture 2007-07-08 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20070708124246/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendID=55624675",
+      "media_url": "https://web.archive.org/web/20070708124246/http://profile.myspace.com/index.cfm?fuseaction=user.viewProfile&friendID=55624675",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. About Me, layout credits and Friend Space at first scroll. Missing image cells and linked background.",
+      "handling": "Profile credited to Steven Is AFK, profile keeper; MsPremade credited in page. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape"
+          ],
+          "observation": "Pale modules with gray outlines sit inside a charcoal ground. A fixed-position group of layout-resource links remains beside the profile."
+        },
+        {
+          "dimensions": [
+            "cultural-markers",
+            "spatial"
+          ],
+          "observation": "The keeper credits MsPremade in About Me. The visible Friend Space has twelve name slots with missing thumbnails, supporting grouping and leaving ordering intent unknown."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true
+    },
+    {
+      "record_id": "wiphey-whitespace",
+      "artifact_id": "wiphey",
+      "title": "Whitespace on Myspace",
+      "creator": "Kristin Andrus, designer, keeper and capture uploader",
+      "date_basis": "Region unverified. MySpace profile, 2005-11-22 v1 upload.",
+      "collection": "the credited Flickr uploader",
+      "source_url": "https://www.flickr.com/photos/wiphey/65860921/",
+      "media_url": "https://live.staticflickr.com/31/65860921_8fd2405aae_b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete posted capture, from masthead to side lists and modification section.",
+      "handling": "Profile credited to Kristin Andrus, designer, keeper and capture uploader. Replay or reproduction supplied by the credited Flickr uploader. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "Pale rules and dark blue links sit on a white text-led page; light display headings and quiet spacing set the tone."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Contact actions, a comment form, Family and Friends run down the narrow right column next to personal topic sections. Keeper’s caption points to layout code and the profile."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": [
+        850,
+        1024
+      ]
+    },
+    {
+      "record_id": "wiphey-pink",
+      "artifact_id": "wiphey",
+      "title": "Whitespace on Myspace",
+      "creator": "Kristin Andrus, designer, keeper and capture uploader",
+      "date_basis": "Region unverified. Revised edition of the same profile, 2006-02-17 capture and upload.",
+      "collection": "the credited Flickr uploader",
+      "source_url": "https://www.flickr.com/photos/wiphey/100693273/",
+      "media_url": "https://live.staticflickr.com/27/100693273_66e93a1dd7_b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete posted Screengrab. Top contact bar and two columns through the car section.",
+      "handling": "Profile credited to Kristin Andrus, designer, keeper and capture uploader. Replay or reproduction supplied by the credited Flickr uploader. Handling reviewed 2026-12-08. Flickr marks the capture “Some rights reserved”; underlying materials’ uses were not independently cleared. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A black and pink header, grass-edged gradient and mixed display lettering frame a photo and a comment box. The contact links move from the sidebar to a horizontal band."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "duplicate_of": "wiphey-whitespace",
+      "resolution": [
+        778,
+        962
+      ]
+    },
+    {
+      "record_id": "eston-fashion",
+      "artifact_id": "eston",
+      "title": "Myspace Remixed II",
+      "creator": "Eston Bond, designer, keeper and capture uploader",
+      "date_basis": "Michigan, USA. Profile redesign dated 2006-09-15 by upload.",
+      "collection": "the credited Flickr uploader",
+      "source_url": "https://www.flickr.com/photos/eston/243614938/",
+      "media_url": "https://live.staticflickr.com/87/243614938_c9125072bd_b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete posted first-viewport screenshot, with browser frame, site search and advertising in view.",
+      "handling": "Profile credited to Eston Bond, designer, keeper and capture uploader. Replay or reproduction supplied by the credited Flickr uploader. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "A charcoal ground, cream splatter and thin white display lettering frame a near-monochrome profile. Pink highlights call out social links."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A narrow vertical name strip separates the portrait and About Me from the right-side social actions. A small player above the portrait is captioned “Click to Start” in this state."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": [
+        1024,
+        914
+      ]
+    },
+    {
+      "record_id": "terramodo-notebook",
+      "artifact_id": "terramodo",
+      "title": "Terramodo Myspace",
+      "creator": "Terramodo Design, credited profile keeper, designer and capture uploader",
+      "date_basis": "Montréal, Canada, as introduced in the work. MySpace profile capture 2007-04-11.",
+      "collection": "the credited Flickr uploader",
+      "source_url": "https://www.flickr.com/photos/terramodo/456007748/",
+      "media_url": "https://live.staticflickr.com/193/456007748_b61abe7350_b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete posted screenshot at useful scale; includes the upper notebook spread and top of the comments area, cut off below.",
+      "handling": "Profile credited to Terramodo Design, credited profile keeper, designer and capture uploader. Replay or reproduction supplied by the credited Flickr uploader. Handling reviewed 2026-12-08. Uploader marks the capture all rights reserved. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Torn paper edge, spiral spine and hand-lettered labels make the contact area look like a notebook’s to-do list."
+        },
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Add Friend and Send Message are readable on the left. Co-worker identifications, view-all-friends link and a comment form sit on the right page. The maker identifies the capture as the studio’s official coded profile."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": [
+        640,
+        480
+      ]
+    },
+    {
+      "record_id": "shady-cars",
+      "artifact_id": "shady",
+      "title": "Shady Sady’s Myspace Profile",
+      "creator": "Shady Sady, profile identity; Petey Pete, capture uploader; design credit unconfirmed",
+      "date_basis": "Region unverified. MySpace profile capture 2008-10-24.",
+      "collection": "the credited Flickr uploader",
+      "source_url": "https://www.flickr.com/photos/peteyphotography/2969959820/",
+      "media_url": "https://live.staticflickr.com/3030/2969959820_d962db6c77_b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete posted upper-page screenshot, including platform navigation, custom header, and first row of action labels.",
+      "handling": "Profile credited to Shady Sady, profile identity; Petey Pete, capture uploader; design credit unconfirmed. Replay or reproduction supplied by the credited Flickr uploader. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Blue distressed display letters and mirrored garage imagery fill the first screen below a narrow black platform navigation row."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "Four large custom labels name Add, Message, Pictures and Forward. The still does not establish their hit areas or destinations."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": [
+        1024,
+        820
+      ]
+    },
+    {
+      "record_id": "peal-figure",
+      "artifact_id": "peal",
+      "title": "PEAL on MySpace Music",
+      "creator": "PEAL, artist profile keeper; layout hand unconfirmed",
+      "date_basis": "Indianapolis, USA. Band profile; screenshot follows the visible 2006-09-29 last login.",
+      "collection": "Wiley, MySpace For Dummies",
+      "source_url": "https://catalogimages.wiley.com/images/db/pdf/0470095296.excerpt.pdf",
+      "media_url": "https://catalogimages.wiley.com/images/db/pdf/0470095296.excerpt.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Grayscale figure inspected on a page rendered at 170 dpi (1254×1573 px). Printed p. 12. Artist panel, player, track list and upper show schedule.",
+      "handling": "Profile credited to PEAL, artist profile keeper; layout hand unconfirmed. Replay or reproduction supplied by Wiley, MySpace For Dummies. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The release artwork and contact box sit beside a populated track list and show schedule. The selected track is shown as stopped; the image records neither default start behavior nor playback."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": [
+        1254,
+        1573
+      ],
+      "media_item": "Figure 1-2"
+    },
+    {
+      "record_id": "fecher-figure",
+      "artifact_id": "fecher",
+      "title": "Dr. Fecher (The 4th Doctor)",
+      "creator": "Dr. Fecher, profile keeper as credited; layout maker unconfirmed",
+      "date_basis": "Colorado, USA. Period personal profile linked to the 2006 South Park Music Festival; exact capture date unknown.",
+      "collection": "Wiley, MySpace For Dummies",
+      "source_url": "https://catalogimages.wiley.com/images/db/pdf/0470095296.excerpt.pdf",
+      "media_url": "https://catalogimages.wiley.com/images/db/pdf/0470095296.excerpt.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Grayscale figure inspected on a page rendered at 170 dpi (1254×1573 px). Printed p. 15. Upper profile columns, contact module, blog entries and opening of the blurbs.",
+      "handling": "Profile credited to Dr. Fecher, profile keeper as credited; layout maker unconfirmed. Replay or reproduction supplied by Wiley, MySpace For Dummies. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Light rectangular rules enclose the contact, blog and blurbs on a patterned dark ground; a festival emblem enters the lower right."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "A compact player shows a track title and sits between the address and interests. The grayscale reproduction cannot establish the original colors."
+        }
+      ],
+      "downloaded": false,
+      "qualifying_example": true,
+      "resolution": [
+        1254,
+        1573
+      ],
+      "media_item": "Figure 1-4"
+    },
+    {
+      "record_id": "boys-noize-profile",
+      "artifact_id": "boys-noize",
+      "title": "Boys Noize on MySpace Music",
+      "creator": "Boys Noize, artist account; layout credit unconfirmed",
+      "date_basis": "Germany. Japanese interface labels in the 2008-07-27 profile view dated by Süthoff.",
+      "collection": "VICE/Noisey, Ayke Süthoff’s 2016 comparison, rehosted media",
+      "source_url": "https://www.vice.com/de/article/myspace-profile-casper-marteria-sido-boysnoize-kraftklub-2007-2008-569/",
+      "media_url": "https://www.vice.com/wp-content/uploads/sites/2/2024/07/BN-Profile.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete supplied crop of the profile body, first showing the artist and contact areas, player and gigs. Archive capture URL and time beyond the described date are unverified.",
+      "handling": "Profile credited to Boys Noize, artist account; layout credit unconfirmed. Replay or reproduction supplied by VICE/Noisey, Ayke Süthoff’s 2016 comparison, rehosted media. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Tiled black wordmarks fill the gaps around white action panels. Below the artist identity, contact actions have Japanese text labels. The adjacent gig list retains dates, venue and city."
+        },
+        {
+          "dimensions": [
+            "cultural-markers"
+          ],
+          "observation": "The player chrome remains, but the frame presents an XML loading error. The still establishes the slot and replay state without evidence of the original playback."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": [
+        1263,
+        723
+      ]
+    },
+    {
+      "record_id": "marteria-profile",
+      "artifact_id": "marteria",
+      "title": "Marteria on MySpace Music",
+      "creator": "Marteria, artist account; layout credit unconfirmed",
+      "date_basis": "Germany. German-language artist content in the 2008-07-07 view dated by Süthoff.",
+      "collection": "VICE/Noisey, Ayke Süthoff’s 2016 comparison, rehosted media",
+      "source_url": "https://www.vice.com/de/article/myspace-profile-casper-marteria-sido-boysnoize-kraftklub-2007-2008-569/",
+      "media_url": "https://www.vice.com/wp-content/uploads/sites/2/2024/07/Marteria-Profile.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete supplied upper-page crop with banner through the beginning of the gig schedule. Archive capture URL and time beyond the described date are unverified.",
+      "handling": "Profile credited to Marteria, artist account; layout credit unconfirmed. Replay or reproduction supplied by VICE/Noisey, Ayke Süthoff’s 2016 comparison, rehosted media. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A large yellow festival banner on the black and green profile dominates the opening and extends across part of the music box."
+        },
+        {
+          "dimensions": [
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Two German contact labels sit on a custom image region while the standard tabular schedule remains at lower right. The music box reads “Connecting…” in this frame."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": [
+        1271,
+        716
+      ]
+    },
+    {
+      "record_id": "tom-capture",
+      "artifact_id": "tom",
+      "title": "Tom Anderson’s public profile",
+      "creator": "Tom Anderson and MySpace, credited public profile; individual edits unverified",
+      "date_basis": "California, USA. MySpace HTML/CSS profile, Wayback capture 2006-04-11 UTC.",
+      "collection": "Internet Archive Wayback Machine",
+      "source_url": "https://web.archive.org/web/20060411024614/http://myspace.com/tom",
+      "media_url": "https://web.archive.org/web/20060411024614/http://myspace.com/tom",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete archived HTML with surviving inline style, rendered at 1100×800 CSS px. Native HTML view of Contacting, Interests, Blurbs and Friend Space; early platform stylesheet retrieval incomplete.",
+      "handling": "Profile credited to Tom Anderson and MySpace, credited public profile; individual edits unverified. Replay or reproduction supplied by Internet Archive Wayback Machine. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Separate contact, interest, blog, blurb and friend functions anchor the baseline account structure. A platform example for comparing the supplied modules, counted outside the customized corpus."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": false
+    },
+    {
+      "record_id": "tom-book",
+      "artifact_id": "tom",
+      "title": "Tom Anderson’s public profile",
+      "creator": "Tom Anderson and MySpace, credited public profile; individual edits unverified",
+      "date_basis": "California, USA. Later version marked with 2007-06-15 last login.",
+      "collection": "Que Publishing, Sean Percival’s MySpace Marketing",
+      "source_url": "https://ptgmedia.pearsoncmg.com/images/9780789737090/samplepages/0789737094_sample.pdf",
+      "media_url": "https://ptgmedia.pearsoncmg.com/images/9780789737090/samplepages/0789737094_sample.pdf#page=13",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Printed p. 72, figure 5.1. Profile photo/contact/actions and video strip, blog/blurbs, and profile track in later capture. Grayscale page rendered at 170 dpi (1033×1570 px).",
+      "handling": "Profile credited to Tom Anderson and MySpace, credited public profile; individual edits unverified. Replay or reproduction supplied by Que Publishing, Sean Percival’s MySpace Marketing. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same account shows a named profile song and populated blog and video slots in its later edition, with underlying columns intact."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": false,
+      "duplicate_of": "tom-capture",
+      "resolution": [
+        1033,
+        1570
+      ],
+      "media_item": "Figure 5.1"
+    },
+    {
+      "record_id": "martin-figure",
+      "artifact_id": "martin",
+      "title": "Demetri Martin on MySpace Comedy",
+      "creator": "Demetri Martin, performer profile keeper; layout hand unconfirmed",
+      "date_basis": "New York, USA. MySpace Comedy; visible last login 2006-09-29.",
+      "collection": "Wiley, MySpace For Dummies",
+      "source_url": "https://catalogimages.wiley.com/images/db/pdf/0470095296.excerpt.pdf",
+      "media_url": "https://catalogimages.wiley.com/images/db/pdf/0470095296.excerpt.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Grayscale figure inspected on a page rendered at 170 dpi (1254×1573 px). Printed p. 13. Clip panel, contact actions and gig list.",
+      "handling": "Profile credited to Demetri Martin, performer profile keeper; layout hand unconfirmed. Replay or reproduction supplied by Wiley, MySpace For Dummies. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The artist has a listed clip and a long dated gig list inside largely standard modules. Useful for venue and clip use, with no clear custom skin in the available crop."
+        }
+      ],
+      "downloaded": false,
+      "qualifying_example": false,
+      "resolution": [
+        1254,
+        1573
+      ],
+      "media_item": "Figure 1-3"
+    },
+    {
+      "record_id": "jay-z-late",
+      "artifact_id": "jay-z",
+      "title": "Jay-Z on MySpace Music",
+      "creator": "Jay-Z, artist profile; designer and screenshot author unknown",
+      "date_basis": "USA. MySpace Music 2009 capture as identified by source, outside the 2005–2008 focus.",
+      "collection": "Interface Lineage",
+      "source_url": "https://interfacelineage.com/myspace-profile-customization",
+      "media_url": "https://media.interfacelineage.com/asset_804accd16857.compat.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Complete supplied upper-page crop (1000×500 px).",
+      "handling": "Profile credited to Jay-Z, artist profile; designer and screenshot author unknown. Replay or reproduction supplied by Interface Lineage. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Red artist lettering and dark photographic side panels enclose contact and news information beneath the MySpace Music header. The center carries a 1024×768 viewing note."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": false,
+      "resolution": [
+        1000,
+        500
+      ]
+    },
+    {
+      "record_id": "myspace-home-archive-book",
+      "artifact_id": "myspace-home",
+      "title": "MySpace homepage",
+      "creator": "MySpace, platform publisher",
+      "date_basis": "USA. Wayback capture 2006-06-14.",
+      "collection": "Asger Harlung, Web Archives and Web Archiving: An Introduction",
+      "source_url": "https://cc.au.dk/fileadmin/dac/CDMM/Asger_Harlung_2025_Web_Archives_and_Web_Archiving_Introduction_CDMM_Publications.pdf",
+      "media_url": "https://cc.au.dk/fileadmin/dac/CDMM/Asger_Harlung_2025_Web_Archives_and_Web_Archiving_Introduction_CDMM_Publications.pdf#page=101",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "Printed p. 100, figure 20. Complete figure with some details blurred by book author. Page rendered at 170 dpi (1405×1989 px).",
+      "handling": "Profile credited to MySpace, platform publisher. Replay or reproduction supplied by Asger Harlung, Web Archives and Web Archiving: An Introduction. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Blue platform navigation and a standard sign-in sit above community modules and large gaps in an archived public homepage. The archive study warns that blanks can reflect absent media."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": false,
+      "resolution": [
+        1405,
+        1989
+      ],
+      "media_item": "Figure 20"
+    },
+    {
+      "record_id": "brown-lecture-frame",
+      "artifact_id": "lecture-video",
+      "title": "Profile editing lecture frame",
+      "creator": "Profile maker and recording provenance unverified from the slide",
+      "date_basis": "Venue and capture date unknown. Lecture slide for Spring 2024, which contains a later video-player frame.",
+      "collection": "Brown University course slides",
+      "source_url": "https://cs.brown.edu/courses/csci1660/old/2024/files/notes/s24/lec10-notes.pdf",
+      "media_url": "https://cs.brown.edu/courses/csci1660/old/2024/files/notes/s24/lec10-notes.pdf#page=23",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "inspected_view": "PDF p. 23, printed slide 26. Single frame displays a 4:09 / 7:33 player timestamp; underlying recording and profile were not inspected for playback.",
+      "handling": "Profile credited to Profile maker and recording provenance unverified from the slide. Replay or reproduction supplied by Brown University course slides. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "One frame shows a purple and orange ring motif behind light box rules. It is insufficient to establish date, playback or period-use provenance and excluded."
+        }
+      ],
+      "downloaded": true,
+      "qualifying_example": false,
+      "resolution": [
+        1375,
+        775
+      ]
+    },
+    {
+      "record_id": "steel-challenge",
+      "artifact_id": "steel-train",
+      "title": "Steel Train on MySpace",
+      "creator": "Attribution inferred from archive index; underlying capture not confirmed",
+      "date_basis": "Archive search index gives 2007-10-12; archive wrapper is later.",
+      "collection": "archive.is",
+      "source_url": "https://archive.is/Ve3HI",
+      "media_url": "https://archive.is/Ve3HI",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "inspected_view": "Challenge page blocked full artifact inspection. No visual claims.",
+      "handling": "Profile credited to Attribution inferred from archive index; underlying capture not confirmed. Replay or reproduction supplied by archive.is. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [],
+      "downloaded": false,
+      "qualifying_example": false
+    },
+    {
+      "record_id": "liako-small",
+      "artifact_id": "liako",
+      "title": "myspace profile",
+      "creator": "Elias Bizannes, capture uploader; profile keeper unconfirmed",
+      "date_basis": "Flickr upload 2007-05-13.",
+      "collection": "Flickr",
+      "source_url": "https://www.flickr.com/photos/liako/495998553/",
+      "media_url": "https://live.staticflickr.com/215/495998553_766dd9e90b_o.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "inspected_view": "Photo page supplied 119×240 social preview metadata. Original-suffix request returned 410. No visual claims.",
+      "handling": "Profile credited to Elias Bizannes, capture uploader; profile keeper unconfirmed. Replay or reproduction supplied by Flickr. Handling reviewed 2026-12-08. Link and analyze only. Display, crop, redistribution and production reuse clearance unconfirmed.",
+      "observations": [],
+      "downloaded": false,
+      "qualifying_example": false
+    }
+  ]
+}
