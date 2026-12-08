@@ -27,5 +27,13 @@ jobs:
       - name: Run repository checks
         run: make check
 
+      - name: Check the authoring format for new records and promotions
+        if: github.event_name == 'pull_request'
+        env:
+          AUTHORING_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$AUTHORING_BASE"
+          python3 scripts/validate_profile.py --authoring-base "$AUTHORING_BASE"
+
       - name: Verify skills CLI discovery
         run: npx skills add . -l --full-depth

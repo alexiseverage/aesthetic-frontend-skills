@@ -8,6 +8,8 @@ python3 scripts/render_risograph_preview.py /tmp/risograph-preview.html
 
 Open the generated HTML file in a browser. The single file carries its styling and two permitted media assets. It needs no site, account, dependencies, script execution or network access to read. Publisher records, permission sources and GitHub corrections require a connection when followed.
 
+To build a second reading view from the same ledger, supply a profile and edition with `--profile` and `--edition`. The [authoring example](../examples/risograph-authoring/README.md) demonstrates a distinct claim, another view of a work, and a new original diagram. Asset references remain local and their declared hashes are checked before embedding.
+
 The [research profile](../../knowledge/aesthetics/risograph.md) provides the current synthesis, claim wording and dated research updates. The [media ledger](../../knowledge/aesthetics/risograph/media-ledger.json) provides stable print and view IDs, dimensions and original publisher URLs. [Publication records](../../knowledge/aesthetics/risograph/publication-preview.json) add the reader captions, credits, dates, context, facets and display decisions. The equipment photograph and diagram contribute no works to the audited print corpus.
 
 ## Permission decisions

@@ -10,7 +10,7 @@ import tarfile
 from pathlib import Path
 
 from audit_media import audit
-from validation_common import parse_frontmatter
+from validation_common import RESEARCH_EXEMPTIONS, parse_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_REPO = "https://github.com/alexiseverage/aesthetic-frontend-skills"
@@ -20,7 +20,6 @@ BASELINE_REVISION = "5be22c30c3ad4587174b5c0bd388a52b2a5424da"
 # This is the committed Git blob for docs/research-inventory-baseline.json.
 BASELINE_REVIEWS_BLOB = "c523f00284ac1b0cf407bacf47898e19358a5f6b"
 DISPOSITIONS = {"research", "synthesis", "rights-review", "documented-limitation", "no-further-action"}
-RESEARCH_EXEMPTIONS = {"xlyk": "Permanent named exception to research and enrichment policy."}
 EDITORIAL_PHRASES = {
     "generic-source-captions": "observed palette, layout, texture, iconography, and interaction conventions were used to ground the synthesis.",
     "generic-dimension-synthesis": "The listed full-artifact observations support the retained canonical guidance",

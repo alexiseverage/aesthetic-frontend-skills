@@ -1,6 +1,6 @@
 # Append-only Research Log Entry Template
 
-This template documents the proposed append-only research log format. It is not a current strict validator target.
+Use this template for detailed append-only research notes and corrections. Add a dated summary under `## Research Updates` in a versioned profile and link to these details when helpful.
 
 ## Entry
 
