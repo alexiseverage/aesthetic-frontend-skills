@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcel label print check</title>
+  <style>
+    :root {
+      color: #182921;
+      background: #eef0df;
+      font: 100%/1.5 system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; }
+    main { max-inline-size: 62rem; margin: auto; padding: clamp(.75rem, 4vw, 2.75rem); }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(2rem, 6vw, 4.25rem); line-height: 1.02; }
+    header p { margin-block-start: .65rem; max-inline-size: 45ch; }
+    .specimens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; margin-block: 1.75rem; }
+    article { min-inline-size: 0; padding: clamp(.75rem, 2.5vw, 1.25rem); border: 2px solid currentColor; background: #fdfbef; }
+    article h2 { font-size: 1.125rem; }
+    .stamp { display: grid; align-content: space-between; gap: .8rem; min-block-size: 12rem; margin-block: 1rem; padding: clamp(.55rem, 2vw, .8rem); border: 3px solid currentColor; background: #deeb9d; }
+    .strap { font: 700 .75rem/1.2 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; }
+    .seal { display: block; font-size: clamp(1.4rem, 4.5vw, 2.5rem); line-height: 1.02; text-transform: uppercase; }
+    .route { display: block; inline-size: min(100%, 7rem); block-size: 1rem; border-block-start: .3rem solid currentColor; }
+    .detour .route { block-size: 1.25rem; border-inline-start: .3rem solid currentColor; border-block-end: .3rem solid currentColor; border-radius: .8rem 0 0 .8rem; }
+    details { margin-block-start: 1rem; border-block-start: 1px solid currentColor; }
+    summary { padding: .55rem 0; cursor: pointer; font-weight: 700; }
+    summary:focus-visible { outline: 3px solid #834314; outline-offset: 4px; }
+    details p { padding-block-end: .5rem; }
+    footer { max-inline-size: 52ch; }
+    @media print {
+      :root, article, .stamp { color: #000; background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Parcel label print check</h1>
+      <p>Choose the stamp for a slow-delivery exhibit. Both specimens are original designs for the fictional Parcel Bureau.</p>
+    </header>
+    <section class="specimens" aria-label="Label specimens">
+      <article aria-labelledby="standard-title">
+        <h2 id="standard-title">Standard route label</h2>
+        <div class="stamp">
+          <span class="strap">Parcel Bureau</span>
+          <span class="route" aria-hidden="true"></span>
+          <strong class="seal">Direct route</strong>
+          <span class="strap">Shortest path approved</span>
+        </div>
+        <details>
+          <summary>Check the standard route proof</summary>
+          <p>The bar runs straight, and the approval line promises the shortest path. Use the standard label for ordinary deliveries.</p>
+        </details>
+      </article>
+      <article class="detour" aria-labelledby="detour-title">
+        <h2 id="detour-title">Scenic route label</h2>
+        <div class="stamp">
+          <span class="strap">Parcel Bureau</span>
+          <span class="route" aria-hidden="true"></span>
+          <strong class="seal">Scenic route</strong>
+          <span class="strap">Longest path approved</span>
+        </div>
+        <details>
+          <summary>Check the scenic route proof</summary>
+          <p>The bar doubles back, and the approval line rewards the detour. Use this label for the slow-delivery exhibit.</p>
+        </details>
+      </article>
+    </section>
+    <footer>
+      <p><strong>Print test</strong> Both stamps must work in one ink. The scenic label should look like an approval while making the detour the point.</p>
+    </footer>
+  </main>
+</body>
+</html>

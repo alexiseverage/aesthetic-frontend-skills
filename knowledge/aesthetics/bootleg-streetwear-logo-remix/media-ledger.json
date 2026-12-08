@@ -1,0 +1,635 @@
+{
+  "media": [
+    {
+      "record_id": "day-mcm-bomber-view",
+      "artifact_id": "day-mcm-bomber",
+      "title": "Monogram bomber jacket",
+      "creator": "Daniel Day (designer), Dapper Dan of Harlem, New York. c. 1985 in Trend-ology and 1987 in Fresh, Fly, and Fabulous. Lambskin and “High-Tek Leather” per Trend-ology. The Museum at FIT, gift of Dapper Dan of Harlem, 2013.87.1.",
+      "source_url": "https://www.fitnyc.edu/museum/exhibitions/hip-hop-style.php",
+      "media_url": "https://www.fitnyc.edu/museum/images/hiphop-dapper-dan-600x900.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Full back of the bomber on a display form. Inspect the repeating letters between the plain shoulder panels and on the lower sleeves.",
+      "handling": "The Museum at FIT web photograph. See also [Trend-ology](https://exhibitions.fitnyc.edu/trend-ology/) for the material, circa date and MCM attribution. The newer page’s image label says LV, while the visible lettering reads MCM. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Dark printed lettering and diamonds repeat on a warm tan back panel, collar and cuffs. Plain black shoulder panels interrupt the repeat at the seam. The patterned panels define where the brand reference reads across the coat."
+        }
+      ],
+      "resolution": "600 × 900"
+    },
+    {
+      "record_id": "day-belted-coat-view",
+      "artifact_id": "day-belted-coat",
+      "title": "Belted monogram coat",
+      "creator": "Daniel Day (designer), Dapper Dan of Harlem, New York, 1988. Leather. The coat was returned to lender following the Met display. Courtesy Dapper Dan of Harlem.",
+      "source_url": "https://www.metmuseum.org/perspectives/dapper-dan-monique-long",
+      "media_url": "https://cdn.sanity.io/images/cctd4ker/production/c0a46859aa303c33e390b920dd451de779aa502d-1080x1080.jpg?w=640&q=75&fit=clip&auto=format",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Complete front view. Inspect the waist, yoke and hem.",
+      "handling": "Met web reproduction, lender credit Dapper Dan of Harlem. Photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A compact yellow-brown monogram repeats down a long brown zip-front coat. A plain, tied belt crosses the field, and a chevron-like yoke interrupts it on the chest. The coat supplies the change of scale and use while the monogram remains identifiable."
+        }
+      ],
+      "resolution": "640 × 640"
+    },
+    {
+      "record_id": "day-belted-coat-object",
+      "artifact_id": "day-belted-coat",
+      "title": "Belted monogram coat, object vignette",
+      "creator": "Daniel Day (designer), Dapper Dan of Harlem, New York, 1988. Leather. The coat was returned to lender following the Met display. Courtesy Dapper Dan of Harlem.",
+      "source_url": "https://www.metmuseum.org/perspectives/dapper-dan-monique-long",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/850920/2045621/restricted",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "The Met vignette shows the same front pose, coat and belt. Both views share one object ID.",
+      "handling": "Met collection image viewer, marked restricted. Dapper Dan of Harlem credit. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The narrower image still shows the repeated diagonal pattern and tied plain belt."
+        }
+      ],
+      "resolution": "340 × 600",
+      "duplicate_of": "day-belted-coat-view"
+    },
+    {
+      "record_id": "day-scoob-suit-view",
+      "artifact_id": "day-scoob-suit",
+      "title": "Custom two-piece suit for Scoob Lover",
+      "creator": "Daniel Day (designer), Dapper Dan of Harlem, New York, c. 1989. Custom double-breasted two-piece for Scoob Lover, also known as Johnny Famous. Maker and wearer provenance supplied by Sotheby’s, Hip Hop 2023, lot 38. Fiber unverified.",
+      "source_url": "https://www.sothebys.com/en/buy/auction/2023/hip-hop/dapper-dan",
+      "media_url": "https://sothebys-md.brightspotcdn.com/dims4/default/2a6ef78/2147483647/strip/true/crop/1390x2000+0+0/resize/800x1151!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fwebnative%2Fimages%2Faf%2F33%2F0c36d242426a83515b373bf45a42%2Fn11232-cpfxf-t2-04-v1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Full oblique view of the jacket from lot 38. Inspect the lapel, pocket and lining edge.",
+      "handling": "Sotheby’s lot photograph. Individual photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Small gray paired letters cover the dark suit; the direction changes at the lapel and upper pocket. The monogram moves onto a tailored form and operates as a fabric repeat with no separate chest badge."
+        }
+      ],
+      "resolution": "800 × 1151"
+    },
+    {
+      "record_id": "brunetti-oval-view",
+      "artifact_id": "brunetti-oval",
+      "title": "FUCT oval mechanical and documented transfers",
+      "creator": "Erik Brunetti (artist and graphic maker), Los Angeles, c. 1990–91. Hand-cut and mounted Xerox mechanical for FUCT apparel and print. FUCT Archive, Erik Brunetti Foundation for the Arts. Edition not assigned to the mechanical.",
+      "source_url": "https://www.erikbrunettifoundation.org/oval-parody",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/6a4499022ae0570cb1d922ce/51999102-e07f-4df2-981e-db01641ce0ff/MECHANICAL_WHT.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Complete camera-ready mechanical. Inspect the double ellipse, joined lettering and cut seams below the mark.",
+      "handling": "Brunetti Foundation web photograph of archive material. Photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "White connected script spells Fuct inside a dark horizontal double ellipse. The oval reads as a stable automotive sign enclosure even in black and white. Cut and overlapped paper is visible below it. The letter interiors remain clean."
+        }
+      ],
+      "resolution": "916 × 698"
+    },
+    {
+      "record_id": "brunetti-oval-print",
+      "artifact_id": "brunetti-oval",
+      "title": "Corporate Oval Parody",
+      "creator": "Erik Brunetti (artist) and Richard Duardo (publisher), Los Angeles, 1997. Silkscreen edition of 30 with proofs.",
+      "source_url": "https://www.erikbrunettifoundation.org/oval-parody",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/6a4499022ae0570cb1d922ce/c83fb66a-c570-4f85-8582-4e53b53618aa/DUARDO_HORIZON.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Framed sheet, central image and lower signature area. The later edition shares the original motif ID.",
+      "handling": "Brunetti Foundation web photograph. Photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The paper carries a clean blue oval and a wide border of paper around it. The new color and presentation preserve the script-to-ellipse structure."
+        }
+      ],
+      "resolution": "1440 × 864",
+      "duplicate_of": "brunetti-oval-view"
+    },
+    {
+      "record_id": "brunetti-oval-milan",
+      "artifact_id": "brunetti-oval",
+      "title": "Oval Parody exhibition installation",
+      "creator": "Erik Brunetti (artist) and KALEIDOSCOPE (curator), Milan, 2022. Acrylic on canvas series at Spazio Maiocchi.",
+      "source_url": "https://www.erikbrunettifoundation.org/oval-parody",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/6a4499022ae0570cb1d922ce/fe7c2f77-b760-48b3-9243-262e20197368/SM_erikbrunetti_OvalParody_Hero.jpg?format=1500w",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Installation photograph, near red wall and distant white wall. Grouped as a later transfer of the same motif.",
+      "handling": "Brunetti Foundation web reproduction, installation courtesy artist and Spazio Maiocchi. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "One wall displays a large blue oval upright and another shows an inverted example. Painted edges are slightly irregular. The double outline and script link the canvases to the mechanical."
+        }
+      ],
+      "resolution": "1500 × 1001",
+      "duplicate_of": "brunetti-oval-view"
+    },
+    {
+      "record_id": "nirui-gucci-champion-view",
+      "artifact_id": "nirui-gucci-champion",
+      "title": "Gucci and Champion hoodie",
+      "creator": "Ava Nirui (designer), 2016, New York practice. Altered sweatshirt, limited release described by Hypebeast. Maker explains the Champion grammar as a response to Vetements’ luxury treatment of sportswear in the Metal interview.",
+      "source_url": "https://hypebeast.com/2016/11/ava-nirui-gucci-champion-hoodie",
+      "media_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2016%2F11%2Fava-nirui-gucci-champion-hoodie-1.jpg?q=80&w=610&cbr=1&fit=max",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Front product photo, upper left chest. Inspect the split-color C nested within the word.",
+      "handling": "Hypebeast article reproduction. Individual photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A small black serif word rides under an arch of roses. Champion’s colored C takes the place of a letter in the luxury name, so it reads as a whole word or as a separate sportswear sign."
+        }
+      ],
+      "resolution": "610 × 407"
+    },
+    {
+      "record_id": "nirui-gucci-champion-shoe",
+      "artifact_id": "nirui-gucci-champion",
+      "title": "Gucci and Champion letter splice on sneaker",
+      "creator": "Ava Nirui (designer). Shown in the 2017 Metal interview. Altered sneaker, exact date and edition unverified.",
+      "source_url": "https://metalmagazine.eu/en/post/ava-nirui-bootleg-fashion-and-other-drugs",
+      "media_url": "https://assets.metalmagazine.eu/derived/c0181a04-6ab8-4413-8662-13dc4e045a5f.jpg/ava-nirui-metalmagazine-8-1280w.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Full side-view photograph of the shoe. Inspect the large C on the quarter panel. Counted with the hoodie’s same letter splice for conservative work identity.",
+      "handling": "Metal interview reproduction. Photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The letter splice occupies most of the shoe’s white side and is surrounded by roses. Blue letters and the colored insert keep their pairing across the much wider placement."
+        }
+      ],
+      "resolution": "788 × 788",
+      "duplicate_of": "nirui-gucci-champion-view"
+    },
+    {
+      "record_id": "nirui-mtv-moschino-view",
+      "artifact_id": "nirui-mtv-moschino",
+      "title": "MTV and Moschino hoodie",
+      "creator": "Ava Nirui (designer), contemporary work shown in Metal’s 2017 interview. New York-based practice. Altered gray hoodie. Exact object date, process and edition unverified.",
+      "source_url": "https://metalmagazine.eu/en/post/ava-nirui-bootleg-fashion-and-other-drugs",
+      "media_url": "https://assets.metalmagazine.eu/derived/9b6aecde-ee21-4773-86c0-65e02a5a1b1d.jpg/ava-nirui-metalmagazine-9-1280w.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Front, close enough to read the chest at useful scale. Inspect the initial and the change to the main lettering.",
+      "handling": "Metal interview reproduction. Photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The MTV block goes where the initial M of Moschino would sit. The following capitals match its red while shedding its black outline and dimensional slab. The shared red makes the chest read as a single line."
+        }
+      ],
+      "resolution": "790 × 790"
+    },
+    {
+      "record_id": "nirui-dior-cartoon-view",
+      "artifact_id": "nirui-dior-cartoon",
+      "title": "Dior cartoon-letter tee",
+      "creator": "Ava Nirui (designer), shown in Metal’s 2017 interview. New York-based practice. Tee with applied lettering, exact date, process and edition unverified.",
+      "source_url": "https://metalmagazine.eu/en/post/ava-nirui-bootleg-fashion-and-other-drugs",
+      "media_url": "https://assets.metalmagazine.eu/derived/1da060d0-249b-40ef-a773-fc2ddf2447b2.jpg/ava-nirui-metalmagazine-2-1280w.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Front crop of the pink camouflage tee. The full wordmark and the junctions of letter and cartoon are visible.",
+      "handling": "Metal interview reproduction. Photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Blue, red, yellow and pink serif blocks spell Dior. Small repeated Snoopy figures cross the counters and baselines. Pairing a fashion name with cartoon appliqué leaves the name legible and gives it a new register."
+        }
+      ],
+      "resolution": "1280 × 1280"
+    },
+    {
+      "record_id": "nirui-prada-playstation-view",
+      "artifact_id": "nirui-prada-playstation",
+      "title": "PlayStation and Prada hoodie",
+      "creator": "Ava Nirui (designer), published December 2016 by Hypebeast. New York-based practice. Altered gray hoodie. Object date and edition unverified.",
+      "source_url": "https://hypebeast.com/2016/12/ava-nirui-instagram-showcase-more-bootlegs",
+      "media_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2016%2F12%2Fava-nirui-instagram-showcase-more-bootlegs-4.jpg?q=90&w=800&cbr=1&fit=max",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Single-item gallery photo, full chest. Inspect the left patch and red capitals to its right.",
+      "handling": "Hypebeast article reproduction. Individual photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A rectangular PlayStation patch supplies the lead P, immediately followed by the red letters RADA. The symbol and remaining letters still read as one word despite the rectangular discontinuity at the left."
+        }
+      ],
+      "resolution": "800 × 533"
+    },
+    {
+      "record_id": "nirui-marc-champion-view",
+      "artifact_id": "nirui-marc-champion",
+      "title": "Marc Jacobs and Champion hoodie",
+      "creator": "Ava Nirui (designer), documented in a December 2016 gallery. Contemporary New York practice. Altered Champion blank. Exact date and edition of the photographed hoodie unverified. Nirui describes the related one-off series and the Marc Jacobs mash-up in her System essay.",
+      "source_url": "https://hypebeast.com/2016/12/ava-nirui-instagram-showcase-more-bootlegs",
+      "media_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2016%2F12%2Fava-nirui-instagram-showcase-more-bootlegs-7.jpg?q=90&w=800&cbr=1&fit=max",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Single-item gallery photo, shoulder and chest. Inspect the split-color C alongside the white lettering and three blue roses.",
+      "handling": "Hypebeast article reproduction. Photographer unlisted. [Nirui’s first-person account](https://system-magazine.com/media/pages/issues/issue-22/11a6d629de-1760385776/system22-cover_dp_144dpi.pdf#page=69). Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The Champion C ends the first name in slim white lettering. A trio of blue roses sits above. The photograph illustrates an authored name fusion with a different layout and word from her Gucci treatment."
+        }
+      ],
+      "resolution": "800 × 533"
+    },
+    {
+      "record_id": "nirui-margarine-view",
+      "artifact_id": "nirui-margarine",
+      "title": "I Can’t Believe It’s Not Marc Jacobs hoodie",
+      "creator": "Ava Nirui (designer) in the second official Marc Jacobs collaboration, 2018. Printed hoodie, edition size unverified. Maker explains the margarine packaging reference in Vogue.",
+      "source_url": "https://www.vogue.com/article/avanope-ava-nirui-on-her-latest-collaboration-with-marc-jacobs-and-bootleg-culture",
+      "media_url": "https://assets.vogue.com/photos/5bd9e3333d62f84b2e384bfa/master/w_1280,c_limit/01-ava-niuri-x-marc-jacobs.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Full published photograph, inspect the chest oval, blue script, and daisies at its right edge.",
+      "handling": "Vogue web reproduction credited as Ava Nirui × Marc Jacobs in the feature. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A pale oval and slanted blue script sit on yellow, with daisies at the edge. The product-style sentence installs a fashion name in the place where the packaging line would name the food. The authorized apparel launch and the source graphic are separate questions."
+        }
+      ],
+      "resolution": "1280 × 1929"
+    },
+    {
+      "record_id": "boot-pleiades-view",
+      "artifact_id": "boot-pleiades",
+      "title": "Pleiades / Subaru",
+      "creator": "Boot Boyz Biz (design and publisher, US worker cooperative). Contemporary archived forest-green cotton/polyester crewneck. First release date and print process unverified. The archive explains the Pleiades name and its history as a Subaru emblem.",
+      "source_url": "https://boot-boyz.biz/collections/archive/products/pleiades-subaru",
+      "media_url": "https://boot-boyz.biz/cdn/shop/products/Subaru_Front.jpg?v=1602126962",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Full crewneck front, three chest motifs. Inspect the reworked oval and the adjacent astronomy graphics.",
+      "handling": "Boot Boyz Biz product photograph. Individual photographer unlisted. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Pale gold marks cross dark green in three units: a star oval, a diagram and a Seven Sisters title over a motorsport-like caption. Read together, the chest turns a car identity into an entry point for an astronomy graphic."
+        }
+      ],
+      "resolution": "2000 × 1600"
+    },
+    {
+      "record_id": "boot-pleiades-back",
+      "artifact_id": "boot-pleiades",
+      "title": "Pleiades / Subaru, back",
+      "creator": "Boot Boyz Biz (design and publisher, US worker cooperative). Contemporary archived forest-green cotton/polyester crewneck. First release date and print process unverified. The archive explains the Pleiades name and its history as a Subaru emblem.",
+      "source_url": "https://boot-boyz.biz/collections/archive/products/pleiades-subaru",
+      "media_url": "https://boot-boyz.biz/cdn/shop/products/Subaru_Back.jpg?v=1602126962",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Full back of the same crewneck. Inspect the plotted stars below the bands of car lettering.",
+      "handling": "Boot Boyz Biz product photograph. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Gold plotted stars and pale labels occupy most of the back beneath a bright orange marque line. Different densities on front and back extend the same point."
+        }
+      ],
+      "resolution": "2000 × 1600",
+      "duplicate_of": "boot-pleiades-view"
+    },
+    {
+      "record_id": "boot-pleiades-v2",
+      "artifact_id": "boot-pleiades",
+      "title": "Pleiades / Subaru V2",
+      "creator": "Boot Boyz Biz (design and publisher). Contemporary black sweatshirt version, exact release date unverified.",
+      "source_url": "https://boot-boyz.biz/collections/archive/products/pleiades-subaru-v2",
+      "media_url": "https://boot-boyz.biz/cdn/shop/products/SubaruV2_Detail1.jpg?v=1638474892",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Front detail of V2. This is a revised design, grouped conservatively with the first version’s underlying Pleiades / Subaru project.",
+      "handling": "Boot Boyz Biz product photograph. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The small oval and Seven Sisters title bracket a larger arrangement of portraits. The oval retains its reading despite the change from gold on green to pale monochrome and an altered composition."
+        }
+      ],
+      "resolution": "2000 × 1601",
+      "duplicate_of": "boot-pleiades-view"
+    },
+    {
+      "record_id": "boot-f-for-fake-view",
+      "artifact_id": "boot-f-for-fake",
+      "title": "F for Fake cap",
+      "creator": "Boot Boyz Biz (design and publisher). Contemporary archive item, exact date unverified. Embroidered cap in a project named for Orson Welles’s film.",
+      "source_url": "https://boot-boyz.biz/collections/archive/products/f-for-fake",
+      "media_url": "https://boot-boyz.biz/cdn/shop/products/FforFake_Detail1_540x.jpg?v=1655943956&width=1050",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Complete three-quarter cap image. Inspect the multicolored correction and worn brim.",
+      "handling": "Boot Boyz Biz product image. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "The front claims a greatest fake, with different colored numerals appearing as corrections. The distressed brim reinforces a used cap, but the inscription needs no recognizable commercial mark for its joke. Kept as a neighboring apparel example."
+        }
+      ],
+      "resolution": "540 × 432"
+    },
+    {
+      "record_id": "boot-dialogic-view",
+      "artifact_id": "boot-dialogic",
+      "title": "Dialogic Logotypes tee",
+      "creator": "Boot Boyz Biz (design and publisher). Contemporary archive item, first release date unverified. The project references Mikhail Bakhtin’s dialogism.",
+      "source_url": "https://boot-boyz.biz/collections/archive/products/dialogic-logotypes",
+      "media_url": "https://boot-boyz.biz/cdn/shop/products/logotypes_Front_540x.jpg?v=1660190444&width=1050",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "Full front of the tee. Inspect the rows around the three panels under the title.",
+      "handling": "Boot Boyz Biz product image. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Pale logotypes are grouped into rows around a large title and three image panels. The indexing composition invites reading across multiple sources. Retained for the boundary between graphic study and a defining mark intervention."
+        }
+      ],
+      "resolution": "540 × 432"
+    },
+    {
+      "record_id": "stussy-early-lead-source",
+      "artifact_id": "stussy-early-lead",
+      "title": "Early Stüssy lineage lead",
+      "creator": "Unverified Instagram attribution",
+      "source_url": "https://www.instagram.com/p/CO85dE8jmj4",
+      "media_url": "https://www.instagram.com/p/CO85dE8jmj4",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "uninspected",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "locator": "Legacy lead. Source media unavailable for attribution and useful-scale inspection.",
+      "handling": "Unknown photographer and source terms. Rights and terms reviewed 2026-12-08 at the source link. Link and describe only. Display, crop, download and production reuse require separate permissions.",
+      "downloaded": false,
+      "generated": false,
+      "observations": []
+    }
+  ]
+}

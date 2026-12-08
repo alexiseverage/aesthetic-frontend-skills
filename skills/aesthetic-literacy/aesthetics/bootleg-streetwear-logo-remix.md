@@ -14,57 +14,54 @@ subsets: []
 
 ## Scope
 
-Bootleg / Parody Streetwear Logo Remix is the graphic grammar of brand flips, parody wordmarks, bootleg tees, and culture-jamming logo manipulation. Use it when the reusable idea is subversive logo structure: familiar commercial visual language twisted into an unofficial, ironic, or critical mark. It is not permission to use protected logos or counterfeit goods.
-
-Evidence is limited and legal/cultural care is mandatory. The canonical entry describes manipulation strategies, not any protected brand mark, fashion house logo, or specific artist's work.
+A recognizable commercial sign acquires a second reading through an authored change in lettering, shape, or use. In Erik Brunetti’s FUCT mechanical, the smooth double ellipse and joined script suggest an automotive badge before the substituted word redirects it. Daniel Day’s bespoke Harlem garments show a valid exception to letter substitution. The recognizable repeat changes context through the garment’s cut and use. The research is concentrated in a few makers.
 
 ## 7-Dimension Profile
 
-**Palette**: Recognizable brand-like colors, inverted palettes, black/white print, bold accent colors, and garment-friendly spot colors. The key is referential color logic, not a fixed universal palette.
+**Palette**: Begin with a legible single-ink relationship. Add a spot color if it clarifies the inserted letter or echoes the fictional sign convention. Brunetti’s black mechanical and blue print keep the same silhouette.
 
-**Type**: Manipulated logotypes: flipped, respelled, reworded, stretched, distressed, or recombined. Bold display lettering, fake corporate lockups, parody wordmarks, and bootleg typography carry the signal.
+**Type**: Hold the overall word or approval line readable while one letter, word or emblem changes its meaning. The inserted part can share the baseline or hue and keep a shape that marks it as foreign to the word.
 
-**Texture**: Screen-print-on-fabric surfaces, cracked ink, vintage wash, tee mockup grain, imperfect registration, and retail/bootleg print materiality. Pure digital logos can work only if composition and satire remain clear.
+**Texture**: Clean print, visible stitch or a cut-paper seam can follow the artifact’s construction. Keep edges and counters readable. Generic ink wear adds no second reading by itself.
 
-**Shape**: Logo lockups, chest-centered placements, fake seals, wordmark bars, emblem silhouettes, and graphic-tee front composition. Shape is often borrowed structurally while the protected original is not copied.
+**Shape**: A stable enclosing mark, label or repeat establishes a commercial role. Let a change inside the frame or in its placement carry the intervention.
 
-**Motion**: Static print language. UI motion should be minimal; the subversion comes from recognition and alteration, not animation.
+**Motion**: Still graphics can deliver both readings. Use ordinary state changes for controls and make the finished meaning visible immediately.
 
-**Spatial**: Centered tee-front lockups, label-like modules, merch grids, poster drops, and product-shot spacing. A single mark often dominates the composition.
+**Spatial**: A mark can sit small on the chest, run across it or repeat across garment panels. Place the transformed area where the ordinary sign would be read. Move longer labels into the content flow on narrow screens.
 
-**Cultural markers**: Bootleg tees, streetwear logo culture, brand flips, satire, culture jamming, hip-hop/fashion logo discourse, parody, unofficial merch, and subversive signification.
+**Cultural markers**: Credit specific traditions and makers, including Black Harlem tailoring, independent skate apparel and maker-led logo spoofs. State what the new context does to the sign and who made the change.
 
 ## Non-Negotiables
 
-**Non-negotiables**: recognizable-but-fictionalized logo grammar; clear transformation or parody; streetwear/tee print placement; bootleg or unofficial materiality; legal/IP boundaries. If it merely copies a logo, it fails as reusable design guidance.
+**Non-negotiables**: Give the original fictional sign a recognizable function and a legible alteration that changes how that function is read. Keep the two cues available at ordinary viewing distance and in one ink. Use original words and shapes. Keep the operator, provenance and action clear.
 
 ## Connotation
 
-This reads as ironic pastiche, satire, or cultural critique. It can be witty and subversive, but also legally risky, exploitative, or confusing if the parody boundary is weak.
+The transfer can read as an irreverent joke, an alternative form of prestige or a critique. Intent and endorsement depend on the maker and the context where the work appears.
 
 ## Related / Subsets
 
-`punk-zine` is anti-professional collage. `corporate-grunge` uses distressed corporate language but is art-directed rather than necessarily parody. `skate-deck-screen-print` shares product-graphic and streetwear contexts but centers deck screen-print systems.
+On a parcel-label brief, `corporate-grunge` can roughen the print and leave its message of efficient shipping intact. The logo remix makes the sign itself endorse the detour. `punk-zine` can put the critique in page composition, while this approach carries it within a mark. `skate-deck-screen-print` shares the application of a portable mark to a product and has its own construction constraints.
 
 ## Frontend / UI Guidance
 
-Use original fictional marks, parody-safe naming, and clearly transformed logo structures for campaigns, merch previews, drops, or editorial pieces. Keep product branding, legal text, and calls-to-action unambiguous so users do not mistake parody for affiliation.
+On a fictional parcel label proof, let the reader compare a direct route with a scenic route. Give both versions one approval frame and the same ink. Keep the standard route line straight beside “Shortest path approved.” Turn the line back in the scenic version and change the promise to “Longest path approved.” The exhibit’s visitor can explain the choice using the visible text and a keyboard-operated proof note. A stretched detail, color-only change or worn texture that leaves the direct-route promise intact fails the comparison.
 
 ## CSS Translation
 
-Use bold lockup blocks, high-contrast spot colors, screen-print texture, cracked ink masks, centered hero marks, garment mockup panels, and optional sticker/tag overlays. Avoid embedding real trademark artwork in code or assets.
+Use a border and a line with a visible turn around the changed words. Let the mark expand with its content and allow both specimen columns to stack. Keep the short phrase as real text outside the decorative drawing. Check that the short and long control names fit at 200% text, the focus remains visible and the difference reads in monochrome print.
 
 ## Typography / Fonts
 
-Use bold grotesks, script-like logo cues, blackletter or luxury-adjacent structure only when transformed and generic enough to avoid copying. Pair with neutral body type for explanation and disclaimers.
+Use an ordinary sign face for the shared label. Keep the changed words in the same hierarchy and place the distinction in the mark or meaning. Keep disclosure and longer supporting copy in a legible text face.
 
 ## Cultural / Ethical Notes
 
-This area intersects trademark, parody, counterfeiting, hip-hop/fashion culture, and appropriation. Do not advise counterfeiting, imply endorsement, or make living brands' assets mandatory. Seek legal/human review before commercial use.
+Use attributed works as references. Mark research media link-only until their reproduction terms are verified. Keep a commissioned rereading, an anonymous object and a deceptive lookalike distinct in the record. An observed form alone establishes neither the maker nor an affiliation.
 
 ## Anti-Patterns
 
-- Copying a protected logo and changing one word.
-- Selling confusion as an aesthetic feature.
-- Ignoring parody, trademark, or community context.
-- Treating streetwear culture as generic edgy decoration.
+- Tracing a real trade dress and relying on a one-word swap to signal independence.
+- Using an apparel template or ink damage as the sole evidence of parody.
+- Hiding the maker, fictional premise or changed meaning in a tooltip.
