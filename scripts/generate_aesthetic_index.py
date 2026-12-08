@@ -239,6 +239,10 @@ def render_manifest(entries: list[Entry]) -> str:
             record["sourceForms"] = list(entry.source_forms)
         if entry.interface_tasks:
             record["interfaceTasks"] = list(entry.interface_tasks)
+        if entry.variants:
+            record["variants"] = [
+                {"name": name, "emphasis": emphasis} for name, emphasis in entry.variants
+            ]
         records.append(record)
 
     manifest = {

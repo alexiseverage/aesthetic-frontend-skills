@@ -150,7 +150,7 @@ def test_generated_aesthetic_index_is_current():
     assert "aesthetic-manifest.json is current" in result.stdout
 
 
-def test_installed_index_lists_outrun_with_its_parent_and_emphasis():
+def test_installed_index_and_manifest_list_outrun_with_its_parent_and_emphasis():
     index = (AESTHETIC_LITERACY / "references" / "aesthetic-index.md").read_text()
     rows = [
         line for line in index.splitlines()
@@ -163,6 +163,13 @@ def test_installed_index_lists_outrun_with_its_parent_and_emphasis():
     assert "outrun" not in next(
         line.lower() for line in index.splitlines() if line.startswith("| `synthwave` |")
     ), "Outrun has a narrower meaning than an alias"
+
+    manifest = json.loads((AESTHETIC_LITERACY / "references" / "aesthetic-manifest.json").read_text())
+    records = {entry["slug"]: entry for entry in manifest["entries"]}
+    assert records["synthwave"]["variants"] == [{"name": "Outrun", "emphasis": emphasis.strip()}]
+    assert "outrun" not in records
+    assert "outrun" not in [alias.lower() for alias in records["synthwave"]["aliases"]]
+    assert "variants" not in records["bauhaus"]
 
 
 def test_index_projects_a_new_variant_with_a_multiline_emphasis(miniature_catalog):

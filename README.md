@@ -86,7 +86,7 @@ Explore **426 canonical aesthetics across 8 families**, with 1 compatibility red
 
 Each catalog entry describes palette, type, texture, shape, motion, spatial conventions and cultural markers. It identifies the defining cues and explains how to translate them into an interface. The installed skills use these entries directly. [Entry schema](skills/aesthetic-literacy/references/artifact-schema.md) · [Research profiles and source notes](knowledge/aesthetics/)
 
-For integrations, `aesthetic-manifest.json` is the public machine-readable integration contract. It includes a schema version, counts, canonical identities, aliases and redirect targets. Reviewed entries can also include `sourceForms` and `interfaceTasks`. [JSON manifest](skills/aesthetic-literacy/references/aesthetic-manifest.json)
+For integrations, `aesthetic-manifest.json` is the public machine-readable integration contract. It includes a schema version, counts, canonical identities, aliases and redirect targets. Reviewed entries can also include `sourceForms`, `interfaceTasks`, and `variants`. Each named variant has a `name` and an `emphasis` describing what it brings to the parent aesthetic. [JSON manifest](skills/aesthetic-literacy/references/aesthetic-manifest.json)
 
 ## Maintainer workflow
 

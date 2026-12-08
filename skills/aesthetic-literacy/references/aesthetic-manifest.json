@@ -3910,6 +3910,12 @@
       "status": "canonical",
       "aliases": [
         "retrowave"
+      ],
+      "variants": [
+        {
+          "name": "Outrun",
+          "emphasis": "Racing and night driving, with grid-road lines converging on a distant horizon and a stable foreground."
+        }
       ]
     },
     {
