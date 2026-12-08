@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moon Cabinet · Exhibit inventory</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #302134;
+      --frame: #27202a;
+      --paper: #f3e8d1;
+      --label: #fff9ee;
+      --rule: #94764e;
+      --accent: #745026;
+      --focus: #78345c;
+      --light-focus: #ffdda6;
+      font: 100%/1.55 system-ui, sans-serif;
+      background: var(--frame);
+      color: var(--ink);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: clamp(.5rem, 4vw, 3rem);
+    }
+
+    main {
+      max-width: 68rem;
+      margin-inline: auto;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      box-shadow: 0 0 0 .25rem var(--frame), 0 0 0 .3125rem var(--rule);
+      overflow-wrap: anywhere;
+    }
+
+    header {
+      padding: clamp(1rem, 5vw, 3rem);
+      background: var(--frame);
+      color: var(--paper);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, serif;
+      line-height: 1.18;
+      margin: 0;
+    }
+
+    h1 { font-size: clamp(2rem, 6vw, 4rem); }
+    h2 { font-size: 1.6rem; }
+    h3 { font-size: 1.3rem; }
+    p { margin: .5rem 0 0; }
+
+    .context {
+      margin: 0 0 .5rem;
+      color: var(--light-focus);
+      letter-spacing: .075em;
+      font-weight: 650;
+    }
+
+    .cabinet {
+      display: grid;
+      grid-template-columns: minmax(10rem, 1fr) minmax(0, 2.6fr);
+      align-items: start;
+      gap: clamp(1rem, 4vw, 2.5rem);
+      padding: clamp(1rem, 5vw, 3rem);
+    }
+
+    nav {
+      border-block: .1875rem double var(--rule);
+      padding-block: 1rem;
+    }
+
+    nav h2 { font-size: 1.25rem; }
+
+    nav ul {
+      list-style: none;
+      margin: .5rem 0 0;
+      padding: 0;
+    }
+
+    nav a {
+      display: inline-block;
+      color: var(--ink);
+      padding-block: .45rem;
+      text-underline-offset: .2em;
+    }
+
+    nav a:focus-visible, summary:focus-visible, section:focus-visible {
+      outline: .1875rem solid var(--focus);
+      outline-offset: .1875rem;
+    }
+
+    section + section { margin-top: 2rem; }
+
+    section h2 {
+      border-block-end: 1px solid var(--rule);
+      padding-block-end: .5rem;
+    }
+
+    article {
+      margin-block-start: .9rem;
+      padding: clamp(.8rem, 3vw, 1.25rem);
+      border: 1px solid var(--rule);
+      border-inline-start: .24rem solid var(--accent);
+      background: var(--label);
+    }
+
+    dl {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: .65rem;
+      margin: .75rem 0;
+    }
+
+    dt { color: var(--accent); font-weight: 650; }
+    dd { margin-inline-start: 0; }
+    summary { padding-block: .4rem; cursor: pointer; text-decoration: underline; text-underline-offset: .2em; }
+
+    @media (max-width: 40rem) {
+      .cabinet, dl { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    @media (forced-colors: active) {
+      main, article, section h2 { border-color: CanvasText; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="context">Exhibit inventory</p>
+      <h1>The Moon Cabinet</h1>
+      <p>Display props for a fictional study.</p>
+    </header>
+    <div class="cabinet">
+      <nav aria-label="Cabinet index">
+        <h2>Cabinet index</h2>
+        <ul>
+          <li><a href="#upper-shelf">Upper shelf</a></li>
+          <li><a href="#return-drawer">Return drawer</a></li>
+        </ul>
+      </nav>
+      <div>
+        <section id="upper-shelf" tabindex="-1" aria-labelledby="upper-title">
+          <h2 id="upper-title">Upper shelf</h2>
+          <article aria-labelledby="leaf-title">
+            <h3 id="leaf-title">Pressed leaf facsimile</h3>
+            <dl>
+              <div><dt>Location</dt><dd>Shelf A · slot 02</dd></div>
+              <div><dt>Availability</dt><dd>On display</dd></div>
+            </dl>
+            <details>
+              <summary>Note for Pressed leaf facsimile</summary>
+              <p>A paper prop with a ribbed leaf silhouette and thread lines. Its sleeve carries a crescent from the exhibit’s fictional filing system.</p>
+            </details>
+          </article>
+          <article aria-labelledby="book-title">
+            <h3 id="book-title">Lunar chart folio</h3>
+            <dl>
+              <div><dt>Location</dt><dd>Shelf A · slot 03</dd></div>
+              <div><dt>Availability</dt><dd>On display</dd></div>
+            </dl>
+            <details>
+              <summary>Note for Lunar chart folio</summary>
+              <p>A set of three printed discs in a folding cover. The chart belongs to the exhibit’s fictional collection.</p>
+            </details>
+          </article>
+        </section>
+        <section id="return-drawer" tabindex="-1" aria-labelledby="drawer-title">
+          <h2 id="drawer-title">Return drawer</h2>
+          <article aria-labelledby="dome-title">
+            <h3 id="dome-title">Small display dome</h3>
+            <dl>
+              <div><dt>Location</dt><dd>Drawer B · slot 01</dd></div>
+              <div><dt>Availability</dt><dd>Awaiting return</dd></div>
+            </dl>
+            <details>
+              <summary>Note for Small display dome</summary>
+              <p>The label has a crescent for the exhibition collection. The dome has a round wood base and an empty space for a paper display.</p>
+            </details>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
