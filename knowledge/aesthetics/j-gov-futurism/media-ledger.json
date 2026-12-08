@@ -1,0 +1,730 @@
+{
+  "media": [
+    {
+      "record_id": "e05-profile-capture",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 — Tokitou profile",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/05.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "10:25 player readout at 1x in 22:57 cut. Name, repeated identifier and large 26.3 share a bounded warm work surface. The stripe next to the reading renders blue."
+        }
+      ],
+      "media_url": "https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face",
+      "resolution": "1536x2048",
+      "notes": "Private still 08. Media URL, when present, locates the underlying work or public duplicate. The inspected photograph has no public link."
+    },
+    {
+      "record_id": "e05-profile-partial",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "Tokitou profile, empty right frame and detail",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/05.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "Both views share the profile name, identifier and reading in still 08."
+        }
+      ],
+      "media_url": "https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face",
+      "resolution": "1536x2048",
+      "notes": "Private still 06 and 07. Media URL, when present, locates the underlying work or public duplicate. The inspected photograph has no public link.",
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-avatar-capture",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "Rainy Blue overlay",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/05.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "10:28 readout at 1x in same cut. Blue avatar inset overlays the portrait region while the identifier remains visible."
+        }
+      ],
+      "media_url": "https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face",
+      "resolution": "1536x2048",
+      "notes": "Private still 09. Media URL, when present, locates the underlying work or public duplicate. The inspected photograph has no public link.",
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e07-case-board-recap",
+      "artifact_id": "psycho-pass-s1-e07",
+      "title": "PSYCHO-PASS S1 E7 — Kuzuhara briefing board",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/07.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The left and right regions relate an evidence cluster to a filed person record. Cable routing, score, name and geometry match the large photographed detail."
+        }
+      ],
+      "media_url": "https://blog-imgs-54.fc2.com/n/a/t/natusola/pp71b.jpg",
+      "resolution": "320x179",
+      "downloaded": true,
+      "reproduction_source": "https://natusola.blog105.fc2.com/blog-entry-626.html",
+      "notes": "Read composition here and the name and details in the matched private photograph."
+    },
+    {
+      "record_id": "e07-board-and-detail",
+      "artifact_id": "psycho-pass-s1-e07",
+      "title": "Kuzuhara board and detail",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/07.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "01 shows the three evidence tiles on the case map. 02 shows the matching recap layout with the right name and reading. No timecode."
+        }
+      ],
+      "media_url": "https://blog-imgs-54.fc2.com/n/a/t/natusola/pp71b.jpg",
+      "resolution": "1536x2048",
+      "notes": "Private still 01 and 02. Media URL, when present, locates the underlying work or public duplicate. The inspected photograph has no public link.",
+      "duplicate_of": "e07-case-board-recap"
+    },
+    {
+      "record_id": "unresolved-area-level",
+      "artifact_id": "unresolved-area-level-monitor",
+      "title": "Area Level display",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The dark bar display, 20.3 and warmer ruled data belong to stacked screens in the same photographed view. No shot match."
+        }
+      ],
+      "resolution": "1536x2048",
+      "notes": "Private still 03. Media URL, when present, locates the underlying work or public duplicate. The inspected photograph has no public link."
+    },
+    {
+      "record_id": "unresolved-lab-front",
+      "artifact_id": "unresolved-lab-progress-monitor",
+      "title": "Front view of chart and progress strips",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The amber plot, parameter table and segmented progress are visible in one frame. Readable 65% is a state."
+        }
+      ],
+      "resolution": "1536x2048",
+      "notes": "Private still 04. Media URL, when present, locates the underlying work or public duplicate. The inspected photograph has no public link."
+    },
+    {
+      "record_id": "unresolved-lab-oblique",
+      "artifact_id": "unresolved-lab-progress-monitor",
+      "title": "Oblique view of the same lab display",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Matches the front view by the plotted peaks, compared data columns, stacked progress panes and location of the cyan mark."
+        }
+      ],
+      "resolution": "1536x2048",
+      "notes": "Private still 05. Media URL, when present, locates the underlying work or public duplicate. The inspected photograph has no public link."
+    },
+    {
+      "record_id": "cerevo-settings-view",
+      "artifact_id": "cerevo-dominator-companion",
+      "title": "Cerevo companion app settings",
+      "creator": "Cerevo (app and manual), © PSYCHO-PASS Committee (graphics)",
+      "source_url": "https://cerevo.com/en/manual/dominator/index.html#3-7-settings",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A settings sheet overlays a rail and section IDs. Teal on dark fill distinguishes current options from light alternatives. Circular battery status coexists with clipped edges."
+        }
+      ],
+      "media_url": "https://cerevo.com/images/cerevo/blog-Dominator/image05.png",
+      "resolution": "1334x750",
+      "qualifying_example": false,
+      "downloaded": true
+    },
+    {
+      "record_id": "nadia-installations-view",
+      "artifact_id": "nadia-chromesthesia-scope",
+      "title": "Chromesthesia Scope exhibition experiences",
+      "creator": "Nadia (experience production and published reproduction); photographer unconfirmed",
+      "source_url": "https://nadia.bz/works/psycho-pass/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A lined dark entry gate and a luminous radial projection serve two separate exhibition experiences."
+        }
+      ],
+      "media_url": "https://nadia.bz/wp/wp-content/uploads/2024/07/PSYCHO-PASS1-scaled.png",
+      "resolution": "2560x867",
+      "qualifying_example": false,
+      "downloaded": true
+    },
+    {
+      "record_id": "e05-franchise-still-1",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://psycho-pass.com/archive/story/images/01_05_01.jpg",
+      "resolution": "278x160",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-franchise-still-2",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://psycho-pass.com/archive/story/images/01_05_02.jpg",
+      "resolution": "278x160",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-franchise-still-3",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://psycho-pass.com/archive/story/images/01_05_03.jpg",
+      "resolution": "278x160",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-franchise-still-4",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://psycho-pass.com/archive/story/images/01_05_04.jpg",
+      "resolution": "278x160",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-franchise-still-5",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://psycho-pass.com/archive/story/images/01_05_05.jpg",
+      "resolution": "278x160",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-franchise-still-6",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/story/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://psycho-pass.com/archive/story/images/01_05_06.jpg",
+      "resolution": "278x160",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-studio-still-1",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/05.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://www.production-ig.co.jp/system/files/01/images/psychopass_epi05_01.jpg",
+      "resolution": "230x128",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-studio-still-2",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/05.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://www.production-ig.co.jp/system/files/01/images/psychopass_epi05_02.jpg",
+      "resolution": "230x128",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e05-studio-still-3",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "PSYCHO-PASS S1 E5 publicity still",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.production-ig.co.jp/works/psycho-pass/episodes/05.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small episode preview; no legible workstation record."
+        }
+      ],
+      "media_url": "https://www.production-ig.co.jp/system/files/01/images/psychopass_epi05_03.jpg",
+      "resolution": "230x128",
+      "downloaded": true,
+      "duplicate_of": "e05-profile-capture"
+    },
+    {
+      "record_id": "e06-recap-still-2c",
+      "artifact_id": "psycho-pass-s1-e06",
+      "title": "PSYCHO-PASS S1 E6 recap scene",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://natusola.blog105.fc2.com/blog-entry-605.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small recap view compared against the unidentified lab screen. No readable match."
+        }
+      ],
+      "media_url": "https://blog-imgs-54.fc2.com/n/a/t/natusola/pp62c.jpg",
+      "downloaded": true
+    },
+    {
+      "record_id": "e06-recap-still-2d",
+      "artifact_id": "psycho-pass-s1-e06",
+      "title": "PSYCHO-PASS S1 E6 recap scene",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://natusola.blog105.fc2.com/blog-entry-605.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small recap view compared against the unidentified lab screen. No readable match."
+        }
+      ],
+      "media_url": "https://blog-imgs-54.fc2.com/n/a/t/natusola/pp62d.jpg",
+      "downloaded": true
+    },
+    {
+      "record_id": "e06-recap-still-3e",
+      "artifact_id": "psycho-pass-s1-e06",
+      "title": "PSYCHO-PASS S1 E6 recap scene",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://natusola.blog105.fc2.com/blog-entry-605.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small recap view compared against the unidentified lab screen. No readable match."
+        }
+      ],
+      "media_url": "https://blog-imgs-54.fc2.com/n/a/t/natusola/pp63e.jpg",
+      "downloaded": true
+    },
+    {
+      "record_id": "e06-recap-still-4a",
+      "artifact_id": "psycho-pass-s1-e06",
+      "title": "PSYCHO-PASS S1 E6 recap scene",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://natusola.blog105.fc2.com/blog-entry-605.html",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "thumbnail",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial"
+          ],
+          "observation": "Small recap view compared against the unidentified lab screen. No readable match."
+        }
+      ],
+      "media_url": "https://blog-imgs-54.fc2.com/n/a/t/natusola/pp64a.jpg",
+      "downloaded": true
+    },
+    {
+      "record_id": "e05-stream-lead",
+      "artifact_id": "psycho-pass-s1-e05",
+      "title": "Crunchyroll licensed episode 5",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion"
+          ],
+          "observation": "Publisher/distributor lead. Playback and timing unverified."
+        }
+      ],
+      "media_url": "https://www.crunchyroll.com/watch/GX9UQPPPZ/nobody-knows-your-face"
+    },
+    {
+      "record_id": "e01-distributor-lead",
+      "artifact_id": "psycho-pass-s1-e01",
+      "title": "Crunchyroll YouTube episode 1",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.youtube.com/watch?v=g6CrXYzbWXU",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion"
+          ],
+          "observation": "Publisher/distributor lead. Playback and timing unverified."
+        }
+      ],
+      "media_url": "https://www.youtube.com/watch?v=g6CrXYzbWXU"
+    },
+    {
+      "record_id": "ss-trailer-lead",
+      "artifact_id": "sinners-of-the-system-trailer",
+      "title": "Fuji TV Sinners of the System trailer",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://www.youtube.com/watch?v=9GVMoxhtrY8",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion"
+          ],
+          "observation": "Publisher/distributor lead. Playback and timing unverified."
+        }
+      ],
+      "media_url": "https://www.youtube.com/watch?v=9GVMoxhtrY8"
+    },
+    {
+      "record_id": "s1-pv-lead",
+      "artifact_id": "psycho-pass-original-trailers",
+      "title": "Season-one official trailer archive",
+      "creator": "Production I.G (animation); PSYCHO-PASS Production Committee (production)",
+      "source_url": "https://psycho-pass.com/archive/trailer/index.php",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Cite and analyze only. Reproduction display, crop, download, and production reuse uncleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion"
+          ],
+          "observation": "Publisher/distributor lead. Playback and timing unverified."
+        }
+      ],
+      "media_url": "https://psycho-pass.com/archive/trailer/index.php"
+    },
+    {
+      "record_id": "map-returns-desk",
+      "artifact_id": "cairn-city-archive-fixture",
+      "title": "Cairn City Archive — Map returns desk",
+      "creator": "AFS",
+      "source_url": null,
+      "accessed_at": "2026-12-08",
+      "media_type": "website",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": false,
+      "detail_legible": true,
+      "handling": "Original application fixture. Excluded from production counts.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Original static selection and written confirmation implementation."
+        }
+      ],
+      "generated": true
+    }
+  ]
+}

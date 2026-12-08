@@ -1,0 +1,18 @@
+# Cairn City Archive map returns desk
+
+The [brief](briefs/j-gov-returns-desk.txt) asks a visitor to match a fictional map accession to a packet, verify its destination counter and confirm the handoff. This paired reading uses the same author, records, controls and task for the baseline and revised guidance. It compares two implementations of the installed entries. It is a self-review, with an independent-agent comparison still open. [Baseline entry](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/5be22c30c3ad4587174b5c0bd388a52b2a5424da/skills/aesthetic-literacy/aesthetics/j-gov-futurism.md) · [Revised entry](../../skills/aesthetic-literacy/aesthetics/j-gov-futurism.md)
+
+| Reading | Handoff | Original captures |
+|---|---|---|
+| Baseline | Use a matte cream display, dark bars, bounded form and small accession labels. Emphasize the chosen title with an accent field. Show the record, desk, status and confirmation. | [1190 px, open details](j-gov-returns-desk/baseline-detail.webp) |
+| Revised | Carry the same accession from the ruled row into the details and confirmation. Apply the mark to the whole selected row, including its accession and title. A written “Open record” label and edge rule preserve the cue in grayscale. | [1190 px, open details](j-gov-returns-desk/revised-detail.webp) · [320 px, 200% text, recorded](j-gov-returns-desk/revised-narrow.webp) |
+
+The long title, counter and status are unambiguous in both readings. The limited improvement is the scope of selection. In the baseline the highlight marks the title inside an otherwise neutral row. In the revision the repeated identifier stays visibly within the same active group as the title, and a text label confirms the group even when hue carries no information. A Swiss International reading could solve the same handoff with aligned columns and type hierarchy. The revised reading prioritizes the named register and active record as two parts of the same transaction.
+
+The web specimen uses proposed tokens and native controls. A muted cream sheet with dark ruled sections makes an ordinary service record, and the teal state mark is redundant. Rounded hardware, charts, people imagery and room-scale projection have no job in this task. The application uses an immediate record replacement and an immediate written acknowledgement. It inherits its relationship from the visible evidence and its stillness from the task. [Research claims](../../knowledge/aesthetics/j-gov-futurism.md#claims)
+
+## Verified behavior
+
+Both readings passed the [Playwright check](check-j-gov-returns-desk.cjs) in Chrome with a temporary profile and Chrome’s sandbox enabled. The tests opened a record by keyboard, checked its identifier and destination, moved keyboard focus to the action, confirmed it, and verified that focus returned to the correct row. Opening another record showed the active counter and status immediately. At 320 CSS px with 200% root text, reduced motion and grayscale, both readings completed the same flow with no horizontal overflow. The revised row label remained visible and the check caught and then verified a fix for an avoidable mid-word break in “embankment.” Browser semantics and focus were checked without a separate screen-reader session. The final handoff is a local fixture state and resets on refresh.
+
+Open [the desk](j-gov-returns-desk/index.html), or append `?version=baseline`. Run `node tests/workflow-pilot/check-j-gov-returns-desk.cjs` with Playwright on Node’s module path and `CHROME_BIN` pointing to Chrome. An optional existing output directory receives the original captures. Sample, code and renders are original application material and contribute zero historical works.
