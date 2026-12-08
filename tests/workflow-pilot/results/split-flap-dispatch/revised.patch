@@ -1,0 +1,327 @@
+diff --git a/index.html b/index.html
+index 7d16153..7b12321 100644
+--- a/index.html
++++ b/index.html
+@@ -6 +6 @@
+-  <title>Listening room settings</title>
++  <title>Dispatch departures | Museum Collection Depot</title>
+@@ -11,16 +11,42 @@
+-  <main class="settings-panel" aria-labelledby="settings-title">
+-    <h1 id="settings-title">Listening room settings</h1>
+-    <form>
+-      <label class="setting">
+-        Playback quality
+-        <select name="quality">
+-          <option value="standard">Standard</option>
+-          <option value="high">High</option>
+-        </select>
+-      </label>
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
+-      </label>
+-      <button class="save-button" type="submit">Save preferences</button>
+-      <output aria-live="polite"></output>
+-    </form>
++  <main aria-labelledby="page-title">
++    <header class="masthead">
++      <p class="label depot">Museum Collection Depot</p>
++      <h1 id="page-title">Dispatch departures</h1>
++    </header>
++
++    <section class="board" aria-label="Depot departure board">
++      <div class="board-panel">
++        <table aria-label="Dispatch schedule">
++          <colgroup><col class="time-col"><col><col class="door-col"></colgroup>
++          <thead>
++            <tr><th scope="col">Time</th><th scope="col">Destination</th><th scope="col">Door</th></tr>
++          </thead>
++          <tbody>
++            <tr>
++              <td><time class="module" datetime="09:10">09:10</time></td>
++              <th scope="row"><span class="module">Prints Study Room</span></th>
++              <td><span class="module door">2</span></td>
++            </tr>
++            <tr>
++              <td><time class="module" datetime="09:30">09:30</time></td>
++              <th scope="row"><span class="module">Mineral Store</span></th>
++              <td><span class="module door" id="mineral-door"><span id="door-value">3</span></span></td>
++            </tr>
++            <tr>
++              <td><time class="module" datetime="10:05">10:05</time></td>
++              <th scope="row"><span class="module">Regional Collections and Conservation Annex</span></th>
++              <td><span class="module door">1</span></td>
++            </tr>
++          </tbody>
++        </table>
++      </div>
++
++      <footer class="bulletins">
++        <div>
++          <p class="label bulletin-label">Dispatch bulletins</p>
++          <p id="bulletin-status" role="status" aria-atomic="true">2 bulletins pending.</p>
++        </div>
++        <button id="apply-bulletin" type="button">Apply next bulletin</button>
++      </footer>
++    </section>
++    <p class="fixture-note">Fictional staff dispatch schedule</p>
+@@ -27,0 +54,8 @@
++
++  <template id="flip-template">
++    <span class="flip" aria-hidden="true">
++      <span class="leaf old-bottom"><span></span></span>
++      <span class="leaf old-top"><span></span></span>
++      <span class="leaf new-bottom"><span></span></span>
++    </span>
++  </template>
+diff --git a/settings.js b/settings.js
+index d72d75d..9541cb5 100644
+--- a/settings.js
++++ b/settings.js
+@@ -1,3 +1,9 @@
+-const form = document.querySelector('form');
+-const { quality, autoplay } = form.elements;
+-const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
++const bulletins = ['4', '7'];
++const button = document.querySelector('#apply-bulletin');
++const status = document.querySelector('#bulletin-status');
++const door = document.querySelector('#mineral-door');
++const value = document.querySelector('#door-value');
++const template = document.querySelector('#flip-template');
++const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
++let nextBulletin = 0;
++let activeFlip = null;
+@@ -5,3 +11,3 @@ const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
+-if (saved) {
+-  quality.value = saved.quality;
+-  autoplay.checked = saved.autoplay;
++function clearFlip() {
++  activeFlip?.remove();
++  activeFlip = null;
+@@ -10,7 +16,29 @@ if (saved) {
+-form.addEventListener('submit', (event) => {
+-  event.preventDefault();
+-  localStorage.setItem('listening-room', JSON.stringify({
+-    quality: quality.value,
+-    autoplay: autoplay.checked,
+-  }));
+-  form.querySelector('output').textContent = 'Preferences saved.';
++reducedMotion.addEventListener('change', clearFlip);
++
++button.addEventListener('click', () => {
++  if (nextBulletin === bulletins.length) return;
++
++  const previousDoor = value.textContent;
++  const newDoor = bulletins[nextBulletin++];
++  const interrupted = activeFlip !== null;
++  clearFlip();
++
++  value.textContent = newDoor;
++  const finished = nextBulletin === bulletins.length;
++  status.textContent = `09:30 Mineral Store moved to door ${newDoor}. ${finished
++    ? 'No bulletins remaining.'
++    : '1 bulletin pending.'}`;
++
++  if (finished) button.setAttribute('aria-disabled', 'true');
++  if (interrupted || reducedMotion.matches) return;
++
++  const flip = template.content.firstElementChild.cloneNode(true);
++  flip.querySelector('.old-top span').textContent = previousDoor;
++  flip.querySelector('.old-bottom span').textContent = previousDoor;
++  const incoming = flip.querySelector('.new-bottom');
++  incoming.firstElementChild.textContent = newDoor;
++  incoming.addEventListener('animationend', () => {
++    if (activeFlip === flip) clearFlip();
++  }, { once: true });
++  activeFlip = flip;
++  door.append(flip);
+diff --git a/theme.css b/theme.css
+index 25d7ff4..a52a4b2 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,7 +2,15 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
+-  --space: 1rem;
+-  font: 100%/1.5 system-ui, sans-serif;
++  color-scheme: dark;
++  --canvas: #191b1a;
++  --housing: #2a2c2a;
++  --slots: #101211;
++  --face: #252825;
++  --lower-face: #202320;
++  --edge: #4d5048;
++  --ink: #f6f0de;
++  --muted: #c4c3b6;
++  --amber: #ffcd78;
++  --sans: system-ui, sans-serif;
++  --mono: ui-monospace, "Courier New", monospace;
++  --module-radius: 3px;
++  --half-flip: 90ms;
++  font: 100%/1.5 var(--sans);
+@@ -13,6 +21,27 @@
+-body { margin: 0; padding: var(--space); }
+-.settings-panel {
+-  max-width: 28rem;
+-  margin: 8vh auto;
+-  padding: calc(1.5 * var(--space));
+-  background: var(--panel);
++* { box-sizing: border-box; }
++body { margin: 0; }
++
++main {
++  width: min(68rem, 100% - 2 * clamp(12px, 5vw, 64px));
++  margin: clamp(32px, 10vh, 104px) auto 40px;
++}
++
++.masthead { margin-bottom: clamp(24px, 4vw, 44px); }
++
++.label, thead {
++  font: 700 .75rem/1.4 var(--mono);
++  letter-spacing: .12em;
++  text-transform: uppercase;
++}
++
++.depot { color: var(--amber); margin: 0 0 12px; }
++h1 {
++  margin: 0;
++  font-size: clamp(2rem, 6vw, 4.75rem);
++  font-weight: 750;
++  line-height: 1.02;
++  letter-spacing: -.05em;
++}
++
++.board {
++  background: var(--housing);
+@@ -19,0 +49,116 @@ body { margin: 0; padding: var(--space); }
++  border-radius: 8px;
++  padding: clamp(8px, 2.2vw, 24px);
++  box-shadow: 0 16px 32px #0004, inset 0 1px #ffffff12;
++}
++
++.board-panel { background: var(--slots); border-radius: 4px; }
++
++table {
++  width: 100%;
++  table-layout: fixed;
++  border-spacing: clamp(3px, .6vw, 7px);
++}
++
++.time-col { width: clamp(3.8rem, 17%, 9rem); }
++.door-col { width: clamp(3rem, 12%, 6.5rem); }
++thead { color: var(--muted); }
++th, td { padding: 0; text-align: left; }
++thead th { padding: 9px clamp(5px, 1.5vw, 18px); }
++thead th:last-child { padding-inline: 0; text-align: center; }
++
++.module {
++  position: relative;
++  display: grid;
++  align-content: center;
++  min-height: clamp(68px, 9vw, 90px);
++  padding: 12px clamp(5px, 1.5vw, 18px);
++  border-radius: var(--module-radius);
++  background: linear-gradient(var(--face) 50%, var(--lower-face) 50%);
++  box-shadow: inset 0 0 0 1px #ffffff0b;
++  font-size: clamp(1rem, 2.5vw, 1.65rem);
++  font-weight: 650;
++  line-height: 1.25;
++  overflow-wrap: anywhere;
++}
++
++tbody td { position: relative; }
++tbody td .module { position: absolute; inset: 0; }
++
++time, .door { font-family: var(--mono); font-variant-numeric: tabular-nums; }
++.door { text-align: center; color: var(--amber); font-size: clamp(1.45rem, 3.4vw, 2.5rem); }
++
++.door::after {
++  content: "";
++  position: absolute;
++  z-index: 1;
++  inset: 50% 0 auto;
++  height: 1px;
++  background: #101211b0;
++  pointer-events: none;
++}
++
++.flip { position: absolute; inset: 0; perspective: 360px; pointer-events: none; }
++.leaf {
++  position: absolute;
++  inset-inline: 0;
++  height: 50%;
++  overflow: hidden;
++  backface-visibility: hidden;
++}
++.leaf span { position: absolute; inset-inline: 0; display: grid; place-items: center; height: 200%; }
++.old-top {
++  top: 0;
++  border-radius: var(--module-radius) var(--module-radius) 0 0;
++  background: var(--face);
++  transform-origin: center bottom;
++  animation: fold-up var(--half-flip) ease-in forwards;
++}
++.old-top span { top: 0; }
++.old-bottom, .new-bottom {
++  bottom: 0;
++  border-radius: 0 0 var(--module-radius) var(--module-radius);
++  background: var(--lower-face);
++}
++.old-bottom span, .new-bottom span { bottom: 0; }
++.old-bottom span { animation: clear-old-digit var(--half-flip) step-end forwards; }
++.new-bottom {
++  transform-origin: center top;
++  animation: fold-down var(--half-flip) ease-out var(--half-flip) both;
++}
++
++@keyframes fold-up { to { transform: rotateX(-90deg); } }
++@keyframes fold-down { from { transform: rotateX(90deg); } to { transform: rotateX(0deg); } }
++@keyframes clear-old-digit { to { visibility: hidden; } }
++
++.bulletins {
++  display: grid;
++  grid-template-columns: minmax(0, 1fr) auto;
++  align-items: center;
++  gap: 12px 24px;
++  padding: 20px 4px 4px;
++}
++.bulletin-label { color: var(--amber); margin: 0 0 4px; }
++#bulletin-status { margin: 0; min-height: 3em; color: var(--ink); }
++button {
++  min-height: 44px;
++  padding: 10px 16px;
++  border: 1px solid transparent;
++  border-radius: var(--module-radius);
++  background: var(--amber);
++  color: var(--slots);
++  font: 700 1rem/1.3 var(--sans);
++  cursor: pointer;
++}
++button:hover { background: var(--ink); }
++button:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
++button[aria-disabled="true"] { background: var(--slots); color: var(--muted); border-color: var(--edge); cursor: default; }
++
++.fixture-note { margin: 16px 0 0; color: var(--muted); font-size: .875rem; }
++
++@media (max-width: 34rem) {
++  .bulletins { grid-template-columns: 1fr; }
++}
++
++@media (prefers-reduced-motion: reduce) {
++  .flip { display: none; }
++  .leaf { animation: none; }
+@@ -21,12 +165,0 @@ body { margin: 0; padding: var(--space); }
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
+-form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
+-select, button { font: inherit; }
+-.save-button {
+-  justify-self: start;
+-  border: 1px solid var(--accent);
+-  background: var(--accent);
+-  color: white;
+-  padding: .45rem .9rem;
+-}
+-output { min-height: 1.5em; }

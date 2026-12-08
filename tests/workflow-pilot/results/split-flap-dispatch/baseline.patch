@@ -1,0 +1,382 @@
+diff --git a/index.html b/index.html
+index 7d16153..dd7bc1a 100644
+--- a/index.html
++++ b/index.html
+@@ -6 +6 @@
+-  <title>Listening room settings</title>
++  <title>Departures · Museum Collection Depot</title>
+@@ -11,16 +11,47 @@
+-  <main class="settings-panel" aria-labelledby="settings-title">
+-    <h1 id="settings-title">Listening room settings</h1>
+-    <form>
+-      <label class="setting">
+-        Playback quality
+-        <select name="quality">
+-          <option value="standard">Standard</option>
+-          <option value="high">High</option>
+-        </select>
+-      </label>
+-      <label class="setting">
+-        <input type="checkbox" name="autoplay"> Autoplay next track
+-      </label>
+-      <button class="save-button" type="submit">Save preferences</button>
+-      <output aria-live="polite"></output>
+-    </form>
++  <main>
++    <header class="page-header">
++      <p class="eyebrow">Museum Collection Depot</p>
++      <h1>Departures</h1>
++    </header>
++
++    <div class="board">
++      <table aria-label="Depot departures">
++        <colgroup><col class="time-column"><col><col class="door-column"></colgroup>
++        <thead>
++          <tr><th scope="col">Time</th><th scope="col">Destination</th><th scope="col">Door</th></tr>
++        </thead>
++        <tbody>
++          <tr>
++            <td><time class="tile" datetime="09:10">09:10</time></td>
++            <th scope="row"><span class="tile destination">Prints Study Room</span></th>
++            <td><span class="tile door">2</span></td>
++          </tr>
++          <tr>
++            <td><time class="tile" datetime="09:30">09:30</time></td>
++            <th scope="row"><span class="tile destination">Mineral Store</span></th>
++            <td>
++              <span class="tile door">
++                <span id="current-door" class="sr-only">3</span>
++                <span id="door-face" aria-hidden="true">3</span>
++                <span id="door-motion" aria-hidden="true"></span>
++              </span>
++            </td>
++          </tr>
++          <tr>
++            <td><time class="tile" datetime="10:05">10:05</time></td>
++            <th scope="row"><span class="tile destination">Regional Collections and Conservation Annex</span></th>
++            <td><span class="tile door">1</span></td>
++          </tr>
++        </tbody>
++      </table>
++    </div>
++
++    <section class="bulletins" aria-labelledby="bulletin-title">
++      <div>
++        <h2 class="eyebrow" id="bulletin-title">Dispatch bulletins</h2>
++        <p id="bulletin-status" role="status" aria-atomic="true">2 bulletins ready.</p>
++      </div>
++      <button type="button" id="apply-bulletin" aria-describedby="bulletin-status">Apply next bulletin</button>
++    </section>
++
++    <footer>Fictional staff dispatch schedule</footer>
+diff --git a/settings.js b/settings.js
+index d72d75d..4880dff 100644
+--- a/settings.js
++++ b/settings.js
+@@ -1,16 +1,48 @@
+-const form = document.querySelector('form');
+-const { quality, autoplay } = form.elements;
+-const saved = JSON.parse(localStorage.getItem('listening-room') || 'null');
+-
+-if (saved) {
+-  quality.value = saved.quality;
+-  autoplay.checked = saved.autoplay;
+-}
+-
+-form.addEventListener('submit', (event) => {
+-  event.preventDefault();
+-  localStorage.setItem('listening-room', JSON.stringify({
+-    quality: quality.value,
+-    autoplay: autoplay.checked,
+-  }));
+-  form.querySelector('output').textContent = 'Preferences saved.';
++const bulletins = ["4", "7"];
++let nextBulletin = 0;
++
++const button = document.getElementById("apply-bulletin");
++const status = document.getElementById("bulletin-status");
++const currentDoor = document.getElementById("current-door");
++const doorFace = document.getElementById("door-face");
++const doorMotion = document.getElementById("door-motion");
++const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
++
++button.addEventListener("click", () => {
++  if (nextBulletin === bulletins.length) return;
++
++  const previousDoor = currentDoor.textContent;
++  const newDoor = bulletins[nextBulletin++];
++  const remaining = bulletins.length - nextBulletin;
++
++  currentDoor.textContent = newDoor;
++  doorFace.textContent = newDoor;
++  const queueMessage = remaining ? "1 bulletin remaining." : "All bulletins applied.";
++  status.textContent = `09:30 to Mineral Store now departs from door ${newDoor}. ${queueMessage}`;
++
++  if (!remaining) button.setAttribute("aria-disabled", "true");
++
++  doorMotion.replaceChildren();
++  if (reducedMotion.matches) return;
++
++  const motion = document.createElement("span");
++  motion.className = "flip";
++  const faces = [
++    ["outgoing-lower", previousDoor],
++    ["outgoing-upper", previousDoor],
++    ["incoming-lower", newDoor],
++  ];
++
++  for (const [className, digit] of faces) {
++    const leaf = document.createElement("span");
++    leaf.className = `leaf ${className}`;
++    const glyph = document.createElement("span");
++    glyph.textContent = digit;
++    leaf.append(glyph);
++    motion.append(leaf);
++  }
++
++  doorMotion.append(motion);
++  motion.addEventListener("animationend", (event) => {
++    if (event.animationName === "fold-in") motion.remove();
++  });
+@@ -17,0 +50,2 @@ form.addEventListener('submit', (event) => {
++
++reducedMotion.addEventListener("change", () => doorMotion.replaceChildren());
+diff --git a/theme.css b/theme.css
+index 25d7ff4..a17c41e 100644
+--- a/theme.css
++++ b/theme.css
+@@ -2,6 +2,16 @@
+-  --canvas: #d9e9ff;
+-  --panel: #f7faff;
+-  --ink: #15243d;
+-  --accent: #305788;
+-  --edge: #7288a8;
+-  --space: 1rem;
++  --canvas: #eeeae1;
++  --paper: #f9f6ef;
++  --ink: #212321;
++  --muted: #53544d;
++  --edge: #b9b3a6;
++  --housing: #1b1d1c;
++  --slot: #101211;
++  --leaf-top: #343735;
++  --leaf-bottom: #2b2e2c;
++  --hinge: #181a19;
++  --glyph: #f8f2e4;
++  --amber: #ffd086;
++  --accent: #9a3b20;
++  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
++  --flip-out: 220ms;
++  --flip-in: 300ms;
+@@ -13,6 +23,152 @@
+-body { margin: 0; padding: var(--space); }
+-.settings-panel {
+-  max-width: 28rem;
+-  margin: 8vh auto;
+-  padding: calc(1.5 * var(--space));
+-  background: var(--panel);
++* { box-sizing: border-box; }
++body { margin: 0; }
++main {
++  max-width: 68rem;
++  margin-inline: auto;
++  padding: clamp(2rem, 8vw, 6rem) clamp(.75rem, 5vw, 3rem) 2rem;
++}
++
++.page-header {
++  border-top: 4px solid var(--accent);
++  padding-top: 1rem;
++  margin-bottom: clamp(1.25rem, 4vw, 2.5rem);
++}
++
++.eyebrow {
++  margin: 0;
++  color: var(--accent);
++  font: 700 .75rem/1.4 var(--mono);
++  letter-spacing: .12em;
++  text-transform: uppercase;
++}
++
++h1 {
++  margin: .375rem 0 0;
++  font-size: clamp(2.5rem, 8vw, 5.5rem);
++  line-height: 1;
++  letter-spacing: -.06em;
++}
++
++.board {
++  padding: clamp(.375rem, 2vw, 1rem);
++  border: 1px solid var(--slot);
++  border-radius: 6px;
++  background: var(--housing);
++  color: var(--glyph);
++  box-shadow: 0 4px 0 var(--slot);
++}
++
++table {
++  width: 100%;
++  table-layout: fixed;
++  border-spacing: clamp(.25rem, 1vw, .625rem) .375rem;
++}
++
++.time-column { width: clamp(4rem, 18%, 9rem); }
++.door-column { width: clamp(2.75rem, 12%, 6rem); }
++th, td { padding: 0; }
++thead th {
++  padding: .375rem 0 .625rem;
++  text-align: center;
++  font: 700 clamp(.625rem, 2.4vw, .8rem)/1.25 var(--mono);
++  letter-spacing: .12em;
++  text-transform: uppercase;
++}
++thead th:nth-child(2) { text-align: left; }
++
++.tile {
++  position: relative;
++  display: grid;
++  min-height: clamp(3.5rem, 7vw, 4.75rem);
++  height: 100%;
++  place-items: center;
++  padding: .5rem .25rem;
++  border: 1px solid var(--slot);
++  border-radius: 3px;
++  background: linear-gradient(var(--leaf-top) 50%, var(--leaf-bottom) 50%);
++  color: var(--glyph);
++  font: 650 clamp(.95rem, 2.7vw, 1.5rem)/1.15 var(--mono);
++  font-variant-numeric: tabular-nums;
++  isolation: isolate;
++}
++
++tbody tr { height: 1px; }
++.tile::before {
++  position: absolute;
++  z-index: -1;
++  inset: 50% 0 auto;
++  border-top: 1px solid var(--hinge);
++  content: "";
++}
++
++.destination {
++  justify-items: start;
++  padding-inline: clamp(.45rem, 2vw, 1.25rem);
++  text-align: left;
++  overflow-wrap: anywhere;
++  font: 650 clamp(.9375rem, 2.8vw, 1.375rem)/1.25 system-ui, sans-serif;
++}
++
++.door {
++  color: var(--amber);
++  font-size: clamp(1.25rem, 4vw, 2rem);
++}
++
++.flip {
++  position: absolute;
++  inset: 0;
++  perspective: 16rem;
++  pointer-events: none;
++}
++
++.leaf {
++  position: absolute;
++  inset-inline: 0;
++  height: 50%;
++  overflow: hidden;
++  backface-visibility: hidden;
++}
++
++.leaf > span {
++  position: absolute;
++  left: 50%;
++  translate: -50% -50%;
++}
++
++.outgoing-upper {
++  top: 0;
++  background: var(--leaf-top);
++  transform-origin: bottom;
++  animation: fold-out var(--flip-out) ease-in both;
++}
++.outgoing-upper > span { top: 100%; }
++.outgoing-lower, .incoming-lower {
++  bottom: 0;
++  background: var(--leaf-bottom);
++  border-top: 1px solid var(--hinge);
++  transform-origin: top;
++}
++.outgoing-lower > span, .incoming-lower > span { top: -1px; }
++.outgoing-lower { animation: uncover var(--flip-out) step-end both; }
++.incoming-lower { animation: fold-in var(--flip-in) ease-out var(--flip-out) both; }
++
++@keyframes fold-out {
++  to { transform: rotateX(-90deg); }
++}
++@keyframes uncover {
++  to { visibility: hidden; }
++}
++@keyframes fold-in {
++  from { transform: rotateX(90deg); }
++  to { transform: rotateX(0); }
++}
++
++.bulletins {
++  display: flex;
++  flex-wrap: wrap;
++  justify-content: space-between;
++  align-items: center;
++  gap: .875rem 1.25rem;
++  margin-top: clamp(1.25rem, 4vw, 2rem);
++  padding: clamp(.875rem, 3vw, 1.5rem);
++  background: var(--paper);
+@@ -21,6 +177,7 @@ body { margin: 0; padding: var(--space); }
+-h1 { margin: 0 0 var(--space); font-size: 1.6rem; }
+-form { display: grid; gap: var(--space); }
+-.setting { display: flex; align-items: center; gap: .5rem; }
+-select, button { font: inherit; }
+-.save-button {
+-  justify-self: start;
++
++#bulletin-status { margin: .375rem 0 0; }
++.bulletins > div { flex: 1 1 20rem; }
++
++button {
++  min-height: 44px;
++  padding: .625rem 1rem;
+@@ -27,0 +185 @@ select, button { font: inherit; }
++  border-radius: 3px;
+@@ -29,2 +187,32 @@ select, button { font: inherit; }
+-  color: white;
+-  padding: .45rem .9rem;
++  color: var(--paper);
++  font: inherit;
++  font-weight: 700;
++  cursor: pointer;
++}
++button:not([aria-disabled="true"]):hover { background: #7b2d17; }
++button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
++button[aria-disabled="true"] {
++  background: var(--canvas);
++  border-color: var(--edge);
++  color: var(--muted);
++  cursor: default;
++}
++
++footer {
++  margin-top: 1.25rem;
++  color: var(--muted);
++  font-size: .8125rem;
++}
++
++.sr-only {
++  position: absolute;
++  width: 1px;
++  height: 1px;
++  overflow: hidden;
++  clip-path: inset(50%);
++  white-space: nowrap;
++}
++
++@media (prefers-reduced-motion: reduce) {
++  .flip { display: none; }
++  .leaf { animation: none; }
+@@ -32 +219,0 @@ select, button { font: inherit; }
+-output { min-height: 1.5em; }
