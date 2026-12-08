@@ -2,7 +2,7 @@
 slug: corporate-grunge
 label: Corporate Grunge / Grunge™
 family: historical-design-movements
-era: 1993–2005 commercial peak, with 1990s grunge-design roots
+era: Documented mid-1990s commercial use, with later revivals
 aliases: ["Grunge™", "corporate grunge", "commercial grunge", "alternative branding"]
 status: canonical
 evidence_level: limited
@@ -12,71 +12,67 @@ subsets: []
 
 # Corporate Grunge / Grunge™
 
-Corporate Grunge is the commercial appropriation of 1990s grunge graphic language: distressed print texture, typewriter or stencil lettering, collage damage, and anti-polish cues held inside a still-readable campaign or retail scaffold. It should feel like underground-flyer roughness repurposed to sell something, not like pure subcultural grunge or clean alternative branding.
+Corporate Grunge brings deliberate roughness into a commercial commission. In BBDO’s mid-1990s Pepsi *Bottles* ads, David Carson varied spacing, weight and alignment until first-person copy made the shape of a can or bottle. Clean red-blue portions of the trademark and the isolated product line identify the advertisement. In Urban Outfitters’ *Slant* no. 6, Chip Kidd found room for the publication’s mark below one large bottle cap. A single oversized image and abrupt change of tone can carry the effect.
 
 ## Scope
 
-Use Corporate Grunge for youth-culture campaigns, music/skate/snowboard promotions, limited-run brand activations, alternative retail pages, and editorial surfaces where manufactured edge is part of the message. Avoid it for trust-critical services, healthcare, finance, dense commerce flows, or any product where heavy distress would undermine readability and confidence.
+Use it for a sponsor-backed promotion, alternative retail launch, or brand publication. Identify who commissions the surface and what it offers. It can give a short announcement the feel of a poster while leaving practical steps easy to read.
 
 ## 7-Dimension Profile
 
-**Palette**: soot black, paper beige, sepia brown, muddy olive, rust, dirty white, washed khaki, photocopy black-and-white contrast, and desaturated red/orange accents; colors should feel industrial and worn rather than fresh or natural.
+**Palette**: Put the brand’s color in contact with the broken impression or irregular type. Saturated color fits alongside black, white and stock tones. The bright Pepsi colors and vivid *Slant* covers show how far it can travel from muddy neutrals.
 
-**Type**: distressed sans or serif display type, typewriter/monospace cues, stencil or label-maker text, photocopied edges, rough spacing, and deconstructed editorial type inspired by grunge graphics. Keep enough hierarchy for commercial messaging.
+**Type**: Shift scale, spacing, baseline or style within selected display type. Preserve open letters and clear ordinary type for values and directions.
 
-**Texture**: grain, scratches, torn paper, ink bleed, halftone dots, dirt, concrete/rust wear, scan noise, crumple, paint splatter, collage seams, duct-tape/sticker traces, and layered print damage.
+**Texture**: Build roughness into the artwork through interruption, paste-up, coarse tonal steps or broken marks. Use surviving print folds and scan noise to assess the reproduction.
 
-**Shape**: irregular edges, cropped fragments, pasted blocks, rough rules, stamp boxes, sticker labels, photocopied rectangles, and image panels that visibly overlap rather than pristine geometry.
+**Shape**: Keep a recognizable product outline, picture crop or shaped lettering beside a rough join, abrupt cut or incomplete impression.
 
-**Motion**: jitter, flicker, frame-stepped degradation, jump cuts, unstable reveals, parallax grime, scanline drift, opacity flashes, and tape-like transitions; smooth luxury motion breaks the aesthetic.
+**Motion**: Printed stills ground the guidance. Use still artwork and immediate interface states as the default.
 
-**Spatial**: dense, occupied, anti-polish composition with asymmetry, diagonals, crowded framing, poster-like stacks, visible layering, collision, and rough hierarchy, but still readable enough to operate as advertising.
+**Spatial**: Give the expressive field and the identifiable offer an adjacent edge, shared color, or repeated alignment. Published examples range from crowded collages to a single image on open paper.
 
-**Cultural markers**: 1990s alternative music spillover, youth-culture branding, underground-flyer language, photocopy rebellion, skate/surf/teen retail, MTV-era campaign energy, zines, label makers, VHS/glitch traces, and corporate appropriation of anti-establishment grit.
+**Cultural markers**: Name the retailer, agency or label and credit the print and music communities whose work informs the commission. The core association is commercial adoption of alternative graphics.
 
 ## Non-Negotiables
 
-**Non-negotiables**: muddy industrial palette + heavy photocopy/grain distress + rough mechanical or deconstructed type + collage layering + a recognizably commercial scaffold. Too clean becomes generic alternative branding; too chaotic returns to underground grunge source culture.
+**Non-negotiables**: The rough gesture has an identifiable job in the artwork. A product, publisher or offer remains recognizable alongside it. Practical information keeps its own reading order and survives the loss of the decorative field.
 
 ## Connotation
 
-Corporate Grunge carries built-in irony: it borrows anti-establishment signals and packages them for brands, campaigns, covers, and youth-market products. The tension is the point. Contemporary use should acknowledge that the look is mediated and commercial rather than pretending it is authentic underground culture.
+**Mode:** Contemporary revival. Historical works marketed cultural affiliation through print experiments. For a new commission, give the event’s actual sponsor and contributors visible credit.
 
 ## Related / Subsets
 
-- `grunge-typography` is the designer-authored print/editorial source language; Corporate Grunge is its ad-agency and retail appropriation.
-- `early-internet` can share low-fidelity image texture, but it is homepage/infrastructure-oriented rather than campaign-distressed.
-- `corporate-memphis` is a tonal opposite: flat, optimistic, rounded, and inclusive where Corporate Grunge is abrasive, muddy, and anti-polish.
-- `cyberpunk` can share glitch traces, but Corporate Grunge is less futurist and more print-collage/retail-campaign coded.
-- No canonical subset entries are defined yet; use skate/snowboard branding, MTV edge, and alternative music packaging as internal branch labels when useful.
+- **Grunge Typography.** In the same repair-drop brief, it can make the changed letterforms of the headline the main expressive object. Corporate Grunge also ties the disruption to the sponsor’s identifiable offer or product silhouette. A commercial work can use both.
+- **Early Internet** can share reproduction noise and unconventional hierarchy. **Corporate Memphis** uses a different commercial language of smooth, playful forms. **Cyberpunk** may share glitch treatments through its technological themes.
+- The catalog has no separate Corporate Grunge subsets.
 
 ## Frontend / UI Guidance
 
-Treat distress as a controlled layer over a usable campaign page. Keep CTAs, navigation, and product/action text legible, then add torn edges, rough overlays, mechanical type, sticker labels, and scan noise around them. Favor short-lived landing pages, posters, and editorial modules over persistent product interfaces.
+For a skate repair drop, build an original interrupted wheel impression beside the event title and sponsor. Let aligned label type carry the slot name, equipment eligibility and entrance. On a phone, stack the artwork above or below the offer and keep each time with its own service details. Check whether a keyboard reader can find the workshop accepting a complete board and read its entrance at 320 px with type enlarged. The construction fails if the selected service is ambiguous, the location drifts away from its time, or the artwork becomes the only place to read it.
+
+## Image-Making / Art Direction
+
+**Source observation**: The print and grayscale reproductions of *Bottles* preserve the same shaped copy. Their paper and color appearance differs. Chantry describes deliberately mixing two typeset faces in paste-up for Urban Outfitters, a maker’s choice distinct from the photographed wear on surviving stock.
+
+**Proposed adaptation**: Draw a wheel-sized ring as two offset impressions with a narrow strip of missing ink. Repeat the same color in the sponsor line, and leave the event title and eligibility text in their own continuous text fields. View the image at its intended size. The ring and its interruption should both read with the rest of the artwork removed.
 
 ## CSS Translation
 
-- Color roles: `--bg-soot`, `--surface-dirty-paper`, `--accent-rust`, `--accent-muddy-olive`, `--text-photocopy`, `--distress-wash`.
-- Borders/dividers: torn-paper masks, stamp boxes, photocopied rules, duct-tape strips, rough label frames, and imperfect sticker edges.
-- Radius language: mostly hard or ragged edges; use irregular `clip-path` masks rather than polished rounding.
-- Effects: grain/noise overlays, halftone dots, scanlines, scratches, ink bleed, crumple, photocopy contrast, and multiply-blended grime.
-- Layout: asymmetrical poster stacks, collage overlaps, dense campaign framing, and a visible commercial grid beneath the damage.
-- Motion: stepped flicker, jitter, scan drift, jump cuts, degradation reveals, and reduced-motion static distressed states.
+Use ordinary layout for the offer and set the decorative impression as a separate graphic with `aria-hidden="true"`. A solid reading surface, a pale stock color, black ink and a saturated campaign color are one proposed set. Hard edges make a taped or interrupted panel legible at small scale. Mask a decorative layer if useful and preserve ordinary focus outlines. Let the illustration reflow or hide independently of the service choices.
 
 ## Typography / Fonts
 
-Use typewriter, monospaced, stencil, distressed display, label-maker, OCR, and rough editorial lettering. Avoid smooth geometric sans-serifs as the dominant voice unless they are visibly damaged or used as the hidden corporate scaffold beneath the grunge treatment.
+Use a plain, well-supported face for actions and equipment labels, with local system fallbacks. A bold condensed heading or constructed lettering can carry the campaign voice. Allow an ordinary wrap for a label such as “Complete board inspection and wheel replacement”. Keep the date and check-in time beside that label at enlarged text sizes.
 
 ## Cultural / Ethical Notes
 
-- **Context:** The style is commercialized subcultural grit. It can flatten anti-establishment signals into sellable “edge.”
-- **Use with care:** Preserve the appropriation tension instead of presenting the texture as neutral rebellion.
-- **Safer translation:** Pair roughness with explicit campaign context, not claims of authentic underground identity.
-- **Avoid:** romanticizing poverty/decay, using distress to obscure required information, or turning grunge culture into an anonymous texture pack.
+The named clients borrowed the visual language of alternative publications and music scenes. Name commissioned contributors where known and keep later revivals dated separately. A newly drawn mark can use the relationship between gesture and offer without reproducing a historic logo or press image.
 
 ## Anti-Patterns
 
-- Clean “edgy” branding with a single grunge font and no material distress.
-- Pure underground zine chaos with no commercial readability or campaign scaffold.
-- Luxury polish, smooth motion, glossy gradients, and pristine cards.
-- Distress that damages forms, labels, pricing, safety text, or primary actions.
+- An all-over noise layer that makes price or eligibility harder to read.
+- A generic worn font whose irregularity has no relation to the product, image or campaign.
+- Treating archival discoloration as proof of original ink color.
+- Requiring glitch or flicker based on still advertising evidence.

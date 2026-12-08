@@ -1,0 +1,1002 @@
+{
+  "media": [
+    {
+      "record_id": "cg-pepsi-can",
+      "artifact_id": "cg-pepsi-bottles",
+      "title": "Pepsi Bottles",
+      "creator": "David Carson (typography), Eric King (art director in Print), BBDO New York (agency), Pepsi-Cola (client)",
+      "source_url": "https://erickingideas.com/eric-king/1993/06/20/pepsi",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/57b615b8ff7c5005e5bb0c8f/1472254174186-Q93IAG590848IWQ5U059/image-asset.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "600 × 819 px full can ad, center and foot of can",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "palette",
+            "shape"
+          ],
+          "observation": "A crowded stream of first-person words rounds over the can shoulders and forms the strip between the colored sides. Particular words and the product call are picked out in red. A white margin keeps the can readable at a glance."
+        }
+      ],
+      "handling": "Eric King’s portfolio supplies independent artwork and photographs of the Print and Adweek coverage. UTS supplies the alternate Sweetapple reproduction. Pepsi marks belong to their respective owner. Reproduction photographers and specific permission terms unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1993 according to King’s portfolio, in trade press by February 1994",
+        "place": "New York, United States (agency)",
+        "medium": "Print campaign",
+        "edition": "Bottles campaign, several different executions counted as one commission",
+        "collection": "Eric King portfolio, with trade reproductions",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-pepsi-slim",
+      "artifact_id": "cg-pepsi-bottles",
+      "title": "Pepsi Bottles",
+      "creator": "David Carson (typography), Eric King (art director in Print), BBDO New York (agency), Pepsi-Cola (client)",
+      "source_url": "https://erickingideas.com/eric-king/1993/06/20/pepsi",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/57b615b8ff7c5005e5bb0c8f/1472254215491-S8WSVMX23Y8GO4LKRG8K/image-asset.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "600 × 818 px full slim bottle ad, neck and label",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape"
+          ],
+          "observation": "A tightly spaced neck of lettering widens to make room for the red-blue globe. The upper and lower product statements follow the shape while the background remains open."
+        }
+      ],
+      "handling": "Eric King’s portfolio supplies independent artwork and photographs of the Print and Adweek coverage. UTS supplies the alternate Sweetapple reproduction. Pepsi marks belong to their respective owner. Reproduction photographers and specific permission terms unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1993 according to King’s portfolio, in trade press by February 1994",
+        "place": "New York, United States (agency)",
+        "medium": "Print campaign",
+        "edition": "Bottles campaign, several different executions counted as one commission",
+        "collection": "Eric King portfolio, with trade reproductions",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-pepsi-can"
+    },
+    {
+      "record_id": "cg-pepsi-sport",
+      "artifact_id": "cg-pepsi-bottles",
+      "title": "Pepsi Bottles",
+      "creator": "David Carson (typography), Eric King (art director in Print), BBDO New York (agency), Pepsi-Cola (client)",
+      "source_url": "https://erickingideas.com/eric-king/1993/06/20/pepsi",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/57b615b8ff7c5005e5bb0c8f/1472254233023-RLH738Q5DC72WJWABYQH/image-asset.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "600 × 796 px full sport bottle ad, body and base",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "shape"
+          ],
+          "observation": "Mixed-case type frames a saturated rectangular brand band. A curved product line below the type body remains readable despite the typography above it."
+        }
+      ],
+      "handling": "Eric King’s portfolio supplies independent artwork and photographs of the Print and Adweek coverage. UTS supplies the alternate Sweetapple reproduction. Pepsi marks belong to their respective owner. Reproduction photographers and specific permission terms unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1993 according to King’s portfolio, in trade press by February 1994",
+        "place": "New York, United States (agency)",
+        "medium": "Print campaign",
+        "edition": "Bottles campaign, several different executions counted as one commission",
+        "collection": "Eric King portfolio, with trade reproductions",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-pepsi-can"
+    },
+    {
+      "record_id": "cg-pepsi-print",
+      "artifact_id": "cg-pepsi-bottles",
+      "title": "Pepsi Bottles",
+      "creator": "David Carson (typography), Eric King (art director in Print), BBDO New York (agency), Pepsi-Cola (client)",
+      "source_url": "https://erickingideas.com/eric-king/1993/06/20/pepsi",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/57b615b8ff7c5005e5bb0c8f/1472245730405-ZI7V80MNUANA2QP3XXXO/image-asset.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "680 × 850 px photograph, Print p. 102, four boxes",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "texture"
+          ],
+          "observation": "The trade republication includes the can and sports and slim bottle layouts. The paper and camera introduce a warmer cast than the stand-alone campaign images, while the letter-built silhouettes persist."
+        }
+      ],
+      "handling": "Eric King’s portfolio supplies independent artwork and photographs of the Print and Adweek coverage. UTS supplies the alternate Sweetapple reproduction. Pepsi marks belong to their respective owner. Reproduction photographers and specific permission terms unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1993 according to King’s portfolio, in trade press by February 1994",
+        "place": "New York, United States (agency)",
+        "medium": "Print campaign",
+        "edition": "Bottles campaign, several different executions counted as one commission",
+        "collection": "Eric King portfolio, with trade reproductions",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-pepsi-can"
+    },
+    {
+      "record_id": "cg-pepsi-adweek",
+      "artifact_id": "cg-pepsi-bottles",
+      "title": "Pepsi Bottles",
+      "creator": "David Carson (typography), Eric King (art director in Print), BBDO New York (agency), Pepsi-Cola (client)",
+      "source_url": "https://erickingideas.com/eric-king/1993/06/20/pepsi",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/57b615b8ff7c5005e5bb0c8f/1472245763392-G73PCLU6PFQ4B3UPX44E/image-asset.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "680 × 850 px photograph, Adweek Portfolio page, upper panel",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture"
+          ],
+          "observation": "The upper panel retains the loud red-blue brand band within a white ad, despite the warm, low-detail reproduction of the full trade page."
+        }
+      ],
+      "handling": "Eric King’s portfolio supplies independent artwork and photographs of the Print and Adweek coverage. UTS supplies the alternate Sweetapple reproduction. Pepsi marks belong to their respective owner. Reproduction photographers and specific permission terms unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1993 according to King’s portfolio, in trade press by February 1994",
+        "place": "New York, United States (agency)",
+        "medium": "Print campaign",
+        "edition": "Bottles campaign, several different executions counted as one commission",
+        "collection": "Eric King portfolio, with trade reproductions",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-pepsi-can"
+    },
+    {
+      "record_id": "cg-pepsi-uts",
+      "artifact_id": "cg-pepsi-bottles",
+      "title": "Pepsi Bottles",
+      "creator": "David Carson (typography), Eric King (art director in Print), BBDO New York (agency), Pepsi-Cola (client)",
+      "source_url": "https://opus.lib.uts.edu.au/rest/bitstreams/8b2153c2-9658-4378-a76c-c1e15fe9f737/retrieve#page=9",
+      "media_url": "https://opus.lib.uts.edu.au/rest/bitstreams/8b2153c2-9658-4378-a76c-c1e15fe9f737/retrieve#page=9",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "PDF p. 9 rendered at 1483 × 2100 px, figure 13 at lower right",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "palette"
+          ],
+          "observation": "The same can and slim bottle silhouettes survive in monochrome. The lack of color is a property of this reproduction."
+        }
+      ],
+      "handling": "Eric King’s portfolio supplies independent artwork and photographs of the Print and Adweek coverage. UTS supplies the alternate Sweetapple reproduction. Pepsi marks belong to their respective owner. Reproduction photographers and specific permission terms unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1993 according to King’s portfolio, in trade press by February 1994",
+        "place": "New York, United States (agency)",
+        "medium": "Print campaign",
+        "edition": "Bottles campaign, several different executions counted as one commission",
+        "collection": "Eric King portfolio, with trade reproductions",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-pepsi-can",
+      "media_item": "figure 13"
+    },
+    {
+      "record_id": "cg-nike-air-ncad",
+      "artifact_id": "cg-nike-air-challenge",
+      "title": "Nike Air Challenge Future",
+      "creator": "David Carson (ad design), Nike (client)",
+      "source_url": "https://thesis.ncad.ie/T2199_David%20Carson%20his%20audience%20and%20his%20design_NC00179590.pdf#page=30",
+      "media_url": "https://thesis.ncad.ie/T2199_David%20Carson%20his%20audience%20and%20his%20design_NC00179590.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "PDF p. 30, printed p. 15, picture 5 upper left at 2100 × 1489 px page render",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette"
+          ],
+          "observation": "Different sizes and cases overlap in the upper text mass. The pictured shoe occupies a quiet lower-left area with substantial empty paper to the right, and a small orange Nike Air block breaks the mass."
+        }
+      ],
+      "handling": "NCAD supplies the digitized thesis and UTS the Sweetapple alternate. Specific image rights and reproduction authors unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Mid-1990s. A teaching slide dates a handwritten agency version to 1994. The typeset ad’s issue and exact circulation date remain unknown",
+        "place": "United States (client)",
+        "medium": "Print ad reproduction",
+        "edition": "Typeset shoe and copy execution",
+        "collection": "Stephen MacDevitt, 1999 thesis, National College of Art and Design and University of Technology Sydney repository",
+        "sample_role": "period commission"
+      },
+      "media_item": "picture 5"
+    },
+    {
+      "record_id": "cg-nike-air-uts",
+      "artifact_id": "cg-nike-air-challenge",
+      "title": "Nike Air Challenge Future",
+      "creator": "David Carson (ad design), Nike (client)",
+      "source_url": "https://opus.lib.uts.edu.au/rest/bitstreams/8b2153c2-9658-4378-a76c-c1e15fe9f737/retrieve#page=9",
+      "media_url": "https://opus.lib.uts.edu.au/rest/bitstreams/8b2153c2-9658-4378-a76c-c1e15fe9f737/retrieve#page=9",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "PDF p. 9 at 1483 × 2100 px, figure 11, middle-right",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The overlap, logo and low-left shoe persist at smaller scale in gray. Orange visible in the NCAD version cannot be recovered from this scan."
+        }
+      ],
+      "handling": "NCAD supplies the digitized thesis and UTS the Sweetapple alternate. Specific image rights and reproduction authors unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Mid-1990s. A teaching slide dates a handwritten agency version to 1994. The typeset ad’s issue and exact circulation date remain unknown",
+        "place": "United States (client)",
+        "medium": "Print ad reproduction",
+        "edition": "Typeset shoe and copy execution",
+        "collection": "Stephen MacDevitt, 1999 thesis, National College of Art and Design and University of Technology Sydney repository",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-nike-air-ncad",
+      "media_item": "figure 11"
+    },
+    {
+      "record_id": "cg-nike-bounce-unlp",
+      "artifact_id": "cg-nike-bounce",
+      "title": "Nike Just Bounce It",
+      "creator": "David Carson (design attributed in Dalponte’s caption), Nike (client)",
+      "source_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/39706/Documento_completo.pdf?sequence=1#page=6",
+      "media_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/39706/Documento_completo.pdf?sequence=1#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "PDF p. 6, printed p. 66, figure 3 at 1445 × 2000 px page render",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "The main word switches from white to dark where it crosses the split image and field. Smaller words break into vertical directions. Shoe silhouettes and the swoosh still identify the commission."
+        }
+      ],
+      "handling": "Reproduction in Sofía Dalponte, Arte e Investigación 8. No original production file or reproduction credit located. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1996, as captioned",
+        "place": "United States (client). Argentina (article publisher)",
+        "medium": "Print advertising poster reproduction",
+        "edition": "Composition shown as figure 3",
+        "collection": "Universidad Nacional de La Plata, SEDICI",
+        "sample_role": "period commission"
+      },
+      "media_item": "figure 3"
+    },
+    {
+      "record_id": "cg-ray-ban-orbs-uts",
+      "artifact_id": "cg-ray-ban-orbs",
+      "title": "Ray-Ban Orbs",
+      "creator": "David Carson (advertisement), Ray-Ban (client)",
+      "source_url": "https://opus.lib.uts.edu.au/rest/bitstreams/8b2153c2-9658-4378-a76c-c1e15fe9f737/retrieve#page=9",
+      "media_url": "https://opus.lib.uts.edu.au/rest/bitstreams/8b2153c2-9658-4378-a76c-c1e15fe9f737/retrieve#page=9",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "PDF p. 9, figure 12 at upper right, 1483 × 2100 px page render",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "One conspicuous eyewear lens occupies the first letter’s place. The enlarged R, B and S overlap dark and light shapes, and a very small mark sits beneath the R. The deliberate construction remains visible in grayscale."
+        }
+      ],
+      "handling": "Kate Sweetapple article reproduces the ad. Original printing record, reproduction author and terms unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Undated in the inspected figure. Later dissertation dates the design to 2001. Product documented by 1996, but placement date remains unverified",
+        "place": "Client market unverified for this placement",
+        "medium": "Print ad reproduction",
+        "edition": "Orbs execution, figure 12",
+        "collection": "University of Technology Sydney repository",
+        "sample_role": "period commission"
+      },
+      "media_item": "figure 12"
+    },
+    {
+      "record_id": "cg-levis-l2-ncad",
+      "artifact_id": "cg-levis-l2",
+      "title": "Levi Strauss L2 packaging concept",
+      "creator": "David Carson (design), Mike Jurkovac (producer and concept collaborator), Levi Strauss (client)",
+      "source_url": "https://thesis.ncad.ie/T2199_David%20Carson%20his%20audience%20and%20his%20design_NC00179590.pdf#page=30",
+      "media_url": "https://thesis.ncad.ie/T2199_David%20Carson%20his%20audience%20and%20his%20design_NC00179590.pdf#page=30",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "PDF p. 30, printed p. 15, picture 6, 2100 × 1489 px page render",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "An orange L2 locks together a scuffed-looking lower frame and a large patch of white. Plain white BAGGY remains discrete on the dark panel at left alongside the other cut-out fit words."
+        }
+      ],
+      "handling": "NCAD supplies the thesis scan. Photographer and printing edition unverified. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Mid-1990s. Thesis cites a 1995 account of the work",
+        "place": "United States (client)",
+        "medium": "Packaging program, reproduced graphic",
+        "edition": "Picture 6 illustration of the L2 concept. Final retail edition unverified",
+        "collection": "Stephen MacDevitt, 1999 thesis, National College of Art and Design",
+        "sample_role": "period commission"
+      },
+      "media_item": "picture 6"
+    },
+    {
+      "record_id": "cg-slant-1-cover",
+      "artifact_id": "cg-slant-1",
+      "title": "Slant no. 1",
+      "creator": "Howard Brown (series art direction), Urban Outfitters (publisher). Cover artist unconfirmed",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/7f11fe9c600b722eec4e6ac990d68780.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 392 px archive photo, paper on right",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial"
+          ],
+          "observation": "A red print field embeds numbered writing instructions in large yellow script. The horizontal printed definition directly below it remains readable, even though the illustration crowds another register."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 1, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-slant-2-cover",
+      "artifact_id": "cg-slant-2",
+      "title": "Slant no. 2",
+      "creator": "Howard Brown (series art direction), Urban Outfitters (publisher). Cover artist unconfirmed",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/92af2a517ac27363073211dd38b3e824.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "690 × 459 px archive photo, paper on right",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A green script title sits across a slanted dark shape. A separate green strip aligned to the left page edge names the issue. The rust-red field shows filled grain, while the page margin carries separate paper discoloration."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 2, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-slant-3-cover",
+      "artifact_id": "cg-slant-3",
+      "title": "Slant no. 3",
+      "creator": "Gary Panter (cover), Howard Brown (series art direction), Urban Outfitters (publisher)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/d31510157dc731f1cc4ead769b063156.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 392 px archive photo, full cover",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial",
+            "shape"
+          ],
+          "observation": "The jagged heavy title caps a narrow illustrated street canyon. Distorted building edges and outlined lettering share the dark-blue linework, while red fills the space behind the display word."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 3, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-slant-3-chantry",
+      "artifact_id": "cg-slant-3",
+      "title": "Slant no. 3",
+      "creator": "Gary Panter (cover), Howard Brown (series art direction), Urban Outfitters (publisher)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant-part-2",
+      "media_url": "https://glaserarchives.org/uploads/post/bbea668b9ff4f0964f92e8aefca5a5a1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 392 px archive photo, printed right-hand interior, Chantry credited there",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "spatial",
+            "type"
+          ],
+          "observation": "A stippled figure and blocks of reversed lettering sit inside the dark right page. The visible gutter and outer paper are separate from the dense dots in the illustration. The facing page uses aligned columns and separate blocks."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 3, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-slant-3-cover"
+    },
+    {
+      "record_id": "cg-slant-3-smith",
+      "artifact_id": "cg-slant-3",
+      "title": "Slant no. 3",
+      "creator": "Gary Panter (cover), Howard Brown (series art direction), Urban Outfitters (publisher)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant-part-2",
+      "media_url": "https://glaserarchives.org/uploads/post/07c10c3a461d90e475d7a9d2c41d4ca1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "690 × 598 px archive crop, issue 3 collage",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Winston Smith’s collage layers very differently scaled and angled cutouts across a dense room, making a distinctly different interior from Panter’s cover."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 3, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-slant-3-cover"
+    },
+    {
+      "record_id": "cg-slant-3-dancey",
+      "artifact_id": "cg-slant-3",
+      "title": "Slant no. 3",
+      "creator": "Gary Panter (cover), Howard Brown (series art direction), Urban Outfitters (publisher)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant-part-2",
+      "media_url": "https://glaserarchives.org/uploads/post/83af83d28a646d0b25b4ba0d0f2fc6ea.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 392 px archive photo, issue 3 center spread",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Mark Dancey’s mirrored pink and yellow forms use the fold as an axis. The paper folds there, but the symmetry is designed into the print."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 3, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-slant-3-cover"
+    },
+    {
+      "record_id": "cg-slant-5-cover",
+      "artifact_id": "cg-slant-5",
+      "title": "Slant no. 5",
+      "creator": "M.K. Mabry (cover), Howard Brown (series art direction), Urban Outfitters (publisher)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/0017ac1a8b047428bc6b00401108b015.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 392 px archive photo, full cover",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type",
+            "palette"
+          ],
+          "observation": "Dark red and green borrowed fragments overlap at the center. The cover prints a large numeral at the top alongside a smaller issue label, while the visible folding and bent outer edge belong to the photographed object."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 5, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-slant-6-cover",
+      "artifact_id": "cg-slant-6",
+      "title": "Slant no. 6",
+      "creator": "Chip Kidd (cover), Howard Brown (series art direction), Urban Outfitters (publisher)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/b30cb9a0596e044b73720ff55be3bdf2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 392 px archive photo, full cover",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A large centered bottle-cap circle carries a short message through an abrupt horizontal tone change. A small boxed Slant name sits below. The simple composition makes an exception to the crowded covers."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 6, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-slant-9-cover",
+      "artifact_id": "cg-slant-9",
+      "title": "Slant no. 9",
+      "creator": "David Mazzucchelli (cover), Howard Brown (series art direction), Urban Outfitters (publisher)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/549f9d04c2ec4a50976f6c56922aafce.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 392 px archive photo, full cover",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The dark blue-violet field and bright orange-yellow outline are vivid. Small Latin letters share the top row with graphic Japanese characters in circles. A continuous horizontal fold crosses both the picture and background."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "1995–1997 documented run. Issue date unverified",
+        "place": "United States (publisher)",
+        "medium": "Promotional tabloid",
+        "edition": "Issue no. 9, the cover and any inspected interiors grouped as one issue",
+        "collection": "Milton Glaser Design Study Center and Archives, SVA",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-smp-red-poster",
+      "artifact_id": "cg-smp-disturbing",
+      "title": "SMP Disturbing the Peace",
+      "creator": "Percept (agency and design), SMP (client)",
+      "source_url": "https://percept.com.au/work/communication/smp/",
+      "media_url": "https://percept.com.au/wp/wp-content/uploads/2016/05/smp-b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1920 × 800 px, published perspective view of pink-red layout",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "palette",
+            "texture"
+          ],
+          "observation": "A sharp SMP mark anchors the lower-left picture edge. Echoes of the campaign words cross the photographed concrete, while the red outlined title sits at the other corner. The roll casts a shadow onto the presentation backdrop."
+        }
+      ],
+      "handling": "Percept portfolio render and campaign reproduction. Published photography and print processes unverified. The colored display behind the images belongs to the case study. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Percept dates the relationship to the 1990s and 2000s. Exact campaign season unknown",
+        "place": "Sydney, Australia (agency)",
+        "medium": "Press and poster campaign",
+        "edition": "Two campaign treatments sharing the same title grouped together",
+        "collection": "Percept portfolio",
+        "sample_role": "period commission"
+      }
+    },
+    {
+      "record_id": "cg-smp-surf-spread",
+      "artifact_id": "cg-smp-disturbing",
+      "title": "SMP Disturbing the Peace",
+      "creator": "Percept (agency and design), SMP (client)",
+      "source_url": "https://percept.com.au/work/communication/smp/",
+      "media_url": "https://percept.com.au/wp/wp-content/uploads/2016/05/smp-d.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "1920 × 800 px, published view of open print spread",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "texture"
+          ],
+          "observation": "Print-facing dark horizontal streaks frame a different picture and the red title. Bold SMP lockups remain distinct even where the depicted surf overlaps typographic edges."
+        }
+      ],
+      "handling": "Percept portfolio render and campaign reproduction. Published photography and print processes unverified. The colored display behind the images belongs to the case study. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Percept dates the relationship to the 1990s and 2000s. Exact campaign season unknown",
+        "place": "Sydney, Australia (agency)",
+        "medium": "Press and poster campaign",
+        "edition": "Two campaign treatments sharing the same title grouped together",
+        "collection": "Percept portfolio",
+        "sample_role": "period commission"
+      },
+      "duplicate_of": "cg-smp-red-poster"
+    },
+    {
+      "record_id": "cg-blur-trocadero-sva",
+      "artifact_id": "cg-blur-trocadero",
+      "title": "Blur at the Trocadero",
+      "creator": "Mike Calkins (poster designer and Urban Outfitters assistant art director), Trocadero (presenter)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/2a39f936bda46d99e1ddd3188706d0ab.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 439 px shared image, left poster",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A coarse black loop crosses a green area and the venue line. Date, all-ages notice and price stay on the pale band and dark price shape. It can work as a gig poster independently of its retail circulation."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Mid-1990s",
+        "place": "Philadelphia, United States",
+        "medium": "Concert poster sold by Urban Outfitters",
+        "edition": "Left object in the archive comparison",
+        "collection": "SVA Archives",
+        "sample_role": "contemporary boundary comparison"
+      },
+      "media_item": "Blur left poster"
+    },
+    {
+      "record_id": "cg-sebadoh-trocadero-sva",
+      "artifact_id": "cg-sebadoh-trocadero",
+      "title": "Sebadoh at the Trocadero",
+      "creator": "Howard Brown (poster designer and Urban Outfitters art director), Trocadero (presenter)",
+      "source_url": "https://glaserarchives.org/post/urban-outfitters-slant",
+      "media_url": "https://glaserarchives.org/uploads/post/2a39f936bda46d99e1ddd3188706d0ab.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "590 × 439 px shared image, right poster",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "palette"
+          ],
+          "observation": "Orange and white letters flank a flat black hand and an intact venue line. The date sits beside the hand. The print has a sharp-edged palette and its main subject is the band and gig."
+        }
+      ],
+      "handling": "SVA Archives, Design Study Collection: David Mazzucchelli, reproduction. The archive’s footer reserves the respective owners’ rights. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Mid-1990s",
+        "place": "Philadelphia, United States",
+        "medium": "Concert poster sold by Urban Outfitters",
+        "edition": "Right object in the archive comparison",
+        "collection": "SVA Archives",
+        "sample_role": "contemporary boundary comparison"
+      },
+      "media_item": "Sebadoh right poster"
+    },
+    {
+      "record_id": "cg-purge-pdf",
+      "artifact_id": "cg-purge",
+      "title": "PURGE identity",
+      "creator": "Jay Liu (design), PURGE Pte Ltd (client)",
+      "source_url": "https://www.adjaycent.work/agency/",
+      "media_url": "https://www.adjaycent.work/articles/BrandNew-200919.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "PDF p. 1, 1261 × 1500 px page render, central stationery photograph",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Peeled and torn edges cast shadows, while words marking the demolition services and the company name sit in clear pockets beside the damage."
+        }
+      ],
+      "handling": "The source credits Jay Liu. Brand New account as reproduced by House of Adjaycent. Image photographer and display permission unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "2019, dated trade account and agency award",
+        "place": "Singapore",
+        "medium": "Corporate identity, printed stationery",
+        "edition": "One collateral system",
+        "collection": "Brand New reprint hosted by House of Adjaycent",
+        "sample_role": "later reference"
+      }
+    },
+    {
+      "record_id": "cg-gotcha-cover",
+      "artifact_id": "cg-gotcha-relaunch",
+      "title": "Gotcha relaunch identity",
+      "creator": "Anthony D. Carrillo (creative strategy and art direction), Gotcha (client)",
+      "source_url": "https://www.anthonydcarrillo.com/gotcha-brand-identity/",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/52eb1bb5e4b0fd67cc51fd3a/1586571275303-6PJCXUYRLUB726PRGRO1/Gotcha_STYLEGUIDE_Page_01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "2500 × 1618 px source, cover and identity lockup",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type",
+            "spatial"
+          ],
+          "observation": "A solid black wordmark and brand emblem sit over a magenta-yellow image with coarse tonal breakup. The lockup has clear edges even where the surf field looks degraded."
+        }
+      ],
+      "handling": "Carrillo’s published brand-guide images. Image contributors and separate display and reuse rights unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Contemporary relaunch. The portfolio images were posted by 2020 based on media metadata. Exact edition rollout unconfirmed",
+        "place": "United States (heritage surf client)",
+        "medium": "Digital identity guide",
+        "edition": "Cover and page 7 from the same guide",
+        "collection": "Anthony D. Carrillo portfolio",
+        "sample_role": "later reference"
+      }
+    },
+    {
+      "record_id": "cg-gotcha-brand-page",
+      "artifact_id": "cg-gotcha-relaunch",
+      "title": "Gotcha relaunch identity",
+      "creator": "Anthony D. Carrillo (creative strategy and art direction), Gotcha (client)",
+      "source_url": "https://www.anthonydcarrillo.com/gotcha-brand-identity/",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/52eb1bb5e4b0fd67cc51fd3a/1586571286535-MBG25DIFJWPEWLU05AQ5/Gotcha_STYLEGUIDE_Page_07.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "resolution": "2500 × 1618 px source, p. 7, explanatory text and swatches",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The guide describes a deliberately glitched-out style beside a sequence of precise geometric stripes and a liquid green sample. Body and title have separate readable areas."
+        }
+      ],
+      "handling": "Carrillo’s published brand-guide images. Image contributors and separate display and reuse rights unconfirmed. Rights checked 2026-12-08. Link and analyze only. Display, cropping, download delivery and production reuse uncleared.",
+      "context": {
+        "date": "Contemporary relaunch. The portfolio images were posted by 2020 based on media metadata. Exact edition rollout unconfirmed",
+        "place": "United States (heritage surf client)",
+        "medium": "Digital identity guide",
+        "edition": "Cover and page 7 from the same guide",
+        "collection": "Anthony D. Carrillo portfolio",
+        "sample_role": "later reference"
+      },
+      "duplicate_of": "cg-gotcha-cover"
+    }
+  ]
+}
