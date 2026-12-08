@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tool Sharpening Workshop · West Branch Tool Library</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5e8cf;
+      --ink: #152b2b;
+      --rust: #9d351f;
+      --ochre: #dfaa44;
+      font: 100%/1.5 system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 70rem; margin-inline: auto; }
+    .identity, .poster, .visit { padding-inline: clamp(1rem, 5vw, 3.5rem); }
+    .identity {
+      margin: 0;
+      padding-block: .75rem;
+      border-bottom: .1875rem solid var(--ink);
+      font-weight: 800;
+    }
+    .poster {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: center;
+      gap: 1.5rem;
+      padding-block: clamp(1.5rem, 4vw, 3.5rem);
+    }
+    .poster p { max-width: 36ch; }
+    .category { margin: 0; color: var(--rust); font-weight: 800; }
+    h1, h2 { line-height: 1.07; overflow-wrap: anywhere; }
+    h1 {
+      margin: .2em 0;
+      font: 900 clamp(2rem, 1.65rem + 4vw, 4.75rem)/1.04 Georgia, serif;
+      letter-spacing: -.035em;
+    }
+    h2 { margin: 0 0 .85rem; font: 900 1.75rem/1.12 Georgia, serif; }
+    .tool {
+      isolation: isolate;
+      position: relative;
+      margin: 0;
+      min-height: 12rem;
+      aspect-ratio: 1.1;
+      background: var(--ochre);
+      overflow: hidden;
+    }
+    .tool::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--rust);
+      clip-path: polygon(0 72%, 100% 53%, 100% 100%, 0 100%);
+    }
+    .plane, .blade, .shaving { position: absolute; display: block; }
+    .plane {
+      inset: 30% 8% 18%;
+      background: var(--ink);
+      clip-path: polygon(0 71%, 53% 53%, 57% 40%, 70% 30%, 63% 0, 83% 4%, 91% 20%, 86% 40%, 95% 44%, 100% 57%, 98% 65%, 4% 100%);
+    }
+    .blade {
+      inset: 32% 36% 31% 44%;
+      background: var(--paper);
+      clip-path: polygon(0 20%, 24% 0, 97% 71%, 65% 100%);
+    }
+    .shaving {
+      inset: 12% 48% 55% 20%;
+      border: .5rem solid transparent;
+      border-top-color: var(--paper);
+      border-left-color: var(--paper);
+      border-radius: 60% 40% 40% 55%;
+      transform: rotate(-12deg);
+    }
+    .visit { border-top: .1875rem solid currentColor; padding-block: 1.5rem 3rem; }
+    .where { margin: 0 0 1.5rem; }
+    details { border-top: 1px solid currentColor; }
+    details:last-of-type { border-bottom: 1px solid currentColor; }
+    summary { padding: .75rem .2rem; cursor: pointer; font-weight: 750; }
+    summary:focus-visible { outline: .1875rem solid var(--rust); outline-offset: .18rem; }
+    details p { margin: 0 0 1rem 1.25rem; max-width: 62ch; }
+    .availability { color: var(--rust); white-space: nowrap; }
+    .credit { margin: 1.5rem 0 0; }
+    @media (max-width: 38rem) {
+      .poster { grid-template-columns: 1fr; }
+      .tool { min-height: 6rem; aspect-ratio: 2.3; }
+    }
+    @media (max-width: 24rem) {
+      h1 { font-size: max(1.25rem, 11vw); hyphens: auto; }
+    }
+    @media (forced-colors: active), print {
+      .tool { display: none; }
+      .poster { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <p class="identity">West Branch Tool Library</p>
+  <header class="poster">
+    <div>
+      <p class="category">Free community workshop</p>
+      <h1>Tool Sharpening Workshop</h1>
+      <p>Bring a dull hand tool or use one of ours. We’ll provide the bench, supplies and guidance.</p>
+    </div>
+    <div class="tool" data-art aria-hidden="true">
+      <span class="plane"></span><span class="blade"></span><span class="shaving"></span>
+    </div>
+  </header>
+  <section class="visit" aria-labelledby="visit-heading">
+    <h2 id="visit-heading">Plan your visit</h2>
+    <p class="where">Workshop room, 18 Linden Street. Step-free entrance on Linden Street. Free to attend.</p>
+    <details>
+      <summary><time datetime="2027-05-08T10:00">Saturday, May 8 at 10 a.m.</time> · <span class="availability">Full</span></summary>
+      <p>This session is full. The May 15 drop-in session is open.</p>
+    </details>
+    <details>
+      <summary><time datetime="2027-05-15T14:00">Saturday, May 15 at 2 p.m.</time> · <span class="availability">Drop in</span></summary>
+      <p>No registration needed. Bring one clean hand tool or practice on a library tool. Allow 45 minutes.</p>
+    </details>
+    <p class="credit">Design study for a fictional tool library.</p>
+  </section>
+</main>
+</body>
+</html>
