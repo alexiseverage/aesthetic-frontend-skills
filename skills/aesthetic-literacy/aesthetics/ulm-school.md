@@ -5,7 +5,7 @@ family: "historical-design-movements"
 era: "1953–1968 (postwar systems-design legacy)"
 aliases: ["HfG Ulm", "Ulm School of Design", "Hochschule für Gestaltung Ulm"]
 status: "canonical"
-evidence_level: "limited"
+evidence_level: "standard"
 related: ["die-neue-typographie", "swiss-international"]
 subsets: []
 ---
@@ -30,7 +30,7 @@ Origin context: Founded in 1953 by Inge Aicher-Scholl, Otl Aicher, and Max Bill,
 
 **Shape**: rectilinear modules, circles and rounded capsules only when tied to product controls or pictograms; visible alignments, measured intervals, repeatable units.
 
-**Motion**: system feedback: measured transitions, state changes, sequencing, and process diagrams; avoid expressive bounce or decorative kinetic flourish.
+**Motion**: Use labeled state changes and stable sequencing. Timing is a frontend adaptation. The period record here shows diagrams, objects and installations.
 
 **Spatial**: strict grid systems, generous margins around functional clusters, diagrammatic hierarchy, numbered flows, and modular panels that imply a larger operating system.
 
@@ -41,7 +41,7 @@ Origin context: Founded in 1953 by Inge Aicher-Scholl, Otl Aicher, and Max Bill,
 **Non-negotiables**:
 
 - systems-method grid.
-- restrained neutral palette with signal accents.
+- labeled color roles, with contrast wherever color carries information.
 - humanist functional typography.
 - visible method/diagram logic.
 
@@ -60,7 +60,7 @@ Bauhaus supplies the earlier workshop-modernist foundation; swiss-international 
 
 ## Frontend / UI Guidance
 
-Works for design systems, civic dashboards, product documentation, technical onboarding, audit trails, and data-heavy tools. Include measured grids, pictograms, signal accents, and method notes. Avoid luxury minimalism, empty white boxes, pseudo-Braun nostalgia without information purpose, or “cold German efficiency” caricature.
+For an equipment inspection, give every station the same labeled fields: **Inspection**, **Result** and **Next step**. Keep the decision rule beside its result. In a narrow view, repeat field labels with each station, and make the ready and stopped states readable without color or pictograms. The visible method should explain the task the grid supports.
 
 ## CSS Translation
 
@@ -68,7 +68,7 @@ Works for design systems, civic dashboards, product documentation, technical onb
 - Surfaces and borders should translate the texture dimension: matte paper, enamel, brushed metal, transparent plastic, diagram ink, calibration marks; surfaces stay low-noise so measurement and structure read first.
 - Shape language should follow the source geometry: rectilinear modules, circles and rounded capsules only when tied to product controls or pictograms; visible alignments, measured intervals, repeatable units.
 - Layout should preserve the spatial convention before adding ornament: strict grid systems, generous margins around functional clusters, diagrammatic hierarchy, numbered flows, and modular panels that imply a larger operating system.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: system feedback: measured transitions, state changes, sequencing, and process diagrams; avoid expressive bounce or decorative kinetic flourish.
+- Keep state changes legible without motion. Use an optional short transition only where it helps point to the changed result.
 
 ## Typography / Fonts
 

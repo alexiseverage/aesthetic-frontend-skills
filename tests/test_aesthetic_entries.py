@@ -414,7 +414,7 @@ def test_lotto_realistic_scratchoff_guidance_is_specific():
 
 def test_wave_1_zero_image_profiles_do_not_label_text_sources_as_image_descriptions():
     wave_1_slugs = [
-        "ulm-school",
+        "xlyk",
     ]
     for slug in wave_1_slugs:
         path = REPO_ROOT / "knowledge" / "aesthetics" / f"{slug}.md"
