@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patch Day · Bank Street Skate Supply</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --stock: #f4eddb;
+      --ink: #211a18;
+      --red: #942b24;
+      --yellow: #efd853;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--stock); color: var(--ink); }
+    main { max-inline-size: 66rem; margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
+    h1, h2, p { margin: 0; }
+    p + p { margin-block-start: .5rem; }
+
+    .campaign {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 1rem;
+      border-block-start: .35rem solid var(--ink);
+      border-block-end: .15rem solid var(--ink);
+      padding-block: 1rem;
+    }
+
+    .campaign-copy { min-inline-size: 0; }
+    .sponsor { color: var(--red); font-weight: 750; }
+
+    h1 {
+      margin-block: .2em;
+      font-family: Impact, "Arial Narrow", system-ui, sans-serif;
+      font-size: clamp(3rem, 10vw, 7rem);
+      font-weight: 900;
+      line-height: .92;
+      text-transform: uppercase;
+      overflow-wrap: anywhere;
+    }
+
+    .impression {
+      position: relative;
+      background: var(--yellow);
+      aspect-ratio: 4 / 3;
+      min-inline-size: 0;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .impression::before,
+    .impression::after {
+      position: absolute;
+      content: "";
+      inset: 10% 21% 12%;
+      border: clamp(.45rem, 1.6vw, 1.15rem) solid var(--red);
+      border-radius: 50%;
+      box-shadow: -.2rem .11rem 0 .1rem var(--ink) inset;
+      transform: skew(-10deg) rotate(-12deg);
+      clip-path: polygon(0 0, 100% 0, 100% 32%, 93% 40%, 91% 38%, 83% 43%, 61% 47%, 29% 51%, 9% 58%, 8% 56%, 0 60%);
+    }
+
+    .impression::after {
+      inset: 12% 24% 10% 18%;
+      clip-path: polygon(0 64%, 8% 60%, 10% 62%, 26% 57%, 39% 56%, 80% 46%, 89% 44%, 88% 46%, 100% 42%, 100% 100%, 0 100%);
+    }
+
+    section { max-inline-size: 44rem; margin-block-start: 1.5rem; }
+    h2 { font-size: clamp(1.35rem, 4vw, 2rem); line-height: 1.1; }
+    .instructions { margin-block: .5rem .8rem; }
+
+    details {
+      background: #fffaf0;
+      border-block-start: 1px solid var(--ink);
+      border-inline-start: .35rem solid var(--red);
+    }
+
+    details:last-child { border-block-end: 1px solid var(--ink); }
+    summary { padding: .6rem .8rem; font-weight: 750; cursor: pointer; overflow-wrap: anywhere; }
+    summary:focus-visible { outline: .12rem solid currentColor; outline-offset: -.15rem; }
+    details[open] summary { background: var(--yellow); }
+    .service { padding: .6rem .8rem .9rem; overflow-wrap: anywhere; }
+
+    @media (max-width: 42em) {
+      .campaign { grid-template-columns: minmax(0, 1fr); }
+      .impression { inline-size: min(100%, 18rem); }
+    }
+
+    @media (forced-colors: active) {
+      .impression { display: none; }
+    }
+
+    @media print {
+      .impression { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="campaign">
+      <div class="campaign-copy">
+        <p class="sponsor">Presented by Bank Street Skate Supply</p>
+        <h1>Patch Day</h1>
+        <p>Community skate repair · Saturday, May 15</p>
+      </div>
+      <div class="impression" aria-hidden="true"></div>
+    </header>
+
+    <section aria-labelledby="drop-offs">
+      <h2 id="drop-offs">Find your drop-off</h2>
+      <p class="instructions">Choose a service to see what to bring and where to check in.</p>
+
+      <details name="repair-slot">
+        <summary>Wheel handoff · 10:00 a.m.</summary>
+        <div class="service">
+          <p><strong>Loose wheels only.</strong> Bring your tagged wheel bag.</p>
+          <p>Counter entrance, 16 Bank Street.</p>
+        </div>
+      </details>
+
+      <details name="repair-slot">
+        <summary>Complete board inspection and wheel replacement · 11:30 a.m.</summary>
+        <div class="service">
+          <p><strong>Complete boards accepted.</strong> Bring your assembled board to check in.</p>
+          <p>North ramp entrance, 18 Bank Street.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
