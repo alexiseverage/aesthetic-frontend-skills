@@ -1,0 +1,1280 @@
+{
+  "media": [
+    {
+      "record_id": "city-kitty-01",
+      "artifact_id": "city-kitty",
+      "title": "City Kitty on a postal label",
+      "creator": "City Kitty, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "NYC Lower East Side; published July 2023",
+      "medium_or_process": "USPS Label 228, artwork medium unconfirmed",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/city-kitty-sticker-nyc.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Single square-cut label on exposed gray support. Bright cat and tongue remain one unit even where the tongue crosses the stock blue-and-red mailing header; trim is unchanged."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 933
+      }
+    },
+    {
+      "record_id": "alex-itin-01",
+      "artifact_id": "alex-itin",
+      "title": "Alex Itin face on a layered surface",
+      "creator": "Alex Itin, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "NYC Lower East Side; published July 2023",
+      "medium_or_process": "Artist sticker over printed scraps; exact stock unknown",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/alex-itin-sticker-art-face.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The soft-corner face card interrupts the larger, torn black lettering beneath it. Red and blue painted-looking strokes within the card are not separate sticker edges."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 921
+      }
+    },
+    {
+      "record_id": "katsu-01",
+      "artifact_id": "katsu",
+      "title": "Katsu gold-framed sticker",
+      "creator": "Katsu, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "NYC SoHo; July 2023",
+      "medium_or_process": "Sticker with gold-colored frame; finish unconfirmed",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/katsu-sticker-artjpg.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A continuous gold-colored rounded-rectangle edge is distinct from the inner black skull-like letterform. Torn white shapes and pink marks remain visible around the sticker."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 538
+      }
+    },
+    {
+      "record_id": "inner-demons-rwk-01",
+      "artifact_id": "inner-demons-rwk",
+      "title": "Inner Demons × Chris RWK name tag",
+      "creator": "Inner Demons and Chris RWK, collaborating artists; Lois Stavsky, photographer",
+      "documented_context": "NYC Lower East Side; June or July 2023",
+      "medium_or_process": "One rectangular adhesive name-tag design, printing technique unconfirmed",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/Inner-demons-and-ChrisRWK-sticker-art.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two different character contours cross the yellow stripe and touch the same rectangular trim. Both artists sign the lower black margin; distinct voices are visible without a second physical label. The whole unit sits over older gray and black marks."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 619
+      }
+    },
+    {
+      "record_id": "rae-01",
+      "artifact_id": "rae",
+      "title": "RAE BK translucent face",
+      "creator": "RAE BK, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "NYC SoHo; July 2023",
+      "medium_or_process": "Translucent sticker paper per caption",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/rae-sticker-art-nyc.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape"
+          ],
+          "observation": "White line and small lettering sit on a translucent field through which rough dark support shows. Rectangular backing is faint and fractured, an exception to the bright white halo."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 873
+      }
+    },
+    {
+      "record_id": "reader-01",
+      "artifact_id": "reader",
+      "title": "Reader lettering on a curved support",
+      "creator": "Reader, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "Gowanus, Brooklyn; June or July 2023",
+      "medium_or_process": "Type-led sticker on cylindrical surface; printing technique unconfirmed",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/read-sticker-art-nyc.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Orange and black bands and size-jumping white display type meet a single warped rectangle following the curved support. Neighboring decals are not needed for the message to read."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 713
+      }
+    },
+    {
+      "record_id": "suckybat-01",
+      "artifact_id": "suckybat",
+      "title": "Suckybat bordered sticker",
+      "creator": "Suckybat, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "Chelsea, NYC; published July 2023",
+      "medium_or_process": "Sticker, paint and paper on painted support; stock unconfirmed",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/sucky-bat-sticker-art-chelsea-nyc.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An orange-bordered white label is legible beside a torn older red circle and continuous white marks. Lower diagonal crease changes the material but not its rectangular identity."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 701
+      }
+    },
+    {
+      "record_id": "south-01",
+      "artifact_id": "south",
+      "title": "South LNE lettering and older fragment",
+      "creator": "South of LNE, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "Inwood, NYC; published July 2023",
+      "medium_or_process": "Sticker with other labels and marks; exact materials unknown",
+      "publisher": "Street Art NYC, NYC Sticker Art Part VI",
+      "source_url": "https://streetartnyc.org/blog/2023/07/06/nyc-sticker-art-part-vi-city-kitty-alex-itin-katsu-inner-demons-with-chris-rwk-rae-bk-reader-suckybat-and-south-lne/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2023/07/south-nsticker-art-yc.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Clean red outline and yellow bubble lettering stay together on one black rectangle. A ragged, mostly black-and-white local podcast fragment just above retains a different edge and type rhythm."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 560
+      }
+    },
+    {
+      "record_id": "yellow-question-01",
+      "artifact_id": "yellow-question",
+      "title": "My Life in Yellow pole greeting",
+      "creator": "My Life in Yellow, sticker maker; Ana Candelaria, photographer",
+      "documented_context": "NYC; published March 2020",
+      "medium_or_process": "Handwritten-looking lettering within yellow label; ink and stock unknown",
+      "publisher": "Street Art NYC, interview with My Life in Yellow",
+      "source_url": "https://streetartnyc.org/blog/2020/03/19/speaking-with-nyc-based-multidisciplinary-artist-my-life-in-yellow/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2020/03/ana-candelaria-photography-my-life-in-yellow-sticker-e1584587514446.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A bright yellow rectangle remains readable between black-and-white labels. The right edge has a pale break and upright crease while weathering and scrap residue remain local to the pole."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 660,
+        "height": 660
+      }
+    },
+    {
+      "record_id": "yellow-bowery-01",
+      "artifact_id": "yellow-bowery",
+      "title": "My Life in Yellow Bowery sticker",
+      "creator": "My Life in Yellow, sticker maker; Lois Stavsky, photographer",
+      "documented_context": "Bowery, NYC; published March 2020",
+      "medium_or_process": "Yellow sticker against coarse stone; stock unknown",
+      "publisher": "Street Art NYC, interview with My Life in Yellow",
+      "source_url": "https://streetartnyc.org/blog/2020/03/19/speaking-with-nyc-based-multidisciplinary-artist-my-life-in-yellow/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2020/03/my-life-in-yellow-Bowery-sticker.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Script of a different message wraps across a patchy yellow rectangle alone on rough gray stone; exposed host texture exceeds the area of artwork visible here."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 660,
+        "height": 737
+      }
+    },
+    {
+      "record_id": "urban-nation-01",
+      "artifact_id": "urban-nation",
+      "title": "Urban Nation replacement visitor board",
+      "creator": "Visitors and mailed contributors, sticker makers; BSA, co-curator; Jaime Rojo, photographer",
+      "documented_context": "Urban Nation museum, Berlin; April 2022",
+      "medium_or_process": "Accumulating sticker board; mixed stocks not individually identified",
+      "publisher": "Brooklyn Street Art, Berlin Diary",
+      "source_url": "https://www.brooklynstreetart.com/2022/04/30/berlin-diary-day-5-bsa-hits-the-sticker-wall-to-say-farewell-to-martha-cooper-taking-pictures-at-un-museum/",
+      "media_url": "https://www.brooklynstreetart.com/theblog/wp-content/uploads/2022/04/brooklyn-street-art-bsa-sticker-jaime-rojo-urban-nation-berlin-04-29-22-web-1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Top blue angular mark, thin red contour, red name tag, round marks and small white slips occupy the same light board. Broad gaps remain; two confined overlaps near the red name label make the layering locally legible."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 900,
+        "height": 1200
+      }
+    },
+    {
+      "record_id": "urban-nation-02",
+      "artifact_id": "urban-nation",
+      "title": "Urban Nation replacement visitor board, detail",
+      "creator": "Visitors and mailed contributors, sticker makers; BSA, co-curator; Steven P. Harrington, photographer",
+      "documented_context": "Urban Nation museum, Berlin; April 2022",
+      "medium_or_process": "Accumulating sticker board; mixed stocks not individually identified",
+      "publisher": "Brooklyn Street Art, Berlin Diary",
+      "source_url": "https://www.brooklynstreetart.com/2022/04/30/berlin-diary-day-5-bsa-hits-the-sticker-wall-to-say-farewell-to-martha-cooper-taking-pictures-at-un-museum/",
+      "media_url": "https://www.brooklynstreetart.com/theblog/wp-content/uploads/2022/04/brooklyn-street-art-bsa-sticker-steven-p-harrington-urban-nation-berlin-04-29-22-web-2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Matching red name label, pink angular rectangle and purple crowned die cut identify the same board. The red rectangle crosses only the bottom-left tip of a translucent black-lettered neighbor; broad open substrate remains."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 900,
+        "height": 675
+      },
+      "duplicate_of": "urban-nation-01"
+    },
+    {
+      "record_id": "fridge-three-01",
+      "artifact_id": "fridge-three",
+      "title": "DC Street Sticker EXPO 3.0 wall",
+      "creator": "iwillnot, curator; participating makers; Tara Murray, photographer",
+      "documented_context": "The Fridge, Washington DC; December 2016",
+      "medium_or_process": "Community gallery sticker collage",
+      "publisher": "Street Art NYC, DC Street Sticker EXPO 3.0",
+      "source_url": "https://streetartnyc.org/blog/2016/12/21/iwillnot-on-the-dc-street-sticker-expo-3-0-at-the-fridgedc/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2016/12/sticker-collage-fridge-dc.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A tall saturated shape bridges many mostly small black-and-white tiles. Upper red diamond cuts across underlying lettering. Repeated small marks fill intervals rather than setting a uniform grid."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 720,
+        "height": 597
+      }
+    },
+    {
+      "record_id": "fridge-later-01",
+      "artifact_id": "fridge-later",
+      "title": "The Fridge wall in iwillnot’s retrospective",
+      "creator": "iwillnot, curator; submitting makers; image courtesy iwillnot",
+      "documented_context": "The Fridge, Washington DC; image published 2022; event edition not identified in caption",
+      "medium_or_process": "Gallery installation from contributions; exact stocks unconfirmed",
+      "publisher": "Street Art NYC, iwillnot interview",
+      "source_url": "https://streetartnyc.org/blog/2022/09/06/speaking-with-dc-based-iwillnot-on-his-famed-street-sticker-expos-hugely-popular-books-and-more/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2022/09/sticker-expo-at-fridge.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Dense black-and-white matter takes most of the visible wall, interrupted by small colored badges and larger letter groups. Individual work boundaries remain discernible, despite near-continuous coverage."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 695
+      }
+    },
+    {
+      "record_id": "zimbro-01",
+      "artifact_id": "zimbro",
+      "title": "iwillnot × Mr. Zimbro sticker face collage",
+      "creator": "iwillnot and Mr. Zimbro, collaborators; photograph courtesy iwillnot",
+      "documented_context": "DC scene; place of making unconfirmed; published 2022",
+      "medium_or_process": "Sticker-collage portrait, installation location unconfirmed",
+      "publisher": "Street Art NYC, iwillnot interview",
+      "source_url": "https://streetartnyc.org/blog/2022/09/06/speaking-with-dc-based-iwillnot-on-his-famed-street-sticker-expos-hugely-popular-books-and-more/",
+      "media_url": "https://streetartnyc.org/wp-content/uploads/2022/09/sticker-collabo-mr-zimbro.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Individual yellow, black, pink and red logos at close range build the dark eyes and nose of a single large face at distance, an intentionally planned exception to anonymous accumulation."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 700,
+        "height": 692
+      }
+    },
+    {
+      "record_id": "cooper-stain-01",
+      "artifact_id": "cooper-stain",
+      "title": "Chris Stain and NohJColey adjacent work",
+      "creator": "Chris Stain and NohJColey, makers per BSA; Martha Cooper, photographer",
+      "documented_context": "Published in Going Postal and featured by BSA in 2010; location/date of exposure unconfirmed",
+      "medium_or_process": "Postal label and surrounding graphic on fixed substrate",
+      "publisher": "Brooklyn Street Art, Going Postal archive (dated posts)",
+      "source_url": "https://www.brooklynstreetart.com/tag/going-postal/",
+      "media_url": "https://www.brooklynstreetart.com/theblog/wp-content/uploads/2010/11/Brooklyn-Street-Art-WEB-Martha-Cooper-Chris-Stain.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The blue postal margin remains visible at the right of a tinted portrait. Its upright rectangle interrupts a much larger torn white architectural field with black imagery at left."
+        }
+      ],
+      "handling": "Martha Cooper holds the stated photo copyright; underlying work rights are separate. Link and analyze only; display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 609,
+        "height": 447
+      }
+    },
+    {
+      "record_id": "dwell-one-unit-01",
+      "artifact_id": "dwell-one-unit",
+      "title": "Dwell and One Unit postal-label collage",
+      "creator": "Dwell and One Unit, collaborating artists; Steven P. Harrington, reproduction credited by BSA",
+      "documented_context": "Ad Hoc Art, Brooklyn; February 2009",
+      "medium_or_process": "Wood-patterned shelf-lining vinyl on USPS Label 228, documented by BSA",
+      "publisher": "Brooklyn Street Art, Going Postal archive (dated posts)",
+      "source_url": "https://www.brooklynstreetart.com/tag/going-postal/",
+      "media_url": "https://www.brooklynstreetart.com/theblog/wp-content/uploads/2009/02/brooklynstreetart_going_postal_dwelloneunit.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The wood-grain hat projects past the blue-and-white postal rectangle while a continuous green ground crosses it. This is documented collage inside one exchange piece, not evidence of public overpasting."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 576,
+        "height": 976
+      }
+    },
+    {
+      "record_id": "blanco-01",
+      "artifact_id": "blanco",
+      "title": "Blanco stencil on postal label",
+      "creator": "Blanco, artist; Steven P. Harrington, reproduction credited by BSA",
+      "documented_context": "Ad Hoc Art, Brooklyn; February 2009",
+      "medium_or_process": "Stencil on postal label; underlying Rockwell scene acknowledged by BSA",
+      "publisher": "Brooklyn Street Art, Going Postal archive (dated posts)",
+      "source_url": "https://www.brooklynstreetart.com/tag/going-postal/",
+      "media_url": "https://www.brooklynstreetart.com/theblog/wp-content/uploads/2009/02/brooklynstreetart_going_postal_blanco_rockwell_.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Speckled mustard and gray areas make a single shallow image. Blue postal text still ghosts through the near-opaque layer. An exception to retaining a readable carrier label."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 576,
+        "height": 431
+      }
+    },
+    {
+      "record_id": "rwk-2009-01",
+      "artifact_id": "rwk-2009",
+      "title": "Chris RWK postal-label sticker",
+      "creator": "Chris RWK, sticker maker; Steven P. Harrington, reproduction credited by BSA",
+      "documented_context": "Ad Hoc Art, Brooklyn; February 2009",
+      "medium_or_process": "Image on USPS Label 228; event envelope context in BSA",
+      "publisher": "Brooklyn Street Art, Going Postal archive (dated posts)",
+      "source_url": "https://www.brooklynstreetart.com/tag/going-postal/",
+      "media_url": "https://www.brooklynstreetart.com/theblog/wp-content/uploads/2009/02/brooklynstreetart_going_postal_chrisrwk.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Broad black robot outline crosses a gray streaked fill and the preprinted shipping band, with green and red hand lettering. Compare the related character but new yellow carrier in the 2023 collaboration; this is not a matching edition."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 576,
+        "height": 767
+      }
+    },
+    {
+      "record_id": "going-postal-wall-01",
+      "artifact_id": "going-postal-wall",
+      "title": "Going Postal postal-label panel",
+      "creator": "Multiple makers; Martha Cooper, book and collection; Steven P. Harrington, photographer",
+      "documented_context": "Ad Hoc Art, Brooklyn; February 2009 show, panel includes earlier work per BSA",
+      "medium_or_process": "Exhibited panel of mailing-label stickers",
+      "publisher": "Brooklyn Street Art, Going Postal archive (dated posts)",
+      "source_url": "https://www.brooklynstreetart.com/tag/going-postal/",
+      "media_url": "https://www.brooklynstreetart.com/theblog/wp-content/uploads/2009/02/brooklynstreetart_going_postal10.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Repeated red and blue edges build horizontal bands where rectangular postal substrates align. Black, orange and yellow tags remain visibly different within this deliberately orderly display."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 576,
+        "height": 306
+      }
+    },
+    {
+      "record_id": "spb-character-circle-01",
+      "artifact_id": "spb-character-circle",
+      "title": "St. Petersburg character sticker, red circle",
+      "creator": "Maker not named; Nadezhda Vasileva, photographer and researcher",
+      "documented_context": "St. Petersburg study; published 2025; exposure date not specified",
+      "medium_or_process": "Standalone character sticker on metal; process unknown",
+      "publisher": "Tampere University Dissertations 1190 / Vasileva, 2025",
+      "source_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf",
+      "media_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf#page=23",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A red circle with white and black figure arcs across gray metal. The complete circular carrier has an intact perimeter in the photograph."
+        }
+      ],
+      "handling": "Dissertation copyright credited to Vasileva; sticker rights separate and unconfirmed. Link and analyze only; display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "PDF page 23 (printed p. 21), Figure 1",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1197,
+        "height": 1700
+      },
+      "media_mime": "application/pdf",
+      "media_item": "Figure 1"
+    },
+    {
+      "record_id": "spb-character-cut-01",
+      "artifact_id": "spb-character-cut",
+      "title": "St. Petersburg character sticker, shaped outline",
+      "creator": "Maker not named; Nadezhda Vasileva, photographer and researcher",
+      "documented_context": "St. Petersburg study; published 2025; exposure date not specified",
+      "medium_or_process": "Independently shaped character sticker; process unknown",
+      "publisher": "Tampere University Dissertations 1190 / Vasileva, 2025",
+      "source_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf",
+      "media_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf#page=23",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Uneven white edge follows a purple, green and red character. The coarse dark support stays outside, and the outlining contrasts with the circular carrier in Figure 1."
+        }
+      ],
+      "handling": "Dissertation copyright credited to Vasileva; sticker rights separate and unconfirmed. Link and analyze only; display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "PDF page 23 (printed p. 21), Figure 2",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1197,
+        "height": 1700
+      },
+      "media_mime": "application/pdf",
+      "media_item": "Figure 2"
+    },
+    {
+      "record_id": "spb-exhibition-01",
+      "artifact_id": "spb-exhibition",
+      "title": "St. Petersburg exhibition of sticker combos",
+      "creator": "Multiple makers not individually credited; Nadezhda Vasileva, photographer and researcher",
+      "documented_context": "St. Petersburg study; published 2025; exhibition date and venue not captioned",
+      "medium_or_process": "Grouped sticker-collage panels in exhibition",
+      "publisher": "Tampere University Dissertations 1190 / Vasileva, 2025",
+      "source_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf",
+      "media_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf#page=29",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Jostling black, red and yellow marks fill eight small panel shapes while broad white gaps separate the panels. The page permits panel-level comparison, not individual attribution."
+        }
+      ],
+      "handling": "Dissertation copyright credited to Vasileva; sticker rights separate and unconfirmed. Link and analyze only; display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "PDF page 29 (printed p. 27), Figure 3",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1197,
+        "height": 1700
+      },
+      "media_mime": "application/pdf",
+      "media_item": "Figure 3"
+    },
+    {
+      "record_id": "spb-canvas-01",
+      "artifact_id": "spb-canvas",
+      "title": "St. Petersburg large sticker canvas",
+      "creator": "Multiple makers not individually credited; Nadezhda Vasileva, photographer and researcher",
+      "documented_context": "St. Petersburg study; published 2025; exhibition date and venue not captioned",
+      "medium_or_process": "Wide gallery-mounted accumulation",
+      "publisher": "Tampere University Dissertations 1190 / Vasileva, 2025",
+      "source_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf",
+      "media_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf#page=33",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The long rectangular canvas reads as a single strip of dense color and dark marks, set off by blank wall above and clear floor below. A few oversized shapes anchor the full view."
+        }
+      ],
+      "handling": "Dissertation copyright credited to Vasileva; sticker rights separate and unconfirmed. Link and analyze only; display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "PDF page 33 (printed p. 31), Figure 4",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1197,
+        "height": 1700
+      },
+      "media_mime": "application/pdf",
+      "media_item": "Figure 4"
+    },
+    {
+      "record_id": "spb-canvas-02",
+      "artifact_id": "spb-canvas",
+      "title": "St. Petersburg large sticker canvas, detail",
+      "creator": "Multiple makers not individually credited; Nadezhda Vasileva, photographer and researcher",
+      "documented_context": "St. Petersburg study; published 2025; exhibition date and venue not captioned",
+      "medium_or_process": "Close view of the canvas",
+      "publisher": "Tampere University Dissertations 1190 / Vasileva, 2025",
+      "source_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf",
+      "media_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf#page=33",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The beige character also visible near the upper band of the overview identifies the same work. Beneath it, a small label edge disappears under a dark nearby swash while circles and printed rectangles remain discrete."
+        }
+      ],
+      "handling": "Dissertation copyright credited to Vasileva; sticker rights separate and unconfirmed. Link and analyze only; display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "PDF page 33 (printed p. 31), Figure 5",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1197,
+        "height": 1700
+      },
+      "duplicate_of": "spb-canvas-01",
+      "media_mime": "application/pdf",
+      "media_item": "Figure 5"
+    },
+    {
+      "record_id": "spb-postal-01",
+      "artifact_id": "spb-postal",
+      "title": "Priority Mail sticker and character on metal",
+      "creator": "Makers not named; Nadezhda Vasileva, photographer and researcher",
+      "documented_context": "St. Petersburg study; published 2025; exposure date not specified",
+      "medium_or_process": "Postal label and shaped sticker on metal; marking processes unknown",
+      "publisher": "Tampere University Dissertations 1190 / Vasileva, 2025",
+      "source_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf",
+      "media_url": "https://trepo.tuni.fi/bitstream/10024/205285/2/978-952-03-3820-6.pdf#page=35",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A rectangular red-and-blue postal band holds colored handstyle and a smaller figure stands next to it on mostly exposed metal. The painted or drawn lines behind them have no separate backing edges."
+        }
+      ],
+      "handling": "Dissertation copyright credited to Vasileva; sticker rights separate and unconfirmed. Link and analyze only; display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "PDF page 35 (printed p. 33), Figure 6",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1197,
+        "height": 1700
+      },
+      "media_mime": "application/pdf",
+      "media_item": "Figure 6"
+    },
+    {
+      "record_id": "madrid-fest-01",
+      "artifact_id": "madrid-fest",
+      "title": "Madrid Sticker Fest 2022 installation",
+      "creator": "Cosa Nostra Tattoo, organizer; participating makers; photos reproduced by Knives Out Records, photographer not specified",
+      "documented_context": "Madrid, Spain; September 24–25, 2022",
+      "medium_or_process": "Festival sticker and paste-up installation, including a wrapped object",
+      "publisher": "Knives Out Records, Madrid Sticker Fest",
+      "source_url": "https://www.knivesoutrecords.com/knvz/madrid-sticker-fest-2022-spain/",
+      "media_url": "https://www.knivesoutrecords.com/picturedisc/wp-content/uploads/2022/10/Madrid_Sticker_Fest_2022_5.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A cylindrical object with small stickers stands before much larger flat paste-up imagery. Even where colors repeat, the little cut perimeters follow the object and remain distinct from large background imagery."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "record_id": "madrid-fest-02",
+      "artifact_id": "madrid-fest",
+      "title": "Madrid Sticker Fest 2022 installation, panels",
+      "creator": "Cosa Nostra Tattoo, organizer; participating makers; photos reproduced by Knives Out Records, photographer not specified",
+      "documented_context": "Madrid, Spain; September 24–25, 2022",
+      "medium_or_process": "Same event; two near-adjacent sticker display panels",
+      "publisher": "Knives Out Records, Madrid Sticker Fest",
+      "source_url": "https://www.knivesoutrecords.com/knvz/madrid-sticker-fest-2022-spain/",
+      "media_url": "https://www.knivesoutrecords.com/picturedisc/wp-content/uploads/2022/10/Madrid_Sticker_Fest_2022_1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two white display panels against red blinds show staggered circles and shapes, most with separation and almost no overpasting. Same festival event, not a separate increment to the corpus."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 843,
+        "height": 1124
+      },
+      "duplicate_of": "madrid-fest-01"
+    },
+    {
+      "record_id": "madrid-fest-03",
+      "artifact_id": "madrid-fest",
+      "title": "Madrid Sticker Fest 2022 installation, wrapped object alternate",
+      "creator": "Cosa Nostra Tattoo, organizer; participating makers; photos reproduced by Knives Out Records, photographer not specified",
+      "documented_context": "Madrid, Spain; September 24–25, 2022",
+      "medium_or_process": "Same wrapped object and event installation",
+      "publisher": "Knives Out Records, Madrid Sticker Fest",
+      "source_url": "https://www.knivesoutrecords.com/knvz/madrid-sticker-fest-2022-spain/",
+      "media_url": "https://www.knivesoutrecords.com/picturedisc/wp-content/uploads/2022/10/Madrid_Sticker_Fest_2022_18.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same light-rimmed cylindrical end and recurring pink and black squares are intact when the object changes position. Background paste-ups repeat behind it. This is the same object and festival event."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 904,
+        "height": 904
+      },
+      "duplicate_of": "madrid-fest-01"
+    },
+    {
+      "record_id": "salvaged-01",
+      "artifact_id": "salvaged",
+      "title": "Salvaged 2022 installation",
+      "creator": "Live-D D’evil, host; participating makers; reproduced by contributor Knives Out Records, photographer not specified",
+      "documented_context": "Lone Butte, British Columbia, Canada; 2022",
+      "medium_or_process": "Sticker-covered gallery furnishings and walls",
+      "publisher": "Knives Out Records, Salvaged Sticker Art Show",
+      "source_url": "https://www.knivesoutrecords.com/knvz/salvaged-sticker-art-show-2022-canada/",
+      "media_url": "https://www.knivesoutrecords.com/picturedisc/wp-content/uploads/2022/10/Salvaged_Sticker_Art_Show_KNVZ_5.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same crowded mix of rectangles and silhouettes spans walls, tables and upholstery, while dark furniture joins and an uncovered floor retain the boundaries of the objects."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "record_id": "salvaged-02",
+      "artifact_id": "salvaged",
+      "title": "Salvaged 2022 installation, alternate room view",
+      "creator": "Live-D D’evil, host; participating makers; reproduced by contributor Knives Out Records, photographer not specified",
+      "documented_context": "Lone Butte, British Columbia, Canada; 2022",
+      "medium_or_process": "Same event and installation, alternate view",
+      "publisher": "Knives Out Records, Salvaged Sticker Art Show",
+      "source_url": "https://www.knivesoutrecords.com/knvz/salvaged-sticker-art-show-2022-canada/",
+      "media_url": "https://www.knivesoutrecords.com/picturedisc/wp-content/uploads/2022/10/Salvaged_Sticker_Art_Show_KNVZ_10.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An untreated white door stands next to a continuous field of images. The white support and thick edges of framed works are conspicuous beside the pasted collage. Same event, not another work."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1080,
+        "height": 1080
+      },
+      "duplicate_of": "salvaged-01"
+    },
+    {
+      "record_id": "salvaged-pack-01",
+      "artifact_id": "salvaged-pack",
+      "title": "Knives Out contribution pack",
+      "creator": "Knives Out Records, submitting maker and publisher; additional lettering unattributed where not documented",
+      "documented_context": "Lone Butte, British Columbia, Canada; 2022",
+      "medium_or_process": "Loose submission pack with circular, rectangular and metallic-looking stickers; stock varies",
+      "publisher": "Knives Out Records, Salvaged Sticker Art Show",
+      "source_url": "https://www.knivesoutrecords.com/knvz/salvaged-sticker-art-show-2022-canada/",
+      "media_url": "https://www.knivesoutrecords.com/picturedisc/wp-content/uploads/2022/10/Salvaged_Sticker_Art_Show_KNVZ_Pack.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A single knife-tally emblem repeats across black, blue, yellow and red circles and rectangles among word strips and a black handstyle. Loose overlap and a coherent house mark do not alone make a many-maker display."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "record_id": "handshucked-stock-01",
+      "artifact_id": "handshucked-stock",
+      "title": "Handshucked stock pile",
+      "creator": "Handshucked, designer and publisher; photograph credit not separately stated",
+      "documented_context": "Key West studio practice; source published 2024",
+      "medium_or_process": "Loose printed die-cut product stock, described by maker",
+      "publisher": "Handshucked, Collage Carnage",
+      "source_url": "https://handshucked.com/blog/collage-carnage-the-art-of-sticker-bombing",
+      "media_url": "https://www.handshucked.com/uploads/images/IMG_6951-stickers-2023-001.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Strong contact edges, similar white borders and repeated characters make a dense physical pile. It has neither a fixed host display nor evidence of multiple contributors in this view, so it is a boundary example."
+        }
+      ],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Publisher’s complete individual photo, not a grid thumbnail",
+      "generated": false,
+      "downloaded": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1600,
+        "height": 1200
+      }
+    },
+    {
+      "record_id": "clough-combo-01",
+      "artifact_id": "clough-combo",
+      "title": "Creature Ink combo, attempted figure access",
+      "creator": "Haevi and Creature Ink collaborators, makers per Alice Clough; UCL publisher",
+      "documented_context": "Berlin fieldwork; documented 2011",
+      "medium_or_process": "Collaborative sticker combo per source text; excluded from visual count",
+      "publisher": "UCL Working Paper 09/2011 / Clough",
+      "source_url": "https://www.ucl.ac.uk/social-historical-sciences/sites/social_historical_sciences/files/092011.pdf",
+      "media_url": "https://www.ucl.ac.uk/social-historical-sciences/sites/social_historical_sciences/files/092011.pdf#page=40",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "observations": [],
+      "handling": "Link and analyze only. Work and photo rights are separate; unless the source credits a holder, no reuse terms were verified. Display, crop, redistribute/download and production reuse not cleared.",
+      "inspection_notes": "Indexed Figure 114 caption only. UCL direct binary returned 403",
+      "generated": false,
+      "downloaded": false,
+      "qualifying_example": false
+    }
+  ]
+}

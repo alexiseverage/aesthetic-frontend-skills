@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  background: #f0ecdb;
+  color: #242c23;
+  font-family: system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { margin-inline: auto; max-width: 68rem; padding: clamp(12px, 4vw, 3rem); }
+header { border-block-end: 2px solid; margin-block-end: 1.8rem; padding-block-end: 1.2rem; }
+.eyebrow, footer { font: 700 .78rem/1.4 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .07em; }
+.eyebrow span { background: #283c72; color: #fff7da; padding: .22em .45em; }
+h1 { margin: .75rem 0; font: 850 clamp(2.1rem, 8vw, 5.6rem)/.93 system-ui, sans-serif; letter-spacing: -.06em; overflow-wrap: anywhere; }
+p { max-width: 53ch; line-height: 1.5; }
+.desk { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1rem, 5vw, 3rem); align-items: start; }
+figure { margin: 0; min-width: 0; }
+svg { display: block; width: 100%; height: auto; }
+figcaption { font-size: .9rem; line-height: 1.45; margin-block-start: .6rem; }
+button:disabled { opacity: .65; cursor: default; }
+form { background: #fff8e7; border: 1px solid #868773; padding: clamp(.55rem, 2.3vw, 1.3rem); min-width: 0; }
+fieldset { border: 0; padding: 0; margin: 0 0 .9rem; min-inline-size: 0; }
+legend { padding: 0; font: 800 1.2rem/1.15 system-ui, sans-serif; margin-block-end: .9rem; overflow-wrap: anywhere; }
+label { padding: .55rem; background: #f0ecdb; display: flex; gap: .5rem; align-items: start; margin-block-end: .45rem; line-height: 1.35; cursor: pointer; }
+label:has(:checked) { background: #e6f3b5; }
+label span { min-width: 0; overflow-wrap: anywhere; }
+input { accent-color: #283c72; flex: none; margin: .18em 0 0; }
+button, summary { font: 750 1rem/1.25 system-ui, sans-serif; cursor: pointer; overflow-wrap: anywhere; }
+button { color: #fff7da; background: #283c72; padding: .65rem .9rem; border: 0; max-width: 100%; }
+:focus-visible { outline: .16rem solid #a12838; outline-offset: .1rem; }
+.receipt { min-block-size: 1.5rem; margin-block-end: 0; font-weight: 650; }
+details { border-block: 1px solid #868773; margin-block: 1.5rem; }
+summary { padding-block: .75rem; }
+.comparison { max-width: 32rem; padding-block-end: .8rem; }
+footer { overflow-wrap: anywhere; }
+@media (max-width: 45rem) {
+  .desk { grid-template-columns: minmax(0, 1fr); }
+}

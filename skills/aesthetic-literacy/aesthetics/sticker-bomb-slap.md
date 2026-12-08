@@ -5,7 +5,7 @@ family: vernacular-commercial
 era: late-20th-century-present street art and sticker culture
 aliases: ["sticker bombing", "sticker art", "slaps", "sticker graffiti", "sticker slapping"]
 status: canonical
-evidence_level: limited
+evidence_level: standard
 related: ["punk-zine", "grunge-typography", "maximalism"]
 subsets: []
 ---
@@ -14,57 +14,63 @@ subsets: []
 
 ## Scope
 
-Sticker-Bomb / Slap Materiality is the accumulated street-surface system of stickers, slaps, labels, tags, and die-cut graphics layered until the support becomes a record of many hands. Use it for dense identity surfaces, street-art-adjacent campaign modules, fan collectives, or customization metaphors. It is not a clean sticker sheet, a corporate swag wall, or graffiti culture reduced to decoration.
+A slap is a portable sticker that holds a maker’s tag, image or message. A combo makes relationships between separate carriers on one support visible. Individual edges survive close inspection, although pieces may build one busier field at a distance. The terms describe a set of related practices, not one print method or a single origin. A lone sticker or a clean trading sheet belongs to sticker culture but does not by itself read as a sticker-bomb surface.
 
-Evidence is limited and textual; entries should preserve the cultural-review caveat. The reusable system is material accumulation and composition, not any specific writer's tag, protected character, or real public surface.
+At Urban Nation’s Berlin visitor board in April 2022, a red name label overlaps the tip of another mark and remains surrounded by visible white support. The dense DC Street Sticker EXPO 3.0 wall provides a counterpart at the opposite density. A new board without scuffs, full coverage or saturation is a valid case.
 
 ## 7-Dimension Profile
 
-**Palette**: Many competing high-contrast colors from different sources: saturated vinyl hues, black-and-white tags, warning reds, fluorescent greens, glossy blues, and postal-label whites. A unified brand palette weakens the found-layer signal.
+**Palette**: Set adjacent pieces apart with independently chosen values, including black and white. Reserve the product’s quiet contrast system for instructions, forms and status.
 
-**Type**: Handstyle tags, cryptic names, crew shouts, marker lettering, printed wordmarks, character captions, and mismatched display type. Lettering should feel multi-author rather than typeset from one system.
+**Type**: Put lettering inside its own carrier. Change scale, stroke, register or drawing style across neighboring pieces. Use real, well-spaced text for anything task-critical.
 
-**Texture**: Vinyl gloss, matte paper labels, die-cut edges, overlaid adhesive, scratches, peeling corners, weathering, sticker residue, and torn reveals. Flat digital collage needs edge shadows and material seams.
+**Texture**: Give each piece a believable thickness cue at a crossing edge or let translucent backing show host grain. Wear, gloss and residue are optional, local to individual pieces, and not claims about adhesive or print process.
 
-**Shape**: Irregular die cuts, rectangles, circles, postal labels, eggshell fragments, badges, and overlaid silhouettes. Shapes should collide and occlude each other rather than align to a tidy grid.
+**Shape**: Mix stock rectangles, discs and irregular outlined stickers. A white rim is optional. Recognizable backing perimeters matter more than random rotations.
 
-**Motion**: The composition is static; the implied action is speed, portability, and repeated placement. UI motion can use quick slap-on reveals, but the core aesthetic is accumulated stillness.
+**Motion**: Accumulation reads in a still view. Do not require slap-on reveals, sound or haptics. Use a steady focus and real text confirmation.
 
-**Spatial**: Dense overlap, minimal negative space, layered hierarchy from age and placement, cropped edges, and repeated name/mark visibility. Sparse, evenly spaced stickers become a sticker collection, not sticker-bomb materiality.
+**Spatial**: Use a common board and local groups with peripheral occlusion. Leave enough of each key mark and enough host support to make the relationship discernible. Let density vary across the field.
 
-**Cultural markers**: Graffiti writing culture, slaps, "getting up," sticker trading, postal-label use, street-art visibility, activism, promotion, and local accumulation over time.
+**Cultural markers**: Local graffiti writing, illustrated street stickers, traded packs and permissioned exhibition boards support different readings. Credit makers and the organizer separately when relevant.
 
 ## Non-Negotiables
 
-**Non-negotiables**: dense overlapping layers; many visual authors or mark systems; visible sticker edges/materiality; street or exchange-culture context; weathering or accumulation. A single neat branded sticker does not qualify.
+**Non-negotiables**: Independent graphic units with physical or simulated backing edges; a recognizable common support with meaningful adjacency or selective occlusion; marks that remain identifiable without confusing them with controls. Do not require wear, extreme density, or one palette to signal the practice.
 
 ## Connotation
 
-This can read as authentic street accumulation, nostalgic quotation, or contemporary campaign pastiche depending on use. It signals visibility, repetition, and informal networks. Treat graffiti/writing culture with care rather than using it as generic rebellion styling.
+A made-over-time field can suggest repetition, local recognition and participation. A gallery combo can be intentionally composed, and a commissioned use can quote the relationship without claiming authentic street provenance.
 
 ## Related / Subsets
 
-`punk-zine` shares collage and DIY politics but is paper/photocopy assembly. `grunge-typography` shares distressed marks but is editorial typographic deconstruction. `maximalism` can share density but lacks slap terminology, adhesive materiality, and street placement.
+On a print-swap pickup desk, a slap board lets the green mark hide a small part of a second backing edge. A single `skate-deck-screen-print`-style graphic keeps a common outer stock or board edge. Its apparent overlap can result from ink passes or a shape drawn over another, not an independent adhesive perimeter. A screen-printed sticker can also go onto the slap board. `punk-zine` shares collage, but page assembly may flatten into one photocopied surface. Neither `maximalism` nor `grunge-typography` requires a shared display support with individually identifiable carriers.
 
 ## Frontend / UI Guidance
 
-Use sticker layers for headers, profile walls, collectible badges, event posters, and customization surfaces. Keep task content on clear cards above or beside the sticker field. Avoid encouraging illegal placement or reproducing real tags without permission.
+For a neighborhood print-swap desk, build a static exchange-board header from three fictional makers’ marks. Let one mark cover a peripheral corner of another; keep the highest-contrast lettering visible. Give participant names a separate caption. Choose and confirm a pickup window in a plain adjacent fieldset, or below the board on a narrow view. Confirm with an ordinary keyboard-operable button and a persistent text receipt. Test at 320 px with enlarged text and a long window name. Fail if artwork obscures a choice, the confirmation depends on the artwork, or a user cannot distinguish an overlap of labels from a flat one-sheet print treatment.
+
+## Image-Making / Art Direction
+
+**Source observation**: Urban Nation’s replacement visitors’ board holds small marks, clear backing edges and broad patches of its white support. The larger Fridge exhibition uses many more close-set pieces without making every mark the same scale.
+
+**Proposed adaptation**: Draw individual, original emblem, hand-lettered and stock-label-like pieces. Test one clear contact point where an upper edge interrupts the silhouette of the lower piece. Provide the maker credits as text and remove the whole panel without losing task information. No historic art, logos, crews or street photographs in the asset.
 
 ## CSS Translation
 
-Use rotated absolute layers, masks, border-radius variation, drop shadows, torn-corner pseudo-elements, blend modes, subtle scratches, and clipped overlaps. Provide an ordered DOM and readable text layer so visual pileups do not break accessibility.
+Build a figure with a quiet host and independent internal layers, using restrained rotations and one narrow contact shadow or clipped perimeter. Preserve a stable aspect ratio on resize and stack the figure and task rather than scaling text controls. Keep visual layers out of the focus order. These are implementation proposals, not measured historical settings.
 
 ## Typography / Fonts
 
-Combine marker-like display faces, condensed wordmarks, rough sans, and hand-lettered accents only for short labels. Use neutral sans for body text, alt text, form labels, and navigation.
+Use stock-label capitals, loose short hand-lettered marks and a distinct emblem. Keep headings, credits, participant names, times and status in normal text. Let long variants such as “Neighborhood printmakers and first-time swap participants” wrap without occluding the time.
 
 ## Cultural / Ethical Notes
 
-Sticker and graffiti cultures include legal, local, racialized, youth, and class dynamics. Do not appropriate real crews' names, copy living writers' tags, or present illegal action as product instruction. Prefer fictional marks and permissioned assets.
+Prioritize owned objects, removable display materials and displays with explicit permission. Do not borrow real names or protected characters, imitate postage marks as if they were official, or translate historical examples into instructions for placing stickers on someone else’s property.
 
 ## Anti-Patterns
 
-- Making a tidy evenly spaced sticker sheet.
-- Using one brand palette and one font for all stickers.
-- Copying real tags, protest stickers, or street photos without permission.
-- Letting decorative overlap obscure required UI content.
+- Using a uniform product sticker grid or a simulated print overlap in place of separate backing edges.
+- Adding the same white halo, scuff layer and shadow to every piece regardless of its material.
+- Reproducing identifiable tags or reference photos with unverified rights.
+- Turning decorative labels into indistinguishable controls, or hiding task content under the graphic.
