@@ -1,0 +1,5 @@
+{
+  "disposition": "no-further-action",
+  "rationale": "GTKWave and Surfer show several digital lanes aligned to shared time markers. Saleae ties decoded words to groups of SPI clocks on the same scale. The stored-run trial translates those relations without supplying historical timing.",
+  "remaining_work": null
+}

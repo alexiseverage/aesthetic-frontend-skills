@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "The HP 2112B and Data General Eclipse S/130 align switches with lamp groups and segregate commands from the bit bank. The photographs support the panel layout.",
+  "remaining_work": "Use the relevant manufacturer’s operating manual before attributing the demonstration’s twelve-bit deposit or examine sequence to a specific model."
+}
