@@ -12,68 +12,65 @@ subsets: []
 
 # 8-Bit / Pixel Aesthetic
 
-8-Bit / Pixel Aesthetic is a low-resolution digital visual language where visible square pixels, restricted palettes, tile grids, sprite logic, and hard-edged screen constraints become the design system. In frontend work it should read as disciplined cartridge/arcade-era construction, not just generic retro decoration.
+Build an image from a visible raster unit. Repeated tiles establish the field, stepped silhouettes mark things that can change, and quiet space keeps the active state readable. Pixel art can inherit a hardware budget or choose one for a contemporary design.
 
 ## Scope
 
-Use 8-Bit / Pixel Aesthetic for indie-game sites, retro-tech storytelling, emulator or arcade references, creative coding, game merchandise, developer portfolios, and playful product surfaces whose audience understands gaming nostalgia. Avoid it for accessibility-critical services, healthcare, finance, legal/government flows, long-form reading, or any interface where tiny bitmap text and noisy patterned fields would undermine trust or legibility.
+Use this language for game-world interfaces, retro-tech interpretation, and tools that can benefit from a legible tile map or compact state display. Name the platform when the brief calls for historical fidelity. For a modern interpretation, choose a deliberate raster and budget that fit the task.
 
 ## 7-Dimension Profile
 
-**Palette**: restricted console-like palettes, high-contrast primaries, black outlines, Game Boy greens, NES-like brights, CGA/EGA references, and deliberate color-count limits; avoid smooth luxury gradients that erase the pixel premise.
+**Palette**: NES background and sprite palette groups allow different color jobs for terrain and active marks. Original Game Boy uses four ordered values. IBM CGA graphics vary by mode, with 320×200 four-color sets and a separate 640×200 monochrome mode. Modern PICO-8 has a 128×128 canvas and a default 16-color palette. Choose one constraint before assigning colors to roles.
 
-**Type**: bitmap fonts, chunky monospace labels, all-caps score text, HUD numerals, and pixel display faces for headings or short labels. Body copy should usually use a readable fallback rather than forcing long text into tiny pixel fonts.
+**Type**: Short bitmap counters and labels can sit right next to the things they describe. Keep longer copy and critical instructions in resizable, readable text. Use tabular figures where changing counts must stay still.
 
-**Texture**: visible square pixels, hard edges, sprite seams, dither patterns, tile repetition, optional CRT scanlines, and crisp upscaled assets. The pixel grid is load-bearing texture; blurred scaling breaks the aesthetic.
+**Texture**: Build repetition from the raster. Dither can separate surfaces in a two-value field. Open space can keep active marks readable at the same low resolution.
 
-**Shape**: tile blocks, grid-aligned icons, square avatars, chunky hearts/stars/coins, stepped diagonals, isometric blocks, rigid HUD frames, and dialog boxes locked to integer increments.
+**Shape**: Reuse the raster unit for straight edges, stepped diagonals and silhouettes. Distinguish selected, active and blocked states through shape or a text label as well as value.
 
-**Motion**: Discrete state changes and optional frame-stepped animation are useful contemporary translations. The inspected still cart labels establish no frame rate, blink period or easing; intentional stillness is valid. Respect reduced motion and avoid flashing.
+**Motion**: Update the state at its existing location. Stillness works for many tools. If a short stepped change helps explain the action, keep the final value immediately legible and provide a stationary reduced-motion equivalent. The inspected stills supply no historical timing default.
 
-**Spatial**: HUD overlays, tile-map rhythm, inventory grids, status bars, boxed dialog windows, compartmentalized panels, and visible screen-density cadence based on fixed grid coordinates.
+**Spatial**: Put the active field first, with adjacent status or controls in a quiet strip or rail. A sparse field can hold a readout directly. Give long text room to wrap while preserving the relationship between a label and its value.
 
-**Cultural markers**: Hardware-constrained game construction and contemporary pixel communities, including fantasy consoles. Distinguish NES, Game Boy, CGA and PICO-8 constraints; PICO-8 is a modern platform with its own 128×128, 16-color specification, not original 1980s hardware.
+**Cultural markers**: Console tile/sprite construction, handheld LCD value hierarchy and IBM PC graphics modes are distinct reference points. Contemporary fantasy-console carts deliberately reintroduce constraints and can act as cover art or as game-screen references when the inspected material supports that reading.
 
 ## Non-Negotiables
 
-**Non-negotiables**: visible pixel structure + restricted/hardware-like palette + hard edges + integer grid alignment + no anti-aliased softness in core visual elements. Without pixel-as-unit construction, the result becomes generic retro gaming rather than 8-bit pixel design.
+**Non-negotiables**: The pixel grid must shape a working part of the interface. Make repeated units, hard-edged marks and limited color or value roles cooperate to show something the user needs to read or act on. A flat field with crisp pixel marks can be sufficient.
 
 ## Connotation
 
-8-Bit / Pixel Aesthetic now usually reads as contemporary revival: modern teams knowingly reclaim the constraints of older game hardware to signal craft, nostalgia, and playful digital intimacy. Original hardware-era work was not nostalgic—it was the medium—so current use should be honest about whether it is quoting that history, building an indie-game world, or merely borrowing a few pixel ornaments.
-
-## Related / Subsets
-
-- `early-internet` overlaps through low-fidelity digital history, but Early Internet is browser/homepage/publishing-centric while 8-Bit Pixel is sprite, game-screen, and tile-grid centric.
-- `glitch` also foregrounds digital mediation, but Glitch is broken/corrupted signal while 8-Bit Pixel is intact output within limitation.
-- `desktop-publishing` shares older digital-tool signatures, but Desktop Publishing is page-layout and bitmap-GUI oriented rather than arcade/HUD oriented.
-- Common internal variants include CRT display treatment, arcade typography, Game Boy monochrome, and 16-bit pixel expansion; none are separate canonical subset entries here.
+**Connotation**: Historical game screens reflect the tools and displays their designers had. A modern pixel interface can evoke those games or make chosen constraints part of its craft, as PICO-8 does.
 
 ## Frontend / UI Guidance
 
-Use pixel logic structurally: scale assets with crisp rendering, align spacing to integer increments, keep icons square and legible, and make controls look intentionally tiled rather than accidentally jagged. Use pixel fonts sparingly for headings, score labels, or buttons; choose accessible non-pixel text for paragraphs and critical instructions.
+In *Tetris* for Game Boy, a quiet play area sits beside a compact strip of boxed readouts. *SimCity* in CGA monochrome uses a wider map with a separate menu and tool rail. The transferable relationship is a field with marks for the things being manipulated, supported by a readable status area. [Nintendo Tetris booklet, pp. 7–8](https://superluigibros.com/downloads/manuals/gameboy/Tetris_-_Manual_-_GB.pdf#page=5) · [SimCity mode 06h capture](https://www.classicdosgames.com/images/screenshots/cga06/SimCity.png)
+
+For a festival wayfinding panel, mark the current stop and destination with different stepped silhouettes. In a Game Boy-inspired view, order four values around a compact field and put the next turn in its own readout. In a CGA 640×200 monochrome interpretation, make the map wider and distinguish the covered path with repeated marks in two values. Keep the route name and instruction as live text. After reflow, the visitor should still be able to identify the destination and next turn with color disabled, with enlarged text, and by keyboard. A four-value map recolored to two values fails if removing a shade also removes the path.
 
 ## CSS Translation
 
-- Color roles: `--pixel-bg`, `--pixel-ink`, `--pixel-cyan`, `--pixel-magenta`, `--pixel-green`, `--pixel-red`, `--pixel-highlight`.
-- Rendering: apply `image-rendering: pixelated` or `crisp-edges` to upscaled raster assets and avoid blur filters on core elements.
-- Borders/dividers: blocky 2–4px outlines, stepped corners, tiled panel frames, and zero-blur shadow offsets.
-- Radius language: square by default; if circles are needed, approximate them through pixelated sprites rather than smooth CSS pills.
-- Layout: CSS grid, inventory cells, HUD bars, dialog panels, and fixed-rhythm modules based on integer spacing.
-- Motion: `steps()` timing, sprite-sheet background-position changes, blink loops, and reduced-motion fallbacks for flicker.
+- Keep sprite marks on a common raster. Use integer enlargement and `image-rendering: pixelated` for resized raster art. Reflow surrounding content independently.
+- Treat each color as a job, such as field, tile, traversable route and active mark. Reserve a quiet solid background for readable text.
+- Draw hard-edged compartments and focus indicators on the same rhythm. Pair icon or texture changes with ordinary labels or native control states.
+- Keep text resizable, allow long names to wrap and preserve keyboard operation. A bitmap display face can carry short labels while body text uses a readable face.
 
 ## Typography / Fonts
 
-Use bitmap or pixel-style faces such as Press Start 2P, VT323, Silkscreen, Pixelify Sans, or comparable custom sprite fonts for short expressive text. Pair them with a readable sans or monospace for body copy, captions, and accessibility-critical labels. Avoid antialiased display typography as the primary voice unless it is clearly separated from the pixel layer.
+A bitmap face can mark a short status label. Test similar glyphs such as 0 and O at the chosen size. Use a readable system sans or monospace for long labels, directions and scripts outside the display face's coverage.
+
+## Related / Subsets
+
+- `early-internet` uses low-resolution graphics within hyperlinked pages and publisher or community identity. Choose it when clicking among authored pages is the organizing task.
+- `glitch` foregrounds error and signal corruption. Here a stable raster helps disambiguate the active state.
+- `desktop-publishing` shares bitmap lettering and grids, with the page and its layout tools as the main subject.
 
 ## Cultural / Ethical Notes
 
-The current corpus includes 31 contemporary PICO-8 cart labels; historical hardware coverage remains limited. Keep claims conservative: visible pixels and hardware constraints are well supported, but exact console-era references should be accurate rather than casually mixing incompatible platforms. Accessibility is a primary concern because tiny bitmap type, flashing cursors, and patterned backgrounds can quickly become unreadable or fatiguing.
+The reviewed period reproductions support specific composition choices and documented platform limits. The contemporary evidence comes mostly from PICO-8 cart labels. Exact display colors, animation timing, and many cart credits require further source work. Use original sprites and artwork for a new interface.
 
 ## Anti-Patterns
 
-- Scaling pixel art with blur or smoothing enabled.
-- Applying one pixel font to every text size, including long paragraphs and form instructions.
-- Calling any retro game reference “8-bit” without visible pixel construction or palette restraint.
-- Mixing authentic sprite logic with soft SaaS cards, glass blur, or heavily antialiased chrome.
-- Fast flashing, excessive scanlines, or low-contrast dither fields that harm readability.
+- Blurring scaled pixel assets or treating an ornamental outline as the only raster structure.
+- Switching between green monochrome, cyan and magenta, and separate sprite colors while calling the result a specific original platform.
+- Encoding a warning or destination only through hue, a low-contrast dither, or a loop that must be watched.
