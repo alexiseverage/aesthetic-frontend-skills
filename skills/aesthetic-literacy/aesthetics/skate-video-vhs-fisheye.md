@@ -14,57 +14,59 @@ subsets: []
 
 ## Scope
 
-Skate Video VHS / Fisheye Title Cards is the capture-and-title aesthetic of analog and early digital skate videos: fisheye proximity, tape noise, rough title cards, and interstitial graphics around skate footage. Use it when a surface should feel like a skate part, tape dub, or video title sequence. It is not generic VHS horror packaging or any skate graphic with noise added.
+Skate Video VHS / Fisheye Title Cards is the relationship between a locally framed skate scene and the graphics that introduce, credit or index its parts. In World Industries’ *20 Shot Sequence*, the opening title crosses a framed wide-angle street shot: enlarged foreground paving and curved architecture place the viewer inside the spot, while the overlaid condensed type names the release.
 
-Evidence is limited and textual, and motion/timing claims are inferred from still/frame evidence. Do not canonize specific edit pacing unless actual motion artifacts are inspected.
+“VHS” in this catalog label also evokes circulation through tapes. VHS capture, VHS distribution, MiniDV capture, lens distortion and a later digital transfer are separate production facts. The record of publisher-hosted editions supports the relationship while leaving many shot-by-shot camera and transfer histories unknown.
 
 ## 7-Dimension Profile
 
-**Palette**: Desaturated VHS or MiniDV casts, slightly warm or green shadows, low contrast, black title-card grounds, blown highlights, and occasional bold title colors. Clean digital color grading breaks the tape/capture signal.
+**Palette**: Give the footage well-defined highlights, dark edges and colors appropriate to the location. A title can introduce one assertive color or switch to a compact light-on-dark card. *Love Child* opens with soft magenta type on black, then uses prominent yellow text.
 
-**Type**: Hand-drawn title cards, bold display lettering, graffiti-influenced names, chunky outlines, low-res captions, and DIY credit typography. Type should feel like an interstitial card or video part title, not a polished editorial masthead.
+**Type**: Separate the release title, section name and credits. A block sans, a condensed face or a plain label can do the job. Set the title on its own field or against a quiet zone of the shot. Match the level of graphic treatment to what the label identifies.
 
-**Texture**: VHS grain, tracking noise, tape softness, scan artifacts, lens vignette, fisheye distortion, and analog capture blur. Use texture as capture evidence, not just a generic overlay.
+**Texture**: Curvature and dark corners belong to a bounded optical view. Texture may also come from an edited insert, a source recording or a transfer. A clean frame around a soft source and crisp controls preserve that distinction.
 
-**Shape**: Barrel-distorted circular framing, curved edges, close fisheye perspective, title-card frames, low-resolution rectangles, and crop marks from video transfer.
+**Shape**: Keep a rectangular picture field. Within it, push the near pavement, ramp or ledge forward and bend an edge toward the frame corner. Use a square, unwarped title field when a title introduces the next part.
 
-**Motion**: Quick cuts, in-your-face fisheye tracking shots, hand-held drift, and title-card transitions are design recommendations inferred from the medium. Provide reduced-motion stills or poster frames.
+**Motion**: Sections can separate by a cut or a graphic over an image. In an archive, reveal the selected section’s title and image together on deliberate selection. An immediate, still change is a proposed interface behavior. It exposes the same chapter and offset with reduced motion.
 
-**Spatial**: Close-up action filling the frame, skater and environment compressed by fisheye, title cards between clips, and footage treated as a sequence rather than a static poster.
+**Spatial**: Keep the foreground substantial and a location cue visible beyond it. The picture can switch from close footage to a wider location view or a separate title. Maintain the identity of the parent release through the change.
 
-**Cultural markers**: VX1000 and Century Optics MK1 fisheye lore, 1990s skate video culture, videographer subculture, tape dubs, named skate videos as historical context, and DIY title sequences.
+**Cultural markers**: Filmers, crews, skate spots, part and montage credits, and video hand-to-hand circulation. The Sony VX1000 and Century Optics MK1 fisheye are one influential MiniDV-era pairing. Palace’s *Palasonic* is a later documented VHS production.
 
 ## Non-Negotiables
 
-**Non-negotiables**: fisheye/barrel perspective; analog video grain/noise; skate-video title-card typography; close action framing; skate video context. Without fisheye or video materiality it collapses into generic grunge or VHS nostalgia.
+**Non-negotiables**: A skate release or part supplies the context. The framed view gives the location a point of view. A title, credit or chapter cue locates the view in an edited sequence. The white index card in *Rubbish Heap* uses ordinary printed-looking type and numbers to establish that sequence.
 
 ## Connotation
 
-This is nostalgic quotation of skate video craft and camera lore. It signals proximity, risk, peer-made documentation, and subcultural memory rather than polished sports broadcasting.
+**Mode**: Nostalgic quotation or contemporary continuation of crew-made skate video. Crediting the filmer and naming the spot or part conveys local authorship.
 
 ## Related / Subsets
 
-`slasher-vhs-rental` is horror/video-store packaging. `grunge-typography` is print/editorial deconstruction. `skate-deck-screen-print` is ink-on-wood product graphics rather than capture/title materiality.
+For an archive chapter browser, `skate-deck-screen-print` would organize the selection around each board’s maker, edition and graphic. Skate-video chapters use an offset and parent release to place each image in a sequence. `slasher-vhs-rental` serves a box-front and rental-shelf encounter. `grunge-typography` uses letter and layout disruption as a print and editorial grammar.
 
 ## Frontend / UI Guidance
 
-Use it for event pages, reels, media cards, artist/skate portfolios, or campaign sections where moving-image context is appropriate. Keep UI controls outside the distorted footage frame and provide stable captions/transcripts for video-like content.
+Build the chapter picker for a fictional release such as *Underpass Sessions*. Changing from “Opening ramp” to “West yard after the last train” changes the title, offset and original spot illustration together. The release name stays beside the offset. Use native controls in a straight, readable column outside the picture. The picker fails when hiding the picture removes the part name or time, or when the selection and caption refer to different parts.
+
+Check the picker at 320 px and larger text. Let the long part title wrap while preserving the recording name, timestamp and keyboard focus. Use an original image of an empty location or a CSS illustration to model the low viewpoint and bent foreground. Place any experimental lettering inside the visual treatment and give each chapter an ordinary text label.
 
 ## CSS Translation
 
-Use SVG/CSS fisheye approximations, radial vignettes, grain overlays, tracking-line masks, low-res poster frames, title-card blocks, and cautious glitch transitions. Gate moving noise and fast cuts behind `prefers-reduced-motion`.
+Use a proposed `aspect-ratio: 4 / 3` for the stand-alone poster field, low-contrast edge falloff inside the image, and a square title field. For the chapter test, `#f7f4e9` on `#111414` keeps labels clear and `#efff9b` marks keyboard focus. Use a still switch with no repeated noise or flashing. Let the control column size to its content.
 
 ## Typography / Fonts
 
-Use hand-drawn display, marker/graffiti-adjacent lettering, rough sans, or chunky outlined type for title cards. Use a neutral sans for captions, controls, and body copy.
+Use a clear system sans for chapter labels, offsets and credits. An optional condensed display face can identify the release, with a regular-width fallback if a script or long title needs it. Keep a flat, readable part title even when the illustrated frame uses drawn lettering.
 
 ## Cultural / Ethical Notes
 
-Skate footage and names often belong to specific videographers, skaters, and companies. Use licensed or fictional footage and avoid copying recognizable parts, logos, or titles without permission.
+Credit filmers, editors, crews and releases when citing their work. Use original or cleared imagery for the interface and get separate permission for reproduction and cropping of source footage.
 
 ## Anti-Patterns
 
-- Applying VHS noise to a flat layout with no fisheye or title-card grammar.
-- Treating horror VHS packaging as the same system.
-- Making fast flicker mandatory for reading content.
-- Reusing real skate video stills or titles without rights.
+- Warping the title, timestamp or focus indicator with the picture.
+- Giving every scene the same colored wash or treating softness as a capture credit.
+- Requiring playback or rapid animation to identify the selected chapter.
+- Substituting a static product badge for the relationship between a release and its parts.
