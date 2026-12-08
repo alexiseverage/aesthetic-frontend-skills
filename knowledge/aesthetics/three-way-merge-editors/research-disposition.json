@@ -1,0 +1,5 @@
+{
+  "disposition": "no-further-action",
+  "rationale": "The checked 15 editors compare two revisions against a common ancestor, often on matching input. That evidence supports the distinction between an incompatible change and any visual difference across two panes.",
+  "remaining_work": null
+}
