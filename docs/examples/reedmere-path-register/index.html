@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reedmere Path Register</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4efe2;
+      --ink: #252b22;
+      --muted: #4c5545;
+      --field: #dbe0cc;
+      --rule: #68725c;
+      --accent: #712d24;
+      --focus: #16467a;
+      font: 100%/1.55 system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main {
+      max-inline-size: 68rem;
+      margin-inline: auto;
+      padding: 2rem clamp(1.125rem, 4vw, 3.5rem) 3rem;
+      overflow-wrap: anywhere;
+    }
+    header { padding-block: 1.2rem; border-block: 1px solid var(--rule); }
+    header p, figure p, article p { margin-block: 0.25rem; }
+    h1, h2, h3 { font: 650 1.5rem/1.15 Georgia, serif; margin-block: 0 0.55rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+    h3 { font-size: 1.25rem; }
+    .subtitle { color: var(--muted); }
+    .register {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr);
+      align-items: start;
+      gap: clamp(1rem, 3.5vw, 3rem);
+      margin-block: 1.75rem;
+    }
+    figure { grid-column: 1; grid-row: 1; margin: 0; }
+    .register > section { grid-column: 2; }
+    figure svg { display: block; inline-size: 100%; block-size: auto; border: 1px solid var(--rule); }
+    figcaption { margin-block-start: 0.75rem; }
+    nav { padding-block: 0.6rem 0.85rem; border-block-end: 1px solid var(--rule); }
+    nav ul { margin: 0; padding-inline-start: 1.5rem; }
+    a { color: var(--accent); text-underline-offset: 0.2em; }
+    a, summary { padding-block: 0.3em; }
+    summary { cursor: pointer; color: var(--accent); font-weight: 650; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+    article { margin-block: 0.8rem; padding: 0.9rem; border: 1px solid var(--rule); }
+    article:target { border-inline-start: 0.35rem solid var(--accent); }
+    .stamp { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .status { color: var(--accent); font-weight: 700; }
+    details { margin-block-start: 0.7rem; padding-block-start: 0.4rem; border-block-start: 1px solid var(--rule); }
+    footer { font-size: 0.9rem; color: var(--muted); border-block-start: 1px solid var(--rule); padding-block-start: 0.8rem; }
+    @media (max-width: 48rem) {
+      .register { grid-template-columns: minmax(0, 1fr); }
+      .register > section { grid-column: 1; }
+      .register figure { grid-row: 2; }
+    }
+    @media (forced-colors: active) {
+      :focus-visible, article:target { outline: 2px solid Highlight; }
+      summary { color: LinkText; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="subtitle">Fictional parish records</p>
+      <h1>Reedmere Path Register</h1>
+      <p>Look up a path and compare the latest field note with the earlier survey.</p>
+    </header>
+    <div class="register">
+      <section aria-labelledby="notices">
+        <h2 id="notices">Latest field notes</h2>
+        <nav aria-label="Find a path">
+          <ul>
+            <li><a href="#lower-meadow">01 Lower Water Meadow Path</a></li>
+            <li><a href="#embankment">02 North Embankment Path</a></li>
+          </ul>
+        </nav>
+        <article id="lower-meadow" aria-labelledby="lower-title" tabindex="-1">
+          <h3 id="lower-title">01 Lower Water Meadow Path</h3>
+          <p class="stamp">Reedmere survey office · 14 October 1987</p>
+          <p class="status">Beyond the old culvert: unverified.</p>
+          <p>The 1987 survey records the path to the culvert. Its continuation remains unverified in the current record.</p>
+          <details>
+            <summary>Earlier survey · 21 September 1974</summary>
+            <p>The 1974 sheet shows one continuous path across the water meadow. The continuation appears as a solid line on that sheet.</p>
+          </details>
+        </article>
+        <article id="embankment" aria-labelledby="north-title" tabindex="-1">
+          <h3 id="north-title">02 North Embankment Path</h3>
+          <p class="stamp">Reedmere survey office · 14 October 1987</p>
+          <p class="status">Both ends confirmed in the 1987 survey.</p>
+          <p>The field note confirms the embankment path between its two field gates.</p>
+          <details>
+            <summary>Earlier survey · 21 September 1974</summary>
+            <p>The earlier sheet shows the same two field gates.</p>
+          </details>
+        </article>
+      </section>
+      <figure>
+        <svg viewBox="0 0 380 267" role="img" aria-labelledby="map-title map-description" xmlns="http://www.w3.org/2000/svg">
+          <title id="map-title">Schematic of two paths beside the Reedmere water meadow</title>
+          <desc id="map-description">Path 01 follows the meadow to the old culvert. Beyond the culvert it is dashed for unverified. Path 02 continues beside the embankment as a solid line.</desc>
+          <rect width="380" height="267" fill="#dbe0cc"/>
+          <path d="M0 96 Q95 82 169 102 T380 90 L380 168 Q267 191 181 157 T0 178Z" fill="#b9c5ac"/>
+          <path d="M0 109 Q57 122 111 116 T251 132 T380 111 M0 132 Q68 144 135 134 T249 152 T380 139 M0 155 Q75 156 140 150 T238 169 T380 158" fill="none" stroke="#78846d" stroke-width="1"/>
+          <path d="M0 64 C82 59 104 84 161 70 S276 35 380 58 M0 204 C66 183 126 201 197 195 S309 175 380 187" fill="none" stroke="#68725c" stroke-width="2"/>
+          <path d="M18 205 Q109 179 147 170 L181 150" fill="none" stroke="#712d24" stroke-width="4"/>
+          <path d="M181 150 L214 131 Q262 112 341 93" fill="none" stroke="#712d24" stroke-width="4" stroke-dasharray="8 8"/>
+          <path d="M55 73 Q95 77 160 62 T332 47" fill="none" stroke="#252b22" stroke-width="4"/>
+          <path d="M179 142 L188 151 L181 158 L172 149Z" fill="#f4efe2" stroke="#252b22" stroke-width="2"/>
+          <g fill="#252b22" font-family="system-ui, sans-serif" font-size="15" font-weight="700">
+            <text x="33" y="225">01</text>
+            <text x="45" y="60">02</text>
+            <text x="168" y="186">Old culvert</text>
+          </g>
+        </svg>
+        <figcaption>
+          <p><strong>01</strong> Lower Water Meadow Path. The dashed section beyond the old culvert is unverified.</p>
+          <p><strong>02</strong> North Embankment Path. The field note confirms both ends.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <footer>
+      <p>Original fictional demonstration. <a href="../../../knowledge/aesthetics/folk-horror-pastoral.md">Read the research record and source notes</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
