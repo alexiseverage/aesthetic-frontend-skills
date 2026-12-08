@@ -1,0 +1,235 @@
+:root {
+  color-scheme: light;
+  --paper: #fffaf2;
+  --ink: #222520;
+  --secondary-ink: #4e544b;
+  --rule: #cbc6bd;
+  --highlight: #eee1f4;
+  --outer-bank: #b76ac2;
+  --inner-bank: #e79e84;
+  --islet: #a9bd80;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  width: min(100% - clamp(1rem, 6vw, 2rem), 66rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 8vw, 6rem) 2rem;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  margin-block-end: clamp(2rem, 8vw, 4rem);
+}
+
+.estuary {
+  margin: 0;
+  color: var(--secondary-ink);
+  font-size: .85rem;
+  font-weight: 680;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-weight: 500;
+}
+
+h1 {
+  margin-block: .65rem .9rem;
+  font-size: clamp(2rem, 7vw, 5.7rem);
+  line-height: .98;
+  letter-spacing: -.065em;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  max-width: 36ch;
+  margin: 0;
+  color: var(--secondary-ink);
+  font-size: 1.125rem;
+}
+
+.landform {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1.8;
+}
+
+.bank {
+  position: absolute;
+}
+
+.bank-outer {
+  inset: 2% 8% 9% 0;
+  border-radius: 46% 64% 64% 42% / 52% 62% 45% 54%;
+  background: var(--outer-bank);
+  clip-path: shape(
+    from 1% 64%,
+    curve to 26% 18% with 1% 46% / 10% 29%,
+    curve to 78% 2% with 42% 6% / 61% 0%,
+    curve to 96% 28% with 92% 4% / 101% 16%,
+    curve to 67% 45% with 91% 40% / 76% 38%,
+    curve to 45% 76% with 49% 54% / 52% 69%,
+    curve to 6% 81% with 32% 90% / 14% 94%,
+    curve to 1% 64% with 3% 77% / 0% 70%,
+    close
+  );
+}
+
+.bank-inner {
+  inset: 39% 0 0 28%;
+  border-radius: 67% 37% 54% 57% / 49% 58% 41% 55%;
+  background: var(--inner-bank);
+  clip-path: shape(
+    from 1% 76%,
+    curve to 28% 31% with 9% 67% / 18% 58%,
+    curve to 77% 1% with 41% 0% / 61% 0%,
+    curve to 95% 60% with 100% 3% / 103% 39%,
+    curve to 59% 90% with 88% 78% / 75% 84%,
+    curve to 1% 76% with 26% 104% / 4% 103%,
+    close
+  );
+}
+
+.bank-islet {
+  inset: 15% 3% 62% 70%;
+  border-radius: 60% 40% 66% 43% / 66% 62% 40% 36%;
+  background: var(--islet);
+  transform: rotate(12deg);
+}
+
+.schedule {
+  container-type: inline-size;
+  padding-block: .9rem 0;
+  border-block: 1px solid var(--rule);
+}
+
+.schedule-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .2rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.schedule-header h2 {
+  font-size: clamp(1.65rem, 3vw, 2.45rem);
+  line-height: 1.2;
+}
+
+.schedule-header p,
+footer {
+  margin: 0;
+  color: var(--secondary-ink);
+  font-size: .875rem;
+}
+
+details {
+  background: white;
+  border-top: 1px solid var(--rule);
+}
+
+summary {
+  display: grid;
+  grid-template-columns: 1rem minmax(0, 1fr) auto;
+  gap: .65rem;
+  align-items: baseline;
+  padding: .85rem .9rem;
+  list-style: none;
+  cursor: pointer;
+  font-size: 1.0625rem;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::before {
+  content: "";
+  width: .44rem;
+  height: .44rem;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  transform: rotate(-45deg);
+}
+
+details[open] summary {
+  background: var(--highlight);
+}
+
+details[open] summary::before {
+  transform: translateY(-.15em) rotate(45deg);
+}
+
+summary:focus-visible {
+  position: relative;
+  outline: 3px solid #532277;
+  outline-offset: -3px;
+}
+
+.route-name {
+  font-weight: 675;
+  overflow-wrap: anywhere;
+}
+
+time {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  font-weight: 730;
+}
+
+.route-details {
+  padding: .75rem .9rem .85rem;
+}
+
+.route-details p {
+  margin: 0;
+}
+
+footer {
+  margin-block-start: 1.5rem;
+}
+
+@media (max-width: 42rem) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .landform {
+    width: min(96%, 24rem);
+    margin-inline: auto;
+  }
+}
+
+@container (max-width: 15rem) {
+  summary {
+    grid-template-columns: 1rem minmax(0, 1fr);
+    column-gap: .5rem;
+    row-gap: .15rem;
+    padding-inline: .65rem;
+  }
+
+  time {
+    grid-column: 2;
+  }
+}
