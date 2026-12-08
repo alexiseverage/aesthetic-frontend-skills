@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "Hakone Maruyama product views and maker opening guidance"
 image_count: 27
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Hakone Sliding Puzzle Boxes

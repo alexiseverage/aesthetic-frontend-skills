@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Al Sadu Weaving Cooperative Society, Yale School of Architecture, and published fieldwork by Rana Al-Ogayyal and Ceyda Oskay"
 image_count: 20
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Al Sadu Weaving

@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Smithsonian National Museum of Asian Art and Metropolitan Museum of Art collection images"
 image_count: 22
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Nastaʿlīq Calligraphy

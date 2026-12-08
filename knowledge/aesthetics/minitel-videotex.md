@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Archived videotex data and full emulator replays, France Télécom technical specifications, and Musée du Minitel"
 image_count: 35
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Minitel Videotex

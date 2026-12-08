@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Victoria and Albert Museum collection photographs and collection essays, with independent finding aids for context"
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # OSPAAAL Poster Design

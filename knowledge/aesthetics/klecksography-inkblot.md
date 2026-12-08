@@ -7,7 +7,7 @@ source: Justinus-Kerner-Verein; Kerner 1890 edition scans; TextGrid; MoMA; Whitn
   Seattle Art Museum
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Klecksography
 - Folded inkblot graphics

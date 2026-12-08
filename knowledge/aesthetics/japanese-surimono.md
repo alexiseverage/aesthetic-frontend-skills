@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "The Met, Cleveland Museum of Art, Art Institute of Chicago"
 image_count: 31
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Surimono Poetry Prints

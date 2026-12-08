@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Clásicos Básicos archival captures, published direct screenshots, and official application documentation"
 image_count: 19
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Commander-Style File Managers

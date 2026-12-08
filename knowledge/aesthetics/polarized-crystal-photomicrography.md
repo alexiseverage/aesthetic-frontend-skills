@@ -7,7 +7,7 @@ source: Robert Berdan; Molecular Expressions FSU; Spike Walker; Optica; RIT; Nik
   MicroscopyU
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Polarized-light crystal photography
 - Crystal interference photomicrography

@@ -6,7 +6,7 @@ last_updated: "2026-11-13"
 source: Bandai Namco; Takara Tomy A.R.T.S.; Kitan Club
 image_count: 31
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Capsule vending display walls", "Gashapon display walls"]
 ---
 

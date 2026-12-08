@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "K Laser USA Holographic Pattern Gallery and foil roll samples"
 image_count: 29
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Patterned Diffraction Foil

@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "Library of Congress Printed Ephemera Collection"
 image_count: 29
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Letterpress Auction Broadsides

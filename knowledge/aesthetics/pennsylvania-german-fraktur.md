@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Metropolitan Museum of Art, National Gallery of Art, Library of Congress, Free Library of Philadelphia, Schwenkfelder Library & Heritage Center"
 image_count: 31
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Pennsylvania German Fraktur

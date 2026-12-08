@@ -6,7 +6,7 @@ last_updated: '2026-10-30'
 source: Metropolitan Museum of Art; Aga Khan Museum; Cleveland Museum of Art; LACMA
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Albarelli pharmacy jars
 - Painted albarello vessels

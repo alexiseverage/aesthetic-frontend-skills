@@ -6,7 +6,7 @@ last_updated: "2026-11-06"
 source: "mixed: creator portfolio, creator interviews, licensed cover deliveries and official product campaign"
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Pop-Punk Graphics", "Pop-Punk Merch Design"]
 ---
 

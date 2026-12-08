@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Transport photographs, timed recordings of original hardware, and museum and owner documentation"
 image_count: 23
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Split-Flap Departure Boards
