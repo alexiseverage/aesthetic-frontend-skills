@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery reconciliation · Harbour Street Market</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      font-variant-numeric: tabular-nums;
+      --paper: #f3f3eb;
+      --sheet: #fffef9;
+      --ink: #182b28;
+      --muted: #465753;
+      --rule: #b5c2ba;
+      --header: #16362f;
+      --accent: #174c40;
+      --exception: #783903;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); overflow-wrap: anywhere; }
+    p, dd, h1, h2, dl { margin: 0; }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.15; }
+    h2 { font-size: 1.15rem; line-height: 1.25; }
+    .masthead { background: var(--header); color: white; padding: .8rem max(1rem, calc((100% - 70rem) / 2)); }
+    .masthead strong { letter-spacing: .04em; }
+    .masthead span { display: block; font-size: .85rem; }
+    main { width: min(72rem, 100%); margin: auto; padding: clamp(.6rem, 2vw, 1.25rem); }
+    .title { display: grid; gap: .5rem; margin: .65rem 0 1.5rem; }
+    .title p, .intro, .code { color: var(--muted); font-size: .88rem; }
+    .landmark { padding: .65rem .8rem; background: #d8e5da; border-block: 1px solid var(--rule); }
+    .stock-list { list-style: none; margin: 0; padding: 0; border-inline: 1px solid var(--rule); }
+    .stock-list li {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, .7fr) minmax(0, .9fr) minmax(0, 1fr);
+      gap: .75rem;
+      padding: .8rem;
+      background: var(--sheet);
+      border-bottom: 1px solid var(--rule);
+    }
+    .stock-list li + li:nth-child(even) { background: #edf1eb; }
+    .item-name, .stock-total { font-weight: 700; }
+    .stock-list dt { color: var(--muted); font-size: .76rem; }
+    .stock-list dd + dt { margin-top: .2rem; }
+    .shortage { color: var(--exception); font-weight: 700; }
+    .status { padding: .65rem .8rem; margin-block: .65rem; border-left: .2rem solid var(--accent); }
+    .workbench { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .workbench[hidden] { display: none; }
+    .workbench form { display: grid; align-content: start; gap: .65rem; min-width: 0; padding: .85rem; border: 1px solid var(--rule); background: var(--sheet); }
+    .field { display: grid; gap: .2rem; min-width: 0; }
+    label, legend { font-weight: 700; }
+    fieldset { margin: 0; padding: .4rem .5rem; border: 1px solid var(--rule); min-inline-size: 0; }
+    .option { display: flex; gap: .5rem; align-items: center; font-weight: 400; }
+    .option input { inline-size: 1rem; min-block-size: 1rem; flex: 0 0 auto; margin: 0; }
+    button, input, select { max-inline-size: 100%; min-inline-size: 0; min-block-size: 2.35rem; border: 1px solid var(--accent); border-radius: .15rem; font: inherit; padding: .3rem .5rem; }
+    input, select { inline-size: 100%; background: var(--sheet); color: var(--ink); }
+    button { background: var(--accent); color: white; cursor: pointer; font-weight: 700; justify-self: start; }
+    button:disabled { background: var(--paper); border-color: var(--rule); color: var(--muted); cursor: default; }
+    :focus-visible { outline: 3px solid #134d9c; outline-offset: 2px; }
+    output { display: block; align-self: start; font-weight: 700; }
+    .history { margin-top: 1rem; }
+    #history { margin: 0; padding: 0; list-style: none; }
+    #history li { padding: .6rem .8rem; background: var(--sheet); border-bottom: 1px solid var(--rule); }
+    noscript p { margin-block: .8rem; }
+    @media (max-width: 44rem) {
+      .stock-list li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .stock-list li > :first-child { grid-column: 1 / -1; }
+      .workbench { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 350px) {
+      .stock-list li { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <strong>Harbour Street Market</strong>
+    <span>Store 08 · Fictional training ledger</span>
+  </header>
+  <main>
+    <header class="title">
+      <h1>Delivery reconciliation</h1>
+      <p>Delivery D-208 · River Bend Wholesale · 8 December 2026 · Morning shift</p>
+    </header>
+
+    <section aria-labelledby="stock-heading">
+      <h2 class="landmark" id="stock-heading">Stock and delivery lines</h2>
+      <ul class="stock-list" role="list" aria-labelledby="stock-heading">
+        <li>
+          <div>
+            <p class="item-name">Unsweetened oat drink, shelf-stable multipack</p>
+            <p class="code">Grocery · SKU OAT-06</p>
+          </div>
+          <dl><dt>On hand</dt><dd class="stock-total" id="on-hand">12 units</dd></dl>
+          <dl><dt>Ordered</dt><dd>4 cases of 6 units</dd></dl>
+          <dl><dt>Delivery state</dt><dd class="shortage" id="delivery-state">Short 1 case (6 units)</dd><dd id="receipt-state">Receipt pending</dd></dl>
+        </li>
+        <li>
+          <div><p class="item-name">Apricot preserves</p><p class="code">Grocery · SKU APR-12</p></div>
+          <dl><dt>On hand</dt><dd class="stock-total">20 units</dd></dl>
+          <dl><dt>Ordered</dt><dd>1 case of 12 units</dd></dl>
+          <dl><dt>Delivery state</dt><dd>Received in full</dd><dd>Posted earlier</dd></dl>
+        </li>
+        <li>
+          <div><p class="item-name">Plain sparkling water</p><p class="code">Beverages · SKU SPK-24</p></div>
+          <dl><dt>On hand</dt><dd class="stock-total">62 units</dd></dl>
+          <dl><dt>Ordered</dt><dd>2 cases of 24 units</dd></dl>
+          <dl><dt>Delivery state</dt><dd>Received in full</dd><dd>Posted earlier</dd></dl>
+        </li>
+      </ul>
+    </section>
+
+    <noscript><p>Read-only stock snapshot. Recording a receipt or count requires JavaScript.</p></noscript>
+    <div id="controls" hidden>
+      <p id="posting-result" class="status" role="status" aria-label="Posting result" tabindex="-1">1 receipt pending.</p>
+      <div class="workbench">
+        <form id="receipt" aria-labelledby="receipt-heading">
+          <h2 id="receipt-heading">Receive delivery</h2>
+          <p class="intro">SKU OAT-06 · 6 units per case</p>
+          <div class="field">
+            <label for="cases">Cases received</label>
+            <input id="cases" name="cases" type="number" inputmode="numeric" min="0" max="4" step="1" value="3" aria-describedby="case-limit" required>
+            <p class="intro" id="case-limit">Enter a whole number from 0 to 4 cases.</p>
+          </div>
+          <output for="cases" id="receipt-preview" aria-label="Receipt preview">12 + 18 = 30 units on hand after posting.</output>
+          <button type="submit">Post receipt</button>
+        </form>
+
+        <form id="count" aria-labelledby="count-heading">
+          <h2 id="count-heading">Correct physical count</h2>
+          <p class="intro">SKU OAT-06 · Post the receipt before correcting the count.</p>
+          <div class="field">
+            <label for="counted">Counted units</label>
+            <input id="counted" name="counted" type="number" inputmode="numeric" min="0" max="9999" step="1" required disabled>
+          </div>
+          <fieldset id="reason" disabled>
+            <legend>Reason</legend>
+            <label class="option"><input type="radio" name="reason" value="Physical recount" required> Physical recount</label>
+            <label class="option"><input type="radio" name="reason" value="Damaged unit"> Damaged unit</label>
+          </fieldset>
+          <output for="counted" id="count-preview" aria-label="Count preview">Waiting for receipt.</output>
+          <button type="submit" disabled>Post count</button>
+        </form>
+      </div>
+      <section class="history" aria-labelledby="history-heading">
+        <h2 class="landmark" id="history-heading">Posting history</h2>
+        <ol id="history" role="list" aria-labelledby="history-heading">
+          <li id="empty-history">No postings in this session.</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+  <script>
+    const controls = document.querySelector("#controls");
+    const receipt = document.querySelector("#receipt");
+    const count = document.querySelector("#count");
+    const cases = document.querySelector("#cases");
+    const counted = document.querySelector("#counted");
+    const reason = document.querySelector("#reason");
+    const receiptPreview = document.querySelector("#receipt-preview");
+    const countPreview = document.querySelector("#count-preview");
+    const postReceipt = receipt.querySelector("button");
+    const postCount = count.querySelector("button");
+    const postingResult = document.querySelector("#posting-result");
+    const stock = document.querySelector("#on-hand");
+    const deliveryState = document.querySelector("#delivery-state");
+    const receiptState = document.querySelector("#receipt-state");
+    const historyList = document.querySelector("#history");
+    const caseSize = 6;
+    const orderedCases = 4;
+    let onHand = 12;
+
+    function quantityLabel(value, noun) {
+      return value + " " + noun + (value === 1 ? "" : "s");
+    }
+
+    function deltaLabel(value) {
+      const sign = value < 0 ? "−" : value > 0 ? "+" : "";
+      return sign + quantityLabel(Math.abs(value), "unit");
+    }
+
+    function updateReceiptPreview() {
+      if (!cases.validity.valid) {
+        receiptPreview.textContent = "Enter a whole number from 0 to 4 cases.";
+        deliveryState.textContent = "Receipt quantity needs review";
+        deliveryState.classList.add("shortage");
+        postReceipt.disabled = true;
+        return;
+      }
+
+      const received = cases.valueAsNumber * caseSize;
+      const missing = orderedCases - cases.valueAsNumber;
+      receiptPreview.textContent = onHand + " + " + received + " = " + quantityLabel(onHand + received, "unit") + " on hand after posting.";
+      deliveryState.textContent = missing ?
+        "Short " + quantityLabel(missing, "case") + " (" + quantityLabel(missing * caseSize, "unit") + ")" :
+        "Full quantity matched";
+      deliveryState.classList.toggle("shortage", missing > 0);
+      postReceipt.disabled = false;
+    }
+
+    function updateCountPreview() {
+      const valid = counted.validity.valid;
+      const next = counted.valueAsNumber;
+      postCount.disabled = !valid || !count.elements.reason.value;
+      countPreview.textContent = valid ?
+        onHand + " → " + quantityLabel(next, "unit") + " on hand (" + deltaLabel(next - onHand) + ")." :
+        "Enter the total counted in units.";
+    }
+
+    function logPosting(entry, message) {
+      document.querySelector("#empty-history")?.remove();
+      const line = document.createElement("li");
+      line.textContent = entry;
+      historyList.append(line);
+      stock.textContent = quantityLabel(onHand, "unit");
+      postingResult.textContent = message;
+      postingResult.focus();
+    }
+
+    cases.addEventListener("input", updateReceiptPreview);
+    counted.addEventListener("input", updateCountPreview);
+    reason.addEventListener("change", updateCountPreview);
+
+    receipt.addEventListener("submit", event => {
+      event.preventDefault();
+      if (postReceipt.disabled || !receipt.checkValidity()) return;
+
+      const before = onHand;
+      const received = cases.valueAsNumber * caseSize;
+      const missing = orderedCases * caseSize - received;
+      const result = missing ? quantityLabel(missing, "unit") + " short" : "received in full";
+      onHand += received;
+      cases.disabled = true;
+      postReceipt.disabled = true;
+      receiptState.textContent = "Receipt posted";
+      receiptPreview.textContent = "Posted " + quantityLabel(received, "unit") + ".";
+      counted.disabled = false;
+      reason.disabled = false;
+      updateCountPreview();
+      logPosting(
+        "Receiving D-208 · " + before + " + " + received + " = " + quantityLabel(onHand, "unit") + " · " + result,
+        "Receipt posted. " + quantityLabel(received, "unit") + " added. " +
+          (missing ? quantityLabel(missing, "unit") + " short." : "Full quantity received."),
+      );
+    });
+
+    count.addEventListener("submit", event => {
+      event.preventDefault();
+      if (postCount.disabled || !count.checkValidity()) return;
+
+      const before = onHand;
+      onHand = counted.valueAsNumber;
+      counted.disabled = true;
+      reason.disabled = true;
+      postCount.disabled = true;
+      countPreview.textContent = "Posted " + deltaLabel(onHand - before) + ".";
+      logPosting(
+        count.elements.reason.value + " · " + before + " → " + quantityLabel(onHand, "unit") + " · " + deltaLabel(onHand - before),
+        "Count posted. On hand corrected from " + before + " to " + quantityLabel(onHand, "unit") + ".",
+      );
+    });
+
+    controls.hidden = false;
+  </script>
+</body>
+</html>

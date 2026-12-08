@@ -17,75 +17,75 @@ subsets: []
 
 # Convenience-Store Back-Office Grid
 
-Convenience-Store Back-Office Grid is an operator-facing retail infrastructure aesthetic built from dense ledgers, price books, fuel and inventory reconciliation, shift closeouts, and report-heavy admin surfaces. It is store machinery, not shopper-facing convenience branding.
+Convenience-Store Back-Office Grid is a working interface for people who maintain a store’s records. Be precise about what the adjacent quantities mean. At a receiving desk, three cases of six add 18 units. At a count station, entering 29 units can replace a recorded 30. Put each quantity beside the same item identity and the document or reason that explains the change. [Inspected product evidence, 2018–2026](../../../knowledge/aesthetics/convenience-store-backoffice.md)
 
 ## Scope
 
-Use it for price books, shift closeouts, fuel operations, inventory, vendor reports, lottery/tobacco category tracking, multi-store admin, and accounting-style retail dashboards. Avoid it for shopper-facing retail experiences or polished generic SaaS where c-store operational objects are absent.
+Apply it to price books, inventory, receiving, reconciliation and store reports. Fuel, shift closeout and promotion modules are other store-side briefs. The evidence behind this entry addresses merchandise workflows.
 
 ## 7-Dimension Profile
 
-**Palette**: Neutral ledger surfaces, spreadsheet whites/grays, exception colors, inventory/fuel status accents, and subdued toolbar chrome. Color should identify exceptions, reconciliation state, and report categories.
+**Palette**: Keep record surfaces and rules quiet. Use an action accent for posting or selection and a written status for missing stock or a discrepancy. Negative quantities can be ordinary numerals with a clear sign.
 
-**Type**: Utilitarian sans, spreadsheet numerals, category abbreviations, toolbar labels, compact form copy, all-caps status chips, and printable-report hierarchies.
+**Type**: Set item codes and quantities in legible type, with stable numeric alignment. Leave enough space for a long description, pack basis or document number. Label every quantity with its role and unit.
 
-**Texture**: Gridlines, report tables, input-heavy forms, accounting density, toolbar chrome, row striping, printable report surfaces, and modal report frames.
+**Texture**: Use row rules, light striping or input outlines to make each amount track back to its item. For print, retain the row anchors and blank count cells. Section lines can distinguish subtotals and posting batches.
 
-**Shape**: Square widgets, toolbar rows, modal reports, multi-column data blocks, spreadsheet cells, exception badges, and dense module groupings.
+**Shape**: Rectangular cells and compact controls help align repeated figures. A focused single-item form is valid when it keeps the item, unit, changed amount and result available together.
 
-**Motion**: Posting confirmations, batch actions, exception alerts, dropdown edits, row validation, report generation, and minimal animation.
+**Motion**: The sources document settled states and confirmations. For a new implementation, update the text directly and keep an accessible posting result. Timestamps, audit rows and focus transfer can explain the state with no motion.
 
-**Spatial**: Dashboard-ledger hybrid with low decorative whitespace, persistent side navigation, dense lists/forms, and module groupings by shift, fuel, inventory, vendors, accounting, and promotions.
+**Spatial**: Give store, shift or delivery context a fixed place above the records. Keep identifiers at the start of a row. Place comparable figures in adjacent columns or named fields. Put posting history after the working set so the batch action has a verifiable outcome.
 
-**Cultural markers**: Price book, tank reconciliation, shift closeout, vendor invoices, promo windows, lottery/tobacco categories, shrink reporting, cash drawer totals, fuel inventory, and store-operations vocabulary.
+**Cultural markers**: UPC and vendor item numbers, case/each conversion, invoice and delivery references, on-hand inventory, counted amounts, reasons and separate posting states. Use fuel, lottery or price-book terms when the task includes those objects.
 
 ## Non-Negotiables
 
 **Non-negotiables**:
 
-- C-store operational objects must drive the interface.
-- Ledger/form density and reconciliation workflows are visible.
-- Exceptions, totals, reports, and posting states must be explicit.
-- Shopper-facing polish must not replace operator utility.
+- Anchor each stock line with its item and the scope of the store record.
+- Identify an incoming quantity, a replacement count and a signed adjustment as different operations.
+- Keep item and unit labels legible at narrow widths. Preserve explicit posting state and a retrievable reason or document reference where applicable.
 
 ## Connotation
 
-**Mode:** authentic operational backoffice.
-
-It should feel like store infrastructure: practical, dense, accountable, and unglamorous.
+Practical and accountable. A store worker can locate an item, reconcile it and explain the result at handover.
 
 ## Related / Subsets
 
-- `high-performance-hmi` also handles operations, but this aesthetic is retail/accounting infrastructure rather than industrial process telemetry.
-- `b2b-quick-order-grid` shares dense line-entry utility, but Convenience-Store Back-Office Grid is store-side reconciliation and reporting.
-
-No canonical subsets are defined yet.
+- [B2B Quick Order Grid](b2b-quick-order-grid.md) has the same SKU and case-size vocabulary. On a brief about an oat-drink delivery, its purchaser prepares four cases of six and checks the order cost. Back-office receiving preserves three cases received, the shortage of six units and the changed on-hand balance once posted.
+- Cashier checkout totals a shopper’s selection and captures tender. Back-office receiving and correction account for inventory movement outside that transaction.
+- [High-Performance HMI](high-performance-hmi.md) communicates a process reading and its reference range. A store discrepancy arises from a delivery, count or other auditable record.
 
 ## Frontend / UI Guidance
 
-Prioritize exception queues, shift/fuel/inventory modules, printable reports, batch-posting confirmation, and accessible dense tables. Use clear module headings and preserve auditability of edits.
+Keep the document scope and posted state within reach when the editor changes.
+
+## Information Structure / Interaction
+
+**Source observation**: Read the [source invoice](../../../knowledge/aesthetics/convenience-store-backoffice.md#cstoreoffice-manual-invoice-receiving) at page 15. The item and pack basis lead to the unit and case amounts and the invoice totals below. Compare [IT Retail’s single-item form](../../../knowledge/aesthetics/convenience-store-backoffice.md#it-retail-quick-inventory), where receiving and correction use the same item fields but different quantity inputs. Preserve this distinction if a ledger row becomes a compact form.
+
+**Proposed adaptation**: Open the [worked delivery reconciliation](../../../docs/examples/delivery-reconciliation/README.md). Find the short line by item and confirm that three cases of six add 18 units to the recorded 12. Post the receipt and retain the shortage of one case. Then enter a physical count of 29 with its reason. The history should show separate receipt and correction entries, with the correction changing 30 to 29. Those controls, keyboard focus behavior and exact quantities are proposed design choices.
+
+On a narrow display, let complete labels and product names wrap. Stack the same item, transaction quantity, unit and result in ordinary reading order. A proof fails if a user could read 29 as an amount to add, if the case count loses its unit basis or if recording the count rewrites the receipt event. Keep the submitted result readable with reduced motion or forced colors.
 
 ## CSS Translation
 
-- Color roles: `--surface-ledger`, `--surface-report`, `--line-grid`, `--accent-exception`, `--accent-posted`, `--accent-fuel`, and `--text-total`.
-- Borders/dividers: spreadsheet rules, toolbar separators, modal frames, and report section lines.
-- Radius language: square or low-radius utility controls.
-- Effects: row striping, focus rings, printable report surfaces, and status badges.
-- Layout: persistent nav plus dense module grid and report modals.
-- Motion: minimal confirmation/error feedback with reduced-motion fallback.
+- Use quiet ledger surfaces, tabular numerals, subtle separators and clear text for exceptions.
+- Give labels room to wrap above their values and allow item identity to take a full row on small screens.
+- Give field focus its own visible outline. Use written results and visible button states for successful or incomplete actions.
 
 ## Typography / Fonts
 
-Use a sturdy UI sans with tabular numerics. Compact labels and abbreviations are acceptable when supported by tooltips or glossary affordances.
+A sturdy UI sans with tabular numerals is a proposed default. Keep complete fields such as “Counted units” where space permits. If an abbreviated stock term is necessary, support recognition with a visible expanded label or accessible name.
 
 ## Cultural / Ethical Notes
 
-Operational retail systems affect labor, cash, inventory, and compliance. Do not obscure exceptions, edits, user attribution, or reconciliation state for visual cleanliness.
+A blind count can omit the expected value until verification. Choose the information visible to each role so a manager can compare quantities after counting without instructing the worker to copy the expected stock. Preserve attribution and movement history for consequential updates.
 
 ## Anti-Patterns
 
-- Consumer convenience-store nostalgia without back-office workflows.
-- Generic ERP screens with no fuel, shift, inventory, or c-store category objects.
-- Overly spacious cards that bury line-item review.
-- Animated dashboards that distract from posting and exception handling.
-- Hidden audit trails or ambiguous batch actions.
+- A purchase cart or checkout total in place of a store stock record.
+- An unlabelled quantity field that sometimes adds delivery units and sometimes replaces stock.
+- A row that loses the item, unit or reason during reflow.
+- Status conveyed only by color or a disappearing animation.
