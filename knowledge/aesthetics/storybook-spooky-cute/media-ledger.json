@@ -1,0 +1,1324 @@
+{
+  "media": [
+    {
+      "record_id": "gustavo-door",
+      "artifact_id": "drago-gustavo",
+      "title": "Gustavo, the Shy Ghost",
+      "creator": "Flavia Z. Drago, text and illustration",
+      "source_url": "https://www.candlewick.com/9781536211146/gustavo-the-shy-ghost/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536211146-sample-1.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "724x840",
+      "view": "Publisher sample PDF leaf 7, opening room on the left. PDF page rendered at 724x840 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Small dark serif text sits on the pale plaster and on an unpainted-looking strip near the foot. An arch and a few flying domestic objects invite a closer look. Pink teaware and a line of orange flowers interrupt the mostly brown room."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "gustavo-family",
+      "artifact_id": "drago-gustavo",
+      "title": "Gustavo, the Shy Ghost",
+      "creator": "Flavia Z. Drago, text and illustration",
+      "source_url": "https://www.candlewick.com/9781536211146/gustavo-the-shy-ghost/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536211146-sample-1.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "724x840",
+      "view": "Publisher sample PDF leaf 8, facing side of the room. PDF page rendered at 724x840 px",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Small framed pictures ring a notably blue cemetery image. Flying teaware repeats from the facing page. Domestic furniture, cheery portrait faces and flowering accents make the supernatural part of family life."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "gustavo-door"
+    },
+    {
+      "record_id": "vlad-stairs",
+      "artifact_id": "drago-vlad",
+      "title": "Vlad, el vampirito fabuloso",
+      "creator": "Flavia Z. Drago, text and illustration",
+      "source_url": "https://www.candlewick.com/9781536233339/vlad-el-vampirito-fabuloso/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536233339-sample-1.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "724x840",
+      "view": "Publisher sample PDF leaf 8, castle stair page. PDF page rendered at 724x840 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A high pointed arch gives the black Spanish prose a pale field. Angular railing and bat shapes remain dense at the edges. Small pink cheek marks draw attention to the very difference the story is about."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "vlad-portraits",
+      "artifact_id": "drago-vlad",
+      "title": "Vlad, el vampirito fabuloso",
+      "creator": "Flavia Z. Drago, text and illustration",
+      "source_url": "https://www.candlewick.com/9781536233339/vlad-el-vampirito-fabuloso/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536233339-sample-1.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "724x840",
+      "view": "Publisher sample PDF leaf 7, facing portrait gallery. PDF page rendered at 724x840 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The facing illustration carries dense knots of grayed green, charcoal and brown. Rounded picture frames and the rail translate the Gothic architectural cues into a familiar family gallery."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "vlad-stairs"
+    },
+    {
+      "record_id": "mittens-lamp",
+      "artifact_id": "mylie-mittens",
+      "title": "Mysterious Mittens",
+      "creator": "Jordan Morris, text; Charlie Mylie, illustration",
+      "source_url": "https://www.candlewick.com/9781536233742/mysterious-mittens-a-moontime-cats-halloween-story/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536233742-sample-1.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "747x840",
+      "view": "Publisher sample PDF leaf 7, first sidewalk at night. PDF page rendered at 747x840 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A lamplight stripe illuminates the far sidewalk and a single speech bubble. Cool blue narration sits in the quieter unlit strip below it, and candy forms a low foreground cue."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "mittens-porch",
+      "artifact_id": "mylie-mittens",
+      "title": "Mysterious Mittens",
+      "creator": "Jordan Morris, text; Charlie Mylie, illustration",
+      "source_url": "https://www.candlewick.com/9781536233742/mysterious-mittens-a-moontime-cats-halloween-story/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536233742-sample-1.pdf#page=8",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "747x840",
+      "view": "Publisher sample PDF leaf 8, lit porch and near sidewalk. PDF page rendered at 747x840 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "An open door and warm yellow sidewalk give the near-black scene a familiar destination. Costumed cats repeat the shape of the trick-or-treat procession at a lower scale. Stroke grain is strong in the darker planter and pavement."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "mittens-lamp"
+    },
+    {
+      "record_id": "big-pumpkin-bat",
+      "artifact_id": "schindler-pumpkin",
+      "title": "Big Pumpkin",
+      "creator": "Erica Silverman, text; S. D. Schindler, illustration",
+      "source_url": "https://www.simonandschuster.com/books/Big-Pumpkin/Erica-Silverman/9781665966603",
+      "media_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/interior_spreads/9781665966603/big-pumpkin-9781665966603.in06.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x432",
+      "view": "Publisher spread 06, bat with a proposal. Source 3500x1400, viewed at up to 1080x432 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Most of the ragged, asymmetric monsters cluster at the right. The oversized pumpkin bridges the gutter, while the little bat occupies conspicuous empty sky. Repeated replies appear in one light serif block over a dark cloud."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "big-pumpkin-ghost",
+      "artifact_id": "schindler-pumpkin",
+      "title": "Big Pumpkin",
+      "creator": "Erica Silverman, text; S. D. Schindler, illustration",
+      "source_url": "https://www.simonandschuster.com/books/Big-Pumpkin/Erica-Silverman/9781665966603",
+      "media_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/interior_spreads/9781665966603/big-pumpkin-9781665966603.in02.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "3510x1400",
+      "view": "Publisher spread 02, ghost approaches the pumpkin. Source 3510x1400, viewed at 900x359 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The ghost has an elongated, uneasy face and crosses the whole lower sky. The giant orange pumpkin anchors the right. A fairly calm patch of blue protects the ivory text at upper left, where the ghost's claim is answered by the practical question of making pie."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "big-pumpkin-bat"
+    },
+    {
+      "record_id": "bruja-kitchen",
+      "artifact_id": "freitas-bruja",
+      "title": "If Your Babysitter Is a Bruja",
+      "creator": "Ana Siqueira, text; Irena Freitas, illustration",
+      "source_url": "https://www.simonandschuster.com/books/If-Your-Babysitter-Is-a-Bruja/Ana-Siqueira/9781534488748",
+      "media_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/interior_spreads/9781534488748/if-your-babysitter-is-a-bruja-9781534488748.in03.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x470",
+      "view": "Publisher spread 03, sweeping and mixing. Source 3217x1400, viewed at up to 1080x470 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A teal domestic interior gives way to three mixing vignettes free on white. Text with Spanish words sits between poses with ample room. Pattern stays inside sweater, furniture and other shapes rather than filling the whole reading field."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bruja-tower",
+      "artifact_id": "freitas-bruja",
+      "title": "If Your Babysitter Is a Bruja",
+      "creator": "Ana Siqueira, text; Irena Freitas, illustration",
+      "source_url": "https://www.simonandschuster.com/books/If-Your-Babysitter-Is-a-Bruja/Ana-Siqueira/9781534488748",
+      "media_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/interior_spreads/9781534488748/if-your-babysitter-is-a-bruja-9781534488748.in06.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x470",
+      "view": "Publisher spread 06, imagined ride and tower. Source 3217x1400, viewed at up to 1080x470 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The composition turns title-sized gestures and text through 90 degrees on a black field. White clouds and orange roof cones are strong orientation cues. This is an expressive page-turn exception, not a model for putting essential interface text sideways."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "bruja-kitchen"
+    },
+    {
+      "record_id": "leo-room",
+      "artifact_id": "robinson-leo",
+      "title": "Leo: A Ghost Story",
+      "creator": "Mac Barnett, text; Christian Robinson, illustration",
+      "source_url": "https://www.chroniclebooks.com/products/leo-a-ghost-story",
+      "media_url": "https://www.chroniclebooks.com/cdn/shop/files/81nb5KjZMwL._SL1500_1200x1200.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x676",
+      "view": "Publisher opening view, room before reveal. Source 1200x751, viewed at up to 1080x676 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Weathered-looking blue floral wallpaper, a table and a white window hold across the field. Economical sans-serif text sits on a separate white strip. A familiar room establishes exactly what the next image can change."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "leo-visible",
+      "artifact_id": "robinson-leo",
+      "title": "Leo: A Ghost Story",
+      "creator": "Mac Barnett, text; Christian Robinson, illustration",
+      "source_url": "https://www.chroniclebooks.com/products/leo-a-ghost-story",
+      "media_url": "https://www.chroniclebooks.com/cdn/shop/files/81xTRYPteEL._SL1500_1200x1200.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x676",
+      "view": "Publisher opening view, room after reveal. Source 1200x751, viewed at up to 1080x676 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same furniture, surface marks and window stay in position. A thin blue outline has appeared under the table around a solid book, and the words on the white strip now address the reader directly. No warm light or orange pigment is necessary for this reveal."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "leo-room"
+    },
+    {
+      "record_id": "green-shelf",
+      "artifact_id": "green-friends",
+      "title": "How to Make Friends With a Ghost",
+      "creator": "Rebecca Green, text and illustration",
+      "source_url": "https://www.myblankpaper.com/blog/2017/8/15/how-to-make-friends-with-a-ghost-its-almost-time",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/507477a584ae87aa2d96202b/1502834510927-26HPUPL05DTMLG6FVSSC/Pg26Final.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "900x900",
+      "view": "Artist's Pg26Final, illustration without page copy. Source 2500x2500, viewed at up to 900x900 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A slight outline and pink mark let the ghost emerge from a familiar horizontal shelf. Pencil-like grain differentiates each spine and vessel while the field stays mostly white. The small drawn spine labels are inside the objects, not observations about the book's body type."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bailey-missing",
+      "artifact_id": "bailey-no-such-thing",
+      "title": "No Such Thing",
+      "creator": "Ella Bailey, text and illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/585859/no-such-thing-by-ella-bailey/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/838/741/075/sales-assets/9781838741075_9781838741075_Interior_2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x460",
+      "view": "Publisher spread 02, a series of missing objects. Source 3061x1303, viewed at up to 1080x460 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Six little episodes are separated by white and run around two short lines. The opposing page gives one drawn notice and two lines of text their own widely spaced places."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bailey-cobwebs",
+      "artifact_id": "bailey-no-such-thing",
+      "title": "No Such Thing",
+      "creator": "Ella Bailey, text and illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/585859/no-such-thing-by-ella-bailey/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/838/741/075/sales-assets/9781838741075_9781838741075_Interior_4.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x460",
+      "view": "Publisher spread 04, cobwebs and their apparent cause. Source 3061x1303, viewed at up to 1080x460 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A crowded black bookcase and cobweb outlines occupy the left field. The tiny apparent culprit is on a clean pale floor at the far right. The black sentence groups sit apart in the clear floor and pink wall."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "bailey-missing"
+    },
+    {
+      "record_id": "bailey-party",
+      "artifact_id": "bailey-no-such-thing",
+      "title": "No Such Thing",
+      "creator": "Ella Bailey, text and illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/585859/no-such-thing-by-ella-bailey/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/838/741/075/sales-assets/9781838741075_9781838741075_Interior_5.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x460",
+      "view": "Publisher spread 05, Halloween party. Source 3061x1303, viewed at up to 1080x460 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The darker room is now full of visible partying ghosts. Pumpkin light and a hand-lettered banner give the image a jovial center, with no uninterrupted story-copy zone on this particular spread."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "bailey-missing"
+    },
+    {
+      "record_id": "quilt-gift-path",
+      "artifact_id": "eggenschwiler-quilt",
+      "title": "The Little Ghost Who Was a Quilt",
+      "creator": "Riel Nason, text; Byron Eggenschwiler, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/570147/the-little-ghost-who-was-a-quilt---gift-edition-by-riel-nason-illustrated-by-byron-eggenschwiler/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/774/887/189/sales-assets/9781774887189_Pages%20from%20Naso_9781774887189_all_2p_r1.pdf_Page_05.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x725",
+      "view": "Gift edition preview Page_05, open gate and garden path. Source 5429x3645, viewed at up to 1080x725 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "A stitched blue form is the only substantial hue in the sepia landscape. A broad path leads through an ornate iron gate toward the house. Small lettering has its own empty sky and the surrounding ghosts are open-mouthed or laughing rather than a block of darkness."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "quilt-piano",
+      "artifact_id": "eggenschwiler-quilt",
+      "title": "The Little Ghost Who Was a Quilt",
+      "creator": "Riel Nason, text; Byron Eggenschwiler, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/570147/the-little-ghost-who-was-a-quilt---gift-edition-by-riel-nason-illustrated-by-byron-eggenschwiler/",
+      "media_url": "https://tundrabooks.com/wp-content/uploads/2020/08/2020-PRHC-Young-Readers-Brochure-July-to-Dec.pdf#page=13",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "920x920",
+      "view": "Tundra fall 2020 young readers brochure, PDF leaf 13, reproduced piano illustration. PDF page rendered at 920x920 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "A similar blue patchwork form remains the focus beside a large charcoal piano. The textured dark keybed and broad mullioned window echo an old house, while a sheet of music and a piano stool establish an ordinary activity."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "quilt-gift-path"
+    },
+    {
+      "record_id": "quilt-winter-library",
+      "artifact_id": "eggenschwiler-winter",
+      "title": "The Little Ghost Quilt’s Winter Surprise",
+      "creator": "Riel Nason, text; Byron Eggenschwiler, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/743934/the-little-ghost-quilts-winter-surprise-by-riel-nason-illustrated-by-byron-eggenschwiler/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/774/885/376/sales-assets/9781774885376_Pages%20from%20Binder1.pdf_Page_04.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x723",
+      "view": "Publisher Page_04, indoor library spread. Source 6207x4154, viewed at up to 1080x723 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Muted walls, dark upper corners and a filled bookcase look old and heavy. Small warm reading islands at the fireplace and on armchairs open up the shadows. Each page keeps a separate white text block above the shelves."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "quilt-winter-clock",
+      "artifact_id": "eggenschwiler-winter",
+      "title": "The Little Ghost Quilt’s Winter Surprise",
+      "creator": "Riel Nason, text; Byron Eggenschwiler, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/743934/the-little-ghost-quilts-winter-surprise-by-riel-nason-illustrated-by-byron-eggenschwiler/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/774/885/376/sales-assets/9781774885376_Pages%20from%20Binder1.pdf_Page_09.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x723",
+      "view": "Publisher Page_09, clock tower spread. Source 6207x4154, viewed at up to 1080x723 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A high moon and right-hand clock tower nearly fill the picture. Body type moves to the broad cloud area. The tiny figure still reads from the recurrent blue patchwork. The winter setting tests the dependence on pumpkins and orange."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "quilt-winter-library"
+    },
+    {
+      "record_id": "saltzberg-blanket",
+      "artifact_id": "saltzberg-scary",
+      "title": "A Not-So-Scary Story",
+      "creator": "Barney Saltzberg, text and illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/775872/a-not-so-scary-story-by-barney-saltzberg/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/662/640/858/sales-assets/9781662640858_not_so_scary_story_spread2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x675",
+      "view": "Publisher spread 02, blanket drawn up. Source 1536x960, viewed at up to 1080x675 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The cone of light, dark matte field and two distant speech positions remain legible with very few drawn shapes. White and pale-blue dialogue establish the two voices. A plaid quilt and a protruding tail supply the anticipation."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "saltzberg-thumps",
+      "artifact_id": "saltzberg-scary",
+      "title": "A Not-So-Scary Story",
+      "creator": "Barney Saltzberg, text and illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/775872/a-not-so-scary-story-by-barney-saltzberg/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/662/640/858/sales-assets/9781662640858_not_so_scary_story_spread3.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x675",
+      "view": "Publisher spread 03, voice from beneath the blanket. Source 1536x960, viewed at up to 1080x675 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Three successive sound words step down the field, but the arrangement and two voices stay where they were. The small mouse is now partly out from under the patchwork. The limited flat composition works without a scene full of paper texture."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "saltzberg-blanket"
+    },
+    {
+      "record_id": "five-ghosts-house",
+      "artifact_id": "surplice-five",
+      "title": "Five Little Ghosts",
+      "creator": "Lily Murray, text; Holly Surplice, illustration",
+      "source_url": "https://www.candlewick.com/9781536246780/five-little-ghosts/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/536/246/780/sales-assets/9781536246780_9781536246780_IL_1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x626",
+      "view": "Distributor IL_1, house with flaps shown open. Source 5000x2896, viewed at up to 1080x626 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The curved path ends in the roofline across from three visible flaps. The right side's illustration assigns distinct places to a light fixture, a hearth and a cupboard. The text leading into the count sits in different clear spots from the concealed mini-text."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "five-ghosts-return",
+      "artifact_id": "surplice-five",
+      "title": "Five Little Ghosts",
+      "creator": "Lily Murray, text; Holly Surplice, illustration",
+      "source_url": "https://www.candlewick.com/9781536246780/five-little-ghosts/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/536/246/780/sales-assets/9781536246780_9781536246780_IL_2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x666",
+      "view": "Distributor IL_2, forest with open red flap. Source 5000x3085, viewed at up to 1080x666 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The left page has spare words in a soft pink gap. The flap is broad and red with one large response, opening below a crowded group. The reunion is recognizable even from a small whole-spread view."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "five-ghosts-house"
+    },
+    {
+      "record_id": "ghouldilocks-chair",
+      "artifact_id": "becker-ghouldilocks",
+      "title": "Ghouldilocks and the Three Ghosts",
+      "creator": "Annie Sullivan, text; Paula J. Becker, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/736199/ghouldilocks-and-the-three-ghosts-by-annie-sullivan-illustrated-by-paula-j-becker/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9780/593/709/603/sales-assets/9780593709603_9780593709603_1.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1000x500",
+      "view": "Publisher paired advance views, smallest chair and front door. Source 1000x500, viewed at up to 1000x500 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A large hand-lettered crack breaks a broad white vignette page, with distinct, small serif narration. The paired door image gives much more room to mottled orange and purple. A curling pale scent line links the entrance to the ghoul."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "ghouldilocks-stairs",
+      "artifact_id": "becker-ghouldilocks",
+      "title": "Ghouldilocks and the Three Ghosts",
+      "creator": "Annie Sullivan, text; Paula J. Becker, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/736199/ghouldilocks-and-the-three-ghosts-by-annie-sullivan-illustrated-by-paula-j-becker/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9780/593/709/603/sales-assets/9780593709603_9780593709603_3.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1000x500",
+      "view": "Publisher paired advance views, misunderstanding and staircase. Source 1000x500, viewed at up to 1000x500 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Both the ghoul and the ghosts show alarm. Jagged outlines and hand-lettered dialogue make the scare reciprocal. The dark stair runs across the busy right picture, but regular narration is still at the top rather than in the cascade."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "ghouldilocks-chair"
+    },
+    {
+      "record_id": "jeffers-house-overlay",
+      "artifact_id": "jeffers-house",
+      "title": "There’s a Ghost in This House",
+      "creator": "Oliver Jeffers, text, layout and illustration",
+      "source_url": "https://hrcak.srce.hr/en/file/473508",
+      "media_url": "https://hrcak.srce.hr/en/file/473508#page=15",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "638x900",
+      "view": "Angelaki 2024, PDF leaf 15, printed page 123, figures 9 and 10, two views of one work. Source 886x1250, viewed at up to 638x900 px",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The first view pairs an elaborate grayscale room with plain text on the facing page. The second is an angled photograph where a lifted semi-transparent page visibly hangs above a room. Shape and page construction are readable. Tonal balance on the reproduction does not show the book's full ink palette."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "media_item": "figures 9 and 10",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "ghost-hunt-woods",
+      "artifact_id": "selbert-ghost-hunt",
+      "title": "Magic Flashlight: Ghost Hunt",
+      "creator": "Isabel Otter, text; Kathryn Selbert, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/786041/magic-flashlight-ghost-hunt-by-isabel-otter-illustrated-by-kathryn-selbert/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9781/664/351/615/sales-assets/9781664351615_9781664351615_Page_04.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x580",
+      "view": "Publisher Page_04, forest with bright ghost shapes shown in the sales view. Source 4843x2599, viewed at up to 1080x580 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Tall teal trunks divide the search field. Clean teal areas carry black script-like questions. Bright blue and warm yellow details are easy to pick out against the trees. The outlined orange device is presented at upper right."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "haunted-bag-attic",
+      "artifact_id": "thrussell-haunted-bag",
+      "title": "My Bag Is Haunted",
+      "creator": "Emma Thrussell, art and book project",
+      "source_url": "https://www.emthrussell.com/picture-books",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/5ef34652595f05764b95298b/1717687788424-WRIR0EKCQGZBYD08VJU7/HauntedBag_Attic_Cover.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x736",
+      "view": "Artist's named Attic design. Source 1306x890, viewed at up to 1080x736 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A narrow slant of light frames the central figure and dark bag. Cool squares and layered wash make both readable. The expression on the bag can be read alongside the quieter expression of the person holding it."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "haunted-bag-cuddles",
+      "artifact_id": "thrussell-haunted-bag",
+      "title": "My Bag Is Haunted",
+      "creator": "Emma Thrussell, art and book project",
+      "source_url": "https://www.emthrussell.com/picture-books",
+      "media_url": "https://images.squarespace-cdn.com/content/v1/5ef34652595f05764b95298b/1756981957780-00DNV4K899LX11PHK711/05HauntedBag_Cover.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x736",
+      "view": "Artist's named Cuddles design. Source 1306x890, viewed at up to 1080x736 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Cream and muted orange become much more prominent at the center of the group. Overlapping costume shapes that might be scary by themselves now shelter the scene, with flecks of confetti scattered beyond."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "haunted-bag-attic"
+    },
+    {
+      "record_id": "little-pumpkin-stairs",
+      "artifact_id": "hall-little-pumpkin",
+      "title": "Little Pumpkin’s Halloween",
+      "creator": "Algy Craig Hall, text and illustration",
+      "source_url": "https://www.bouncemarketing.co.uk/wp-content/uploads/2018/07/September-GBS-Kit-small.pdf#page=10",
+      "media_url": "https://www.bouncemarketing.co.uk/wp-content/uploads/2018/07/September-GBS-Kit-small.pdf#page=10",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1050x743",
+      "view": "Distributor advance sheet, PDF leaf 10, lower left staircase spread. PDF page rendered at 1050x743 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A red stair rail makes a strong path from lower left to upper right. Two scaled, color-coded costumes occupy that diagonal. Small dark text is readable on clear paper beside the steps in the trade rendition. The facing mockup has unfinished line art."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "media_item": "Little Pumpkin’s Halloween, staircase"
+    },
+    {
+      "record_id": "stern-pop-up-rooms",
+      "artifact_id": "stern-haunted-house",
+      "title": "In a Spooky Haunted House",
+      "creator": "Joel Stern, text and paper engineering; Nancy Hall, concept; Christopher Lee, illustration",
+      "source_url": "https://www.simonandschuster.com/books/In-a-Spooky-Haunted-House/Joel-Stern/9781534460362",
+      "media_url": "https://movablebooksociety.org/wp-content/uploads/Movable_Stationery_Vol28_2.pdf#page=21",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "696x900",
+      "view": "Movable Stationery 28(2), PDF leaf 21, identified kitchen and raised house. PDF page rendered at 966x1250 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Purple night, black edges and clearly illuminated shutters carry across the book cover and the photographed partly opened house. A second image shows text against a greenish kitchen floor and broad brightly colored shapes. The angled spread shows the built room arrangement, but does not measure its travel or opening force."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "media_item": "In a Spooky Haunted House display, kitchen and raised room"
+    },
+    {
+      "record_id": "broom-storm",
+      "artifact_id": "scheffler-broom",
+      "title": "Room on the Broom",
+      "creator": "Julia Donaldson, text; Axel Scheffler, illustration",
+      "source_url": "https://axelscheffler.com/books-with-julia-donaldson/room-on-the-broom",
+      "media_url": "https://axelscheffler.com/media/pages/books-with-julia-donaldson/room-on-the-broom/858fe24231-1642776606/7-room-on-the-broom-pic-3-col-990x.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "990x715",
+      "view": "Artist's finished storm flight illustration. Source 990x715, viewed at up to 990x715 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The orange broom and cat form a single slanted line ahead of a pointy hat. Their small bright faces interrupt layered blue-gray clouds. Sharp mountain peaks and a bare tree establish the strain beyond the visible travelers."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "broom-sketch",
+      "artifact_id": "scheffler-broom",
+      "title": "Room on the Broom",
+      "creator": "Julia Donaldson, text; Axel Scheffler, illustration",
+      "source_url": "https://axelscheffler.com/books-with-julia-donaldson/room-on-the-broom",
+      "media_url": "https://axelscheffler.com/media/pages/books-with-julia-donaldson/room-on-the-broom/79155ca88c-1642776601/1-room-on-the-broom-sketch-4-b-w-990x.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "576x800",
+      "view": "Artist's character development sheet, not a finished page. Source 990x1375, viewed at up to 576x800 px",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Both trial shapes keep a distinctive long curved nose and peaked hat. Varying the eye, shoulders and mouth changes the apparent mood without changing that outline."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "broom-storm"
+    },
+    {
+      "record_id": "kitten-moving-leaves",
+      "artifact_id": "killen-little-kitten",
+      "title": "The Little Kitten",
+      "creator": "Nicola Killen, text and illustration",
+      "source_url": "https://www.simonandschuster.com/books/The-Little-Kitten/Nicola-Killen/My-Little-Animal-Friend/9781534466968",
+      "media_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/interior_spreads/9781534466968/the-little-kitten-9781534466968.in03.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x551",
+      "view": "Publisher spread 03, moving pile and leaf swirl. Source 2746x1400, viewed at up to 1080x551 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The orange leaves group into a mound and then into a ring with two openings for short phrases. Windows and a single orange door stay small on the pale hillside. Near-monochrome leaves plenty of breathing room into the landscape."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "kitten-seeking",
+      "artifact_id": "killen-little-kitten",
+      "title": "The Little Kitten",
+      "creator": "Nicola Killen, text and illustration",
+      "source_url": "https://www.simonandschuster.com/books/The-Little-Kitten/Nicola-Killen/My-Little-Animal-Friend/9781534466968",
+      "media_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/interior_spreads/9781534466968/the-little-kitten-9781534466968.in05.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x551",
+      "view": "Publisher spread 05, sequence of games and rest. Source 2746x1400, viewed at up to 1080x551 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Three vignettes break up the active page before the broad, still field opposite. Prominent orange leaves keep a connection across both pages, and horizontally rubbed marks are visible in the backgrounds."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "kitten-moving-leaves"
+    },
+    {
+      "record_id": "kitten-jacket",
+      "artifact_id": "killen-little-kitten",
+      "title": "The Little Kitten",
+      "creator": "Nicola Killen, text and illustration",
+      "source_url": "https://www.simonandschuster.com/books/The-Little-Kitten/Nicola-Killen/My-Little-Animal-Friend/9781534466968",
+      "media_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/interior_spreads/9781534466968/the-little-kitten-9781534466968.in01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x384",
+      "view": "Publisher spread 01, flattened full jacket. Source 3938x1400, viewed at up to 1080x384 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Cream branches divide the wrapper into a dark ground with room for orange front lettering. At the spine a thin vertical white trunk carries the title in a different direction. The digital preview shows the marks and color, not the reflective response of foil."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true,
+      "duplicate_of": "kitten-moving-leaves"
+    },
+    {
+      "record_id": "pick-pumpkin-patch",
+      "artifact_id": "jarvis-pick-pumpkin",
+      "title": "Pick a Pumpkin — seasonal control",
+      "creator": "Patricia Toht, text; Jarvis, illustration",
+      "source_url": "https://www.candlewick.com/9781536207644/pick-a-pumpkin/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536207644-sample-1.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "763x840",
+      "view": "Publisher sample PDF leaf 7, field entrance. PDF page rendered at 763x840 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The hand-lettered sign points along a pale fence. Narrative text stays high in open blue. The trio is upright and already on its way together. These visual cues can carry the ordinary pumpkin-picking sequence without an uncanny encounter."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "liniers-bunk",
+      "artifact_id": "liniers-night",
+      "title": "Night Stories: Folktales from Latin America — tone control",
+      "creator": "Liniers, text and art; David Bowles, introduction",
+      "source_url": "https://www.toon-books.com/night-stories.html",
+      "media_url": "https://www.toon-books.com/uploads/1/2/5/6/12564774/ntst-can-you-tell-me-a-story_orig.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1080x729",
+      "view": "Publisher's English bunk-bed image. Source 1158x782, viewed at up to 1080x729 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A pale paper surround and bedside lamp protect a sequence of white speech balloons. The dialogue explicitly requests a scary story, clarifying the comfort of the cold-night setting as a frame for more intense stories."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "mattotti-forest-clue",
+      "artifact_id": "mattotti-hansel",
+      "title": "Hansel & Gretel — Storybook Gothic control",
+      "creator": "Neil Gaiman, reteller; Lorenzo Mattotti, illustration",
+      "source_url": "https://www.toon-books.com/hansel-and-gretel.html",
+      "media_url": "https://www.toon-books.com/uploads/1/2/5/6/12564774/h-gsc-9781662665042txt-30-31_orig.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1080x750",
+      "view": "TOON Books spread 30–31, excerpt from the 2023 paperback. Source 1100x764, viewed at up to 1080x750 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Jagged light catches the cottage deep in the left page, but a trunk splits the house from the two backlit silhouettes. The foreground is almost black. The picture directs the reader toward a place that has yet to become safe."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "duck-pond",
+      "artifact_id": "braun-peekaboo",
+      "title": "Say Peekaboo! Duck’s Spooky Halloween — seasonal control",
+      "creator": "Anne Forni, text; Sébastien Braun, illustration",
+      "source_url": "https://www.penguinrandomhouse.com/books/815781/say-peekaboo-ducks-spooky-halloween-by-anne-forni/",
+      "media_url": "https://assetbucketpublic.7169.prh.com/9798/217/138/531/sales-assets/9798217138531_9798217138531_SPREAD1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1080x653",
+      "view": "Distributor SPREAD1, duck at pond. Source 5675x3431, viewed at up to 1080x653 px",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bright soft-edged pond takes up one page. Text sits on unprinted white on its left and in cool open sky and a bank on its right. The initial problem is forgetting a costume. The inspected spread does not by itself establish an uncanny reveal."
+        }
+      ],
+      "handling": "Temporary inspection view. Link and analysis only. No reproduced file supplied for publication or reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "kohara-access",
+      "artifact_id": "kohara-access",
+      "title": "Ghosts in the House! (2010 US paperback)",
+      "creator": "Kazuno Kohara, text and illustration",
+      "source_url": "https://us.macmillan.com/books/9780312608866/ghostsinthehouse/",
+      "media_url": "https://images.macmillan.com/folio-assets/interiors-images/9780312608866.IN07.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Lead only. Interior media fetch was not usable."
+    },
+    {
+      "record_id": "leila-access",
+      "artifact_id": "leila-access",
+      "title": "Leila, the Perfect Witch (2022 hardcover)",
+      "creator": "Flavia Z. Drago, text and illustration",
+      "source_url": "https://www.candlewick.com/9781536220506/leila-the-perfect-witch/",
+      "media_url": "https://d3kr0g7umcubly.cloudfront.net/candlewick-press-us/pdfs/chapter-sample/9781536220506-sample-1.pdf",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Lead only. Interior media fetch was not usable."
+    },
+    {
+      "record_id": "rand-access",
+      "artifact_id": "rand-access",
+      "title": "The Ghost-Eye Tree (1988 paperback)",
+      "creator": "Bill Martin Jr. and John Archambault, text; Ted Rand, illustration",
+      "source_url": "https://us.macmillan.com/books/9780805009477/theghosteyetree/",
+      "media_url": "https://images.macmillan.com/folio-assets/interiors-images/9780805009477.IN03.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "handling": "Lead only. Interior media fetch was not usable."
+    }
+  ]
+}

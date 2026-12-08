@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Little Library After Closing</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #292831;
+      --paper: #fff6e3;
+      --paper-edge: #d6ab80;
+      --berry: #653449;
+      --night: #272b46;
+      --sky: #514658;
+      --lamp: #ffd587;
+      --grain: repeating-linear-gradient(121deg, transparent 0 3px, #261f3312 4px, transparent 6px 11px);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #eaddc8;
+      color: var(--ink);
+      font: 1.125rem/1.6 Georgia, serif;
+    }
+
+    main {
+      max-inline-size: 65rem;
+      margin: 0 auto;
+      padding: clamp(0.75rem, 4vw, 3.5rem);
+    }
+
+    h1, h2, p { margin: 0; }
+    h1, h2 { overflow-wrap: anywhere; }
+    h1 { max-inline-size: 21ch; font-size: clamp(1.75rem, 4.4vw, 3.15rem); line-height: 1.04; }
+    h2 { font-size: clamp(1.4rem, 3vw, 2.1rem); line-height: 1.1; }
+    h2:focus { outline: none; }
+    header > p { max-inline-size: 49ch; margin: 0.85rem 0 1.4rem; }
+    section > p, details { margin-block-start: 1rem; }
+
+    .spread {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      border: 1px solid var(--paper-edge);
+      border-radius: 0.55rem;
+      overflow: hidden;
+      background: var(--paper);
+      box-shadow: 0 4px #c9a885;
+    }
+
+    .reading { padding: clamp(0.75rem, 4vw, 2.6rem); }
+    .reading section { max-inline-size: 42ch; }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-block-start: 1.6rem;
+    }
+
+    button, summary {
+      font: 700 1rem/1.35 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+
+    button {
+      min-block-size: 44px;
+      padding: 0.5em 0.75em;
+      border: 1px solid var(--berry);
+      border-radius: 0.35rem;
+      color: var(--berry);
+      background: var(--paper);
+    }
+
+    button:not(:disabled), summary { cursor: pointer; }
+    button:disabled { color: #675a5f; border-color: #b0a3a7; }
+    button:focus-visible, summary:focus-visible { outline: 3px solid #6d3880; outline-offset: 4px; }
+    summary { min-block-size: 44px; padding-block: 0.65em; color: var(--berry); }
+    details { border-block: 1px solid var(--paper-edge); }
+    details p { margin-block-end: 0.8rem; }
+    .reading > p { margin-block-start: 0.8rem; font: 0.85rem/1.4 system-ui, sans-serif; }
+
+    .scene {
+      --door: #c16b59;
+      min-block-size: clamp(13rem, 35vw, 25rem);
+      position: relative;
+      background:
+        var(--grain),
+        radial-gradient(ellipse 58% 60% at 76% 73%, #ae766d 0%, transparent 66%),
+        radial-gradient(ellipse 70% 40% at 65% 120%, #c18a6f 30%, #81656d 53%, transparent 54%),
+        linear-gradient(162deg, var(--night), var(--sky) 85%);
+    }
+
+    .scene::before {
+      position: absolute;
+      inset: 16% auto auto 20%;
+      inline-size: 12%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--grain), #ffe6b3;
+      box-shadow: 0 0 24px #fbd49740;
+      content: "";
+    }
+
+    .path {
+      position: absolute;
+      inset: 62% 29% 0 0;
+      clip-path: polygon(81% 0, 99% 0, 75% 80%, 89% 100%, 9% 100%, 31% 62%);
+      background: var(--grain), linear-gradient(169deg, #c6956f, #9f7768);
+    }
+
+    .kiosk {
+      position: absolute;
+      inset: 31% 13% 23% 43%;
+      border: 0.22rem solid #53333d;
+      border-radius: 11% 11% 3% 4%;
+      background: var(--grain), linear-gradient(155deg, var(--door), #a35d59);
+      box-shadow: 0 0.7rem #442f40;
+    }
+
+    .kiosk::before {
+      position: absolute;
+      inset: -22% -14% 86%;
+      background: var(--grain), #563244;
+      clip-path: polygon(3% 64%, 49% 0, 100% 70%, 96% 100%, 0 98%);
+      content: "";
+    }
+
+    .kiosk::after {
+      position: absolute;
+      inset: 14% 17% 31%;
+      border: 0.26rem solid #64414a;
+      border-radius: 0.3rem;
+      background: var(--grain), linear-gradient(90deg, var(--lamp) 47%, #835748 47% 53%, var(--lamp) 53%);
+      box-shadow: 0 0 24px #ffc37575;
+      content: "";
+    }
+
+    .slot {
+      position: absolute;
+      inset: auto 23% 13%;
+      block-size: 10%;
+      border-radius: 0.2rem;
+      background: #3f3043;
+    }
+
+    .scene[data-page="2"] .kiosk { inset: 26% 12% 18% 21%; }
+    .scene[data-page="2"] .path { inset-inline-end: 35%; }
+    .scene[data-page="3"] { --door: #d38a6b; }
+    .scene[data-page="3"] .kiosk::after {
+      background:
+        var(--grain),
+        linear-gradient(0deg, #64414a 8%, transparent 9% 84%, #64414a 85%) no-repeat bottom / 100% 50%,
+        repeating-linear-gradient(90deg, #bd6259 0 13%, #ffe3a2 13% 22%, #718373 22% 36%, #ffe3a2 36% 50%) no-repeat bottom / 100% 48%,
+        linear-gradient(#ffd587, #ffdf9f);
+    }
+
+    @media (min-width: 50rem) {
+      .spread { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .scene { grid-column: 2; grid-row: 1; }
+      .reading { grid-column: 1; grid-row: 1; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>The Little Library After Closing</h1>
+      <p>Follow a tapping sound down the garden path and help a book find its way home.</p>
+    </header>
+
+    <div class="spread">
+      <div class="scene" data-scene data-page="1" aria-hidden="true">
+        <div class="path"></div>
+        <div class="kiosk"><div class="slot"></div></div>
+      </div>
+      <div class="reading">
+        <section data-reading-page>
+          <h2 tabindex="-1">A tap after closing</h2>
+          <p>The garden gate was shut. The lamp was still on. A book waited outside. From down the path came a tap, then another.</p>
+        </section>
+        <section data-reading-page>
+          <h2 tabindex="-1">At the return slot</h2>
+          <p>The sound was louder beside the lamp. Something tapped just above the slot where the books went in.</p>
+          <details>
+            <summary>Read the clue</summary>
+            <p>The loose return-slot flap was tapping in the breeze.</p>
+          </details>
+        </section>
+        <section data-reading-page>
+          <h2 tabindex="-1">Back on the shelf</h2>
+          <p>The book slipped through the flap with one last tap. Through the bright little window you could see its spine beside the others. The book is home.</p>
+        </section>
+        <nav aria-label="Turn pages" hidden>
+          <button type="button" id="previous">Previous page</button>
+          <button type="button" id="next">Next page</button>
+        </nav>
+        <p role="status"></p>
+      </div>
+    </div>
+  </main>
+  <script>
+    const pages = [...document.querySelectorAll("[data-reading-page]")]
+    const scene = document.querySelector("[data-scene]")
+    const status = document.querySelector("[role=status]")
+    const previous = document.querySelector("#previous")
+    const next = document.querySelector("#next")
+    const clue = document.querySelector("details")
+    let index = 0
+
+    function showPage(moveFocus) {
+      for (const [pageIndex, page] of pages.entries()) {
+        page.hidden = pageIndex !== index
+      }
+      clue.open = false
+      scene.dataset.page = index + 1
+      previous.disabled = index === 0
+      next.disabled = index === pages.length - 1
+      status.textContent = `Page ${index + 1} of ${pages.length}`
+      if (moveFocus) pages[index].querySelector("h2").focus()
+    }
+
+    previous.addEventListener("click", () => {
+      index -= 1
+      showPage(true)
+    })
+
+    next.addEventListener("click", () => {
+      index += 1
+      showPage(true)
+    })
+
+    showPage(false)
+    document.querySelector("nav").hidden = false
+  </script>
+</body>
+</html>

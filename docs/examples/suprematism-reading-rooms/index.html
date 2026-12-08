@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading room reservations</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #22221e;
+      background: #f8f6ee;
+      --accent: #a32b24;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
+      gap: clamp(1rem, 6vw, 6rem);
+      max-inline-size: 72rem;
+      margin-inline: auto;
+      padding: clamp(1rem, 6vw, 5rem);
+      overflow-wrap: anywhere;
+    }
+    .field { min-block-size: 23rem; position: relative; }
+    .plane {
+      position: absolute;
+      display: block;
+      inline-size: 42%;
+      block-size: 32%;
+      inset: 18% 11% auto auto;
+      background: var(--accent);
+      transform: rotate(-13deg);
+    }
+    .bar {
+      position: absolute;
+      display: block;
+      inline-size: 25%;
+      block-size: .35rem;
+      inset: auto auto 27% 17%;
+      background: #22221e;
+      transform: rotate(5deg);
+    }
+    main:has(#archive:checked) .plane { inset-block-start: 44%; transform: rotate(8deg); }
+    main:has(#archive:checked) .bar { inset-block-end: 67%; transform: rotate(-5deg); }
+    main[data-edition="neighbor"] .field { display: none; }
+    main[data-edition="neighbor"] .contents { grid-column: 1 / -1; max-inline-size: 42rem; }
+    main[data-edition="neighbor"] h1 { border-inline-start: .7rem solid var(--accent); padding-inline-start: .8rem; }
+    main[data-edition="neighbor"] fieldset { border-block-start: .28rem solid #22221e; margin-block-start: 2rem; }
+    main[data-edition="neighbor"] legend { padding-inline-end: .6rem; }
+    main[data-edition="neighbor"] label { border-block-end: 1px solid #77746d; padding-block-end: .4rem; }
+    h1 { margin-block: 0 .5rem; font-size: 2rem; line-height: 1.1; }
+    form { margin-block-start: 2rem; }
+    fieldset { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+    legend { padding: 0; margin-block-end: .7rem; font-weight: 700; }
+    label {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: start;
+      gap: .65rem;
+      margin-block-end: .75rem;
+      cursor: pointer;
+    }
+    label span { display: block; }
+    input { accent-color: var(--accent); inline-size: 1em; block-size: 1em; margin: .2em 0; }
+    input:focus-visible, button:focus-visible { outline: 3px solid #22221e; outline-offset: 4px; }
+    output { display: block; margin-block: .55rem 1rem; }
+    button {
+      font: inherit;
+      font-weight: 700;
+      padding: .45rem .75rem;
+      color: #f8f6ee;
+      background: #22221e;
+      border: 1px solid #22221e;
+      cursor: pointer;
+      text-align: start;
+    }
+    @media (max-width: 44rem) {
+      main { grid-template-columns: minmax(0, 1fr); }
+      .field { min-block-size: 9rem; }
+      main[data-edition="neighbor"] h1 {
+        border-inline-start: 0;
+        border-block-start: .35rem solid var(--accent);
+        padding: .5rem 0 0;
+      }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <section class="contents" aria-labelledby="title">
+    <h1 id="title">Book a reading room</h1>
+    <p>Choose a seat for Thursday, 18 February.</p>
+    <form>
+      <fieldset>
+        <legend>Available sessions</legend>
+        <label for="garden">
+          <input id="garden" name="session" type="radio" value="garden" checked>
+          <span><strong>Garden reading room</strong><span>10:00–11:30</span></span>
+        </label>
+        <label for="archive">
+          <input id="archive" name="session" type="radio" value="archive">
+          <span><strong>South archive and special collections reading room</strong><span>14:30–16:00</span></span>
+        </label>
+      </fieldset>
+      <output aria-live="polite">Selected: Garden reading room, 10:00–11:30.</output>
+      <button type="submit">Confirm selection</button>
+    </form>
+  </section>
+  <div class="field" aria-hidden="true"><span class="plane"></span><span class="bar"></span></div>
+</main>
+<script>
+  const main = document.querySelector("main");
+  const form = document.querySelector("form");
+  const output = form.querySelector("output");
+
+  function showSelection(prefix) {
+    const label = form.querySelector("input:checked").labels[0];
+    const room = label.querySelector("strong").textContent;
+    const hours = label.querySelector("span span").textContent;
+    output.textContent = `${prefix}: ${room}, ${hours}.`;
+  }
+
+  if (new URLSearchParams(location.search).get("study") === "neighbor") {
+    main.dataset.edition = "neighbor";
+  }
+  form.addEventListener("change", () => showSelection("Selected"));
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    showSelection("Confirmed in this demo");
+  });
+</script>
+</body>
+</html>

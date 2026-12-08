@@ -8,7 +8,7 @@ aliases:
   - Soviet Constructivism
   - Russian avant-garde
 status: canonical
-evidence_level: limited
+evidence_level: standard
 related:
   - die-neue-typographie
   - suprematism
@@ -20,52 +20,58 @@ subsets: []
 
 ## Scope
 
-Russian Constructivism is revolutionary avant-garde communication built from diagonal geometry, photomontage, industrial materiality, and propaganda-grade typography. Use it for urgent public messaging, campaign surfaces, editorial systems, or product stories that need collective, industrial, high-impact force. It is not neutral edgy poster design, generic red-black branding, or soft geometric modernism.
+Russian Constructivism is an early Soviet avant-garde in which geometry, lettering and material parts are made to work together. It spans print, publishing, textile design and spatial construction. Use it when the visible construction can help a reader locate information, compare choices or understand how parts fit. In Rodchenko’s [*Dobrolet air routes*](../../../knowledge/aesthetics/constructivism.md#dobrolet-air-routes), the angular graphic links named cities and the ticket information keeps its own horizontal strip. His upright [LEF subscription poster](../../../knowledge/aesthetics/constructivism.md#lef-subscription-poster) achieves a similar distinction with a frame, punctuation and separate boxes.
 
 ## 7-Dimension Profile
 
-**Palette**: Red/black/cream are prominent, alongside blue, orange, yellow and violet in advertising and exhibition work. Use economical hard color contrasts rather than treating one tricolor as universal.
+**Palette**: Give each strongly contrasting field a job. In the Dobrolet colorways an orange or teal field fits the same artwork. Popova’s violet stripe study and Yermilov’s wood and brass construction provide quieter alternatives. Test actual text contrast in the product.
 
-**Type**: Bold condensed sans-serif, all-caps commands, angled headlines, numerals, captions, and typography as mass communication. Type should feel like a tool, placard, or megaphone.
+**Type**: Give naming, navigation and explanation distinct scales and weights. In *For the Voice*, the edge index stays legible as a set while the page itself changes axes. Use display lettering for short names. Keep values and control names upright and easy to scan.
 
-**Texture**: Photomontage grain, newsprint, poster paste, lithographic flat ink, rough paper, visible cut edges, and industrial metal cues. Avoid glossy gradient polish.
+**Texture**: Make the surface specific to its process. In Popova’s embroidered cover, stitch directions differentiate neighboring parts. In the cooking oil lithograph, bounded ink shapes do that work. Flat color and a clean cut suffice for a screen diagram.
 
-**Shape**: Diagonal wedges, triangles, bars, circles, arrows, rays, interlocking planes, and strong crops. The “red wedge” logic and geometric collision should be legible.
+**Shape**: Use a diagonal to connect labeled points or a curve to reveal an assembly. Yermilov’s brass arc joins a diagonal inside an open wooden rectangle. A rectangular row of labeled boxes works when the task is simple comparison.
 
-**Motion**: Printed diagonal force and montage imply energy but establish no animation timing. Intentional stillness or immediate functional state changes are appropriate web translations.
+**Motion**: Printed sequences and overlapping planes guide the eye. They supply no UI timing measurements. In a selection interface, update the real text and the corresponding graphic marker immediately.
 
-**Spatial**: Asymmetrical force, scale contrast, montage, strong rules and industrial organization. Diagonals and orthogonal grids both occur; purposeful communication matters more than rotating every element.
+**Spatial**: Anchor an angled, circular or repeated area to something stable. Align captions and controls beside it. Preserve the grouping and reading order when the layout narrows.
 
-**Cultural markers**: Lissitzky’s wedge logic, Rodchenko photomontage, ROSTA-style public messaging, Stenberg film-poster energy, industrial production, and art-as-social-instrument rhetoric.
+**Cultural markers**: Constructivist publishing, product design, stage architecture and industrial textile experiments belong to the revolutionary and early Soviet context. Credit each maker and process. State propaganda and routine commercial information appear in the record with distinct purposes.
 
 ## Non-Negotiables
 
-**Non-negotiables**: Purposeful geometric construction, economical forceful color, mass-communication hierarchy, and industrial/social framing are defining. Without them it becomes generic high-contrast modernism.
+**Non-negotiables**: Give geometry a clear job and make the relationship between parts visible. A red palette and angled display lettering alone cannot supply that structure.
 
 ## Connotation
 
-Constructivism is historically tied to Soviet revolutionary politics, propaganda, and the idea of artists as engineers for mass communication. It can feel urgent, collective, and materially purposeful; it can also feel coercive or propagandistic when used casually.
+Constructivist graphics can convey economy, assembly, task hierarchy and collective production. Preserve the historical roles of state commissions and coercive propaganda whenever describing period examples. Choose contemporary subjects and language on their own terms.
 
 ## Related / Subsets
 
-Related: `die-neue-typographie` inherits asymmetry and sans-serif clarity but redirects them toward information design; `suprematism` shares Russian abstraction but is metaphysical and non-utilitarian; `wpa-poster-style` also serves public messaging but is more civic and illustrative.
+[Italian Futurism](futurism.md) can depict distinct positions of a moving form, as in Balla’s *Swifts*. On a repair-bench brief, that relationship could help depict an action in stages. The Constructivist treatment links each labeled bench to the place and information a visitor needs. [Suprematism](suprematism.md) also uses active space and planes, including overlapping territory in Lissitzky’s work. [The New Typography](die-neue-typographie.md) shares legible hierarchy. [WPA Poster Style](wpa-poster-style.md) offers a separate public-information tradition.
 
 ## Frontend / UI Guidance
 
-Use diagonal hero systems, bold command CTAs, montage-like media blocks, stark badges, and public-information hierarchy. Reserve the strongest red/black contrasts for calls to action, alerts, or editorial emphasis. Keep flows understandable; agitation should not break usability.
+When a graphic leads the eye, put the corresponding labels and values at stable positions in real text. Reserve the strongest accent for the selected relationship. Use rules, discrete fields and a clear foreground for diagrams. Keep essential details outside the busy planes.
+
+## Information Structure / Interaction
+
+**Source observation**: In Dobrolet’s route poster, plane marks follow the dotted paths between named cities. The journey time and ticket information sit on their own axes underneath.
+
+**Proposed adaptation**: For a library repair station guide, put available jig widths beneath matching bench IDs in a native choice list. Put the same IDs along one diagonal on a wide diagram. The user who needs an 18 cm jig can choose Bench B with the keyboard and immediately read where to collect its support board. At narrow widths the list and instruction stay in the same order and each ID stays with its jig size, even when the diagram is hidden. A design fails when the angle carries the only identifier, the graphic highlights the wrong bench or the update moves focus away from the user’s choice. [Worked example](../../../docs/examples/constructivism-repair-benches/README.md)
 
 ## CSS Translation
 
-Use skewed panels, clipped polygons, hard color blocks, halftone/noise overlays, duotone photos, thick rules, and layered absolute-positioned planes. Use transforms and clip-path for diagonal thrust, with accessible fallback layouts that preserve hierarchy without relying only on angle.
+Use grid for the upright text fields, borders for separators and one clipped plane for the diagram. Allow the text column to shrink and wrap independently of the geometry. Keep the selected radio and its readable value in normal flow.
 
 ## Typography / Fonts
 
-Choose bold condensed sans or sturdy grotesk families for display, with readable sans for body text. Use all caps selectively for commands and labels; do not set long passages in shouted display type.
+Use sturdy display forms with clear counters and an ordinary readable body face. Keep original historical Cyrillic where relevant and label it correctly. Use a font with real Cyrillic support for Russian content. For a localized station list, let a longer bench name wrap ahead of its value without clipping either. Keep numerals and units with their label and use sentence case for instructions.
 
 ## Cultural / Ethical Notes
 
-Do not borrow revolutionary or Soviet propaganda rhetoric as empty decoration. Keep political references contextual, avoid authoritarian glamour, and be careful using the visual language for commercial manipulation or sensitive civic content.
+Name the original audience or commissioning institution when interpreting period propaganda and retain its historical context. Avoid borrowing party slogans, political emblems or pressure tactics as interface decoration. For visual explanations, link to the archival record and create an original diagram for the new task. [Research profile](../../../knowledge/aesthetics/constructivism.md)
 
 ## Anti-Patterns
 
-Avoid soft rounded UI, pastel palettes, luxury scripts, neutral corporate grids, decorative diagonals with no message hierarchy, or treating photomontage as random collage noise.
+Avoid uncoupled diagonal decoration, rotated controls, faux print wear across primary text, a slogan carrying information the user needs on every visit, or moving a reading surface to simulate printed energy.
