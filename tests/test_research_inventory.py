@@ -136,11 +136,15 @@ def test_reviewed_limitation_exits_the_queue_and_retains_residual_work(tmp_path)
     review_file = tmp_path / relative_review_path
     review_file.parent.mkdir()
     review_file.write_text(json.dumps(review), encoding="utf-8")
-    git("add", "knowledge", "skills")
+    git("add", "docs", "knowledge", "skills")
     git("-c", "user.email=test@example.com", "-c", "user.name=Test", "commit", "-m", "Review Y2K")
     review_file.write_text("{}", encoding="utf-8")
 
-    report = json.loads(inventory("HEAD", repo=tmp_path))
+    first_report = inventory("HEAD", repo=tmp_path)
+    (tmp_path / "docs/research-inventory-baseline.json").write_text("not JSON", encoding="utf-8")
+
+    assert inventory("HEAD", repo=tmp_path) == first_report
+    report = json.loads(first_report)
     y2k = next(entry for entry in report["entries"] if entry["slug"] == "y2k")
 
     assert report["queue"] == []
