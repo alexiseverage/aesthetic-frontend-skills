@@ -41,7 +41,7 @@ The work sample centers one product lineage between 1994 and 1999, with survivin
 
 ### Navigator 1.0N for Windows
 
-- **Work ID:** `netscape-10n-win`. Netscape Communications Corporation, Windows 16-bit release, 1994. Adrian Roselli photographed a 1.0N installation in a Windows XP virtual machine for its 20th anniversary in 2014.
+- **Work ID:** `netscape-10n-win`. Netscape Communications Corporation, Windows 16-bit release, 1994. Adrian Roselli captured a 1.0N installation in a Windows XP virtual machine for its 20th anniversary in 2014.
 - **Inspected view:** `netscape-10n-win-about` · Still. Complete 1134 × 727 capture, accessed 2026-12-08. The toolbar is text-only and the inset Location field is wider than the secondary directory controls. The purple block N is stationary in the upper-right corner. [Roselli's capture notes](https://adrianroselli.blogspot.com/2014/12/20-years-since-netscape-navigator-10.html) · [Version Museum capture](https://www.versionmuseum.com/images/applications/netscape-browser/netscape-browser%5E1994%5Enetscape-navigator-1.0-windows.gif).
 - **Handling:** Netscape application, Adrian Roselli capture, Version Museum reproduction. Reuse terms for the combined view unconfirmed. Checked 2026-12-08. Link and describe.
 
