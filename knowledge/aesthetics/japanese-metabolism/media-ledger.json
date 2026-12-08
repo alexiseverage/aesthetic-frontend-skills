@@ -1,0 +1,412 @@
+{
+  "media": [
+    {
+      "record_id": "nakagin",
+      "artifact_id": "nakagin",
+      "title": "Nakagin Capsule Tower, capsule A1305",
+      "creator": "Kisho Kurokawa Architect & Associates with Kisho Kurokawa, Nobuo Abe, Aiko Mogi, Koji Shimosawa, Kenjiro Ueda and Gengo Matsui",
+      "provenance": "Built 1970–72, the photographed capsule restored 2022–23; Tokyo; MoMA 73.2023",
+      "source_url": "https://www.moma.org/collection/works/434291",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjU5MjY4NCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=86a117bad4f23663",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2000x1334",
+      "view": "restored capsule interior facing porthole",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The circular window stands above a bed fitted to one width. Television, telephone and other controls cluster on the neighboring wall in a compact band. This installation photo shows the size and program of one restored unit."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sky",
+      "artifact_id": "sky",
+      "title": "Sky House",
+      "creator": "Kiyonori Kikutake",
+      "provenance": "Built 1958; Bunkyō, Tokyo; DOCOMOMO Japan 054",
+      "source_url": "https://docomomojapan.com/structure/54/",
+      "media_url": "https://docomomojapan.com/wp-content/themes/docomomo/assets/img/structure/054-a.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1920x1440",
+      "view": "street side, screens flanking a structural pier",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "texture"
+          ],
+          "observation": "A deep roof plane and a lower continuous band enclose screened edges on either side of a concrete pier. The upper living zone is legible as one volume above the property edge."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sky2",
+      "artifact_id": "sky",
+      "title": "Sky House",
+      "creator": "Kiyonori Kikutake",
+      "provenance": "Built 1958; Bunkyō, Tokyo; DOCOMOMO Japan 054",
+      "source_url": "https://docomomojapan.com/structure/54/",
+      "media_url": "https://docomomojapan.com/wp-content/themes/docomomo/assets/img/structure/054-b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1920x1440",
+      "view": "lower slope side, upper band and screens",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The slats turn the corner beneath the slab and light passes through the open part of the screen. The wider pier retains its distinct silhouette in the other view."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true,
+      "duplicate_of": "sky"
+    },
+    {
+      "record_id": "yamanashi",
+      "artifact_id": "yamanashi",
+      "title": "Yamanashi Culture Hall",
+      "creator": "Kenzo Tange",
+      "provenance": "Built 1966; Kofu, Yamanashi; DOCOMOMO Japan 088",
+      "source_url": "https://docomomojapan.com/structure/88/",
+      "media_url": "https://docomomojapan.com/wp-content/themes/docomomo/assets/img/structure/088-a.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1920x1437",
+      "view": "street corner, tall shafts with shorter occupied bands",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Repeated cylinders rise at the edges and recur behind horizontal slabs. A wide opening between the cylinders is paired with several differently enclosed floor bands. The archive describes circulation and services inside the cylinders."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hillside",
+      "artifact_id": "hillside",
+      "title": "Hillside Terrace",
+      "creator": "Fumihiko Maki and Maki and Associates",
+      "provenance": "Built in phases starting 1969; Tokyo; DOCOMOMO Japan 099",
+      "source_url": "https://docomomojapan.com/structure/99/",
+      "media_url": "https://docomomojapan.com/wp-content/themes/docomomo/assets/img/structure/099-a.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1920x1354",
+      "view": "street elevation and ground-level shop line",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The upper white blocks step across the site behind clear ground-level fronts and planted gaps. One stair reads through a diagonal interruption. The studio records development across multiple phases."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sakaide",
+      "artifact_id": "sakaide",
+      "title": "Sakaide Artificial Land",
+      "creator": "Masato Otaka",
+      "provenance": "First phase completed 1968; Kagawa; DOCOMOMO Japan 093",
+      "source_url": "https://docomomojapan.com/structure/93/",
+      "media_url": "https://docomomojapan.com/wp-content/themes/docomomo/assets/img/structure/093-a.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1920x1437",
+      "view": "street corner with occupied platform and repeated upper blocks",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "A thick continuous band running above the shops separates them from the visible balcony blocks above. The project description identifies an elevated shared platform and a mixed program."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sagae",
+      "artifact_id": "sagae",
+      "title": "Sagae City Hall",
+      "creator": "Kisho Kurokawa",
+      "provenance": "Built 1967; Yamagata; DOCOMOMO Japan 089",
+      "source_url": "https://docomomojapan.com/structure/89/",
+      "media_url": "https://docomomojapan.com/wp-content/themes/docomomo/assets/img/structure/089-a.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1920x1438",
+      "view": "outside corner of repetitive upper volume",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "An even bay rhythm turns the corner above a recessed lower story. The uniform upper perimeter is a useful formal exception to visibly replaceable boxes."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "takara",
+      "artifact_id": "takara",
+      "title": "Takara Beautilion",
+      "creator": "Kisho Kurokawa Architect and Associates",
+      "provenance": "Built temporary pavilion; Expo ’70, Suita, Osaka; Texas Tech University Libraries",
+      "source_url": "https://exhibits.lib.ttu.edu/s/openarch/item/30700",
+      "media_url": "https://exhibits.lib.ttu.edu/files/original/1f7cfe185ea12307ede3738dbe214003c8b53c5b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2063x3064",
+      "view": "Elizabeth Sasser's original detail photograph, joints and panel edges",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Rounded frame pieces repeat in different orientations around glazed and opaque faces. Some exposed connection points protrude beyond those faces. Such an incomplete-looking edge can carry actual construction information."
+        }
+      ],
+      "handling": "Photograph © Elizabeth Sasser, published by Texas Tech University Libraries. The archive requires permission for publications. Linked only for analysis.",
+      "downloaded": true
+    },
+    {
+      "record_id": "helix",
+      "artifact_id": "helix",
+      "title": "Helix City Project",
+      "creator": "Kisho Kurokawa",
+      "provenance": "Unbuilt proposal, 1961; Tokyo; MoMA",
+      "source_url": "https://www.moma.org/collection/works/621",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjU4ODc0MyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=98ccb016e0b0a24a",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2000x1526",
+      "view": "whole plan with round clusters and oblique connections",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Round elements build several dense clusters. Curving strings of smaller near-square pieces connect them and branch toward other spaces. Open paper is the model's background."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "floating",
+      "artifact_id": "floating",
+      "title": "Floating City Project",
+      "creator": "Kisho Kurokawa",
+      "provenance": "Unbuilt proposal, 1961; Kasumigaura; MoMA 428.1992",
+      "source_url": "https://www.moma.org/collection/works/623",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjI1MTE5OSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=97e72b92724c7cf8",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1412x2000",
+      "view": "map overlay, read proposed nodes against pre-existing map",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type"
+          ],
+          "observation": "Black circles and branching polygons sit over a printed, tightly lettered map. These added elements extend into the bay where the existing contour lines remain separately legible."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "golgi",
+      "artifact_id": "golgi",
+      "title": "Golgi Structures",
+      "creator": "Fumihiko Maki with model maker Atsushi Tokushige",
+      "provenance": "Unbuilt project, 1967; MoMA 416.1996",
+      "source_url": "https://www.moma.org/collection/works/1037",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjIyOTU3MCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=88d1b2df05e2db90",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2000x719",
+      "view": "side of acrylic and Plexiglas model",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Translucent double-flared volumes cut through a stack of thin flat plates. Their formal rhythm connects bands without the rectangular capsule outlines seen at Nakagin."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tokyo",
+      "artifact_id": "tokyo",
+      "title": "A Plan for Tokyo 1960",
+      "creator": "Kenzo Tange and team",
+      "provenance": "Unbuilt proposal, 1960; Tokyo Bay; Tange archive",
+      "source_url": "https://www.tangeweb.com/works/works_no-22/",
+      "media_url": "https://www.tangeweb.com/tange_wp_manage/wp-content/uploads/1960/01/0022_01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1108x1400",
+      "view": "overhead overview of bay and crossings",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "A strong angled spine crosses the dark water. Repeated perpendicular branches carry smaller units. The proposal can be located in relation to traces of the existing city."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tokyo2",
+      "artifact_id": "tokyo",
+      "title": "A Plan for Tokyo 1960",
+      "creator": "Kenzo Tange and team",
+      "provenance": "Unbuilt proposal, 1960; Tokyo Bay; Tange archive",
+      "source_url": "https://www.tangeweb.com/works/works_no-22/",
+      "media_url": "https://www.tangeweb.com/tange_wp_manage/wp-content/uploads/1960/01/0022_02.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "822x651",
+      "view": "oblique overview of same network",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The projected white branches occupy a shallower strip above the dark bay, with recurring transverse rows. The network is again shown against the surrounding built fabric."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true,
+      "duplicate_of": "tokyo"
+    },
+    {
+      "record_id": "isozaki",
+      "artifact_id": "isozaki",
+      "title": "Joint Core System",
+      "creator": "Arata Isozaki",
+      "provenance": "Unbuilt related project, 1960; Shinjuku, Tokyo; MoMA 1204.2000",
+      "source_url": "https://www.moma.org/collection/works/815",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjUzMDExMiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=86ddd3776c7d2ab8",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "2000x1248",
+      "view": "elevation, pylons and suspended grids",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Textured pylons are continuous across sections of the drawing. Dense horizontal grids span between them above the existing street. The museum identifies Isozaki as adjacent to, rather than a formal member of, the group."
+        }
+      ],
+      "handling": "Reproduction supplied by the linked institution or practice. This profile links the inspected image; display, crop, distribution and production reuse have not been cleared.",
+      "downloaded": true
+    }
+  ]
+}

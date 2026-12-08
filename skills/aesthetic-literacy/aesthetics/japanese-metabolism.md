@@ -5,7 +5,7 @@ family: "historical-design-movements"
 era: "c. 1960–1970s (postwar Japanese architectural futurism)"
 aliases: ["Metabolism", "Metabolist architecture", "Japanese Metabolist movement"]
 status: "canonical"
-evidence_level: "limited"
+evidence_level: "standard"
 related: ["high-tech-architecture", "j-gov-futurism", "solarpunk", "futurism"]
 subsets: []
 ---
@@ -16,7 +16,7 @@ Postwar Japanese megastructure futurism: modular capsules, infrastructural frame
 
 ## Scope
 
-Use this aesthetic only where its full visual system supports the product, editorial, cultural, or institutional context. Keep the translation anchored in the source profile instead of extracting isolated decorative motifs.
+Use this aesthetic where longer-lived infrastructure and changeable program have distinct roles. Separate realized work, restored specimens and speculative proposals before borrowing their visible relationships.
 
 Origin context: Metabolism was launched by young Japanese architects around the 1960 World Design Conference, proposing cities and buildings that could grow, renew, and replace parts in response to postwar urbanization and technological optimism.
 
@@ -30,7 +30,7 @@ Origin context: Metabolism was launched by young Japanese architects around the 
 
 **Shape**: capsules, plug-in modules, towers, branching frames, circular portholes, hex/cell diagrams, elevated decks, and repeated units attached to a larger infrastructural skeleton.
 
-**Motion**: growth, docking, replacement, expansion, map zoom, phased construction, capsule insertion, and slow infrastructure pulses; avoid arcade spaceship effects.
+**Motion**: Historical expansion and replacement are documented per project. Use stillness or an explicit phase selector in a contemporary interface.
 
 **Spatial**: multi-level urban sections, megastructure grids, sectional drawings, clusters around cores, city-as-network layouts, and long-range planning timelines.
 
@@ -60,7 +60,7 @@ high-tech-architecture also exposes systems but is more British/Western structur
 
 ## Frontend / UI Guidance
 
-Works for infrastructure tools, planning dashboards, modular product systems, city-data interfaces, robotics maps, and future archives. Include sectional diagrams, module IDs, capsule grids, expansion states, and clear postwar architectural references. Avoid fake Japanese scripts, anime cyberpunk shorthand, capsule tropes without urban logic, or treating Japan as generic futurism.
+Keep the long-lived part of the interface visible. At Yamanashi Culture Hall the cylindrical cores support shorter horizontal work floors. For a workshop directory that maps to one stable shared service desk with changeable bench availability. Put the classroom idea in a proposed section. Give each live bench a text status and allow booking only for eligible rooms. The layout fails if the prospective room can be booked or the local states become ambiguous. The same brief in High-Tech Architecture could emphasize how an exposed service reaches the benches. [Yamanashi documentation](https://docomomojapan.com/structure/88/)
 
 ## CSS Translation
 
@@ -68,7 +68,7 @@ Works for infrastructure tools, planning dashboards, modular product systems, ci
 - Surfaces and borders should translate the texture dimension: raw concrete, steel joints, glass, prefabricated panels, blueprint lines, aerial city maps, service pipes, and gridded megastructure frames.
 - Shape language should follow the source geometry: capsules, plug-in modules, towers, branching frames, circular portholes, hex/cell diagrams, elevated decks, and repeated units attached to a larger infrastructural skeleton.
 - Layout should preserve the spatial convention before adding ornament: multi-level urban sections, megastructure grids, sectional drawings, clusters around cores, city-as-network layouts, and long-range planning timelines.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: growth, docking, replacement, expansion, map zoom, phased construction, capsule insertion, and slow infrastructure pulses; avoid arcade spaceship effects.
+- Give each update or disclosure a settled text state. Motion and any speed, easing or timeline value are modern proposals.
 
 ## Typography / Fonts
 
