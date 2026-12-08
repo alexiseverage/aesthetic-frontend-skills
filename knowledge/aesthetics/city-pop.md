@@ -2,8 +2,8 @@
 slug: city-pop
 label: City Pop Visual Language
 first_researched: "2026-07-15"
-last_updated: "2026-11-13"
-source: mixed text sources; no downloaded image corpus
+last_updated: "2026-12-08"
+source: linked exhibition catalogue, artist gallery, and record sleeve reproductions
 image_count: 32
 evidence_level: standard
 new_aesthetic: false
@@ -12,54 +12,23 @@ aliases: ["citypop", "City Pop aesthetic", "Hiroshi Nagai style"]
 
 # City Pop Visual Language
 
-## Source / Evidence Links
+City Pop Visual Language draws on Japanese popular-music packaging and its later revival. In one influential illustrated strand, hard shadows, broad sky or water, and a low horizon give city and resort scenes a clear sense of place. Dusk and night appear alongside daylight. Period sleeves also use photographic portraits and varied lettering.
 
-- https://en.wikipedia.org/wiki/City_pop
-- https://en.wikipedia.org/wiki/Hiroshi_Nagai
-- https://www.thevinylfactory.com/features/japanese-illustrator-hiroshi-nagai-cover-art
+The 2026-11-13 review recorded 32 unique still works across The Japan Foundation’s Nagai exhibition catalogue, Eizin Suzuki’s gallery, and record sleeve reproductions. The corpus centers on those illustration lineages and a small sleeve comparison. It supports a bounded design vocabulary rather than a frequency estimate for the genre.
 
 ## Dimension Synthesis
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | clear blue skies, pool cyan, sunset orange, pink, coral, lavender, and pastel architecture tones. | night-city neon variants and seafoam travel-brochure pastels. | dark cyberpunk palettes that remove the sunlit leisure signal. |
-| Type | clean Japanese/English commercial display type, rounded sanses, and album-cover titling with airy optimism. | bilingual layouts and geometric support sans. | aggressive chrome extrusion or distressed underground type. |
-| Texture | flat illustrative surfaces, hard-edged shadows, and low-noise airbrushed cleanliness. | soft print grain from record-sleeve reproduction. | grit-heavy textures, VHS degradation, or thick material distress. |
-| Shape | palm silhouettes, pools, low-rise modernist architecture, horizon lines, sports cars, and simplified geometric buildings. | marinas, hotel balconies, and airport-leisure motifs. | gothic ornament, brutalist mass, or surreal vaporwave sculpture. |
-| Motion | stillness, warm drift, and slow horizon or sunlight movement. | gentle parallax in cityscape layers. | high-velocity chase motion or horror-surreal glitches. |
-| Spatial | deep horizon compositions, foreground pool/road with city beyond, and poster-like centered scenes. | album-cover framing and border treatments. | claustrophobic dense layering with no sky or breathing room. |
-| Cultural markers | Japanese bubble-era leisure, Hiroshi Nagai imagery, AOR album packaging, coastal urban optimism, and summer nostalgia. | future-funk revival quoting the same visual language. | generic retro-80s neon with no Japanese leisure context. |
+| Dimension | Observation and scope |
+| --- | --- |
+| Palette | CP07 organizes pool, foliage and architecture beneath a large blue sky. CP05 and CP15 use violet and dark blue with yellow lights or reflections. The night palette has evidence both in an origin-era painting and later work. |
+| Type | Illustrated signage can carry the scene, as in CE09. CL02 uses angled handwritten lettering and CL04 uses large rounded lettering across two axes. The corpus supports varied titling. Use independently readable typography for interface labels. |
+| Texture | CP04 and CP11 describe clean painted planes and hard shadows. CP02 records stippled foliage, and CL02 and CL03 use photography. A matte, low-noise treatment suits the illustrated route. |
+| Shape | CP09 frames the coast with a rectangular pool and strong rail. CP08 uses an oval pool, and CE08 places oversized music equipment above an orthogonal city. Use a few precise silhouettes to establish scale and place. |
+| Motion | All counted evidence is still. A settled composition is sufficient for an interface. Any drift, shimmer or transition timing is a contemporary design choice. |
+| Spatial | CP20 leaves a large sky over a low strip of shore, while CP05 stacks silhouettes above water reflections. CL03 uses a tightly cropped portrait and a small, centered title. Broad depth bands belong to the illustrated strand. |
+| Cultural markers | CL01 and CL02 are sleeves for early-1980s releases. CE10 is a later Suzuki print, and CL05 is a revival compilation. Identify the artist, work and release or publication context when discussing a reference. |
 
 ## Image Descriptions
-
-No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
-
-## Analysis
-
-City Pop’s provenance is split between the original late-1970s/1980s Japanese music culture and the later internet codification of its visual language around artists such as Hiroshi Nagai. The sources support treating the aesthetic not as all-purpose '80s retro' but as a specific leisure-and-optimism visual system tied to album sleeves, resort imagery, and metropolitan aspiration.
-
-Representative visual evidence centers on blue-sky horizon scenes, pools, palms, cars, and flat architectural illustration. Compared with synthwave, city-pop is less nocturnal and less aggressive; the emotional register is a warm summer day rather than a neon chase sequence.
-
-Ethical and usage note: contemporary reuse often abstracts the look away from its Japanese cultural and economic context. Avoid reducing it to decorative kanji plus palms; keep the bubble-era leisure, music packaging, and place-specific optimism legible.
-
-## Connections
-
-- `synthwave` — palette adjacency exists, but synthwave is dark, neon, and speed-driven where city-pop is daylight, resort-like, and relaxed.
-- `vaporwave` — vaporwave adds irony, decay, and consumer-simulacrum; city-pop remains earnest and sunlit.
-- `konbini-utility` — both are Japan-linked, but Konbini Utility is operational retail clarity rather than aspirational leisure nostalgia.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.
-
-
-## 2026-11-13 — Direct artifact review and corrections
-
-This dated review supersedes incompatible universal rules in the earlier synthesis; historical research notes above remain as a record. 32 unique fully inspected artifacts passed source, legibility and observation review against a minimum of 10 and a working target of 30. Counts do not establish uniformly high confidence or complete historical coverage. Nagai and Suzuki are important strands rather than the whole genre. Contemporary prints and revival compilations are distinguished from original-period sleeves.
-
-Original-period and later Nagai paintings include daylight, sunset and night. Published record covers also include portrait photography and diverse type. No single time of day, illustration subject or rounded font family is universal.
-
-### Inspected corpus
 
 Counts refer to underlying works, not thumbnails or download totals. Repeated crops, colorways and identity applications were grouped. Separate captioned works in a shared PDF were reviewed individually; the document URL is a container, not a single artwork.
 
@@ -96,18 +65,62 @@ Counts refer to underlying works, not thumbnails or download totals. Repeated cr
 - [CL05] Pacific Breeze: Japanese City Pop, AOR & Boogie 1976-1986 — Record artwork as reproduced by Light in the Attic; individual art credit to verify. [Source](https://lightintheattic.net/products/pacific-breeze-japanese-city-pop-aor-boogie-1976-1986). White border around a Nagai pool scene: flat pink deck, mint/pink cubic pavilions, dark palms and oversized deep blue sky. A later compilation quoting an earlier illustration lineage; distinct painting from catalogue corpus.
 - [CL06] Bi・Ki・Ni — Record artwork as reproduced by Light in the Attic; individual art credit to verify. [Source](https://lightintheattic.net/products/bi-ki-ni). Warm photographic close portrait, large gray hat, small magenta italic title at lower right. Boundary evidence against mandatory cyan/magenta landscape imagery across all City Pop records.
 
-### Claim support and confidence
+## Analysis
 
-| Dimension | Support and limit | Confidence |
-| --- | --- | --- |
-| Palette | Clear blue and pool cyan, sunset coral, orange, pink, lavender, deep violet and night-city contrasts. Day, sunset and night all occur in the inspected Nagai corpus; darkness alone does not turn a composition into Synthwave. | Moderate within corpus; breadth caveat above |
-| Type | Commercial Japanese/English album titling, clean sans, script and other display treatments; photographic sleeves also occur. No one rounded font family defines the music genre. Keep interface text readable and use real language with care. | Moderate within corpus; breadth caveat above |
-| Texture | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
-| Shape | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
-| Motion | All counted evidence is static; no source playback or live interaction timing was established. Stillness and any UI timing are application choices. | Unknown for historical timing |
-| Spatial | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
-| Cultural markers | The listed full-artifact observations support the retained canonical guidance within the stated corpus scope. Exact fonts, measurements and population frequencies are not inferred. | Moderate within corpus; breadth caveat above |
+Use the documented music-packaging context and an intentional image-to-type hierarchy. For an illustrated interface, frame an urban or coastal view with one clear focal object and let quieter planes hold readable text. Keep navigation, metadata and actions legible on their own surfaces. The record-cover comparisons support more than one composition and type treatment.
 
-### Rights and remaining work
+Before reproducing an example, verify the original art or photography credit, the sleeve edition and permission for the specific use. Linked source images are available as research references.
 
-Source media was viewed for analysis only. Copyright and trademark remain with credited creators and institutions; this review grants no redistribution or production-use clearance. No source artwork is bundled here. Exact pixel colors, typefaces, easing and durations are not established unless the cited creator explicitly documents them. Nagai and Suzuki are important strands rather than the whole genre. Contemporary prints and revival compilations are distinguished from original-period sleeves.
+## Connections
+
+- **Synthwave** often uses a luminous grid and a forward-driving road perspective. Compare City Pop dusk through skyline, water or architectural depth and its music-packaging context.
+- **Vaporwave** often puts degradation and collage at the center. City Pop’s illustrated strand can keep the scene and hierarchy clean.
+- **Konbini Utility** draws on Japanese retail operations and practical wayfinding.
+
+## Research Updates
+
+- 2026-12-08. Reviewed the 32-work record and moved the artifact-based synthesis ahead of the earlier text-only account. The corpus count is from November 13.
+- 2026-11-13. Inspected and recorded the visual corpus. Crops, colorways and repeated applications were grouped by work. A captioned work in a shared document is eligible as a distinct record.
+
+## Research History
+
+The July 15, 2026 text-only pass below is retained for provenance. Its template headings and prevalence claims were superseded by the visual review.
+
+### Source / Evidence Links
+- https://en.wikipedia.org/wiki/City_pop
+- https://en.wikipedia.org/wiki/Hiroshi_Nagai
+- https://www.thevinylfactory.com/features/japanese-illustrator-hiroshi-nagai-cover-art
+
+### Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | clear blue skies, pool cyan, sunset orange, pink, coral, lavender, and pastel architecture tones. | night-city neon variants and seafoam travel-brochure pastels. | dark cyberpunk palettes that remove the sunlit leisure signal. |
+| Type | clean Japanese/English commercial display type, rounded sanses, and album-cover titling with airy optimism. | bilingual layouts and geometric support sans. | aggressive chrome extrusion or distressed underground type. |
+| Texture | flat illustrative surfaces, hard-edged shadows, and low-noise airbrushed cleanliness. | soft print grain from record-sleeve reproduction. | grit-heavy textures, VHS degradation, or thick material distress. |
+| Shape | palm silhouettes, pools, low-rise modernist architecture, horizon lines, sports cars, and simplified geometric buildings. | marinas, hotel balconies, and airport-leisure motifs. | gothic ornament, brutalist mass, or surreal vaporwave sculpture. |
+| Motion | stillness, warm drift, and slow horizon or sunlight movement. | gentle parallax in cityscape layers. | high-velocity chase motion or horror-surreal glitches. |
+| Spatial | deep horizon compositions, foreground pool/road with city beyond, and poster-like centered scenes. | album-cover framing and border treatments. | claustrophobic dense layering with no sky or breathing room. |
+| Cultural markers | Japanese bubble-era leisure, Hiroshi Nagai imagery, AOR album packaging, coastal urban optimism, and summer nostalgia. | future-funk revival quoting the same visual language. | generic retro-80s neon with no Japanese leisure context. |
+
+### Image Descriptions
+
+No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
+
+### Analysis
+
+City Pop’s provenance is split between the original late-1970s/1980s Japanese music culture and the later internet codification of its visual language around artists such as Hiroshi Nagai. The sources support treating the aesthetic not as all-purpose '80s retro' but as a specific leisure-and-optimism visual system tied to album sleeves, resort imagery, and metropolitan aspiration.
+
+Representative visual evidence centers on blue-sky horizon scenes, pools, palms, cars, and flat architectural illustration. Compared with synthwave, city-pop is less nocturnal and less aggressive; the emotional register is a warm summer day rather than a neon chase sequence.
+
+Ethical and usage note: contemporary reuse often abstracts the look away from its Japanese cultural and economic context. Avoid reducing it to decorative kanji plus palms; keep the bubble-era leisure, music packaging, and place-specific optimism legible.
+
+### Connections
+
+- `synthwave` — palette adjacency exists, but synthwave is dark, neon, and speed-driven where city-pop is daylight, resort-like, and relaxed.
+- `vaporwave` — vaporwave adds irony, decay, and consumer-simulacrum; city-pop remains earnest and sunlit.
+- `konbini-utility` — both are Japan-linked, but Konbini Utility is operational retail clarity rather than aspirational leisure nostalgia.
+
+### Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.

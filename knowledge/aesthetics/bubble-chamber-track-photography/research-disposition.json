@@ -1,0 +1,5 @@
+{
+  "disposition": "documented-limitation",
+  "rationale": "CERN records 11234, 11269 and 11271 show branching, crossing and sparse trajectories within bounded photographic negatives. The samples document recorded geometry rather than the actual timing of events.",
+  "remaining_work": "If expanding beyond the CERN sample, compare complete plates from another apparatus and verify physical interpretations with the experiment records."
+}
