@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Shift · Repair bench</title>
+<style>
+  :root {
+    color-scheme: light;
+    --stock: #f5eddf;
+    --ink: #221a21;
+    --pink: #ff8aa3;
+    --rule: #74606a;
+    font-family: system-ui, sans-serif;
+    line-height: 1.5;
+    background: var(--stock);
+    color: var(--ink);
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-inline-size: 75rem; padding: clamp(1rem, 5vw, 5rem); margin-inline: auto; }
+  header { border-block-start: .35rem solid; padding-block: 1rem 2rem; }
+  .venue { margin: 0; font: 700 .875rem/1.5 ui-monospace, monospace; }
+
+  .bill {
+    font: 950 clamp(3.2rem, 12vw, 9rem)/.82 system-ui, sans-serif;
+    letter-spacing: -.075em;
+    margin: .35em 0 .23em;
+    overflow-wrap: anywhere;
+  }
+
+  .bill span { display: inline-block; }
+  .bill .raised { font-family: Georgia, serif; transform: translateY(-.08em) rotate(-8deg); }
+  .bill .second-line { background: var(--pink); padding: .08em .22em .17em .12em; margin-inline-start: .7em; }
+  .bill .tall { transform: scaleY(1.24) translateY(-.01em); margin-inline-end: .025em; }
+  .bill .lowered { transform: translateY(.11em) rotate(6deg); }
+  .intro { max-inline-size: 36rem; margin: 0; font-size: 1.125rem; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 2fr);
+    gap: clamp(2rem, 5vw, 6rem);
+    border-block-start: 1px solid var(--rule);
+    padding-block-start: 1.3rem;
+  }
+
+  h2 { margin: 0 0 .4rem; font-size: 1.4rem; line-height: 1.2; }
+  p { margin: 0 0 .8rem; }
+  fieldset { border: 0; padding: 0; margin: 1rem 0; min-inline-size: 0; }
+  legend { padding: 0; margin-block-end: .45rem; font-weight: 700; }
+  label { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .65rem; align-items: baseline; padding: .75rem .5rem; border-block-end: 1px solid var(--rule); }
+  label:first-of-type { border-block-start: 1px solid var(--rule); }
+  input { margin: .15rem; accent-color: var(--ink); }
+  label span { overflow-wrap: anywhere; }
+  time { font-weight: 750; }
+  button { padding: .65rem 1.05rem; font: inherit; font-weight: 750; background: var(--ink); color: var(--stock); border: 2px solid var(--ink); cursor: pointer; }
+  :focus-visible { outline: 3px solid #833c78; outline-offset: 3px; }
+  #reservation { display: block; margin-block-start: .8rem; }
+  .demo { margin-block-start: 2rem; font-size: .875rem; }
+
+  @media (max-width: 42rem) {
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    .bill { font-size: clamp(2rem, 12vw, 4rem); }
+    .bill .second-line { margin-inline-start: .12em; }
+  }
+
+  @media (forced-colors: active) {
+    :focus-visible { outline-color: Highlight; }
+    button { border-color: ButtonText; }
+  }
+</style>
+<main>
+  <header>
+    <p class="venue">Community repair night · Friday, January 15</p>
+    <h1 class="bill" aria-label="Second Shift"><span aria-hidden="true">SEC<span class="raised">O</span>ND<br><span class="second-line">S<span class="tall">H</span>I<span class="lowered">F</span>T</span></span></h1>
+    <p class="intro">Bring one broken item and work alongside a volunteer to fix it.</p>
+  </header>
+  <div class="layout">
+    <section aria-labelledby="schedule">
+      <h2 id="schedule">Hold a repair bench</h2>
+      <p>Each session lasts 25 minutes.</p>
+      <form id="bench-form" action="#reservation">
+        <fieldset>
+          <legend>Choose an arrival time</legend>
+          <label><input type="radio" name="slot" value="5:40 pm" required><span><time datetime="17:40">5:40 pm</time> · Clothing and soft goods</span></label>
+          <label><input type="radio" name="slot" value="6:10 pm"><span><time datetime="18:10">6:10 pm</time> · Small household appliances</span></label>
+          <label><input type="radio" name="slot" value="6:40 pm"><span><time datetime="18:40">6:40 pm</time> · Lamps and lighting</span></label>
+        </fieldset>
+        <button type="submit" hidden>Hold this bench</button>
+        <p id="reservation" role="status"></p>
+        <noscript><p>The schedule is available here. Visit the check-in desk to request a time.</p></noscript>
+      </form>
+    </section>
+    <aside aria-labelledby="check-in">
+      <h2 id="check-in">Check in at Door C</h2>
+      <p>Hewitt Workshop<br>14 Foundry Lane</p>
+      <p>Bring your item and any parts that came loose.</p>
+    </aside>
+  </div>
+  <p class="demo">Original design exercise · Reservations are simulated.</p>
+</main>
+<script>
+  const form = document.querySelector('#bench-form');
+  const reservation = document.querySelector('#reservation');
+
+  form.querySelector('button').hidden = false;
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const slot = new FormData(form).get('slot');
+    reservation.textContent = `Bench held for ${slot}. Check in at Door C.`;
+  });
+</script>
+</html>
