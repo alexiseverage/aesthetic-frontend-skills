@@ -1,0 +1,354 @@
+{
+  "media": [
+    {
+      "artifact_id": "frontpage-express-2",
+      "record_id": "fpexpress-sections",
+      "title": "Microsoft FrontPage Express 2.0, Personal Home Page Wizard",
+      "creator": "Microsoft, software; Michael Bednarek, review",
+      "publisher": "irt.org",
+      "work_date": "Express 2.0, Windows 98 era; capture date unverified",
+      "location": "US software, Windows",
+      "source_url": "https://www.irt.org/software/sw001/",
+      "media_url": "https://www.irt.org/software/sw001/wizard.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "Complete 232 × 270 GIF, section selection. Inspected top instructions, option labels, progress strip and control row."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The pale dialog puts compact explanatory text above a vertical checkbox list. Progress is separate from Cancel, Back, Next and Finish. Next has focus while Back and Finish appear disabled."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true
+    },
+    {
+      "artifact_id": "frontpage-2000",
+      "record_id": "fp2000-modes",
+      "title": "Microsoft FrontPage 2000",
+      "creator": "Microsoft, software; Sarah L. Mabrouk, tutorial",
+      "publisher": "Massachusetts Education Computing Conference",
+      "work_date": "FrontPage 2000, 1999 product edition; 2001 reproduction",
+      "location": "US conference materials, Windows",
+      "source_url": "https://sarahmabrouk.org/Mecc/2001_websites_fp.pdf",
+      "media_url": "https://sarahmabrouk.org/Mecc/2001_websites_fp.pdf#page=14",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "PDF page 14, rendered at 135 ppi. Top and bottom screenshots occupy about 668 px across each."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Normal, HTML and Preview tabs sit below the white page. Preview in Browser and Publish Web appear as distinct File menu commands. The lower view layers a save request over the draft."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true
+    },
+    {
+      "artifact_id": "frontpage-2000",
+      "record_id": "fp2000-browser",
+      "title": "Microsoft FrontPage 2000",
+      "creator": "Microsoft, software; Sarah L. Mabrouk, tutorial",
+      "publisher": "Massachusetts Education Computing Conference",
+      "work_date": "FrontPage 2000, 1999 product edition; 2001 reproduction",
+      "location": "US conference materials, Windows",
+      "source_url": "https://sarahmabrouk.org/Mecc/2001_websites_fp.pdf",
+      "media_url": "https://sarahmabrouk.org/Mecc/2001_websites_fp.pdf#page=16",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "PDF page 16 at 135 ppi. Upper screenshot; see page 15 for the Save As step."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type"
+          ],
+          "observation": "A separate Netscape window fronts the editor, displays the same document heading and shows a local file address. Format controls give way to browser navigation."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": false,
+      "duplicate_of": "fp2000-modes"
+    },
+    {
+      "artifact_id": "pagemill-2",
+      "record_id": "pagemill-frames",
+      "title": "Adobe PageMill 2.0",
+      "creator": "Adobe Systems, software; Jason Snell, reporting",
+      "publisher": "MacUser, November 1996",
+      "work_date": "2.0, pre-release press view; November 1996 issue",
+      "location": "US magazine; Macintosh",
+      "source_url": "https://vintageapple.org/macuser/pdf/MacUser_9611_November_1996.pdf#page=33",
+      "media_url": "https://vintageapple.org/macuser/pdf/MacUser_9611_November_1996.pdf#page=33",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "PDF page 33, printed page 29, at 135 ppi. Upper article, inset screenshot next to the PageMill headline. Tiny buttons are indistinct."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "The top control bands sit above an editing canvas split between a narrow left frame and a right frame with table cells. Frames and table structure remain readable in the scan."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true
+    },
+    {
+      "artifact_id": "claris-home-page-3",
+      "record_id": "claris-site-editor",
+      "title": "Claris Home Page 3.0",
+      "creator": "Claris / FileMaker, software; Tom Negrino, reporting",
+      "publisher": "Macworld, May 1998",
+      "work_date": "Home Page 3.0, January 1998; May 1998 reproduction",
+      "location": "US magazine; Macintosh",
+      "source_url": "https://vintageapple.org/macworld/pdf/MacWorld_9805_May_1998.pdf#page=34",
+      "media_url": "https://vintageapple.org/macworld/pdf/MacWorld_9805_May_1998.pdf#page=34",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "PDF page 34, printed page 32, at 135 ppi. Left-column illustration above the Viewing the Gestalt caption."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "type"
+          ],
+          "observation": "A neutral icon band fronts a white page with a black-and-red banner and large page text. A separate overlapping list uses a narrow toolbar, compact rows and subdued selection to show site files."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true
+    },
+    {
+      "artifact_id": "netscape-composer-4",
+      "record_id": "composer-edit-view",
+      "title": "Netscape Composer in Communicator 4.x",
+      "creator": "Netscape Communications, software; tutorial author unverified",
+      "publisher": "Diário da Manhã / IHGG",
+      "work_date": "Communicator 4.x, point version unverified; 1998-05-14 reproduction",
+      "location": "Goiânia, Brazil; Portuguese-localized Windows UI",
+      "source_url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1998/05/DIARIO_DA_MANHA_1998_05_14.pdf#page=10",
+      "media_url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1998/05/DIARIO_DA_MANHA_1998_05_14.pdf#page=10",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "PDF page 10 at 115 ppi. Figures 1–3, comparing the two upper editor windows with the middle browser view."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two short authoring rows sit above the active draft. The matching browser example uses browser commands and presents the personal heading and link list without the formatting row."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true
+    },
+    {
+      "artifact_id": "netscape-composer-4",
+      "record_id": "composer-title",
+      "title": "Netscape Composer in Communicator 4.x",
+      "creator": "Netscape Communications, software; tutorial author unverified",
+      "publisher": "Diário da Manhã / IHGG",
+      "work_date": "Communicator 4.x, point version unverified; 1998-05-07 reproduction",
+      "location": "Goiânia, Brazil; Portuguese-localized Windows UI",
+      "source_url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1998/05/DIARIO_DA_MANHA_1998_05_07.pdf#page=11",
+      "media_url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1998/05/DIARIO_DA_MANHA_1998_05_07.pdf#page=11",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "PDF page 11 at 115 ppi. Figure 3, title dialog in previous article."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape"
+          ],
+          "observation": "The dialog isolates the page title as a text field above OK and Cancel. It is separate from formatting the text in the editable page. A second figure shows a compact swatch grid opening above the draft."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true,
+      "duplicate_of": "composer-edit-view"
+    },
+    {
+      "artifact_id": "yahoo-pagebuilder-26167",
+      "record_id": "pagebuilder-linux",
+      "title": "Yahoo! PageBuilder 2.61.67",
+      "creator": "Yahoo! GeoCities, original Java client; Ninji, restoration and capture",
+      "publisher": "Ninji’s Website",
+      "work_date": "Recovered June 2002 client; 2020-10-20 publication",
+      "location": "US hosted service; KDE/Linux recovery environment",
+      "source_url": "https://wuffs.org/blog/reviving-yahoo-pagebuilder-in-2020",
+      "media_url": "https://wuffs.org/images/e/7/5/3/8/e753821b4591a0d83fb502b08790868a771617a1-pagebuilderfirst2x.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "1380 × 825 complete alternate-density PNG of the recovered editor with the Basics add-ons panel open."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "An add-ons window pairs a plain category list and edged gray controls with saturated icon-and-label options. The draft and its selection handles are visible behind it; the underlying toolbar shows Save and Preview beside each other and the bottom reports an unsaved page."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true
+    },
+    {
+      "artifact_id": "yahoo-pagebuilder-26167",
+      "record_id": "pagebuilder-mac",
+      "title": "Yahoo! PageBuilder 2.61.67",
+      "creator": "Yahoo! GeoCities, original Java client; Ninji, restoration and capture",
+      "publisher": "Ninji’s Website",
+      "work_date": "Recovered June 2002 client; 2020-10-20 publication",
+      "location": "US hosted service; Mac OS 9 / Netscape 4 recovery environment",
+      "source_url": "https://wuffs.org/blog/reviving-yahoo-pagebuilder-in-2020",
+      "media_url": "https://wuffs.org/user/pages/02.blog/reviving-yahoo-pagebuilder-in-2020/pagebuilder_macos.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "states": [
+        "676 × 488 complete PNG. Editor, Yahooligans tab content, application title, and bottom status."
+      ],
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Different window chrome surrounds the same labelled toolbar group and category-and-assets layout. Illustrated tiles for child-oriented widgets change the icon field. The screenshot documents recovery, with the applet status edge visible."
+        }
+      ],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": true,
+      "downloaded": true,
+      "duplicate_of": "pagebuilder-linux"
+    },
+    {
+      "artifact_id": "yahoo-pagewizard",
+      "record_id": "pagewizard-book-lead",
+      "title": "Yahoo! PageWizard, Quick Start",
+      "creator": "Yahoo! GeoCities, software; Jim Gatenby, manual",
+      "publisher": "Bernard Babani Publishing / World Radio History",
+      "work_date": "Unconfirmed hosted version illustrated by 2006",
+      "location": "UK manual about US web host",
+      "source_url": "https://www.worldradiohistory.com/UK/Bernards-And-Babani/Babani/Babani-BP610-How-to-Make-Your-Own-Web-Site-for-the-Older-Generation.pdf",
+      "media_url": "https://www.worldradiohistory.com/UK/Bernards-And-Babani/Babani/Babani-BP610-How-to-Make-Your-Own-Web-Site-for-the-Older-Generation.pdf#page=50",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "states": [
+        "Printed pages 39–40 and 44 of a 2006 manual. Searchable text available; rendering endpoint returned errors for the page scans."
+      ],
+      "observations": [],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": false,
+      "downloaded": false
+    },
+    {
+      "artifact_id": "legacy-geocities-video",
+      "record_id": "legacy-geocities-video-lead",
+      "title": "Building a Geocities website in 1998",
+      "creator": "Unverified",
+      "publisher": "YouTube",
+      "work_date": "Upload and represented product build unverified",
+      "location": "Unverified",
+      "source_url": "https://www.youtube.com/watch?v=HeXVKrtecis",
+      "media_url": "https://www.youtube.com/watch?v=HeXVKrtecis",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "unavailable",
+      "review_status": "original",
+      "source_verified": false,
+      "detail_legible": false,
+      "states": [
+        "The legacy URL did not return readable playback. No state or timing claim carried forward."
+      ],
+      "observations": [],
+      "handling": "Link and analyze only. Display, cropping, distribution, download offering, and production reuse clearance unverified on 2026-12-08. No historical reproduction distributed with the study.",
+      "qualifying_example": false,
+      "downloaded": false
+    }
+  ]
+}
