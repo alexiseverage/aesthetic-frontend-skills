@@ -5,85 +5,73 @@ family: "historical-design-movements"
 era: "c. 1830s–1920s (École des Beaux-Arts academic classicism)"
 aliases: ["Beaux-Arts architecture", "École des Beaux-Arts style", "Academic classicism"]
 status: "canonical"
-evidence_level: "limited"
+evidence_level: "standard"
 related: ["prairie-school", "gothic-revival", "art-deco"]
 subsets: []
 ---
 
 # Beaux-Arts
 
-Academic monumental classicism: axial plans, ceremonial hierarchy, sculptural ornament, masonry mass, and civic grandeur organized through rigorous composition rather than free historical collage.
+Beaux-Arts public architecture uses classical orders, large and small bays, and changes of scale to give a visitor an approach, a recognizable entrance and a place to choose where to go. The same hierarchy can organize a civic directory.
 
 ## Scope
 
-Use this aesthetic only where its full visual system supports the product, editorial, cultural, or institutional context. Keep the translation anchored in the source profile instead of extracting isolated decorative motifs.
-
-Origin context: Developed from the French École des Beaux-Arts academic system and spread internationally through civic, cultural, and infrastructural commissions in the nineteenth and early twentieth centuries.
+Use this direction where an institution needs to introduce itself clearly and route readers among distinct destinations. In the civic commissions associated with École des Beaux-Arts training, formal composition accompanies spaces shaped by the building's use. A balanced front can lead to differently sized rooms or an entrance off center.
 
 ## 7-Dimension Profile
 
-**Palette**: limestone, marble white, warm stone, bronze, charcoal, gilded accents, deep civic greens and reds; contrast is ceremonial and material rather than neon or flat.
+**Palette**: Start with a light stone-like field, dark readable type and one deeper color for actionable links. The selected buildings vary from gray granite to green roof tiles and colored interiors. These are possible roles for a contemporary interface.
 
-**Type**: engraved Roman capitals, classical serif titling, inscriptional spacing, small caps, plaques, cartouches, and formal wayfinding type; body text should stay disciplined and archival.
+**Type**: Reserve inscriptional serif lettering for a short institution name or major threshold. Follow the building examples' difference in scale between a formal name and the signage people read at arm's length. Give directions, service names and instructions native mixed-case text.
 
-**Texture**: carved stone, rusticated masonry, plaster relief, bronze plaques, polished marble, coffered ceilings, and shadow-catching ornament; digital surfaces need depth from borders and relief, not plastic gloss.
+**Texture**: Use a continuous edge and a second line or narrow inset to mark the major transition. Save strong relief for the prominent opening, as in the carved joints around a courthouse arch. Keep secondary records quiet and labels away from shadows.
 
-**Shape**: symmetry, axes, arches, pediments, pilasters, columns, balustrades, domes, stair-step plinths, medallions, and framed panels with strong centerlines.
+**Shape**: Use a dominant group and an ordered rhythm of smaller parts. Keep an edge or lining recognizable across bays to make openings read together. The shallow entrance on the Illinois Supreme Court's north elevation supplies a quieter precedent than a domed pavilion.
 
-**Motion**: processional reveals, slow elevation, curtain-like fades, parallax that behaves like moving through a hall, and dignified state changes; avoid playful bounce.
+**Motion**: Use a still layout by default. An immediate, user-initiated jump can express a move from entrance to directory while keeping the whole set of controls available. This is a proposed interaction. Historical plans establish spatial sequence.
 
-**Spatial**: grand axial hierarchy, vestibule-to-hall sequencing, centered portals, layered thresholds, high ceilings, monumental margins, and content arranged like civic rooms or exhibition bays.
+**Spatial**: Set a clear approach toward one decision point, then let people branch to appropriately sized destinations. At Washington Union Station, sheet 243 aligns the plaza with the head house and puts train access along a crosswise concourse. At Yakima's Post Office and Courthouse, two offset entrances share one public front.
 
-**Cultural markers**: École des Beaux-Arts training, civic museums, railway terminals, libraries, opera houses, World’s Columbian Exposition influence, academic classicism, and institutional inscriptions.
+**Cultural markers**: Place the institution, its public purpose and the actual services ahead of emblems. Credit the participating architects, artists and archives when using an identified historical work.
 
 ## Non-Negotiables
 
 **Non-negotiables**:
 
-- axial ceremonial composition.
-- masonry/relief materiality.
-- classical ornament integrated with structure.
-- institutional scale and hierarchy.
+- Give the public entry and the main decision point more visual weight than the repeated destinations.
+- Carry the entry hierarchy into the route people actually use. Keep equally useful alternatives equally easy to discover.
+- Put any classical detail where it marks an opening, label or change of level. The hierarchy should survive a monochrome or plain-text version.
 
 ## Connotation
 
 **Mode:** contemporary revival.
 
-- **Origin context**: Developed from the French École des Beaux-Arts academic system and spread internationally through civic, cultural, and infrastructural commissions in the nineteenth and early twentieth centuries.
-- **Contemporary reading**: Contemporary revival reads as institutional legitimacy, museum gravity, or heritage hospitality when restrained; overstatement quickly reads as imperial nostalgia or luxury cosplay.
-- **Audience resonance**: Architects, museum audiences, preservationists, and civic-design readers recognize its academic classicism; broader audiences read stone grandeur, order, and public ceremony.
-- **Fatigue / misuse risk**: High risk when used as generic “prestige” styling, marble-and-gold luxury, or colonial civic monumentality without context.
+Use the scale and calm repetition to express public legibility and permanence. People arriving for essential services need clear instructions and welcoming routes, including step-free access. Use the institution's own identity and terms.
 
 ## Related / Subsets
 
-art-deco shares civic glamour but uses streamlined geometry and machine-age ornament; gothic-revival uses vertical medieval reference rather than classical axial order; prairie-school rejects this monumentality in favor of horizontal domestic integration.
+For a city permit finder, Beaux-Arts can pair a broad entry with a centered directory that branches across bays. Art Deco can serve the same task with narrower vertical stacks, a stepped title and compact directional reliefs. Kansas City City Hall combines Beaux-Arts planning and massing with Art Deco detail, so a shared axis or stone palette has limited diagnostic value. Gothic Revival favors a medieval vocabulary such as pointed arches and tracery. Prairie School emphasizes low horizontal planes and its relationship to the site.
 
 ## Frontend / UI Guidance
 
-Works for museum collections, archives, civic dashboards, cultural institutions, ceremonial onboarding, and high-trust public-service interfaces. Include axial grids, inscriptional labels, relief borders, stone/bronze material cues, and room-like content hierarchy. Avoid generic imperial grandeur, triumphalist colonial symbolism, casino gold, or decorative columns pasted onto unrelated products.
+For **Find your permit counter**, place the city name on a quiet band above a centered page title and a pair of equally visible route links. Bring both routes to the same permit directory. Place Building permits, Street use and Records in repeated bays, with each destination leading to a named counter and “what to bring” together.
+
+Use a single reading order for visual layout and keyboard focus. Stack the bays at narrow widths or larger text. Let a service name wrap above its location. Keep both entrances and every counter usable with motion disabled. The permit finder fails if a visitor who uses the Garden Street entrance has to switch to the front entrance instructions to find Counter B, or if keyboard focus stays above the directory after choosing it.
 
 ## CSS Translation
 
-- Color roles should be drawn from the palette dimension: limestone, marble white, warm stone, bronze, charcoal, gilded accents, deep civic greens and reds; contrast is ceremonial and material rather than neon or flat.
-- Surfaces and borders should translate the texture dimension: carved stone, rusticated masonry, plaster relief, bronze plaques, polished marble, coffered ceilings, and shadow-catching ornament; digital surfaces need depth from borders and relief, not plastic gloss.
-- Shape language should follow the source geometry: symmetry, axes, arches, pediments, pilasters, columns, balustrades, domes, stair-step plinths, medallions, and framed panels with strong centerlines.
-- Layout should preserve the spatial convention before adding ornament: grand axial hierarchy, vestibule-to-hall sequencing, centered portals, layered thresholds, high ceilings, monumental margins, and content arranged like civic rooms or exhibition bays.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: processional reveals, slow elevation, curtain-like fades, parallax that behaves like moving through a hall, and dignified state changes; avoid playful bounce.
+Give the title and directory a shared centerline at wide widths. A solid border, followed by a thinner inset or paired rule, is enough to mark the directory as the primary threshold. Use ordinary links and visible focus. Keep the names and locations together in HTML even when the supporting lines are hidden.
 
 ## Typography / Fonts
 
-Use the type system as a hierarchy, not a blanket font costume. engraved Roman capitals, classical serif titling, inscriptional spacing, small caps, plaques, cartouches, and formal wayfinding type; body text should stay disciplined and archival. Reserve the most characteristic display treatment for logos, headlines, labels, or section markers, and pair it with readable body/support type for dense interface text.
+Use a readable serif for the civic title and a system or local-language body face for directions. Reserve tracking for the short nameplate. Check the longest label, such as “Building and residential alteration permits,” at 200% text size.
 
 ## Cultural / Ethical Notes
 
-- **Context:** Beaux-Arts is low identity-risk but tied to academic gatekeeping, class-coded institutions, and colonial-era civic monumentality. Preserve the architectural training and civic context rather than treating power symbols as neutral decoration.
-- **Use with care:** Use with care for government, empire, museum, finance, and university contexts where institutional authority can feel exclusionary.
-- **Safer translation:** Translate proportion, hierarchy, relief, and processional navigation; keep ornament abstract and structural.
-- **Avoid:** Avoid generic imperial grandeur, nationalist triumphalism, faux seals, colonial trophies, and marble-and-gold luxury without civic purpose.
+Audit the contrast between ceremonial access and actual access. Public institutions such as the original Carnegie Library of Atlanta could exclude some residents. Make the most direct compatible route legible, and credit the commission and its makers when displaying an archival reference.
 
 ## Anti-Patterns
 
-- Using only the palette while ignoring the type, texture, shape, and spatial system; that reduces Beaux-Arts to a color theme.
-- Copying source motifs as generic decoration without the origin, practitioner, regional, or institutional context recorded in the knowledge profile.
-- Applying the strongest ornamental or material cues to every component, which makes navigation, forms, and content hierarchy harder to use.
-- Flattening the entry into a neighboring aesthetic named in Related / Subsets instead of preserving the boundary conditions above.
+- Giving every panel the same heavy surround removes the distinction between the entrance, directory and destinations.
+- Animated arrival gates or delayed reveals postpone directions people could read immediately.
+- Centering every row to preserve symmetry can displace the right label, create empty bays or bury a step-free route.
