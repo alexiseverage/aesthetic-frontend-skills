@@ -12,6 +12,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
+import subprocess
 import sys
 from datetime import date
 from pathlib import Path
@@ -27,11 +29,13 @@ try:
 except ImportError:
     sys.exit("Error: pyyaml is required. Install it with: pip install pyyaml")
 
-from validation_common import missing_body_markers, split_frontmatter
+from authoring_record import work_record_errors
+from validation_common import RESEARCH_EXEMPTIONS, is_redirect, missing_body_markers, parse_frontmatter, split_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = REPO_ROOT / "docs" / "schemas" / "aesthetic-profile.schema.json"
 PROFILES_DIR = REPO_ROOT / "knowledge" / "aesthetics"
+DICTIONARY_DIR = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
 TARGET_BODY_SECTIONS = (
     ("## Dimension Synthesis", ("## Dimension Synthesis",)),
     ("## Image Descriptions", ("## Image Descriptions", "no image corpus was collected")),
@@ -39,6 +43,7 @@ TARGET_BODY_SECTIONS = (
     ("## Connections", ("## Connections",)),
     ("## Research Updates", ("## Research Updates",)),
 )
+SYNTHESIS_HEADING = re.compile(r"Current Synthesis — (\d{4}-\d{2}-\d{2})")
 
 
 def load_schema() -> dict[str, Any]:
@@ -91,12 +96,45 @@ def target_schema_warnings(body: str) -> list[str]:
     return [f"Missing target body section: '{section}'" for section in missing_body_markers(body, TARGET_BODY_SECTIONS)]
 
 
+def authoring_errors(frontmatter: dict[str, Any], body: str) -> list[str]:
+    sections = re.split(r"^## (.+)$", body, flags=re.M)
+    headings = sections[1::2]
+    contents = dict(zip(headings, sections[2::2]))
+    syntheses = [heading for heading in headings if heading.startswith("Current Synthesis")]
+    errors: list[str] = []
+    heading = syntheses[0] if syntheses else ""
+    synthesis = SYNTHESIS_HEADING.fullmatch(heading)
+    if len(syntheses) != 1 or not synthesis or not contents[heading].strip():
+        errors.append("Provide one nonempty 'Current Synthesis — YYYY-MM-DD' section")
+    else:
+        if heading != headings[0]:
+            errors.append("Current Synthesis must be the first section")
+        current_date = parse_iso_date(synthesis[1])
+        if not current_date:
+            errors.append("Current Synthesis must have a valid ISO date")
+        else:
+            first = parse_iso_date(frontmatter.get("first_researched"))
+            latest = parse_iso_date(frontmatter.get("last_updated"))
+            if first and latest and not first <= current_date <= latest:
+                errors.append("Current Synthesis date must be within the profile's research dates")
+        updates = contents.get("Research Updates", "")
+        if not re.search(rf"^- {synthesis[1]}: \S", updates, flags=re.M):
+            errors.append("Research Updates must record the current synthesis date")
+    record_heading = "Work and Claim Record (v1)"
+    if headings.count(record_heading) != 1:
+        errors.append(f"Provide one '{record_heading}' section")
+    else:
+        errors.extend(work_record_errors(contents[record_heading]))
+    return errors
+
+
 def validate_file(
     path: Path,
     schema: dict[str, Any],
     *,
     allow_missing_frontmatter: bool,
     schema_mode: str,
+    require_authoring_format: bool,
 ) -> tuple[bool, int]:
     frontmatter, body = split_frontmatter(path)
     if frontmatter is None:
@@ -116,6 +154,14 @@ def validate_file(
         errors.append(f"Field 'slug': value '{slug}' does not match filename '{path.stem}'")
 
     errors.extend(cross_field_errors(frontmatter))
+    legacy_authoring = (
+        slug not in RESEARCH_EXEMPTIONS and "authoring_format" not in frontmatter
+    )
+    adoption_message = "Use authoring_format: 1 for new or substantively revised profiles"
+    if legacy_authoring and require_authoring_format:
+        errors.append(adoption_message)
+    if slug not in RESEARCH_EXEMPTIONS and frontmatter.get("authoring_format") == 1:
+        errors.extend(authoring_errors(frontmatter, body))
 
     warnings: list[str] = []
     if schema_mode != "legacy":
@@ -129,6 +175,9 @@ def validate_file(
         for error in errors:
             print(f"          {error}")
         return False, 0
+
+    if legacy_authoring and schema_mode != "legacy":
+        print(f"  AUTHORING DIAGNOSTIC  {path.name} — {adoption_message}")
 
     if warnings:
         print(f"  WARN  {path.name}")
@@ -148,20 +197,79 @@ def parse_args() -> argparse.Namespace:
         help="Skip markdown files without YAML frontmatter instead of failing them",
     )
     parser.add_argument(
+        "--require-authoring-format",
+        action="store_true",
+        help="Require the current authoring format for explicitly selected new or substantially revised profiles",
+    )
+    parser.add_argument(
+        "--authoring-base",
+        metavar="REVISION",
+        help="Require the authoring format for new profiles and canonical entries, and preserve prior opt-ins",
+    )
+    parser.add_argument(
         "--schema-mode",
         choices=("legacy", "warn", "strict"),
         default="legacy",
         help="Target schema enforcement: legacy default, warn-only audit, or strict failures",
     )
     parser.add_argument("paths", nargs="*", help="Profile markdown files to validate")
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.require_authoring_format and not args.paths:
+        parser.error("--require-authoring-format needs the paths of the new or substantively revised profiles")
+    if args.authoring_base and args.paths:
+        parser.error("--authoring-base selects repository paths automatically")
+    if (args.authoring_base or args.require_authoring_format) and args.allow_missing_frontmatter:
+        parser.error("Authoring checks need profile frontmatter")
+    return args
+
+
+def git(*args: str) -> str:
+    return subprocess.run(
+        ["git", *args], cwd=REPO_ROOT, capture_output=True, text=True, check=True,
+    ).stdout
+
+
+def authoring_paths(revision: str) -> list[Path]:
+    """Select tracked additions, promotions and changed, already-versioned profiles."""
+    base = git("rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}").strip()
+    changes = git(
+        "diff", "--name-status", "-z", "--no-renames", "--diff-filter=AM", base, "--",
+        str(PROFILES_DIR.relative_to(REPO_ROOT)), str(DICTIONARY_DIR.relative_to(REPO_ROOT)),
+    ).rstrip("\0").split("\0")
+
+    paths: set[Path] = set()
+    for status, filename in zip(changes[::2], changes[1::2]):
+        path = REPO_ROOT / filename
+        if path.suffix != ".md" or path.parent not in (DICTIONARY_DIR, PROFILES_DIR):
+            continue
+        previous = {}
+        if status == "M":
+            previous, _ = parse_frontmatter(git("show", f"{base}:{filename}"))
+            previous = previous or {}
+        if path.parent == PROFILES_DIR:
+            if status == "A" or "authoring_format" in previous:
+                paths.add(path)
+        elif status == "A" or is_redirect(previous):
+            current, _ = split_frontmatter(path)
+            if current and not is_redirect(current):
+                paths.add(PROFILES_DIR / path.name)
+    return sorted(paths)
 
 
 def main() -> None:
     args = parse_args()
     schema = load_schema()
 
-    if args.paths:
+    require_authoring = bool(args.authoring_base or args.require_authoring_format)
+    if args.authoring_base:
+        try:
+            paths = authoring_paths(args.authoring_base)
+        except subprocess.CalledProcessError as error:
+            sys.exit(f"Cannot compare authoring changes against {args.authoring_base}: {error.stderr.strip()}")
+        if not paths:
+            print("No new canonical entries, new profiles or changed versioned profiles.")
+            return
+    elif args.paths:
         paths = [Path(p) for p in args.paths]
     else:
         if not PROFILES_DIR.exists():
@@ -182,7 +290,8 @@ def main() -> None:
             path,
             schema,
             allow_missing_frontmatter=args.allow_missing_frontmatter,
-            schema_mode=args.schema_mode,
+            schema_mode="strict" if require_authoring else args.schema_mode,
+            require_authoring_format=require_authoring,
         )
         warning_count += warnings
         if not valid:

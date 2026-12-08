@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "editorial_credit": "Aesthetic Frontend Skills contributors",
+  "reviewed_on": "2026-12-08",
+  "works": [
+    {
+      "id": "rabbit-duck-turtle",
+      "title": "Rabbit Duck Turtle",
+      "views": [
+        {
+          "id": "hato-7660136136774-1",
+          "locator": "Complete cover photograph; follow the black lines and blue additions"
+        },
+        {
+          "id": "hato-7660136136774-2",
+          "locator": "Complete product photograph of the spread near the gutter, where curved blue and black glyph pieces meet"
+        }
+      ],
+      "caption": "Start with the wide-set type on the cover. In the spread, look for the blue and black pieces that meet while open paper remains visible around them.",
+      "work_credit": "Radim Pesko designed the zine. Hato Press published issue no. 29 in London.",
+      "reproduction_credit": "Hato Press hosts the product photographs. Photographer and separate reproduction rights holder unconfirmed.",
+      "date": "Publication date unconfirmed in this record",
+      "facets": {
+        "maker": "Radim Pesko",
+        "region": "London, England",
+        "era": "Contemporary print publishing",
+        "medium": "Risograph zine",
+        "source form": "Product photograph",
+        "interface task": "Explain an ink separation"
+      },
+      "rights": {
+        "status": "link-only",
+        "checked_on": "2026-12-08",
+        "terms": "Separate terms for the selected views are unconfirmed.",
+        "production": "Cite and describe. Embedding, cropping, production reuse and downloads lack clearance."
+      }
+    },
+    {
+      "id": "face",
+      "title": "Face",
+      "caption": "Look at the black contour against the open sheet and the handwritten edition marks in the lower margin. One impression carries the entire drawing.",
+      "work_credit": "Masanao Hirayama drew the work. Hato Press printed and published the A3 edition of 50 signed prints.",
+      "reproduction_credit": "Hato Press hosts the product photograph. Photographer and image rights holder unconfirmed.",
+      "date": "Production date unlisted. The photographed impression bears a mark resembling ’18.",
+      "facets": {
+        "maker": "Masanao Hirayama",
+        "region": "London, England",
+        "era": "Contemporary print publishing",
+        "medium": "Risograph print",
+        "source form": "Product photograph",
+        "interface task": "Keep instructions legible in one ink"
+      },
+      "rights": {
+        "status": "link-only",
+        "checked_on": "2026-12-08",
+        "terms": "The publisher record identifies the print. Separate reuse terms for the print and photograph are unconfirmed.",
+        "production": "Link to the publisher and describe findings. Embedding, cropping, downloads and production reuse lack clearance."
+      },
+      "views": [
+        {
+          "id": "hato-14611085721983-1",
+          "locator": "Complete product photograph"
+        }
+      ]
+    },
+    {
+      "id": "inside-of-risograph",
+      "title": "Inside of Risograph",
+      "source": "https://commons.wikimedia.org/w/index.php?title=File:Inside_of_Risograph.jpg&oldid=1294016209",
+      "caption": "Look down the open chamber toward the circular fitting. The surrounding rollers and rails give physical context to RISO’s description of a master wrapped around an ink drum.",
+      "work_credit": "RISO Kagaku Corporation made the depicted duplicator. The source leaves the model unspecified.",
+      "reproduction_credit": "Tapiruss, photographer and declaring copyright holder. Wikimedia Commons hosts the original. This copy was resized and re-encoded, keeping the full framing.",
+      "date": "Photographed 2025-11-22",
+      "facets": {
+        "maker": "RISO Kagaku Corporation",
+        "region": "New York City, USA (photograph)",
+        "era": "2020s",
+        "medium": "Digital photograph",
+        "source form": "Process equipment photograph",
+        "interface task": "Explain an ink separation"
+      },
+      "rights": {
+        "status": "display-cleared",
+        "checked_on": "2026-12-08",
+        "terms": "The pinned Commons file record includes the photographer’s CC BY-SA 4.0 grant for this photograph. The preview displays a resized, attributed copy.",
+        "license_name": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "production": "The photograph may be copied, redistributed, cropped or adapted under CC BY-SA 4.0. Credit Tapiruss, include the source and license, mark changes, and share adaptations under the same or a compatible license. The license covers the photograph."
+      },
+      "asset": {
+        "filename": "inside-of-risograph.jpg",
+        "sha256": "356d3a7d701ff20655b736c80fc8ce704bef52b88f1f229f3e1191e0cf543d24",
+        "width": 720,
+        "height": 960,
+        "alt": "View down the open chamber of a Risograph, with ink-stained rollers and rails around a circular fitting."
+      }
+    },
+    {
+      "id": "rack-proof",
+      "title": "Tool return proof",
+      "source": "#claim-riso-tool-rack-proof",
+      "caption": "The blue base carries the two shapes. The pink stripe crosses the point where the tool fits the rack marker. The overlap exists only in the composite.",
+      "work_credit": "Aesthetic Frontend Skills contributors. Original illustration for this authoring example.",
+      "reproduction_credit": "Direct digital export by the preview editors. The diagram illustrates a proposed application.",
+      "date": "Drawn 2026-12-08",
+      "facets": {
+        "maker": "Aesthetic Frontend Skills contributors",
+        "era": "2020s",
+        "medium": "Digital diagram",
+        "source form": "Original production diagram",
+        "interface task": "Explain an ink separation"
+      },
+      "rights": {
+        "status": "original",
+        "checked_on": "2026-12-08",
+        "terms": "The repository’s MIT License covers this original diagram. Display and download are permitted.",
+        "license_name": "MIT License",
+        "license_url": "#diagram-license",
+        "production": "Copy, adapt or redistribute with the copyright notice and license text. The license applies to this diagram."
+      },
+      "asset": {
+        "filename": "rack-proof.png",
+        "sha256": "f6e72ebfc21261e8c430c2453579131df3ac6bab0bfd15d775f3f30d8c168866",
+        "width": 720,
+        "height": 186,
+        "alt": "Three views of a tool return marker on pale paper: blue tool outline and bent clip, a pink horizontal stripe, then the combined impression darkened at their intersections."
+      },
+      "figure_labels": [
+        "Base shapes",
+        "Alignment stripe",
+        "Composite"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "1980",
+      "text": "RISO releases its first RISOGRAPH-branded printer and separate master maker in Japan.",
+      "source": "riso-history"
+    },
+    {
+      "date": "1986",
+      "text": "The RISOGRAPH 007 DIGITAL brings digital master making to the product line in Japan.",
+      "source": "riso-history"
+    },
+    {
+      "date": "2020–2024",
+      "text": "Hato Press begins its London artist-zine series in 2020. For the 50th issue in 2024, the press collaborates with photographer Takashi Homma to coincide with the Tokyo Art Book Fair.",
+      "source": "hato-zines"
+    }
+  ],
+  "bibliography": [
+    {
+      "id": "riso-history",
+      "label": "RISO Kagaku Corporation · Company history, 1975–1988",
+      "url": "https://www.riso.co.jp/english/company/history/s50.html",
+      "note": "Manufacturer timeline for the branded launch and subsequent digital master making. Dates are for Japan."
+    },
+    {
+      "id": "riso-process",
+      "label": "RISO Kagaku Corporation · Print Process Optimization",
+      "url": "https://www.riso.co.jp/english/tech_portal/core/match.html",
+      "note": "Manufacturer explanation of the master, drum and transfer of ink to paper."
+    },
+    {
+      "id": "hato-zines",
+      "label": "Ellis Tree · Hato Press celebrates its 50th zine (2024)",
+      "url": "https://www.itsnicethat.com/articles/hato-press-50-zines-graphic-design-project-061224",
+      "note": "Publisher interview on artist–printer collaboration and the series that started in 2020."
+    },
+    {
+      "id": "hato-face",
+      "label": "Hato Press · Face",
+      "work": "face",
+      "note": "Documents black ink, uncoated paper, the signed edition and the London press that printed it."
+    },
+    {
+      "id": "commons-photo",
+      "label": "Tapiruss · Inside of Risograph (2025)",
+      "work": "inside-of-risograph",
+      "note": "Pin to the license declaration and photograph metadata. Provides equipment context outside the sampled print editions."
+    },
+    {
+      "id": "hato-rabbit",
+      "label": "Hato Press · Rabbit Duck Turtle",
+      "work": "rabbit-duck-turtle",
+      "note": "The product record provides the artist credit and both inspected views."
+    }
+  ],
+  "title": "Risograph: marks that meet",
+  "lead": "A typographic spread, a one-ink print and an original repair café tool return proof.",
+  "trace_claim": "riso-glyph-junction",
+  "trace_label": "Trace the glyph junction to the inspected spread",
+  "context": [
+    "Hato Press’s artist zine series gives an independent publisher’s use of a stencil duplication process developed in Japan.",
+    "The [equipment photograph](#inside-of-risograph) gives process context. The cover and spread identify separate views of one work."
+  ],
+  "comparison": {
+    "caption": "How two editions make space for their impressions",
+    "works": [
+      "rabbit-duck-turtle",
+      "face"
+    ],
+    "rows": [
+      [
+        "Visible ink",
+        "Black and blue glyph pieces",
+        "A single black contour"
+      ],
+      [
+        "Open paper",
+        "The sheet shows through open glyphs and between lines.",
+        "The paper supports one contour and quiet margins."
+      ],
+      [
+        "Visible limit",
+        "The spread does not reveal press order or the masters.",
+        "The publisher identifies uncoated paper."
+      ]
+    ]
+  },
+  "related": "A [Punk Zine / DIY](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/punk-zine.md) guide could use cut lettering and contributors’ marks to call attention to how it was assembled. The tool return proof uses the intersection of its two impressions to show where the tool sits."
+}

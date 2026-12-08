@@ -5,7 +5,6 @@
   "works": [
     {
       "id": "pencils",
-      "view_id": "risotto-8196558749955-1",
       "title": "Pencils",
       "caption": "Follow the bare green paper from the space between the pencils into the open channels in the shafts. The aqua cap at upper left meets a dark outline.",
       "work_credit": "Gabriella Marcella designed the print. RISOTTO Studio printed and published the A3 POP Collection open edition.",
@@ -24,11 +23,16 @@
         "checked_on": "2026-12-08",
         "terms": "The publisher record identifies the print. Separate reuse terms for the print and photograph are unconfirmed.",
         "production": "Link to the publisher and describe findings. Embedding, cropping, downloads and production reuse lack clearance."
-      }
+      },
+      "views": [
+        {
+          "id": "risotto-8196558749955-1",
+          "locator": "Complete product photograph"
+        }
+      ]
     },
     {
       "id": "face",
-      "view_id": "hato-14611085721983-1",
       "title": "Face",
       "caption": "Look at the black contour against the open sheet and the handwritten edition marks in the lower margin. One impression carries the entire drawing.",
       "work_credit": "Masanao Hirayama drew the work. Hato Press printed and published the A3 edition of 50 signed prints.",
@@ -47,7 +51,13 @@
         "checked_on": "2026-12-08",
         "terms": "The publisher record identifies the print. Separate reuse terms for the print and photograph are unconfirmed.",
         "production": "Link to the publisher and describe findings. Embedding, cropping, downloads and production reuse lack clearance."
-      }
+      },
+      "views": [
+        {
+          "id": "hato-14611085721983-1",
+          "locator": "Complete product photograph"
+        }
+      ]
     },
     {
       "id": "inside-of-risograph",
@@ -110,7 +120,12 @@
         "width": 1080,
         "height": 252,
         "alt": "Three views of a mailer closure: navy flap and fold arrows, pink closure strip, then a composite with dark pink overlap at the flap tip."
-      }
+      },
+      "figure_labels": [
+        "Navy impression",
+        "Pink impression",
+        "Composite"
+      ]
     }
   ],
   "history": [
@@ -167,5 +182,43 @@
       "work": "inside-of-risograph",
       "note": "Pin to the license declaration and photograph metadata. Provides equipment context outside the sampled print editions."
     }
-  ]
+  ],
+  "title": "Risograph",
+  "lead": "A stencil duplicator, its impressions on paper, and the publishing practices built around it.",
+  "trace_claim": "riso-pencils-stock",
+  "trace_label": "Trace the paper and ink claim to its source",
+  "context": [
+    "Risograph takes its name from RISO’s duplicators. RISO describes a perforated master wrapped around an ink drum. In the work sampled here, small editions, artist books and studio publishing put that production method to different uses.",
+    "Glasgow’s RISOTTO Studio and London’s Hato Press account for most of the inspected works. Their examples explain uses of the process in independent publishing. The [equipment photograph](#inside-of-risograph) gives context outside the 37-work print corpus."
+  ],
+  "comparison": {
+    "caption": "How two editions use ink and open paper",
+    "works": [
+      "pencils",
+      "face"
+    ],
+    "rows": [
+      [
+        "Printed ink",
+        "Aqua Blue and Black",
+        "Black"
+      ],
+      [
+        "Open paper",
+        "Green stock joins the channels in the shafts to the area around them.",
+        "Uncoated stock frames a continuous black contour."
+      ],
+      [
+        "Division of work",
+        "Dark lines carry the drawing. Aqua picks out certain tips and caps.",
+        "One ink carries the drawing and edition marks."
+      ],
+      [
+        "Visible limit",
+        "The photograph leaves exact masters and layer order unknown.",
+        "The model and paper finish come from Hato’s specification."
+      ]
+    ]
+  },
+  "related": "A [Punk Zine / DIY](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/punk-zine.md) handout can emphasize the composition’s paste-up and annotation. It can also be Riso printed. [Desktop Publishing](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/desktop-publishing.md) centers the page-making tools used before printing. [Grunge Typography](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/grunge-typography.md) can put the abrasion in the letters themselves."
 }

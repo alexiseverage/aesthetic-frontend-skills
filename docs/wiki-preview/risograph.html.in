@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy"
       content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Risograph — Aesthetic Frontend Skills</title>
+<title>$title — Aesthetic Frontend Skills</title>
 <style>
   :root {
     color-scheme: light;
@@ -150,8 +150,8 @@
 </header>
 <main class="wrap layout" id="main" tabindex="-1">
   <header class="hero">
-    <h1>Risograph</h1>
-    <p class="lead">A stencil duplicator, its impressions on paper, and the publishing practices built around it.</p>
+    <h1>$title</h1>
+    <p class="lead">$lead</p>
   </header>
   <nav aria-labelledby="contents">
     <h2 id="contents" class="small-heading">Contents</h2>
@@ -171,14 +171,14 @@
     <section id="synthesis" class="synthesis">
       <h2>Current synthesis</h2>
       $synthesis
-      <p><a href="#claim-riso-pencils-stock">Trace the paper and ink claim to its source</a></p>
+      <p>$trace</p>
     </section>
 
     <section id="context">
       <h2>Timeline and context</h2>
-      <p>Risograph takes its name from RISO’s duplicators. RISO describes a perforated master wrapped around an ink drum. In the work sampled here, small editions, artist books and studio publishing put that production method to different uses.</p>
+      <p>$context_intro</p>
       <ol class="timing">$history</ol>
-      <p>Glasgow’s RISOTTO Studio and London’s Hato Press account for most of the inspected works. Their examples explain uses of the process in independent publishing. The <a href="#inside-of-risograph">equipment photograph</a> gives context outside the 37-work print corpus.</p>
+      <p>$context_detail</p>
     </section>
 
     <section id="works">
@@ -194,19 +194,8 @@
 
     <section id="compare">
       <h2>Comparison</h2>
-      <table>
-        <caption>How two editions use ink and open paper</caption>
-        <thead>
-          <tr><th scope="col">Detail</th><th scope="col"><a href="#pencils">Pencils</a></th><th scope="col"><a href="#face">Face</a></th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Printed ink</th><td>Aqua Blue and Black</td><td>Black</td></tr>
-          <tr><th scope="row">Open paper</th><td>Green stock joins the channels in the shafts to the area around them.</td><td>Uncoated stock frames a continuous black contour.</td></tr>
-          <tr><th scope="row">Division of work</th><td>Dark lines carry the drawing. Aqua picks out certain tips and caps.</td><td>One ink carries the drawing and edition marks.</td></tr>
-          <tr><th scope="row">Visible limit</th><td>The photograph leaves exact masters and layer order unknown.</td><td>The model and paper finish come from Hato’s specification.</td></tr>
-        </tbody>
-      </table>
-      <p><strong>Related aesthetics.</strong> A <a href="https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/punk-zine.md">Punk Zine / DIY</a> handout can emphasize the composition’s paste-up and annotation. It can also be Riso printed. <a href="https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/desktop-publishing.md">Desktop Publishing</a> centers the page-making tools used before printing. <a href="https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/skills/aesthetic-literacy/aesthetics/grunge-typography.md">Grunge Typography</a> can put the abrasion in the letters themselves.</p>
+      $comparison
+      <p><strong>Related aesthetics.</strong> $related</p>
     </section>
 
     <section id="discover">
@@ -229,7 +218,7 @@
     <section>
       <h2>Diagram license</h2>
       <details id="diagram-license" open>
-        <summary>MIT License for the original mailer closure diagram</summary>
+        <summary>MIT License for the original diagram</summary>
         <p class="license">$license_text</p>
       </details>
     </section>

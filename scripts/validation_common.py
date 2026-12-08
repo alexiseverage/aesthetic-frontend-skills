@@ -12,6 +12,7 @@ import yaml
 
 FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---(?:\n|$)", re.DOTALL)
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+RESEARCH_EXEMPTIONS = {"xlyk": "Permanent named exception to research and enrichment policy."}
 
 
 def split_frontmatter(path: Path) -> tuple[dict[str, Any] | None, str]:
@@ -32,6 +33,10 @@ def parse_frontmatter(text: str) -> tuple[dict[str, Any] | None, str]:
 
 def is_string_list(value: Any) -> bool:
     return isinstance(value, list) and all(isinstance(item, str) for item in value)
+
+
+def is_redirect(frontmatter: dict[str, Any]) -> bool:
+    return "redirect" in frontmatter or "superseded_by" in frontmatter
 
 
 def normalize_identity(value: str) -> str:
