@@ -12,64 +12,63 @@ subsets: []
 
 # Dia de los Muertos Calavera Graphics
 
-Día de los Muertos Calavera Graphics belongs to Mexican and Mexican American traditions of remembrance: ofrendas, family photographs, cempasúchil paths, candles, food and water, papel picado, calaveras, printmaking, and temporary memorial display. The memorial relationship comes first; it must never be flattened into Halloween décor.
+In Día de Muertos graphics, calaveras take their meaning from the words, people, occasion, or objects they accompany. A skull beside a named verse has a different job from a sugar skull on an ofrenda or a square relief print credited to one contributor in an exhibition. Start with the local practice and the purpose of the work.
 
 ## Scope
 
-Use only when the product, institution, community, or event has a credible relationship to Día de los Muertos and can support cultural review. Build from remembrance, named people, offerings, family/community participation, and regional variation. A decorative skull palette without memorial context does not qualify.
+Use for a community-led observance, interpretation of Mexican calavera printmaking, or a contemporary cultural project that can name its makers and relationship to Día de Muertos. Keep household and cemetery remembrance, historical printed satire, contemporary communal exhibitions, and seasonal commerce legible as different contexts. For a real memorial, let participants decide what to name and share.
 
 ## 7-Dimension Profile
 
-**Palette**: Use marigold orange, candle cream, bougainvillea pink, papel turquoise, purple, green, and deep altar shadow in layered high contrast. Color should distinguish offerings, paper, flowers, and frames rather than become a generic rainbow.
+**Palette**: Give ink and ground different jobs. One dark impression on pale or tinted stock can carry the entire reading order. Use color when it identifies an actual offering, material, exhibition edition, or action. There is no single regional color recipe.
 
-**Type**: Use expressive hand-painted or print-derived display lettering for short headings, paired with highly readable Spanish/English support text where appropriate. Preserve accents in `Día`; do not invent pseudo-Mexican type.
+**Type**: A broadside can pair a big premise with compact verse and bold names. An exhibition guide can carry that relationship into a title, a credit line, and a readable account. Preserve accents and local forms of names in real text.
 
-**Texture**: Use tissue-paper translucency, cut edges, wood or cloth altar surfaces, candle wax, flower petals, framed photographs, relief-print ink, ceramic vessels, bread, fruit, and temporary assembly. Avoid glossy party-store plastic.
+**Texture**: Start with the source medium. Relief hatching and solid ink shape a print, cutouts expose what is behind the paper, and colored sugar sits on a molded body. Keep the working text on an even ground. Treat folds, tears and photographed reflections as properties of particular copies or views.
 
-**Shape**: Build with altar tiers, arches, symmetrical or balanced frames, papel banners, scalloped nichos, flower paths, candles, vessels, and printmaking linework. Calaveras can be ornate, satirical, or affectionate but are not generic monster skulls.
+**Shape**: Use a bounded vignette, a small emblem beside text, or a repeated matrix when the source calls for it. A calavera can stand alone as a vignette or interrupt a heading in a credited exhibition graphic. A cross, arch or altar tier calls for its own local context.
 
-**Motion**: Motion should be quiet and communal: candle steadiness, papel movement, petal-path progression, placing a photograph or offering. Reduced motion presents the completed memorial without flicker.
+**Motion**: Give a print or offering record a stable reading surface. Links and disclosure can use ordinary browser behavior. Keep names, times, directions and credits available with reduced motion.
 
-**Spatial**: Organize around an ofrenda axis or memorial table: photograph/name at the emotional center, offerings on tiers, papel above, and petals forming a path. Do not make the calavera mascot the sole hero.
+**Spatial**: Preserve the relationship between the element and what explains it. A verse heading belongs with its verse, a contributed plate with its credit, and an offering with the person or practice it serves. Give repeat units equal room and let captions grow when text wraps.
 
-**Cultural markers**: Markers include November 1-2 remembrance, ofrendas, family and community gathering, cempasúchil, candles, water, salt, favorite foods, photographs, papel picado, calaveras, literary calaveras, and regional/community variation.
+**Cultural markers**: Distinguish calavera prints, calaveritas literarias, molded sugar craft and regional observances. Toluca's Feria del Alfeñique supports a named craft context. A Janal Pixan account from Yucatán may organize around food on the offering table. In the Purépecha lake region, identify the community and name its documented observance. Pomuch's care of ancestral remains belongs to its own community and context.
 
 ## Non-Negotiables
 
-**Non-negotiables**: explicit memorial purpose + ofrenda/photograph hierarchy + offerings or cempasúchil path + culturally grounded paper/print language.
+**Non-negotiables**: Name the occasion and its community, maker, or publication. Give the calavera or material device a clear job in relation to the text, offering, or contribution. Preserve that relationship when artwork is unavailable.
 
 ## Connotation
 
-**Mode:** living cultural practice and contemporary community expression, not nostalgia or costume. Implementations require context and ideally review by knowledgeable Mexican or Mexican American participants.
+**Mode:** living remembrance or contemporary cultural interpretation, according to the brief. Set the register with organizers. Historical satirical verse can use a different voice from a family memorial.
 
 ## Related / Subsets
 
-It is not Halloween Store Vernacular, folk horror, gothic skull art, or generic calavera branding. Mexican rotulismo may influence lettering, but Día is distinguished by remembrance, offerings, dates, and family/community practice.
+For the same museum guide, Halloween Store Vernacular would lead with the package, price and availability. A guide to Día de Muertos printmaking leads with the occasion and makes the named work, maker and account the unit of reading. The broadside *Calaveras de ocasión* supplies one exception to an illustration-led layout. Its small emblem leaves the named poems in charge.
 
 ## Frontend / UI Guidance
 
-Use memorial contribution flows, photograph/name placement, offering categories, event schedules, bilingual labels, altar-level navigation, and respectful story captions. Provide alt text and never gamify grief or score memorial participation.
+Taller de Gráfica Nahual's collective print wall gives unlike relief designs equal room in a field of repeated squares. For a community print exhibition, let each list item pair a small original print or quiet placeholder with a work title, contributor and short reason it was made. Put venue, date and accessibility details before the works, using the host's wording. At a narrow width or with images hidden, verify that a visitor can move from the index to a print and identify its contributor and reason without checking another card. A detached credit, obscured title or prominent skull that makes every work read as the same mascot fails the task.
 
 ## CSS Translation
 
-- Roles: `--altar-shadow`, `--marigold`, `--papel-pink`, `--papel-blue`, `--candle`, `--frame-gold`.
-- Use cut-paper masks, flower clusters, tiered grids, carved-frame rules, and relief-print linework.
-- Radii follow nichos, arches, petals, and cut paper; avoid generic bubbly cards.
-- Compose a centered memorial hierarchy with side offerings and a clear petal/path direction.
-- Motion: slow placement or gentle paper shift; reduced motion shows a complete, stable ofrenda.
+- Use an even paper or tinted surface with strong text contrast. Reserve a more saturated ink for an event heading, edition mark or visible focus indicator.
+- Align print frames or thumbnail bounds with their captions. Let text dictate block height. Stack the image and its own caption together at narrow widths.
+- Build a lightweight ink device from one clear silhouette and a few open areas at the intended scale. Keep full names, venue and dates as text. Use borders or gutters between contributions.
+- Use visible focus and a stable target when jumping from a work index. Keep the same reading order with images and decorative styles disabled.
 
 ## Typography / Fonts
 
-Prefer real, licensed display lettering influenced by sign painting or printmaking, paired with readable serif/sans support. Keep Spanish terms accurate and accented. Avoid novelty 'fiesta' fonts, faux Aztec geometry, or decorative type for memorial narratives.
+Use an editorial serif or a licensed display face with Spanish coverage for the short title and a legible body face for notes, names and practical details. Test a longer specimen such as *Contribuciones de la comunidad al taller de grabado*. Let it wrap without moving the contributor into a different card. Use the terms and spellings supplied by the host.
 
 ## Cultural / Ethical Notes
 
-Día de los Muertos is a living Mexican and Mexican American memorial tradition with regional and personal variation. Seek knowledgeable review, name sources/participants, obtain consent for photographs and stories, avoid sacred/religious symbols outside context, and never treat calaveras as interchangeable Halloween skulls.
+Credit maker, organizer, photographer and reproduction separately where known. Ask the community for terms, interpretation and permissions when publishing private offerings, photographs, names or stories. A museum scan or an organizer's display permission does not itself clear a new reproduction. An accessible caption and a link can carry an uncleared work. Allow a contribution to carry a name or a memory without requiring a portrait.
 
 ## Anti-Patterns
 
-- Sugar-skull mascot with no remembered person or offering.
-- Calling the practice 'Mexican Halloween.'
-- Neon skull party graphics, costume UI, or horror copy.
-- Pseudo-Mexican type, invented symbols, or mixed Latin American traditions.
-- Gamifying memorial participation or using private photographs without consent.
+- A single obligatory altar schema for distinct communities.
+- A generic skull hero that buries what the community is doing.
+- Treating torn paper as a universal print texture or marigold orange as a marker of authenticity.
+- Treating a label's cultural quote or a seasonal merchandising panel as an account of household practice.
+- Pseudo-Mexican type or a memorial interaction that ranks contributions.
