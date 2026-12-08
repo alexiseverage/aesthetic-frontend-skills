@@ -6,7 +6,7 @@ last_updated: "2026-11-06"
 source: "mixed: label and artist archives, credited creator-label releases, licensed platform reproductions, designer interview and scene publication"
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Emo Record Graphics", "Emo Sleeve Design"]
 ---
 

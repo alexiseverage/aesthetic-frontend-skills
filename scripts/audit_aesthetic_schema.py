@@ -54,6 +54,10 @@ def relationship_warnings(dictionary: dict[str, dict[str, Any]], profiles: dict[
     for slug in sorted(dictionary.keys() & profiles.keys()):
         entry = dictionary[slug]
         profile = profiles[slug]
+        if is_redirect(entry):
+            messages.append(f"research profile uses a dictionary redirect slug: {slug}")
+        elif profile.get("new_aesthetic") is not False:
+            messages.append(f"profile for published dictionary slug {slug} must set new_aesthetic to false")
         for field in ("label", "evidence_level", "aliases"):
             if field in entry and field in profile and entry[field] != profile[field]:
                 messages.append(f"dictionary/profile mismatch for {slug}: {field}")
@@ -65,7 +69,10 @@ def relationship_warnings(dictionary: dict[str, dict[str, Any]], profiles: dict[
         messages.append(f"dictionary entry has no research profile: {slug}")
 
     for slug in sorted(profiles.keys() - dictionary.keys()):
-        messages.append(f"research profile has no dictionary entry: {slug}")
+        if profiles[slug].get("new_aesthetic") is not True:
+            messages.append(
+                f"research profile has no dictionary entry: {slug} (unpublished candidate requires new_aesthetic: true)"
+            )
 
     return messages
 

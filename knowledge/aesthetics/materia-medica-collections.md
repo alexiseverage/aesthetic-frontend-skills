@@ -7,7 +7,7 @@ source: Royal Botanic Gardens Kew; Science Museum Group; Queens' College Cambrid
   Museum of Historical Medical Artifacts
 image_count: 23
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases:
 - Materia medica cabinets
 - Pharmacognosy teaching collections

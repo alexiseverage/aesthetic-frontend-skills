@@ -6,7 +6,7 @@ last_updated: "2026-12-04"
 source: "ticalc.org TI program archive and Detached Solutions PuzzPack"
 image_count: 37
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Monochrome Calculator Games

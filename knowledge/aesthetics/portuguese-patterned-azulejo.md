@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "National Azulejo Museum, Art Library of the Calouste Gulbenkian Foundation, and Az Infinitum research"
 image_count: 23
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Portuguese Patterned Azulejo

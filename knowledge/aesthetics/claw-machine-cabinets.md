@@ -6,7 +6,7 @@ last_updated: "2026-11-13"
 source: ELAUT; Smart Industries; Coast to Coast; Sega; Taito
 image_count: 33
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Claw Machine Cabinets

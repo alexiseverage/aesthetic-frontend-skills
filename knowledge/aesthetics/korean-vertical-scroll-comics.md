@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Original publisher episodes, WEBTOON creator handbook, and research on Korean scroll comics"
 image_count: 21
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Korean Vertical-Scroll Comics

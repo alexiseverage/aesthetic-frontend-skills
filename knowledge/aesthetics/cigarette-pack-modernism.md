@@ -6,7 +6,7 @@ last_updated: "2026-11-13"
 source: linked institutional, maker and source-identified media records
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Cigarette Pack Modernism

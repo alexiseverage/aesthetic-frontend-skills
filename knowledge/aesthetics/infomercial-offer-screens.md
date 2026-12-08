@@ -6,7 +6,7 @@ last_updated: "2026-11-25"
 source: linked institutional, maker and source-identified media records
 image_count: 41
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Infomercial Offer Screens

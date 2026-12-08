@@ -6,7 +6,7 @@ last_updated: "2026-11-30"
 source: directly inspected software, diagrams, and archival artifacts
 image_count: 11
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Module tracker pattern grids"]
 ---
 

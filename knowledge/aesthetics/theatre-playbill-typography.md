@@ -6,7 +6,7 @@ last_updated: "2026-11-13"
 source: Charlie Chaplin Archive; Museum of the City of New York; Harvard Library
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Historic theatrical billing typography", "Theatrical broadside typography"]
 ---
 

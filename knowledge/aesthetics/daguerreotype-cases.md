@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Art Institute of Chicago and Cleveland Museum of Art"
 image_count: 30
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Cased Daguerreotypes

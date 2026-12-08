@@ -6,7 +6,7 @@ last_updated: "2026-11-06"
 source: "mixed: firsthand artist/designer interviews, artist/label releases, period poster and official/filmmaker videos"
 image_count: 30
 evidence_level: standard
-new_aesthetic: true
+new_aesthetic: false
 aliases: ["Cloud Rap Graphics", "Cloud Rap Visuals"]
 ---
 

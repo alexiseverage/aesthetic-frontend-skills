@@ -6,7 +6,7 @@ last_updated: "2026-12-02"
 source: "Art Institute of Chicago, Cleveland Museum of Art, Library of Congress Prints and Photographs Division"
 image_count: 32
 evidence_level: "standard"
-new_aesthetic: true
+new_aesthetic: false
 ---
 
 # Stereograph Mounts

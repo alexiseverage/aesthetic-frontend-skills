@@ -733,7 +733,7 @@ def test_aesthetic_schema_audit_reports_dictionary_profile_mismatches(tmp_path: 
     write_profile(
         tmp_path,
         "profile-only.md",
-        "slug: profile-only\nlabel: Profile Only\nfirst_researched: '2026-06-01'\nlast_updated: '2026-06-02'\nsource: mixed\nimage_count: 10\nevidence_level: standard\nnew_aesthetic: true\naliases: []\n",
+        "slug: profile-only\nlabel: Profile Only\nfirst_researched: '2026-06-01'\nlast_updated: '2026-06-02'\nsource: mixed\nimage_count: 10\nevidence_level: standard\nnew_aesthetic: false\naliases: []\n",
     )
 
     result = run_validator("audit_aesthetic_schema.py", "--root", str(tmp_path))
