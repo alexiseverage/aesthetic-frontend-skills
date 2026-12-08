@@ -1,0 +1,1431 @@
+{
+  "media": [
+    {
+      "artifact_id": "empanadas-gloria",
+      "record_id": "empanadas-gloria-board",
+      "title": "Empanadas Gloria",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_02.jpg",
+      "media_item": "complete board at bottom center, resting on a table",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Wide red capitals with a warm offset rise across the board. Blue script and a red ribbon hold Gloria in a tighter band inside the thin rectangular keyline."
+        }
+      ],
+      "sha256": "c5d7612ecbe4729fb8019df24dd6052e3040a1c7132c873b49fd4ce5b550ae44"
+    },
+    {
+      "artifact_id": "empanadas-gloria",
+      "record_id": "empanadas-gloria-nexos",
+      "title": "Empanadas Gloria",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://economia.nexos.com.mx/rotulos-de-cuarentena-el-plan-de-un-padre-e-hijo-para-apoyar-la-economia-local-en-medio-de-una-pandemia-global/",
+      "media_url": "https://economia.nexos.com.mx/wp-content/uploads/2020/10/rotulos-01.jpg",
+      "media_item": "same board at bottom center in Nexos",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "The sign and the shadows on the table match the UNAM photograph when viewed side by side. The file encoding differs."
+        }
+      ],
+      "sha256": "51e20f16c225259e6f4f48c42a629bf76e4a941d186a260b127593368b98e3be",
+      "duplicate_of": "empanadas-gloria-board"
+    },
+    {
+      "artifact_id": "empanadas-gloria",
+      "record_id": "empanadas-gloria-floor",
+      "title": "Empanadas Gloria",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_08.jpg",
+      "media_item": "foreground board laid out with the other signs",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "The arched product name, script and ribbon identify the same board seen from above."
+        }
+      ],
+      "sha256": "a8db4e27c7797e6bb7f5dfce28775987bfb92e0cb278f078d3bec300e961de99",
+      "duplicate_of": "empanadas-gloria-board"
+    },
+    {
+      "artifact_id": "cenaduria-ramirez",
+      "record_id": "cenaduria-ramirez-board",
+      "title": "Cenaduría Fam. Ramírez",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_04.jpg",
+      "media_item": "white board at upper left",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape"
+          ],
+          "observation": "Both lines use angular, narrow letters with the same yellow offset. The pair of lines and the abbreviated family name carry identification with no food image."
+        }
+      ],
+      "sha256": "fb926b1d19122ac784c5e51a8d657b73801d703cb0a55901b6933f2144b6162d"
+    },
+    {
+      "artifact_id": "don-beto",
+      "record_id": "don-beto-board",
+      "title": "Tocinería y Carnicería Don Beto",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_05.jpg",
+      "media_item": "full front of board at center",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A split blue ribbon contains the two trades in red and pale lettering. Broad tall red capitals beneath give the proprietor comparable weight on the yellow board."
+        }
+      ],
+      "sha256": "f2c236d1d3bf22a0b5af4bd0008fc3259c6a15d70c5b3933f38dc9b67229642b"
+    },
+    {
+      "artifact_id": "don-beto",
+      "record_id": "don-beto-floor",
+      "title": "Tocinería y Carnicería Don Beto",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_04.jpg",
+      "media_item": "yellow board at upper middle",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape"
+          ],
+          "observation": "Same two trades and proprietor on the same ribbon, with the edges visible from above."
+        }
+      ],
+      "sha256": "fb926b1d19122ac784c5e51a8d657b73801d703cb0a55901b6933f2144b6162d",
+      "duplicate_of": "don-beto-board"
+    },
+    {
+      "artifact_id": "tortillas-florecita",
+      "record_id": "tortillas-florecita-board",
+      "title": "Tortillas Florecita",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_13.jpg",
+      "media_item": "hanging board at lower right",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Blue TORTILLAS fills the outlined arch. Florecita below uses wider serif feet and a similar offset color. A small illustrated tortilla container occupies the gap."
+        }
+      ],
+      "sha256": "d87a2f559f9cfa265ff5957b4dcad71931c2f1d84ea0d4b15ac24c3f001f998d"
+    },
+    {
+      "artifact_id": "tortillas-florecita",
+      "record_id": "tortillas-florecita-floor",
+      "title": "Tortillas Florecita",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_04.jpg",
+      "media_item": "white board at lower left",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape"
+          ],
+          "observation": "The arch, offset color and container identify the board held in the other photograph."
+        }
+      ],
+      "sha256": "fb926b1d19122ac784c5e51a8d657b73801d703cb0a55901b6933f2144b6162d",
+      "duplicate_of": "tortillas-florecita-board"
+    },
+    {
+      "artifact_id": "tocineria-rosita",
+      "record_id": "tocineria-rosita-board",
+      "title": "Tocinería Rosita",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_08.jpg",
+      "media_item": "upright yellow board at top center",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Dark red trade letters project forward from a blue offset. A pale script name with a red edge remains separate below, with a fine star at either side."
+        }
+      ],
+      "sha256": "a8db4e27c7797e6bb7f5dfce28775987bfb92e0cb278f078d3bec300e961de99"
+    },
+    {
+      "artifact_id": "tocineria-rosita",
+      "record_id": "tocineria-rosita-workshop",
+      "title": "Tocinería Rosita",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_07.jpg",
+      "media_item": "yellow Rosita board at back center of the workshop",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture"
+          ],
+          "observation": "The workshop view shows the same base lettering without the dark and blue offsets prominent in the display view. The exact production stage or possibility of a second board is unconfirmed. Conservatively grouped with the finished design."
+        }
+      ],
+      "sha256": "b6baf8e4240ce5372c607cb1850cba9f2c3d89edf553bf1d1e0a5510c3f6b4f5",
+      "duplicate_of": "tocineria-rosita-board"
+    },
+    {
+      "artifact_id": "los-tres-cochinitos",
+      "record_id": "los-tres-cochinitos-board",
+      "title": "Tocinería Los 3 Cochinitos",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_10.jpg",
+      "media_item": "yellow board attached to metal gate, left of doorway",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 769 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A line ribbon crosses the arched trade word. Purple lettering identifies the shop underneath. No pig drawing is needed for the words to read against the yellow board."
+        }
+      ],
+      "sha256": "e021763d0bee450903eb8547b28683049fee889a34bc31843a7ca501e5a4516e"
+    },
+    {
+      "artifact_id": "los-tres-cochinitos",
+      "record_id": "los-tres-cochinitos-floor",
+      "title": "Tocinería Los 3 Cochinitos",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_08.jpg",
+      "media_item": "yellow board in the foreground stack, immediately behind Gloria",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "Ribbon and the visible portion of the name match the gate photograph."
+        }
+      ],
+      "sha256": "a8db4e27c7797e6bb7f5dfce28775987bfb92e0cb278f078d3bec300e961de99",
+      "duplicate_of": "los-tres-cochinitos-board"
+    },
+    {
+      "artifact_id": "atole-champurrado",
+      "record_id": "atole-champurrado-board",
+      "title": "Atole y champurrado",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_12.jpg",
+      "media_item": "yellow board at storefront door, below a separate printed beverage sign",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two dark stroke styles balance the products across staggered lines. A narrow interrupted border and pale leaves remain secondary. The printed $10 elsewhere in frame cannot be assigned to this board."
+        }
+      ],
+      "sha256": "262e4be228ed2bd000d7879b326c91694cb999ba18a99e9b293926e8b7a32dcf"
+    },
+    {
+      "artifact_id": "atole-champurrado",
+      "record_id": "atole-champurrado-floor",
+      "title": "Atole y champurrado",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_04.jpg",
+      "media_item": "cropped yellow sign at bottom right",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type"
+          ],
+          "observation": "The visible words and light flourishes match the board at the storefront."
+        }
+      ],
+      "sha256": "fb926b1d19122ac784c5e51a8d657b73801d703cb0a55901b6933f2144b6162d",
+      "duplicate_of": "atole-champurrado-board"
+    },
+    {
+      "artifact_id": "neveria-etla",
+      "record_id": "neveria-etla-board",
+      "title": "Nevería board",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://economia.nexos.com.mx/rotulos-de-cuarentena-el-plan-de-un-padre-e-hijo-para-apoyar-la-economia-local-en-medio-de-una-pandemia-global/",
+      "media_url": "https://economia.nexos.com.mx/wp-content/uploads/2020/10/rotulos-08.jpg",
+      "media_item": "small full white board suspended over a red gate",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 769 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Red block letters and a blue offset make a wide shallow word. A small vessel fits in its shallow upper dip. The board omits the accent on its painted wording."
+        }
+      ],
+      "sha256": "2dcbe1e072e7a09746254d404efb5d6a4c2d99e6accf2c8061e582ea8e8511de"
+    },
+    {
+      "artifact_id": "neveria-etla",
+      "record_id": "neveria-etla-workshop",
+      "title": "Nevería board",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://pandemia.historicas.unam.mx/ficha/F_OA_AURS_001",
+      "media_url": "https://pandemia.historicas.unam.mx/sites/default/files/ImgFichas/A_OA_AURS_001_07.jpg",
+      "media_item": "white board on foreground easel, left of center",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The red word with the shallow dip and small vessel match the installed board."
+        }
+      ],
+      "sha256": "b6baf8e4240ce5372c607cb1850cba9f2c3d89edf553bf1d1e0a5510c3f6b4f5",
+      "duplicate_of": "neveria-etla-board"
+    },
+    {
+      "artifact_id": "caldo-de-menudo",
+      "record_id": "caldo-de-menudo-board",
+      "title": "Caldo de menudo board",
+      "creator": "Rótulos Bautista workshop (Arturo Bautista Chávez and Giovanni Bautista Rojas, joint project; individual painter unassigned)",
+      "locality": "Villa de Etla, Oaxaca",
+      "work_date_or_version": "2020 quarantine-sign commission, documented October 22",
+      "medium": "Painted portable wood board (project material documented by Brena)",
+      "source_url": "https://economia.nexos.com.mx/rotulos-de-cuarentena-el-plan-de-un-padre-e-hijo-para-apoyar-la-economia-local-en-medio-de-una-pandemia-global/",
+      "media_url": "https://economia.nexos.com.mx/wp-content/uploads/2020/10/rotulos-10.jpg",
+      "media_item": "held board with lower name blocked by objects",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "700 × 467 full publisher image",
+      "reproduction_credit": "Photograph by Daniel Brena / Nexos project coverage, catalogued by UNAM's Archivos de la Pandemia when linked to UNAM",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Nexos credits Daniel Brena for photography. UNAM's notice concerns reuse of its intact page. Separate reproduction or sign-art permission unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "Narrow dark product letters with a yellow offset are legible, but the lower name is partly occluded."
+        }
+      ],
+      "sha256": "b4840369d876b48556024e00d66452be1098adcf970141df27605c6a965802f9"
+    },
+    {
+      "artifact_id": "flor-de-puebla",
+      "record_id": "flor-de-puebla-puebla",
+      "title": "La Flor de Puebla display window",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "2 Norte 808, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Lettered storefront glazing; paint composition and working side unconfirmed",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/puebla-en-su-tinta_redes_panaderia_2.jpg",
+      "media_item": "center-right display pane",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 674 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Wide arcs and rows of outlined product names occupy the pane against stock visible through the window. Separating red and yellow rows gives competing long words their own lines."
+        }
+      ],
+      "sha256": "af05e16bf82e06a5011e52c10c0829ec102ac52c775706eb3628c49cd1bdda8b"
+    },
+    {
+      "artifact_id": "medias-nena",
+      "record_id": "medias-nena-puebla",
+      "title": "Medias Nena",
+      "creator": "Only identified as el maestrito by employee Carmelita in Parangone; painter and sole retoucher according to her account",
+      "locality": "5 Norte 406, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Storefront lettering; exact paint and process unconfirmed",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/puebla-en-su-tinta_redes_medias_2.jpg",
+      "media_item": "rectangular entrance sign above the doorway",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 649 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "NENA occupies most of the band. The smaller trade name and blue line of wordplay remain separate. Plain bold letters with no dimensional shadow carry the name."
+        }
+      ],
+      "sha256": "1479c49987767884171bd14333e5fe022b65c2a1d39955ec80aba0afde41d26b"
+    },
+    {
+      "artifact_id": "dulceria-santa-clara",
+      "record_id": "dulceria-santa-clara-puebla",
+      "title": "Dulcería Santa Clara entrance ensemble",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "6 Oriente 8, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Lettered entrance ensemble, grouped conservatively as one site-level identity",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/puebla-en-su-tinta_redes_sata-clara_2.jpg",
+      "media_item": "entire entrance, compare upper strip with candy-shaped sign and base panels",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 1095 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Dark angular lettering fills the long entrance strip. Spurred red letters with yellow edges repeat the store name on the hanging candy form and the side panels. The display substrate changes with reading position."
+        }
+      ],
+      "sha256": "c2d2cf4cb98971a1580ead35ef51ea20984c622174176293f34cbaf6334d71a0"
+    },
+    {
+      "artifact_id": "el-baisano",
+      "record_id": "el-baisano-puebla",
+      "title": "Tacos árabes El Baisano",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "9 Poniente 520, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Lettered panels over a roll-up shutter; exact substrate and paint unconfirmed",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/puebla-en-su-tinta_redes_tacos_2.jpg",
+      "media_item": "two adjacent cells directly above the closed roll-up shutter",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 816 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Extended red TACOS and smaller ÁRABES share the left cell; connected dark blue script gives the name its own cell. The two halves fit the width of the shutter and remain readable with no product image."
+        }
+      ],
+      "sha256": "4a7a79d96eb149aa7faefd6286ec855c74962fe73a95ad8fc503fb5ca00aa9d3"
+    },
+    {
+      "artifact_id": "san-crispin",
+      "record_id": "san-crispin-puebla",
+      "title": "Renovadora de Calzado San Crispín",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "7 Sur 908-B, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Painted wall lettering, photographed in worn condition",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/puebla-en-su-tinta_redes_calzado_2.jpg",
+      "media_item": "faded wall lettering above separately lettered awning",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "1000 × 832 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The trade fills the upper wall with relatively plain capitals, while the lower name uses ornamental serif forms. Lost red fill and masonry cracks weaken parts of the word shapes; the awning has a different plain rendering."
+        }
+      ],
+      "sha256": "1dae56212998d03f2863bb28275168f2bd422b2816ac658f94c0158cff6eaf14"
+    },
+    {
+      "artifact_id": "plantas-corzo",
+      "record_id": "plantas-corzo-puebla",
+      "title": "Plantas medicinales Corzo",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "16 Oriente 18, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Storefront lettering; exact paint and process unconfirmed",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/plantas-medicinales.jpg",
+      "media_item": "cream panel above red shutters",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 478 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Tall blue letters span the light header. Corzo below uses a red fill with visible irregular strokes and a warmer offset. Blue paint loss beside the panel belongs to the wall."
+        }
+      ],
+      "sha256": "3a0af40bbfba1dce6b0b8e660ab0c755b5c89615596b334f8f9740cf739b5bb3"
+    },
+    {
+      "artifact_id": "rana-sabia",
+      "record_id": "rana-sabia-puebla",
+      "title": "La Rana Sabia",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "6 Oriente 3, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Storefront lettering; exact paint and process unconfirmed",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/la-ran-santa.jpg",
+      "media_item": "recessed panel over display windows",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 513 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A single dark blackletter-style line fills the pale recessed band. The store name carries the sign without a frog or a second ink field."
+        }
+      ],
+      "sha256": "97af0351473048e4b8cab8adc9db102f0245e35632dc0411487cdfb8b8bb61f3"
+    },
+    {
+      "artifact_id": "creaciones-mary-carmen",
+      "record_id": "creaciones-mary-carmen-puebla",
+      "title": "Creaciones Mary Carmen",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "4 Poniente 517-A, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Storefront lettering; exact paint and process unconfirmed",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/creaciones-mary-carmen.jpg",
+      "media_item": "white transom lettering and small address in upper corners",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 724 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A plain wide trade word balances the larger, slab-ended green name. Yellow offsets stop at the letter edges. Address fragments fit in far smaller strokes at both ends."
+        }
+      ],
+      "sha256": "6b870c817e4a30b3afa6559c4a31aca86c8f12244552d73e38a73c00a6ab8e11"
+    },
+    {
+      "artifact_id": "castro-silva",
+      "record_id": "castro-silva-puebla",
+      "title": "Al. Castro S. Lva. · Orfebre Artífice",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "15 de Septiembre 705-C, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Storefront lettering; exact paint and process unconfirmed",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/castro-silva.jpg",
+      "media_item": "pale sign above closed shutter",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 560 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Large dark script distinguishes the name from small, spaced trade capitals. The painted message needs neither bright accents nor a product picture here."
+        }
+      ],
+      "sha256": "d3be4663223768bf387505cc45a38f56d63604db4974ef5d9bd85fa6a2cd9de8"
+    },
+    {
+      "artifact_id": "patio-azulejos",
+      "record_id": "patio-azulejos-puebla",
+      "title": "Escuela de la Talavera Poblana plaque",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "11 Poniente 108, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Lettered tile plaque bearing 1995",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/puebla-en-su-tinta_redes_talavera_2.jpg",
+      "media_item": "inscription and geometric tile edge",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 562 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Capitals and script assign different roles within a framed tile grid. The plaque names an institution and dates its designation, which makes it a neighboring use of vernacular lettering."
+        }
+      ],
+      "sha256": "e1ace2b44997f0274c812c0f3e8932d6982c372a86400594ffc2ed8ec636efb4"
+    },
+    {
+      "artifact_id": "asilo-puebla",
+      "record_id": "asilo-puebla-puebla",
+      "title": "Asilo Particular de Ancianos",
+      "creator": "Sign painter uncredited in Parangone",
+      "locality": "9 Poniente 309, Puebla, Puebla",
+      "work_date_or_version": "Photographed by the 2019 publication date; sign date unconfirmed",
+      "medium": "Carved wooden institutional sign",
+      "source_url": "https://parangone.com/2019/03/24/puebla-en-su-tinta/",
+      "media_url": "https://parangone.com/wp-content/uploads/2019/03/puebla-en-su-tinta_redes_asilo_2.jpg",
+      "media_item": "dark wood entrance panel",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "900 × 512 full publisher image",
+      "reproduction_credit": "Parangone photo documentation by yorchvisual (post byline; Marianela tagged as coauthor); individual shot credit unlisted",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Thin gold letters sit in the recess of the wood transom. The project describes it as carved institutional lettering."
+        }
+      ],
+      "sha256": "c9f24ec4dfb18a37c7c237fcda7fd9d95ba9718ff3ab4d6de6b8798da9aa07ac"
+    },
+    {
+      "artifact_id": "el-charrito",
+      "record_id": "el-charrito-lacma",
+      "title": "El Charrito pulquería façade",
+      "creator": "Sign painter uncredited; Edward Weston photographed the façade",
+      "locality": "Mexico City",
+      "work_date_or_version": "Photographed 1926; paint date unconfirmed",
+      "medium": "Painted façade with pictorial panels and large lettering",
+      "source_url": "https://collections.lacma.org/object/94063",
+      "media_url": "https://collections-images.lacma.org/images/94063/94063-1-primary.webp",
+      "media_item": "top wall, dark fascia and doorway panels",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "2560 × 2020 source, 1000 × 789 inspection copy",
+      "reproduction_credit": "LACMA 46.61.4, Anonymous gift, Museum Associates/LACMA reproduction",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "The LACMA record credits the photograph copyright to the Center for Creative Photography, Arizona Board of Regents and the digital view to Museum Associates/LACMA. AFS has no reproduction clearance.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Light dimensional letters mark Charrito on a dark fascia. In the upper wall text, Pulques and the Apam sourcing line remain readable apart from the name. The big scene and painted curtain borders continue around the real doors."
+        }
+      ],
+      "sha256": "9b63213ed4518ab4cbb8c1912b2ead46508d4c3147fc917357a8ebe1cf672c33"
+    },
+    {
+      "artifact_id": "el-charrito",
+      "record_id": "el-charrito-moma",
+      "title": "El Charrito pulquería façade",
+      "creator": "Sign painter uncredited; Edward Weston photographed the façade",
+      "locality": "Mexico City",
+      "work_date_or_version": "1926 image, MoMA print dated 1941",
+      "medium": "Painted façade seen in gelatin silver print",
+      "source_url": "https://www.moma.org/collection/works/53578",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjIwODk2MyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=afde0d300bfb5f17",
+      "media_item": "same Weston composition, fascia and figures match the LACMA print",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "2000 × 1582 source, 1000 × 791 inspection copy",
+      "reproduction_credit": "MoMA 454.1941, Anonymous gift",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "MoMA credits Center for Creative Photography, Arizona Board of Regents / ARS, New York. AFS has no reproduction clearance.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "The fascia and upper wall repeat the same letter contours and subject placement, including the cast shadows. The print variation adds no new sign."
+        }
+      ],
+      "sha256": "9ee48550707afdcb53a02722646e41ba94d38348a3cd3b427eecd796eceff6ac",
+      "duplicate_of": "el-charrito-lacma"
+    },
+    {
+      "artifact_id": "la-palanca",
+      "record_id": "la-palanca-moma",
+      "title": "La Palanca pulquería façade",
+      "creator": "Sign painter uncredited; Tina Modotti photographed the façade",
+      "locality": "Avenida Jesús Carranza (plaque visible), Mexico",
+      "work_date_or_version": "Photograph c. 1926; paint date unconfirmed",
+      "medium": "Painted façade and separate doorway boards seen in gelatin silver print",
+      "source_url": "https://www.moma.org/collection/works/51357",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjUxOTI1MSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=d03b7846d1b6da73",
+      "media_item": "upper façade and doorway boards",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "2000 × 1648 source, 1000 × 824 inspection copy",
+      "reproduction_credit": "MoMA 345.1965, Anonymous gift",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Large light-toned letters use shaded faces over the entrance. Smaller price and food information sits at the doorway between painted panels. No hue can be determined from this print."
+        }
+      ],
+      "sha256": "313e44c9aeab885ff46173162b4b1f45fcb87f150783477a1fb140e444d2948e"
+    },
+    {
+      "artifact_id": "tacos-el-guerito",
+      "record_id": "tacos-el-guerito-juarez-17",
+      "title": "Tacos de guisado El Güerito",
+      "creator": "Isaías Salgado del Pilar led the Colonia Juárez repainting, according to the borough; painter of individual stall unassigned",
+      "locality": "Colonia Juárez, Cuauhtémoc, Mexico City",
+      "work_date_or_version": "June 2025 repainting program",
+      "medium": "Painted commercial lettering on metal vendor stall",
+      "source_url": "https://alcaldiacuauhtemoc.mx/2025/06/27/regresan-los-rotulos-a-la-cuauhtemoc-ahora-en-la-colonia-juarez/",
+      "media_url": "https://alcaldiacuauhtemoc.mx/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-27-at-6.46.17-PM.jpeg",
+      "media_item": "front panel below service counter",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "4032 × 3024 source, 850 px longest edge inspection copy",
+      "reproduction_credit": "Alcaldía Cuauhtémoc press photographs, Boletín 263; individual photographer uncredited",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Red and blue trade words form a large yellow-offset arc over a smaller golden script name. A small character sits at one end. A sponsor mark on the adjacent panel is visibly smaller than the trade."
+        }
+      ],
+      "sha256": "e1f6dd741f5f73c0f069fb27e80e9b370c792f5dc72726b7c0785729cb46c6d0"
+    },
+    {
+      "artifact_id": "tacos-el-guerito",
+      "record_id": "tacos-el-guerito-juarez-18b",
+      "title": "Tacos de guisado El Güerito",
+      "creator": "Isaías Salgado del Pilar led the Colonia Juárez repainting, according to the borough; painter of individual stall unassigned",
+      "locality": "Colonia Juárez, Cuauhtémoc, Mexico City",
+      "work_date_or_version": "June 2025 repainting program",
+      "medium": "Painted commercial lettering on metal vendor stall",
+      "source_url": "https://alcaldiacuauhtemoc.mx/2025/06/27/regresan-los-rotulos-a-la-cuauhtemoc-ahora-en-la-colonia-juarez/",
+      "media_url": "https://alcaldiacuauhtemoc.mx/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-27-at-6.46.18-PM2.jpeg",
+      "media_item": "closer front and side view of the same counter",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "3024 × 4032 source, 850 px longest edge inspection copy",
+      "reproduction_credit": "Alcaldía Cuauhtémoc press photographs, Boletín 263; individual photographer uncredited",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "The same arc, drawing and counter seams recur in a different framing."
+        }
+      ],
+      "sha256": "bfb617252f47acca97e299d0df9c73bfa7a622a65b48d601f70ebe82d696a4ee",
+      "duplicate_of": "tacos-el-guerito-juarez-17"
+    },
+    {
+      "artifact_id": "dulces-carmelita",
+      "record_id": "dulces-carmelita-juarez-18",
+      "title": "Dulces Carmelita",
+      "creator": "Isaías Salgado del Pilar led the Colonia Juárez repainting, according to the borough; painter of individual stall unassigned",
+      "locality": "Colonia Juárez, Cuauhtémoc, Mexico City",
+      "work_date_or_version": "June 2025 repainting program",
+      "medium": "Painted commercial lettering on metal vendor stall",
+      "source_url": "https://alcaldiacuauhtemoc.mx/2025/06/27/regresan-los-rotulos-a-la-cuauhtemoc-ahora-en-la-colonia-juarez/",
+      "media_url": "https://alcaldiacuauhtemoc.mx/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-27-at-6.46.18-PM.jpeg",
+      "media_item": "header immediately below canopy, above the open stall",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "3120 × 4160 source, 850 px longest edge inspection copy",
+      "reproduction_credit": "Alcaldía Cuauhtémoc press photographs, Boletín 263; individual photographer uncredited",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Decorated multicolor capitals name the merchandise and blue connected script names the stall. The shallow band remains distinct from graffiti above and the merchandise below."
+        }
+      ],
+      "sha256": "eee7f4e19b8007acc78844856c7c923611b317628f0a9870f135bbb518d33f2e"
+    },
+    {
+      "artifact_id": "tortas-atenas",
+      "record_id": "tortas-atenas-juarez-18a",
+      "title": "Tortas Atenas",
+      "creator": "Isaías Salgado del Pilar led the Colonia Juárez repainting, according to the borough; painter of individual stall unassigned",
+      "locality": "Colonia Juárez, Cuauhtémoc, Mexico City",
+      "work_date_or_version": "June 2025 repainting program",
+      "medium": "Painted commercial lettering on metal vendor stall",
+      "source_url": "https://alcaldiacuauhtemoc.mx/2025/06/27/regresan-los-rotulos-a-la-cuauhtemoc-ahora-en-la-colonia-juarez/",
+      "media_url": "https://alcaldiacuauhtemoc.mx/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-27-at-6.46.18-PM1.jpeg",
+      "media_item": "reflective lower panel and printed price boards above",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "3120 × 4160 source, 850 px longest edge inspection copy",
+      "reproduction_credit": "Alcaldía Cuauhtémoc press photographs, Boletín 263; individual photographer uncredited",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The arc has separate red and blue words with a thick light edge visible on reflective metal. The related upper menus repeat the name and add condiments, choices and prices in much smaller text."
+        }
+      ],
+      "sha256": "7a3620e8c4b15e45f4e8e27a9fea174c409f0f736c850156c46720d49be8872b"
+    },
+    {
+      "artifact_id": "aguas-cocteles",
+      "record_id": "aguas-cocteles-juarez-19",
+      "title": "Aguas y cocteles stall panel",
+      "creator": "Isaías Salgado del Pilar led the Colonia Juárez repainting, according to the borough; painter of individual stall unassigned",
+      "locality": "Colonia Juárez, Cuauhtémoc, Mexico City",
+      "work_date_or_version": "June 2025 repainting program",
+      "medium": "Painted commercial lettering on metal vendor stall",
+      "source_url": "https://alcaldiacuauhtemoc.mx/2025/06/27/regresan-los-rotulos-a-la-cuauhtemoc-ahora-en-la-colonia-juarez/",
+      "media_url": "https://alcaldiacuauhtemoc.mx/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-27-at-6.46.19-PM.jpeg",
+      "media_item": "lower white cart panel below countertop",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "4032 × 3024 source, 850 px longest edge inspection copy",
+      "reproduction_credit": "Alcaldía Cuauhtémoc press photographs, Boletín 263; individual photographer uncredited",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Red letters with a green offset name the offer along an arc. Fruit cut views and a bowl fit around it. The crowded upper printed menu belongs to another information distance."
+        }
+      ],
+      "sha256": "d9e829483f0e28af5f2600d8d4882b1622757ec1a42432bd4b48080d3bedaf34"
+    },
+    {
+      "artifact_id": "carrito-rotulos",
+      "record_id": "carrito-rotulos-vf1",
+      "title": "Carrito de rótulos",
+      "creator": "Marco A. Rojas, lettering; Estudio CH and Los Patrones, cart design; norestense, producer",
+      "locality": "Centro Histórico, Mexico City",
+      "work_date_or_version": "Abierto Mexicano de Diseño 2019",
+      "medium": "Lettered project cart on casters",
+      "source_url": "https://coolhuntermx.com/carrito-de-rotulos-celebracion-al-oficio-de-las-letras/",
+      "media_url": "https://coolhuntermx.com/wp-content/uploads/2019/10/Coolhuntermx_RotulosAMD_VF1.jpg",
+      "media_item": "white cart at right, near the Pasagüero entrance",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "1200 × 800 full publisher image",
+      "reproduction_credit": "Coolhuntermx credits Ixnic Kasiopea / Universidad de la Comunicación / Vanessa Flores at article level",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Large dark maker and collaborator names organize slogans and small graphic marks. The event offered personalized signs, which gives the cart a separate purpose from a durable shop fascia."
+        }
+      ],
+      "sha256": "e3de01e89c01a9975d5c40945da72e2c2984cd382824f57f9d4f3684e72bb338"
+    },
+    {
+      "artifact_id": "carrito-rotulos",
+      "record_id": "carrito-rotulos-vf3",
+      "title": "Carrito de rótulos",
+      "creator": "Marco A. Rojas, lettering; Estudio CH and Los Patrones, cart design; norestense, producer",
+      "locality": "Centro Histórico, Mexico City",
+      "work_date_or_version": "Abierto Mexicano de Diseño 2019",
+      "medium": "Lettered project cart on casters",
+      "source_url": "https://coolhuntermx.com/carrito-de-rotulos-celebracion-al-oficio-de-las-letras/",
+      "media_url": "https://coolhuntermx.com/wp-content/uploads/2019/10/Coolhuntermx_RotulosAMD_VF3.jpg",
+      "media_item": "white cart outside Palacio de Bellas Artes",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "handling": "Link and analyze only. No embed, crop, download offer or production reuse.",
+      "resolution": "1200 × 801 full publisher image",
+      "reproduction_credit": "Coolhuntermx credits Ixnic Kasiopea / Universidad de la Comunicación / Vanessa Flores at article level",
+      "rights_checked_at": "2026-12-08",
+      "rights_note": "Publisher's source record checked. Separate permission for work and reproduction unconfirmed.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same cart base, white casing, logos and collaborator names appear beside different slogans and the palace drawing. Conservatively grouped as views of one vehicle."
+        }
+      ],
+      "sha256": "f61bd212ccd52668ef32ba6204fe8387cef3019132475d0f810db47b91b57c64",
+      "duplicate_of": "carrito-rotulos-vf1"
+    }
+  ]
+}
