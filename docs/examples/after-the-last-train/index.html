@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An original three-film cinema program and screening selector.">
+  <title>After the Last Train · Platform Cinema</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8efd9;
+      --ink: #201d19;
+      --muted: #534a3d;
+      --rust: #962f27;
+      --rule: #a4967e;
+      font-family: system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main {
+      inline-size: min(100% - 2rem, 63rem);
+      margin-inline: auto;
+      padding-block: clamp(1.5rem, 5vw, 4rem);
+    }
+    h1, h2, p, dl, dd { margin: 0; }
+    h1, h2, legend, label { overflow-wrap: anywhere; }
+    time, dt, .venue { font-variant-numeric: tabular-nums; }
+    .masthead {
+      border-block-start: .28rem solid var(--ink);
+      border-block-end: 1px solid var(--rule);
+      padding-block: .65rem 1.4rem;
+      margin-block-end: clamp(1.25rem, 4vw, 2.75rem);
+    }
+    .venue {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: .3rem 1rem;
+      color: var(--muted);
+      font-size: .875rem;
+      font-weight: 650;
+    }
+    h1 {
+      margin-block-start: .55rem;
+      font-family: Georgia, serif;
+      font-size: clamp(2rem, 7vw, 5.2rem);
+      font-weight: 700;
+      letter-spacing: -.055em;
+      line-height: .96;
+    }
+    .programme {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+      grid-template-rows: auto 1fr;
+      gap: 1.5rem clamp(1.5rem, 6vw, 5.25rem);
+      align-items: start;
+    }
+    fieldset {
+      grid-column: 2;
+      grid-row: 1;
+      min-inline-size: 0;
+      border: 0;
+      padding: 0;
+      margin: 0;
+    }
+    legend {
+      padding: 0;
+      margin-block-end: .5rem;
+      color: var(--rust);
+      font-weight: 750;
+      font-size: .875rem;
+    }
+    .option {
+      display: grid;
+      grid-template-columns: 1.125rem minmax(0, 1fr);
+      gap: .6rem;
+      align-items: start;
+      border-block-start: 1px solid var(--rule);
+    }
+    .option:last-child { border-block-end: 1px solid var(--rule); }
+    .option input {
+      margin: 1.22rem 0 0;
+      inline-size: 1rem;
+      block-size: 1rem;
+      accent-color: var(--rust);
+    }
+    .option label {
+      display: grid;
+      justify-items: start;
+      padding-block: .9rem;
+      gap: .15rem;
+      cursor: pointer;
+      font-weight: 730;
+      line-height: 1.2;
+    }
+    .option input:focus-visible {
+      outline: 2px solid var(--rust);
+      outline-offset: .2rem;
+    }
+    .option:has(:checked) label { color: var(--rust); }
+    .option time {
+      color: var(--muted);
+      font-size: .875rem;
+      font-weight: 500;
+    }
+    .program-detail {
+      display: none;
+    }
+    .programme:has(#pick-echo:checked) #echo,
+    .programme:has(#pick-afterlight:checked) #afterlight,
+    .programme:has(#pick-crossing:checked) #crossing { display: contents; }
+    .poster {
+      grid-column: 1;
+      grid-row: 1 / span 2;
+      align-self: start;
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      place-items: center;
+      inline-size: 100%;
+      min-inline-size: 0;
+      min-block-size: 14rem;
+      aspect-ratio: 4 / 5;
+      border: 1px solid var(--ink);
+      overflow: hidden;
+      overflow: clip;
+    }
+    .poster i {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      pointer-events: none;
+    }
+    .poster-title {
+      inline-size: 77%;
+      text-align: center;
+      font-family: "Arial Black", system-ui, sans-serif;
+      font-size: clamp(1rem, 4.4vw, 3.9rem);
+      text-transform: uppercase;
+      font-weight: 950;
+      line-height: .95;
+      overflow-wrap: anywhere;
+    }
+    .echo { background: #f0c76d; }
+    .echo .first-mark {
+      background: #252319;
+      clip-path: polygon(89% 4%, 84% 15%, 69% 25%, 52% 32%, 34% 37%, 15% 40%, 0 38%, 0 19%, 20% 25%, 44% 23%, 62% 19%, 73% 13%, 78% 6%);
+    }
+    .echo .second-mark {
+      background: #a83429;
+      clip-path: polygon(100% 87%, 89% 82%, 67% 78%, 51% 79%, 34% 83%, 15% 92%, 8% 100%, 0 100%, 0 90%, 12% 77%, 26% 69%, 44% 63%, 66% 60%, 83% 62%, 100% 67%);
+    }
+    .echo .poster-title {
+      transform: rotate(-7deg);
+      letter-spacing: .12em;
+    }
+    .afterlight { background: #1d2524; }
+    .afterlight .first-mark {
+      background: #dfab68;
+      clip-path: polygon(16% 28%, 30% 45%, 100% 32%, 100% 83%, 30% 57%, 16% 70%, 22% 53%, 18% 52%);
+    }
+    .afterlight .second-mark {
+      background: #e7e2c2;
+      clip-path: polygon(17% 25%, 24% 41%, 24% 58%, 16% 72%, 14% 64%, 16% 40%);
+    }
+    .afterlight .poster-title {
+      inline-size: 64%;
+      margin-inline-start: 28%;
+      font-size: clamp(.95rem, 3.3vw, 2.8rem);
+    }
+    .crossing { background: #df6d4e; }
+    .crossing .first-mark {
+      background: #2d2822;
+      clip-path: polygon(0 0, 100% 0, 100% 13%, 73% 19%, 58% 36%, 40% 36%, 22% 25%, 0 31%);
+    }
+    .crossing .second-mark {
+      background: #2d2822;
+      clip-path: polygon(0 90%, 19% 84%, 29% 66%, 44% 67%, 51% 72%, 70% 73%, 86% 65%, 100% 66%, 100% 100%, 0 100%);
+    }
+    .crossing .poster-title {
+      inline-size: 70%;
+      font-size: clamp(1rem, 2.65vw, 2.55rem);
+    }
+    .detail-copy {
+      grid-column: 2;
+      grid-row: 2;
+      border-block-start: .25rem solid var(--ink);
+      padding-block-start: .65rem;
+    }
+    .program-detail h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(1.4rem, 3vw, 2.25rem);
+      line-height: 1.1;
+    }
+    .facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem 1.25rem;
+      margin-block: .55rem;
+      color: var(--muted);
+      font-size: .875rem;
+    }
+    .facts div { display: flex; flex-wrap: wrap; gap: .15rem .4rem; }
+    dt { font-weight: 700; }
+    .description { max-inline-size: 46ch; line-height: 1.5; }
+
+    @media (max-width: 43rem) {
+      .programme {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+      }
+      fieldset { grid-column: 1; }
+      .detail-copy { grid-column: 1; }
+      .poster { grid-row: 3; }
+      .poster-title { font-size: clamp(1rem, 9vw, 3rem); }
+      .afterlight .poster-title { font-size: clamp(.95rem, 6.4vw, 2.5rem); }
+      .crossing .poster-title { font-size: clamp(1rem, 5.7vw, 2.35rem); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <p class="venue"><span>Platform Cinema</span><span>23–25 October</span></p>
+      <h1>After the Last Train</h1>
+    </header>
+    <div class="programme">
+      <fieldset>
+        <legend>Choose a screening</legend>
+        <div class="option">
+          <input type="radio" id="pick-echo" name="screening" aria-controls="echo" checked>
+          <label for="pick-echo">Echo <time datetime="2026-10-23T19:00">Fri 23 Oct · 19:00</time></label>
+        </div>
+        <div class="option">
+          <input type="radio" id="pick-afterlight" name="screening" aria-controls="afterlight">
+          <label for="pick-afterlight">Afterlight <time datetime="2026-10-24T20:15">Sat 24 Oct · 20:15</time></label>
+        </div>
+        <div class="option">
+          <input type="radio" id="pick-crossing" name="screening" aria-controls="crossing">
+          <label for="pick-crossing">Crossing after the last train <time datetime="2026-10-25T19:30">Sun 25 Oct · 19:30</time></label>
+        </div>
+      </fieldset>
+
+      <div class="program-detail" id="echo">
+        <div class="poster echo" aria-hidden="true">
+          <i class="first-mark"></i><i class="second-mark"></i>
+          <span class="poster-title">Echo</span>
+        </div>
+        <section class="detail-copy" aria-labelledby="title-echo">
+          <h2 id="title-echo">Echo</h2>
+          <dl class="facts">
+            <div><dt>Screening</dt><dd><time datetime="2026-10-23T19:00">Friday 23 October · 19:00</time></dd></div>
+            <div><dt>Venue</dt><dd>Platform Cinema · Screen 1</dd></div>
+          </dl>
+          <p class="description">A midnight signal gets an answer from a platform that closed years ago.</p>
+        </section>
+      </div>
+
+      <div class="program-detail" id="afterlight">
+        <div class="poster afterlight" aria-hidden="true">
+          <i class="first-mark"></i><i class="second-mark"></i>
+          <span class="poster-title">Afterlight</span>
+        </div>
+        <section class="detail-copy" aria-labelledby="title-afterlight">
+          <h2 id="title-afterlight">Afterlight</h2>
+          <dl class="facts">
+            <div><dt>Screening</dt><dd><time datetime="2026-10-24T20:15">Saturday 24 October · 20:15</time></dd></div>
+            <div><dt>Venue</dt><dd>Platform Cinema · Screen 1</dd></div>
+          </dl>
+          <p class="description">A projection booth lamp keeps sending images to an empty screen.</p>
+        </section>
+      </div>
+
+      <div class="program-detail" id="crossing">
+        <div class="poster crossing" aria-hidden="true">
+          <i class="first-mark"></i><i class="second-mark"></i>
+          <span class="poster-title">Crossing after the last train</span>
+        </div>
+        <section class="detail-copy" aria-labelledby="title-crossing">
+          <h2 id="title-crossing">Crossing after the last train</h2>
+          <dl class="facts">
+            <div><dt>Screening</dt><dd><time datetime="2026-10-25T19:30">Sunday 25 October · 19:30</time></dd></div>
+            <div><dt>Venue</dt><dd>Platform Cinema · Screen 2</dd></div>
+          </dl>
+          <p class="description">A broken path through the railway yard becomes the only way home.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

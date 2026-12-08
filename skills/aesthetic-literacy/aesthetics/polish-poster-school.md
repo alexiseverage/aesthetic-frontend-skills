@@ -5,85 +5,73 @@ family: "historical-design-movements"
 era: "1950s–1980s postwar Poland"
 aliases: ["Polish School of Posters", "Polska Szkoła Plakatu", "Polish film poster art"]
 status: "canonical"
-evidence_level: "limited"
+evidence_level: "standard"
 related: ["constructivism", "punk-zine"]
 subsets: []
 ---
 
 # Polish Poster School
 
-Postwar Polish cultural-poster language built from painterly metaphor, hand lettering, surreal compression, and expressive image-text tension for film, theatre, circus, and exhibition announcements.
+Postwar Polish cultural posters that give the title and the main image a shared job. A distorted everyday object, graphic joke, collage or letter shape makes an interpretation of a film, play, exhibition or performance before the reader reaches its details.
 
 ## Scope
 
-Use this aesthetic only where its full visual system supports the product, editorial, cultural, or institutional context. Keep the translation anchored in the source profile instead of extracting isolated decorative motifs.
+Polska Szkoła Plakatu names a tradition of authored cultural publicity. Some examples predate the 1950s, and Jan Lenica’s 1960 *Graphis* article is a milestone in the use of the label. Film Polski commissions are one branch alongside theater, opera, circus and exhibition work. The [research profile](../../../knowledge/aesthetics/polish-poster-school.md) traces 33 works and names the film and Tomaszewski concentration.
 
-Origin context: From the early 1950s through the late 1980s, Polish poster artists made public cultural posters for film, theatre, circus, and exhibitions under postwar socialist conditions and censorship review, developing an internationally recognized visual language.
+Look at the flatiron’s lower edge in Henryk Tomaszewski’s *Witkacy*. The title looks squeezed out from beneath the object, and the venue is a small mark on its body. The clean centered title in Wojciech Fangor’s *Niewinni czarodzieje* does comparable work as the hinge between upside-down photographs in a playing-card layout. Either relationship can survive a clean printing or a new typeface.
 
 ## 7-Dimension Profile
 
-**Palette**: limited but theatrical: soot black, paper cream, blood red, bruised purple, mustard, cyan, or acidic single accents; color often behaves like ink or gouache rather than flat brand fill.
+**Palette**: Give a broad field and a foreground silhouette distinct roles. Use a restrained selection for a spare composition or several recurring accents for a busy one. Paper cream is optional.
 
-**Type**: hand-rendered lettering, distorted serif/sans hybrids, uneven baseline, integrated title-image composition; type is part of the illustration, not a separate caption layer.
+**Type**: Let display letters touch, divide or respond to the main form. The support type can be regular, as in Tomaszewski’s *Barbarzyńcy*. Preserve word shapes and diacritics.
 
-**Texture**: lithographic grain, brush drag, overprint, torn paper, scumbled paint, dry ink edges, and poster paste weathering.
+**Texture**: Place roughness on the mark that uses it. The yellow strokes on Waldemar Świerzy’s *Psy wojny* carry over from gouache to offset. In *Ślub*, a bottom crease and margin damage vary in other impressions of the same design.
 
-**Shape**: symbolic figures, masks, eyes, hands, animals, silhouettes, theatrical props, and surreal juxtapositions; composition can be asymmetrical and psychologically charged.
+**Shape**: Use an object, invented emblem, cutout, collage or letterform to compress a premise. Change its relations to surrounding shapes so the result communicates a particular work.
 
-**Motion**: poster reveal, paste ripple, ink bloom, curtain-like wipes, or jump-cut title changes; motion should feel editorial/theatrical, not smooth product animation.
+**Motion**: The historical evidence is static. For interfaces, the selected poster and program details can settle immediately.
 
-**Spatial**: single dominant image, compressed negative space, title lockup woven into the artwork, generous poster margins or crop tension, limited explanatory hierarchy.
+**Spatial**: Give the main image and title a readable relationship at the first glance. Use a separate quieter level for facts. Full sheets, quiet paper margins and landscape strips each fit the corpus.
 
-**Cultural markers**: postwar Polish film and theatre posters, state censorship constraints, Warsaw/Cracow design culture, authorial poster artists, metaphor as encoded commentary.
+**Cultural markers**: Credit individual Polish designers and their institutions. State cultural distribution, including Film Polski’s commissioning, enabled these specific kinds of public announcements.
 
 ## Non-Negotiables
 
 **Non-negotiables**:
 
-- authorial metaphor image.
-- hand/integrated lettering.
-- print grain or painterly texture.
-- poster-format hierarchy.
+- Make the main composition interpret something particular about the advertised event.
+- Give lettering and the image a shared alignment, interruption, edge, frame or negative space that advances that interpretation.
+- Provide a legible route from title to date, venue and next action.
 
 ## Connotation
 
 **Mode:** contemporary revival.
 
-- **Origin context**: From the early 1950s through the late 1980s, Polish poster artists made public cultural posters for film, theatre, circus, and exhibitions under postwar socialist conditions and censorship review, developing an internationally recognized visual language.
-- **Contemporary reading**: Contemporary revival works best when it preserves the movement's structural logic rather than borrowing surface cues only.
-- **Audience resonance**: Designers, historians, and visually literate audiences read the reference through its institutions, artifacts, and social context; general audiences usually notice the spatial rhythm, materials, and typography first.
-- **Fatigue / misuse risk**: The main risk is flattening the tradition into a moodboard shorthand or using its historical conditions as decorative atmosphere.
+Use it for a contemporary cultural program that can benefit from wit, unease, visual compression or independent illustration. Postwar Polish cultural patronage and censorship belong to the history of particular commissions. A printed metaphor alone cannot establish an act of political commentary.
 
 ## Related / Subsets
 
-WPA poster style shares public poster clarity but is more state-service illustrative; constructivism supplies earlier political geometry but Polish Poster School is more painterly, metaphorical, and authorial; punk-zine shares rough immediacy but not the theatre/film-poster institution.
+Roman Cieślewicz and Saul Bass both made a metaphor for Hitchcock’s *Vertigo*. Compare the Polish title held in the composited figure’s jaw opening with the U.S. release image’s isolated title below a sweeping spiral. Both use inventive lettering and promote named talent. For a screening listing, the decision is whether the lettering has a job inside the metaphor while remaining readable. Film noir’s subject matter and Russian Constructivism’s photomontage can coexist with that decision.
 
 ## Frontend / UI Guidance
 
-Works for editorial campaigns, cultural programming, film/theatre listings, collection pages, and event microsites. Include metaphor-led hero art, hand title treatment, rough print texture, and sparse poster metadata. Avoid fake Cyrillic, Soviet clichés, distressed “communist” props, or using censorship as decorative grit.
+Design a screening picker. Keep the dates, venues, accessible choice controls and long titles in real text. Give each program an original silhouette and a title position that only makes sense with that silhouette. In the [working cinema program](../../../docs/examples/after-the-last-train/index.html), choose a screening to exchange its artwork and details. The long third title sits inside a broken path that also survives single-column reflow. The first title sits in the opening between two uneven echoes. A detached heading dropped at the same spot on every picture is an observable compositional failure, even if selection still works.
 
 ## CSS Translation
 
-- Color roles should be drawn from the palette dimension: limited but theatrical: soot black, paper cream, blood red, bruised purple, mustard, cyan, or acidic single accents; color often behaves like ink or gouache rather than flat brand fill.
-- Surfaces and borders should translate the texture dimension: lithographic grain, brush drag, overprint, torn paper, scumbled paint, dry ink edges, and poster paste weathering.
-- Shape language should follow the source geometry: symbolic figures, masks, eyes, hands, animals, silhouettes, theatrical props, and surreal juxtapositions; composition can be asymmetrical and psychologically charged.
-- Layout should preserve the spatial convention before adding ornament: single dominant image, compressed negative space, title lockup woven into the artwork, generous poster margins or crop tension, limited explanatory hierarchy.
-- Motion should stay within the source timing character and include reduced-motion fallbacks: poster reveal, paste ripple, ink bloom, curtain-like wipes, or jump-cut title changes; motion should feel editorial/theatrical, not smooth product animation.
+Use a paper-colored ground and two or three authored shapes with clean contrast to make a readable first pass. Reserve irregular edges for the illustration and quiet alignment for dates and controls. Let the title wrap and the composition grow at narrow widths and larger text. Keep keyboard selection and the settled detail state available with reduced motion. These are contemporary design choices.
 
 ## Typography / Fonts
 
-Use the type system as a hierarchy, not a blanket font costume. hand-rendered lettering, distorted serif/sans hybrids, uneven baseline, integrated title-image composition; type is part of the illustration, not a separate caption layer. Reserve the most characteristic display treatment for logos, headlines, labels, or section markers, and pair it with readable body/support type for dense interface text.
+Use irregular display spacing or a short custom lettering specimen as appropriate. Use a regular text face for the schedule and controls. Test Polish Latin glyphs and real names such as **Młodzi małżonkowie**. Avoid applying per-letter transformations to meaningful text at the expense of reading order or wrap.
 
 ## Cultural / Ethical Notes
 
-- **Context:** Medium historical-context risk: do not flatten postwar Poland into “Eastern Bloc weirdness.” Respect the specificity of artists working within cultural institutions, shortage economies, and censorship.
-- **Use with care:** Keep the historical community, geography, and institutional setting visible in rationale and copy.
-- **Safer translation:** Translate structural principles — rhythm, material logic, hierarchy, and spatial behavior — rather than copying symbols or reducing people/history to décor.
-- **Avoid:** Stereotypes, fake heritage claims, sacred/community-specific motifs used generically, and vague labels that erase the specific movement.
+Credit the movement, original makers, work dates, publisher or collection when known, and separate rights for each reproduction. The study’s images are link-only. Translate an evidenced relationship into an original graphic before looking for decoration. Polish uses the Latin alphabet with diacritics.
 
 ## Anti-Patterns
 
-- Using only the palette while ignoring the type, texture, shape, and spatial system; that reduces Polish Poster School to a color theme.
-- Copying source motifs as generic decoration without the origin, practitioner, regional, or institutional context recorded in the knowledge profile.
-- Applying the strongest ornamental or material cues to every component, which makes navigation, forms, and content hierarchy harder to use.
-- Flattening the entry into a neighboring aesthetic named in Related / Subsets instead of preserving the boundary conditions above.
+- Weathering every surface with fake folds, paper aging and scuffs. Aged sheets cannot establish an intended printing effect.
+- Treating a stock cast collage, distressed font or black-red palette as enough to express the tradition.
+- Shrinking a static poster and burying the practical title, time and place inside its bitmap.
