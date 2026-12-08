@@ -5,7 +5,7 @@ family: historical-design-movements
 era: 1930s–1960s (peak 1950s, enduring)
 aliases: ["Nordic Modern", "Danish Modern", "Swedish Modern", "Scandi Minimalism"]
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related: ["mid-century-modern", "wabi-sabi-slow-living", "shaker-design"]
 subsets: []
 ---
@@ -30,7 +30,7 @@ Use Scandinavian Modern for clean product systems, lifestyle and wellness brands
 
 **Motion**: Object photographs establish no animation convention. Calm immediate changes or restrained orientation transitions are contemporary UI decisions; stable stillness is appropriate.
 
-**Spatial**: Uncluttered rooms, generous negative space, daylight orientation, modular shelving, open domestic zones, intimate object spacing, and asymmetry held in calm balance. Digital density should preserve breathing room.
+**Spatial**: Shared rooms and individual places may use daylight and spacing differently. Support the task by clustering related elements and retaining room around controls. Distinguish a photographed period room from a contemporary manufacturer’s display.
 
 **Cultural markers**: Nordic functional modernism, craft with industry, domestic usefulness and social design ambitions. The catalog uses the broader Nordic sense, including Finnish work; Finland is not part of geographic Scandinavia. Avoid presenting one country or manufacturer as the whole region.
 
@@ -51,7 +51,7 @@ Scandinavian Modern connotes calm utility, democratic quality, domestic warmth, 
 
 ## Frontend / UI Guidance
 
-Compose screens like light-filled rooms: airy grids, generous padding, muted surfaces, natural texture accents, clean product cards, and quiet human-centered forms. Let content and usability lead; reserve material motifs for warmth rather than decorative clutter.
+For product comparison, put the same practical fields on each item, including dimensions, materials and ways to maintain it. Use a visible accent to identify a specific surface or operation and keep text labels on a clear ground. Treat color and structural details as choices justified by the product, including vivid finishes when appropriate.
 
 ## CSS Translation
 

@@ -1,0 +1,968 @@
+{
+  "media": [
+    {
+      "record_id": "stool-60-01",
+      "artifact_id": "stool-60",
+      "title": "Stool 60",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1933; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=5",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 5, upper right",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Three L-shaped legs meet the circular birch seat."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bar-stool-64-01",
+      "artifact_id": "bar-stool-64",
+      "title": "Bar Stool 64",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1935; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=6",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 6, left examples",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Both pale and black finishes have a ring that braces the tall legs and gives the feet a rest."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "high-chair-k65-01",
+      "artifact_id": "high-chair-k65",
+      "title": "High Chair K65",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1935; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=7",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 7, front and in-room versions",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "An opening in the back and a bent foot rail make the taller seat visibly different from the bar stool."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "chair-66-01",
+      "artifact_id": "chair-66",
+      "title": "Chair 66",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1935; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=11",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=11",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 11, catalog and room view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A large opening below a tall back keeps the profile open on the table side."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "chair-69-01",
+      "artifact_id": "chair-69",
+      "title": "Chair 69",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1935; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=12",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=12",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 12, catalog and room view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A shorter wide back follows the rounded seat and distinct edges of the bent legs."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "chair-611-01",
+      "artifact_id": "chair-611",
+      "title": "Chair 611",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1929; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=13",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=13",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 13, chair photograph and dimensions",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Woven bands are set across the pale wood frame. Contrast clarifies the replaceable contact surface."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bench-153-01",
+      "artifact_id": "bench-153",
+      "title": "Bench 153",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1945; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=18",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=18",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 18, photo and diagrams",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Parallel slats laterally extend the surface. The long span keeps the same leg treatment at either end."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "paimio-chair-01",
+      "artifact_id": "paimio-chair",
+      "title": "Armchair 41 Paimio",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1932; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=24",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=24",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 24, photo and diagram",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The curved ends of the shell turn over between the gently rounded frame parts; slots remain visible at the back."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tank-armchair-01",
+      "artifact_id": "tank-armchair",
+      "title": "Armchair 400 Tank",
+      "creator": "Alvar Aalto",
+      "provenance": "Designed 1936; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=25",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=25",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 25, side and room views",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette"
+          ],
+          "observation": "A bent frame carries separate upholstery. In the room view black lacquer and patterned cloth replace the light finish."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "karuselli-01",
+      "artifact_id": "karuselli",
+      "title": "Karuselli lounge chair and ottoman",
+      "creator": "Yrjö Kukkapuro",
+      "provenance": "Designed 1964; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=26",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=26",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 26, objects shown as a set",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "The glossy shell and leather adapt to a sharply modulated profile on a white star base."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "kiki-sofa-01",
+      "artifact_id": "kiki-sofa",
+      "title": "Kiki Sofa",
+      "creator": "Ilmari Tapiovaara",
+      "provenance": "Designed 1960; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=29",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=29",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 29, lower left",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Separate rectangular cushions rest on a slender steel frame."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "kiki-lounge-01",
+      "artifact_id": "kiki-lounge",
+      "title": "Kiki Lounge Chair",
+      "creator": "Ilmari Tapiovaara",
+      "provenance": "Designed 1960; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=29",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=29",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 29, upper left and room",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette"
+          ],
+          "observation": "Dark steel is visible under a repeated thin upholstered form; colored upholstery also appears in the room photograph."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "aslak-01",
+      "artifact_id": "aslak",
+      "title": "Aslak Chair",
+      "creator": "Ilmari Tapiovaara",
+      "provenance": "Designed 1958; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=14",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=14",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 14, full spread",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Deep blue-green and pale finish alternatives share the same continuous bent arm condition."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "domus-01",
+      "artifact_id": "domus",
+      "title": "Domus Chair",
+      "creator": "Ilmari Tapiovaara",
+      "provenance": "Designed 1946; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=15",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=15",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 15, full spread",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "The short arm profile and molded back are legible in the neutral wood and black lacquer examples."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "mademoiselle-01",
+      "artifact_id": "mademoiselle",
+      "title": "Mademoiselle chair family",
+      "creator": "Ilmari Tapiovaara",
+      "provenance": "Designed 1956; contemporary manufacturer photographs published in the Artek Essentials catalog",
+      "source_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=28",
+      "media_url": "https://www.artek.fi/downloads/Artek_Essentials_Catalogue_2022_compressed-1.pdf#page=28",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1654×993 PDF page render",
+      "view": "PDF page 28, chair and rocker grouped",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The spindle-shaped back is shared by two forms while the ground contact distinguishes their use."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "aalto-vase-01",
+      "artifact_id": "aalto-vase",
+      "title": "Aalto vase family",
+      "creator": "Alvar Aalto",
+      "provenance": "Design dated 1936; contemporary production illustrations in the 2022 Iittala catalog",
+      "source_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=6",
+      "media_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "830×1067 PDF page render",
+      "view": "PDF page 6, multiple sizes in one family",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "The rim departs from a regular oval across repeated clear and colored variants."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "teema-01",
+      "artifact_id": "teema",
+      "title": "Teema tableware",
+      "creator": "Kaj Franck",
+      "provenance": "Design dated 1952; contemporary production illustrations in the 2022 Iittala catalog",
+      "source_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=28",
+      "media_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=28",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "830×1067 PDF page render",
+      "view": "PDF page 28, mugs and plates at upper and middle right",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Blue and honey options share a round profile with the white line."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "kartio-01",
+      "artifact_id": "kartio",
+      "title": "Kartio glassware",
+      "creator": "Kaj Franck",
+      "provenance": "Design dated 1958; contemporary production illustrations in the 2022 Iittala catalog",
+      "source_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=37",
+      "media_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=37",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "830×1067 PDF page render",
+      "view": "PDF page 37, central tumblers and pitcher",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Straight-sided tapered glasses contrast with a waist on the pitcher, across clear and colored options."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "lempi-01",
+      "artifact_id": "lempi",
+      "title": "Lempi",
+      "creator": "Matti Klenell",
+      "provenance": "Design dated 2012; contemporary production illustrations in the 2022 Iittala catalog",
+      "source_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=37",
+      "media_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=37",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "830×1067 PDF page render",
+      "view": "PDF page 37, lower middle, later design",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A short stem and curved bowl create an all-clear stackable design on a narrow foot."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "aino-glass-01",
+      "artifact_id": "aino-glass",
+      "title": "Aino Aalto glassware",
+      "creator": "Aino Aalto",
+      "provenance": "Design dated 1932; contemporary production illustrations in the 2022 Iittala catalog",
+      "source_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=40",
+      "media_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=40",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "830×1067 PDF page render",
+      "view": "PDF page 40, upper family",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Repeated concentric rings are obvious on the plate and repeated horizontally around the sidewall."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "niva-01",
+      "artifact_id": "niva",
+      "title": "Niva glassware",
+      "creator": "Tapio Wirkkala",
+      "provenance": "Design dated 1972; contemporary production illustrations in the 2022 Iittala catalog",
+      "source_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=40",
+      "media_url": "https://doc.formadore.co.uk/catalog/iittala/Iittala_product_catalogue_2022_eng_pages.pdf#page=40",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "830×1067 PDF page render",
+      "view": "PDF page 40, lower group, later design",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "The frosted vertical texture interrupts a simple cylinder; three sizes share the same surface effect."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "metropolitan-01",
+      "artifact_id": "metropolitan",
+      "title": "Metropolitan Chair",
+      "creator": "Axel Bender Madsen and Ejner Larsen",
+      "provenance": "Design dated 1949; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/EjnerLarsen_AkselBender_MetropolitanChair_1949-666x1024.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "666×1024",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "The surrounding wooden back and arms curve as one broad face above four tapered legs."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "wishbone-01",
+      "artifact_id": "wishbone",
+      "title": "Wishbone Chair",
+      "creator": "Hans J. Wegner",
+      "provenance": "Design dated 1950; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/Wegner_CH24_WishboneChair-910x1024.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "910×1024",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "The Y back and curved arm leave large clear openings above a crossed weave."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nv45-01",
+      "artifact_id": "nv45",
+      "title": "NV45 Chair",
+      "creator": "Finn Juhl",
+      "provenance": "Design dated 1945; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/FinnJuhl_NV45_1945-803x1024.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "803×1024",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "A yellow seat and back sit inside a separated wooden frame that resolves to fine uprights."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "shell-chair-01",
+      "artifact_id": "shell-chair",
+      "title": "Two-part shell chair",
+      "creator": "Hans J. Wegner",
+      "provenance": "Design dated 1963; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/Wegner_CH07_ShellChair_1963-1-1011x1024.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1011×1024",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Wood grain and the ply edge distinguish the upward seat arc from the separate rounded back."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bow-chair-01",
+      "artifact_id": "bow-chair",
+      "title": "Bow chair",
+      "creator": "Grete Jalk",
+      "provenance": "Design dated 1963; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/GretheJalk_Bow_Chair_1963_PhotoPernilleKlemp-812x1024.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "812×1024",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Curved slabs roll into supports without an external leg frame."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "the-chair-01",
+      "artifact_id": "the-chair",
+      "title": "The Chair",
+      "creator": "Hans J. Wegner",
+      "provenance": "Design dated 1949; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/HansWegner_TheroundChair_1949_-765x1024.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "765×1024",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Curve and taper organize the smooth arm rail against the visually distinct woven seat."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "moku-01",
+      "artifact_id": "moku",
+      "title": "Moku chair",
+      "creator": "Cecilie Manz",
+      "provenance": "Design dated 2016; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/CecilieManz_MOKU_2016.-Photo-credit-Actus-Nissin-Mokkou-Japan-1-764x1024.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "764×1024",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "A pale, open back rectangle mediates between seats carved with visible grain and slender upright supports."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "trinidad-01",
+      "artifact_id": "trinidad",
+      "title": "Trinidad chair",
+      "creator": "Nanna Ditzel",
+      "provenance": "Design dated 1993; object photograph in Designmuseum Danmark’s exhibition record",
+      "source_url": "https://designmuseum.dk/en/exhibition/the-danish-chair-an-international-affair/",
+      "media_url": "https://designmuseum.dk/en/wp-content/uploads/sites/5/2017/01/Nanna-Ditzel-Trinidad-1993.-Designmuseum-Danmark.-Photo-Pernille-Klemp.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "400×500",
+      "view": "museum-published object photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Radial slots in seat and back contrast sharply against the narrow tubular supports."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "paimio-sanatorium-01",
+      "artifact_id": "paimio-sanatorium",
+      "title": "Paimio Sanatorium",
+      "creator": "Aino Aalto and Alvar Aalto; main interior color scheme with Eino Kauria",
+      "provenance": "Completed 1933 in Finland; historic and later photographs identified by the Alvar Aalto Foundation",
+      "source_url": "https://www.alvaraalto.fi/en/architecture/paimio-sanatorium/",
+      "media_url": "https://www.alvaraalto.fi/wp-content/uploads/2018/02/Paimio-Sanatorium-1929%E2%80%9333-photo-Maija-Holma-%C2%A9-Alvar-Aalto-Foundation-digi-7858_MS-988x659.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "988×659",
+      "view": "main staircase, modern photo by Maija Holma",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Yellow floor and blue edge distinguish the stair from the walls. A large opening lights the landing."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "paimio-sanatorium-02",
+      "artifact_id": "paimio-sanatorium",
+      "title": "Paimio Sanatorium",
+      "creator": "Aino Aalto and Alvar Aalto; main interior color scheme with Eino Kauria",
+      "provenance": "Completed 1933 in Finland; historic and later photographs identified by the Alvar Aalto Foundation",
+      "source_url": "https://www.alvaraalto.fi/en/architecture/paimio-sanatorium/",
+      "media_url": "https://www.alvaraalto.fi/wp-content/uploads/2018/02/paimion-parantola-potilashuone-1933-kuva-gustaf-welin-alvar-aalto-museo-988x659.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "988×659",
+      "view": "patient room in 1933, photograph by Gustaf Welin",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Tubular furniture, recessed shelves and reading lights line up next to both beds."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "paimio-sanatorium-01"
+    },
+    {
+      "record_id": "paimio-sanatorium-03",
+      "artifact_id": "paimio-sanatorium",
+      "title": "Paimio Sanatorium",
+      "creator": "Aino Aalto and Alvar Aalto; main interior color scheme with Eino Kauria",
+      "provenance": "Completed 1933 in Finland; historic and later photographs identified by the Alvar Aalto Foundation",
+      "source_url": "https://www.alvaraalto.fi/en/architecture/paimio-sanatorium/",
+      "media_url": "https://www.alvaraalto.fi/wp-content/uploads/2018/02/Paimio-Sanatorium-1929%E2%80%9333-photo-Maija-Holma-%C2%A9-Alvar-Aalto-Foundation-digi-7854_MS-988x659.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "988×659",
+      "view": "patient room restored to original appearance in 2022, photo by Maija Holma",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "A modern restoration view shows a green-toned drawer and tubular table close to the bed."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "paimio-sanatorium-01"
+    },
+    {
+      "record_id": "paimio-sanatorium-04",
+      "artifact_id": "paimio-sanatorium",
+      "title": "Paimio Sanatorium",
+      "creator": "Aino Aalto and Alvar Aalto; main interior color scheme with Eino Kauria",
+      "provenance": "Completed 1933 in Finland; historic and later photographs identified by the Alvar Aalto Foundation",
+      "source_url": "https://www.alvaraalto.fi/en/architecture/paimio-sanatorium/",
+      "media_url": "https://www.alvaraalto.fi/wp-content/uploads/2026/04/Paimio-Sanatorium-1929%E2%80%9333-photo-%C2%A9-Alvar-Aalto-Foundation-50-003-419_MS-988x659.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "988×659",
+      "view": "historic photograph of shared seating, credited to Gustaf Welin in the archive",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The wide glazed wall lights seats grouped in a shared room, behind a flexible opening."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "paimio-sanatorium-01"
+    }
+  ]
+}
