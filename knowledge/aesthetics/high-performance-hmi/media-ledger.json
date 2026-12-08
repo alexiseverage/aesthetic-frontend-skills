@@ -104,7 +104,7 @@
             "spatial",
             "texture"
           ],
-          "observation": "Pale linked equipment uses grey lines, small magenta boxes on selected diagram objects, colored tab markers and a separate blue/red trace pane. The large green blocks and purple arrow belong to the slide annotation."
+          "observation": "Pale linked equipment uses grey lines, small magenta boxes around some diagram objects, colored tab markers and a separate blue/red trace pane. The large green blocks and purple arrow belong to the slide annotation."
         }
       ]
     },
@@ -470,7 +470,7 @@
             "spatial",
             "texture"
           ],
-          "observation": "Blue traces, values and gauge ticks recur across muted sections. A few small yellow or magenta labels diverge from those data marks. The blue field inside some charts denotes a reference area whose exact limits are unspecified."
+          "observation": "Blue traces, values and gauge ticks recur across muted sections. A few small yellow or magenta labels diverge from those data marks. A pale blue band runs behind some plots. The caption does not identify its meaning."
         }
       ]
     },
