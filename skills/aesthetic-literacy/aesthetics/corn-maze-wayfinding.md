@@ -12,64 +12,69 @@ subsets: []
 
 # Corn Maze Wayfinding
 
-Corn Maze Wayfinding turns a seasonal attraction into a resilient navigation system: overhead path maps, checkpoint punches, tall field markers, route choices, landmark towers, emergency exits, rustic arrows, and progress records. The maze can be playful only because its safety information is clear.
+A seasonal field maze is read at two scales. A pocket map or trailhead board shows the network. A post at a turn restores orientation with a legible checkpoint number, place name or local map. Visitors can explore a puzzle and still find a way out.
 
 ## Scope
 
-Use it for navigation, onboarding, scavenger hunts, progress flows, or outdoor education. A recognizable path network and current position are mandatory. Never let aesthetic ambiguity hide exits, staff contact, weather closure, accessibility, or lost-child procedures.
+Use this for branching visitor routes, outdoor learning or a progress trail whose steps correspond to places. Keep the overview, local decision and way out connected. For a real site, use operator-verified exits, closures, route surfaces and staff procedures. Match the current season's labels at the map, the post and the exit.
 
 ## 7-Dimension Profile
 
-**Palette**: Use map cream, corn gold, field green, soil brown, barn red, and high-visibility white or safety orange. Current position, exit, and hazard colors must remain distinct and accessible.
+**Palette**: Separate paths, checkpoint labels and exit information by value and role. Carpinito used black/purple, crimson/purple and later green/black across different maps. Codes and words carry the route distinctions in grayscale.
 
-**Type**: Use bold route sans, slab landmark names, mono checkpoint codes, large arrow labels, and tabular distance/time. Avoid decorative rustic script on directions.
+**Type**: Set short, strong numerals or place names at the action point. Put route names and arrows in the same reading group. Reserve seasonal lettering for the title. Carpinito’s small map circle 11 becomes a large dark 11 on a light post.
 
-**Texture**: Folded map stock, mud stamps, weathered plywood, galvanized sign brackets, punched cards, crop-row texture, faded ink, and reflective safety paint establish outdoor use.
+**Texture**: Plain ink and a solid plate can hold their own against dense crop rows. Folded stock or a separate punch cell suit the pocket version. Exposed surfaces may pick up mud and glare. Reserve any grain for unobstructed margins.
 
-**Shape**: Use rectilinear path networks, dead ends, numbered posts, arrows, map keys, punch shapes, tower/gate silhouettes, boundary lines, and emergency cut-throughs.
+**Shape**: Draw connected paths and distinguish corners, dead ends and alternative gates. A field plate can reduce the map badge to its numeral or name. Use visibly different forms for a closed spur and an open exit.
 
-**Motion**: Use checkpoint progression, route tracing, location pulse, card punch, or sign reveal. Reduced motion uses a static high-contrast 'you are here' marker and highlighted route.
+**Motion**: A still map, post and text direction carry the full task. If a visitor selects a station, settle its identifier and directions together. The same state should be available with motion reduced and with the map illustration hidden.
 
-**Spatial**: Give the path map most of the frame, with title/key top-left, progress or distance lower-right, and persistent exits/safety along an edge. Keep labels aligned to actual path landmarks.
+**Spatial**: Give the overview room to show how paths connect. At a decision point, bring the local identifier, next turn and exit into one reading group. A local inset can repeat the overview beside the direction. Keep help separate from trivia or checkpoint progress.
 
-**Cultural markers**: Markers include corn rows, entrance/exit gates, observation towers, bridges, checkpoints, farm staff, weather closures, uneven terrain, group rules, and emergency routes.
+**Cultural markers**: Crop edges, numbered posts, route cards, a field bridge and seasonal course names. A punch, written clue or QR may belong to an optional game. Surface and exit information comes from the operator and may change independently of the theme.
 
 ## Non-Negotiables
 
-**Non-negotiables**: legible path network + persistent current-position marker + checkpoints/landmarks + unambiguous exit and safety layer.
+**Non-negotiables**: Draw a legible, connected path network. Repeat a field identifier or named locality in the overview and local guidance so a visitor can place themselves. Keep exits and staff help clear and reachable without completing the game.
 
 ## Connotation
 
-**Mode:** contemporary agritourism wayfinding. Rustic material can warm the system, but navigation performance outranks decoration.
+**Mode:** contemporary agritourism wayfinding. Distinctive cut shapes reward exploration. Practical placards and repeated identifiers keep orientation possible within the crop.
 
 ## Related / Subsets
 
-Unlike Pumpkin Patch Field Trip it focuses on one maze and self-navigation; unlike a generic map aesthetic it uses crop rows, checkpoint cards, and agritourism safety; unlike folk horror it must reduce rather than cultivate uncertainty.
+At the same farm fork, Pumpkin Patch Field Trip would foreground the group's schedule, rendezvous and supervision. This direction answers which local turn reaches the named gate. A fixed race-course map follows one prescribed route and uses its numbers for distances or obstacles. Corn maze markers can identify optional stops and places a visitor can report to staff. At Stocker Farms in 2014 the local board reused the football-shaped overview beneath a position heading beside a directional quiz, so a numbered punch strip is one variant.
 
 ## Frontend / UI Guidance
 
-Use zoomable map, route trace, checkpoint log, time/distance estimate, staff/help action, exit highlight, group code, and offline/print state. Never use color alone for route or checkpoint status.
+On a field guide for a fictional maze, put the stable identifier **B2 · Willow Fork** on the map, at the fork and in the accessible text directions. At B2, read which way to turn for **South Gate** and why **Bridge Spur** is closed. Show the staffed destination and a step-free outside option before entry. The exit and help links come before any game links in keyboard order. A failed design makes a visitor infer the exit from route color, decode a puzzle or reveal the drawing to find the direction.
+
+## Information Structure / Interaction
+
+**Source observation**: Carpinito’s 2011 card fits 11 on the course and next to the punch cell. The field post magnifies the same number beside the tethered tool. Its 2020 QR version keeps **Checkpoint #8** visually above the separate game code.
+
+**Proposed adaptation**: Keep the shared checkpoint label distinct from game inputs. Use ordinary “Read exit directions” and “Find staff help” links. On narrow screens put text immediately after the map and leave the local directions reachable from the header. Provide a printable route card or a lightweight text equivalent that specifies the origin, branch, destination and any current closure.
 
 ## CSS Translation
 
-- Roles: `--map`, `--corn`, `--field`, `--soil`, `--checkpoint`, `--safety`.
-- Use thick path strokes, dashed alternatives, stamped checkpoint marks, wood-sign frames, and folded-paper texture.
-- Keep signs/map panels square; route nodes can be circles or distinctive punch shapes.
-- Use map-first layout with key, checkpoint progress, and safety strip always visible.
-- Motion: 200-500ms route trace/location update; reduced motion swaps marker state without pulsing.
+- Proposed Willow Row roles: cream page `#f9f1db`, pale sign `#fffaf0`, ink `#272e23`, dark field `#284b38`, path `#f5e7bc`, warm checkpoint badge `#f8dd88`, status ink `#742d20`. These are application colors.
+- Use a solid route, dashed closed spur with a barrier symbol and explicit closure text. Reserve a solid square or circular badge and large digits for the matched position.
+- Use square panels, a strong edge, 16 px panel spacing and a two-column map/detail layout that stacks without shortening route names. Keep the named exit and closure in visible HTML.
+- Strong outlines identify keyboard focus. Monochrome and forced colors should preserve path forms and words. The settled guide needs no animation.
 
 ## Typography / Fonts
 
-Use bold condensed or humanist sans for signs, slab for attraction name, and mono checkpoint/time data. Enforce large minimum sizes for outdoor/phone use.
+Use a text-faced system sans for the board, legend and links, with bold numerals in the position badge. Georgia or a sturdy slab can headline the map edition. Allow “Step-free Courtyard Trail” and longer destination names to wrap without separating their associated direction or status.
 
 ## Cultural / Ethical Notes
 
-Prioritize accessibility, weather, heat, terrain, farm equipment, lost-child, and emergency information. Do not make users trade personal location data for basic safety unless clearly consented and necessary.
+Credit the farm, designer and reproduction separately when known. Name the actual surface, steps, closures and staffed help before entry. Keep route information available without tracking, a phone, or scanning a game code. Document who can verify updates in a real installation.
 
 ## Anti-Patterns
 
-- Decorative bar chart with the map below the fold.
-- No 'you are here,' exit, or emergency route.
-- Low-contrast green paths over aerial imagery.
-- Rustic script for directions.
-- Using disorientation as a visual effect outside the maze itself.
+- Aerial artwork with no gate, keyed point or direction.
+- Checkpoint code treated as the path out.
+- Small rustic script for a closure or turn.
+- A GPS dot positioned from a guessed location.
+- Required progress, QR or animation in the exit path.
