@@ -91,4 +91,4 @@ Credit the work and the reproduction independently. Confirm copyright or licence
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/queer-nightlife-ephemera.md) links the inspected works and records the dates, roles, condition limits and rights status.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/queer-nightlife-ephemera.md) links the inspected works and records the dates, roles, condition limits and rights status.

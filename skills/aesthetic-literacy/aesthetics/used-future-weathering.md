@@ -16,7 +16,7 @@ subsets: []
 
 Used-future weathering makes speculative equipment look still in service after somebody has used, exposed or changed it. Start with a coherent shape that communicates what belongs together. Put the history where it helps explain the object, for example at the edge where a casing opens, the lower recess exposed to dirt, or the joint between a replacement and its older neighbors.
 
-In Ralph McQuarrie’s Falcon hangar painting, dark marks and recesses sit below the round hatch beside much quieter plates. Compare those two scales of detail with the film’s impound hangar frame. The bright cryochamber in *Alien* is a valid exception inside an otherwise used-looking ship. The [research profile](../../../knowledge/aesthetics/used-future-weathering.md) compares the images and records what is painted, photographed or attributed. Do not infer that an apparent patch proves a particular repair.
+In Ralph McQuarrie’s Falcon hangar painting, dark marks and recesses sit below the round hatch beside much quieter plates. Compare those two scales of detail with the film’s impound hangar frame. The bright cryochamber in *Alien* is a valid exception inside an otherwise used-looking ship. The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/used-future-weathering.md) compares the images and records what is painted, photographed or attributed. Do not infer that an apparent patch proves a particular repair.
 
 ## 7-Dimension Profile
 
@@ -48,7 +48,7 @@ On a parcel intake brief, `space-western` makes frontier journeys and the stoppi
 
 ## Frontend / UI Guidance
 
-Give two receiving bays the same plate geometry, type and positions for parcel ID and disposition. Put a small finish break at the seam on the original bezel. Give the replacement a different finish and identify it on a separate plate. Let independent text tell the user which parcel to hold and let the user open its reason with the keyboard. The [parcel intake proof](../../../docs/examples/weathered-parcel-console/README.md) fails if the wear is mistaken for parcel status or if removing it makes that status or reason unreadable.
+Give two receiving bays the same plate geometry, type and positions for parcel ID and disposition. Put a small finish break at the seam on the original bezel. Give the replacement a different finish and identify it on a separate plate. Let independent text tell the user which parcel to hold and let the user open its reason with the keyboard. The [parcel intake proof](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/weathered-parcel-console/README.md) fails if the wear is mistaken for parcel status or if removing it makes that status or reason unreadable.
 
 At narrow widths stack whole bays. Keep each parcel’s ID, long destination label, status and disclosure together and allow them to wrap in that order. Preserve keyboard focus and native controls. Use a quiet solid finish when textures, graphics, motion or scripting are unavailable.
 

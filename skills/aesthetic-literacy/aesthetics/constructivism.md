@@ -20,7 +20,7 @@ subsets: []
 
 ## Scope
 
-Russian Constructivism is an early Soviet avant-garde in which geometry, lettering and material parts are made to work together. It spans print, publishing, textile design and spatial construction. Use it when the visible construction can help a reader locate information, compare choices or understand how parts fit. In Rodchenko’s [*Dobrolet air routes*](../../../knowledge/aesthetics/constructivism.md#dobrolet-air-routes), the angular graphic links named cities and the ticket information keeps its own horizontal strip. His upright [LEF subscription poster](../../../knowledge/aesthetics/constructivism.md#lef-subscription-poster) achieves a similar distinction with a frame, punctuation and separate boxes.
+Russian Constructivism is an early Soviet avant-garde in which geometry, lettering and material parts are made to work together. It spans print, publishing, textile design and spatial construction. Use it when the visible construction can help a reader locate information, compare choices or understand how parts fit. In Rodchenko’s [*Dobrolet air routes*](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/constructivism.md#dobrolet-air-routes), the angular graphic links named cities and the ticket information keeps its own horizontal strip. His upright [LEF subscription poster](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/constructivism.md#lef-subscription-poster) achieves a similar distinction with a frame, punctuation and separate boxes.
 
 ## 7-Dimension Profile
 
@@ -58,7 +58,7 @@ When a graphic leads the eye, put the corresponding labels and values at stable 
 
 **Source observation**: In Dobrolet’s route poster, plane marks follow the dotted paths between named cities. The journey time and ticket information sit on their own axes underneath.
 
-**Proposed adaptation**: For a library repair station guide, put available jig widths beneath matching bench IDs in a native choice list. Put the same IDs along one diagonal on a wide diagram. The user who needs an 18 cm jig can choose Bench B with the keyboard and immediately read where to collect its support board. At narrow widths the list and instruction stay in the same order and each ID stays with its jig size, even when the diagram is hidden. A design fails when the angle carries the only identifier, the graphic highlights the wrong bench or the update moves focus away from the user’s choice. [Worked example](../../../docs/examples/constructivism-repair-benches/README.md)
+**Proposed adaptation**: For a library repair station guide, put available jig widths beneath matching bench IDs in a native choice list. Put the same IDs along one diagonal on a wide diagram. The user who needs an 18 cm jig can choose Bench B with the keyboard and immediately read where to collect its support board. At narrow widths the list and instruction stay in the same order and each ID stays with its jig size, even when the diagram is hidden. A design fails when the angle carries the only identifier, the graphic highlights the wrong bench or the update moves focus away from the user’s choice. [Worked example](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/constructivism-repair-benches/README.md)
 
 ## CSS Translation
 
@@ -70,7 +70,7 @@ Use sturdy display forms with clear counters and an ordinary readable body face.
 
 ## Cultural / Ethical Notes
 
-Name the original audience or commissioning institution when interpreting period propaganda and retain its historical context. Avoid borrowing party slogans, political emblems or pressure tactics as interface decoration. For visual explanations, link to the archival record and create an original diagram for the new task. [Research profile](../../../knowledge/aesthetics/constructivism.md)
+Name the original audience or commissioning institution when interpreting period propaganda and retain its historical context. Avoid borrowing party slogans, political emblems or pressure tactics as interface decoration. For visual explanations, link to the archival record and create an original diagram for the new task. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/constructivism.md)
 
 ## Anti-Patterns
 

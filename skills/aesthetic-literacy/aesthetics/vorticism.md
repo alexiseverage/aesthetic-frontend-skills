@@ -75,4 +75,4 @@ Use a heavy sans for a short title and a readable system sans for labels, prose 
 
 Random scratches, uniformly slanted navigation, unrelated lightning-bolt decoration and generic black-and-pink posters lose the relationship between opposition and an opening. A rapid animation cannot establish that relationship if the settled composition lacks it.
 
-[Research profile](../../../knowledge/aesthetics/vorticism.md) · [Service-counter study](../../../docs/examples/vorticism-counter-review/README.md)
+[Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/vorticism.md) · [Service-counter study](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/vorticism-counter-review/README.md)

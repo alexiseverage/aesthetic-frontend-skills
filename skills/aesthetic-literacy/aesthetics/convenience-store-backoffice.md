@@ -17,7 +17,7 @@ subsets: []
 
 # Convenience-Store Back-Office Grid
 
-Convenience-Store Back-Office Grid is a working interface for people who maintain a store’s records. Be precise about what the adjacent quantities mean. At a receiving desk, three cases of six add 18 units. At a count station, entering 29 units can replace a recorded 30. Put each quantity beside the same item identity and the document or reason that explains the change. [Inspected product evidence, 2018–2026](../../../knowledge/aesthetics/convenience-store-backoffice.md)
+Convenience-Store Back-Office Grid is a working interface for people who maintain a store’s records. Be precise about what the adjacent quantities mean. At a receiving desk, three cases of six add 18 units. At a count station, entering 29 units can replace a recorded 30. Put each quantity beside the same item identity and the document or reason that explains the change. [Inspected product evidence, 2018–2026](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/convenience-store-backoffice.md)
 
 ## Scope
 
@@ -63,9 +63,9 @@ Keep the document scope and posted state within reach when the editor changes.
 
 ## Information Structure / Interaction
 
-**Source observation**: Read the [source invoice](../../../knowledge/aesthetics/convenience-store-backoffice.md#cstoreoffice-manual-invoice-receiving) at page 15. The item and pack basis lead to the unit and case amounts and the invoice totals below. Compare [IT Retail’s single-item form](../../../knowledge/aesthetics/convenience-store-backoffice.md#it-retail-quick-inventory), where receiving and correction use the same item fields but different quantity inputs. Preserve this distinction if a ledger row becomes a compact form.
+**Source observation**: Read the [source invoice](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/convenience-store-backoffice.md#cstoreoffice-manual-invoice-receiving) at page 15. The item and pack basis lead to the unit and case amounts and the invoice totals below. Compare [IT Retail’s single-item form](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/convenience-store-backoffice.md#it-retail-quick-inventory), where receiving and correction use the same item fields but different quantity inputs. Preserve this distinction if a ledger row becomes a compact form.
 
-**Proposed adaptation**: Open the [worked delivery reconciliation](../../../docs/examples/delivery-reconciliation/README.md). Find the short line by item and confirm that three cases of six add 18 units to the recorded 12. Post the receipt and retain the shortage of one case. Then enter a physical count of 29 with its reason. The history should show separate receipt and correction entries, with the correction changing 30 to 29. Those controls, keyboard focus behavior and exact quantities are proposed design choices.
+**Proposed adaptation**: Open the [worked delivery reconciliation](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/delivery-reconciliation/README.md). Find the short line by item and confirm that three cases of six add 18 units to the recorded 12. Post the receipt and retain the shortage of one case. Then enter a physical count of 29 with its reason. The history should show separate receipt and correction entries, with the correction changing 30 to 29. Those controls, keyboard focus behavior and exact quantities are proposed design choices.
 
 On a narrow display, let complete labels and product names wrap. Stack the same item, transaction quantity, unit and result in ordinary reading order. A proof fails if a user could read 29 as an amount to add, if the case count loses its unit basis or if recording the count rewrites the receipt event. Keep the submitted result readable with reduced motion or forced colors.
 

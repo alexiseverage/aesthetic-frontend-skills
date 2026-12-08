@@ -51,7 +51,7 @@ Disrupted lettering can signal editorial independence or invite readers to pause
 
 ## Frontend / UI Guidance
 
-For a community repair night, shape **Second Shift** around two deliberately different baselines. Let a raised serif O interrupt the first line and an enlarged H put the second line under tension. Give arrival times and repair categories an ordinary radio group. Keep the door and address on their own text lines. The confirmation repeats the selected time and door immediately. [Original bench reservation exercise](../../../docs/examples/second-shift-bench/index.html)
+For a community repair night, shape **Second Shift** around two deliberately different baselines. Let a raised serif O interrupt the first line and an enlarged H put the second line under tension. Give arrival times and repair categories an ordinary radio group. Keep the door and address on their own text lines. The confirmation repeats the selected time and door immediately. [Original bench reservation exercise](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/second-shift-bench/index.html)
 
 At narrow widths, let the title’s two words keep their own lines and reduce the offset. At larger text sizes, the time and service must wrap as one label, with focus visible and the same keyboard order. The visual treatment fails if restoring normal glyphs and alignment leaves the same title rhythm. The task fails if the display encroaches on a time, purpose, or action.
 

@@ -19,7 +19,7 @@ subsets: []
 
 ## Scope
 
-Suprematism is the non-objective painting language Kazimir Malevich presented in 1915 within the Russian avant-garde. In *Painterly Realism of a Boy with a Knapsack*, the interval between a large near-upright square and a smaller tilted square makes their different weights and axes legible. In *White on White*, a tilted pale plane depends on unequal edge gaps. Chashnik’s pale *Suprematist Cross* reaches all four edges and divides four dark corners. The relationship between form and surrounding field survives each change. It can inform gallery, editorial and identity work. [Research profile](../../../knowledge/aesthetics/suprematism.md)
+Suprematism is the non-objective painting language Kazimir Malevich presented in 1915 within the Russian avant-garde. In *Painterly Realism of a Boy with a Knapsack*, the interval between a large near-upright square and a smaller tilted square makes their different weights and axes legible. In *White on White*, a tilted pale plane depends on unequal edge gaps. Chashnik’s pale *Suprematist Cross* reaches all four edges and divides four dark corners. The relationship between form and surrounding field survives each change. It can inform gallery, editorial and identity work. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/suprematism.md)
 
 ## 7-Dimension Profile
 
@@ -57,7 +57,7 @@ Put clear controls and labels on a readable surface, with one deliberately compo
 
 **Source observation**: The two unequal shapes in *Painterly Realism of a Boy with a Knapsack* keep their offset and separate edges visible across a quiet gap.
 
-**Proposed adaptation**: For a reading room reservation, keep the room name and time in the same radio label and repeat them together in a settled selection or confirmation. Give the separate field one broad displaced plane and a thin counterweight. Let a room selection change their arrangement immediately. A failure is a tilted shape covering the long name, an unchanged confirmation after switching rooms, or a reader having to decode color or position to know the choice. Check keyboard focus, 320 px at 200% text size, and completion with the art hidden. [Worked comparison](../../../docs/examples/suprematism-reading-rooms/README.md)
+**Proposed adaptation**: For a reading room reservation, keep the room name and time in the same radio label and repeat them together in a settled selection or confirmation. Give the separate field one broad displaced plane and a thin counterweight. Let a room selection change their arrangement immediately. A failure is a tilted shape covering the long name, an unchanged confirmation after switching rooms, or a reader having to decode color or position to know the choice. Check keyboard focus, 320 px at 200% text size, and completion with the art hidden. [Worked comparison](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/suprematism-reading-rooms/README.md)
 
 ## CSS Translation
 

@@ -62,9 +62,9 @@ Use comparable rows or panels for routine readings. Keep the exception label vis
 
 ## Information Structure / Interaction
 
-**Source observation**: At Ashley Valley, triangles show position next to vertical bands and subdued linework. The small comparison traces and brighter red fields remain identifiable in the same overview. [Evidence and its limits](../../../knowledge/aesthetics/high-performance-hmi.md)
+**Source observation**: At Ashley Valley, triangles show position next to vertical bands and subdued linework. The small comparison traces and brighter red fields remain identifiable in the same overview. [Evidence and its limits](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/high-performance-hmi.md)
 
-**Proposed adaptation**: In Paper rehearsal, three rows share a 0–40 scale. The tick gives the current count and the band shows the expected count. The scripted change moves Assembly’s tick outside the band, adds an “Above range” label and makes the summary link to the detail with the expected range and recent counts. Keyboard activation focuses the detail heading and leaves the overview available. [Worked example](../../../docs/examples/paper-rehearsal/README.md)
+**Proposed adaptation**: In Paper rehearsal, three rows share a 0–40 scale. The tick gives the current count and the band shows the expected count. The scripted change moves Assembly’s tick outside the band, adds an “Above range” label and makes the summary link to the detail with the expected range and recent counts. Keyboard activation focuses the detail heading and leaves the overview available. [Worked example](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/paper-rehearsal/README.md)
 
 Test the same task at 320 px, with enlarged text and the meters hidden. The treatment fails if the user cannot identify Assembly, read its 26 sheets against the expected 12–20, learn the direction or return to the routine view.
 

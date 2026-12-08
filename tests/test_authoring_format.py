@@ -103,6 +103,32 @@ def test_versioned_profile_needs_current_synthesis_first_and_a_dated_update(tmp_
     assert "Research Updates must record the current synthesis date" in result.stdout
 
 
+def test_fenced_template_does_not_count_as_a_versioned_profile(tmp_path):
+    profile = tmp_path / "sample-profile.md"
+    frontmatter, body = MINIMAL_PROFILE.split("\n---\n", 1)
+    for fence, info in (("```", "markdown"), ("~~~~", "markdown")):
+        profile.write_text(f"{frontmatter}\n---\n{fence}{info}\n{body}{fence}\n")
+
+        result = validate(profile, "--require-authoring-format")
+
+        assert result.returncode == 1, result.stdout + result.stderr
+        assert "Provide one nonempty 'Current Synthesis" in result.stdout
+        assert "Provide one 'Work and Claim Record (v1)' section" in result.stdout
+
+
+def test_example_fence_can_contain_shorter_fences_before_the_real_synthesis(tmp_path):
+    profile = tmp_path / "sample-profile.md"
+    profile.write_text(MINIMAL_PROFILE.replace(
+        "## Current Synthesis",
+        "````markdown\n```\n## Example heading\n```\n   `````\n\n## Current Synthesis",
+        1,
+    ))
+
+    result = validate(profile, "--require-authoring-format")
+
+    assert result.returncode == 0, result.stdout + result.stderr
+
+
 def test_timed_claim_needs_a_playable_or_interactive_view(tmp_path):
     profile = tmp_path / "sample-profile.md"
     record = MINIMAL_PROFILE.replace(

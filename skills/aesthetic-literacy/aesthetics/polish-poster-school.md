@@ -16,7 +16,7 @@ Postwar Polish cultural posters that give the title and the main image a shared 
 
 ## Scope
 
-Polska Szkoła Plakatu names a tradition of authored cultural publicity. Some examples predate the 1950s, and Jan Lenica’s 1960 *Graphis* article is a milestone in the use of the label. Film Polski commissions are one branch alongside theater, opera, circus and exhibition work. The [research profile](../../../knowledge/aesthetics/polish-poster-school.md) traces 33 works and names the film and Tomaszewski concentration.
+Polska Szkoła Plakatu names a tradition of authored cultural publicity. Some examples predate the 1950s, and Jan Lenica’s 1960 *Graphis* article is a milestone in the use of the label. Film Polski commissions are one branch alongside theater, opera, circus and exhibition work. The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/knowledge/aesthetics/polish-poster-school.md) traces 33 works and names the film and Tomaszewski concentration.
 
 Look at the flatiron’s lower edge in Henryk Tomaszewski’s *Witkacy*. The title looks squeezed out from beneath the object, and the venue is a small mark on its body. The clean centered title in Wojciech Fangor’s *Niewinni czarodzieje* does comparable work as the hinge between upside-down photographs in a playing-card layout. Either relationship can survive a clean printing or a new typeface.
 
@@ -56,7 +56,7 @@ Roman Cieślewicz and Saul Bass both made a metaphor for Hitchcock’s *Vertigo*
 
 ## Frontend / UI Guidance
 
-Design a screening picker. Keep the dates, venues, accessible choice controls and long titles in real text. Give each program an original silhouette and a title position that only makes sense with that silhouette. In the [working cinema program](../../../docs/examples/after-the-last-train/index.html), choose a screening to exchange its artwork and details. The long third title sits inside a broken path that also survives single-column reflow. The first title sits in the opening between two uneven echoes. A detached heading dropped at the same spot on every picture is an observable compositional failure, even if selection still works.
+Design a screening picker. Keep the dates, venues, accessible choice controls and long titles in real text. Give each program an original silhouette and a title position that only makes sense with that silhouette. In the [working cinema program](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/c5216bea34aa84bb7ae864aebdcff985cd7b3e26/docs/examples/after-the-last-train/index.html), choose a screening to exchange its artwork and details. The long third title sits inside a broken path that also survives single-column reflow. The first title sits in the opening between two uneven echoes. A detached heading dropped at the same spot on every picture is an observable compositional failure, even if selection still works.
 
 ## CSS Translation
 

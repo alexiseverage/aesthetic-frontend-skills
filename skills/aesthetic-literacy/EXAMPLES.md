@@ -28,7 +28,7 @@ The agent names the aesthetic (Y2K, 1997–2003), explains its seven dimensions,
 > **Spatial arrangement.** Nest the player inside the shell and give its track list an opaque, quiet reading surface.
 > **Cultural markers.** Clear-plastic electronics, rendered controls and holographic stickers evoke the optimism of millennium-era consumer technology.
 >
-> The key is a control that looks like an object. A translucent cyan capsule can do this as well as a reflective silver one. The inflated silhouette, apparent material and synthetic color work together.
+> The control reads as part of an imagined device. In this example, the capsule silhouette, translucent material and cyan color work together. An angular console can express the same construction through a rim, an inset face and flat planes.
 >
 > An “under construction” GIF makes sense on an [Early Internet](aesthetics/early-internet.md) homepage where the keeper is still adding to a directory of favorite music links. Their notes and links give the page its identity, even with the GIF turned off. The molded player evokes [Y2K](aesthetics/y2k.md) through the hardware itself. Used today, it reads as an affectionate quotation of what the future once looked like.
 

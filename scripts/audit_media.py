@@ -99,7 +99,13 @@ def audit(data, minimum=10, target=None):
             keys[key] = identity
         original = record.get("duplicate_of")
         if record.get("review_status") == "duplicate":
-            if original == identity or original not in by_id or by_id[original].get("review_status") != "original" or by_id[original].get("generated") is True:
+            original_record = by_id.get(original) if isinstance(original, str) else None
+            if (
+                original == identity
+                or original_record is None
+                or original_record.get("review_status") != "original"
+                or original_record.get("generated") is True
+            ):
                 errors.append(f"{identity}: duplicate_of must refer to an original, nongenerated record")
             else:
                 union(identity, original)
