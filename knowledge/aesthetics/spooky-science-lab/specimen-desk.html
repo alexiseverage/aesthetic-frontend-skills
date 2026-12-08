@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Midnight Specimen Desk</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #231d30;
+      --paper: #fffdf7;
+      --line: #847493;
+      --night: #231731;
+      --lavender: #eee4fc;
+      --amber: #f8c37c;
+      --focus: #513593;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--lavender); color: var(--ink); }
+    header { background: var(--night); color: var(--paper); border-block-end: .3rem solid var(--amber); }
+    .intro, main { max-inline-size: 52rem; margin-inline: auto; padding: 1.5rem 1rem; }
+    .intro p, p { margin: .65rem 0 0; }
+    h1, h2, legend, summary { line-height: 1.2; overflow-wrap: anywhere; }
+    h1 { margin: 0; color: var(--amber); font: 700 clamp(2rem, 6vw, 3.5rem)/1.03 Georgia, serif; }
+    h2, legend, summary { margin: 0; font-size: 1.13rem; font-weight: 750; }
+    main { display: grid; gap: 1rem; align-items: start; }
+    section, details { min-inline-size: 0; background: var(--paper); border: 1px solid var(--line); padding: 1rem; }
+    fieldset { min-inline-size: 0; margin: 0; border: 0; padding: 0; }
+    legend { padding: 0; }
+    label {
+      display: flex;
+      gap: .5rem;
+      align-items: start;
+      margin-block-start: .65rem;
+      padding: .5rem;
+      border: 1px solid var(--line);
+      cursor: pointer;
+      overflow-wrap: anywhere;
+    }
+    label:has(:checked) { border-color: var(--focus); background: var(--lavender); }
+    input { margin: .3em 0 0; flex: none; accent-color: var(--focus); }
+    summary { min-block-size: 2.75rem; align-content: center; cursor: pointer; }
+    :focus-visible { outline: .17rem solid var(--focus); outline-offset: .13rem; }
+    .specimen-art {
+      display: grid;
+      place-items: center;
+      inline-size: 100%;
+      block-size: 7rem;
+      margin-block: .8rem;
+      border: 1px solid var(--line);
+      background: repeating-linear-gradient(0deg, var(--paper) 0 1.1rem, var(--lavender) 1.1rem 1.16rem);
+    }
+    .branch {
+      inline-size: min(4rem, 75%);
+      block-size: 4.4rem;
+      background: var(--ink);
+      clip-path: polygon(46% 100%, 46% 55%, 8% 13%, 14% 7%, 50% 46%, 86% 7%, 92% 13%, 54% 55%, 54% 100%);
+    }
+    @media (min-width: 43em) {
+      main { grid-template-columns: 1fr 1fr; }
+      details { grid-column: 2; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="intro">
+      <h1>The Midnight Specimen Desk</h1>
+      <p>Fictional paper specimen. Screen-only sorting activity.</p>
+      <p>Choose a tray for the mystery pattern, then check the reference record.</p>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="specimen">
+      <h2 id="specimen">1. Inspect specimen M-07</h2>
+      <div class="specimen-art" data-specimen-art aria-hidden="true"><i class="branch"></i></div>
+      <p>A single line forks into two smaller lines.</p>
+    </section>
+    <section aria-label="Choose a tray">
+      <fieldset>
+        <legend>2. Choose a tray</legend>
+        <label><input type="radio" name="tray" value="dots"> <span>Separate dots</span></label>
+        <label><input type="radio" name="tray" value="branches"> <span>Branching lines</span></label>
+      </fieldset>
+    </section>
+    <details>
+      <summary>3. Check the reference record</summary>
+      <p><strong>Reference classification: Branching lines.</strong></p>
+      <p>Specimen M-07 belongs in this tray because its marks join at a fork.</p>
+    </details>
+  </main>
+</body>
+</html>

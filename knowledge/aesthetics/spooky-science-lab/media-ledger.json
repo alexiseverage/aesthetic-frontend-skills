@@ -1,0 +1,986 @@
+{
+  "media": [
+    {
+      "record_id": "iet-outline",
+      "artifact_id": "iet-puppets",
+      "title": "Stylish Shadows pupil handout",
+      "creator": "IET Education, publisher",
+      "work_date_or_version": "September 2020 PDF metadata",
+      "locality": "United Kingdom",
+      "medium": "Primary STEM handout, one-page PDF",
+      "reproduction_credit": "IET Education, publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://education.theiet.org/primary/teaching-resources/make-a-shadow-puppet-for-halloween",
+      "media_url": "https://education.theiet.org/media/5493/halloween-shadows-handout.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "884 × 1250 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: IET Education, publisher. Reproduction credit: IET Education, publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "de993015dae4de809aa931379a58757c8922cff19dd125c8a256a034b78ba20a",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 1, white cutout field and illustrated border. Four large black outlines occupy a plain white field, with colorful Halloween creatures and tools in the outer orange-to-rust frame."
+        }
+      ]
+    },
+    {
+      "record_id": "sparks-supervision",
+      "artifact_id": "sparks-pack-index",
+      "title": "Science Sparks pack contents and supervision note",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2022 A4 pack",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2022/10/Halloween-Paper-Science-Experiments-A4-.pdf#page=2",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "846 × 1196 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ece1b8305de5946941155c71a01a720f61db64fac00bccffa3b3f0fcae4b150d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Page 2, contents list and footer. A plain black adult-supervision line sits at the foot of the page, below red supplies, blue numbers and Halloween illustrations."
+        }
+      ]
+    },
+    {
+      "record_id": "sparks-spiders-sheet",
+      "artifact_id": "sparks-spiders",
+      "title": "Spinning Spiders",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2022 A4 pack",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2022/10/Halloween-Paper-Science-Experiments-A4-.pdf#page=3",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "846 × 1196 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ece1b8305de5946941155c71a01a720f61db64fac00bccffa3b3f0fcae4b150d",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 3, specimen rectangles and instruction block. An angular display title and tiny hanging spiders frame three plain black rectangles with dashed cut marks. The activity directions and variation prompt use bold sans."
+        }
+      ]
+    },
+    {
+      "record_id": "sparks-ghost-sheet",
+      "artifact_id": "sparks-ghost",
+      "title": "Magic Opening Ghost",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2022 A4 pack",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2022/10/Halloween-Paper-Science-Experiments-A4-.pdf#page=4",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "846 × 1196 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ece1b8305de5946941155c71a01a720f61db64fac00bccffa3b3f0fcae4b150d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 4, outline and explanation below. The oversized ghost outline is the working shape. Three small black ghosts flank it, while a plain explanation block names what the reader observes."
+        }
+      ]
+    },
+    {
+      "record_id": "sparks-pumpkin-pack",
+      "artifact_id": "sparks-shadow",
+      "title": "Shadow Puppet",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2022 A4 pack",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2022/10/Halloween-Paper-Science-Experiments-A4-.pdf#page=5",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "846 × 1196 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ece1b8305de5946941155c71a01a720f61db64fac00bccffa3b3f0fcae4b150d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 5, pumpkin outline and lower explanation. A serrated title introduces a large orange pumpkin outline. The supplies, directions and explanation are separately headed in purple sans and set in bold black text."
+        }
+      ]
+    },
+    {
+      "record_id": "sparks-pumpkin-single",
+      "artifact_id": "sparks-shadow",
+      "title": "Shadow Puppet",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2023 separate PDF",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2023/10/Halloween-Paper-Science-Experiments-shadow-puppet.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "884 × 1250 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "fe84f5a53359ba13ec3d4066fb7b2a7d9579dad3766fbc868d632d6a1e59b999",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 1 of the separately published sheet. The same outline, decorative title, supplies and explanatory layout recur as the original pack view."
+        }
+      ],
+      "duplicate_of": "sparks-pumpkin-pack"
+    },
+    {
+      "record_id": "sparks-column-square",
+      "artifact_id": "sparks-strength",
+      "title": "How Strong?",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2022 A4 pack",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2022/10/Halloween-Paper-Science-Experiments-A4-.pdf#page=6",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "846 × 1196 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ece1b8305de5946941155c71a01a720f61db64fac00bccffa3b3f0fcae4b150d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Page 6, headline and square-column sheet. The Halloween title and pumpkin stay at the top. The central paper is wide and plain, with orange part naming and black rules with nearby text."
+        }
+      ]
+    },
+    {
+      "record_id": "sparks-column-circular",
+      "artifact_id": "sparks-strength",
+      "title": "How Strong?",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2022 A4 pack",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2022/10/Halloween-Paper-Science-Experiments-A4-.pdf#page=8",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "846 × 1196 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ece1b8305de5946941155c71a01a720f61db64fac00bccffa3b3f0fcae4b150d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 8, circular-column sheet and final explanation. The shared title and orange part name remain. A simple cylinder drawing takes the pumpkin's position and a purple-heading explanation sits below the work area."
+        }
+      ],
+      "duplicate_of": "sparks-column-square"
+    },
+    {
+      "record_id": "sparks-column-separate",
+      "artifact_id": "sparks-strength",
+      "title": "How Strong?",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2023 separate PDF",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2023/10/Halloween-Paper-Science-Experiments-Strong-shapes.pdf#page=2",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "884 × 1250 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "e55bc3f235aaaa8ecc7ca2ec8336936bd702bdaa852a02d22ae228a8e289caac",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 2 of the standalone three-page worksheet, triangle-column sheet. The same orange item name, bars and spaces appear as on the corresponding worksheet in pack page 7. These pages form one set for the comparison."
+        }
+      ],
+      "duplicate_of": "sparks-column-square"
+    },
+    {
+      "record_id": "sparks-maze-pack",
+      "artifact_id": "sparks-maze",
+      "title": "Water Drop Maze",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2022 A4 pack",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2022/10/Halloween-Paper-Science-Experiments-A4-.pdf#page=9",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "846 × 1196 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ece1b8305de5946941155c71a01a720f61db64fac00bccffa3b3f0fcae4b150d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 9, entry and center target. Concentric lines leave gaps to form a route. A purple start word sits at the first opening while an unlettered cauldron marks the center destination."
+        }
+      ]
+    },
+    {
+      "record_id": "sparks-maze-single",
+      "artifact_id": "sparks-maze",
+      "title": "Water Drop Maze",
+      "creator": "Emma Vanstone, Science Sparks, author and publisher",
+      "work_date_or_version": "October 2023 separate PDF",
+      "locality": "United Kingdom",
+      "medium": "Printable activity sheet",
+      "reproduction_credit": "Emma Vanstone, Science Sparks, author and publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.science-sparks.com/halloween-print-and-experiment-pack/",
+      "media_url": "https://www.science-sparks.com/wp-content/uploads/2023/10/Halloween-Paper-Science-Experiments-Water-Drop-Maze.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "884 × 1250 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Emma Vanstone, Science Sparks, author and publisher. Reproduction credit: Emma Vanstone, Science Sparks, author and publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "23d8c3ea6c7d501ce7ae24b2d8c57a940647a3e5c9b9cc0eaaab97094ef629f4",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 1 of the separately published sheet. The same cauldron, entry label and ring openings recur in the separate printing file."
+        }
+      ],
+      "duplicate_of": "sparks-maze-pack"
+    },
+    {
+      "record_id": "little-bins-tower-worksheet",
+      "artifact_id": "little-bins-tower",
+      "title": "Candy Corn Tower Challenge",
+      "creator": "Little Bins for Little Hands, publisher",
+      "work_date_or_version": "October 2019 PDF metadata",
+      "locality": "English-language online classroom resource; commissioning locality unverified",
+      "medium": "Printable material in the Halloween STEM Pack",
+      "reproduction_credit": "Little Bins for Little Hands. See pack page 112 for clip-art credits",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf",
+      "media_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf#page=100",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Little Bins for Little Hands, publisher. Reproduction credit: Little Bins for Little Hands. See pack page 112 for clip-art credits. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "8210bf959e0f2469ef45f3cf2563f5d35e3e1e64f6316294784bc5e445573c80",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 100, challenge prompt and measurement table. A column of cartoon candy frames a black-on-white worksheet, while count and two unit systems have their own bordered fields."
+        }
+      ]
+    },
+    {
+      "record_id": "little-bins-tower-card",
+      "artifact_id": "little-bins-tower",
+      "title": "Candy Corn Tower Challenge",
+      "creator": "Little Bins for Little Hands, publisher",
+      "work_date_or_version": "October 2019 PDF metadata",
+      "locality": "English-language online classroom resource; commissioning locality unverified",
+      "medium": "Printable material in the Halloween STEM Pack",
+      "reproduction_credit": "Little Bins for Little Hands. See pack page 112 for clip-art credits",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf",
+      "media_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf#page=51",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Little Bins for Little Hands, publisher. Reproduction credit: Little Bins for Little Hands. See pack page 112 for clip-art credits. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "8210bf959e0f2469ef45f3cf2563f5d35e3e1e64f6316294784bc5e445573c80",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 51, second titled card. The same timed candy-corn tower prompt appears in a compact purple-heading card with an ingredient illustration and no measurement table."
+        }
+      ],
+      "duplicate_of": "little-bins-tower-worksheet",
+      "media_item": "Build a Candy Corn Tower"
+    },
+    {
+      "record_id": "little-bins-skeleton-bank",
+      "artifact_id": "little-bins-skeleton",
+      "title": "Label a Skeleton",
+      "creator": "Little Bins for Little Hands, publisher",
+      "work_date_or_version": "October 2019 PDF metadata",
+      "locality": "English-language online classroom resource; commissioning locality unverified",
+      "medium": "Printable material in the Halloween STEM Pack",
+      "reproduction_credit": "Little Bins for Little Hands. See pack page 112 for clip-art credits",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf",
+      "media_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf#page=90",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Little Bins for Little Hands, publisher. Reproduction credit: Little Bins for Little Hands. See pack page 112 for clip-art credits. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "8210bf959e0f2469ef45f3cf2563f5d35e3e1e64f6316294784bc5e445573c80",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 90, word bank. A black title band sits above a scissor line and individual outlined word labels. A jaunty skeleton illustration stays below the lexical work."
+        }
+      ]
+    },
+    {
+      "record_id": "little-bins-skeleton-blank",
+      "artifact_id": "little-bins-skeleton",
+      "title": "Label a Skeleton",
+      "creator": "Little Bins for Little Hands, publisher",
+      "work_date_or_version": "October 2019 PDF metadata",
+      "locality": "English-language online classroom resource; commissioning locality unverified",
+      "medium": "Printable material in the Halloween STEM Pack",
+      "reproduction_credit": "Little Bins for Little Hands. See pack page 112 for clip-art credits",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf",
+      "media_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf#page=91",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Little Bins for Little Hands, publisher. Reproduction credit: Little Bins for Little Hands. See pack page 112 for clip-art credits. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "8210bf959e0f2469ef45f3cf2563f5d35e3e1e64f6316294784bc5e445573c80",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 91, open label slots. Arrows connect empty boxes to locations on a static skeleton on a white page."
+        }
+      ],
+      "duplicate_of": "little-bins-skeleton-bank"
+    },
+    {
+      "record_id": "little-bins-skeleton-key",
+      "artifact_id": "little-bins-skeleton",
+      "title": "Label a Skeleton",
+      "creator": "Little Bins for Little Hands, publisher",
+      "work_date_or_version": "October 2019 PDF metadata",
+      "locality": "English-language online classroom resource; commissioning locality unverified",
+      "medium": "Printable material in the Halloween STEM Pack",
+      "reproduction_credit": "Little Bins for Little Hands. See pack page 112 for clip-art credits",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf",
+      "media_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf#page=92",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Little Bins for Little Hands, publisher. Reproduction credit: Little Bins for Little Hands. See pack page 112 for clip-art credits. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "8210bf959e0f2469ef45f3cf2563f5d35e3e1e64f6316294784bc5e445573c80",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 92, filled label slots. The key repeats the arrangement of page 91 with words in matching boxes and adds a key label to the heading."
+        }
+      ],
+      "duplicate_of": "little-bins-skeleton-bank"
+    },
+    {
+      "record_id": "little-bins-symmetry-card",
+      "artifact_id": "little-bins-symmetry",
+      "title": "Symmetry Challenge",
+      "creator": "Little Bins for Little Hands, publisher",
+      "work_date_or_version": "October 2019 PDF metadata",
+      "locality": "English-language online classroom resource; commissioning locality unverified",
+      "medium": "Printable material in the Halloween STEM Pack",
+      "reproduction_credit": "Little Bins for Little Hands. See pack page 112 for clip-art credits",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf",
+      "media_url": "https://littlebinsforlittlehands.com/wp-content/uploads/2019/10/Halloween-STEM-Pack-for-Kids.pdf#page=108",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "1125 × 870 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Little Bins for Little Hands, publisher. Reproduction credit: Little Bins for Little Hands. See pack page 112 for clip-art credits. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "8210bf959e0f2469ef45f3cf2563f5d35e3e1e64f6316294784bc5e445573c80",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 108, right-hand card titled Symmetry Challenge. Half of a cat is fitted to a regular stud grid. A large question mark occupies the unknown half, with a plain comparison prompt below the black title bar."
+        }
+      ],
+      "media_item": "Symmetry Challenge"
+    },
+    {
+      "record_id": "bell-bones-hero",
+      "artifact_id": "bell-bones",
+      "title": "Spooky Science: Bones and Fishes",
+      "creator": "Bell Museum, University of Minnesota, exhibition-program publisher",
+      "work_date_or_version": "October 20–31, 2021",
+      "locality": "St. Paul, Minnesota, US",
+      "medium": "Museum program page and full published hero photograph",
+      "reproduction_credit": "Bell Museum, web reproduction. Individual photographer uncredited on the activity page",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.bellmuseum.umn.edu/spooky-science/",
+      "media_url": "https://www.bellmuseum.umn.edu/wp-content/uploads/2021/09/Fish_Specimen_D5A0724_Hero.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "1500 × 575 px source photograph",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Bell Museum, University of Minnesota, exhibition-program publisher. Reproduction credit: Bell Museum, web reproduction. Individual photographer uncredited on the activity page. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ded98ab72b5983924a18991a7bcbd82959870927fbe30994948b23fe9ebe00fc",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Program-page hero, fish head and rib region. A fish eye and thin skeletal details are visible in the pale blue and amber image. The seasonal program title appears in page text outside the photograph."
+        }
+      ]
+    },
+    {
+      "record_id": "smithsonian-shadow-sheet",
+      "artifact_id": "smithsonian-shadow",
+      "title": "Shadow Investigation",
+      "creator": "Smithsonian Science Education Center, publisher",
+      "work_date_or_version": "October 2019 PDF metadata",
+      "locality": "United States",
+      "medium": "Printable classroom display sheet",
+      "reproduction_credit": "Carolina Biological Supply Company, photograph credit on sheet",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://ssec.si.edu/sites/default/files/other/lightourway/G1%20PS-Shadow%20Investigation-.pdf",
+      "media_url": "https://ssec.si.edu/sites/default/files/other/lightourway/G1%20PS-Shadow%20Investigation-.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "1125 × 870 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Smithsonian Science Education Center, publisher. Reproduction credit: Carolina Biological Supply Company, photograph credit on sheet. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "88b82e143b50987c7ed1b2a38f1566126a568ab2b6c4f074f3a22ed208a25bf3",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 1, image apparatus and text immediately beneath. A labeled surface in the demonstration photo pairs with plain prompts for drawing and labeling observations. A seasonal illustration or hook is absent."
+        }
+      ]
+    },
+    {
+      "record_id": "providence-shadow-sheet",
+      "artifact_id": "providence-shadow",
+      "title": "Shadows and Sun Fun!",
+      "creator": "Danielle Fonseca, developer, for Providence Children's Museum",
+      "work_date_or_version": "2021, credited on page",
+      "locality": "Providence, Rhode Island, US",
+      "medium": "Four-page lesson handout",
+      "reproduction_credit": "Danielle Fonseca, developer, for Providence Children's Museum",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://providencechildrensmuseum.org/wp-content/uploads/2021/09/Shadows-and-Sun-Fun.pdf",
+      "media_url": "https://providencechildrensmuseum.org/wp-content/uploads/2021/09/Shadows-and-Sun-Fun.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Danielle Fonseca, developer, for Providence Children's Museum. Reproduction credit: Danielle Fonseca, developer, for Providence Children's Museum. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "b28404dd4a6199c9c800ba85027d12db96b605872e939f566d6fb0891fa1c383",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Page 1, title, museum branding and materials. Orange marks frame the institutional title area. The setup copy is in a separate column of black type with a gray materials head and no seasonal premise."
+        }
+      ]
+    },
+    {
+      "record_id": "eastman-ghost-draw",
+      "artifact_id": "eastman-ghost",
+      "title": "My George Eastman Museum Friendly Ghost",
+      "creator": "George Eastman Museum, publisher",
+      "work_date_or_version": "October 2021 PDF metadata",
+      "locality": "Rochester, New York, US",
+      "medium": "Two-page printable drawing and writing activity",
+      "reproduction_credit": "George Eastman Museum, publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.eastman.org/sites/default/files/GEM-2021_HalloweenActivitySheet_22.pdf",
+      "media_url": "https://www.eastman.org/sites/default/files/GEM-2021_HalloweenActivitySheet_22.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: George Eastman Museum, publisher. Reproduction credit: George Eastman Museum, publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "be96ee75e4f0b34b52a1df58d53d5ff7313303a7450dc1a351c96c09e79dee83",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Page 1, brief and framed drawing area. The premise tells where the escaped ghost was seen, and a monochrome museum drawing fades into a large blank frame for the learner's invented character."
+        }
+      ]
+    },
+    {
+      "record_id": "eastman-ghost-write",
+      "artifact_id": "eastman-ghost",
+      "title": "My George Eastman Museum Friendly Ghost",
+      "creator": "George Eastman Museum, publisher",
+      "work_date_or_version": "October 2021 PDF metadata",
+      "locality": "Rochester, New York, US",
+      "medium": "Two-page printable drawing and writing activity",
+      "reproduction_credit": "George Eastman Museum, publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.eastman.org/sites/default/files/GEM-2021_HalloweenActivitySheet_22.pdf",
+      "media_url": "https://www.eastman.org/sites/default/files/GEM-2021_HalloweenActivitySheet_22.pdf#page=2",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: George Eastman Museum, publisher. Reproduction credit: George Eastman Museum, publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "be96ee75e4f0b34b52a1df58d53d5ff7313303a7450dc1a351c96c09e79dee83",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 2, two-column questionnaire. A center rule separates open questions about the learner's invented character. There is space for writing but no common reference outcome."
+        }
+      ],
+      "duplicate_of": "eastman-ghost-draw"
+    },
+    {
+      "record_id": "perkins-matching-image",
+      "artifact_id": "perkins-matching",
+      "title": "Halloween Matching Worksheet",
+      "creator": "Perkins School for the Blind, publisher",
+      "work_date_or_version": "June 2022 web asset path",
+      "locality": "Watertown, Massachusetts, US",
+      "medium": "Tactile-matching worksheet, published raster view",
+      "reproduction_credit": "Perkins School for the Blind, publisher",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.perkins.org/resource/halloween-suduko-part-2-tactile-graphics/",
+      "media_url": "https://www.perkins.org/wp-content/uploads/2022/06/Matching2.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "564 × 723 px source image",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Perkins School for the Blind, publisher. Reproduction credit: Perkins School for the Blind, publisher. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "1c2c48f95b15624f3d30cfe099ed76a21828ed273d4b6536ad25daac93a23f0d",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Full two-column worksheet. A black outline ghost and solid bat, pumpkin and separated gumdrops offer distinguishable shapes without relying on hue. This is a school matching activity outside the science-station sample."
+        }
+      ]
+    },
+    {
+      "record_id": "ucf-placard",
+      "artifact_id": "ucf-hazard-sign",
+      "title": "UCF Laboratory Hazard Sign example",
+      "creator": "University of Central Florida Environmental Health & Safety, sign issuer",
+      "work_date_or_version": "April 2024 PDF metadata",
+      "locality": "Orlando, Florida, US",
+      "medium": "Institutional door placard reproduced in its safety bulletin",
+      "reproduction_credit": "University of Central Florida Environmental Health & Safety, sign issuer",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://ehs.ucf.edu/wp-content/uploads/sites/3/2025/08/SB014-Laboratory-Safety.pdf",
+      "media_url": "https://ehs.ucf.edu/wp-content/uploads/sites/3/2025/08/SB014-Laboratory-Safety.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: University of Central Florida Environmental Health & Safety, sign issuer. Reproduction credit: University of Central Florida Environmental Health & Safety, sign issuer. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "15f2810c12786cd9c414135e0ca756e67c5fc25be692a081808a1882a6f02f07",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 1, upper-right placard. A yellow-on-black caution and access header sit above the green row of plain-language occupancy constraints and a separate white hazard-pictogram row."
+        }
+      ]
+    },
+    {
+      "record_id": "osu-caution-notice",
+      "artifact_id": "osu-placard-comparison",
+      "title": "Oregon State lab caution and notice signs",
+      "creator": "Oregon State University Environmental Health & Safety, sign issuer",
+      "work_date_or_version": "March 2026 PDF metadata",
+      "locality": "Corvallis, Oregon, US",
+      "medium": "Side-by-side field signs reproduced in fact sheet",
+      "reproduction_credit": "Oregon State University Environmental Health & Safety, sign issuer",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/si/lab_hazard_sign_si.pdf",
+      "media_url": "https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/si/lab_hazard_sign_si.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "870 × 1125 px PDF render",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: Oregon State University Environmental Health & Safety, sign issuer. Reproduction credit: Oregon State University Environmental Health & Safety, sign issuer. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "ae6a5da3bb5eb8fea517295ce9edfa521bd9a60d579d1d47b9e8de690ce65557",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Page 1, paired caution and notice signs. The header reads yellow Caution or blue Notice above distinct signage contents. Repeated entrance-rule blocks have text and icons apart from the caution sign's hazard area."
+        }
+      ]
+    },
+    {
+      "record_id": "houston-food-pictogram",
+      "artifact_id": "houston-food",
+      "title": "University of Houston food and drink restriction pictogram",
+      "creator": "University of Houston Environmental Health & Safety, sign issuer",
+      "work_date_or_version": "Undated current web edition",
+      "locality": "Houston, Texas, US",
+      "medium": "Door-sign restriction component",
+      "reproduction_credit": "University of Houston Environmental Health & Safety, sign issuer",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.uh.edu/ehs/labs/doorsigns/",
+      "media_url": "https://www.uh.edu/ehs/labs/doorsigns/restriction-food-drink.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "259 × 246 px source image",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: University of Houston Environmental Health & Safety, sign issuer. Reproduction credit: University of Houston Environmental Health & Safety, sign issuer. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "d50bcf6ee00e35b1f3bb629014318bf164050a9a0528909c6d3921c3b5a5047b",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Full published restriction graphic. The food and cup silhouettes carry a red prohibition circle and slash. The issuer webpage supplies the meaning in words."
+        }
+      ]
+    },
+    {
+      "record_id": "houston-eyewash-pictogram",
+      "artifact_id": "houston-eyewash-work",
+      "title": "University of Houston eyewash location pictogram",
+      "creator": "University of Houston Environmental Health & Safety, sign issuer",
+      "work_date_or_version": "Undated current web edition",
+      "locality": "Houston, Texas, US",
+      "medium": "Door-sign supply-location component",
+      "reproduction_credit": "University of Houston Environmental Health & Safety, sign issuer",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.uh.edu/ehs/labs/doorsigns/",
+      "media_url": "https://www.uh.edu/ehs/labs/doorsigns/supplies-eyewash.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "266 × 267 px source image",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Work credit: University of Houston Environmental Health & Safety, sign issuer. Reproduction credit: University of Houston Environmental Health & Safety, sign issuer. Issuer and reproduction checked 2026-12-08. Display, crop, download for redistribution and production reuse permission unconfirmed. Link and analysis only.",
+      "sha256": "91a39c7daaf8babd501df02aa2a21ec9ca31e3743a14bc3b641cff5d6ea06a7e",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Full published supplies graphic. White eye, basin and cross are grouped on a green square. The publisher page presents this under supplies, separate from red restrictions."
+        }
+      ]
+    }
+  ]
+}

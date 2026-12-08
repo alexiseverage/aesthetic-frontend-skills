@@ -12,64 +12,69 @@ subsets: []
 
 # Harvest Fair Vernacular
 
-Harvest Fair Vernacular is the competitive display and recordkeeping language of county and agricultural fairs: premium books, division/class/lot numbers, exhibit tags, judging cards, handwritten scores, blue/red/white and champion ribbons, produce crates, hall tables, and public result displays. It is civic and procedural, not simply rustic fall beige.
+Harvest Fair Vernacular is the working graphic language of competitive agricultural display. A class places an exhibit among comparable entries. A tag identifies the individual specimen or group. A printed result, ribbon or award records what judging decided.
 
 ## Scope
 
-Use it for exhibits, judging, registration, results, community showcases, or award workflows. Preserve division/class/lot hierarchy, entrant privacy, judging criteria, ribbon status, and pickup/release procedures. Do not imply official 4-H, extension, fair, or county affiliation without permission.
+Use it for class lists, exhibit check-in, judging sheets, bench placards and posted results. Preserve the fair's own terms. A division can contain several classes, and a lot may be a subdivision of competition, as in the 2017 Thurston County Fair entry-card instructions. Treat an entry number as a distinct exhibit identifier when the organizer does. Pickup and release are handoffs for an entered exhibit.
 
 ## 7-Dimension Profile
 
-**Palette**: Use kraft, score-card cream, hay gold, crate brown, ink black, blue/red/white award colors, champion purple, and agricultural green. Keep ribbon colors labeled and criteria readable independently of color.
+**Palette**: Use legible dark type on pale stock. Apply color to a role the display can name. In the Iowa State Fair corn display, yellow placards identify classes and colored ribbons mark individual exhibits. The Minnesota giant-pumpkin results are fully legible in black and white.
 
-**Type**: Use agricultural premium-book slab/serif, hand-painted hall signs, mono lot numbers, stamped divisions, handwriting for judge notes, and clear sans criteria. Avoid rustic wedding script.
+**Type**: Give the class name and code a strong repeated position. Let a compact sans or sturdy serif carry the forms. Keep identifiers and measurements easy to compare with tabular figures and keep units beside the values.
 
-**Texture**: Kraft tags, clipboard board, pencil scores, stamp ink, ribbon satin, rosette pleats, crate wood, burlap, seed packet paper, tablecloth, and staple/pin marks establish public exhibition.
+**Texture**: Read the difference between the shared display surface and the slip or ribbon attached to one item. Paper by a squash stem and a ribbon on the same table serve different purposes. A quiet flat card and a ruled divider carry that relationship on screen.
 
-**Shape**: Use rosettes, ribbon tails, exhibit tags, lot cards, ruled judging sheets, premium-book columns, crate labels, clipboards, table signs, division tabs, and result stamps.
+**Shape**: Use plain rectangular placards, small numbered tags, ruled cells and optional ribbon strips. Reserve a dashed separator for a real division such as a claim check or a clear distinction in state. Forms can split into panels when the audience or next action changes.
 
-**Motion**: Use check-in stamp, score writing, ribbon placement, result posting, table sorting, or exhibit release. Reduced motion directly applies the award while preserving score and criteria.
+**Motion**: A readable settled label or posted result is sufficient. Give every status a text equivalent and keep access to it independent of animation.
 
-**Spatial**: Compose as judging table or exhibit hall: award/lot identity at left, criteria and entry center, result/ribbon visible, and registry table below or beside. Keep public display and staff workflow distinct.
+**Spatial**: Put the class marker at the level of the group. Repeat comparable entry fields at the same level inside each tag. Keep the outcome beside its exhibit, or in a results list grouped by named class or division.
 
-**Cultural markers**: Markers include division, class, lot, premium book, exhibit building, open class/4-H contexts, judging assistants, criteria, score, ribbon placement, champion/advancement, public display, and exhibit release.
+**Cultural markers**: Premium books set eligibility, class sizes and criteria. Tags, tables and claim checks connect exhibits to judges, fair staff, entrants and audiences. Some youth programs grade against a standard and some contests rank entries. Preserve the organizer's vocabulary and audience distinctions.
 
 ## Non-Negotiables
 
-**Non-negotiables**: division/class/lot hierarchy + physical judging/exhibit card + visible ribbon/result system + fair-hall material context.
+**Non-negotiables**: A named comparison group, an identifier for the individual entry, and a legible outcome or explicit judging state where the workflow calls for it. Keep the relationship intact when an entry moves from its tag to a list, label or public result.
 
 ## Connotation
 
-**Mode:** contemporary community and agricultural vernacular. The aesthetic should honor participant effort and transparent process rather than turn judging into decorative gamification.
+**Mode:** community and agricultural exhibition practice. Repeated forms give individual work an accountable place in a shared display. Pride in the specimen can coexist with plain administrative typography.
 
 ## Related / Subsets
 
-Unlike Harvest Market Chalkboard it awards exhibits rather than sells produce; unlike School Fall Festival it follows premium-book and judging procedure; unlike generic farmhouse it uses civic records, lots, and results.
+On an event page for an apple display, Pumpkin Patch Field Trip gives an adult a group assignment, activity and next meeting place. School Fall Festival gives a family a time, station and ticket or participation step. Harvest Market Chalkboard makes price and quantity easy to compare. Harvest Fair Vernacular identifies which apples belong to the class, how they are evaluated and what placement or status belongs to each tag.
+
+A weigh-off can publish a simple ranked list with units and no printed ribbon motif. A collective booth may also receive a single award for the entire arrangement, as in the Douglas County display at the 1926 Minnesota State Fair.
 
 ## Frontend / UI Guidance
 
-Use registration, division/class selection, lot tags, judging criteria, score/notes, ribbon status, result posting, pickup/release, and privacy controls. Label colors, explain criteria, and support appeal/accommodation workflows where applicable.
+Use a bench index for a public results lookup. Put the stable tag and specimen name together on each link, then repeat the entry code and named class in the destination card. Pair the optional award color with words such as “First place.” Give an unjudged exhibit an explicit state such as “Awaiting judging.” Keep private entrant details and working notes in an authorized view. A wrong match between a tag and its result, a missing class after reflow or an award understandable only by hue is a failed application.
+
+## Information Structure / Interaction
+
+**Source observation**: On the annotated Thurston County Fair card, the exhibit keeps the right panel while the middle panel goes to the fair office after judging. Dashed rules mark the handoffs and the two panels repeat division, class and lot. At Iowa's corn display, a yellow placard labels the class at tray scale and smaller tags and ribbons identify entries at specimen scale.
+
+**Proposed adaptation**: Let a keyboard user jump from the index to a focusable heading on the tag and return to the index. On a narrow screen, stack the cards and allow the long variety name to wrap, with the class and result still in the same record. For a printable handout keep the equivalent class, code and result on one card.
 
 ## CSS Translation
 
-- Roles: `--tag-kraft`, `--score-cream`, `--ribbon-blue`, `--ribbon-red`, `--champion-purple`, `--crate`.
-- Use ruled cards, tag holes/string, stamp marks, rosette pleats, crate grain, clipboard clips, and premium-book columns.
-- Square tags/cards with organic ribbon pleats and tails.
-- Use prize-table hero plus structured result ledger in the first viewport.
-- Motion: 150-400ms stamp/ribbon placement; reduced motion applies states directly.
+- Use text, paper and rule roles and reserve an accent for a named outcome. A cream background and blue result strip are proposed values.
+- Use a stronger top rule on exhibit tags and a lighter rule within them. Distinguish pending and posted results in text.
+- Set grid tracks to `minmax(0, 1fr)` as appropriate, stack at narrow widths and retain visible keyboard focus.
 
 ## Typography / Fonts
 
-Use a sturdy slab/serif for hall headings, neutral sans for criteria, mono lot/score data, and optional handwriting only for judge notes. Avoid decorative script in rules or results.
+A Georgia class or specimen title, system sans criteria and tabular figures in the tags are practical choices. Check longer specimen names and local terminology at large text size, including “Longkeeper Striped Winter Apple” beside “Entry 042.”
 
 ## Cultural / Ethical Notes
 
-Represent actual fair, 4-H, extension, county, entrant, and award systems only with permission and accurate policy. Protect youth/entrant data, support accommodations, and avoid mocking rural or agricultural communities.
+Represent these as local practices. Verify which fields and distinctions the organizer actually publishes. Keep youth and other personal data out of a public demonstration and omit official seals, partner logos and live claim credentials from fictional work.
 
 ## Anti-Patterns
 
-- Tan data table with no tags, criteria, or ribbons.
-- Ribbon color without a text result.
-- Invented official logos or institutional affiliation.
-- Farmhouse script and gingham as the whole aesthetic.
-- Decorative awards detached from transparent judging process.
+- Awards detached from the entry identifiers.
+- A color-only award key or a single rank convention applied across judging systems.
+- Produce illustrations taking the space needed for class, criterion, result or unit.
+- Personal information copied from an operational form into a public lookup.
