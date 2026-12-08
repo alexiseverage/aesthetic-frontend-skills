@@ -1,0 +1,1747 @@
+{
+  "media": [
+    {
+      "record_id": "fut-foundation-1-view",
+      "artifact_id": "fut-foundation",
+      "title": "Fondazione e Manifesto del Futurismo",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1909",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 3",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=1",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2101B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1055,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, centered hierarchy. Linked source rendition 1500 × 2132 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "palette"
+          ],
+          "observation": "A wide serif heading leaves a narrow line for DEL before the outsized FUTURISMO. The underlined Figaro notice and indented prose share a stable axis."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=1",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-painters-1-view",
+      "artifact_id": "fut-painters",
+      "title": "Manifesto dei pittori futuristi",
+      "creator": "Umberto Boccioni, Carlo Carrà, Luigi Russolo, Giacomo Balla and Gino Severini",
+      "work_date": "1910-02-11",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 11",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=9",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2164B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1033,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, double rule and address line. Linked source rendition 1500 × 2178 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "Three centered serif lines build from a small middle line to a broad title. A double rule separates the display from the salutation and dense justified text."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=9",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-technical-1-view",
+      "artifact_id": "fut-technical",
+      "title": "La pittura futurista. Manifesto tecnico",
+      "creator": "Umberto Boccioni, Carlo Carrà, Luigi Russolo, Giacomo Balla and Gino Severini",
+      "work_date": "1910-04-11",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 12",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=10",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2168B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1018,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, headings and middle body paragraphs. Linked source rendition 1500 × 2210 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "motion"
+          ],
+          "observation": "A condensed uppercase heading and serif subtitle each have a horizontal double rule. The following body stays justified while describing the visual multiplication of a moving figure."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=10",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-woman-1-view",
+      "artifact_id": "fut-woman",
+      "title": "Manifesto della donna futurista",
+      "creator": "Valentine de Saint-Point",
+      "work_date": "1912-03-25",
+      "location": "Written in Paris, issued in Milan by the Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 23",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=18",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2212B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1035,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, subtitle and the upper-right quotation block. Linked source rendition 1500 × 2173 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bold two-line serif heading sits above a narrower respondent line. A right-aligned quotation block leaves whitespace ahead of the wide prose column."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=18",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-literature-1-view",
+      "artifact_id": "fut-literature",
+      "title": "Manifesto tecnico della letteratura futurista",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1912",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 26",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=20",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2220B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1024,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, numbered instructions. Linked source rendition 1500 × 2197 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "A heavy centered three-line title precedes a horizontal numbered list. Narrow bold phrases interrupt the serif text without interrupting the line flow."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=20",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-noises-1-view",
+      "artifact_id": "fut-noises",
+      "title": "L’arte dei rumori",
+      "creator": "Luigi Russolo",
+      "work_date": "1913",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 32",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=24",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2241B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1040,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, headings and lower bold passage. Linked source rendition 1500 × 2164 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Two centered headings lead into a letter with a salutation. The forceful heavy sentence in the lower half still follows the same reading column."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=24",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-words-1-view",
+      "artifact_id": "fut-words",
+      "title": "L’immaginazione senza fili e le parole in libertà",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1913-05-11",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 36",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=25",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2245B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1027,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, paired headline faces and numbered list. Linked source rendition 1500 × 2191 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The first line uses a heavy sans and the second an uppercase serif. The subtitle, underlined local heading and list organize a single horizontal reading field."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=25",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-sense-1-view",
+      "artifact_id": "fut-sense",
+      "title": "La pittura dei suoni, rumori, odori",
+      "creator": "Carlo Carrà",
+      "work_date": "1913-08-11",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 42",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=27",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2253B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1034,
+        "height": 1500
+      },
+      "inspection_notes": "Opening sheet, heavy title and numbered statements. Linked source rendition 1500 × 2175 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "A strong slab serif carries two ruled title lines above a smaller serif subtitle. Italics and numbered indents distinguish arguments in the prose."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=27",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-automobile-view",
+      "artifact_id": "fut-automobile",
+      "title": "Speeding Automobile",
+      "creator": "Giacomo Balla",
+      "work_date": "1912",
+      "location": "Rome, Italy according to MoMA provenance",
+      "medium_or_edition": "Oil on wood, MoMA 271.1949",
+      "source_form": "painting",
+      "source_url": "https://www.moma.org/collection/works/79343",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjE1MTE4MiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=5438fd0ced7cbc9d",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1216
+      },
+      "inspection_notes": "Full panel, lower atomized wheel profiles and middle posts. Linked source rendition 2000 × 1621 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "motion",
+            "spatial"
+          ],
+          "observation": "Wheel-like arcs overlap and disperse into the pink, green and near-black field. Thin vertical repetitions remain visible among the diagonals, and the car seldom reads as one closed silhouette."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. MoMA work page lists Artists Rights Society, New York / SIAE, Rome.",
+      "rights_source": "https://www.moma.org/collection/works/79343#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-swifts-view",
+      "artifact_id": "fut-swifts",
+      "title": "Swifts: Paths of Movement + Dynamic Sequences",
+      "creator": "Giacomo Balla",
+      "work_date": "1913",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, MoMA 272.1949",
+      "source_form": "painting",
+      "source_url": "https://www.moma.org/collection/works/79347",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjE1MTE4MyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=1e7d4e1967ea28a5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1217
+      },
+      "inspection_notes": "Full canvas, light crossing traces and repeated wings near the bottom. Linked source rendition 2000 × 1623 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "motion",
+            "palette"
+          ],
+          "observation": "Dark wing-like forms repeat along pale, bending bands. Their intervals, scales and directions vary across a mostly ochre and violet field threaded by uprights."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. MoMA work page lists Artists Rights Society, New York / SIAE, Rome.",
+      "rights_source": "https://www.moma.org/collection/works/79347#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-streetlight-view",
+      "artifact_id": "fut-streetlight",
+      "title": "Street Light",
+      "creator": "Giacomo Balla",
+      "work_date": "c. 1910–11, inscribed 1909",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, MoMA 7.1954",
+      "source_form": "painting",
+      "source_url": "https://www.moma.org/collection/works/78382",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjU2OTk0OCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=bab5b36a15118860",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 986,
+        "height": 1500
+      },
+      "inspection_notes": "Full canvas, lamp center and moon at the upper right. Linked source rendition 1315 × 2000 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "motion",
+            "palette"
+          ],
+          "observation": "Minute bright chevrons branch from the lamp into colored crescents over a dark field. The moon shares the radial field, although neither light source travels across the picture."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. MoMA work page lists Artists Rights Society, New York / SIAE, Rome.",
+      "rights_source": "https://www.moma.org/collection/works/78382#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-city-view",
+      "artifact_id": "fut-city",
+      "title": "The City Rises",
+      "creator": "Umberto Boccioni",
+      "work_date": "1910",
+      "location": "Milan, Italy",
+      "medium_or_edition": "Oil on canvas, MoMA 507.1951",
+      "source_form": "painting",
+      "source_url": "https://www.moma.org/collection/works/79865",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjQ3NTQzNCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=4f3a41e3bba07932",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 995
+      },
+      "inspection_notes": "Full canvas, central horse and upper construction skyline. Linked source rendition 2000 × 1327 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "Short blue strokes bend through the flanks of the large red horse, around which figures lean and arc. The thin uprights of the buildings supply a quieter axis across the top."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. Photographer and image-specific permissions are unconfirmed.",
+      "rights_source": "https://www.moma.org/collection/works/79865#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-soccer-view",
+      "artifact_id": "fut-soccer",
+      "title": "Dynamism of a Soccer Player",
+      "creator": "Umberto Boccioni",
+      "work_date": "1913",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, MoMA 580.1967",
+      "source_form": "painting",
+      "source_url": "https://www.moma.org/collection/works/80009",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjI0Njc4NiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=fc341ecb55948e57",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1438
+      },
+      "inspection_notes": "Full canvas, central ochre volume and blue wedges. Linked source rendition 2000 × 1917 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Curving amber volumes and cool angular planes interleave. At center-left a pale diagonal interrupts the figure and appears again as neighboring blue facets."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. Photographer and image-specific permissions are unconfirmed.",
+      "rights_source": "https://www.moma.org/collection/works/80009#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-go-view",
+      "artifact_id": "fut-go",
+      "title": "States of Mind: Those Who Go",
+      "creator": "Umberto Boccioni",
+      "work_date": "1911",
+      "location": "Italy",
+      "medium_or_edition": "Charcoal and conté crayon on paper, MoMA 523.1941",
+      "source_form": "drawing",
+      "source_url": "https://www.moma.org/collection/works/37284",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjE4MjcwNyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=84e6d52660680aa9",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1022
+      },
+      "inspection_notes": "Full sheet, parallel diagonals through angular faces. Linked source rendition 2000 × 1362 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "Dark trajectories sweep upward from the lower left through angular fragments. Short faces and harder edges break the sustained direction."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. Photographer and image-specific permissions are unconfirmed.",
+      "rights_source": "https://www.moma.org/collection/works/37284#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-stay-view",
+      "artifact_id": "fut-stay",
+      "title": "States of Mind: Those Who Stay",
+      "creator": "Umberto Boccioni",
+      "work_date": "1911",
+      "location": "Italy",
+      "medium_or_edition": "Charcoal and conté crayon on paper, MoMA 524.1941",
+      "source_form": "drawing",
+      "source_url": "https://www.moma.org/collection/works/37286",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjE4MjcwOCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=7b98fbf8052482f1",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1028
+      },
+      "inspection_notes": "Full sheet, upright traces and clusters of bowed figures. Linked source rendition 2000 × 1370 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Narrow vertical graphite-colored strokes run the sheet, with bowed forms emerging in their folds. The nearly vertical, low-contrast field gives a different charge from its companion, Those Who Go."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. Photographer and image-specific permissions are unconfirmed.",
+      "rights_source": "https://www.moma.org/collection/works/37286#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-ball-view",
+      "artifact_id": "fut-ball",
+      "title": "Dynamic Hieroglyphic of the Bal Tabarin",
+      "creator": "Gino Severini",
+      "work_date": "1912",
+      "location": "Paris, France",
+      "medium_or_edition": "Oil on canvas with sequins, MoMA 288.1949",
+      "source_form": "painting",
+      "source_url": "https://www.moma.org/collection/works/79419",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjE4NDIwMiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=f95b1470afd5007b",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1462,
+        "height": 1500
+      },
+      "inspection_notes": "Full canvas, purple folds, gold dots and words at opposite sides. Linked source rendition 1950 × 2000 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "palette",
+            "spatial"
+          ],
+          "observation": "Purple dress fragments, sequins, pale facets and short painted words occupy the same field. Small gold letters sit inside the pictorial rhythm instead of a caption margin."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. MoMA work page lists Gino Severini / Artists Rights Society, New York / ADAGP, Paris.",
+      "rights_source": "https://www.moma.org/collection/works/79419#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-sea-view",
+      "artifact_id": "fut-sea",
+      "title": "Sea=Dancer (Mare=Ballerina)",
+      "creator": "Gino Severini",
+      "work_date": "January 1914, collection date",
+      "location": "Inspired by Anzio, Italy",
+      "medium_or_edition": "Oil on canvas in artist’s painted frame, Peggy Guggenheim Collection 76.2553 PG 32",
+      "source_form": "painting",
+      "source_url": "https://www.guggenheim-venice.it/en/art/works/sea-dancer/",
+      "media_url": "https://www.guggenheim-venice.it/site/assets/files/3301/severini_mare-ballerina.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1225,
+        "height": 1500
+      },
+      "inspection_notes": "Full canvas and painted frame, left and right continuations. Linked source rendition 1634 × 2000 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "palette",
+            "spatial"
+          ],
+          "observation": "Short brush marks build colored slices that curl around one another. Several colored marks cross the frame seam, including a green diagonal at the left, joining picture and edge without a literal machine."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Peggy Guggenheim Collection, Solomon R. Guggenheim Foundation, hosts the photograph. Work page credits Gino Severini by SIAE.",
+      "rights_source": "https://www.guggenheim-venice.it/en/art/works/sea-dancer/",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-sound-view",
+      "artifact_id": "fut-sound",
+      "title": "Abstract Speed + Sound (Velocità astratta + rumore)",
+      "creator": "Giacomo Balla",
+      "work_date": "1913–14",
+      "location": "Italy",
+      "medium_or_edition": "Oil on paperboard in artist’s painted frame, Peggy Guggenheim Collection 76.2553 PG 31",
+      "source_form": "painting",
+      "source_url": "https://www.guggenheim-venice.it/en/art/works/abstract-speed-sound/",
+      "media_url": "https://www.guggenheim-venice.it/site/assets/files/2866/balla_velocita-astratta.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1064
+      },
+      "inspection_notes": "Full panel and frame, lower-left diagonal and right-edge band. Linked source rendition 2000 × 1419 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "Blue-gray curves weave through green and red facets. The bottom-left green and the right-edge bands continue onto the painted frame, and the field has no stable vehicle outline."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Peggy Guggenheim Collection, Solomon R. Guggenheim Foundation, hosts the photograph.",
+      "rights_source": "https://www.guggenheim-venice.it/en/art/works/abstract-speed-sound/",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-horse-view",
+      "artifact_id": "fut-horse",
+      "title": "Dynamism of a Speeding Horse + Houses",
+      "creator": "Umberto Boccioni",
+      "work_date": "1915",
+      "location": "Italy",
+      "medium_or_edition": "Gouache, oil, wood, cardboard, copper and tin, Peggy Guggenheim Collection 76.2553 PG 30",
+      "source_form": "sculpture",
+      "source_url": "https://www.guggenheim-venice.it/en/art/works/dynamism-of-a-speeding-horse-houses/",
+      "media_url": "https://www.guggenheim-venice.it/site/assets/files/2880/boccioni_cavallo.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1398
+      },
+      "inspection_notes": "Frontal studio image, wood, folded sheets and curled tips. Linked source rendition 2000 × 1864 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A broad brown folded plane overshoots the center while curved wooden and metal forms cross it. Exposed joins and interrupted edges keep solid forms from reading as a single closed body."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Peggy Guggenheim Collection, Solomon R. Guggenheim Foundation, hosts the photograph.",
+      "rights_source": "https://www.guggenheim-venice.it/en/art/works/dynamism-of-a-speeding-horse-houses/",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-tram-view",
+      "artifact_id": "fut-tram",
+      "title": "Ciò che mi ha detto il tram",
+      "creator": "Carlo Carrà",
+      "work_date": "1911",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, Mart, Collezione Volker Walter Feierabend – Stiftung, MART 968",
+      "source_form": "painting",
+      "source_url": "https://www.mart.tn.it/opere/cio-che-mi-ha-detto-il-tram-87130",
+      "media_url": "https://media.mart.tn.it/media/kr5flbb3/carr%C3%A0-carlo-ci%C3%B2-che-mi-ha-detto-il-tram-vaf-716.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1174
+      },
+      "inspection_notes": "Full canvas, window bars and angled streetscape. Linked source rendition 6545 × 5121 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "texture"
+          ],
+          "observation": "An amber horizontal tram rail and upright rails remain legible as oblique passages pass in front and behind. The olive, ochre and deep blue field tests any claim that saturated primary accents define the movement."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Mart hosts the image credited to its Volker Walter Feierabend – Stiftung collection. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://www.mart.tn.it/opere/cio-che-mi-ha-detto-il-tram-87130",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-idol-view",
+      "artifact_id": "fut-idol",
+      "title": "Modern Idol",
+      "creator": "Umberto Boccioni",
+      "work_date": "1911",
+      "location": "Italy",
+      "medium_or_edition": "Oil on panel, Estorick Collection of Modern Italian Art",
+      "source_form": "painting",
+      "source_url": "https://www.estorickcollection.com/the-collection/modern-idol-1911",
+      "media_url": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvcGVybWFuZW50LWNvbGxlY3Rpb24vQm9jY2lvbmkvM2JvY2Npb25pLmpwZw==?w=600&fit=crop&s=76c1006638ea838f590a2d42a65d6369",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 600,
+        "height": 624
+      },
+      "inspection_notes": "Full painting, colored face and shafts crossing the flowered hat. Linked source rendition 600 × 624 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Color flecks and rays cross the floral hat and blue face. The portrait keeps a recognizable, centered figure while light traverses both person and surroundings."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Estorick Collection of Modern Italian Art hosts the photograph. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://www.estorickcollection.com/the-collection/modern-idol-1911",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-leaving-view",
+      "artifact_id": "fut-leaving",
+      "title": "Leaving the Theatre",
+      "creator": "Carlo Carrà",
+      "work_date": "1910",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, Estorick Collection of Modern Italian Art",
+      "source_form": "painting",
+      "source_url": "https://www.estorickcollection.com/the-collection/leaving-the-theatre-1910",
+      "media_url": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvcGVybWFuZW50LWNvbGxlY3Rpb24vQ2FycmHMgC81Y2FycmEuanBn?w=600&fit=crop&s=84ea09fccd3bd53818feac66f35dcc33",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 600,
+        "height": 471
+      },
+      "inspection_notes": "Full painting, slanted foreground coats and blue pavement. Linked source rendition 600 × 471 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette",
+            "motion",
+            "spatial"
+          ],
+          "observation": "Several leaning figures share short blue and yellow strokes with their surroundings. Orange and yellow lights punctuate the dark background without organizing it into a hard-edged grid."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Estorick Collection of Modern Italian Art hosts the photograph. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://www.estorickcollection.com/the-collection/leaving-the-theatre-1910",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-violin-view",
+      "artifact_id": "fut-violin",
+      "title": "The Hand of the Violinist",
+      "creator": "Giacomo Balla",
+      "work_date": "1912",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, Estorick Collection of Modern Italian Art",
+      "source_form": "painting",
+      "source_url": "https://www.estorickcollection.com/the-collection/the-hand-of-the-violinist-1912",
+      "media_url": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvcGVybWFuZW50LWNvbGxlY3Rpb24vQmFsbGEvMmJhbGxhLmpwZw==?w=600&fit=crop&s=a5e0aa5ec6f8f5508f88a271821fbce5",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 600,
+        "height": 419
+      },
+      "inspection_notes": "Collection view, overlapping finger arcs in the triangular field. Linked source rendition 600 × 419 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "motion",
+            "spatial"
+          ],
+          "observation": "A tight succession of fine lines in the fingers follows the violin neck against the ochre field. The triangular boundary concentrates the close-up without requiring a diagonal layout elsewhere."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Estorick Collection of Modern Italian Art hosts the photograph. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://www.estorickcollection.com/the-collection/the-hand-of-the-violinist-1912",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-music-view",
+      "artifact_id": "fut-music",
+      "title": "Music",
+      "creator": "Luigi Russolo",
+      "work_date": "1911",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, Estorick Collection of Modern Italian Art",
+      "source_form": "painting",
+      "source_url": "https://www.estorickcollection.com/the-collection/music-1911",
+      "media_url": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvcGVybWFuZW50LWNvbGxlY3Rpb24vUnVzc29sby8xMHJ1c3NvbG8uanBn?w=600&fit=crop&s=4b04315952247284ff15cc4976d53b12",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 600,
+        "height": 918
+      },
+      "inspection_notes": "Full canvas, blue curves over the pianist and radiating faces. Linked source rendition 600 × 918 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "Broad blue ribbons sweep around a dark pianist and cross colored rays tipped with faces. The shapes convey a spread of sensation while providing no audible score."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Estorick Collection of Modern Italian Art hosts the photograph. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://www.estorickcollection.com/the-collection/music-1911",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-boulevard-view",
+      "artifact_id": "fut-boulevard",
+      "title": "The Boulevard",
+      "creator": "Gino Severini",
+      "work_date": "1910–11",
+      "location": "Paris, France",
+      "medium_or_edition": "Oil on canvas, Estorick Collection of Modern Italian Art",
+      "source_form": "painting",
+      "source_url": "https://www.estorickcollection.com/the-collection/the-boulevard-1910-1911",
+      "media_url": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvcGVybWFuZW50LWNvbGxlY3Rpb24vU2V2ZXJpbmkvMTEgU2V2ZXJpbmkgKFRoZSBCb3VsZXZhcmQsIDE5MTAtMTEpIGxvdy5qcGc=?w=600&fit=crop&s=f308c694e2a44d6be8080b12f5555ef2",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 600,
+        "height": 422
+      },
+      "inspection_notes": "Full painting, dense central pedestrian zone and open upper field. Linked source rendition 600 × 422 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Purple and turquoise facets distribute figures, trees and roofs through the same interlocking field. Small white and ochre accents steer the eye between several paths."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Estorick Collection of Modern Italian Art hosts the photograph. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://www.estorickcollection.com/the-collection/the-boulevard-1910-1911",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-dog-view",
+      "artifact_id": "fut-dog",
+      "title": "Dynamism of a Dog on a Leash",
+      "creator": "Giacomo Balla",
+      "work_date": "1912",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, Buffalo AKG Art Museum 1964:16",
+      "source_form": "painting",
+      "source_url": "https://buffaloakg.org/artworks/196416-dinamismo-di-un-cane-al-guinzaglio-dynamism-dog-leash",
+      "media_url": "https://buffaloakg.org/sites/default/files/styles/fixed_height_medium/public/artwork/1964_016_o2.jpg?itok=QxKoH70Z",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 871,
+        "height": 720
+      },
+      "inspection_notes": "Framed full view, leash, feet and tail. Linked source rendition 871 × 720 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The dog’s dark torso stays solid while feet, tail, leash and hem fan into overlapping positions. The limited pale ground and the ordinary walk challenge both mandatory bright color and machine subject matter."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Buffalo AKG Art Museum hosts the photograph. Image-specific terms are unconfirmed.",
+      "rights_source": "https://buffaloakg.org/artworks/196416-dinamismo-di-un-cane-al-guinzaglio-dynamism-dog-leash",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-benedetta-view",
+      "artifact_id": "fut-benedetta",
+      "title": "Velocità di motoscafo",
+      "creator": "Benedetta Cappa",
+      "work_date": "1919–24",
+      "location": "Italy",
+      "medium_or_edition": "Oil on canvas, Galleria d’Arte Moderna di Roma AM 890",
+      "source_form": "painting",
+      "source_url": "https://www.galleriaartemodernaroma.it/it/opera/velocit-di-motoscafo-benedetta-cappa-benedetta-1919-24",
+      "media_url": "https://www.galleriaartemodernaroma.it/sites/default/files/f_opera/Benedetta%20Cappa.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1050,
+        "height": 545
+      },
+      "inspection_notes": "Full view, S-shaped wake and tapering triangles. Linked source rendition 1050 × 545 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "motion"
+          ],
+          "observation": "A blue-and-gold wake broadens toward the lower edge and narrows toward a small, distant boat. Repeated wedges vary with distance and make the displaced water carry the speed."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Galleria d’Arte Moderna di Roma hosts the photograph. Image-specific terms are unconfirmed.",
+      "rights_source": "https://www.galleriaartemodernaroma.it/it/opera/velocit-di-motoscafo-benedetta-cappa-benedetta-1919-24",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-letterhead-a-view",
+      "artifact_id": "fut-letterhead",
+      "title": "Il Futurismo letterhead (Letter to Malespine from Marinetti)",
+      "creator": "Giacomo Balla, letterhead designer. Filippo Tommaso Marinetti, correspondent",
+      "work_date": "c. 1915, MoMA’s dating of the design",
+      "location": "Milan imprint",
+      "medium_or_edition": "Letterpress letterhead, MoMA 1461.2015",
+      "source_form": "experimental-print",
+      "source_url": "https://www.moma.org/collection/works/198562",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjM0MzI1NCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=251c5585ccacacab",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1183,
+        "height": 1500
+      },
+      "inspection_notes": "Full recto, upper red image and lower letter. Linked source rendition 1577 × 2000 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "A red graphic crosses almost two-thirds of the upper field under a horizontal masthead. The imprint remains stacked at the right, and the handwritten letter has a clear lower field."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. Photographer and image-specific permissions are unconfirmed.",
+      "rights_source": "https://www.moma.org/collection/works/198562#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-zang-view",
+      "artifact_id": "fut-zang",
+      "title": "Zang Tumb Tumb: Adrianopoli Ottobre 1912: Parole in Libertà",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1914",
+      "location": "Milan, Edizioni Futuriste di Poesia",
+      "medium_or_edition": "Letterpress book, MoMA 1089.2001",
+      "source_form": "experimental-print",
+      "source_url": "https://www.moma.org/collection/works/31450",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjIzNzI5NyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=2159956a974fe288",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1078,
+        "height": 1500
+      },
+      "inspection_notes": "Complete front cover, the large rising title and smaller falling echoes. Linked source rendition 1437 × 2000 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "palette",
+            "spatial",
+            "motion"
+          ],
+          "observation": "The heavy title rises while smaller sound-like groups repeat downward at another angle. A comparatively stable dateline between them makes the opposing directions legible."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. MoMA work page lists Filippo Tommaso Marinetti / Artists Rights Society, New York / SIAE, Rome.",
+      "rights_source": "https://www.moma.org/collection/works/31450#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-mots-view",
+      "artifact_id": "fut-mots",
+      "title": "Les mots en liberté futuristes",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1919",
+      "location": "Milan, Edizioni Futuriste di Poesia",
+      "medium_or_edition": "Book with four fold-out plates, MoMA 731.2006",
+      "source_form": "experimental-print",
+      "source_url": "https://www.moma.org/collection/works/105575",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjI1NDY3NyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=afdace2cbbdffb08",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 977,
+        "height": 1500
+      },
+      "inspection_notes": "Complete front cover, two ink fields and perpendicular text. Linked source rendition 1303 × 2000 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "An angled black stacked title meets a red side field of rotated large letters and smaller strings. The lower imprint forms its own readable block."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. MoMA work page lists Filippo Tommaso Marinetti / Artists Rights Society, New York / SIAE, Rome.",
+      "rights_source": "https://www.moma.org/collection/works/105575#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-depero-view",
+      "artifact_id": "fut-depero",
+      "title": "Depero Futurista",
+      "creator": "Fortunato Depero",
+      "work_date": "1927",
+      "location": "Milan, Dinamo-Azari",
+      "medium_or_edition": "Letterpress illustrated book with bolts and line blocks, MoMA 202.1997",
+      "source_form": "experimental-print",
+      "source_url": "https://www.moma.org/collection/works/13429",
+      "media_url": "https://www.moma.org/media/W1siZiIsIjI2MDE1MyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=05180c9b1df38b8e",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1253
+      },
+      "inspection_notes": "Complete front cover, changing figure/ground and left binding. Linked source rendition 2000 × 1671 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The title shifts from black to light as broad wedges through the letterforms alter their background. The stationary bolts form a separate vertical margin."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Museum of Modern Art hosts the collection photograph. MoMA work page lists Artists Rights Society, New York / SIAE, Rome.",
+      "rights_source": "https://www.moma.org/collection/works/13429#Licensing",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-firmamento-view",
+      "artifact_id": "fut-firmamento",
+      "title": "Firmamento",
+      "creator": "Armando Mazza",
+      "work_date": "1920",
+      "location": "Milan, Edizioni Futuriste di Poesia",
+      "medium_or_edition": "Printed book, Mart collection exhibited at Fundación Proa",
+      "source_form": "experimental-print",
+      "source_url": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-3.php",
+      "media_url": "https://proa.org/images/exhibition-el-universo-futurista-obras-sala-3-3.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 540,
+        "height": 320
+      },
+      "inspection_notes": "Complete open spread, photographed in a 540 × 320 exhibition image. Linked source rendition 540 × 320 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "Small groups of letters sit on different axes across the open pages. Large gaps make the separate word directions evident, although small body characters have limited legibility."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Fundación Proa hosts the exhibition image of an item from Mart. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-3.php",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-tattili-view",
+      "artifact_id": "fut-tattili",
+      "title": "Parole in libertà futuriste tattili termiche olfattive",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1932",
+      "location": "Rome, Edizioni Futuriste di Poesia. Savona, Litolatta",
+      "medium_or_edition": "Printed book, Mart collection exhibited at Fundación Proa",
+      "source_form": "experimental-print",
+      "source_url": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-5.php",
+      "media_url": "https://proa.org/images/exhibition-el-universo-futurista-obras-sala-3-5.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 540,
+        "height": 320
+      },
+      "inspection_notes": "Complete cover, photographed in a 540 × 320 exhibition image. Linked source rendition 540 × 320 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Black lettering curls around a dominant arc and crosses a diagonal textured field. Thinner type repeats near the upper left. The photo supports the hierarchy and two directions."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Fundación Proa hosts the exhibition image of an item from Mart. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-5.php",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-piedigrotta-view",
+      "artifact_id": "fut-piedigrotta",
+      "title": "Piedigrotta",
+      "creator": "Francesco Cangiullo",
+      "work_date": "1916",
+      "location": "Milan, Edizioni Futuriste di Poesia",
+      "medium_or_edition": "Printed book, Mart collection exhibited at Fundación Proa",
+      "source_form": "experimental-print",
+      "source_url": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-7.php",
+      "media_url": "https://proa.org/images/exhibition-el-universo-futurista-obras-sala-3-7.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 540,
+        "height": 320
+      },
+      "inspection_notes": "Complete front cover, photographed in a 540 × 320 exhibition image. Linked source rendition 540 × 320 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Large dark title letters spread radially over the red cover, while the small publisher block collects beneath. Radiating rank and direct reading coexist on the same page."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Fundación Proa hosts the exhibition image of an item from Mart. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-7.php",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-foundation-3-view",
+      "artifact_id": "fut-foundation",
+      "title": "Fondazione e Manifesto del Futurismo",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1909",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 3",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=1",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2103B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1093,
+        "height": 1500
+      },
+      "inspection_notes": "Italian facsimile, scan 3, numbered program. Linked source rendition 1500 × 2059 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "cultural-markers",
+            "type"
+          ],
+          "observation": "The numbered program keeps an even body measure beneath a centered heading. Points 9–10 express Marinetti’s militarism, misogyny and opposition to feminism."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=1",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false,
+      "duplicate_of": "fut-foundation-1-view"
+    },
+    {
+      "record_id": "fut-figaro-view",
+      "artifact_id": "fut-foundation",
+      "title": "Fondazione e Manifesto del Futurismo",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1909-02-20",
+      "location": "Paris, France",
+      "medium_or_edition": "French newspaper printing, issue 51, p. 1, Bibliothèque nationale de France",
+      "source_form": "manifesto",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k2883730/f1.item",
+      "media_url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k2883730/f1/full/2000,/0/native.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1055,
+        "height": 1500
+      },
+      "inspection_notes": "Le Figaro, Paris, 20 February 1909, page 1. Linked source rendition 2000 × 2844 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The French newspaper heading begins partway down the far-left column and the manifesto continues through neighboring columns. Rules and column widths match the other front-page articles."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Bibliothèque nationale de France, Gallica, digitizes the Paris newspaper issue. Edition-specific reuse was not cleared for this study.",
+      "rights_source": "https://gallica.bnf.fr/ark:/12148/bpt6k2883730/f1.item",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false,
+      "duplicate_of": "fut-foundation-1-view"
+    },
+    {
+      "record_id": "fut-technical-2-view",
+      "artifact_id": "fut-technical",
+      "title": "La pittura futurista. Manifesto tecnico",
+      "creator": "Umberto Boccioni, Carlo Carrà, Luigi Russolo, Giacomo Balla and Gino Severini",
+      "work_date": "1910-04-11",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 12",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=10",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2169B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1075,
+        "height": 1500
+      },
+      "inspection_notes": "Caruso facsimile scan 2, first paragraph and final named technique. Linked source rendition 1500 × 2093 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "cultural-markers",
+            "type",
+            "spatial"
+          ],
+          "observation": "The text uses a crowded tram to describe overlap between figure, vehicle and surroundings. The print uses an ordinary upright column and inset for the opening line."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=10",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false,
+      "duplicate_of": "fut-technical-1-view"
+    },
+    {
+      "record_id": "fut-words-4-view",
+      "artifact_id": "fut-words",
+      "title": "L’immaginazione senza fili e le parole in libertà",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1913-05-11",
+      "location": "Milan, Direzione del Movimento Futurista",
+      "medium_or_edition": "Italian printed manifesto, Caruso 36",
+      "source_form": "manifesto",
+      "source_url": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=25",
+      "media_url": "https://futurismo.accademiadellacrusca.org/immafut/imfut01/B/FUT2248B.JPG",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1041,
+        "height": 1500
+      },
+      "inspection_notes": "Caruso facsimile scan 4, the typographic-revolution section and colophon. Linked source rendition 1500 × 2161 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "The article proposes several typefaces and inks for a poem. The instructions use an underlined heading, black ink and even body lines. The foot records the SPES-Salimbeni 1980 edition."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Accademia della Crusca and Fondazione Memofonte host the Caruso facsimile scan. Site credits reserve all rights.",
+      "rights_source": "https://futurismo.accademiadellacrusca.org/scheda.asp?idscheda=25",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false,
+      "duplicate_of": "fut-words-1-view"
+    },
+    {
+      "record_id": "fut-speed-second-view",
+      "artifact_id": "fut-sound",
+      "title": "Abstract Speed + Sound (Velocità astratta + rumore)",
+      "creator": "Giacomo Balla",
+      "work_date": "1913–14",
+      "location": "Italy",
+      "medium_or_edition": "Oil on paperboard in artist’s painted frame, Peggy Guggenheim Collection 76.2553 PG 31",
+      "source_form": "painting",
+      "source_url": "https://www.guggenheim-venice.it/it/arte/opere/abstract-speed-sound/",
+      "media_url": "https://www.guggenheim-venice.it/site/assets/files/2866/balla_velocita-astratta.640x0.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 640,
+        "height": 454
+      },
+      "inspection_notes": "Italian collection record, reduced view of the same painting. Linked source rendition 640 × 454 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Frame marks and the red lower arc line up with the English record’s larger image. This is another image size of the same work."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Peggy Guggenheim Collection, Solomon R. Guggenheim Foundation, hosts the photograph.",
+      "rights_source": "https://www.guggenheim-venice.it/it/arte/opere/abstract-speed-sound/",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false,
+      "duplicate_of": "fut-sound-view"
+    },
+    {
+      "record_id": "fut-proa-3-4-view",
+      "artifact_id": "fut-zang",
+      "title": "Zang Tumb Tumb: Adrianopoli Ottobre 1912: Parole in Libertà",
+      "creator": "Filippo Tommaso Marinetti",
+      "work_date": "1914",
+      "location": "Milan, Edizioni Futuriste di Poesia",
+      "medium_or_edition": "Letterpress book, MoMA 1089.2001",
+      "source_form": "experimental-print",
+      "source_url": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-4.php",
+      "media_url": "https://proa.org/images/exhibition-el-universo-futurista-obras-sala-3-4.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "complete-original",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 540,
+        "height": 320
+      },
+      "inspection_notes": "Exhibition cover view, same edition. Linked source rendition 540 × 320 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "spatial"
+          ],
+          "observation": "The warm cover repeats the rising display type, horizontal dateline and descending letter groups seen on MoMA’s copy. The same cover design counts once."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "Fundación Proa hosts the exhibition image of an item from Mart. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://proa.org/eng/exhibition-el-universo-futurista-obras-sala-3-4.php",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false,
+      "duplicate_of": "fut-zang-view"
+    },
+    {
+      "record_id": "fut-depero-foldout",
+      "artifact_id": "fut-depero",
+      "title": "Depero Futurista",
+      "creator": "Fortunato Depero",
+      "work_date": "1927",
+      "location": "Milan, Dinamo-Azari",
+      "medium_or_edition": "Digital photograph of a 1927 edition opening in the facsimile project",
+      "source_form": "experimental-print",
+      "source_url": "https://www.boltedbook.com/page-by-page/",
+      "media_url": "https://www.boltedbook.com/wp-content/uploads/2016/08/Depero-Bolted-Book-021.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1125
+      },
+      "inspection_notes": "Digitized foldout opening, Depero glorificato da Marinetti. Linked source rendition 2000 × 1500 px.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "One large upright title reads over three foldout panels while the prose stays in columns. The nearly orthogonal opening is a useful exception to the oblique cover."
+        }
+      ],
+      "handling": "Link and describe only. No publication display, crop, download or production reuse cleared for this study.",
+      "reproduction_credit": "The Bolted Book facsimile project hosts the photographed opening. Photographer and image-specific terms are unconfirmed.",
+      "rights_source": "https://www.boltedbook.com/page-by-page/",
+      "rights_checked_at": "2026-12-08",
+      "downloaded": false,
+      "generated": false,
+      "duplicate_of": "fut-depero-view"
+    },
+    {
+      "record_id": "fut-painters-loc-lead",
+      "artifact_id": "fut-painters",
+      "title": "Manifesto of the Futurist Painters, period copy",
+      "creator": "Umberto Boccioni, Carlo Carrà, Luigi Russolo, Giacomo Balla and Gino Severini",
+      "source_url": "https://www.loc.gov/resource/gdcwdl.wdl_20025/",
+      "media_url": "https://www.loc.gov/resource/gdcwdl.wdl_20025/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "observations": [],
+      "inspection_notes": "The Library of Congress item provided context, while its separate image route returned 403. The Caruso view supplies the audited inspection.",
+      "handling": "Context link only.",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-lacerba-lead",
+      "artifact_id": "fut-lacerba",
+      "title": "I manifesti del futurismo",
+      "creator": "Filippo Tommaso Marinetti and others",
+      "source_url": "https://digit.biblio.polito.it/4267/",
+      "media_url": "https://digit.biblio.polito.it/4267/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "observations": [],
+      "inspection_notes": "The catalog and index were accessible, while the linked 182 MB PDF did not open for page inspection.",
+      "handling": "Context link only.",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-workshop-lead",
+      "artifact_id": "fut-workshop",
+      "title": "Workshop",
+      "creator": "Wyndham Lewis",
+      "source_url": "https://www.tate.org.uk/art/artworks/lewis-the-workshop-t01931",
+      "media_url": "https://www.tate.org.uk/art/artworks/lewis-the-workshop-t01931",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "observations": [],
+      "inspection_notes": "The Tate image route was unavailable. The Courtauld technical study provides documented neighbor context only.",
+      "handling": "Context link only.",
+      "downloaded": false,
+      "generated": false
+    },
+    {
+      "record_id": "fut-blast-lead",
+      "artifact_id": "fut-blast",
+      "title": "BLAST, no. 1",
+      "creator": "Wyndham Lewis, editor",
+      "source_url": "https://modjourn.org/journal/blast/",
+      "media_url": "https://modjourn.org/journal/blast/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "observations": [],
+      "inspection_notes": "The Modernist Journals Project issue record and the Met’s description were available. The direct Brown cover image route did not yield a usable larger view.",
+      "handling": "Context link only.",
+      "downloaded": false,
+      "generated": false
+    }
+  ]
+}

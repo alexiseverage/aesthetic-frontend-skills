@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight paths · Italian Futurism application study</title>
+<style>
+  :root {
+    color-scheme: light;
+    color: #151c19;
+    background: #f1ede0;
+    font: 100%/1.5 system-ui, sans-serif;
+  }
+  body { margin: 0; }
+  main { box-sizing: border-box; max-inline-size: 65rem; margin: auto; padding: clamp(1rem, 5vw, 4rem); }
+  h1, h2, legend { line-height: 1.12; }
+  h1 { margin: 0 0 0.75rem; font: 700 clamp(2rem, 6vw, 4rem)/1 Georgia, serif; }
+  h2 { margin-block: 1.5rem 0.4rem; font-size: 1.25rem; }
+  p { max-inline-size: 66ch; }
+  fieldset { min-inline-size: 0; margin: 1.5rem 0 0; padding: 0; border: 0; }
+  legend { padding: 0; font-weight: 700; }
+  label {
+    display: flex;
+    gap: 0.45rem;
+    align-items: baseline;
+    min-block-size: 2.75rem;
+    box-sizing: border-box;
+    padding: 0.45rem 0.4rem;
+    border-block-end: 1px solid #8e998f;
+  }
+  label:has(:checked) { background: #d9e4d8; }
+  label:focus-within { outline: 3px solid #273eaa; outline-offset: -3px; }
+  label span { overflow-wrap: anywhere; }
+  input { accent-color: #285a4a; flex: none; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(1rem, 4vw, 3rem); }
+  .illustration {
+    position: relative;
+    box-sizing: border-box;
+    overflow: hidden;
+    inline-size: 100%;
+    min-block-size: 10rem;
+    aspect-ratio: 4 / 3;
+    align-self: center;
+    border: 1px solid #151c19;
+    background: #e6e4d7;
+  }
+  .illustration span {
+    position: absolute;
+    box-sizing: border-box;
+    inset: 20% auto auto var(--position);
+    inline-size: 38%;
+    block-size: 68%;
+    border: 0.25rem solid #285a4a;
+    border-inline-end-color: transparent;
+    border-block-end-color: transparent;
+    border-radius: 45% 58% 30% 80%;
+    transform: rotate(24deg) scale(var(--size));
+  }
+  .illustration span:nth-child(even) { border-color: #8d3e22 transparent transparent #8d3e22; }
+  main:has(#climb:checked) .illustration span {
+    inset-block-start: var(--rise);
+    transform: rotate(59deg) scale(var(--size));
+  }
+  .illustration span:nth-child(1) { --position: 2%; --rise: 46%; --size: 0.55; }
+  .illustration span:nth-child(2) { --position: 13%; --rise: 37%; --size: 0.64; }
+  .illustration span:nth-child(3) { --position: 26%; --rise: 27%; --size: 0.76; }
+  .illustration span:nth-child(4) { --position: 41%; --rise: 17%; --size: 0.90; }
+  .illustration span:nth-child(5) { --position: 57%; --rise: 5%; --size: 1.03; }
+  .neighbor .illustration span {
+    inset-block-start: 20%;
+    border-radius: 0;
+    border: 0;
+    background: #285a4a;
+    clip-path: polygon(0 14%, 55% 14%, 55% 0, 100% 0, 100% 32%, 52% 32%, 52% 100%, 0 100%);
+    transform: translateY(var(--rise)) rotate(-28deg);
+  }
+  .neighbor .illustration span:nth-child(even) { background: #8d3e22; }
+  main.neighbor:has(#climb:checked) .illustration span { inset-block-start: 13%; transform: translateY(var(--rise)) rotate(-18deg); }
+  @media (min-width: 46rem) {
+    .layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+  }
+</style>
+<main>
+  <h1>Flight paths</h1>
+  <p>Compare two ways a bird changes direction through air.</p>
+  <div class="layout">
+    <div>
+      <fieldset>
+        <legend>Choose a flight path</legend>
+        <label>
+          <input id="turn" name="path" type="radio" checked>
+          <span>Low turn alongside the meadow</span>
+        </label>
+        <label>
+          <input id="climb" name="path" type="radio">
+          <span>Upward turn beyond the sheltered woodland observation platform</span>
+        </label>
+      </fieldset>
+      <h2>Direction</h2>
+      <p id="direction" role="status">The bird stays low and bends the path sideways.</p>
+    </div>
+    <div class="illustration" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+</main>
+<script>
+  const main = document.querySelector("main");
+  const direction = document.querySelector("#direction");
+  const climb = document.querySelector("#climb");
+  main.classList.toggle("neighbor", new URLSearchParams(location.search).get("study") === "neighbor");
+  main.addEventListener("change", () => {
+    direction.textContent = climb.checked
+      ? "The bird rises and bends the path toward the canopy."
+      : "The bird stays low and bends the path sideways.";
+  });
+</script>
+</html>

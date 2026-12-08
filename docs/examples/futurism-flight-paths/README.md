@@ -1,0 +1,17 @@
+# Flight-path comparison
+
+Open the [local comparison](index.html) to choose a meadow-height turn or an upward turn in a fictional field guide. The task is to identify which direction the bird takes, including at phone width with enlarged type. The drawings are original, with no historical images or sound. Append `?study=neighbor` to the same local file address to see the British Vorticism comparison with the same controls, text and colors.
+
+## Installed guidance and construction
+
+Read the [Italian Futurism entry](../../../skills/aesthetic-literacy/aesthetics/futurism.md) from the installed literacy skill. Keep the relation from *Swifts* in view. The wing-like marks repeat along bending paths at different scales, while some upright forms remain readable. Benedetta’s *Velocità di motoscafo* also puts the work into the trail through the surroundings. In the new drawing the low turn repeats contours laterally. The high turn raises the sequence while the shapes grow along the direction of travel. The visible crop belongs to the illustration. The radio choices and selected direction stay in a bounded upright text field. A failure is a change of label that leaves an identical art trajectory or a trace that sweeps across the controls. [Research profile](../../../knowledge/aesthetics/futurism.md)
+
+The alternative uses overlapping angular planes of equal scale. This is an original application of the interlocking structure attributed to Wyndham Lewis’s *Workshop* in the Courtauld study. Both directions share a palette and affordances. The changing contours in the Futurist treatment show a sequence, while the angular comparison gives the eye an interlocking block with two orientations. The comparison concerns these particular designs. [Courtauld study, fig. 8](https://assets.courtauld.ac.uk/wp-content/uploads/2020/07/03104012/July2020_Final-Report_Chipkin_Kohn.pdf#page=36)
+
+## Design verification
+
+The same author built and reviewed a controlled comparison in Chrome on December 8, 2026. With each treatment at 960 px, Tab focused the selected radio and arrow keys changed the choice in both directions. The new text settled immediately and its start stayed at the same vertical position. The browser checks confirmed different illustration transforms for the two choices. At 320 px with 200% text and reduced-motion emulation, the initial illustration overflowed to a 461 px scroll width. Sizing the illustration to its grid cell fixed it. The final check measured a 320 px document scroll width in both treatments, with the whole long name visible, zero active animations and the same keyboard behavior. Hiding the illustration still let the same keys select and read both directions. This was a scripted keyboard and layout test plus visual review, with no observed screen-reader session.
+
+Both treatments solved the basic selection task. The Futurist view helps a reader follow the change of trajectory without needing a racing palette, a machine image or an animated wipe. The neighbor version can show an angular change, but the repeated outlines are easier to follow as positions along a path. That finding is an editorial judgment about the two renders. It has no independent reviewer or user preference data.
+
+The trace sizes, CSS transforms, paper-tone background and instant updates are application values. The consulted still sources do not establish timings, animation tools or interface behavior. The original illustration provides no historical evidence.

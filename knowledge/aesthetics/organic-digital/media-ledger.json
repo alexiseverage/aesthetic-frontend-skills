@@ -1,0 +1,1791 @@
+{
+  "media": [
+    {
+      "record_id": "new-nature-poster",
+      "artifact_id": "os11",
+      "title": "Cohere · New Nature",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/cohere",
+      "media_url": "https://pentagram-production.imgix.net/4562c586-3344-4eb1-9c5f-be86c1e94826/CohereMainCase-Website-03.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2400&w=2000&s=0767ded7c2f8883e2b86906dd23c6028",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 2000,
+        "height": 1250
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "type",
+            "spatial"
+          ],
+          "observation": "Rounded cell-like volumes with orange-green and pink-violet shading meet at clipped edges. White split-stroke title crosses the forms and the pale lilac field. Inspect the gap between the pink and orange shapes and the word NATURE."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "d7ebd4cd94f7bb0df7f40cdd8851be4319f39a64e04488363bf70b7f3858225c"
+    },
+    {
+      "record_id": "cohere-lettering-tool",
+      "artifact_id": "os11",
+      "title": "Cohere · New Nature",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/cohere",
+      "media_url": "https://pentagram-production.imgix.net/1d9bdc7c-9250-42ef-b839-87468a705ba0/CohereMainCase-Website-06.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1200&w=1920&s=58533ab16b1d11f3329bb05f04108e40",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1920,
+        "height": 1200
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "spatial"
+          ],
+          "observation": "Gray and cream interface specimen isolates cut-stroke letters above three labeled slider controls. The orange, blue and lavender accents are small and the neutral control bases remain rectilinear. A static mockup."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "new-nature-poster",
+      "sha256": "5203fdde20942cb9e07c02e72ce0152dadf05ff4d3e89ef0e7e5b9323df078b7"
+    },
+    {
+      "record_id": "serif-four-lockups",
+      "artifact_id": "os03",
+      "title": "Serif",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/serif",
+      "media_url": "https://pentagram-production.imgix.net/fbee9f12-9d7c-400d-aa12-fe33bc8fb94f/03_SRF_Serif_CaseStudy_Logo4Up.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080&w=1920&s=a50817346394845c351ff1c0eca7e34f",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "palette"
+          ],
+          "observation": "The lower-left monochrome specimen crops an outgrown white serif wordmark at the plate. In the upper right a black counter-like form flows past the lettering edge. The four samples share the identity, including cyan, green and peach-violet fields."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "18b27ef8c88587a4d511fbd5b110e348459dc84d1935d39a04d48f4d6c14288c"
+    },
+    {
+      "record_id": "serif-type-and-positioning",
+      "artifact_id": "os03",
+      "title": "Serif",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/serif",
+      "media_url": "https://pentagram-production.imgix.net/3c7b4718-c923-4155-ac05-4ebae3404099/04_SRF_Serif_CaseStudy_TypeVenn_1copy.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C4320%2C2160&w=2000&s=ca6a0a1c430f072fba45fc6ceb6fef36",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 2000,
+        "height": 1000
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The left black-on-white typeset brand statement uses a small upright and italic contrast. The right plate gives the clean serif mark its own white center, with orange, violet and white irregular outlines against black."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "serif-four-lockups",
+      "sha256": "a3221025cfa16e4711c94492fbc5239f2b7f9b08aaaa08b8c06cbb45e5dba5f9"
+    },
+    {
+      "record_id": "outpost-website-comp",
+      "artifact_id": "od03",
+      "title": "Outpost",
+      "creator": "Pentagram / Matt Willey team",
+      "source_url": "https://www.pentagram.com/work/outpost",
+      "media_url": "https://pentagram-production.imgix.net/731bf18b-2b24-49c5-9121-ecdd4d62b398/MW_Outpost_02.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C6250%2C3515&w=2000&s=3c896536d146e2601d5987e7eee55588",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 2000,
+        "height": 1125
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "A warm orange lobe curls around the image area of the desktop header. The white title spans the hero; the vertical Outpost mark and top navigation stay on straight type anchors."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "880ebaf5285b14eedde4e56eb7dd7c587f55f53eb97fad0dbd1b14ba871e2514"
+    },
+    {
+      "record_id": "outpost-campaign-comp",
+      "artifact_id": "od03",
+      "title": "Outpost",
+      "creator": "Pentagram / Matt Willey team",
+      "source_url": "https://www.pentagram.com/work/outpost",
+      "media_url": "https://pentagram-production.imgix.net/5696a248-f4df-4836-a313-ce6517ce3603/MW_Outpost_03.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=2000&s=77f49cc884f8f9d4e804cfb5c7fcfcfa",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 2000,
+        "height": 1125
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "The blue and turquoise billboard changes color and proportion while retaining deep inlets and offset blocks around a readable central title. The white wordmark remains on the left spine."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "outpost-website-comp",
+      "sha256": "d7e1314bea9dd59f25c477bd54a4ccb156b3b02dd06e0c1c87692c2b2d77180b"
+    },
+    {
+      "record_id": "garden-orchard-piece",
+      "artifact_id": "os17",
+      "title": "Garden Museum",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/garden-museum",
+      "media_url": "https://pentagram-production.imgix.net/17545aa2-e6da-400f-a66d-3be460c0658e/jhplp_03_gardenmuseum.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=%2C%2C%2C&w=2000&s=96f56665c9571d5a128da3c6449d0efe",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 2000,
+        "height": 1500
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "Recognizable painted leaves and blossom cross the narrow type on a centered white event card inside a solid orange presentation field. This application tests the illustration boundary. The earlier cover-board media was unavailable at the attempted higher resolution."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "7012749da1a507bcfa3f86adb45beb730d2329d2ecc59a149ed84b60e59d0459"
+    },
+    {
+      "record_id": "oi-myoi-billboard",
+      "artifact_id": "on01",
+      "title": "Oi · Dynamic Logo for Brazilian Communication Brand",
+      "creator": "Wolff Olins and onformative",
+      "source_url": "https://backend.onformative.com/work/oi",
+      "media_url": "https://backend.onformative.com/assets/work/Oi-hero-smaller8_header.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type"
+          ],
+          "observation": "A continuous, asymmetrical green-to-cyan silhouette around a compact white oi mark interrupts the billboard photo. Fixed type lies to the left. The still can establish the location and contour but no sound response."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "7e05f39f4292417e59dbbc6524c3d5b58caf0bec0affbefc633f58827b9aea1d"
+    },
+    {
+      "record_id": "sezwe-homepage-specimen",
+      "artifact_id": "on03",
+      "title": "Sezwe",
+      "creator": "Polybox Studio",
+      "source_url": "https://polybox.studio/case-studies/sezwe-branding-webflow",
+      "media_url": "https://cdn.prod.website-files.com/67f675864ac9cf2cb6eb74e7/681b43303f6a7c440372e760_aba1269654108c7b56d45c4326922716_sezwe-website-desktop-mockup.webp",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1475,
+        "height": 4096
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Complete tall desktop comp, with separate detail inspection from navigation through the editorial bands. Opposing blush/red boundaries flank the phone and insistently tall black headline. The next white bands use straight column alignment, with a red gradient quote panel as a secondary accent."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "15439e1ea6df00ec06f3fe0965189f953ed243880f3f84f649212605f0317cc0"
+    },
+    {
+      "record_id": "form-bio-cover",
+      "artifact_id": "on04",
+      "title": "Form Bio",
+      "creator": "Maven Creative",
+      "source_url": "https://www.mavencreative.com/work/form-bio",
+      "media_url": "https://cdn.prod.website-files.com/651ace4e0ac110769171e80d/656655802470854fb6887de9_Cover.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 4000,
+        "height": 2595
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "texture",
+            "palette"
+          ],
+          "observation": "The liquid join between the two Os is concentrated inside the acid-green upper-case wordmark. A gray annular volume and grain-dark surround give it an almost microscopic setting. Useful compact-mark exception to hero-scale fields."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "37f3d43d99470e5d6ae2ac993f47f66383fd5d518621241362d83eea8e4be313"
+    },
+    {
+      "record_id": "musgu-cell-panel",
+      "artifact_id": "om01",
+      "title": "Musgu",
+      "creator": "Yanly Erh",
+      "source_url": "https://yanlyerh.com/projects/musgu",
+      "media_url": "https://yanlyerh.com/images/projects/musgu/01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1200,
+        "height": 1502
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "palette",
+            "type"
+          ],
+          "observation": "Yellow-green irregular cells with dark seams fill the entire panel beneath a broad black capital wordmark. The all-over pattern does not create a distinct frame or reading lane."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "c299186b5f08d53c49ceebc900076688591dd465ddd75c28e2362816bf969aea"
+    },
+    {
+      "record_id": "imago-skeletal-mark",
+      "artifact_id": "ox01",
+      "title": "Project Imago",
+      "creator": "Tom Tan",
+      "source_url": "https://www.tomtan.net/projects/non-binary",
+      "media_url": "https://cdn.prod.website-files.com/6528ad92361caf2da1d395ee/6528b5ef9bff87e769c89b02_Frame%202.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 2100,
+        "height": 1125
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "texture"
+          ],
+          "observation": "A white symmetrical, insect-like emblem and a high-contrast serif name sit left of a grayscale photograph. The biomorphic reference lives in an ornamental accent rather than the page's framing."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "93a26b4f4879ea3d0a6a808235571396895522951f989f9c2d95062dedf1eb9f"
+    },
+    {
+      "record_id": "t1s-poster",
+      "artifact_id": "ot02",
+      "title": "T1S",
+      "creator": "Mason Lin",
+      "source_url": "https://mason-lin.net/T1S-1",
+      "media_url": "https://freight.cargo.site/t/original/i/a3735bff07601fdb5ab95629f7ab99e75f802307509b5ca2c188380ff9666801/T1S_-poster-in-mockup.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1156,
+        "height": 1354
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type"
+          ],
+          "observation": "A blue point-cloud vessel dominates the tall poster inside a bent metal display. Tiny black type forms a compact header and corner labels. Sharp technical pattern and dots are viable biomorphic vocabulary."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "2b8257cec3b3f5fc0a48e46871c0d2f7e9501978764d685880d7a20382ff2161"
+    },
+    {
+      "record_id": "t1s-logo-sequence",
+      "artifact_id": "ot02",
+      "title": "T1S",
+      "creator": "Mason Lin",
+      "source_url": "https://mason-lin.net/T1S-1",
+      "media_url": "https://files.cargocollective.com/c746530/T1S-logo-animation_2.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "type",
+            "texture"
+          ],
+          "observation": "A black monoline mark resolves in stages over a shifting gray point-cloud form. This is a logo film, with no inspection of application behavior."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "t1s-poster",
+      "timestamps": [
+        "00:00.00–00:05.00, eight ordered sampled frames"
+      ],
+      "sha256": "44c132ed74096e0756852be3c1a9f86be0acb94df9d5e34b8a2f5524f97095d7"
+    },
+    {
+      "record_id": "echio-yellow-hoarding",
+      "artifact_id": "on09",
+      "title": "Echio",
+      "creator": "Decimal Studios",
+      "source_url": "https://decimalstudios.com/projects/echio",
+      "media_url": "https://images.prismic.io/decimal-studios/5e2f0d0b-bead-4d47-9b7e-49d61d56eb01_Echio_8.jpg?auto=format%2Ccompress&q=75&fit=max&w=3840",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 3840,
+        "height": 2556
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Hoarding overall and central artwork detail. Large and small circular or stretched photo apertures cut into a saturated yellow mass with irregular dark notches. The black wordmark and short explanatory copy occupy clear yellow space between the apertures."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "9799e765f9279831e1b586aa964c55c1c1d971182923fec7135ce3c754e65e02"
+    },
+    {
+      "record_id": "worldly-ripple-guidelines",
+      "artifact_id": "ob01",
+      "title": "Worldly · Ripple",
+      "creator": "Worldly",
+      "source_url": "https://21312991.fs1.hubspotusercontent-na1.net/hubfs/21312991/Worldly%20Media%20Kit/v1.1_Worldly_Brand_Guidelines_042723.pdf",
+      "media_url": "https://21312991.fs1.hubspotusercontent-na1.net/hubfs/21312991/Worldly%20Media%20Kit/v1.1_Worldly_Brand_Guidelines_042723.pdf#page=27",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 844
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "PDF p.27. Three grayscale wavy forms with finely repeated contours occupy the right of Custom Organic Shapes. The left column gives an edge-bleed prescription and identifies inspiration from tree rings, topographic maps and fingerprints."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "women-deliver-outlines",
+      "artifact_id": "ob02",
+      "title": "Women Deliver 2023",
+      "creator": "Women Deliver",
+      "source_url": "https://womendeliver.org/wp-content/uploads/2022/12/WD2023-Conference_Brandbook-full.pdf",
+      "media_url": "https://womendeliver.org/wp-content/uploads/2022/12/WD2023-Conference_Brandbook-full.pdf#page=16",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 844
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "PDF p.16, printed p.14. Nine asymmetrical closed outlines and a grain sample sit apart from a straight left reading column. The brand account links the forms to growing ideas and co-creation."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "women-deliver-applications",
+      "artifact_id": "ob02",
+      "title": "Women Deliver 2023",
+      "creator": "Women Deliver",
+      "source_url": "https://womendeliver.org/wp-content/uploads/2022/12/WD2023-Conference_Brandbook-full.pdf",
+      "media_url": "https://womendeliver.org/wp-content/uploads/2022/12/WD2023-Conference_Brandbook-full.pdf#page=17",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 844
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "PDF p.17, printed p.15. Offset yellow hairlines recur around opaque green silhouette examples, some carrying a short white message and some enclosing a photo. It is a common form system across distinct content roles."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": false,
+      "duplicate_of": "women-deliver-outlines",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "inizio-case-sheet",
+      "artifact_id": "ob03",
+      "title": "Inizio Medical case-study sheet",
+      "creator": "We Are Amnet",
+      "source_url": "https://www.weareamnet.com/wp-content/uploads/2024/04/Inizio-Case-Study.pdf",
+      "media_url": "https://www.weareamnet.com/wp-content/uploads/2024/04/Inizio-Case-Study.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 844
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial",
+            "type"
+          ],
+          "observation": "PDF p.1. A blue and purple scalloped gradient with faint repeated line texture frames the left-side title and echoes at lower right. Two straight columns of small dark body copy occupy the white field."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "ware-product-collage",
+      "artifact_id": "od-ware",
+      "title": "Ware",
+      "creator": "ORCA Studio",
+      "source_url": "https://www.orca.studio/work/ware-brand-identity",
+      "media_url": "https://cdn.prod.website-files.com/6513e8f13f075373bfd65c69/6a8f06ad9ed5e3414bfe5859_10_WARE_Graphics_ORCA_Studio.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 5040,
+        "height": 2763
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "Full collage and detail showing a broad pink wave on vivid blue behind opaque white product specimens. A settings modal, status rows and a progress strip retain independent straight edges and their own reading surfaces."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "4eec264111e864786eb702779ae6bc81bf951c1eb12afc9f202da55f6713aa57"
+    },
+    {
+      "record_id": "ware-laptop-hero",
+      "artifact_id": "od-ware",
+      "title": "Ware",
+      "creator": "ORCA Studio",
+      "source_url": "https://www.orca.studio/work/ware-brand-identity",
+      "media_url": "https://cdn.prod.website-files.com/6513e8f13f075373bfd65c69/6a8f069383817908ec7b51b8_07_Ware_Website_Mockup_ORCA_Studio.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 7360,
+        "height": 4000
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Device mockup uses motion-like blue diagonal fragments around the frame. The page inside uses a conventional top bar and readable CTA over white. Different application of the same brand."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "ware-product-collage",
+      "sha256": "79d16fa9f674d6233bcaa0910887fa474eb99cf2e10486cfee8a0ba472366678"
+    },
+    {
+      "record_id": "ware-wave-logo-sequence",
+      "artifact_id": "od-ware",
+      "title": "Ware",
+      "creator": "ORCA Studio",
+      "source_url": "https://www.orca.studio/work/ware-brand-identity",
+      "media_url": "https://cdn.prod.website-files.com/6513e8f13f075373bfd65c69/6a8eec9aaf18e9f6fc953ad5_01_Ware_Logo%20Animation_ORCA_Studio.gif",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "type"
+          ],
+          "observation": "A blue stroke starts large on navy, resolves to a wave beside the legible white wordmark, holds and then leaves the frame. Branding playback gives no interface timing."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "ware-product-collage",
+      "timestamps": [
+        "First loop, 00:00.00–00:04.70, eight ordered sampled frames"
+      ],
+      "sha256": "ef82df43643499996a54f18246aab6574f9d585063734bbe3bebc91e6f543e0c"
+    },
+    {
+      "record_id": "cres-print-guidelines",
+      "artifact_id": "od-cres",
+      "title": "CRES · Visual Identity Guidelines",
+      "creator": "Holywell Press",
+      "source_url": "https://holywellpress.com/work/branding-design-cres",
+      "media_url": "https://holywellpress.com/portals/holywell/cres/CRES-Branding-Guidelines.jpg?ver=sqAHLghrqacrCyaXKz2IDw%3d%3d",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1800,
+        "height": 1200
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "The slim cover has a small egg-like lockup and a large edge bleed. Interior type specimens and palette labels are on white. The four constituent silhouettes also appear as separate color-role chips."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "cd7de16128113de55e9de812e622d5dd8631c710baabe24ad8802da10b4086a0"
+    },
+    {
+      "record_id": "cres-overlap-mark",
+      "artifact_id": "od-cres",
+      "title": "CRES · Visual Identity Guidelines",
+      "creator": "Holywell Press",
+      "source_url": "https://holywellpress.com/work/branding-design-cres",
+      "media_url": "https://holywellpress.com/portals/holywell/cres/CRES-Branding-Blob.jpg?ver=5NrBtdhty7-sj3MOlaWIdQ%3d%3d",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1800,
+        "height": 1200
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "texture"
+          ],
+          "observation": "Flat amber, green, cyan and magenta forms overlap with solid intermediate colors. Full image on white, where the composite edges are easy to follow."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "cres-print-guidelines",
+      "sha256": "ba29417b429f7a8675110419653a42497ee285f6d4d5613e8ae7541badc9e8e9"
+    },
+    {
+      "record_id": "maiz-restaurant-hero",
+      "artifact_id": "od-maiz",
+      "title": "MAIZ website concept",
+      "creator": "Studio Clem",
+      "source_url": "https://www.studioclem.co/work/maiz",
+      "media_url": "https://www.studioclem.co/projects/maiz-v2.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type"
+          ],
+          "observation": "Four heavy slab-style title lines dominate a cream hero framed by pale bean-like shapes and food icons. Solid terra-cotta and navy labels retain a different job from the organic framing."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "6ef4fa735266e986c56a2ebac05743b951b9716d87a267ca697c14fbea866c1c"
+    },
+    {
+      "record_id": "parmalat-desktop-comp",
+      "artifact_id": "od-parmalat",
+      "title": "Parmalat website design system",
+      "creator": "Giuseppe De Pascale",
+      "source_url": "https://www.giuseppedepascale.com/cases/parmalat",
+      "media_url": "https://cdn.prod.website-files.com/654bc2e76837e19d25bdff6f/6615522ec72e513d9f0b42b6_parmalat_screens.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 5600,
+        "height": 4200
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "At the upper left, a yellow lobe and utensil motifs frame the Panna section heading from the side. The ingredient filters and actions stay in short, aligned columns below. Multiple pages share the content grammar."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "2f92402964f73dbf9ad65073ed7424f2470e7f2613385cd257ad0567275f1f10"
+    },
+    {
+      "record_id": "parmalat-mobile-navigation",
+      "artifact_id": "od-parmalat",
+      "title": "Parmalat website design system",
+      "creator": "Giuseppe De Pascale",
+      "source_url": "https://www.giuseppedepascale.com/cases/parmalat",
+      "media_url": "https://cdn.prod.website-files.com/654bc2e76837e19d25bdff47/661709e6b3803c82c98b5a63_parmalat-navigation-transcode.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 962,
+        "height": 720
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "type"
+          ],
+          "observation": "The two recorded mobile layouts switch from a branded hero to orderly menus or search rows. Yellow and orange accents persist as the viewport's available reading space changes."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "parmalat-desktop-comp",
+      "timestamps": [
+        "00:00–00:36, ten ordered sampled frames"
+      ],
+      "sha256": "360106a795c9380e7b596fe71ef7c035be2706b7591200f51fa8f10c6de7ca67"
+    },
+    {
+      "record_id": "nybg-campaign-hoarding",
+      "artifact_id": "od-nybg",
+      "title": "New York Botanical Garden · Nature or Nowhere",
+      "creator": "Wolff Olins",
+      "source_url": "https://wolffolins.com/work/nybg",
+      "media_url": "https://images.ctfassets.net/4rnblstkg79m/6myWGS2GjdyrlP4MS7sgOg/b8c8effe1f580f1fca2807f0ab7de28d/NYBG_CaseStudy_05.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 3000,
+        "height": 2000
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial",
+            "type"
+          ],
+          "observation": "Black slabby display text occupies the orange/pink left. Branching curved outlines collect magenta and violet fields to the right. Small addresses and program information stay at the periphery on measured text anchors."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "f98292379288f10f4b02d7ab313136ca8ab1a75833fa6d1142624894f88cc0e0"
+    },
+    {
+      "record_id": "zule-sketch-development",
+      "artifact_id": "od-zule",
+      "title": "Studio Zule",
+      "creator": "Brianna Heredia",
+      "source_url": "https://attachments.are.na/27998167/1e57a31e669dae926ddd07b90145bb7b.pdf?1715182634=",
+      "media_url": "https://attachments.are.na/27998167/1e57a31e669dae926ddd07b90145bb7b.pdf?1715182634=#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 844
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "PDF p.4, full page. The Z carries a small constellation of organic marks in the chosen lockup. Heredia describes pebble, feather and crown associations in the text."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "zule-style-guide",
+      "artifact_id": "od-zule",
+      "title": "Studio Zule",
+      "creator": "Brianna Heredia",
+      "source_url": "https://attachments.are.na/27998167/1e57a31e669dae926ddd07b90145bb7b.pdf?1715182634=",
+      "media_url": "https://attachments.are.na/27998167/1e57a31e669dae926ddd07b90145bb7b.pdf?1715182634=#page=5",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 844
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "PDF p.5, full page. Peach, aqua and dark green pebble silhouettes reappear as patterned margins and as short message containers in the mockup. Longer text retains white columns."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": false,
+      "duplicate_of": "zule-sketch-development",
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "jungle-van-wrap",
+      "artifact_id": "od-jungle",
+      "title": "Jungle · Fit for Change",
+      "creator": "EDNA",
+      "source_url": "https://edna.studio/case-studies/jungle-fit-for-change",
+      "media_url": "https://cdn.sanity.io/images/okfgu8nn/production/d02b5efa313c57d0631f1b5581d1183487c056c7-1440x810.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1440,
+        "height": 810
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type"
+          ],
+          "observation": "Acid-yellow soft cells with continuous white gaps carry a dark oversized wordmark across the van. The outline system survives crossing door seams."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "479cf53022290f34cd115cf65fa440e88425f83d59c602530793d04577bfa6d7"
+    },
+    {
+      "record_id": "jungle-news-screen",
+      "artifact_id": "od-jungle",
+      "title": "Jungle · Fit for Change",
+      "creator": "EDNA",
+      "source_url": "https://edna.studio/case-studies/jungle-fit-for-change",
+      "media_url": "https://cdn.sanity.io/images/okfgu8nn/production/5dda60fcd66f142a8b17f614e2388379e4e70135-1440x810.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1440,
+        "height": 810
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A laptop news grid retains the yellow family in its header but leaves article images and card titles on contained panels. The vehicle's cell pattern is absent in this screen view."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "jungle-van-wrap",
+      "sha256": "624cfa26b16734c7e7af87e2eac60e030283724c36b29a6d417a3680228725fd"
+    },
+    {
+      "record_id": "studio3a-horizon-print",
+      "artifact_id": "od-studio3a",
+      "title": "Studio 3a",
+      "creator": "Strawberry Brand Studio",
+      "source_url": "https://www.strawberrystudio.co/case/studio-3a",
+      "media_url": "https://cdn.prod.website-files.com/62966424a803c05fd90cff87/62c7497d217b731753c7c5ca_Studio3A_branding_Design_Strawberry_Brand_Studio_2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1000
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "palette",
+            "spatial"
+          ],
+          "observation": "Warm pink layered bands crest behind a small white letterpress-looking name. Correspondence on the adjoining piece has ample open white margin. The print technique cannot be determined from the photograph."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "96e55bb9686d131bc87dd2521cb8bbd2924d0e0b0ac6d60d5f0645264967b638"
+    },
+    {
+      "record_id": "studio3a-green-print",
+      "artifact_id": "od-studio3a",
+      "title": "Studio 3a",
+      "creator": "Strawberry Brand Studio",
+      "source_url": "https://www.strawberrystudio.co/case/studio-3a",
+      "media_url": "https://cdn.prod.website-files.com/62966424a803c05fd90cff87/62c74b0b1cd627b767db0efa_Studio3A_branding_Design_Strawberry_Brand_Studio_1.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": {
+        "width": 1500,
+        "height": 1052
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "palette"
+          ],
+          "observation": "The green variant bends the bands into nested off-axis arcs while the mark and descriptor stay at repeatable typographic positions."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "studio3a-horizon-print",
+      "sha256": "68aac53d7991d45a52e4c6c770b885f5686dc9f2dd677d0a64e6e5103b19d60f"
+    },
+    {
+      "record_id": "elva-aperture-cover",
+      "artifact_id": "od-elva",
+      "title": "Elva brand identity",
+      "creator": "Lazarev",
+      "source_url": "https://www.lazarev.agency/cases/ai-brand-identity-design",
+      "media_url": "https://cdn.prod.website-files.com/6a55e1e1ad97bcb01337084f/6a58a9d9953cd68cbe86b092_6a589885ccfc8657017da2e9_69f08d49bdacbf3bbeb08e47_cover_branding_vertical.avif",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1000,
+        "height": 1200
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The small white mark is cut with two elliptical openings over an optical blur image. This mark alone does not determine the surrounding layout."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "e0715fb4f4a8b570d26cbf70d92d56f5cfc9d8ed16307a6e853088976818a589"
+    },
+    {
+      "record_id": "elva-prismatic-reel",
+      "artifact_id": "od-elva",
+      "title": "Elva brand identity",
+      "creator": "Lazarev",
+      "source_url": "https://www.lazarev.agency/cases/ai-brand-identity-design",
+      "media_url": "https://files-support.com/static/la/fc/elvabranding/reel.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "motion",
+            "type"
+          ],
+          "observation": "A moving prismatic lens in the reel distorts readable white text locally and becomes a circular device within a phone. An optical-led hybrid and useful closest-material comparison, without direct inspection of the app."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "elva-aperture-cover",
+      "timestamps": [
+        "00:00–00:40, sampled every 2 seconds"
+      ],
+      "sha256": "42af824f06c46ae3e2d193513844cd990d291cc1fba613c509e80ccb72db9f8b"
+    },
+    {
+      "record_id": "blobtech-logo-grid",
+      "artifact_id": "od-yos",
+      "title": "BlobTech",
+      "creator": "YOS Studio",
+      "source_url": "https://www.yos-studio.com/en/blobtech/",
+      "media_url": "https://www.yos-studio.com/wp-content/uploads/2022/12/system-identyfikacji-wizualnej-poznan-blobtech-ksiega-no.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1080,
+        "height": 1081
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "A modular outlined B sits in a precise alignment grid next to the plain white Polish lockup. Fluid trading name and dark technical form provide a naming counterexample."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "6eedd749a479469b15f9d028d998bcd323737c545fcdb2c47cf02a0ecb98ac56"
+    },
+    {
+      "record_id": "oneplus-wallpaper-array",
+      "artifact_id": "od-oneplus",
+      "title": "OPPO and OnePlus wallpapers",
+      "creator": "onformative",
+      "source_url": "https://onformative.com/work/oppo-oneplus-wallpapers/",
+      "media_url": "https://backend.onformative.com/assets/work/onformative_PhoneWP_Variation.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "texture"
+          ],
+          "observation": "One contact-like composition is itself the published artwork showing a range of finished screens at once. Smooth line families and translucent folds vary color across the grid with no readable interactive controls."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "f2e7dbdad6ed7751a400a42b8f8f4abc17cde5a5978bf441487885133878e35e"
+    },
+    {
+      "record_id": "oneplus-device-preview",
+      "artifact_id": "od-oneplus",
+      "title": "OPPO and OnePlus wallpapers",
+      "creator": "onformative",
+      "source_url": "https://onformative.com/work/oppo-oneplus-wallpapers/",
+      "media_url": "https://backend.onformative.com/assets/work/onformative_WP01.mp4",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Screen previews retain a stable clock and metallic-looking curved layers while the two phone renders slide apart. Product-camera preview rather than a task interaction."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "oneplus-wallpaper-array",
+      "timestamps": [
+        "00:00.00–00:04.75, eight ordered sampled frames"
+      ],
+      "sha256": "6d4a53f3471f0089fdf714142cd82910b75e96a1f219f561ccaf82db40173a8a"
+    },
+    {
+      "record_id": "montblanc-metal-fluid",
+      "artifact_id": "od-montblanc",
+      "title": "Perceptions in Fluid Times",
+      "creator": "onformative",
+      "source_url": "https://onformative.com/work/montblanc-generative-artpiece/",
+      "media_url": "https://backend.onformative.com/assets/work/montblanc_01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Reflective metal-like masses fragment into droplets and reveal fine triangulated structure against light gray. A biomorphic object and conspicuous Y2K-like material hybrid, without an information plane to study."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "91286d69a2b1aad99344189d0ae51c182337267c27b48e881c840009e335984b"
+    },
+    {
+      "record_id": "lia-singlecell-output",
+      "artifact_id": "od-lia-single",
+      "title": "SingleCell",
+      "creator": "LIA",
+      "source_url": "https://www.liaworks.com/archive/singlecell-doublecell/",
+      "media_url": "https://www.liaworks.com/wp-content/uploads/2026/02/singleCell-01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 640,
+        "height": 480
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "White background with dense dot clusters and thin radial strands, constrained by a circular boundary with button strips separate at the edges. Early context for cell-based form online."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "6fa9a6c24d3367691d57aad914b15125b964154d8153a7c1b309270e5327818c"
+    },
+    {
+      "record_id": "lia-doublecell-output",
+      "artifact_id": "od-lia-double",
+      "title": "DoubleCell",
+      "creator": "LIA",
+      "source_url": "https://www.liaworks.com/archive/singlecell-doublecell/",
+      "media_url": "https://www.liaworks.com/wp-content/uploads/2026/02/doubleCell-01.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 800,
+        "height": 600
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Black background with softly merged lobes and tracelike filaments. The intersection holds visible granular density while fixed small controls remain at the margin."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "a8307528d057c8e9713af78f193ed6cab785044d4497e8d61bab56ea80e4a482"
+    },
+    {
+      "record_id": "iso-organic-material-cover",
+      "artifact_id": "od-isomorphic",
+      "title": "Isomorphic Labs",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/isomorphic-labs",
+      "media_url": "https://pentagram-production.imgix.net/44450fe4-d5ab-4668-9d41-14291f5f6ae8/ISO-Guidelines-900.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C7680%2C4320&w=2000&s=635bab34d72e26e4de81a8259a97efe7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 2000,
+        "height": 1125
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "palette"
+          ],
+          "observation": "Full example of synthetic molecular-looking turquoise material, pink loops, and yellow details on a mint field. Illustration is central in this board and shows no information layout."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "0de2f767c432392edf18768b57d8625210cd972de513f73cf77bee5451069b8f"
+    },
+    {
+      "record_id": "secondmind-analytic-symbol",
+      "artifact_id": "od-secondmind",
+      "title": "Secondmind",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/secondmind",
+      "media_url": "https://pentagram-production.imgix.net/9dc9b016-d631-4829-bb20-2c02cd1f5f4c/JHPLP_Secondmind_02_placeholder.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080&w=1920&s=ef214d9f375eb6a480779e12a2017954",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "palette"
+          ],
+          "observation": "The full monochrome frame shows smooth shading around a sharply pointed folded form. A useful case where gradient and mathematics coexist without a soft cellular contour."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "ea2538fa703d6ad40bb977906b0fea8e9c165b8f9f71bd02411c6317d41bbfa1"
+    },
+    {
+      "record_id": "west-image-and-menu",
+      "artifact_id": "od-west",
+      "title": "West 8 website",
+      "creator": "Studio&",
+      "source_url": "https://www.studioand.nl/west8",
+      "media_url": "https://static.wixstatic.com/media/6d8b62_2bc535ceda86431895f54b8f5858a653~mv2.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1280
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A two-column screen pairs a rectangular landscape image with a plain white menu. Natural subject matter can appear without changing the rectilinear reading geometry."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "65d6a4c08c3022a02a07bff78e9944076c1358ae212602cfa36c3e5e417691aa"
+    },
+    {
+      "record_id": "west-project-index",
+      "artifact_id": "od-west",
+      "title": "West 8 website",
+      "creator": "Studio&",
+      "source_url": "https://www.studioand.nl/west8",
+      "media_url": "https://static.wixstatic.com/media/6d8b62_62677f78fc2c4f10ab2cb22d98929ce0~mv2.jpeg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1280
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A second screen uses small aligned landscape rectangles and straight rules below a spare text index, retaining the editorial reading plane."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "west-image-and-menu",
+      "sha256": "55595a9be5c10df6973e1a9d63534a5e2e3109aa5434d9e9beafe521f8e7d99f"
+    },
+    {
+      "record_id": "farm-to-me-mark",
+      "artifact_id": "od-farm",
+      "title": "Farm to Me",
+      "creator": "Creative Circle entry; project team credited there",
+      "source_url": "https://creativecircle.dk/arbejder/farm-to-me-3/",
+      "media_url": "https://creativecircle.dk/wp-content/uploads/2024/02/FTM_CVI-02.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "palette",
+            "shape"
+          ],
+          "observation": "Olive and cream panels show a carefully shaped pale wordmark and a regular circle monogram. A natural palette and gentle type alone do not supply a contour-led treatment."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "9e538a2d1a5ca251170fb29c2e6d92dc8319d3f4176b2324371fa076731218ae"
+    },
+    {
+      "record_id": "erika-time-color-specimen",
+      "artifact_id": "od-erika",
+      "title": "Erika Senft Miller",
+      "creator": "Hello Monday",
+      "source_url": "https://hellomonday.com/work/erika-senft-miller",
+      "media_url": "https://images.ctfassets.net/9uhkiji6mhey/B6n8w7KQ0XyVcJX21TBzT/888f88794350265fdc17ba8ce3e4bd4a/03.jpg?q=85",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1224,
+        "height": 688
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "palette"
+          ],
+          "observation": "Four precisely rectangular color specimens use a dot on or beside a simple line to mark distinct times. Separate warm and cool color pairs respond to day parts while geometry remains editorial."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "9befb73344dae79362035abcd46858f82559b52962940f4dff01606ca377c694"
+    },
+    {
+      "record_id": "cell-space-room-view",
+      "artifact_id": "od-cellspace",
+      "title": "Cell Space",
+      "creator": "reality design lab",
+      "source_url": "https://reality.design/project/cell-space",
+      "media_url": "https://reality.design/media/project-cell-space-gallery-05.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 2560,
+        "height": 1440
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The room-scale documentation shows straight virtual strands across a bare physical room. Biological terms in the title do not place the work in the framing sample."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "0b70d3ae47fe73a0be87e698a0785f0ddf1ea45f795b7847fa314776e1f46528"
+    },
+    {
+      "record_id": "erm-case-binder",
+      "artifact_id": "od-erm",
+      "title": "ERM",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/erm/story",
+      "media_url": "https://pentagram-production.imgix.net/6cf9aee3-74f7-499f-a344-bf4a2a9b77be/ERM_CS_PBlog_09.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C6250%2C3516&w=2000&s=79943cdf7fb0651e428a3d65488bec0d",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 2000,
+        "height": 1125
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "A photographed case binder uses white text columns with an ordered green swatch stack; these are ordinary grids despite a nature-oriented brand."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "69d9c46d31d6dca48df5e2d3fe7f97eefbcd8376aaa382fd005e1913901c98e3"
+    },
+    {
+      "record_id": "erm-site-hero",
+      "artifact_id": "od-erm",
+      "title": "ERM",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/erm/story",
+      "media_url": "https://pentagram-production.imgix.net/6cf9aee3-74f7-499f-a344-bf4a2a9b77be/ERM_CS_PBlog_07_cover.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080&w=1920&s=fe968dc186d218926eb1fd3ce9610509",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Hero comp uses woodland photography, a small radiant green logo and letterspaced serif. The masthead maintains conventional rectangular edges."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "duplicate_of": "erm-case-binder",
+      "sha256": "61e34173a4d6bdbd001b666671d427ff017b559c8855411159ccf5b26d858803"
+    },
+    {
+      "record_id": "sweetgreen-package-view",
+      "artifact_id": "od-sweetgreen",
+      "title": "Sweetgreen",
+      "creator": "COLLINS",
+      "source_url": "https://wearecollins.com/case-studies/sweetgreen/",
+      "media_url": "https://cdn.sanity.io/images/fmzd4n68/production/294143bba0cc4157e6306f3724c9893b2c0de457-960x1200.jpg?w=1200",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 1200,
+        "height": 1500
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "A square paper bag with restrained lettering sits in dense outdoor greenery. Natural connotation comes from real material and setting, with no framing evidence in this view."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "a7ad61da1d7009ca3b41dad907965d3a0abc8ce0168112d1cc6db5004cd5ce91"
+    },
+    {
+      "record_id": "mozilla-family-strip",
+      "artifact_id": "od-mozilla",
+      "title": "Mozilla Labs",
+      "creator": "Upstatement",
+      "source_url": "https://upstatement.com/case-study/mozilla-labs",
+      "media_url": "https://ups-com.transforms.svdcdn.com/production/Case-Study/Mozilla/Group-1321323514.png?w=2400&q=90&auto=format&fit=crop&dm=1747684570&s=04c7cefc597cd0e24c513064078433e7",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": {
+        "width": 2400,
+        "height": 470
+      },
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "Four separate rectangular product cards contain organic, geometric and grayscale motifs beneath distinct marks. A family-level grid and color treatments are clearer than shared shape behavior."
+        }
+      ],
+      "handling": "Attributable studio, artist or brand view. Temporary analytical copy only. Public caption, analysis and links only.",
+      "downloaded": true,
+      "sha256": "28d02202befd7c4cfa8a57263c6f8e6f7b7b1617694cc54767d96605847cf63c"
+    },
+    {
+      "record_id": "outpost-prior-cover",
+      "artifact_id": "od03",
+      "title": "Outpost",
+      "creator": "Pentagram / Matt Willey team",
+      "source_url": "https://www.pentagram.com/work/outpost",
+      "media_url": "https://pentagram-production.imgix.net/cc2e906b-cbbf-4986-b6b5-683dceaa374e/MW_Outpost_01.jpg?w=2400",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "duplicate",
+      "duplicate_of": "outpost-website-comp",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "observations": [],
+      "handling": "Higher-resolution variant failed. The full alternate web and campaign comps were inspected."
+    },
+    {
+      "record_id": "garden-prior-cover",
+      "artifact_id": "os17",
+      "title": "Garden Museum",
+      "creator": "Pentagram",
+      "source_url": "https://www.pentagram.com/work/garden-museum",
+      "media_url": "https://pentagram-production.imgix.net/1cb98f4c-2976-4fb4-abd3-15cd8a39a77e/jhplp_00_gardenmuseum.jpg?w=2400",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "unavailable",
+      "review_status": "duplicate",
+      "duplicate_of": "garden-orchard-piece",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "observations": [],
+      "handling": "Higher-resolution variant failed. The explicit orchard campaign alternate was used as boundary evidence."
+    },
+    {
+      "record_id": "oi-vimeo-attempt",
+      "artifact_id": "on01",
+      "title": "Oi · Dynamic Logo for Brazilian Communication Brand",
+      "creator": "Wolff Olins and onformative",
+      "source_url": "https://backend.onformative.com/work/oi",
+      "media_url": "https://player.vimeo.com/video/161936581",
+      "accessed_at": "2026-12-08",
+      "media_type": "video",
+      "inspection": "unavailable",
+      "review_status": "duplicate",
+      "duplicate_of": "oi-myoi-billboard",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "observations": [],
+      "handling": "The public creator case provides a player, but this audit did not inspect its playback. The cited shape and behavior come from the billboard and creator account respectively."
+    }
+  ]
+}
