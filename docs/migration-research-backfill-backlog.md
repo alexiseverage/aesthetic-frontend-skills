@@ -1,4 +1,9 @@
-# Migration and Research Backfill Backlog
+# Migration and research backfill archive
+
+The 2026-07-15 audit found 122 full dictionary entries and 67 research profiles. The team completed the backfill of all 55 missing profiles in the [first migration](https://github.com/alexiseverage/aesthetic-frontend-skills/commit/77baeda3a94ef47e33055301275d8d39c33b1071) and the [remaining entries](https://github.com/alexiseverage/aesthetic-frontend-skills/commit/df88875f690ba9158cf7684d5bb9fb31020dbcc2). See the [public manifest](../skills/aesthetic-literacy/references/aesthetic-manifest.json) for current catalog counts.
+
+<details>
+<summary>Original July 15 audit and proposed work, retained for migration history</summary>
 
 Goal: turn the warning-mode audit output and the Storybook Gothic pilot into a future Kanban backlog for migrating aesthetic dictionary entries to the target canonical-entry model.
 
@@ -249,3 +254,5 @@ Recommended P0 research batches:
 - Do not copy machine-local paths into docs, commits, PR bodies, or public artifacts.
 - Keep source claims in research profiles/logs; keep canonical dictionary entries concise and source-grounded.
 - If a batch uncovers contradictory or insufficient evidence, stop that slug and create or block on a researcher card instead of inventing content.
+
+</details>
