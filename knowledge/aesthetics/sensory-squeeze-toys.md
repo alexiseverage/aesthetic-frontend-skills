@@ -81,6 +81,12 @@ The [maker describes Nice Cube’s different resistance to fast and slow squeezi
 
 A designer can use a raised, filled form as an adjustable input. As its value increases, the face can lower while the outer lip widens. Keeping the value beside the moving part gives a keyboard user the same information. Changing hue alone would discard the most useful relationship in the sources. This is an interface proposal and has no historical timing claim.
 
+### NeeDoh retail graphics
+
+On [Schylling’s brand page](https://schylling.com/brand/needoh/), the [small brand mark](https://schylling.com/wp-content/uploads/2023/08/brand-needoh-image-23.jpg) fits two close rows inside one dark contour. The upper letters are hot pink and the lower letters orange. Their waists pinch inward and their terminals turn outward. The [wide campaign banner](https://schylling.com/wp-content/uploads/2024/02/brand-enhanced-ND-banner-24.jpg) uses a different hierarchy on the same black ground. Yellow display lettering occupies the middle, white copy sits below, and isolated green, pink and blue squeezes occupy the edges.
+
+The [Nice Cube carton](https://schylling.com/wp-content/uploads/2023/07/NCBND-NeeDoh-Nice-Cube-Pkg-3QR-Blue-web.jpg) gives the cyan material most of the lower face. A narrow black rail over the window repeats the name from the upright header. S20 frames a pink square with black pillars and white bubble letters. S07 curves small white words around a heart-shaped aperture. S10 uses a row of three round openings beneath a striped carrying tab. Across these packages the printed surround keeps its outline while the exposed sample supplies the volume. This is strong evidence for a NeeDoh packaging treatment. Speks’ S31–S34 support other graphic settings for the broader family.
+
 ## Connections
 
 - **Gummy / Jelly Design** can derive its look from rigid glass or resin with optical depth. Opaque pig and tufted designs here retain identity through how form yields.
@@ -92,4 +98,6 @@ A designer can use a raised, filled form as an adjustable input. As its value in
 ### 2026-12-07
 
 Established the distinction between apparent softness and visible contact, using 34 direct examples and a separate globe comparison. The entry proposes reversible changes to the working surface and fixed text for the resulting state.
+
+Compared the maker’s brand mark and website banner with four previously inspected cartons. The two pieces of brand artwork supplement the printed-graphics observations and are excluded from the count of squeeze-toy examples.
 

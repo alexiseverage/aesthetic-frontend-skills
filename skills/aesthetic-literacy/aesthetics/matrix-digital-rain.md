@@ -21,7 +21,7 @@ The machine sees a room as a field of symbols. In *The Matrix* (1999), its title
 
 **Palette**: Work outward from black through dim green, a clear green body, and a few near-white lights. A single hot cell stands out against a long dim run. Violet and ice-blue interpretations keep the same value structure.
 
-**Type**: Stack narrow glyphs in equal-width vertical lanes. Leave meaningful language horizontal, with enough room for an intact name and its value. A clear serif title can cross a dark break in the field.
+**Type**: Stack narrow glyphs in equal-width vertical lanes. Leave meaningful language horizontal, with enough room for an intact name and its value. A receiver can carry the square cells of its display into a large raster headline. A title card can instead set a clear serif across a dark break in the field.
 
 **Texture**: Vary the number of live cells before adding any bloom. Blank cells, sharp stems and the occasional softened tip read at card size. A dense halo around every mark erases the differences in exposure.
 
@@ -65,7 +65,7 @@ Use a nearly black working surface such as `#04110b`, dim lanes in `#386746`, a 
 
 ## Typography / Fonts
 
-Use tabular monospaced numerals for frequencies and times. Thin rules and small capitals can label instruments when they remain readable at the target width. A high-contrast serif used sparingly gives the human-readable title a different scale from the symbols. Draw an original abstract mark set or use neutral punctuation for noise.
+For a raster headline, draw broad square stems and leave the openings in A, G and R clear. A few stationary pixels can lift from the top edge of a large letter while its baseline stays solid. Set instructions and controls in a plain face, with tabular monospaced numerals for frequencies and times. Keep these smaller readings intact at phone width. For a title-card composition, a high-contrast serif can distinguish the title from the surrounding signal. Draw an original abstract mark set or use neutral punctuation for noise.
 
 ## Cultural / Ethical Notes
 

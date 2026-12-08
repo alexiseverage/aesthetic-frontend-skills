@@ -70,6 +70,12 @@ The assembler continually compares a loose part with a known structure. For a di
 
 The [manufacturer's account of instruction production](https://www.lego.com/en-us/history/articles/d-lego-building-instructions-through-time) describes its emphasis on color separability and changes in drafting tools. The [stud-and-tube history](https://www.lego.com/en-us/history/articles/d-the-stud-and-tube-principle) documents clutch as a physical design problem. [System in Play](https://www.lego.com/en-us/history/articles/lego-system-in-play) supplies the manufacturer's account of compatibility. These sources establish context. They do not establish that every era used the sampled visual conventions.
 
+### From construction geometry to a control
+
+In the [house instructions, page 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/11005_X_House.pdf#page=9) the green base exposes rows of cylinders. The brown crosspiece covers the studs directly beneath it, and its ends sit flush with the uprights. In the [camera instructions, page 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/10698_X_Camera.pdf#page=5) the black wall breaks into separate courses. Fine light rims describe the cylinder tops while the faces retain enough uninterrupted dark area to read as single pieces.
+
+The [manufacturer’s element comparison](https://www.lego.com/en-gb/service/help-topics/article/comparing-lego-bricks-plates-and-duplo-bricks) describes three plates stacking to one brick height. It also distinguishes the solid interior pin on a one-by-two from the three hollow tubes on a two-by-four. The [material guide](https://www.lego.com/en-us/sustainability/product-safety/materials) identifies ABS as the classic brick material. These facts support different treatments for the top, side and underside. The sheen, size and travel of a rendered button are design choices. A colored, rectangular button with two circles painted on its face omits the connection geometry that gives a real brick its shape.
+
 ## Connections
 
 [Printed Tin Toys](printed-tin-toys.md) often carry a continuous printed illustration around a formed object. Here seams are useful information about the pieces. [Kidcore](kidcore.md) can evoke play through mixtures of childhood references. The brick guide can stay recognizable on black with only sand and sage detail, as B30 demonstrates.
@@ -78,3 +84,5 @@ The [manufacturer's account of instruction production](https://www.lego.com/en-u
 
 - 2026-12-07 — Compared alternative models, mixed Classic sets, two Creator booklets and two Architecture publications. The latter batch ruled out primary colors and pale blue backgrounds as requirements. The corpus is intentionally manufacturer-centered and supplies no evidence about other brands' instruction conventions.
 
+
+- 2026-12-07 — Reopened B07 and B15 at the specified pages for a material-focused application review. The official element comparison and materials guide supplement the existing thirty-booklet corpus. Their text does not increase the media count.
