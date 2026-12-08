@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fall reading log · Alder Branch Library</title>
+<style>
+  :root {
+    color-scheme: light;
+    --desk: #f1e8d7;
+    --paper: #fffcf5;
+    --ink: #29251f;
+    --branch: #623126;
+    --rule: #876553;
+    --label: #f2d489;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--desk);
+    color: var(--ink);
+    font: 1rem/1.55 system-ui, sans-serif;
+    overflow-wrap: anywhere;
+  }
+
+  main {
+    max-width: 62rem;
+    padding: clamp(0.6rem, 4vw, 3rem);
+    margin-inline: auto;
+  }
+
+  a { color: var(--branch); text-underline-offset: 0.2em; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  h1, h2, p { margin-block: 0; }
+  h1, h2 { line-height: 1.15; }
+  h1 { font: bold clamp(1.7rem, 5.5vw, 3.9rem)/1.02 Georgia, serif; }
+  h2 { font-size: 1.15rem; }
+  p + p, h2 + p { margin-block-start: 0.65rem; }
+  fieldset, input, select, button { min-inline-size: 0; }
+
+  .notice { display: grid; gap: 0.6rem; padding-block: 0 1.25rem; }
+  .branch {
+    color: var(--branch);
+    font-weight: 720;
+    border-block-start: 0.35rem solid;
+    padding-block-start: 0.55rem;
+  }
+
+  .card, .paper {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-block-start: 0.35rem solid var(--branch);
+    padding: clamp(0.55rem, 3vw, 1.6rem);
+  }
+
+  .card-head {
+    display: grid;
+    gap: 0.65rem;
+    padding-block-end: 0.9rem;
+    border-block-end: 1px solid var(--rule);
+  }
+
+  .progress {
+    background: var(--label);
+    border: 1px solid var(--branch);
+    padding: 0.4rem 0.65rem;
+    width: fit-content;
+    font-weight: 720;
+  }
+
+  .work {
+    display: grid;
+    gap: 1.4rem;
+    padding-block-start: 1rem;
+  }
+
+  form { display: grid; gap: 0.65rem; align-content: start; }
+  .field { display: grid; gap: 0.2rem; }
+  form[hidden] { display: none; }
+  label { display: grid; gap: 0.2rem; font-weight: 680; }
+  select, input, button {
+    color: inherit;
+    font: inherit;
+    border: 1px solid var(--rule);
+    padding: 0.4rem;
+    min-block-size: 2.6rem;
+    background: var(--paper);
+    border-radius: 0.16rem;
+    inline-size: 100%;
+  }
+
+  button {
+    background: var(--branch);
+    color: var(--paper);
+    font-weight: 700;
+    cursor: pointer;
+    border-color: var(--branch);
+  }
+
+  button:focus-visible { outline-color: var(--ink); }
+  [role="alert"] { color: var(--branch); font-weight: 700; }
+  [role="alert"]:empty { display: none; }
+
+  .dates, .paper-dates {
+    list-style: none;
+    margin: 0.55rem 0 0;
+    padding: 0;
+    border-block-start: 1px solid var(--rule);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .dates li, .paper-dates li {
+    border-block-end: 1px solid var(--rule);
+    padding-block: 0.45rem;
+  }
+
+  .paper { margin-block-start: 1.4rem; }
+  .paper h2 { color: var(--branch); }
+  .paper-dates li { display: flex; align-items: center; gap: 0.55em; }
+  .paper-dates span {
+    display: inline-block;
+    border: 1px solid currentColor;
+    inline-size: 1em;
+    block-size: 1em;
+    flex: none;
+  }
+
+  .return {
+    margin-block-start: 1rem;
+    border-inline-start: 0.25rem solid var(--branch);
+    padding-inline-start: 0.7rem;
+  }
+
+  @media (min-width: 42rem) {
+    .work { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @page { margin: 0.45in; }
+
+  @media print {
+    :root { --paper: white; --ink: black; --branch: black; --rule: black; }
+    body { background: white; }
+    main { padding: 0; display: flex; flex-direction: column; }
+    .notice, .card { display: none; }
+    .paper { margin: 0; }
+    .return { order: 1; }
+    .paper, .return { break-inside: avoid; }
+  }
+</style>
+<main>
+  <header class="notice">
+    <p class="branch">Alder Branch Library · Fictional specimen</p>
+    <h1>Fall reading log</h1>
+    <p><strong>October 5–11, 2026.</strong> Read or listen for at least 15 minutes on five different days.</p>
+    <p><a href="#paper">Use a paper log</a></p>
+  </header>
+
+  <section class="card" aria-labelledby="log-heading">
+    <header class="card-head">
+      <h2 id="log-heading">Your branch log</h2>
+      <p class="progress" role="status" aria-label="Reading progress">3 of 5 reading days logged. 2 more to go.</p>
+      <p>Books, comics, magazines, ebooks and audiobooks count. This demo resets on reload.</p>
+    </header>
+
+    <div class="work">
+      <form hidden>
+        <label>
+          Reading day
+          <select name="day" required>
+            <option value="">Choose a date</option>
+            <option>October 5</option>
+            <option>October 6</option>
+            <option>October 7</option>
+            <option>October 8</option>
+            <option>October 9</option>
+            <option>October 10</option>
+            <option>October 11</option>
+          </select>
+        </label>
+        <div class="field">
+          <label for="minutes">Minutes read or listened</label>
+          <input id="minutes" type="number" name="minutes" min="15" max="1440" aria-describedby="minute-rule" required>
+          <small id="minute-rule">15 minutes or more</small>
+        </div>
+        <button>Log reading day</button>
+        <p role="alert"></p>
+      </form>
+
+      <section aria-labelledby="dates-heading">
+        <h2 id="dates-heading">Logged dates</h2>
+        <ul class="dates" aria-label="Logged dates" role="list">
+          <li data-day="October 5">October 5 · 20 minutes</li>
+          <li data-day="October 6">October 6 · 18 minutes</li>
+          <li data-day="October 7">October 7 · 22 minutes</li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <aside class="return">
+    <p><strong>Return your tally by October 14.</strong> Bring your five-day count or paper log to the Alder Branch desk.</p>
+    <p>Fictional program. The desk can help mark your log.</p>
+  </aside>
+
+  <section class="paper" id="paper" aria-labelledby="paper-heading">
+    <h2 id="paper-heading">Paper reading log</h2>
+    <p><strong>Alder Branch Library · October 5–11, 2026</strong></p>
+    <p>Use a pencil to mark each day you read or listen for at least 15 minutes.</p>
+    <p>Mark five different days to finish. Books, comics, magazines, ebooks and audiobooks count.</p>
+    <ul class="paper-dates" role="list" aria-label="Paper dates">
+      <li><span aria-hidden="true"></span> October 5</li>
+      <li><span aria-hidden="true"></span> October 6</li>
+      <li><span aria-hidden="true"></span> October 7</li>
+      <li><span aria-hidden="true"></span> October 8</li>
+      <li><span aria-hidden="true"></span> October 9</li>
+      <li><span aria-hidden="true"></span> October 10</li>
+      <li><span aria-hidden="true"></span> October 11</li>
+    </ul>
+  </section>
+
+</main>
+<script>
+  const form = document.querySelector("form");
+  const alert = form.querySelector('[role="alert"]');
+  const progress = document.querySelector('[role="status"]');
+  const dates = document.querySelector(".dates");
+  const logged = new Set(Array.from(dates.children, line => line.dataset.day));
+  const target = 5;
+  const { day, minutes } = form.elements;
+
+  form.hidden = false;
+
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    if (logged.has(day.value)) {
+      alert.textContent = `${day.value} is already on this log.`;
+      day.focus();
+      return;
+    }
+
+    logged.add(day.value);
+    const line = document.createElement("li");
+    line.textContent = `${day.value} · ${minutes.value} minutes`;
+    dates.append(line);
+
+    const remaining = target - logged.size;
+    const next = remaining > 0 ? `${remaining} more to go.` : "Ready to return.";
+    const tally = logged.size > target
+      ? `${logged.size} reading days logged. Goal of ${target} met.`
+      : `${logged.size} of ${target} reading days logged. ${next}`;
+    progress.textContent = tally;
+    alert.textContent = "";
+    form.reset();
+    day.focus();
+  });
+</script>
+</html>

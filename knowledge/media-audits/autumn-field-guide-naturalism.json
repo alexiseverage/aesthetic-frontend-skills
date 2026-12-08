@@ -1,0 +1,697 @@
+{
+  "media": [
+    {
+      "record_id": "cook-county-fall-cards",
+      "artifact_id": "cook-county-fall",
+      "title": "Cook County Fall Leaf Identification",
+      "creator": "Forest Preserves of Cook County; Kris DaPra (upper spread photograph)",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://fpdcc.com/downloads/guides/FPCC-Fall-Guide-2025.pdf",
+      "media_url": "https://fpdcc.com/downloads/guides/FPCC-Fall-Guide-2025.pdf#page=19",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1750 × 1375, printed pp. 34–35, bottom half",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "A vivid overlapping leaf photograph sits above four white records. Each record places one isolated silhouette above its common name, italic scientific name, fall-color text and location. The cards give no scale bar."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "cook-county-fall-cover",
+      "artifact_id": "cook-county-fall",
+      "title": "Cook County Fall Leaf Identification",
+      "creator": "Forest Preserves of Cook County; Kris DaPra (upper spread photograph)",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://fpdcc.com/downloads/guides/FPCC-Fall-Guide-2025.pdf",
+      "media_url": "https://fpdcc.com/downloads/guides/FPCC-Fall-Guide-2025.pdf#page=1",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "cook-county-fall-cards",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1114 × 1750, cover",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "The color photograph fills the page behind the title. The foliage establishes the season and setting without assigning a label to any individual leaf."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": false
+    },
+    {
+      "record_id": "chicago-oaks-plate",
+      "artifact_id": "chicago-oaks",
+      "title": "Common Oaks of the Chicago Region",
+      "creator": "Kathryn Stiver Corio and Rebecca Schillo (listed today as Rebecca S. Collings); specimen images by Corio and John Balaban",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://science.fieldmuseum.org/fieldguides/guides/guide/500",
+      "media_url": "https://fm-digital-assets.fieldmuseum.org/2404/721/500_usa_common_oaks_of_chicago.pdf#page=2",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1353 × 1750, printed p. 2, rows 5–8",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "The left margin names pointed versus rounded groups. Repeated leaf, bud and acorn columns let the reader compare parts across rows. Row 5 keeps Hills and Scarlet Oak under one numbered caption."
+        }
+      ],
+      "handling": "Work credit to the two guide producers. The printed plate credits Corio and Balaban and the Field Museum footer claims the guide copyright. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "chicago-oaks-key",
+      "artifact_id": "chicago-oaks",
+      "title": "Common Oaks of the Chicago Region",
+      "creator": "Kathryn Stiver Corio and Rebecca Schillo (listed today as Rebecca S. Collings); specimen images by Corio and John Balaban",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://science.fieldmuseum.org/fieldguides/guides/guide/500",
+      "media_url": "https://fm-digital-assets.fieldmuseum.org/2404/721/500_usa_common_oaks_of_chicago.pdf#page=4",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "chicago-oaks-plate",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1353 × 1750, printed p. 4, item 7 and final footnote",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Indented branches use numbers to return to the photograph rows. The final note explains why the guide keeps the two similar names together where ranges overlap."
+        }
+      ],
+      "handling": "Work credit to the two guide producers. The printed plate credits Corio and Balaban and the Field Museum footer claims the guide copyright. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": false
+    },
+    {
+      "record_id": "chicago-winter-oaks",
+      "artifact_id": "chicago-winter",
+      "title": "Chicago Region Trees in Winter",
+      "creator": "Iza Redlinski, Laura Milkert, John Balaban and Ellen Woodward",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://science.fieldmuseum.org/en/fieldguides/guides/guide/885",
+      "media_url": "https://fm-digital-assets.fieldmuseum.org/1920/128/885_usa_chicago_trees_in_winter.pdf#page=4",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1273 × 1750, printed p. 4, oak rows 23–27",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Buds and bark occupy the large photo cells, and small acorn groups sit in insets. The pin-oak bud and some acorn images also appear in the 2012 museum guide. The 2019 composition and captions belong to a separately credited guide."
+        }
+      ],
+      "handling": "Guide and image copyright listed to Field Museum and Iza Redlinski with individual photographs credited. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "usfs-oaks-white-oak",
+      "artifact_id": "usfs-oaks",
+      "title": "Field Guide to Native Oak Species of Eastern North America",
+      "creator": "John Stein, Denise Binion and Robert Acciavatti; USDA Forest Service",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-LPS50943",
+      "media_url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-LPS50943/pdf/GOVPUB-A13-PURL-LPS50943.pdf#page=16",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1167 × 1750, printed p. 8, boxed drawing and lower photo",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Yellow names sit in a dark green nameplate next to a monochrome boxed drawing. Two leaf outlines and an acorn have distinct 2 cm and 1 cm scale marks. The photograph below supplies an in-context view."
+        }
+      ],
+      "handling": "GovInfo distributes the USDA Forest Service report. The report credits outside drawings and photos, so any federal work status is insufficient for a blanket reproduction decision. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "usfs-oaks-comparison",
+      "artifact_id": "usfs-oaks",
+      "title": "Field Guide to Native Oak Species of Eastern North America",
+      "creator": "John Stein, Denise Binion and Robert Acciavatti; USDA Forest Service",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-LPS50943",
+      "media_url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-LPS50943/pdf/GOVPUB-A13-PURL-LPS50943.pdf#page=172",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "usfs-oaks-white-oak",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1750 × 1313, removable White Oaks chart",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Rectangular cells hold individual leaf drawings. Each italic name and bracketed species-page number sits right below its leaf. A stepped green line groups cells by region on the chart."
+        }
+      ],
+      "handling": "GovInfo distributes the USDA Forest Service report. The report credits outside drawings and photos, so any federal work status is insufficient for a blanket reproduction decision. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": false
+    },
+    {
+      "record_id": "virginia-native-white-oak",
+      "artifact_id": "virginia-native",
+      "title": "Common Native Trees of Virginia",
+      "creator": "Virginia Department of Forestry; original line artwork and other credits in acknowledgments",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.dof.virginia.gov/publications/",
+      "media_url": "https://blandy.virginia.edu/sites/blandy.as.virginia.edu/files/2023-11/Common-Native-Trees-ID_pub.pdf#page=63",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1133 × 1750, printed p. 61, title, specimen and text",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "texture"
+          ],
+          "observation": "Common and scientific names introduce a grayscale page. Line drawings of a leaf, acorn and twig stay with the record. Written leaf and fruit dimensions do the measuring and no drawn scale appears."
+        }
+      ],
+      "handling": "The inspected edition records Virginia Department of Forestry copyright, 2022. Blandy Experimental Farm hosts the copy. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "virginia-native-foreword",
+      "artifact_id": "virginia-native",
+      "title": "Common Native Trees of Virginia",
+      "creator": "Virginia Department of Forestry; original line artwork and other credits in acknowledgments",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.dof.virginia.gov/publications/",
+      "media_url": "https://blandy.virginia.edu/sites/blandy.as.virginia.edu/files/2023-11/Common-Native-Trees-ID_pub.pdf#page=3",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "virginia-native-white-oak",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1133 × 1750, printed p. 1, foreword and Red Mulberry figure",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial"
+          ],
+          "observation": "The foreword dates the first edition to 1922. Photographs or copies of that edition were not inspected. The displayed illustration groups differently shaped mulberry leaves under one caption."
+        }
+      ],
+      "handling": "The inspected edition records Virginia Department of Forestry copyright, 2022. Blandy Experimental Farm hosts the copy. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": false
+    },
+    {
+      "record_id": "virginia-fall-spotter",
+      "artifact_id": "virginia-fall",
+      "title": "Virginia in the Fall",
+      "creator": "Jann Malone (writer) and Mike Steele (illustrator), Virginia Master Naturalists",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://dof.virginia.gov/wp-content/uploads/FF-VA-In-The-Fall_pub.pdf",
+      "media_url": "https://dof.virginia.gov/wp-content/uploads/FF-VA-In-The-Fall_pub.pdf#page=2",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1362 × 1750, p. 2, lower illustrated panel",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type"
+          ],
+          "observation": "Painted leaves use saturated red, yellow and orange. Sweetgum and sassafras sit beside text likening their silhouettes to a star and mitten respectively, alongside seasonal colors and common names."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "virginia-fall-color-sheet",
+      "artifact_id": "virginia-fall",
+      "title": "Virginia in the Fall",
+      "creator": "Jann Malone (writer) and Mike Steele (illustrator), Virginia Master Naturalists",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://dof.virginia.gov/wp-content/uploads/FF-VA-In-The-Fall_pub.pdf",
+      "media_url": "https://dof.virginia.gov/wp-content/uploads/FF-VA-In-The-Fall_pub.pdf#page=1",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "virginia-fall-spotter",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1362 × 1750, p. 1 header and upper vignette",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "A broad green title band and a multicolored pile of leaves set a seasonal scene. The lower color legend names pigments. The illustrated leaf pile has no individual specimen labels."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": false
+    },
+    {
+      "record_id": "scouts-leaves-cutout",
+      "artifact_id": "scouts-leaves",
+      "title": "Scouts Leaf Identification Guide",
+      "creator": "The Scout Association (magazine publisher); plate artist uncredited on printed p. 91",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://cms.scouts.org.uk/media/12688/autumn-2015.pdf",
+      "media_url": "https://cms.scouts.org.uk/media/12688/autumn-2015.pdf#page=91",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1362 × 1750, printed p. 91, creamy 3 × 3 inset",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "palette",
+            "spatial"
+          ],
+          "observation": "An orange field of magnified leaf veins frames the inset. Each green silhouette inside has its own everyday name and tick box. An outer leaf motif and an inner identification silhouette do different work."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "maryland-leaf-key-maples",
+      "artifact_id": "maryland-leaf-key",
+      "title": "Leaf Key for Common Broadleaf Trees in Maryland",
+      "creator": "Madeline Koenig and Kerry Wixted",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://dnr.maryland.gov/wildlife/documents/treeguide_common-broadleaf.pdf",
+      "media_url": "https://dnr.maryland.gov/wildlife/documents/treeguide_common-broadleaf.pdf#page=19",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1353 × 1750, printed p. 14, top group",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Two silver maple views sit together above the label. A named feature strip groups specimens by arrangement and outline. Green and red status labels use words as well as color."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "nyc-parks-guide-guide",
+      "artifact_id": "nyc-parks-guide",
+      "title": "NYC Parks Tree Identification Guide",
+      "creator": "NYC Parks; Leafsnap, Virginia Tech Dendrology and Wikimedia Commons listed as image sources",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://static.nycgovparks.org/images/pagefiles/208/NYCP25162-TreeIDGuide.pdf",
+      "media_url": "https://static.nycgovparks.org/images/pagefiles/208/NYCP25162-TreeIDGuide.pdf#page=2",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1750 × 1313, reverse, center and right panel",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "palette",
+            "spatial"
+          ],
+          "observation": "The hand and football silhouette groups organize look-alikes. A separate annotated example explains name, frequency dots and leaf-arrangement symbol. The notes warn that leaf shape varies."
+        }
+      ],
+      "handling": "The guide declares CC BY-NC-SA 4.0 for the publication and credits several underlying image sources in aggregate. Verify item-specific credit and rights before reuse. This study links only. [Declared license](https://creativecommons.org/licenses/by-nc-sa/4.0/)",
+      "downloaded": true
+    },
+    {
+      "record_id": "nature-nb-paper-birch",
+      "artifact_id": "nature-nb",
+      "title": "Trees of NB Identification Guide",
+      "creator": "Nature NB; Connell Memorial Herbarium credited in the right-hand Paper Birch image",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.naturenb.ca/wp-content/uploads/2025/01/Tree-Guide-2024-PRINT-FINAL.pdf",
+      "media_url": "https://www.naturenb.ca/wp-content/uploads/2025/01/Tree-Guide-2024-PRINT-FINAL.pdf#page=17",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1234 × 1750, printed p. 16, shared photo row",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "The same labeled leaf, bark and fruit record uses a single photo strip between English and French accounts. The side ruler denotes maximum tree height. It is separated from the photographed specimen parts."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "manitoba-tree-guide-white-birch",
+      "artifact_id": "manitoba-tree-guide",
+      "title": "Field Guide Trees of Manitoba",
+      "creator": "Manitoba Sustainable Development; 2019 translations by Indigenous Languages of Manitoba Inc.",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.gov.mb.ca/nrnd/forest/pubs/forest_lands/field_guide.pdf",
+      "media_url": "https://www.gov.mb.ca/nrnd/forest/pubs/forest_lands/field_guide.pdf#page=35",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1750 × 1442, pp. 66–67, White Birch spread",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bordered name panel gives the common and scientific names plus Indigenous-language name lines. The facing montage holds bark, bud, catkin and tree photographs together, with a separate note on a look-alike at the bottom."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "woodland-leaf-id-leaf-sheet",
+      "artifact_id": "woodland-leaf-id",
+      "title": "Nature Detectives Leaf ID",
+      "creator": "Woodland Trust (producer and publisher); component photographs uncredited on the sheet",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.educationnaturepark.org.uk/resource/leaf-id-guides",
+      "media_url": "https://www.educationnaturepark.org.uk/sites/default/files/2023-10/Woodland%20Trust%20Leaf%20Identification%20Guide.pdf#page=1",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1353 × 1750, single-sided worksheet",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "palette"
+          ],
+          "observation": "An angled array of green leaves pairs each cutout specimen photo with a common name and a tick circle. Brush marks and a lime-green ornamental leaf headline leave the tickable relationships intact."
+        }
+      ],
+      "handling": "The handout permits personal and educational copying. The host identifies CC BY-NC-SA 4.0 for the teaching resource. Attribution, noncommercial and share-alike conditions apply where the host grant covers the reproduction. This study links only. [Host terms](https://www.educationnaturepark.org.uk/resource/leaf-id-guides)",
+      "downloaded": true
+    },
+    {
+      "record_id": "woodland-fruit-id-fruit-sheet",
+      "artifact_id": "woodland-fruit-id",
+      "title": "Nature Detectives Fruits and Seeds ID",
+      "creator": "Woodland Trust (producer and publisher); photographers credited along the right edge",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.educationnaturepark.org.uk/resource/leaf-id-guides",
+      "media_url": "https://www.educationnaturepark.org.uk/sites/default/files/2023-10/Woodland%20Trust%20fruits%20and%20seeds%20Identification%20guide.pdf#page=1",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1353 × 1750, single-sided worksheet",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture",
+            "palette",
+            "spatial"
+          ],
+          "observation": "Circular photographs put a tree name and a fruit or seed term on the edge of each paint-like surround. The acorn, conker and paired field-maple wings remain visible with the check circles in place."
+        }
+      ],
+      "handling": "The handout permits personal and educational copying. The host identifies CC BY-NC-SA 4.0 for the teaching resource. Attribution, noncommercial and share-alike conditions apply where the host grant covers the reproduction. This study links only. [Host terms](https://www.educationnaturepark.org.uk/resource/leaf-id-guides)",
+      "downloaded": true
+    },
+    {
+      "record_id": "ohio-tree-guide-sugar-maple",
+      "artifact_id": "ohio-tree-guide",
+      "title": "Trees of Ohio Field Guide",
+      "creator": "Ohio Department of Natural Resources Division of Wildlife; individual photographers credited in the publication",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-odnr/wildlife/documents-publications/backyard-wildlife-documents",
+      "media_url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/backyard-wildlife/Pub%205509%20Trees%20of%20Ohio%20Field%20Guide.pdf#page=38",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1750 × 1196, printed p. 38, four-photo band",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A full-width band brings together fruit, leaf, bark and an orange autumn crown. Large serif title and small italic species name identify the entire strip. Written field marks sit in columns below."
+        }
+      ],
+      "handling": "Publication 5509 states that the images are copyrighted by the Division and contributors and bars unauthorized reproduction. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bc-tree-book-broadleaf-key",
+      "artifact_id": "bc-tree-book",
+      "title": "Tree Book Learning to Recognize Trees of British Columbia",
+      "creator": "Roberta Parish and Sandra Thomson (authors); Emma McMillan and John Horchik selected photographs",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://a100.gov.bc.ca/pub/eirs/lookupDocument.do?documentId=19562&fromStatic=true&repository=BDP",
+      "media_url": "https://wildsight.ca/wp-content/uploads/2021/04/TreeBook.pdf?x75642=#page=16",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1000 × 1750, printed p. 14, top three feature groups",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Three columns connect visible-feature groups to species names and page references. Warm and cool cells guide lookup through text headings. This key page uses text even though the book includes specimen images."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "bc-tree-book-maple-photos",
+      "artifact_id": "bc-tree-book",
+      "title": "Tree Book Learning to Recognize Trees of British Columbia",
+      "creator": "Roberta Parish and Sandra Thomson (authors); Emma McMillan and John Horchik selected photographs",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://a100.gov.bc.ca/pub/eirs/lookupDocument.do?documentId=19562&fromStatic=true&repository=BDP",
+      "media_url": "https://wildsight.ca/wp-content/uploads/2021/04/TreeBook.pdf?x75642=#page=112",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "duplicate_of": "bc-tree-book-broadleaf-key",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1000 × 1750, printed p. 110, lower-left photo",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "texture",
+            "shape"
+          ],
+          "observation": "The bigleaf maple account places a color photo of paired winged fruits beside the Uses paragraph. The separate key uses the printed page number to enter the surrounding species account."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": false
+    },
+    {
+      "record_id": "nyrp-observation-fruit",
+      "artifact_id": "nyrp-observation",
+      "title": "Taking Time for Trees",
+      "creator": "New York Restoration Project (publisher); several historical images combined in the fruit example",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.nyrp.org/wp-content/uploads/2021/03/NYRP_Tree_Observation_Guide.pdf",
+      "media_url": "https://www.nyrp.org/wp-content/uploads/2021/03/NYRP_Tree_Observation_Guide.pdf#page=5",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1353 × 1750, PDF p. 5, illustration strip and caption",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "An exterior and a sectioned apple sit in one example beside a pod and a cluster of wings. One caption names the three illustrations in order. The crop and editing of the strip belong to this guide."
+        }
+      ],
+      "handling": "Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "opal-tree-chart-species-chart",
+      "artifact_id": "opal-tree-chart",
+      "title": "OPAL Tree Health Survey Tree Identification Guide",
+      "creator": "Simon Norman, Alison Dyke and Alison Smith (developers); OPAL (publisher)",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://learning.rzss.org.uk/pluginfile.php/2494/mod_resource/content/3/OPAL%20Tree-ID-guide-WEB%20%281%29.pdf",
+      "media_url": "https://learning.rzss.org.uk/pluginfile.php/2494/mod_resource/content/3/OPAL%20Tree-ID-guide-WEB%20%281%29.pdf#page=2",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "1750 × 1071, reverse chart, oak and horse chestnut",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "type",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Green rules bind multi-part specimens under each name. Leader lines pick out leaf veins in two taller panels. The broad Oak and Maple records use genus-level labels with several parts."
+        }
+      ],
+      "handling": "The guide specifies © OPAL 2013 and reserves rights. The reproduction is an RZSS-hosted PDF. Link and analyze. Embedded display, crops, file redistribution and production reuse were not cleared for this study.",
+      "downloaded": true
+    },
+    {
+      "record_id": "weitzman-harvest-poster",
+      "artifact_id": "weitzman-harvest",
+      "title": "Harvest festival on the mall Central Park",
+      "creator": "Martin Weitzman (artist), Federal Art Project (publisher)",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.loc.gov/pictures/collection/wpapos/item/98518523/",
+      "media_url": "https://cdn.loc.gov/service/pnp/cph/3f00000/3f05000/3f05600/3f05649v.jpg",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "693 × 1024, full large JPEG, center and lower text",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial"
+          ],
+          "observation": "Red title and dancers fill the yellow poster. A condensed line at the foot gives date, time and place. The poster's action is attendance."
+        }
+      ],
+      "handling": "Library of Congress digitization. The catalog says no known restrictions on publication. The study links to the archive reproduction and includes no cropped, downloadable or production asset.",
+      "downloaded": true
+    },
+    {
+      "record_id": "stanlaws-autumn-poster",
+      "artifact_id": "stanlaws-autumn",
+      "title": "Autumn by Penrhyn Stanlaws",
+      "creator": "Penrhyn Stanlaws (artist)",
+      "accessed_at": "2026-12-08",
+      "source_url": "https://www.loc.gov/resource/ppmsca.43424/",
+      "media_url": "https://cdn.loc.gov/service/pnp/ppmsca/43400/43424v.jpg",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "qualifying_example": false,
+      "source_verified": true,
+      "detail_legible": true,
+      "resolution": "782 × 1024, full large JPEG, leaf field and bottom title",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A copper-orange canopy and repeated leaves frame the figure and continue onto the ground. One title names the season. No labels attach to the individual leaves."
+        }
+      ],
+      "handling": "Library of Congress digitization, included in its Autumn and Halloween Free to Use and Reuse set. This study uses a link. [Collection advisory](https://www.loc.gov/free-to-use/autumn-and-halloween/)",
+      "downloaded": true
+    }
+  ]
+}
