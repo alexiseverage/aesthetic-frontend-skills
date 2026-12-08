@@ -8,7 +8,7 @@ aliases:
 - safer use zine
 - community care handout
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related:
 - punk-zine
 - constructivism
@@ -18,6 +18,10 @@ subsets: []
 # Harm Reduction Zine
 
 Harm Reduction Zine is a community-care print and interface aesthetic that combines DIY zine tactility with urgent instructional clarity. Its purpose is practical peer support: safety steps, resource strips, warnings, and mutual-aid distribution, not edgy decoration.
+
+## Design check
+
+Give an outreach booklet a linear transcript and a separately imposed print edition. Use headings and page numbers to retain order after folding. Convert the design to grayscale and check that a reader can find the named service or contact as text with illustrations and QR codes covered.
 
 ## Scope
 
