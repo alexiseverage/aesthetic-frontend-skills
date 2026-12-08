@@ -12,7 +12,7 @@ subsets: []
 
 # Example Aesthetic Label
 
-This is a schema example, not a production aesthetic entry. Replace every placeholder with source-grounded guidance before using it under `skills/aesthetic-literacy/aesthetics/`.
+Replace the placeholders with source-grounded guidance before using this example under `skills/aesthetic-literacy/aesthetics/`. Keep this entry readable in an isolated skill installation. Document the evidence, inspected views, uncertainties and dated decisions in the [work and claim record](work-and-claim-record.md).
 
 ## Scope
 
@@ -46,11 +46,11 @@ Explain origin context, contemporary reading, audience resonance, fatigue risk, 
 
 ## Related / Subsets
 
-Name related aesthetics, redirects, subsets, and neighboring systems. State the boundary: what changes when this becomes another aesthetic?
+Name related aesthetics, redirects, subsets, and neighboring systems. Explain how the closest neighbor would handle the same brief. Describe a valid exception that preserves the core relationship and cite its supporting work in the profile.
 
 ## Frontend / UI Guidance
 
-Translate the aesthetic into stable interface guidance: layout patterns, component styling, navigation tone, information density, imagery, iconography, and interaction conventions.
+Use a representative work to explain how two or more elements work together. Adapt that relationship to a named task with a specific component, an observable failure and conditions such as keyboard use, longer labels, reflow or reduced motion where relevant.
 
 ## Information Structure / Interaction
 
@@ -74,7 +74,7 @@ Provide implementation-ready CSS/design-token implications: color variables, bor
 
 ## Typography / Fonts
 
-Describe type pairings, fallback choices, hierarchy rules, casing, letterspacing, and font risks. Prefer categories and representative examples over arbitrary font name dumping.
+Name the hierarchy, relevant script coverage and practical fallbacks. Use a specimen with a realistic longer label or multilingual copy when language changes a design decision.
 
 ## Cultural / Ethical Notes
 

@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PROFILE = ROOT / "knowledge/aesthetics/risograph.md"
 RECORDS = PROFILE.with_suffix("")
 PREVIEW = ROOT / "docs/wiki-preview"
+EDITION = RECORDS / "publication-preview.json"
+LEDGER = RECORDS / "media-ledger.json"
 REPOSITORY = "https://github.com/alexiseverage/aesthetic-frontend-skills"
 RIGHTS_LABELS = {
     "link-only": "Link only · rights unconfirmed",
@@ -77,16 +79,16 @@ def render_synthesis(profile):
     return f'<p class="edition">Research updated {time_tag(section[1])}</p>\n{paragraphs}'
 
 
-def render_claims(profile):
+def render_claims(profile, diagrams):
     rows = profile_section(profile, "Claims", depth=3)[1].strip().splitlines()[2:]
     claims = []
     for row in rows:
-        identity, claim, limit = (cell.strip() for cell in row.strip("|").split("|"))
-        claim_id, basis = identity.split(" · ")
+        identity, claim, limit = (cell.strip().replace(r"\|", "|") for cell in re.split(r"(?<!\\)\|", row.strip("|")))
+        claim_id, basis = identity.split(" · ", 1)
         claim_id = claim_id.strip("`")
         illustration = (
-            f'<p>{link("#closure-guide", "Open the original diagram")}</p>'
-            if claim_id == "riso-closure-proof" else ""
+            f'<p>{link(diagrams[claim_id], "Open the original diagram")}</p>'
+            if claim_id in diagrams else ""
         )
         claims.append(f"""
 <li id="claim-{escape(claim_id)}">
@@ -107,7 +109,7 @@ def render_research_updates(profile):
     return "\n".join(entries)
 
 
-def asset_data(item):
+def asset_data(item, assets_directory):
     """Resolve local bytes only for a view with an explicit display decision."""
     status = item["rights"]["status"]
     if status == "link-only":
@@ -122,7 +124,10 @@ def asset_data(item):
     filename = Path(asset["filename"])
     if filename.name != str(filename) or filename.suffix not in IMAGE_TYPES:
         raise ValueError(f"{item['id']}: expected a local JPEG or PNG asset")
-    payload = (PREVIEW / filename).read_bytes()
+    asset_path = assets_directory / filename
+    if not asset_path.is_file():
+        asset_path = PREVIEW / filename
+    payload = asset_path.read_bytes()
     if hashlib.sha256(payload).hexdigest() != asset["sha256"]:
         raise ValueError(f"{item['id']}: asset digest differs from the reviewed copy")
     return f"data:{IMAGE_TYPES[filename.suffix]};base64,{b64encode(payload).decode('ascii')}"
@@ -131,10 +136,9 @@ def asset_data(item):
 def render_figure(item, uri):
     asset = item["asset"]
     labels = ""
-    if item["rights"]["status"] == "original":
-        labels = """<ol class="separations">
-  <li>Navy impression</li><li>Pink impression</li><li>Composite</li>
-</ol>"""
+    if item.get("figure_labels"):
+        items = "".join(f"<li>{escape(label)}</li>" for label in item["figure_labels"])
+        labels = f'<ol class="separations">{items}</ol>'
     return f"""
 <figure>
   <img src="{uri}" alt="{escape(asset['alt'])}"
@@ -144,20 +148,20 @@ def render_figure(item, uri):
 </figure>"""
 
 
-def render_work(item, view, source):
+def render_work(item, inspected_views, source, assets_directory):
     title = escape(item["title"])
     rights = item["rights"]
     status = rights["status"]
-    uri = asset_data(item)
+    uri = asset_data(item, assets_directory)
     artwork = render_figure(item, uri) if uri else f'<p class="caption">{escape(item["caption"])}</p>'
     exact_view = ""
-    if view:
+    for view, locator in inspected_views:
         dimensions = view["resolution"]
         access = time_tag(view["accessed_at"])
-        exact_view = f"""
+        exact_view += f"""
   <dt>Work and inspected view</dt>
   <dd><code>{escape(view['artifact_id'])}</code><br><code>{escape(view['record_id'])}</code><br>
-    Complete {dimensions['width']} × {dimensions['height']} product photograph. Inspected {access}.</dd>"""
+    {escape(locator)}. {dimensions['width']} × {dimensions['height']}. Inspected {access}.</dd>"""
     terms = escape(rights["terms"])
     if rights.get("license_url"):
         terms += " " + link(rights["license_url"], rights["license_name"])
@@ -201,20 +205,49 @@ def render_facets(works):
     return "\n".join(terms)
 
 
-def render():
-    profile = PROFILE.read_text(encoding="utf-8")
-    edition = load_json(RECORDS / "publication-preview.json")
+def render_comparison(comparison, works_by_id):
+    columns = "".join(
+        f'<th scope="col">{link("#" + work_id, works_by_id[work_id]["title"])}</th>'
+        for work_id in comparison["works"]
+    )
+    rows = []
+    for label, *values in comparison["rows"]:
+        if len(values) != len(comparison["works"]):
+            raise ValueError(f"Comparison row {label!r} needs one value per work")
+        cells = "".join(f"<td>{escape(value)}</td>" for value in values)
+        rows.append(f'<tr><th scope="row">{escape(label)}</th>{cells}</tr>')
+    return f"""
+<table>
+  <caption>{escape(comparison["caption"])}</caption>
+  <thead><tr><th scope="col">Detail</th>{columns}</tr></thead>
+  <tbody>{"".join(rows)}</tbody>
+</table>"""
+
+
+def render(profile_path=PROFILE, edition_path=EDITION):
+    profile = profile_path.read_text(encoding="utf-8")
+    edition = load_json(edition_path)
     if edition["version"] != 1:
         raise ValueError("Unsupported Risograph publication record version")
-    ledger = load_json(RECORDS / "media-ledger.json")
+    ledger = load_json(LEDGER)
     by_view = {view["record_id"]: view for view in ledger["media"]}
     works = edition["works"]
-    inspected = {work["id"]: by_view[work["view_id"]] for work in works if "view_id" in work}
-    sources = {
-        work["id"]: inspected[work["id"]]["source_url"] if work["id"] in inspected else work["source"]
+    inspected = {
+        work["id"]: [(by_view[view["id"]], view["locator"]) for view in work.get("views", [])]
         for work in works
     }
-    articles = "\n".join(render_work(work, inspected.get(work["id"]), sources[work["id"]]) for work in works)
+    sources = {
+        work["id"]: inspected[work["id"]][0][0]["source_url"] if inspected[work["id"]] else work["source"]
+        for work in works
+    }
+    articles = "\n".join(
+        render_work(work, inspected[work["id"]], sources[work["id"]], edition_path.parent)
+        for work in works
+    )
+    diagrams = {
+        work["source"].removeprefix("#claim-"): "#" + work["id"]
+        for work in works if work["rights"]["status"] == "original" and work["source"].startswith("#claim-")
+    }
     bibliography = "\n".join(
         f'<li id="source-{entry["id"]}">'
         f'{link(sources[entry["work"]] if "work" in entry else entry["url"], entry["label"])}'
@@ -231,10 +264,17 @@ def render():
         "body": "Work, view or claim ID:\n\nSuggested correction:\n\nSource and location in the source:\n",
     })
     content = {
+        "title": escape(edition["title"]),
+        "lead": escape(edition["lead"]),
         "synthesis": render_synthesis(profile),
-        "claims": render_claims(profile),
+        "trace": link("#claim-" + edition["trace_claim"], edition["trace_label"]),
+        "claims": render_claims(profile, diagrams),
         "works": articles,
+        "context_intro": inline_markdown(edition["context"][0]),
+        "context_detail": inline_markdown(edition["context"][1]),
         "history": history,
+        "comparison": render_comparison(edition["comparison"], {work["id"]: work for work in works}),
+        "related": inline_markdown(edition["related"]),
         "facets": render_facets(works),
         "bibliography": bibliography,
         "research_updates": render_research_updates(profile),
@@ -255,8 +295,10 @@ def render():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="Destination HTML file")
+    parser.add_argument("--profile", type=Path, default=PROFILE, help="Research profile to read")
+    parser.add_argument("--edition", type=Path, default=EDITION, help="Publication record to read")
     args = parser.parse_args()
-    args.output.write_text(render(), encoding="utf-8")
+    args.output.write_text(render(args.profile, args.edition), encoding="utf-8")
 
 
 if __name__ == "__main__":

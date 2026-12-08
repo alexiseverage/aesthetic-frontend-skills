@@ -3,7 +3,7 @@
   "$id": "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/main/docs/schemas/aesthetic-profile.schema.json",
   "title": "Aesthetic Knowledge Profile",
   "description": "Validates the YAML frontmatter for aesthetic profiles in knowledge/aesthetics/<slug>.md. Version-stamped so skills can handle migrations when the shape evolves.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "object",
   "required": [
     "slug",
@@ -80,6 +80,11 @@
     "new_aesthetic": {
       "type": "boolean",
       "description": "Tracks current dictionary membership. Set true for an unpublished candidate with its own slug. Set false when its canonical dictionary entry is published. Research dates, evidence levels and update history are independent of this flag."
+    },
+    "authoring_format": {
+      "type": "integer",
+      "const": 1,
+      "description": "Opt in to the versioned work-and-claim contract. Required for new and substantively revised profiles under the contributor check."
     },
     "aliases": {
       "type": "array",

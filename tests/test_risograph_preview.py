@@ -123,3 +123,34 @@ def test_publication_rejects_a_direct_media_link_added_to_shared_prose(tmp_path)
     assert result.returncode != 0
     assert "Raw research media cannot be published" in result.stderr
     assert not destination.exists()
+
+
+def test_copyable_authoring_edition_builds_a_portable_publication(tmp_path):
+    example = ROOT / "docs/examples/risograph-authoring"
+    destination = tmp_path / "authoring-preview.html"
+    subprocess.run(
+        [sys.executable, str(ROOT / "scripts/render_risograph_preview.py"), str(destination),
+         "--profile", str(example / "profile/risograph.md"),
+         "--edition", str(example / "publication-preview.json")],
+        check=True,
+        cwd=tmp_path,
+    )
+
+    preview = destination.read_text(encoding="utf-8")
+    page = Page(preview)
+    rabbit = work(preview, "rabbit-duck-turtle")
+    assert "hato-product-7660136136774" in rabbit
+    assert "hato-7660136136774-1" in rabbit and "hato-7660136136774-2" in rabbit
+    assert "spread near the gutter" in rabbit
+    assert not Page(rabbit).tags("img")
+    assert not any("download" in a for a in Page(rabbit).tags("a"))
+    assert "cdn.shopify.com" not in preview
+    assert "#claim-riso-glyph-junction" in [a["href"] for a in page.tags("a")]
+    assert "Proposed · <code>riso-tool-rack-proof</code>" in preview
+    assert "Display cleared" in work(preview, "inside-of-risograph")
+    proof = Page(work(preview, "rack-proof"))
+    assert proof.tags("img")[0]["alt"].startswith("Three views of a tool return marker")
+    assert any(a.get("download") == "rack-proof.png" for a in proof.tags("a"))
+    ids = [attrs["id"] for _, attrs in page.elements if "id" in attrs]
+    assert len(set(ids)) == len(ids)
+    assert all(a["href"][1:] in ids for a in page.tags("a") if a["href"].startswith("#"))
