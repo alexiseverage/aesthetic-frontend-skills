@@ -1,0 +1,984 @@
+{
+  "media": [
+    {
+      "artifact_id": "champaign-kids-log",
+      "record_id": "champaign-kids-p1",
+      "title": "Champaign children’s day log",
+      "creator": "Champaign Public Library",
+      "work_date_or_version": "September 1–December 15, 2026",
+      "locality": "Champaign, Illinois",
+      "medium": "Participant color-in sheet",
+      "reproduction_credit": "Champaign Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://champaign.org/reading-challenge",
+      "media_url": "https://champaign.nyc3.digitaloceanspaces.com/reading-challenge-logs/cpl-reading-log-for-kids-fall-2026.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), clockwise perimeter and central instruction panel",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Champaign Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A start arrow leads into the numbered track. The mark unit is a day with at least 20 minutes. The conspicuous 12th and 25th circles sit by prize captions. The central rule names books, magazines and listening, and identifies two library desks."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "champaign-teen-log",
+      "record_id": "champaign-teen-p1",
+      "title": "Champaign teen foldable log",
+      "creator": "Champaign Public Library",
+      "work_date_or_version": "September 1–December 15, 2026",
+      "locality": "Champaign, Illinois",
+      "medium": "Cut-and-fold participant sheet",
+      "reproduction_credit": "Champaign Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://champaign.org/reading-challenge",
+      "media_url": "https://champaign.nyc3.digitaloceanspaces.com/reading-challenge-logs/cpl-reading-log-for-teens-fall-2026.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), two right-side columns above the cut line",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Champaign Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The white working area groups five empty circles with hour labels in each column, then labels the five- and ten-hour rewards directly beneath them. A pink-orange cut line and folding instruction define the bookmark. The photograph and display lettering occupy a separate masthead."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "jessamine-bingo",
+      "record_id": "jessamine-bingo-grid",
+      "title": "Jessamine Books and Bites bingo",
+      "creator": "Jessamine County Public Library",
+      "work_date_or_version": "2025 summer–fall edition",
+      "locality": "Nicholasville, Kentucky",
+      "medium": "Two-sided writing card for teens and adults",
+      "reproduction_credit": "Jessamine County Public Library issued the card. PDF metadata credits Carrie G. as author. The design and component rights are unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://jesspublib.org/challenge-yourself-with-books-bites-bingo/",
+      "media_url": "https://jesspublib.org/wp-content/uploads/2025-Summer-Fall-Books-Bites-Bingo-Card.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), prompt grid on front",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Jessamine County Public Library issued the card. PDF metadata credits Carrie G. as author. The design and component rights are unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Thin teal grid rules and deep blue type on pale white keep each prompt in its own writable cell. The center says free, while asterisks distinguish prompts that can be paired. The e-book or audio, library book-match, and silent book club prompts share the same geometry."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "jessamine-bingo",
+      "record_id": "jessamine-bingo-rules",
+      "title": "Jessamine Books and Bites bingo",
+      "creator": "Jessamine County Public Library",
+      "work_date_or_version": "2025 summer–fall edition",
+      "locality": "Nicholasville, Kentucky",
+      "medium": "Reverse of participant card",
+      "reproduction_credit": "Jessamine County Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://jesspublib.org/challenge-yourself-with-books-bites-bingo/",
+      "media_url": "https://jesspublib.org/wp-content/uploads/2025-Summer-Fall-Books-Bites-Bingo-Card.pdf#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), instructions, return block and response lines on reverse",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Jessamine County Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Separate teal subheads cover use, discovery, submission and a lost-card replacement. The instructions say to enter title and author in a matching cell and to turn the completed card in at a desk or online in December."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "jessamine-bingo-grid"
+    },
+    {
+      "artifact_id": "indian-valley-fall-kit",
+      "record_id": "indian-valley-youth-kit",
+      "title": "Indian Valley bilingual participant kit",
+      "creator": "Indian Valley Public Library",
+      "work_date_or_version": "September 1–December 30, 2026, youth edition",
+      "locality": "Telford, Pennsylvania",
+      "medium": "English-Spanish cut-and-mark participant packet",
+      "reproduction_credit": "Indian Valley Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.ivpl.org/youth-reading-challenges",
+      "media_url": "https://www.ivpl.org/_files/ugd/845b05_ee53253c0bb643fabf15535471e6987a.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), pages 1–4, especially page 1 instructions and page 4 activity list",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Indian Valley Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The color masthead ends at the two language columns. Stepped instructions tie one 15-minute reading or listening session or activity to one outlined block. Rows of four align to detachable coupons. Pages 2 and 3 continue those rows. Page 4 matches the activity numbers across languages."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "indian-valley-fall-kit",
+      "record_id": "indian-valley-ya-kit",
+      "title": "Indian Valley bilingual participant kit",
+      "creator": "Indian Valley Public Library",
+      "work_date_or_version": "September 1–December 30, 2026, teen edition",
+      "locality": "Telford, Pennsylvania",
+      "medium": "English-Spanish participant packet variant",
+      "reproduction_credit": "Indian Valley Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.ivpl.org/youth-reading-challenges",
+      "media_url": "https://www.ivpl.org/_files/ugd/845b05_5e04a8ac1b08473395d19283592a8af9.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), pages 1–4, especially page 1 masthead and coupons",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Indian Valley Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The teen edition changes the green illustrated masthead to amber and adds YA to coupons, preserving the reporting rule, bilingual instructions, four-block grouping and activity list. Count the two variants together as one reporting kit."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "indian-valley-youth-kit"
+    },
+    {
+      "artifact_id": "saline-fall-card",
+      "record_id": "saline-bingo-print",
+      "title": "Saline autumn bingo card",
+      "creator": "Saline County Library",
+      "work_date_or_version": "October 1–November 30, 2025",
+      "locality": "Benton and Bryant, Arkansas",
+      "medium": "Participant bingo sheet published as image",
+      "reproduction_credit": "Saline County Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.salinecountylibrary.org/fall-reading-challenge/",
+      "media_url": "https://sclar.patronpoint.com/asset/7%3Afall-reading-bingo-card",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete original PNG, 1545 × 2000 px, grid and reward band",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Saline County Library published this reproduction. Individual design and image credits unconfirmed. The library's program page carries an all-rights-reserved notice. Separately licensable component rights are unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A plaid and maple-leaf surround stops at the bold brown rules and white cells. Prompts include listening, asking for a librarian recommendation, leaving a catalog review and visiting a program. The separate bottom strip gives square thresholds and directs return to any branch."
+        }
+      ],
+      "media_mime": "image/png"
+    },
+    {
+      "artifact_id": "saline-fall-card",
+      "record_id": "saline-identity-alone",
+      "title": "Saline autumn bingo card",
+      "creator": "Saline County Library",
+      "work_date_or_version": "2025 program identity",
+      "locality": "Benton and Bryant, Arkansas",
+      "medium": "Web masthead reused in the center cell",
+      "reproduction_credit": "Saline County Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.salinecountylibrary.org/fall-reading-challenge/",
+      "media_url": "https://www.salinecountylibrary.org/wp-content/uploads/2025/10/White-Background.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Complete original PNG, 689 × 467 px",
+      "inspection": "complete-original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Saline County Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The multicolor leaf emblem and challenge title mirror the center cell but have no completion rules on their own. Grouped with the card whose identity they repeat."
+        }
+      ],
+      "media_mime": "image/png",
+      "duplicate_of": "saline-bingo-print"
+    },
+    {
+      "artifact_id": "strathcona-teen-campaign",
+      "record_id": "strathcona-closed-page",
+      "title": "Strathcona teen reporting page",
+      "creator": "Strathcona County Library",
+      "work_date_or_version": "Posted August 24, 2026, September–November edition",
+      "locality": "Sherwood Park, Alberta",
+      "medium": "Web program page and rotating form",
+      "reproduction_credit": "Strathcona County Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://sclibrary.ca/news/teen-fall-reading-challenge/",
+      "media_url": "https://sclibrary.ca/news/teen-fall-reading-challenge/",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Main article at a 1280 × 980 desktop viewport, closed-program state",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Strathcona County Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A black hierarchy on a white panel puts grade eligibility under the heading and the 15-minute qualifying day in prose. Separate October and November closure messages retain the monthly cadence without a seasonal illustration."
+        }
+      ]
+    },
+    {
+      "artifact_id": "strathcona-teen-campaign",
+      "record_id": "strathcona-october-fields",
+      "title": "Strathcona teen reporting page",
+      "creator": "Strathcona County Library",
+      "work_date_or_version": "Indexed October view of 2026 edition",
+      "locality": "Sherwood Park, Alberta",
+      "medium": "Source text of earlier public form",
+      "reproduction_credit": "Strathcona County Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://sclibrary.ca/news/teen-fall-reading-challenge/",
+      "media_url": "https://sclibrary.ca/news/teen-fall-reading-challenge/",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Indexed October form text, heading through monthly count and privacy wording",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Strathcona County Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The form asked for number of days at 15 minutes alongside grade and a contact route. The live December visit found the closed state. Submitting and client-side field behavior were not exercised."
+        }
+      ],
+      "duplicate_of": "strathcona-closed-page"
+    },
+    {
+      "artifact_id": "chelmsford-recommendations",
+      "record_id": "chelmsford-reading-room",
+      "title": "Chelmsford staff recommendations",
+      "creator": "Chelmsford Public Library Reading Room staff",
+      "work_date_or_version": "November 15, 2021",
+      "locality": "Chelmsford, Massachusetts",
+      "medium": "Web campaign follow-up and readers’ advisory",
+      "reproduction_credit": "Chelmsford Public Library Reading Room staff published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.chelmsfordlibrary.org/blog/fall-reading-challenge-what-we-are-reading",
+      "media_url": "https://www.chelmsfordlibrary.org/blog/fall-reading-challenge-what-we-are-reading",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Main article at a 1280 × 980 desktop viewport, banner through final return paragraph",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Chelmsford Public Library Reading Room staff published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Fall leaves frame the banner only. In the body, bold prompts sit by book covers and named title links into the library catalog. The footer explains the raffle unit and how to return a card in person or by email."
+        }
+      ]
+    },
+    {
+      "artifact_id": "cedar-springs-fall-guide",
+      "record_id": "cedar-program-flyer",
+      "title": "Cedar Springs autumn programs",
+      "creator": "Cedar Springs Public Library",
+      "work_date_or_version": "September–November 2025 program flyer",
+      "locality": "Cedar Springs, Michigan",
+      "medium": "One-page age-zoned circulation flyer",
+      "reproduction_credit": "Cedar Springs Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.cedarspringslibrary.org/files/4c44a77aa/Fall%2BPrograms%2B2025.pdf",
+      "media_url": "https://www.cedarspringslibrary.org/files/4c44a77aa/Fall%2BPrograms%2B2025.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), babies–PreK, elementary, teens and adult panels",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Cedar Springs Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Orange headers and a mottled background repeat across programs. The youngest and elementary panels mention a treasure-box reading adventure. Teens and adults are told to fill in a fall bookmark. The flyer describes the bookmark without reproducing it."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "warrenville-fall-back",
+      "record_id": "warrenville-cover-p1",
+      "title": "Warrenville Fall Back",
+      "creator": "Warrenville Public Library District",
+      "work_date_or_version": "Fall 2025 issue of Reading Matters",
+      "locality": "Warrenville, Illinois",
+      "medium": "Adult campaign panel in print guide",
+      "reproduction_credit": "Warrenville Public Library District published Reading Matters. Sponsor marks in the panel are separately attributable to the named sponsors.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://static.libnet.info/frontend-images/pdfs/warrenville/Newsletter/2025-fall_reading-matters.pdf",
+      "media_url": "https://static.libnet.info/frontend-images/pdfs/warrenville/Newsletter/2025-fall_reading-matters.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), central purple campaign spread with title and hours",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Warrenville Public Library District published Reading Matters. Sponsor marks in the panel are separately attributable to the named sponsors. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "White outlined display type, yellow and cyan bursts, and magenta recall book-fair promotion. White copy immediately under the title gives dates, 18+ and a 15-hour goal. The facing copy points to the adult-services desk and a web address."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "wixom-fall-2026",
+      "record_id": "wixom-library-news",
+      "title": "Wixom Fall into Reading campaign",
+      "creator": "Wixom Public Library",
+      "work_date_or_version": "Fall 2026 program guide",
+      "locality": "Wixom, Michigan",
+      "medium": "Multi-age newsletter campaign",
+      "reproduction_credit": "Wixom Public Library issued the guide. The repeated reading campaign graphic carries Beanstack branding in audience-specific panels. Specific illustration and template credits are unverified.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.wixomlibrary.org/media/206",
+      "media_url": "https://www.wixomlibrary.org/media/206#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Guide PDF at 125 dpi (1136 × 1448 px per page), page 2 upper-right column",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Wixom Public Library issued the guide. The repeated reading campaign graphic carries Beanstack branding in audience-specific panels. Specific illustration and template credits are unverified. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The all-ages campaign has one leaf-and-books image, with separate text-led goals of eight hours for kids and two books for teens and adults. The nearby Community Read actually names a shelf location, a different service from logging."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "wixom-fall-2026",
+      "record_id": "wixom-adults-panel",
+      "title": "Wixom Fall into Reading campaign",
+      "creator": "Wixom Public Library",
+      "work_date_or_version": "Fall 2026 program guide",
+      "locality": "Wixom, Michigan",
+      "medium": "Audience-specific placement",
+      "reproduction_credit": "Wixom Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.wixomlibrary.org/media/206",
+      "media_url": "https://www.wixomlibrary.org/media/206#page=4",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Guide PDF at 125 dpi (1136 × 1448 px per page), adult page lower right",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Wixom Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same artwork appears on a blush panel with a two-book goal and the registration address."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "wixom-library-news"
+    },
+    {
+      "artifact_id": "wixom-fall-2026",
+      "record_id": "wixom-kids-panel",
+      "title": "Wixom Fall into Reading campaign",
+      "creator": "Wixom Public Library",
+      "work_date_or_version": "Fall 2026 program guide",
+      "locality": "Wixom, Michigan",
+      "medium": "Audience-specific placement",
+      "reproduction_credit": "Wixom Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.wixomlibrary.org/media/206",
+      "media_url": "https://www.wixomlibrary.org/media/206#page=7",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Guide PDF at 125 dpi (1136 × 1448 px per page), kids page center right",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Wixom Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The artwork reappears on a red-orange panel with eight hours and a bag as the milestone."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "wixom-library-news"
+    },
+    {
+      "artifact_id": "wixom-fall-2026",
+      "record_id": "wixom-teens-panel",
+      "title": "Wixom Fall into Reading campaign",
+      "creator": "Wixom Public Library",
+      "work_date_or_version": "Fall 2026 program guide",
+      "locality": "Wixom, Michigan",
+      "medium": "Audience-specific placement",
+      "reproduction_credit": "Wixom Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.wixomlibrary.org/media/206",
+      "media_url": "https://www.wixomlibrary.org/media/206#page=8",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Guide PDF at 125 dpi (1136 × 1448 px per page), teen page lower right",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Wixom Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The art reappears beside a two-book goal in a cool gray-blue panel. The nearby Halloween event gives a date and venue but no reading goal or logging route."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "wixom-library-news"
+    },
+    {
+      "artifact_id": "christian-county-fall",
+      "record_id": "christian-reading-p7",
+      "title": "Christian County fall poster",
+      "creator": "Christian County Library",
+      "work_date_or_version": "September–October 2024 library guide",
+      "locality": "Christian County, Missouri",
+      "medium": "All-ages promotional poster",
+      "reproduction_credit": "Christian County Library issued the guide. The poster also includes identifiable third-party prize and Transformers imagery with separate rights.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://christiancountylibrary.org/wp-content/uploads/September-October-2024.pdf",
+      "media_url": "https://christiancountylibrary.org/wp-content/uploads/September-October-2024.pdf#page=7",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), upper and middle campaign panels above the card application strip",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Christian County Library issued the guide. The poster also includes identifiable third-party prize and Transformers imagery with separate rights. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The purple and pink autumn poster gives the date and all-ages label in a single pill, with minutes and activities spelled out underneath. Its top URL enters the challenge. The lower card application has its own QR code and purpose."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "nappanee-teen-fall",
+      "record_id": "nappanee-full-banner",
+      "title": "Nappanee teen campaign",
+      "creator": "Nappanee Public Library",
+      "work_date_or_version": "October 2–31, 2023",
+      "locality": "Nappanee, Indiana",
+      "medium": "Program web banner and landing notice",
+      "reproduction_credit": "Nappanee Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.nappaneelibrary.org/teen-fall-reading-challenge/",
+      "media_url": "https://www.nappaneelibrary.org/wp-content/uploads/2023/10/Teen-Fall-Reading-Challenge-Blue-Cover.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "resolution": "Original PNG (1366 × 768 px), date ribbon and illustrated title",
+      "inspection": "full-size",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Nappanee Public Library published this reproduction. Individual design and image credits unconfirmed. The landing page carries an all-rights-reserved notice. Specific illustration rights remain unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The illustration uses layered script over peach, green-edged letterforms and an isolated red date ribbon. The title and date are all the image can establish. The landing copy supplies teen eligibility and instructions."
+        }
+      ],
+      "media_mime": "image/png"
+    },
+    {
+      "artifact_id": "nappanee-teen-fall",
+      "record_id": "nappanee-program-copy",
+      "title": "Nappanee teen campaign",
+      "creator": "Nappanee Public Library",
+      "work_date_or_version": "October 2–31, 2023",
+      "locality": "Nappanee, Indiana",
+      "medium": "Landing notice source text",
+      "reproduction_credit": "Nappanee Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.nappaneelibrary.org/teen-fall-reading-challenge/",
+      "media_url": "https://www.nappaneelibrary.org/teen-fall-reading-challenge/",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Program section and YA title lists in source text",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "duplicate",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Nappanee Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The notice gives 12–18 eligibility, the hourly prize increments, a five-hour drawing threshold and in-branch card pickup. The YA group headings lead to separately linked catalog titles. The physical challenge card itself was not seen."
+        }
+      ],
+      "duplicate_of": "nappanee-full-banner"
+    },
+    {
+      "artifact_id": "bridgeport-bookmark-notice",
+      "record_id": "bridgeport-notice-p1",
+      "title": "Bridgeport bookmark notice",
+      "creator": "Bridgeport Public Library",
+      "work_date_or_version": "October 2025 Library Life",
+      "locality": "Bridgeport, Michigan",
+      "medium": "Newsletter notice for take-home bookmark",
+      "reproduction_credit": "The page credits Cassie S. for the newsletter. The library issued this PDF. The banner and adjacent cover-image rights are unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.bridgeportlibrary.org/files/85915734a/Bridgeport_Library_Life_October2025_Newsletter.pdf",
+      "media_url": "https://www.bridgeportlibrary.org/files/85915734a/Bridgeport_Library_Life_October2025_Newsletter.pdf#page=1",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), first paragraph under newsletter masthead",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "The page credits Cassie S. for the newsletter. The library issued this PDF. The banner and adjacent cover-image rights are unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The branch newspaper has a blackletter masthead and orange leaves. The challenge itself is a black-on-white heading and short block connecting circulation-desk pickup, crossed-off challenges, branch return and date range. The bookmark was not reproduced."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "lawrenceburg-falling-for-books",
+      "record_id": "lawrenceburg-bingo-banner",
+      "title": "Lawrenceburg Falling for Books",
+      "creator": "Lawrenceburg Public Library District",
+      "work_date_or_version": "September 2024 newsletter",
+      "locality": "Lawrenceburg, Indiana",
+      "medium": "Teen-and-adult bingo campaign banner",
+      "reproduction_credit": "Lawrenceburg Public Library District published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.lpld.lib.in.us/uploadIMG/rfUploads/PDF/2024/2024%20September%20Newsletter.pdf",
+      "media_url": "https://www.lpld.lib.in.us/uploadIMG/rfUploads/PDF/2024/2024%20September%20Newsletter.pdf#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), lower brown-and-orange two-panel banner",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Lawrenceburg Public Library District published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The left illustrated panel carries title and dates. A dense right panel gives a one-row bingo goal, a bookmark pickup at the Main Library and a separate whole-card badge. The tracker itself is not reproduced."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "west-fargo-five-genre",
+      "record_id": "west-fargo-five-genre-p12",
+      "title": "West Fargo five-genre banner",
+      "creator": "West Fargo Public Library",
+      "work_date_or_version": "September–November 2024 newsletter, challenge September–October",
+      "locality": "West Fargo, North Dakota",
+      "medium": "Genre campaign banner",
+      "reproduction_credit": "West Fargo Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.westfargo.org/DocumentCenter/View/9979/Sept---Nov-2024-West-Fargo-Public-Library-Newsletter-Magazine-PDF",
+      "media_url": "https://www.westfargo.org/DocumentCenter/View/9979/Sept---Nov-2024-West-Fargo-Public-Library-Newsletter-Magazine-PDF#page=12",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), lower banner only",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "West Fargo Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The legible banner uses a dark storybook scene and a pictured creature, spaceship and ghost between the title and the five genres. The listed genres and platform address make completion specific. Font substitution affected neighboring newsletter copy outside the banner."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "aurora-guide-context",
+      "record_id": "aurora-challenges-p18",
+      "title": "Aurora guide listing",
+      "creator": "Aurora Public Library and Town of Aurora",
+      "work_date_or_version": "Fall 2025",
+      "locality": "Aurora, Ontario",
+      "medium": "Municipal directory listing",
+      "reproduction_credit": "Aurora Public Library and Town of Aurora published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.aurora.ca/media/wj1nwilb/toa-program-guide-fall-2025-aoda-full-guide.pdf",
+      "media_url": "https://www.aurora.ca/media/wj1nwilb/toa-program-guide-fall-2025-aoda-full-guide.pdf#page=18",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "PDF page 18 (printed page 16), 1016 × 1329 px, top right",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Aurora Public Library and Town of Aurora published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Two seasonal reading entries appear as age-labeled bullets with one signup link. The listing exposes no distinct reporting form or goal. Keep as context rather than filling the artifact count."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "carthage-fall-context",
+      "record_id": "carthage-news-p2",
+      "title": "Carthage fall download notice",
+      "creator": "Carthage Public Library",
+      "work_date_or_version": "August 2022",
+      "locality": "Carthage, Illinois",
+      "medium": "Newsletter notice",
+      "reproduction_credit": "Carthage Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.carthagepubliclibrary.com/uploads/4/2/6/0/42607329/library_newsletter_aug_2022_v3_no_7.pdf",
+      "media_url": "https://www.carthagepubliclibrary.com/uploads/4/2/6/0/42607329/library_newsletter_aug_2022_v3_no_7.pdf#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), small first-column challenge notice",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Carthage Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The notice offers download or in-branch pickup with an October end, but lacks the record mechanics. Its linked card returned 404."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "somerset-board-context",
+      "record_id": "somerset-minutes-p2",
+      "title": "Somerset fall challenge board minutes",
+      "creator": "Somerset County Library",
+      "work_date_or_version": "October 2020 board minutes",
+      "locality": "Somerset County, Maryland",
+      "medium": "Internal program report published as minutes",
+      "reproduction_credit": "Somerset County Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.somelibrary.org/pdf/boardminutes/202010boardminutes.pdf",
+      "media_url": "https://www.somelibrary.org/pdf/boardminutes/202010boardminutes.pdf#page=2",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Letter PDF, rendered at 125 dpi (1063 × 1375 px per page), opening paragraph",
+      "inspection": "full-artifact",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": true,
+      "handling": "Somerset County Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The minutes document a fall initiative logging minutes for prizes. Nearby summer participation totals are a different program and say nothing about the fall tracker. No participant materials are reproduced."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "artifact_id": "andover-log-lead",
+      "record_id": "andover-log-unavailable",
+      "title": "Andover adult fall log lead",
+      "creator": "Andover Public Library",
+      "work_date_or_version": "2024, indexed announcement",
+      "locality": "Andover, Ohio",
+      "medium": "Adult paper reading log lead",
+      "reproduction_credit": "Andover Public Library published this reproduction. Individual design and image credits unconfirmed.",
+      "rights_checked_at": "2026-12-08",
+      "source_url": "https://www.andover.lib.oh.us/live/2024/09/19/2024-adult-fall-reading-challenge/",
+      "media_url": "https://www.andover.lib.oh.us/live/2024/09/19/2024-adult-fall-reading-challenge/",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "resolution": "Announcement and log unavailable through direct and tool routes",
+      "inspection": "unavailable",
+      "source_verified": true,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "review_status": "original",
+      "generated": false,
+      "downloaded": false,
+      "handling": "Andover Public Library published this reproduction. Individual design and image credits unconfirmed. Broader rights and permission unconfirmed. Checked 2026-12-08. Citation and analysis only. No public embedding, crop, download offer or production reuse.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Search text identifies a printable log. It does not support a visual claim."
+        }
+      ]
+    }
+  ]
+}
