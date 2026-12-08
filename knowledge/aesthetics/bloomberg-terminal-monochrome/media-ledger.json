@@ -20,8 +20,12 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Texture,Shape,Spatial,Cultural",
-            "markers"
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "Lines, compact text and a small chart use one luminous yellow-green display hue; red, amber and green physical keys are visible separately below."
         }
@@ -49,8 +53,12 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Texture,Shape,Spatial,Cultural",
-            "markers"
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "The red control strip sits above amber headlines and pale metadata. A compact chart shares the same pane on the right."
         }
@@ -78,8 +86,12 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Texture,Shape,Spatial,Cultural",
-            "markers"
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "A tightly aligned signed numeric table separates change from value. Red and green distinguish changes, with signs and column labels providing a second cue."
         }
@@ -107,7 +119,10 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Texture,Spatial"
+            "palette",
+            "type",
+            "texture",
+            "spatial"
           ],
           "observation": "A pale search input leads to category counts, text results and an orange-and-white earnings bar chart. Orange chart bars have a different role from orange headline text."
         }
@@ -116,7 +131,7 @@
       "downloaded": true
     },
     {
-      "record_id": "bbg-top-2",
+      "record_id": "bbg-top-02",
       "artifact_id": "bbg-top",
       "title": "Top News (TOP)",
       "creator": "Bloomberg / Bloomberg for Education",
@@ -135,8 +150,10 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Spatial,Cultural",
-            "markers"
+            "palette",
+            "type",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "A second TOP view shows page tabs and the active story-list context with the security retained in the top toolbar."
         }
@@ -165,8 +182,10 @@
       "observations": [
         {
           "dimensions": [
-            "Type,Shape,Spatial,Cultural",
-            "markers"
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "The security and function remain above a text menu. A blue selection band and a numbered list support scanning the domains."
         }
@@ -194,7 +213,10 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Texture,Shape,Spatial"
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
           ],
           "observation": "The orange active criteria row runs across a dark stack between a left filter list and right criteria detail."
         }
@@ -222,7 +244,10 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Texture,Spatial"
+            "palette",
+            "type",
+            "texture",
+            "spatial"
           ],
           "observation": "A blue area chart shares the page with compact amber text and bright values. The chart has no gain or loss color role in this pane."
         }
@@ -250,7 +275,9 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Spatial"
+            "palette",
+            "type",
+            "spatial"
           ],
           "observation": "The red function strip remains while the page switches to instructional headings, body text and a selected course section."
         }
@@ -278,7 +305,10 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Type,Shape,Spatial"
+            "palette",
+            "type",
+            "shape",
+            "spatial"
           ],
           "observation": "The middle screenshot shows the new question text box as an amber ruled field, a green help icon, and separately labeled action buttons."
         }
@@ -306,8 +336,9 @@
       "observations": [
         {
           "dimensions": [
-            "Type,Spatial,Cultural",
-            "markers"
+            "type",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "The top screenshot presents a navigation list at left and a labeled help article beside it, with an embedded example screen."
         }
@@ -335,8 +366,11 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Texture,Shape,Spatial,Cultural",
-            "markers"
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "An orange comparative line and distribution sit next to a blue series and pale line on a labeled panel."
         }
@@ -364,8 +398,11 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Texture,Shape,Spatial,Cultural",
-            "markers"
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "Green and red candles fill the chart and a cyan moving-average line remains identifiable through its named legend. A blue histogram shares the time axis."
         }
@@ -393,8 +430,11 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Texture,Shape,Spatial,Cultural",
-            "markers"
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "Green outlined trade markers share the view with several trace colors. Text legends explain each series."
         }
@@ -422,8 +462,11 @@
       "observations": [
         {
           "dimensions": [
-            "Palette,Texture,Shape,Spatial,Cultural",
-            "markers"
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
           ],
           "observation": "A cyan layer traces coastlines and vessel points over a muted map, functioning as a spatial data layer."
         }

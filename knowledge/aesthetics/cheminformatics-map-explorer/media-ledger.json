@@ -1,0 +1,473 @@
+{
+  "media": [
+    {
+      "record_id": "flavor-map-01",
+      "artifact_id": "flavor-map",
+      "title": "FlavorDB Visual Search",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1636×848",
+      "view": "category overview",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Equal-style rectangles encode categories through labels and a blue gradient. A small scale appears above the grid."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "flavor-map-02",
+      "artifact_id": "flavor-map",
+      "title": "FlavorDB Visual Search",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search_dairy.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1616×789",
+      "view": "Dairy drill-down",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The same rectangular layout changes from named categories to named dairy items."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "flavor-map-01"
+    },
+    {
+      "record_id": "flavor-map-03",
+      "artifact_id": "flavor-map",
+      "title": "FlavorDB Visual Search",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search_butter.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1619×779",
+      "view": "Butter tooltip",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The selected tile exposes a small tooltip with a text link for the named ingredient."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "flavor-map-01"
+    },
+    {
+      "record_id": "flavor-map-04",
+      "artifact_id": "flavor-map",
+      "title": "FlavorDB Visual Search",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/visual_search_butter_details.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1599×1665",
+      "view": "linked Butter detail",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The detail title names the ingredient and the source, with a row-oriented list of associated records below."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true,
+      "duplicate_of": "flavor-map-01"
+    },
+    {
+      "record_id": "flavor-network-01",
+      "artifact_id": "flavor-network",
+      "title": "Flavor Network",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/flavor_network.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1831×1831",
+      "view": "highlight view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A circular ingredient layout leaves empty spaces between groups. Saturated connections from the active region stand out against many pale lines."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "flavor-molecular-search-01",
+      "artifact_id": "flavor-molecular-search",
+      "title": "Flavor Molecules Search",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/molecular_search.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1595×1140",
+      "view": "query form and drawing panel",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A line drawing editor occupies the right side. The left form lists filter labels and a separate action; each system has its own controls."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "flavor-entity-search-01",
+      "artifact_id": "flavor-entity-search",
+      "title": "FlavorDB ingredient search",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/entity_search.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1577×981",
+      "view": "entity search results",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A labeled input form and result table identify beverage ingredients by row and separate their categories from source names."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "flavor-source-search-01",
+      "artifact_id": "flavor-source-search",
+      "title": "FlavorDB natural source search",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/natural_source_search.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1567×585",
+      "view": "source search results",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Visible result columns link a named ingredient entity to a natural source. The result count sits above the table."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "flavor-pairing-01",
+      "artifact_id": "flavor-pairing",
+      "title": "Flavor Pairing",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/flavor_pairing.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1663×3743",
+      "view": "parsnip pairing view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Named ingredient context appears above a ranked table and a wide horizontal graphic. Headings preserve the two different ways to read related records."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "flavor-molecular-stats-01",
+      "artifact_id": "flavor-molecular-stats",
+      "title": "FlavorDB category scatter chart",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/molecular_stats.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1438×661",
+      "view": "natural flavor molecule statistics",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The chart labels the x-axis as logarithmic and adds a numeric purple scale above bubbles. The map axes and the scale are separate regions."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "flavor-entity-stats-01",
+      "artifact_id": "flavor-entity-stats",
+      "title": "FlavorDB ingredient count chart",
+      "creator": "FlavorDB project, Complex Systems Lab, IIIT Delhi",
+      "provenance": "Author-maintained guide to the research tool published in Nucleic Acids Research, 2018 issue; screenshot date unspecified",
+      "source_url": "https://cosylab.iiitd.edu.in/flavordb/how_to_use",
+      "media_url": "https://cosylab.iiitd.edu.in/flavordb/static/images/entity_stats.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1007×513",
+      "view": "category pie chart",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A colored legend names the categories while an active slice has a text tooltip with its name, count, and proportion."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "chem-silicon-01",
+      "artifact_id": "chem-silicon",
+      "title": "Amorphous Silicon with Density of State",
+      "creator": "Chemiscope developers / COSMO group, EPFL",
+      "provenance": "Public material example, browser capture v1.1.1-15-ge89beaf, December 2026",
+      "source_url": "https://chemiscope.org/",
+      "media_url": "https://chemiscope.org/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1320×1000 live viewer",
+      "view": "Examples → Amorphous Silicon, initial atom view",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A labeled scalar color bar sits beside a 2D projection. The selected marker has a dark outline and the atom viewer dims surrounding structure."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "chem-zeolites-01",
+      "artifact_id": "chem-zeolites",
+      "title": "Atlas of Zeolite Environments",
+      "creator": "Chemiscope developers / COSMO group, EPFL",
+      "provenance": "Public material example, browser capture v1.1.1-15-ge89beaf, December 2026",
+      "source_url": "https://chemiscope.org/",
+      "media_url": "https://chemiscope.org/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1320×1000 live viewer",
+      "view": "Examples → Zeolites, first captured state",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A 3D plot separates axis labels and a unit-bearing gradient from a linked lattice display. Selected structure 493 and atom 16 are visible below the detail panel."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": false
+    },
+    {
+      "record_id": "chem-zeolites-02",
+      "artifact_id": "chem-zeolites",
+      "title": "Atlas of Zeolite Environments",
+      "creator": "Chemiscope developers / COSMO group, EPFL",
+      "provenance": "Public material example, browser capture v1.1.1-15-ge89beaf, December 2026",
+      "source_url": "https://chemiscope.org/",
+      "media_url": "https://chemiscope.org/",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "1320×1000 live viewer",
+      "view": "Examples → Zeolites, advance the focused Structure slider by one",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The Structure value changes from 493 to 494 while Atom stays 16. The highlighted location and lattice presentation both change; the property color scale stays labeled."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": false,
+      "duplicate_of": "chem-zeolites-01"
+    }
+  ]
+}
