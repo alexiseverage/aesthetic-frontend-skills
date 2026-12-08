@@ -2,8 +2,8 @@
 slug: digitized-fighting-arenas
 label: Digitized Fighting Arenas
 family: digital-internet-native
-era: 1992–1995 US coin-operated raster fighting games
-aliases: ["Mortal Kombat arcade aesthetic", "Midway-era fighting arenas"]
+era: 1992–1995 arcade fighting games and the 1993 Genesis / Mega Drive port
+aliases: ["Mortal Kombat arcade aesthetic", "Midway-era fighting arenas", "Sega Genesis Mortal Kombat", "Mega Drive Mortal Kombat"]
 status: canonical
 evidence_level: standard
 related: ["8-bit-pixel", "vector-arcade-graphics", "cute-arcade-puzzle-boards"]
@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The player sees a place in side elevation. A few feet of usable floor in front of a whole imagined world carry the action. In Midway’s first three *Mortal Kombat* arcade games and *Ultimate Mortal Kombat 3*, layered scenery meets a narrow, sharply lettered score display. This entry covers that particular screen and cabinet lineage. Films, later polygonal games and fighting games generally have different art direction. The [research profile](../../../knowledge/aesthetics/digitized-fighting-arenas.md) examines 34 distinct works.
+The player sees a place in side elevation. A few feet of usable floor in front of a whole imagined world carry the action. In Midway’s first three *Mortal Kombat* arcade games and *Ultimate Mortal Kombat 3*, layered scenery meets a narrow, sharply lettered score display. This entry covers that particular screen and cabinet lineage. Films, later polygonal games and fighting games generally have different art direction. The [research profile](../../../knowledge/aesthetics/digitized-fighting-arenas.md) examines 34 arcade works and the original 1993 Mega Drive / Genesis port’s screen system.
 
 ## 7-Dimension Profile
 
@@ -47,6 +47,12 @@ The player sees a place in side elevation. A few feet of usable floor in front o
 ## Frontend / UI Guidance
 
 For a venue programmer, let the player audition a complete arena before assigning it to a round. Keep the round number, chosen venue and confirmation physically together. On narrow screens move the round sheet beneath the scene. For a scoreboard, anchor the two names at opposite ends of the same rail, with the round at centre. Announce a changed score in text without flashing the stage.
+
+### The 1993 Mega Drive / Genesis port
+
+Use a low-relief stone surface for the menu. In the [original game screens](https://megadrivecodex.com/games/mortal-kombat/), shallow rectangular cuts hold the options, and a thick red frame picks one brightly backed cell. Narrow yellow lettering sits above the grid. The battle plan changes scale, repeating a small square beside a broad nameplate for each rung. A selection interface can use the same distinction between browsing candidates and committing a running order.
+
+The match display has two thin green rails edged in yellow, with a light number between them. Give that number a real job, such as showing the number of slots filled. Reserve saturated color for the rails, cursor and distant scenery. On The Pit, silver cloud tops and black cloud undersides read clearly against ultramarine even at the size of a thumbnail. Use these relationships to design original stages.
 
 ## Information Structure / Interaction
 

@@ -3,11 +3,11 @@ slug: digitized-fighting-arenas
 label: Digitized Fighting Arenas
 first_researched: "2026-12-07"
 last_updated: "2026-12-07"
-source: "Midway arcade stage and screen designs preserved by Mortal Kombat Warehouse; original US operator flyers cataloged by The Arcade Flyer Archive"
-image_count: 34
+source: "Midway arcade stage and screen designs preserved by Mortal Kombat Warehouse; original US operator flyers cataloged by The Arcade Flyer Archive; 1993 Mega Drive port screens preserved by Mega Drive Codex"
+image_count: 35
 evidence_level: standard
 new_aesthetic: false
-aliases: ["Mortal Kombat arcade aesthetic", "Midway-era fighting arenas"]
+aliases: ["Mortal Kombat arcade aesthetic", "Midway-era fighting arenas", "Sega Genesis Mortal Kombat", "Mega Drive Mortal Kombat"]
 ---
 
 # Digitized Fighting Arenas
@@ -16,9 +16,11 @@ A descriptive catalog term for the scenic and interface system developed in the 
 
 ## Direct Media Audit
 
-47 legible full-media records represent 34 qualifying works, all directly inspected as stills. They comprise 29 distinct arena designs, four original US sales flyers, and the *Mortal Kombat II* screen interface counted once across four states. The nine additional versions include repeated stages, flyer reverses and UI states. Four more examples are informative exclusions. The pit-bottom scene lacks the play lane. The Bank and Rooftop reuse the Street’s tower, and Scislac Busorez shares elements with The Pit II. No thumbnail, secondary text, generated asset, captured video or inferred behavior contributes to the count.
+The original arcade study’s 47 legible full-media records represent 34 qualifying works, all directly inspected as stills. They comprise 29 distinct arena designs, four original US sales flyers, and the *Mortal Kombat II* screen interface counted once across four states. The nine additional versions include repeated stages, flyer reverses and UI states. Four more examples are informative exclusions. The pit-bottom scene lacks the play lane. The Bank and Rooftop reuse the Street’s tower, and Scislac Busorez shares elements with The Pit II. No thumbnail, secondary text, generated asset, captured video or inferred behavior contributes to the count.
 
-The intentional concentration on one American studio makes the stage names, platforms and dates reasonably traceable. It cannot establish how often other arcade studios used the same techniques. The reference files were examined temporarily and are linked here. No game assets are distributed.
+Five additional screen captures document the 1993 Mega Drive port. They count together as one screen system, bringing the combined study to 35 works. The two stage captures below revisit existing arena designs.
+
+The arcade study’s concentration on one American studio makes the stage names, platforms and dates reasonably traceable. It cannot establish how often other arcade studios used the same techniques. The reference files were examined temporarily and are linked here. No game assets are distributed.
 
 ## Source Context
 
@@ -102,6 +104,22 @@ The Arcade Flyer Archive's high-resolution prints supply the typography evidence
 
 A vector-display playfield remains intelligible through luminous contours. Here the depth and material of filled scenery are essential. Cute Arcade Puzzle Boards can also have score rails, but divide the active surface into cells. The 2D arcade interface can use a cell grid to choose a participant while keeping the arena itself a lane. This is a distinct, narrowly sourced system adjacent to 8-bit Pixel. Its population should not be generalized to all coin-op games.
 
+## Mega Drive / Genesis port study
+
+The [1993 game preservation record](https://megadrivecodex.com/games/mortal-kombat/) identifies the Probe Software conversion and links its manual and screen captures. The images below were inspected as complete 1280 × 960 captures. The curved margins, scanlines and color fringes belong to this presentation of the game. The printed palette and original raster timings cannot be recovered from those features.
+
+| Screen | Observed design relationship |
+| --- | --- |
+| [Menu](https://assets.megadrivecodex.com/screenshots/mortal-kombat/Menu.jpg) | A tall, granular gray slab holds three incised panels. Narrow red title letters, pale options and a green start prompt occupy different panels. |
+| [Choose Your Fighter](https://assets.megadrivecodex.com/screenshots/mortal-kombat/Choose%20Your%20Fighter.jpg) | Little squares sit over saturated fields. A thick red outer lip picks one square. Yellow heading letters and a green prompt share the overarching stone surface. |
+| [Battle Plan](https://assets.megadrivecodex.com/screenshots/mortal-kombat/Battle%20Plan.jpg) | A small square sits beside each long stone nameplate. Lit and dark opposite edges give the type panels a shallow projection. Stacked rows read as the tournament order. |
+| [Warrior Shrine](https://assets.megadrivecodex.com/screenshots/mortal-kombat/Warrior%20Shrine.jpg) | Narrow green bars edged in yellow flank the centered light number. The deep blue sky and broad foreground pavement leave three levels of depth legible through the overlay. |
+| [The Pit](https://assets.megadrivecodex.com/screenshots/mortal-kombat/The%20Pit.jpg) | A near stone span runs edge to edge across a blue field. Silver-rimmed clouds recede in bands and the paired rails keep their position. |
+
+A venue selector can use the square for a cropped location emblem and the long plate for the assigned venue. A red cursor and a persistent check can communicate separate preview and assignment states. These are new uses for the screen structure.
+
 ## Research Updates
+
+- **2026-12-07** — Compared five screens from the 1993 Mega Drive port. Counted their shared UI as one additional work.
 
 - 2026-12-07. Inspected the four early arcade arena collections, the native interface states and four two-sided US flyers. Collapsed repeated scenery and promotional reverses. The later environment batch supplied industrial and bright-day exceptions. The flyer comparison qualified the display-color claim. Historical motion timing and individual scenery artist credits remain open.
