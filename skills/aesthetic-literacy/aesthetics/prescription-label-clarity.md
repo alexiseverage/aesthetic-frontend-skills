@@ -8,7 +8,7 @@ aliases:
 - prescription label design
 - medication label clarity
 status: canonical
-evidence_level: limited
+evidence_level: "limited"
 related:
 - high-performance-hmi
 - flat-design
@@ -19,6 +19,10 @@ subsets: []
 # Prescription Label Clarity
 
 Prescription Label Clarity is a patient-safety aesthetic built from oversized medication hierarchy, same-view grouping, warning-zone clarity, tactile label architecture, and calm domestic trust. It is an information design system for medication understanding, not generic health minimalism.
+
+## Design check
+
+Use dummy identity text and a visibly marked training specimen. Ask the reader to locate the item name, the named recipient and the contact field at actual scale, in grayscale and with a long recipient name. Preserve approved content and applicable field requirements for a real dispensing project.
 
 ## Scope
 

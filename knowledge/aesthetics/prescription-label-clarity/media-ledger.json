@@ -1,0 +1,432 @@
+{
+  "media": [
+    {
+      "record_id": "tong-1-01",
+      "artifact_id": "tong-1",
+      "title": "Tong et al. specimen 1 — 102 × 52 mm horizontal rule format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 7, specimen 1",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "One full-width instruction body sits above a horizontal rule. Patient, expiry and reference fields align below. The warning reads through weight rather than color."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-2-01",
+      "artifact_id": "tong-2",
+      "title": "Tong et al. specimen 2 — 102 × 52 mm two-column cream format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 7, specimen 2",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A thin vertical rule divides the instruction and patient/pharmacy information. An italic brand line and bold instruction phrase offer distinct emphasis."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-3-01",
+      "artifact_id": "tong-3",
+      "title": "Tong et al. specimen 3 — 80 × 40 mm two-column tablet format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 7, specimen 3",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The two-column scheme fits a narrower label. Separate left lines keep the specimen's name and instructions readable while the right panel groups record fields."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-4-01",
+      "artifact_id": "tong-4",
+      "title": "Tong et al. specimen 4 — 102 × 52 mm ruled four-column format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 7, specimen 4",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bold title at the top of each cell and vertical rules create a visibly separable grid under the primary instruction field."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-6-01",
+      "artifact_id": "tong-6",
+      "title": "Tong et al. specimen 6 — 102 × 52 mm suspension format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 8, specimen 6",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A bold capitalized active name and sentence fragments dominate the upper block. The patient and pharmacy fields split into two columns below one horizontal divider."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-7-01",
+      "artifact_id": "tong-7",
+      "title": "Tong et al. specimen 7 — 80 × 40 mm compact suspension format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 8, specimen 7",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The smaller label uses a short bulleted instruction block and a horizontally aligned row of administrative fields below it."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-10-01",
+      "artifact_id": "tong-10",
+      "title": "Tong et al. specimen 10 — 102 × 52 mm split suspension format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 9, specimen 10",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A two-column, approximately even split puts long instruction copy on the left and patient and pharmacy labels on the right. Several words wrap inside the left column."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-11-01",
+      "artifact_id": "tong-11",
+      "title": "Tong et al. specimen 11 — 102 × 52 mm eye-drop format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 9, specimen 11",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Active name, form and brand get individually stacked bold lines. The secondary patient and pharmacy panel stays aligned across a thin rule."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-13-01",
+      "artifact_id": "tong-13",
+      "title": "Tong et al. specimen 13 — 80 × 40 mm top warning format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 10, specimen 13",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The warning appears as a high-position red text header. The label body leaves space between the dose text block and columns of administrative details."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-14b-01",
+      "artifact_id": "tong-14b",
+      "title": "Tong et al. specimen 14B — 102 × 58 mm expanded grid format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 10, specimen 14B",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A name and prose instruction sit above a four-column grid, with two middle cells filled dark. The caution is a red line below the grid."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "tong-15-01",
+      "artifact_id": "tong-15",
+      "title": "Tong et al. specimen 15 — 102 × 52 mm explicitly labeled fields format",
+      "creator": "Vivien Tong, Parisa Aslani, David K. Raynor and collaborators; graphic designer Brian Parkinson",
+      "provenance": "Published 2021, Health Expectations 24:1125–1136, fictional medicine label study",
+      "source_url": "https://doi.org/10.1111/hex.13203",
+      "media_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8369108/supplementaryFiles",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1282×1813 rendered supplement page",
+      "view": "HEX-24-1125-s001.pdf in the source archive, p. 10, specimen 15",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Separate role labels for brand and active ingredient remain adjacent to their values. The patient and pharmacy region has a horizontal divider."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "clear-rx-pack-01",
+      "artifact_id": "clear-rx-pack",
+      "title": "Target ClearRx Prescription System",
+      "creator": "Deborah Adler and Klaus Rosburg; manufactured by Setco; product photo provided by Target",
+      "provenance": "2004 design, 2005 implementation; MoMA 86.2006.a–r; reproduced by NCPDP in April 2013",
+      "source_url": "https://www.moma.org/collection/works/94534",
+      "media_url": "https://www.ncpdp.org/NCPDP/media/pdf/WhitePaper/NCPDP-UMS-WhitePaper.pdf#page=42",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1318×1705 rendered white paper page",
+      "view": "p. 42, lower product photo",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The flat front shows a separate named label block while warning content is on another flat face. Opaque colored rings are outside the content area; very small specimen text is soft in this reproduction."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    },
+    {
+      "record_id": "fip-pictograms-01",
+      "artifact_id": "fip-pictograms",
+      "title": "FIP pictogram-based prescription label illustration",
+      "creator": "International Pharmaceutical Federation (FIP), attributed by NCPDP",
+      "provenance": "2013 NCPDP white paper, appendix F",
+      "source_url": "https://www.ncpdp.org/NCPDP/media/pdf/WhitePaper/NCPDP-UMS-WhitePaper.pdf#page=46",
+      "media_url": "https://www.ncpdp.org/NCPDP/media/pdf/WhitePaper/NCPDP-UMS-WhitePaper.pdf#page=46",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1275×1650 rendered white paper page",
+      "view": "p. 46, lower label specimen",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A name strip and administrative lines sit above large pictogram cells. A plain text instruction runs below those cells, so the icon shapes are accompanied by words."
+        }
+      ],
+      "handling": "Link only. Source artwork and photography are not redistributed.",
+      "downloaded": true
+    }
+  ]
+}
