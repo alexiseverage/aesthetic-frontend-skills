@@ -1,0 +1,904 @@
+{
+  "media": [
+    {
+      "record_id": "lathcoats-row-sign-view",
+      "artifact_id": "lathcoats-row-sign",
+      "title": "Pick Your Own Apples at Lathcoats Farm",
+      "creator": "Lathcoats Farm, grower and publisher",
+      "source_url": "https://www.eapples.co.uk/apples/pyo-apples",
+      "media_url": "https://www.eapples.co.uk/uploads/PYO_Apple_sign_600x500mm.pdf_%2812%29_.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Bottom edge, Row 1 entrance and right key",
+      "resolution": {
+        "width": 2000,
+        "height": 1414
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.eapples.co.uk/apples/pyo-apples",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Blue tag shapes mark the numbers at the ends of long cultivar strips. The blue tag appears again in the key. Red and green dots register picking status independently of strip location."
+        }
+      ]
+    },
+    {
+      "record_id": "lathcoats-faq-view",
+      "artifact_id": "lathcoats-faq",
+      "title": "Pick Your Own Apples FAQs",
+      "creator": "Lathcoats Farm, grower and publisher",
+      "source_url": "https://www.eapples.co.uk/apples/pyo-apples",
+      "media_url": "https://www.eapples.co.uk/uploads/PYO_Apples_FAQs.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 2, first and final questions",
+      "resolution": {
+        "width": 1365,
+        "height": 1930
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.eapples.co.uk/apples/pyo-apples",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "A white text panel keeps bold questions clear of the blossom frame. The grower describes a blue number and variety tag on the first stake in each row, and asks visitors to check that day's picking."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "lathcoats-faq-boundary",
+      "artifact_id": "lathcoats-faq",
+      "title": "Pick Your Own Apples FAQs",
+      "creator": "Lathcoats Farm, grower and publisher",
+      "source_url": "https://www.eapples.co.uk/apples/pyo-apples",
+      "media_url": "https://www.eapples.co.uk/uploads/PYO_Apples_FAQs.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 3, question about access",
+      "resolution": {
+        "width": 1365,
+        "height": 1930
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.eapples.co.uk/apples/pyo-apples",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The same typography separates a question about access from the local rules regarding barriers and machinery."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "lathcoats-faq-view"
+    },
+    {
+      "record_id": "star-map-view",
+      "artifact_id": "star-map",
+      "title": "2026 Star Orchard Map",
+      "creator": "Star Orchard LLC, grower and publisher",
+      "source_url": "https://www.starorchard.com/orchard-map",
+      "media_url": "https://www.starorchard.com/_files/ugd/d307c8_de2693205f3b4ee89e99a4a5190d6255.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, lower mixed areas, bridge and rules column",
+      "resolution": {
+        "width": 1403,
+        "height": 1815
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.starorchard.com/orchard-map",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Pale strips name cultivars. Dark solid blocks state employee and private restrictions. Dashed car arrows reach the bridge. Mixed areas refer to the reverse guide."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "star-map-web",
+      "artifact_id": "star-map",
+      "title": "2026 Star Orchard Map",
+      "creator": "Star Orchard LLC, grower and publisher",
+      "source_url": "https://www.starorchard.com/orchard-map",
+      "media_url": "https://static.wixstatic.com/media/d307c8_5eeb6e9478ff466f826aed4fae7a1355~mv2.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Standalone website JPEG, entire sheet",
+      "resolution": {
+        "width": 2004,
+        "height": 2500
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.starorchard.com/orchard-map",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Same mixed area callouts, bridge, prices and row layout as the PDF map."
+        }
+      ],
+      "duplicate_of": "star-map-view"
+    },
+    {
+      "record_id": "star-guide-view",
+      "artifact_id": "star-guide",
+      "title": "Star Orchard Apple Guide",
+      "creator": "Star Orchard LLC, grower and publisher",
+      "source_url": "https://www.starorchard.com/orchard-map",
+      "media_url": "https://www.starorchard.com/_files/ugd/d307c8_de2693205f3b4ee89e99a4a5190d6255.pdf#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 2, date column, Honeycrisp row and mixed-area footnotes",
+      "resolution": {
+        "width": 1403,
+        "height": 1815
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.starorchard.com/orchard-map",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Gray bands group expected ripe dates. Bold names face descriptions and uses. Honeycrisp has a store-only qualifier. The footnotes index the named mixed areas on the other side."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "kielbasa-map-view",
+      "artifact_id": "kielbasa-map",
+      "title": "Kielbasa Orchards Map",
+      "creator": "Kielbasa Orchards, grower and publisher",
+      "source_url": "https://kielbasaorchards.com/pick-your-own-apples",
+      "media_url": "https://img1.wsimg.com/blobby/go/58a39b5d-fb07-461f-b07b-eda3a094dea3/Orchard%20Map%202026%20b.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, row 16 and PYO Apples index",
+      "resolution": {
+        "width": 1276,
+        "height": 1651
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://kielbasaorchards.com/pick-your-own-apples",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Uniform pale green strips have black letter divisions and numbered ends. One Honeycrisp segment is indexed as 16C without a Honeycrisp-specific hue."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "cool-apple-map-view",
+      "artifact_id": "cool-apple-map",
+      "title": "Cool Apple Orchard Tree Map",
+      "creator": "Cool Apple Orchard, grower and publisher",
+      "source_url": "https://www.coolappleorchard.com/orchard-map",
+      "media_url": "https://www.coolappleorchard.com/_files/ugd/7082a0_fe3a289e8a734d74a4086fa8053e5c62.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, lower-left position marker and date key at right",
+      "resolution": {
+        "width": 1815,
+        "height": 1403
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.coolappleorchard.com/orchard-map",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Named color cells sit in numbered horizontal runs beside a stepped blue creek. The position star sets a starting landmark. The date key labels harvest dates as estimated."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "thiessen-map-view",
+      "artifact_id": "thiessen-map",
+      "title": "Thiessen Orchards Apple Map",
+      "creator": "Thiessen Orchards, grower and publisher",
+      "source_url": "https://thiessenorchards.com/apples/",
+      "media_url": "https://thiessenorchards.com/wp-content/uploads/2026/07/map-2026.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Center corridors and New Gala and New Ambrosia blocks",
+      "resolution": {
+        "width": 2560,
+        "height": 1804
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://thiessenorchards.com/apples/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "White tractor corridors and gray walking paths are labeled separately. Cultivar names sit in colored blocks. Some mapped plantings state a future picking year."
+        }
+      ]
+    },
+    {
+      "record_id": "brant-map-view",
+      "artifact_id": "brant-map",
+      "title": "Brant’s Orchard Map",
+      "creator": "Brant’s Apple Orchard, grower and host",
+      "source_url": "https://brantsappleorchard.com/",
+      "media_url": "https://brantsappleorchard.com/wp-content/uploads/2020/07/Orchard-Map.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, Dibble Road and the narrow right inset",
+      "resolution": {
+        "width": 1650,
+        "height": 1238
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://brantsappleorchard.com/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "type",
+            "spatial"
+          ],
+          "observation": "White cultivar lettering follows the orientation of photographed rows. Brackets group neighboring rows. The right inset is another block on the same map."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "demarest-map-view",
+      "artifact_id": "demarest-map",
+      "title": "Demarest Farms Orchard Map",
+      "creator": "Demarest Farms, grower and publisher",
+      "source_url": "https://demarestfarms.com/",
+      "media_url": "https://demarestfarms.com/wp-content/uploads/2024/05/DF-Orchard-Map-2024-V2-29.6-x-10.5-cm.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, central trellis and right parking area",
+      "resolution": {
+        "width": 1924,
+        "height": 683
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://demarestfarms.com/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Letter-spaced names turn to follow the trellis blocks. Red apple shapes mark corners while parking and play area are labeled separately."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "clark-map-view",
+      "artifact_id": "clark-map",
+      "title": "Clark’s Apple Orchard Map",
+      "creator": "Clark’s Apple Orchard, grower and publisher",
+      "source_url": "https://clarksapple.com/2018/07/16/orchard-map/",
+      "media_url": "https://clarksapple.com/wp-content/uploads/2018/07/clarks-orchard-map1.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, left and right plot grids",
+      "resolution": {
+        "width": 1650,
+        "height": 1275
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://clarksapple.com/2018/07/16/orchard-map/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two green grids overlay a gray aerial ground. Individual cells keep location and variety together, with some handwritten amendments. A script mark is reserved for branding."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "piper-map-view",
+      "artifact_id": "piper-map",
+      "title": "Piper Orchard Map",
+      "creator": "Map credit initials “bg”; Friends of Piper’s Orchard, digital host",
+      "source_url": "https://pipersorchard.org/wp-content/uploads/2010/03/piper-orchard-map.pdf",
+      "media_url": "https://pipersorchard.org/wp-content/uploads/2010/03/piper-orchard-map.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, E6 and lower register, species key and planting-year explanation",
+      "resolution": {
+        "width": 1815,
+        "height": 1403
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://pipersorchard.org/wp-content/uploads/2010/03/piper-orchard-map.pdf",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Fruit symbols occupy grid positions. E6 corresponds to Roxbury Russett in the register. Dotted symbols retain unidentified or fallen entries."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "greenside-map-view",
+      "artifact_id": "greenside-map",
+      "title": "Community Orchard Greenside Orchard Map",
+      "creator": "Community Orchard Greenside, volunteer orchard and publisher",
+      "source_url": "https://communityorchardgreenside.com/our-trees",
+      "media_url": "https://communityorchardgreenside.com/img/orchard-tree-map.png",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Upper plan’s tree 33 and matching lower-right list entry",
+      "resolution": {
+        "width": 1587,
+        "height": 2245
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://communityorchardgreenside.com/our-trees",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The upper plan uses repeat tree silhouettes and large numbers. Tree 33 becomes a named entry with a cooking-apple pictogram in the list."
+        }
+      ]
+    },
+    {
+      "record_id": "branch-hill-map-view",
+      "artifact_id": "branch-hill-map",
+      "title": "Branch Hill Farm Preservation Orchard Map",
+      "creator": "Branch Hill Farm, operator and publisher",
+      "source_url": "https://branchhillfarm.org/preservation-orchard/",
+      "media_url": "https://branchhillfarm.org/wp-content/uploads/2023/06/Preservation-Orchard-Map-June-21-2023-2000px-brighter.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "Full base image, Applebee Road, dotted planting and perimeter trail",
+      "resolution": {
+        "width": 2000,
+        "height": 1612
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://branchhillfarm.org/preservation-orchard/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A painted-looking base has rows of little tree shapes without cultivar names. The linked orchard page adds a number layer and directory. No hover or click behavior was verified."
+        }
+      ]
+    },
+    {
+      "record_id": "ridgetop-guide-view",
+      "artifact_id": "ridgetop-guide",
+      "title": "Ridgetop Orchards Apple Variety Guide",
+      "creator": "Ridgetop Orchards, grower and publisher",
+      "source_url": "https://www.ridgetoporchards.com/apples",
+      "media_url": "https://static1.squarespace.com/static/62a09ea2fc8dca10a4e83953/t/699b65a5f67eb805d012012a/1771791781108/2026APPLECHARTUPDATED.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, Gala and Honeycrisp under use headings",
+      "resolution": {
+        "width": 3300,
+        "height": 4950
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.ridgetoporchards.com/apples",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Fruit cutouts, variety names, harvest windows and checks form repeated comparison rows on dark ground. The chart has no route."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "montague-workbook-view",
+      "artifact_id": "montague-workbook",
+      "title": "STEM in the Orchard Student Workbook",
+      "creator": "Apple & Pear Australia Ltd, credited authoring organization; Montague Farms, grower and PDF host",
+      "source_url": "https://montaguefarms.com.au/visit-us/",
+      "media_url": "https://montaguefarms.com.au/wp-content/uploads/2024/02/APAL-STEM-IN-THE-ORCHARD-WORKBOOK.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, first tasting row and repeated drawing cells",
+      "resolution": {
+        "width": 1241,
+        "height": 1754
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://montaguefarms.com.au/visit-us/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Each student records a cultivar name and taste opposite a larger drawing cell. Three rows precede a favorite choice. This page needs no picking route."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "montague-workbook-p4",
+      "artifact_id": "montague-workbook",
+      "title": "STEM in the Orchard Student Workbook",
+      "creator": "Apple & Pear Australia Ltd and Montague Farms",
+      "source_url": "https://montaguefarms.com.au/visit-us/",
+      "media_url": "https://montaguefarms.com.au/wp-content/uploads/2024/02/APAL-STEM-IN-THE-ORCHARD-WORKBOOK.pdf#page=4",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 4, three food-waste response fields",
+      "resolution": {
+        "width": 1241,
+        "height": 1754
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://montaguefarms.com.au/visit-us/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The workbook extends the same observation structure to food waste with one photo per writing area."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "montague-workbook-view"
+    },
+    {
+      "record_id": "montague-workbook-p6",
+      "artifact_id": "montague-workbook",
+      "title": "STEM in the Orchard Student Workbook",
+      "creator": "Apple & Pear Australia Ltd and Montague Farms",
+      "source_url": "https://montaguefarms.com.au/visit-us/",
+      "media_url": "https://montaguefarms.com.au/wp-content/uploads/2024/02/APAL-STEM-IN-THE-ORCHARD-WORKBOOK.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 6, growing regions diagram",
+      "resolution": {
+        "width": 1241,
+        "height": 1754
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://montaguefarms.com.au/visit-us/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Numbers connect to growing regions, not individual trees or visitor rows. The page is not counted as an additional local orchard map."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "montague-workbook-view"
+    },
+    {
+      "record_id": "ferme-map-view",
+      "artifact_id": "ferme-map",
+      "title": "Plan de la cueillette, Ferme du Verger",
+      "creator": "Ferme du Verger, grower and publisher",
+      "source_url": "https://www.fermeduverger.com/la-cueillette/",
+      "media_url": "https://www.fermeduverger.com/wp-content/uploads/2026/04/PLAN-CUEILLETTE-2026-1.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, Verger Pommiers and central aisles",
+      "resolution": {
+        "width": 2480,
+        "height": 3508
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.fermeduverger.com/la-cueillette/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "One rounded orchard block holds multiple named apples including Reine des reinettes. It does not plot each tree. Arrow and wheelbarrow marks articulate the adjacent aisles."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "obstinfo-guide-view",
+      "artifact_id": "obstinfo-guide",
+      "title": "Obstinfo-Weg mit Sortengarten",
+      "creator": "Naturpark Fränkische Schweiz – Frankenjura e.V., publisher; Obstinformationszentrum Fränkische Schweiz and Landkreis Forchheim, growing-site partner",
+      "source_url": "https://www.lra-fo.de/Aufgabenbereiche/Natur-und-Umwelt/Obstbau/",
+      "media_url": "https://www.lra-fo.de/PDF/Obstinfo_Weg.PDF?Ext=PDF&ObjID=359&ObjLa=1&ObjSvrID=3925&WTR=1&_ts=1733931392#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 1, Reihe 1 roster and matching circle grid",
+      "resolution": {
+        "width": 2924,
+        "height": 1241
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.lra-fo.de/Aufgabenbereiche/Natur-und-Umwelt/Obstbau/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Blue row numerals and numbered apple or pear circles map to the Pflanzplan. Fruit photos and the paper-like ground are secondary to this lookup."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "obstinfo-trail",
+      "artifact_id": "obstinfo-guide",
+      "title": "Obstinfo-Weg mit Sortengarten",
+      "creator": "Naturpark Fränkische Schweiz – Frankenjura e.V. and the local fruit information center",
+      "source_url": "https://www.lra-fo.de/Aufgabenbereiche/Natur-und-Umwelt/Obstbau/",
+      "media_url": "https://www.lra-fo.de/PDF/Obstinfo_Weg.PDF?Ext=PDF&ObjID=359&ObjLa=1&ObjSvrID=3925&WTR=1&_ts=1733931392#page=2",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "locator": "PDF 2, fitted view of station 4, trail and warning",
+      "resolution": {
+        "width": 1600,
+        "height": 679
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.lra-fo.de/Aufgabenbereiche/Natur-und-Umwelt/Obstbau/",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The visitor loop has its own station numbers. Station 4 gives access to the cultivar garden. A distinct note restricts access to the experimental plots."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "obstinfo-guide-view"
+    },
+    {
+      "record_id": "honey-pot-visitor-map-view",
+      "artifact_id": "honey-pot-visitor-map",
+      "title": "Honey Pot Hill Orchard Map, visitor overview",
+      "creator": "Honey Pot Hill Orchards, named farm; New England Vegetable and Fruit Conference, slide reproduction",
+      "source_url": "https://www.honeypothill.com/planyourvisit",
+      "media_url": "https://newenglandvfc.org/wp-content/uploads/2022/12/Apple1-Martin-Jon-Clements.pdf#page=11",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "PDF 11, lower-left key and upper-right Farm Store inset",
+      "resolution": {
+        "width": 2200,
+        "height": 1238
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Conference slide reprinting the farm map; aerial and cartographic credits not verified.",
+      "rights_source": "https://www.honeypothill.com/planyourvisit",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Red apple symbols mark orchard areas in an aerial view. Walking, hayrides and cashiers receive distinct symbols but the cultivar rows remain unnamed."
+        }
+      ],
+      "media_mime": "application/pdf"
+    },
+    {
+      "record_id": "lathcoats-whole-farm-view",
+      "artifact_id": "lathcoats-whole-farm",
+      "title": "2025 Lathcoats Farm Pick Your Own site map",
+      "creator": "Lathcoats Farm, grower and publisher",
+      "source_url": "https://www.eapples.co.uk/pick-your-own/pyo",
+      "media_url": "https://www.eapples.co.uk/uploads/PYO_map_2025.pdf#page=1",
+      "accessed_at": "2026-12-08",
+      "media_type": "artifact",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "locator": "PDF 1, upper-left apple block in the overall plan",
+      "resolution": {
+        "width": 1600,
+        "height": 1147
+      },
+      "downloaded": true,
+      "generated": false,
+      "handling": "No use-specific permission confirmed on the reviewed source page. Link and analyze only; no embedding, cropping, offered download or production reuse.",
+      "reproduction_credit": "Publisher-linked digital file. Individual design and reproduction credits are not stated in the inspected work unless noted above.",
+      "rights_source": "https://www.eapples.co.uk/pick-your-own/pyo",
+      "rights_checked": "2026-12-08",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The same decorative fruit and banner grammar as the apple sign. One apple patch is shown, not the location or status of named cultivars."
+        }
+      ],
+      "media_mime": "application/pdf"
+    }
+  ]
+}

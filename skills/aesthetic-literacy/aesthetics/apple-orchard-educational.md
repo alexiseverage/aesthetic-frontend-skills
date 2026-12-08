@@ -12,64 +12,67 @@ subsets: []
 
 # Apple Orchard Educational
 
-Apple Orchard Educational combines working-orchard wayfinding with classroom observation: row and variety markers, picking guidance, apple cross-sections, seed chambers, ripeness and taste notes, crate labels, pollination timelines, and cider-press sequences. It is warm and inviting because the information is concrete.
+Apple Orchard Educational makes a named apple findable and observable. A visitor follows a row or tree identifier from a plan to the field, or matches a named cultivar with harvest, appearance, taste or use in a guide. The working orchard and what visitors can actually do there supply the visual structure.
 
 ## Scope
 
-Use it for farm education, U-pick guidance, field lessons, tasting, or food-science interfaces. Distinguish production areas from visitor areas and make row, variety, safety, allergen, and wash-before-eating guidance explicit. Do not reduce farm labor and plant science to rustic decoration.
+Use it for working-orchard orientation, pick-your-own instructions, preservation walks and fruit observations. Keep a cultivar’s location, typical harvest window and current permission to pick distinct. A cultivar-only comparison or worksheet may omit wayfinding. Retail labels, tasting-room menus and generic farm attraction maps do not qualify on apple imagery alone.
 
 ## 7-Dimension Profile
 
-**Palette**: Use orchard green, apple red, cider gold, leaf yellow, bark brown, crate cream, and sky blue. Variety colors can help comparison, but labels and patterns must carry the same distinctions.
+**Palette**: Give the map’s ground, row identifiers and changing conditions different roles. Lathcoats’ blue row tags and red/green circles do different jobs, but the circles rely on color at the point of use. Star Orchard’s gray map works through line style, text and value instead. In an adaptation, always spell out picking and access states.
 
-**Type**: Use agricultural bulletin serif/slab, bold row-marker sans, mono crate/lot IDs, classroom worksheet labels, and clear tabular times or measurements. Avoid rustic wedding script.
+**Type**: Keep cultivar names and row numbers separate from display lettering. Use a sturdy, legible face for data and route instructions. Reserve heavier emphasis for row codes and action or restriction words.
 
-**Texture**: Crate paper, folded worksheets, painted wood arrows, fruit skin, leaf rubbings, kraft labels, cider stains, galvanized press parts, and laminated lesson cards establish field use.
+**Texture**: An aerial base, painted plan or flat graphic can work. Keep paper grain and illustrated trees away from fine boundaries, instructions and labels. Wood, kraft and chalk finishes are optional.
 
-**Shape**: Use orchard row grids, apple cross-sections, seed-star diagrams, variety cards, crate labels, arrows, picking-bag markers, press-flow diagrams, and pollination/timeline bands.
+**Shape**: Use long strips, lettered segments or numbered tree points as the site requires. Give walking paths, vehicle routes and staff areas different line or area treatment plus text. In a tasting guide use comparison cells instead of inventing a map.
 
-**Motion**: Use route progression, variety sorting, cross-section reveal, taste recording, or press-stage flow. Reduced motion displays complete process arrows and active row.
+**Motion**: Stillness suits a field guide. On screen, a row selection can immediately change the indicator and its instructions without moving the plan. This is a proposed behavior, not a documented movement style. No action should require animation.
 
-**Spatial**: Compose a map/row field with a lesson rail for variety, anatomy, taste, and process notes. Keep visitor routes and production boundaries visually separate.
+**Spatial**: Start with an entrance or known landmark and keep it visible across selection. Place the map key next to its marks, or repeat its terms locally when a full map does not fit. In a guide without a route, align the same comparison fields across named cultivars.
 
-**Cultural markers**: Markers include cultivars, row numbers, blossom/fruit cycle, pollination, picking technique, ripeness, washing, tasting, cider pressing, farm labor, crates, and visitor safety.
+**Cultural markers**: Use locally spelled cultivar names, the grower’s own row or tree codes, growing or harvest information and the work readers can do on site. A tasting or picking instruction should teach something about the named fruit and respect orchard work.
 
 ## Non-Negotiables
 
-**Non-negotiables**: orchard row/variety system + plant or fruit anatomy + step-based lesson activity + real visitor/food safety guidance.
+**Non-negotiables**: a real tie between cultivar identity and a location or comparative observation, a legible key or direct label, and explicit current access or availability when the task involves visiting or picking.
 
 ## Connotation
 
-**Mode:** contemporary agricultural education. Warmth should support curiosity while respecting the orchard as a food-production workplace.
+**Mode:** contemporary agricultural education. Friendly language belongs beside accurate field information and respect for an active growing site. The name is a catalog descriptor, not a grower movement.
 
 ## Related / Subsets
 
-Unlike Pumpkin Patch Field Trip it foregrounds plant/food learning over trip logistics; unlike Harvest Market Chalkboard it teaches before selling; unlike Field Guide Naturalism it includes farm production and visitor workflow.
+On the same “find something I can observe” brief, Corn Maze Wayfinding emphasizes the next junction, checkpoint or exit. This entry names the cultivar and what can be learned or done there. Harvest Market Chalkboard would lead with available stock and price. Ridgetop Orchards’ printable variety guide is a valid mapless exception. Its named rows compare fruit appearance, harvest window and intended uses.
 
 ## Frontend / UI Guidance
 
-Use row finder, cultivar compare, harvest calendar, taste recorder, anatomy diagram, picking/food safety, accessibility route, and cider process. Support non-color variety identification and plain-language allergy information.
+Build a pocket field station for a visitor who needs to find a cultivar, decide if picking is permitted, then record one observed trait. In Lathcoats’ picking sign, the numbered blue tag at the end of a variety strip is the same kind of identifier the FAQ describes on the physical first stake. Star Orchard’s map and reverse guide show a paper handoff using labeled mixed areas. Use a shared real identifier, rather than illustrations repeated across otherwise unrelated components.
+
+## Information Structure / Interaction
+
+**Source observation**: Lathcoats puts cultivar names in row strips and dates or permissions elsewhere in its visitor system. The bright dots on its linked sign distinguish picking states by color. Star Orchard’s reverse chart separately flags a cultivar sold only in its shop. Cooler-season harvest dates or a map location do not establish permission.
+
+**Proposed adaptation**: For the next open tasting row, link a plan label and a list entry with the same named ID, such as “8C · Reine des reinettes.” Keep “Closed today” next to the affected row, with an open alternative and a route landmark. Label harvest dates as estimates and keep them outside the decision about today's picking. Put the observation prompt in the same record as its cultivar. A visitor at 320 CSS px with text enlarged should find the alternative by keyboard even when the map and color are unavailable. It fails if the visitor mistakes an estimate for permission, reads a detached label, or needs to reassemble a route across panels.
 
 ## CSS Translation
 
-- Roles: `--orchard-green`, `--apple-red`, `--cider`, `--crate`, `--bark`, `--lesson-blue`.
-- Use row grids, wood arrows, crate labels, cross-section SVGs, ruled worksheets, and process arrows.
-- Square labels and maps; organic fruit/leaf silhouettes provide roundness.
-- Use map/row field as primary and lesson/taste rail as secondary.
-- Motion: 200-500ms sort/process transitions; reduced motion shows all steps and active state.
+- Start with surface, ink, boundary, route and selection roles. Use line style or weight plus labels for routes and restricted areas. Use an outline and a word for selection and current state.
+- Use a semantic list for real text and optional SVG geometry. Keep tab order the same as list order. Stack labels and instructions under the same row heading as space narrows. Do not shrink rotated raster-map labels into a required control.
+- Allow immediate state changes with no required motion. Use the same route and instructions when reduced motion is on or the diagram is absent.
 
 ## Typography / Fonts
 
-Use an agricultural bulletin slab/serif with a neutral sans and mono row/lot data. Keep labels large enough for outdoor use and avoid decorative scripts.
+A readable workhorse sans and tabular figures support the IDs. Choose a fallback with the site's full spelling range, such as a system sans with Latin Extended. Preserve names such as “Reine des reinettes” or “Cludius’ Herbstapfel.” Keep the ID with its name through wrapping, and let an instruction extend vertically.
 
 ## Cultural / Ethical Notes
 
-Credit farm and cultivar information, represent labor and production accurately, and include accessibility, pesticide/production boundary, allergy, washing, and animal-contact guidance where relevant.
+Credit the grower or orchard steward for maps and cultivar data. Verify which paths and work areas visitors may use and distinguish site-specific food and safety instructions from general advice. Never infer accessibility, permission, allergens or identification from a pretty map or the color of a fruit. Do not copy a grower’s artwork without the relevant terms.
 
 ## Anti-Patterns
 
-- Plain tan table with apple icons.
-- Farmhouse script and gingham without row or lesson structure.
-- Invented cultivar facts presented as science.
-- No wash, boundary, terrain, or allergy information.
-- Treating the orchard only as a picturesque backdrop.
+- Rustic script, crate textures and apple shapes with no field or specimen relationship.
+- Telling a visitor to pick because a mapped block is green or the estimated week has arrived.
+- A readable desktop legend that becomes a mandatory, illegible phone image.
+- Forcing an anatomy diagram, cider lesson or an animated tour into every application.
