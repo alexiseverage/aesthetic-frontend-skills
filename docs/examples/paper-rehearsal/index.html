@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper rehearsal</title>
+<link rel="stylesheet" href="screen.css">
+<header class="masthead">
+  <div>
+    <p class="eyebrow">Read-only simulation</p>
+    <h1>Paper rehearsal</h1>
+  </div>
+  <button type="button" id="change" hidden>Show rehearsal exception</button>
+</header>
+<main>
+  <section class="summary" aria-label="Rehearsal status">
+    <div>
+      <h2 class="eyebrow">Rehearsal status</h2>
+      <p id="status" role="status">All three tables in range.</p>
+    </div>
+    <a href="#assembly-heading" id="review" hidden>Review Assembly table</a>
+  </section>
+  <div class="columns">
+    <section aria-labelledby="overview-heading">
+      <h2 id="overview-heading">Table overview</h2>
+      <p class="key">On each 0–40 scale, the band shows the expected count and the tick marks the current count.</p>
+      <ul class="inventory">
+        <li>
+          <div class="table-name"><strong>Cutting</strong><span>In range</span></div>
+          <div class="meter" style="--start: 30%; --span: 20%; --mark: 45%" aria-hidden="true"></div>
+          <p class="reading"><strong>18 sheets</strong><span>Expected 12–20 sheets</span></p>
+        </li>
+        <li id="assembly">
+          <div class="table-name"><strong>Assembly</strong><span id="assembly-status">In range</span></div>
+          <div class="meter" style="--start: 30%; --span: 20%; --mark: 40%" aria-hidden="true"></div>
+          <p class="reading"><strong id="assembly-value">16 sheets</strong><span>Expected 12–20 sheets</span></p>
+        </li>
+        <li>
+          <div class="table-name"><strong>Display</strong><span>In range</span></div>
+          <div class="meter" style="--start: 10%; --span: 20%; --mark: 20%" aria-hidden="true"></div>
+          <p class="reading"><strong>8 sheets</strong><span>Expected 4–12 sheets</span></p>
+        </li>
+      </ul>
+    </section>
+    <section aria-labelledby="assembly-heading" class="detail">
+      <h2 id="assembly-heading" tabindex="-1">Assembly table</h2>
+      <p id="detail-status" class="detail-status">In range</p>
+      <p id="detail-value" class="detail-value">16 sheets</p>
+      <p class="key">Expected 12–20 sheets</p>
+      <div class="trend">
+        <h3>Recent counts</h3>
+        <ol aria-label="Sheets from oldest to newest">
+          <li><span id="sample-1">15</span></li>
+          <li><span id="sample-2">17</span></li>
+          <li><span id="sample-3">16</span></li>
+        </ol>
+        <p id="trend-direction">Steady</p>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+  const change = document.querySelector("#change");
+  const review = document.querySelector("#review");
+  const summary = document.querySelector(".summary");
+  const assembly = document.querySelector("#assembly");
+  const detail = document.querySelector(".detail");
+
+  function setText(id, value) {
+    document.getElementById(id).textContent = value;
+  }
+
+  change.hidden = false;
+  change.addEventListener("click", () => {
+    const exception = !summary.classList.contains("exception");
+    const sheets = exception ? "26 sheets" : "16 sheets";
+    const state = exception ? "▲ Above range" : "In range";
+
+    for (const section of [summary, assembly, detail]) {
+      section.classList.toggle("exception", exception);
+    }
+    assembly.querySelector(".meter").style.setProperty("--mark", exception ? "65%" : "40%");
+    change.textContent = exception ? "Restore routine view" : "Show rehearsal exception";
+    review.hidden = !exception;
+    setText("status", exception ? "1 exception · Assembly above range." : "All three tables in range.");
+    setText("assembly-status", state);
+    setText("detail-status", state);
+    setText("assembly-value", sheets);
+    setText("detail-value", sheets);
+    setText("sample-1", exception ? "18" : "15");
+    setText("sample-2", exception ? "22" : "17");
+    setText("sample-3", exception ? "26" : "16");
+    setText("trend-direction", exception ? "Rising" : "Steady");
+  });
+
+  review.addEventListener("click", () => document.querySelector("#assembly-heading").focus());
+</script>
+</html>
