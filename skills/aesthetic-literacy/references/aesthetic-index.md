@@ -495,7 +495,7 @@ These optional pilot assignments cover reviewed entries. For the full catalog, b
 
 | Interface task | Reviewed entries |
 | --- | --- |
-| Compare values | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
+| Compare values | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Financial Newspaper Editorial](../aesthetics/financial-newspaper-editorial.md), [Isotype](../aesthetics/isotype.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
 | Find a service | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
 | Invite sign-up | [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
 | Organize a collection | [Early Internet / Web 1.0](../aesthetics/early-internet.md), [Entomological Specimen Drawers](../aesthetics/entomological-specimen-drawers.md) |
