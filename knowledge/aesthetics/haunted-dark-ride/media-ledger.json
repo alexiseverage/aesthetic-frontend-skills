@@ -1,0 +1,1604 @@
+{
+  "schema_version": 1,
+  "media": [
+    {
+      "record_id": "anaheim-lighting",
+      "artifact_id": "anaheim-mansion",
+      "title": "Disneyland Haunted Mansion",
+      "creator": "WED Enterprises / Walt Disney Imagineering, attraction design",
+      "place": "Anaheim, California",
+      "edition": "Opened 1969; 1975 operating record and later coverage",
+      "source_form": "Attraction",
+      "source_url": "https://www.tabpi.org/wp-content/uploads/2025/08/25f8.pdf",
+      "media_url": "https://www.tabpi.org/wp-content/uploads/2025/08/25f8.pdf#page=3",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 3, printed pp. 28–29, compare the séance and portrait photographs",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Disney photographs, published in LD+A by the Illuminating Engineering Society; awards copy hosted by TABPI.",
+      "rights_source": "https://www.tabpi.org/wp-content/uploads/2025/08/25f8.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Small groups of warm-lit objects and cool blue floor and orb are legible against deep shadow. The adjacent portrait uses warmer continuous wall illumination."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1950,
+        "height": 1305
+      }
+    },
+    {
+      "record_id": "anaheim-load-spec",
+      "artifact_id": "anaheim-mansion",
+      "title": "Disneyland Haunted Mansion",
+      "creator": "WED Enterprises / Walt Disney Imagineering, attraction design",
+      "place": "Anaheim, California",
+      "edition": "Opened 1969; 1975 operating record and later coverage",
+      "source_form": "Attraction",
+      "source_url": "https://www.disneydocs.net/_files/ugd/5db718_24092aeb93e7425dbddddad67aa4c1ef.pdf",
+      "media_url": "https://www.disneydocs.net/_files/ugd/5db718_24092aeb93e7425dbddddad67aa4c1ef.pdf#page=4",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 4, printed p. 3, fact sheet items 3 and 10 of the May 11, 1975 issue",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Disneyland, Production Division, 1975 printed manual; digital scan mirrored by DisneyDocs.",
+      "rights_source": "https://www.disneydocs.net/_files/ugd/5db718_24092aeb93e7425dbddddad67aa4c1ef.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial"
+          ],
+          "observation": "The fact sheet separates carriage dispatch from a load-dependent expanding-room cycle. Its figures are historical operating documentation."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "anaheim-lighting"
+    },
+    {
+      "record_id": "anaheim-scene-order",
+      "artifact_id": "anaheim-mansion",
+      "title": "Disneyland Haunted Mansion",
+      "creator": "WED Enterprises / Walt Disney Imagineering, attraction design",
+      "place": "Anaheim, California",
+      "edition": "Opened 1969; 1975 operating record and later coverage",
+      "source_form": "Attraction",
+      "source_url": "https://www.disneydocs.net/_files/ugd/5db718_24092aeb93e7425dbddddad67aa4c1ef.pdf",
+      "media_url": "https://www.disneydocs.net/_files/ugd/5db718_24092aeb93e7425dbddddad67aa4c1ef.pdf#page=5",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF pp. 5–6, printed pp. 4–5, room list, and PDF p. 11, printed p. 10, expanding room instructions",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Disneyland, Production Division, 1975 printed manual; digital scan mirrored by DisneyDocs.",
+      "rights_source": "https://www.disneydocs.net/_files/ugd/5db718_24092aeb93e7425dbddddad67aa4c1ef.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial"
+          ],
+          "observation": "The room list moves from portrait and hallway scenes to the séance and grand hall. Operations document the preceding loading speech, descent, darkness at the bottom and departure through opened doors."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "duplicate_of": "anaheim-lighting"
+    },
+    {
+      "record_id": "anaheim-facade",
+      "artifact_id": "anaheim-mansion",
+      "title": "Disneyland Haunted Mansion",
+      "creator": "WED Enterprises / Walt Disney Imagineering, attraction design",
+      "place": "Anaheim, California",
+      "edition": "Opened 1969; 1975 operating record and later coverage",
+      "source_form": "Attraction",
+      "source_url": "https://disneyparksblog.com/disney-experiences/hauntingly-historic-mansion-celebrates-55-years-next-week/",
+      "media_url": "https://disneyparksblog.com/app/uploads/2024/07/haunted-mansion-7-634x431.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Historic daylight exterior as published, queue rail below the white columned portico",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Historic photograph published by Disney Parks Blog.",
+      "rights_source": "https://disneyparksblog.com/disney-experiences/hauntingly-historic-mansion-celebrates-55-years-next-week/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The composed light exterior and shaded porch give little away about the interior; orderly queue rails remain visually distinct."
+        }
+      ],
+      "resolution": {
+        "width": 634,
+        "height": 431
+      },
+      "duplicate_of": "anaheim-lighting"
+    },
+    {
+      "record_id": "anaheim-rolly",
+      "artifact_id": "anaheim-mansion",
+      "title": "Disneyland Haunted Mansion",
+      "creator": "WED Enterprises / Walt Disney Imagineering, attraction design",
+      "place": "Anaheim, California",
+      "edition": "Opened 1969; 1975 operating record and later coverage",
+      "source_form": "Attraction",
+      "source_url": "https://www.waltdisney.org/blog/imagineering-haunted-mansion-rolly-crump",
+      "media_url": "https://www.waltdisney.org/blog/imagineering-haunted-mansion-rolly-crump",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Rolly Crump’s first-person description of the change from a walk-through and the choice of reflected ballroom figures",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Interview published by the Walt Disney Family Museum.",
+      "rights_source": "https://www.waltdisney.org/blog/imagineering-haunted-mansion-rolly-crump",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Crump identifies the ballroom as a way to use reflected translucent figures after the attraction became a ride."
+        }
+      ],
+      "duplicate_of": "anaheim-lighting"
+    },
+    {
+      "record_id": "paris-graveyard",
+      "artifact_id": "paris-phantom",
+      "title": "Phantom Manor",
+      "creator": "Walt Disney Imagineering, attraction design",
+      "place": "Chessy, France",
+      "edition": "Opened 1992; published interior view 2024",
+      "source_form": "Attraction",
+      "source_url": "https://disneyparksblog.com/disney-experiences/hauntingly-historic-mansion-celebrates-55-years-next-week/",
+      "media_url": "https://disneyparksblog.com/app/uploads/2024/07/haunted-mansion-5-648x431.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Full Disney Parks Blog image, foreground lantern and dark layered cemetery",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Disney Parks Blog published photograph; capture date unstated.",
+      "rights_source": "https://disneyparksblog.com/disney-experiences/hauntingly-historic-mansion-celebrates-55-years-next-week/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Lantern orange occupies a small near-field patch. Cool highlights pick out middle-distance tree branches and the silhouettes behind them."
+        }
+      ],
+      "resolution": {
+        "width": 648,
+        "height": 431
+      }
+    },
+    {
+      "record_id": "santa-1981-boardwalk",
+      "artifact_id": "santa-castle-1980",
+      "title": "Haunted Castle, 1980 Santa Cruz installation",
+      "creator": "Maurice Ayers and Seaside Company staff, refurbishment",
+      "place": "Santa Cruz, California",
+      "edition": "1980 rebuild; 1981 photo",
+      "source_form": "Attraction",
+      "source_url": "https://blog.beachboardwalk.com/nadm-haunted-castle/",
+      "media_url": "https://blog.beachboardwalk.com/wp-content/uploads/2019/02/ezgif.com-gif-maker-9.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Boardwalk archives photograph, gray turret and veranda at lower left in the overhead beach view",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Santa Cruz Beach Boardwalk archive photograph, published with Ted Whiting III’s history.",
+      "rights_source": "https://blog.beachboardwalk.com/nadm-haunted-castle/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Turret, parapet and dark openings frame the attraction as a recognizable boardwalk frontage. The accompanying operator account attributes painted blacklight backgrounds to Seaside staff and a rotating-drum illusion to the refurbishment contract."
+        }
+      ],
+      "resolution": {
+        "width": 800,
+        "height": 724
+      }
+    },
+    {
+      "record_id": "santa-swamp",
+      "artifact_id": "santa-castle-2010",
+      "title": "Haunted Castle, 2010 Santa Cruz installation",
+      "creator": "R&R Creative Amusement Design and Boardwalk staff, overall design; Duncan Design, sets; Sally, animatronics",
+      "place": "Santa Cruz, California",
+      "edition": "Replacement opened 2010",
+      "source_form": "Attraction",
+      "source_url": "https://blog.beachboardwalk.com/nadm-haunted-castle/",
+      "media_url": "https://blog.beachboardwalk.com/wp-content/uploads/2019/02/ezgif.com-gif-maker-14.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Operator’s 2010 swamp photograph, foreground reeds, central figure and shadowed edge",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Santa Cruz Beach Boardwalk archive photograph.",
+      "rights_source": "https://blog.beachboardwalk.com/nadm-haunted-castle/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "Green vegetation overlaps the central orange-lit sculptural figure. The black upper margin and dark edge suppress the perimeter."
+        }
+      ],
+      "resolution": {
+        "width": 1024,
+        "height": 632
+      }
+    },
+    {
+      "record_id": "santa-supply-sequence",
+      "artifact_id": "santa-castle-2010",
+      "title": "Haunted Castle, 2010 Santa Cruz installation",
+      "creator": "R&R Creative Amusement Design and Boardwalk staff, overall design; Duncan Design, sets; Sally, animatronics",
+      "place": "Santa Cruz, California",
+      "edition": "Replacement opened 2010",
+      "source_form": "Attraction",
+      "source_url": "https://www.sallydarkrides.com/dark-rides/haunted-castle",
+      "media_url": "https://www.sallydarkrides.com/dark-rides/haunted-castle",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Story section and Boardwalk history section on the 2010 installation",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sallydarkrides.com/dark-rides/haunted-castle",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The supplier and operator document the backward descent, directional attention from swivel cars, change from rooms into open-looking swamp scenery, and ascent to unloading."
+        }
+      ],
+      "duplicate_of": "santa-swamp"
+    },
+    {
+      "record_id": "melbourne-prop",
+      "artifact_id": "melbourne-ghost-train",
+      "title": "Luna Park Melbourne Ghost Train",
+      "creator": "Luna Park Melbourne, attraction operator and promotional publisher",
+      "place": "St Kilda, Australia",
+      "edition": "Historic attraction; present site imagery undated",
+      "source_form": "Attraction",
+      "source_url": "https://lunapark.com.au/rides-and-attractions/all-rides/ghost-train/",
+      "media_url": "https://lunapark.com.au/wp-content/uploads/2021/11/Ghost-Train_Carousel-Image_03.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Full carousel close view, hat, horn, bulb-like eyes and made-to-look-worn skull",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://lunapark.com.au/rides-and-attractions/all-rides/ghost-train/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "cultural-markers"
+          ],
+          "observation": "Warm lit eyes interrupt the dark hat and backdrop. The horn and sculptural weathering read as show prop. The still establishes neither the attachment mechanism nor whether it is animated."
+        }
+      ],
+      "resolution": {
+        "width": 1000,
+        "height": 500
+      }
+    },
+    {
+      "record_id": "melbourne-promo-loop",
+      "artifact_id": "melbourne-ghost-train",
+      "title": "Luna Park Melbourne Ghost Train",
+      "creator": "Luna Park Melbourne, attraction operator and promotional publisher",
+      "place": "St Kilda, Australia",
+      "edition": "Historic attraction; present site imagery undated",
+      "source_form": "Attraction",
+      "source_url": "https://lunapark.com.au/rides-and-attractions/all-rides/ghost-train/",
+      "media_url": "https://lunapark.com.au/wp-content/uploads/2021/11/anim_ride_GhostTrain_cropped.gif",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "1080 × 810, GIF decoded at native timing, inspected across one 3.44 s iteration, sampled frames at 0.00 / 0.92 / 1.84 / 2.76 / 3.40 s; web illustration",
+      "inspection": "timed-playback",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://lunapark.com.au/rides-and-attractions/all-rides/ghost-train/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "motion",
+            "shape"
+          ],
+          "observation": "At 0.00 and 0.92 s the published skull badge stands upright with black eyes. At 1.84 s it is tilted, jaw open, eyes amber. Upright resting poses recur at 2.76 and 3.40 s. This is site advertising animation."
+        }
+      ],
+      "resolution": {
+        "width": 1080,
+        "height": 810
+      },
+      "timestamps": [
+        "0.00–3.44 s"
+      ],
+      "duplicate_of": "melbourne-prop"
+    },
+    {
+      "record_id": "trimper-front-elevation",
+      "artifact_id": "trimper-haunted-house",
+      "title": "Trimper’s Haunted House",
+      "creator": "Bill Tracy / Outdoor Dimensional Display Co., attraction design; Granville Trimper, operator and 1988 extension",
+      "place": "Ocean City, Maryland",
+      "edition": "1964 original and later two-storey alterations",
+      "source_form": "Attraction",
+      "source_url": "https://trimpershauntedhouse.com/history/",
+      "media_url": "https://trimpershauntedhouse.com/wp-content/uploads/2020/05/HauntedHouseBlueprint.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "February 1964 attributed elevation, central wordmark band and paired lower doors",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Sheet title block identifies M. Bass as drafter for Outdoor Dimensional Display Co.; park publishes the concept associated with Bill Tracy.",
+      "rights_source": "https://trimpershauntedhouse.com/history/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The drafted cornice slants and the windows warp around an unbroken baseline for the title and separate openings at ground level."
+        }
+      ],
+      "resolution": {
+        "width": 1136,
+        "height": 853
+      }
+    },
+    {
+      "record_id": "trimper-built-facade",
+      "artifact_id": "trimper-haunted-house",
+      "title": "Trimper’s Haunted House",
+      "creator": "Bill Tracy / Outdoor Dimensional Display Co., attraction design; Granville Trimper, operator and 1988 extension",
+      "place": "Ocean City, Maryland",
+      "edition": "1964 original and later two-storey alterations",
+      "source_form": "Attraction",
+      "source_url": "https://trimpershauntedhouse.com/history/",
+      "media_url": "https://trimpershauntedhouse.com/wp-content/uploads/2020/05/1-Story-1970s.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "1970s photograph published by the operator, look at the lettering band, fence and booth below",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://trimpershauntedhouse.com/history/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The irregular boards and applied angular letters occupy a dedicated signband above a darker working threshold. The built lettering differs from the rendering."
+        }
+      ],
+      "resolution": {
+        "width": 1191,
+        "height": 874
+      },
+      "duplicate_of": "trimper-front-elevation"
+    },
+    {
+      "record_id": "trimper-door-account",
+      "artifact_id": "trimper-haunted-house",
+      "title": "Trimper’s Haunted House",
+      "creator": "Bill Tracy / Outdoor Dimensional Display Co., attraction design; Granville Trimper, operator and 1988 extension",
+      "place": "Ocean City, Maryland",
+      "edition": "1964 original and later two-storey alterations",
+      "source_form": "Attraction",
+      "source_url": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf",
+      "media_url": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf#page=104",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Joel Zika’s field account, PDF and printed p. 104, right column paragraph beginning with illusions of perspective",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Joel Zika, field researcher and article author; International Panorama Council Journal publisher.",
+      "rights_source": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "motion",
+            "spatial"
+          ],
+          "observation": "The researcher describes false perspective painted onto a closed door, which the approaching car interrupts on passing through."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "media_item": "paragraph on illusions of perspective and crash doors",
+      "duplicate_of": "trimper-front-elevation"
+    },
+    {
+      "record_id": "trimper-patio-faq",
+      "artifact_id": "trimper-haunted-house",
+      "title": "Trimper’s Haunted House",
+      "creator": "Bill Tracy / Outdoor Dimensional Display Co., attraction design; Granville Trimper, operator and 1988 extension",
+      "place": "Ocean City, Maryland",
+      "edition": "1964 original and later two-storey alterations",
+      "source_form": "Attraction",
+      "source_url": "https://trimpershauntedhouse.com/faq/",
+      "media_url": "https://trimpershauntedhouse.com/faq/",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Operator FAQ, indoor/outdoor, rider assistance and age questions",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://trimpershauntedhouse.com/faq/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The operator identifies a short open-air interruption on the upstairs patio, publicly describes assistance, and refers families to an attendant for questions."
+        }
+      ],
+      "duplicate_of": "trimper-front-elevation"
+    },
+    {
+      "record_id": "blackpool-access",
+      "artifact_id": "blackpool-ghost-train",
+      "title": "Blackpool Pleasure Beach Ghost Train",
+      "creator": "Blackpool Pleasure Beach, attraction operator and access-guide publisher",
+      "place": "Blackpool, England",
+      "edition": "Historic attraction; July 2020 access-guide issue",
+      "source_form": "Attraction",
+      "source_url": "https://www.blackpoolpleasurebeach.com/app/uploads/2021/01/WEB-Access-Guide-BPB-2020-JULY.pdf",
+      "media_url": "https://www.blackpoolpleasurebeach.com/app/uploads/2021/01/WEB-Access-Guide-BPB-2020-JULY.pdf#page=15",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 15, printed p. 26, upper-left ride entry and icon row",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.blackpoolpleasurebeach.com/app/uploads/2021/01/WEB-Access-Guide-BPB-2020-JULY.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A repeated ride information template separates ride description, ramp and gate instructions, and special conditions. The strobe note is plain text and also has a pictogram."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 993,
+        "height": 1404
+      }
+    },
+    {
+      "record_id": "blackpool-facade-study",
+      "artifact_id": "blackpool-ghost-train",
+      "title": "Blackpool Pleasure Beach Ghost Train",
+      "creator": "Joel Zika slide publisher; original photographers unconfirmed",
+      "place": "Blackpool, England",
+      "edition": "Historic attraction; side-by-side exterior material in 2018 deck",
+      "source_form": "Attraction",
+      "source_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "media_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf#page=30",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 30, labeled Blackpool facade pair; whole slide rendered to 1400 × 1050, then inspected at reading scale",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The front presents a low, wide open arch and a low castellated facade; the 1953 inset shows a painted swinging door beside the car."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1400,
+        "height": 1050
+      },
+      "duplicate_of": "blackpool-access"
+    },
+    {
+      "record_id": "waldameer-access",
+      "artifact_id": "waldameer-whacky",
+      "title": "Waldameer Whacky Shack",
+      "creator": "Bill Tracy attraction; Waldameer Park, operator and access-guide publisher",
+      "place": "Erie, Pennsylvania",
+      "edition": "2026 guide edition",
+      "source_form": "Attraction",
+      "source_url": "https://waldameer.com/wp-content/uploads/2026/02/Guest-Accessibility-Guide-2026.pdf",
+      "media_url": "https://waldameer.com/wp-content/uploads/2026/02/Guest-Accessibility-Guide-2026.pdf#page=19",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 19, printed p. 18, top ride entry and warning line",
+      "inspection": "full-artifact",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://waldameer.com/wp-content/uploads/2026/02/Guest-Accessibility-Guide-2026.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Repeated bold labels separate ride experience and marked accessible entrance. The operator gives separate text notice for strobes and unexpected sound."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 660,
+        "height": 1020
+      }
+    },
+    {
+      "record_id": "whispering-lit-lobby",
+      "artifact_id": "whispering-pines",
+      "title": "Whispering Pines Haunted Hotel",
+      "creator": "Sally Dark Rides and Funtown Splashtown, design and operation",
+      "place": "Saco, Maine",
+      "edition": "Opened 2023",
+      "source_form": "Attraction",
+      "source_url": "https://www.sallydarkrides.com/post/sally-dark-rides-celebrates-the-opening-of-the-whispering-pines-haunted-hotel-at-funtown-splashtown",
+      "media_url": "https://cdn.prod.website-files.com/596e3d14635c203ba1480ad5/64dbae4f2418d6a0f70ace56_HAUNTED%20HOTEL%20MAIN%20LOBBY.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Supplier’s main lobby image, colored lighting islands and visible staircase",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sallydarkrides.com/post/sally-dark-rides-celebrates-the-opening-of-the-whispering-pines-haunted-hotel-at-funtown-splashtown",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "spatial",
+            "shape"
+          ],
+          "observation": "A saturated blue surrounds the fireplace's red, middle furniture has a small yellow-green pool, and the staircase divides the warm window and cooler landing. The still does not show the lamps switching."
+        }
+      ],
+      "resolution": {
+        "width": 1000,
+        "height": 499
+      }
+    },
+    {
+      "record_id": "whispering-supplier-beats",
+      "artifact_id": "whispering-pines",
+      "title": "Whispering Pines Haunted Hotel",
+      "creator": "Sally Dark Rides, supplier account",
+      "place": "Saco, Maine",
+      "edition": "Opened 2023",
+      "source_form": "Attraction",
+      "source_url": "https://www.sallydarkrides.com/post/sally-dark-rides-celebrates-the-opening-of-the-whispering-pines-haunted-hotel-at-funtown-splashtown",
+      "media_url": "https://www.sallydarkrides.com/post/sally-dark-rides-celebrates-the-opening-of-the-whispering-pines-haunted-hotel-at-funtown-splashtown",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Press release paragraphs describing the preshow and 14-scene route",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sallydarkrides.com/post/sally-dark-rides-celebrates-the-opening-of-the-whispering-pines-haunted-hotel-at-funtown-splashtown",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An introductory character establishes the task before guests take a vehicle through an interactive sequence that culminates in a set-piece change of environment."
+        }
+      ],
+      "duplicate_of": "whispering-lit-lobby"
+    },
+    {
+      "record_id": "ghostly-storyboard",
+      "artifact_id": "ghostly-manor-paultons",
+      "title": "Ghostly Manor at Paultons Park",
+      "creator": "Leisure Expert Group, show and set design; Lagotronics, integration; Mack Rides, ride system; Themics, production",
+      "place": "Hampshire, England",
+      "edition": "Opened 2025",
+      "source_form": "Attraction design and production storyboard",
+      "source_url": "https://leisureexpertgroup.com/projects/ghostly-manor/",
+      "media_url": "https://leisureexpertgroup.com/wp-content/uploads/2005/06/Storyboard-Ghostly-Manor-pt.2.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Complete selected storyboard, panels 59–61, 75, 78 and 137",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Storyboard by Leisure Expert Group, published in the studio project portfolio.",
+      "rights_source": "https://leisureexpertgroup.com/projects/ghostly-manor/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Subtitled panels distinguish seating and instruction from intact dining-room window, disturbance at the window and a separate end score."
+        }
+      ],
+      "resolution": {
+        "width": 1932,
+        "height": 1526
+      }
+    },
+    {
+      "record_id": "ghostly-design-dining",
+      "artifact_id": "ghostly-manor-paultons",
+      "title": "Ghostly Manor at Paultons Park",
+      "creator": "Leisure Expert Group, show and set design; Lagotronics, integration; Mack Rides, ride system; Themics, production",
+      "place": "Hampshire, England",
+      "edition": "Opened 2025",
+      "source_form": "Attraction",
+      "source_url": "https://leisureexpertgroup.com/projects/ghostly-manor/",
+      "media_url": "https://leisureexpertgroup.com/wp-content/uploads/2009/06/PP_HH_S2_GrandDining_R00_noFX.png",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Dining-room art, compare seated viewpoint with amber chandelier, green apparitions and black surround",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Concept art by Leisure Expert Group, published in the studio portfolio.",
+      "rights_source": "https://leisureexpertgroup.com/projects/ghostly-manor/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The design image assigns the room’s warm practical-looking light and the green window apparition different jobs within a fixed frame."
+        }
+      ],
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "duplicate_of": "ghostly-storyboard"
+    },
+    {
+      "record_id": "ghostly-built-dining",
+      "artifact_id": "ghostly-manor-paultons",
+      "title": "Ghostly Manor at Paultons Park",
+      "creator": "Leisure Expert Group, show and set design; Lagotronics, integration; Mack Rides, ride system; Themics, production",
+      "place": "Hampshire, England",
+      "edition": "Opened 2025",
+      "source_form": "Attraction",
+      "source_url": "https://www.christiedigital.com/spotlight/how-av-enables-a-ghostly-new-ride/",
+      "media_url": "https://www.christiedigital.com/globalassets/spotlight/2025/ghostly-manor/spotlight-ghostly-manor-3.jpg",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Supplier case-study photograph, cracked blue projected window and adjacent green framed image",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Christie published photograph; named photographer unspecified.",
+      "rights_source": "https://www.christiedigital.com/spotlight/how-av-enables-a-ghostly-new-ride/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The published built view preserves the lit-window relationship within the layered room while assigning green light to the neighboring frame. Drapery and foreground objects physically frame the brighter surfaces."
+        }
+      ],
+      "resolution": {
+        "width": 1000,
+        "height": 1500
+      },
+      "duplicate_of": "ghostly-storyboard"
+    },
+    {
+      "record_id": "ghostly-supplier-rotation",
+      "artifact_id": "ghostly-manor-paultons",
+      "title": "Ghostly Manor at Paultons Park",
+      "creator": "Leisure Expert Group, show and set design; Lagotronics, integration; Mack Rides, ride system; Themics, production",
+      "place": "Hampshire, England",
+      "edition": "Opened 2025",
+      "source_form": "Attraction",
+      "source_url": "https://www.christiedigital.com/spotlight/how-av-enables-a-ghostly-new-ride/",
+      "media_url": "https://www.christiedigital.com/spotlight/how-av-enables-a-ghostly-new-ride/",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Mixing digital with physical section and first-hand Lagotronics account",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.christiedigital.com/spotlight/how-av-enables-a-ghostly-new-ride/",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "shape",
+            "spatial"
+          ],
+          "observation": "The ride supplier describes rotating vehicles switching between inner physical sets and outer projection surfaces. Optics follow the vehicle's changing frame, independent of momentary changes within the projection."
+        }
+      ],
+      "duplicate_of": "ghostly-storyboard"
+    },
+    {
+      "record_id": "spookarama-load",
+      "artifact_id": "spookarama",
+      "title": "Spook-A-Rama",
+      "creator": "Deno’s Wonder Wheel Amusement Park, operator; Joel Zika/Dark Ride Project, published documentation",
+      "place": "Coney Island, New York",
+      "edition": "Mid-century attraction; photographed view in 2018 deck",
+      "source_form": "Attraction",
+      "source_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "media_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf#page=34",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 34, loading-lane view; whole slide rendered to 1400 × 1050, then inspected at reading scale",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "High-contrast slab capitals sit above a mural. The worn car side and rail run parallel to the dark picket boundary and disappear into the next bay."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1400,
+        "height": 1050
+      }
+    },
+    {
+      "record_id": "knoebels-approach",
+      "artifact_id": "knoebels-mansion",
+      "title": "Knoebels Haunted Mansion",
+      "creator": "Knoebels, operator; Joel Zika/Dark Ride Project, published documentation",
+      "place": "Elysburg, Pennsylvania",
+      "edition": "1970s attraction; 2018 deck",
+      "source_form": "Attraction",
+      "source_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "media_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf#page=40",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 40, panoramic park approach and attraction sign; whole slide rendered to 1400 × 1050, then inspected at reading scale",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "An independent title sign and black metal enclosure distinguish an ordinary-looking porch and waiting approach from the surrounding park. The panorama warps apparent distances."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1400,
+        "height": 1050
+      }
+    },
+    {
+      "record_id": "camden-load-threshold",
+      "artifact_id": "camden-haunted-house",
+      "title": "Camden Park Haunted House",
+      "creator": "Camden Park, operator; Joel Zika/Dark Ride Project, published documentation",
+      "place": "Huntington, West Virginia",
+      "edition": "2018 photographed facade",
+      "source_form": "Attraction",
+      "source_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "media_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf#page=52",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 52, frontal field view of the entrance; whole slide rendered to 1400 × 1050, then inspected at reading scale",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Orange applied title lettering, false roof shapes and drips advertise the show. Parallel green railings and a distinct exit label organize circulation in front of the dark opening."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1400,
+        "height": 1050
+      }
+    },
+    {
+      "record_id": "keansburg-fronts",
+      "artifact_id": "keansburg-spook-house",
+      "title": "Keansburg Spookhouse",
+      "creator": "Keansburg Amusement Park, operator; Joel Zika/Dark Ride Project, slide publisher; photographers unspecified",
+      "place": "Keansburg, New Jersey",
+      "edition": "Early and later exterior photographs, date of either photograph unstated",
+      "source_form": "Attraction",
+      "source_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "media_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf#page=50",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 50, split historical photo slide, particularly the later color image on the right; whole slide rendered to 1400 × 1050, then inspected at reading scale",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "texture",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Later signboard spans an ordinary storefront opening and puts an illustrated promise above visible cars. Early photo shows a separate line of bare bulbs and a different sign."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1400,
+        "height": 1050
+      }
+    },
+    {
+      "record_id": "conneaut-den-front",
+      "artifact_id": "conneaut-devils-den",
+      "title": "Conneaut Lake Park Devil’s Den",
+      "creator": "Pretzel Amusement Ride Company attribution in NAPHA’s preservation account; Joel Zika/Dark Ride Project, slide publisher",
+      "place": "Conneaut Lake, Pennsylvania",
+      "edition": "2016 photographed facade",
+      "source_form": "Attraction",
+      "source_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "media_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf#page=54",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 54, large park frontage view; the largest lettering and rail separation are legible; whole slide rendered to 1400 × 1050, then inspected at reading scale",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial"
+          ],
+          "observation": "A narrow title placard and a yellow line of rail serve a low shed front with a broad dark cutout, a modest budget alternative to the giant architectural facade."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1400,
+        "height": 1050
+      }
+    },
+    {
+      "record_id": "laffland-front",
+      "artifact_id": "laffland",
+      "title": "Laffland",
+      "creator": "Sylvan Beach Amusement Park, operator; Joel Zika/Dark Ride Project, slide publisher",
+      "place": "Sylvan Beach, New York",
+      "edition": "Mid-century ride with later facade",
+      "source_form": "Attraction",
+      "source_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "media_url": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf#page=33",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "PDF p. 33, bright lettered porch and clown figure; whole slide rendered to 1400 × 1050, then inspected at reading scale",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://joelzika.com/wp-content/uploads/2018/11/darkridese.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "type",
+            "shape",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A sequence of shop-fabricated title letters and a fenced threshold present a dark ride as fairground comedy."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1400,
+        "height": 1050
+      }
+    },
+    {
+      "record_id": "laffland-sound-account",
+      "artifact_id": "laffland",
+      "title": "Laffland",
+      "creator": "Joel Zika, field researcher and published article author",
+      "place": "Sylvan Beach, New York",
+      "edition": "2018 proceedings",
+      "source_form": "Attraction",
+      "source_url": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf",
+      "media_url": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf#page=104",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Printed p. 104, right column, paragraph on synchronized audio",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Author’s field account in International Panorama Council Journal.",
+      "rights_source": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "cultural-markers"
+          ],
+          "observation": "Zika attributes the sounds to physical objects triggered by the car, a mechanical synchronization example for an adjacent ride."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "media_item": "paragraph on synchronized audio and Laffland",
+      "duplicate_of": "laffland-front"
+    },
+    {
+      "record_id": "kings-theater-stage",
+      "artifact_id": "kings-island-phantom",
+      "title": "Phantom Theater: Opening Nightmare",
+      "creator": "Sally Dark Rides, designer and producer; Kings Island/Six Flags, operator",
+      "place": "Mason, Ohio",
+      "edition": "Opened 2026",
+      "source_form": "Attraction",
+      "source_url": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "media_url": "https://cdn.sanity.io/images/bsnrdz4t/production/93835dd18b436ba43aee2cf0d5fdeb906c802b94-2000x1334.webp",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "First photograph in official gallery, magenta-lit open stage next to a car",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "The gold-trimmed car provides one frame and the curtain and footlights provide another. Negative space between them reads as the travel corridor."
+        }
+      ],
+      "resolution": {
+        "width": 2000,
+        "height": 1334
+      }
+    },
+    {
+      "record_id": "kings-note-targets",
+      "artifact_id": "kings-island-phantom",
+      "title": "Phantom Theater: Opening Nightmare",
+      "creator": "Kings Island/Six Flags, gallery publisher",
+      "place": "Mason, Ohio",
+      "edition": "2026 official gallery",
+      "source_form": "Attraction",
+      "source_url": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "media_url": "https://cdn.sanity.io/images/bsnrdz4t/production/c70f5b512b022243725fa1569ef74f39cfd40981-2000x1334.webp",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Second gallery photograph",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "A desk lamp fixes one warm point and green symbols on the purple brick-like wall establish a second focus."
+        }
+      ],
+      "resolution": {
+        "width": 2000,
+        "height": 1334
+      },
+      "duplicate_of": "kings-theater-stage"
+    },
+    {
+      "record_id": "kings-dressing-room",
+      "artifact_id": "kings-island-phantom",
+      "title": "Phantom Theater: Opening Nightmare",
+      "creator": "Kings Island/Six Flags, gallery publisher",
+      "place": "Mason, Ohio",
+      "edition": "2026 official gallery",
+      "source_form": "Attraction",
+      "source_url": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "media_url": "https://cdn.sanity.io/images/bsnrdz4t/production/b96496ca64ae83da6ff218082a54c6cdd395a98b-2000x1334.webp",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Third gallery photograph",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "The hot dressing-mirror bulbs, blue wall and cut stone-effect frame delineate a smaller scene bay beside the car."
+        }
+      ],
+      "resolution": {
+        "width": 2000,
+        "height": 1334
+      },
+      "duplicate_of": "kings-theater-stage"
+    },
+    {
+      "record_id": "kings-side-stage",
+      "artifact_id": "kings-island-phantom",
+      "title": "Phantom Theater: Opening Nightmare",
+      "creator": "Kings Island/Six Flags, gallery publisher",
+      "place": "Mason, Ohio",
+      "edition": "2026 official gallery",
+      "source_form": "Attraction",
+      "source_url": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "media_url": "https://cdn.sanity.io/images/bsnrdz4t/production/143bb79da6d4eff0e6159f2d4bcc870dd2ce9d07-2000x1334.webp",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Fourth gallery photograph",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape",
+            "texture",
+            "spatial"
+          ],
+          "observation": "Foreground cloth, a molded scenic frame and a second boxed car establish depth without needing to infer the car route."
+        }
+      ],
+      "resolution": {
+        "width": 2000,
+        "height": 1334
+      },
+      "duplicate_of": "kings-theater-stage"
+    },
+    {
+      "record_id": "kings-story-description",
+      "artifact_id": "kings-island-phantom",
+      "title": "Phantom Theater: Opening Nightmare",
+      "creator": "Sally Dark Rides, theatrical beat and gameplay description",
+      "place": "Mason, Ohio",
+      "edition": "2026 project account",
+      "source_form": "Attraction",
+      "source_url": "https://www.sallydarkrides.com/dark-rides/phantom-theater-opening-nightmare",
+      "media_url": "https://www.sallydarkrides.com/dark-rides/phantom-theater-opening-nightmare",
+      "media_type": "artifact",
+      "accessed_at": "2026-12-08",
+      "locator": "Story section, setup, opera-box route and goal",
+      "inspection": "full-artifact",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sallydarkrides.com/dark-rides/phantom-theater-opening-nightmare",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "motion",
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "Supplier stages a stormy reopening and presents an introductory mission, distinct rooms and an organ goal. This is an attributed story description."
+        }
+      ],
+      "duplicate_of": "kings-theater-stage"
+    },
+    {
+      "record_id": "pretzel-sheet-one",
+      "artifact_id": "pretzel-railway",
+      "title": "Cassidy and Rempfer’s amusement railway",
+      "creator": "Leon S. Cassidy and Marvin Rempfer, patentees as written on the sheet",
+      "place": "United States",
+      "edition": "1929 patent",
+      "source_form": "Patent drawing",
+      "source_url": "https://patents.google.com/patent/US1740496A/en",
+      "media_url": "https://patentimages.storage.googleapis.com/c0/d8/1b/412f848d4c25e2/US1740496.pdf#page=1",
+      "media_type": "still",
+      "accessed_at": "2026-12-08",
+      "locator": "Sheet 1 Figures 1 and 2, plan and entry-section drawing",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "downloaded": true,
+      "generated": false,
+      "reproduction_credit": "Patent drawing US 1,740,496, scanned copy hosted by Google Patents.",
+      "rights_source": "https://patents.google.com/patent/US1740496A/en",
+      "rights_checked": "2026-12-08",
+      "handling": "Link and analyze only. Display, cropping, offered download and production reuse were not cleared.",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The coil of the route lives inside a large room behind an independently drawn boarding and return area. The patent establishes an amusement layout, without identifying any haunted installation."
+        }
+      ],
+      "media_mime": "application/pdf",
+      "resolution": {
+        "width": 1024,
+        "height": 1320
+      }
+    },
+    {
+      "record_id": "melbourne-ghost-train-360-ride-through",
+      "artifact_id": "melbourne-ghost-train",
+      "title": "Melbourne Ghost Train 360 ride-through",
+      "creator": "Joel Zika/The Dark Ride Project, archival camera",
+      "place": "See credited source",
+      "edition": "See listing",
+      "source_form": "Attraction",
+      "source_url": "https://lunapark.com.au/rides-and-attractions/all-rides/ghost-train/",
+      "media_url": "https://www.youtube.com/watch?v=yG0fIYNNUOQ",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "Public listing accessible; linked Chrome playback surface unavailable.",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://lunapark.com.au/rides-and-attractions/all-rides/ghost-train/",
+      "rights_checked": "2026-12-08",
+      "handling": "Discovery link only. Playback unverified and no use cleared.",
+      "observations": []
+    },
+    {
+      "record_id": "phantom-theater-supplier-film",
+      "artifact_id": "kings-island-phantom",
+      "title": "Phantom Theater supplier film",
+      "creator": "Sally Dark Rides, publisher",
+      "place": "See credited source",
+      "edition": "See listing",
+      "source_form": "Attraction",
+      "source_url": "https://www.sallydarkrides.com/dark-rides/phantom-theater-opening-nightmare",
+      "media_url": "https://vimeo.com/1194526069",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "Description accessible. Public player request returned HTTP 401, so no playback states verified.",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sallydarkrides.com/dark-rides/phantom-theater-opening-nightmare",
+      "rights_checked": "2026-12-08",
+      "handling": "Discovery link only. Playback unverified and no use cleared.",
+      "observations": []
+    },
+    {
+      "record_id": "phantom-theater-official-pov",
+      "artifact_id": "kings-island-phantom",
+      "title": "Phantom Theater official POV",
+      "creator": "Kings Island, publisher",
+      "place": "See credited source",
+      "edition": "See listing",
+      "source_form": "Attraction",
+      "source_url": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "media_url": "https://www.youtube.com/watch?v=uu5QGVvh0ns",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "Public listing accessible; linked Chrome playback surface unavailable.",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://www.sixflags.com/kingsisland/attractions/phantom-theater-opening-nightmare",
+      "rights_checked": "2026-12-08",
+      "handling": "Discovery link only. Playback unverified and no use cleared.",
+      "observations": []
+    },
+    {
+      "record_id": "trimpers-ride-through-from-the-bibliography",
+      "artifact_id": "trimper-haunted-house",
+      "title": "Trimper’s ride-through from the bibliography",
+      "creator": "The Dark Ride Project, cited by Joel Zika",
+      "place": "See credited source",
+      "edition": "See listing",
+      "source_form": "Attraction",
+      "source_url": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf",
+      "media_url": "https://youtu.be/Wxh-Xz-UYjs",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "Citation identified at printed p. 105 of the proceedings. No playback inspected.",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://panoramacouncil.org/pics/files/documents/IPC_Journal_Volume_2.pdf",
+      "rights_checked": "2026-12-08",
+      "handling": "Discovery link only. Playback unverified and no use cleared.",
+      "observations": []
+    },
+    {
+      "record_id": "funland-haunted-mansion-renovation",
+      "artifact_id": "funland-rehoboth",
+      "title": "Funland Haunted Mansion renovation",
+      "creator": "Funland, operator and publisher",
+      "place": "See credited source",
+      "edition": "See listing",
+      "source_form": "Attraction",
+      "source_url": "https://funlandrehoboth.com/mansion-updates",
+      "media_url": "https://www.youtube.com/watch?v=YxZ_cGV7Ig0",
+      "media_type": "video",
+      "accessed_at": "2026-12-08",
+      "locator": "Operator's overview and linked first-person documentary identified. No playback inspected.",
+      "inspection": "unavailable",
+      "review_status": "unresolved",
+      "source_verified": false,
+      "detail_legible": false,
+      "qualifying_example": false,
+      "downloaded": false,
+      "generated": false,
+      "reproduction_credit": "Image, document or scan supplied by the linked publisher; individual reproduction credit unspecified.",
+      "rights_source": "https://funlandrehoboth.com/mansion-updates",
+      "rights_checked": "2026-12-08",
+      "handling": "Discovery link only. Playback unverified and no use cleared.",
+      "observations": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moon Works | Quiet exit</title>
+  <link rel="stylesheet" href="screen.css">
+</head>
+<body>
+  <main>
+    <header class="station">
+      <p class="label">Boardwalk night attraction</p>
+      <h1>Moon Works</h1>
+      <p>Find the quiet way back to the boardwalk.</p>
+      <a href="#quiet-exit">Read the quiet exit route</a>
+    </header>
+
+    <section class="preview" aria-labelledby="preview-title">
+      <h2 id="preview-title">Signal room preview</h2>
+      <p>Open the shutter to see the exit marker. The shutter moves once when opened and once when closed.</p>
+      <div class="scene" data-testid="scenic-bay" aria-hidden="true">
+        <div class="wing wing-left"></div>
+        <div class="wing wing-right"></div>
+        <div class="bay"><div class="disc"></div></div>
+        <div class="shutter" data-testid="shutter"></div>
+        <div class="sill"></div>
+      </div>
+      <details>
+        <summary>Reveal the signal</summary>
+        <p>The blue disc marks East Ramp.</p>
+      </details>
+    </section>
+
+    <section class="route" aria-labelledby="quiet-exit">
+      <h2 id="quiet-exit" tabindex="-1">Quiet exit route</h2>
+      <p>East Ramp leads directly to the boardwalk.</p>
+      <p>From the loading platform, follow the signs marked “East Ramp.”</p>
+    </section>
+  </main>
+</body>
+</html>
