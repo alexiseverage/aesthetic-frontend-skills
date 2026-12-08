@@ -44,7 +44,7 @@ Use for a community-led observance, interpretation of Mexican calavera printmaki
 
 ## Related / Subsets
 
-For the same museum guide, Halloween Store Vernacular would lead with the package, price and availability. A guide to Día de Muertos printmaking leads with the occasion and makes the named work, maker and account the unit of reading. Luis Vázquez's *Calaveras de ocasión* supplies one exception to an illustration-led layout: its small emblem leaves the named poems in charge.
+For the same museum guide, Halloween Store Vernacular would lead with the package, price and availability. A guide to Día de Muertos printmaking leads with the occasion and makes the named work, maker and account the unit of reading. The broadside *Calaveras de ocasión* supplies one exception to an illustration-led layout. Its small emblem leaves the named poems in charge.
 
 ## Frontend / UI Guidance
 
