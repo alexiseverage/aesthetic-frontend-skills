@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>October leaf lab</title>
+  <style>
+    :root {
+      --board: #503964;
+      --reading-paper: #fff5da;
+      --ink: #252030;
+      --season-accent: #ffbb74;
+      font: 100%/1.5 system-ui, sans-serif;
+      color: var(--ink);
+      background: #ebe5d7;
+    }
+    * { box-sizing: border-box; }
+    body { max-inline-size: 56rem; margin: auto; padding: clamp(.5rem, 3vi, 1.5rem); }
+    .theme-label { display: inline-flex; min-block-size: 2.75rem; align-items: center; gap: .5rem; margin-block-end: .5rem; }
+    main { background: var(--board); padding: clamp(.65rem, 4vi, 2rem); border: .3rem solid #342640; overflow-wrap: anywhere; }
+    header { color: var(--reading-paper); margin-block-end: 1.25rem; }
+    h1 { margin: 0; font: 800 clamp(1.8rem, 5vw, 3.2rem)/1.12 system-ui, sans-serif; }
+    header p { margin: .5rem 0 0; }
+    .season { display: block; color: var(--season-accent); font-weight: 700; }
+    .flaps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+    details { background: var(--reading-paper); border: 2px solid var(--ink); box-shadow: .18rem .22rem #342640; }
+    summary { min-block-size: 2.75rem; padding: .7rem .8rem; cursor: pointer; }
+    summary:focus-visible, input:focus-visible { outline: 3px solid #126158; outline-offset: 2px; }
+    summary:focus-visible { outline-offset: -5px; }
+    .action { display: block; font-size: 1rem; font-weight: 700; margin-block-start: .25rem; }
+    .pumpkin { display: inline-block; position: relative; inline-size: 1.1em; block-size: .75em; border-radius: 50%; background: var(--season-accent); box-shadow: inset 0 0 0 1px var(--ink); margin-inline-end: .4em; }
+    .pumpkin::before { content: ""; position: absolute; inset-block-start: -.21em; inset-inline-start: .47em; inline-size: .15em; block-size: .26em; background: #334738; transform: rotate(15deg); }
+    .answer { margin: 0; padding: .75rem .8rem 1rem; border-block-start: 1px solid var(--ink); }
+    .closed-copy, details[open] .open-copy { display: none; }
+    details[open] .closed-copy { display: block; }
+    .theme-label:has(input:checked) ~ main { --board: #334738; --season-accent: #e3ca91; }
+    .theme-label:has(input:checked) ~ main :is(.season, .pumpkin) { display: none; }
+    @media (max-width: 38em) { .flaps { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <label class="theme-label"><input type="checkbox"><span>Use quiet autumn styling</span></label>
+  <main>
+    <header>
+      <span class="season">Halloween edition</span>
+      <h1>October leaf lab</h1>
+      <p>Look at the edge of a leaf. Pick a term below, say what you think it means, then open the flap to check.</p>
+    </header>
+    <div class="flaps">
+      <details>
+        <summary><span class="pumpkin" aria-hidden="true"></span><strong>Serrated edge</strong><span class="action open-copy">Check answer</span><span class="action closed-copy">Hide answer</span></summary>
+        <p class="answer">A serrated edge has small, pointed teeth like the edge of a saw.</p>
+      </details>
+      <details>
+        <summary><span class="pumpkin" aria-hidden="true"></span><strong>Entire margin without teeth or lobes</strong><span class="action open-copy">Check answer</span><span class="action closed-copy">Hide answer</span></summary>
+        <p class="answer">An entire margin is smooth all the way around.</p>
+      </details>
+    </div>
+  </main>
+</body>
+</html>
