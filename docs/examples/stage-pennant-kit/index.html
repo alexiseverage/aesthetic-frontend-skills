@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stage pennant kit</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fff9e9;
+      --insert: #fffcf4;
+      --ink: #222622;
+      --spot: #7c2440;
+      --line: #6b6d60;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #e9e1ce;
+      color: var(--ink);
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 1.2rem;
+      max-width: 66rem;
+      margin: auto;
+      padding: clamp(0.7rem, 4vw, 3rem);
+    }
+    header, section {
+      border: 1px solid var(--line);
+      padding: clamp(0.65rem, 3vw, 2rem);
+      min-width: 0;
+      background: var(--paper);
+    }
+    section { background: var(--insert); }
+    .ticket {
+      border-block: 0.22rem solid var(--spot);
+      padding-block: 0.45rem;
+      color: var(--spot);
+      font: 700 0.8rem/1.3 ui-monospace, monospace;
+      letter-spacing: 0.06em;
+    }
+    h1, h2, h3, p { margin: 0; }
+    h1 {
+      margin: 0.65rem 0;
+      color: var(--spot);
+      font: 700 clamp(1.6rem, 7vw, 3.6rem)/1.02 Georgia, serif;
+    }
+    h2 { font-size: 1.25rem; }
+    h3 { font-size: 1.05rem; }
+    fieldset {
+      display: grid;
+      min-inline-size: 0;
+      gap: 0.5rem;
+      margin: 1.25rem 0 0;
+      padding: 0;
+      border: 0;
+    }
+    legend { font-weight: 700; padding: 0; }
+    label { display: flex; align-items: center; gap: 0.35em; min-height: 44px; }
+    input[type="radio"] { flex: none; margin: 0; inline-size: 1em; block-size: 1em; accent-color: var(--spot); }
+    button {
+      max-width: 100%;
+      min-height: 44px;
+      background: var(--insert);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 0;
+      font: inherit;
+      padding: 0.35em 0.45em;
+    }
+    label:has(input:focus-visible), button:focus-visible {
+      outline: 3px solid var(--spot);
+      outline-offset: 2px;
+    }
+    button { cursor: pointer; }
+    button[aria-disabled="true"] { color: #636457; cursor: default; }
+    .readout {
+      margin-block: 0.8rem 1rem;
+      border-block: 1px solid var(--line);
+      padding-block: 0.65rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .diagram {
+      display: block;
+      width: 100%;
+      max-width: 21rem;
+      height: auto;
+      margin: 0 auto 0.65rem;
+    }
+    .key { margin-bottom: 1.2rem; }
+    .step {
+      border-top: 1px solid var(--line);
+      padding-top: 0.75rem;
+    }
+    .step p { margin-top: 0.35rem; }
+    .navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.85rem;
+    }
+    @media (max-width: 47rem) {
+      main { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="ticket">Workshop pattern 07</p>
+      <h1>Stage pennant kit</h1>
+      <p>Choose a view and finished length. Use the matching pieces to assemble a backstage pennant.</p>
+      <fieldset>
+        <legend>Pattern view</legend>
+        <label><input type="radio" name="view" value="a" checked> A · Open back</label>
+        <label><input type="radio" name="view" value="b"> B · Reversible</label>
+      </fieldset>
+      <fieldset>
+        <legend>Finished length</legend>
+        <label><input type="radio" name="length" value="short" checked> Short · 32 cm</label>
+        <label><input type="radio" name="length" value="long"> Long · 48 cm</label>
+      </fieldset>
+    </header>
+    <section aria-labelledby="instructions">
+      <h2 id="instructions">Cut and assemble</h2>
+      <div class="readout" role="status" aria-atomic="true">
+        <p><strong id="selection">A · Open back</strong> · <span id="measurement">32 cm</span> finished</p>
+        <p><span id="pieces">1 × flag panel</span> + 1 × hanging tape</p>
+        <p>Panel cut length <strong id="cut-length">34 cm</strong></p>
+      </div>
+      <svg class="diagram" viewBox="0 0 240 116" aria-hidden="true" focusable="false">
+        <path d="M22 18 H83 L88 25 L93 18 H152 L217 58 L152 98 H22 Z" fill="#f4ebd7" stroke="#222622" stroke-width="2"/>
+        <path d="M34 31 H150 L195 58 L150 85 H34" fill="none" stroke="#7c2440" stroke-width="2" stroke-dasharray="6 4"/>
+        <text x="51" y="66" fill="#222622" font-family="system-ui" font-size="15">Flag panel</text>
+      </svg>
+      <p class="key">Solid edge means cut. Dashed line means stitch. A V notch marks where the panels meet.</p>
+      <div class="step" aria-live="polite" aria-atomic="true">
+        <h3 id="step-title">1. Cut the pieces</h3>
+        <p id="step-text">Cut one flag panel along the solid edge. Keep the hanging tape ready.</p>
+      </div>
+      <div class="navigation">
+        <button type="button" id="previous" aria-disabled="true" tabindex="-1">Previous step</button>
+        <button type="button" id="next">Next step</button>
+      </div>
+    </section>
+  </main>
+  <script>
+    const views = {
+      a: {
+        label: "A · Open back",
+        pieces: "1 × flag panel",
+        steps: [
+          ["Cut the pieces", "Cut one flag panel along the solid edge. Keep the hanging tape ready."],
+          ["Finish the edge", "Turn the long edges to the back. Stitch along the dashed line."],
+        ],
+      },
+      b: {
+        label: "B · Reversible",
+        pieces: "2 × flag panels",
+        steps: [
+          ["Cut the pieces", "Cut two flag panels along the solid edge. Mark the V notch on both panels."],
+          ["Join the panels", "Match the V notches before stitching."],
+        ],
+      },
+    };
+    const lengths = { short: { finished: "32 cm", cut: "34 cm" }, long: { finished: "48 cm", cut: "50 cm" } };
+    const hanging = ["Fit the hanging tape", "Fold the hanging tape around the straight edge and stitch it closed."];
+    const selectedView = () => views[document.querySelector('input[name="view"]:checked').value];
+    const selectedLength = () => lengths[document.querySelector('input[name="length"]:checked').value];
+    const selection = document.querySelector("#selection");
+    const measurement = document.querySelector("#measurement");
+    const pieces = document.querySelector("#pieces");
+    const cutLength = document.querySelector("#cut-length");
+    const title = document.querySelector("#step-title");
+    const instruction = document.querySelector("#step-text");
+    const previous = document.querySelector("#previous");
+    const next = document.querySelector("#next");
+    let active = 0;
+
+    function renderStep() {
+      const steps = [...selectedView().steps, hanging];
+      const [heading, text] = steps[active];
+      title.textContent = `${active + 1}. ${heading}`;
+      instruction.textContent = text;
+      previous.setAttribute("aria-disabled", String(active === 0));
+      previous.tabIndex = active === 0 && document.activeElement !== previous ? -1 : 0;
+      next.setAttribute("aria-disabled", String(active === steps.length - 1));
+    }
+
+    function renderSelection() {
+      const selected = selectedView();
+      selection.textContent = selected.label;
+      const dimensions = selectedLength();
+      measurement.textContent = dimensions.finished;
+      cutLength.textContent = dimensions.cut;
+      pieces.textContent = selected.pieces;
+    }
+
+    document.querySelector("header").addEventListener("change", event => {
+      renderSelection();
+      if (event.target.name === "view") {
+        active = 0;
+        renderStep();
+      }
+    });
+    previous.addEventListener("click", () => {
+      if (active > 0) {
+        active -= 1;
+        renderStep();
+      }
+    });
+    previous.addEventListener("blur", () => {
+      previous.tabIndex = active === 0 ? -1 : 0;
+    });
+    next.addEventListener("click", () => {
+      if (active < selectedView().steps.length) {
+        active += 1;
+        renderStep();
+      }
+    });
+    renderSelection();
+    renderStep();
+  </script>
+</body>
+</html>
