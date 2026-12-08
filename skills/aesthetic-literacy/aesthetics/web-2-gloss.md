@@ -14,68 +14,72 @@ subsets: []
 
 # Web 2.0 Gloss
 
-Web 2.0 Gloss is the mid-2000s consumer-web UI aesthetic of rounded controls, saturated cheerful gradients, shiny reflection strips, starburst badges, friendly sans-serif type, and perpetual beta optimism. It is the interface-chrome neighbor of Frutiger Aero, but its center of gravity is startup trust and participation rather than ecological wonder.
+Web 2.0 Gloss describes a 2004–2009 consumer-web design approach. A raised, softly lit control gives a next step visual weight beside plain examples of what members post, answer, rate, or share. On the 2005 Yahoo Answers question page, a compact blue Answer Question button connects the visitor’s next step to a visible question and replies. The 2004 Flickr homepage gives the small pink GO button weight beside a screen-name field and places examples of shared photos just below.
 
 ## Scope
 
-Use Web 2.0 Gloss for nostalgic startup launches, beta microsites, community platforms, friendly onboarding, event registration, playful CTAs, and consumer-web retrospectives. Avoid it for luxury brands, serious journalism, enterprise dashboards, healthcare, government, finance, or any context where shiny badges and informal gloss would read as cheap or unserious.
+Use this relationship on a public service where visitors can see what joining or contributing lets them do. A large launch page and a dense story list can both support it. The service supplies the reason to act, and selective gloss marks the point of action. “Web 2.0 Gloss” is the catalog’s descriptive label for this visual approach.
 
 ## 7-Dimension Profile
 
-**Palette**: saturated greens, bright blues, energetic oranges, punchy pinks, clean whites, and optimistic mid-tone gradients. Dark palettes are rare; the style wants bright consumer friendliness.
+**Palette**: Assign the action and the page different color roles. Flickr uses strong magenta inside a nearly white page. Yahoo Answers puts blue on the response action and lime around the sections. In Tumblr’s 2009 edition, the dark blue exterior surrounds a green invitation and white posts.
 
-**Type**: Friendly readable sans, compact utility labels, larger promotional titles and selected white-on-color controls. Trebuchet/Lucida-like categories are useful proposals, not font identifications proven from archival pixels.
+**Type**: Separate a compact, literal action label, an explanatory heading and ordinary contribution text. Flickr’s large introduction and short GO label illustrate the scale difference. Digg’s prominent story titles remain useful even as its vote label stays small. Exact historical fonts are unconfirmed.
 
-**Texture**: glossy wet-table reflections, white highlight bands, inner glows, shiny badges, gradient strips, diagonal reflection pseudo-elements, and clean app chrome. It is shiny but not physically detailed enough to be full Skeuomorphism.
+**Texture**: Concentrate a highlight, colored face and darker edge on the action or its immediate module. YouTube’s 2008 gold Upload button stands forward from a silver navigation rail. A shallow gradient on a narrower face can do the same work. Keep supporting text on a steady field.
 
-**Shape**: aggressively rounded buttons, pill tags, rounded tabs, starburst badges, beta stamps, mascot containers, and inflated CTA forms. Corners commonly feel softer and larger than earlier Web 1.0 boxes.
+**Shape**: A small rounded rectangle or lozenge gives the action a compact silhouette. Digg pairs a softened yellow count badge with a simpler voting link directly beneath it. The link can stay plain when the paired control clearly reads as one unit.
 
-**Motion**: The inspected archive images are static. Hover, tab changes or disclosure can be contemporary functionality; do not infer duration, easing or live behavior from a screenshot.
+**Motion**: A settled state is enough. Historical signup and upload stills establish appearances. The Campfire pre-release recording shows transcript navigation in one demo. It gives no general hover, press or transition duration. Keep the final state and keyboard order the same with reduced motion.
 
-**Spatial**: Centered consumer pages, white reading fields, rounded modules and glossy navigation are common; dense sidebar and product-grid compositions also occur. Keep ornament concentrated around actual actions.
+**Spatial**: Place the invitation close to evidence of participation. Flickr puts its signup module above a photo grid. YouTube uses the upper-right upload action over a dense, quietly styled feed. Preserve the action’s proximity to the relevant field or content when columns stack.
 
-**Cultural markers**: Flickr, early Twitter, Digg, Basecamp-like friendliness, early Facebook-era rounded tabs, beta badges, “Sign Up Now!” starbursts, mascot characters, informal launch copy, and social web participation rhetoric.
+**Cultural markers**: Public feeds, tags, replies, ratings and trial information give the forms their social or product context. A beta label makes sense when there is a genuine preview and a way to report a problem. Badges, starbursts and mascots are optional.
 
 ## Non-Negotiables
 
-**Non-negotiables**: set a rounded, raised control against a quiet reading surface so the reflection catches the eye where someone can act. A short verb on a saturated button can turn a plain list of other people's contributions into an invitation to add your own. A beta badge or mascot is optional.
+**Non-negotiables**: Give the contribution a concrete, visible context. Concentrate perceptible depth or sheen on one action or a compact group that stays distinct from the reading surface. Keep the action understandable through its label, shape and position when the gradient disappears.
 
 ## Connotation
 
-Web 2.0 Gloss treats the visitor as a potential participant. For a community launch, use plain, welcoming verbs and show what a new member can contribute. A beta label makes sense when there is a genuine work in progress and a way for members to give feedback.
+**Mode:** nostalgic quotation. Show an honest invitation and a recognizable first contribution. Keep the terms of access, cost and visibility with that action.
 
 ## Related / Subsets
 
-The closest confusion is `frutiger-aero`. Raised controls and rounded highlights link their appearance in mid-2000s interfaces. Ask **“Should the shine make the interface feel like a sunlit place to enter, or draw people to something they can join or contribute to?”** Choose Frutiger Aero for the setting, Web 2.0 Gloss for the invitation.
+The closest confusion is `frutiger-aero`. On a creek observation board, Frutiger Aero can use a luminous water field, translucent rim and opaque reading pane to connect the readings to a place. Web 2.0 Gloss can use a neutral page with a raised Add a reading button next to actual submissions. Vimeo’s 2008 site demonstrates an overlap. Its landscape gives the page a place while the separate amber Join now marks participation.
 
-- `y2k` is a predecessor with chrome, futurism, and synthetic millennium materials; Web 2.0 Gloss is friendlier and more standardized around app chrome.
-- `skeuomorphism` overlaps in shine and material cues, but Web 2.0 Gloss is lighter, flatter, and more badge/button-driven.
-- `flat-design` later rejected Web 2.0 gloss by removing reflections, depth, and ornament.
+- `y2k` uses an enclosure, surface or scene to express a technological world. Apply that approach to the same creek brief by arranging gauge data in a shared instrument-like housing. Electric Rain’s Swift 3D v3 frames the whole product range in a chamfered enclosure. A shiny, isolated submit button does a narrower job.
+- `skeuomorphism` uses the recognizable construction of an object or material model. Aqua’s window controls and QuickTime’s metal player are useful technical comparisons for reflective finishes. Their desktop object roles are distinct from a web invitation.
+- `flat-design` can establish the same action hierarchy through a flat fill and alignment. The Delicious bookmarks page also demonstrates that participation can be legible with simple text links and ordinary form controls.
 
 ## Frontend / UI Guidance
 
-On a narrow photo-club page, stack the invitation, upload field and file requirements in reading order. Keep the reflection band and saturated fill on “Share a photo.” Give filenames, upload errors and privacy terms ordinary dark text on white. Drop a promotional starburst before giving up space for the file requirements or shrinking the action label.
+For a neighborhood creek board, show submitted readings in a quiet list and give one raised button to Add a reading. Keep the gauge name, units, allowed range and error beside their fields. After a successful submission, place the new reading in the same list and expose a text confirmation. The design fails if the invitation promises contribution while the new reading is hard to find, or if loss of the highlight obscures where to submit.
+
+## Information Structure / Interaction
+
+**Source observation**: The blue Answer Question button on Yahoo Answers sits under the question, immediately before the list of replies. Digg pairs a shaded vote count with the text action that can affect it. A visitor can see what the control relates to in each still.
+
+**Proposed adaptation**: Keep the example readings in view before the submission form in source order. At phone width, stack the list above the form. Let the control label and long gauge names wrap. Save the reading with its gauge and units, mark only the invalid field on correction and keep the submission confirmation in ordinary text. Give keyboard focus a separate solid outline.
 
 ## CSS Translation
 
-- Color roles: `--w2-blue`, `--w2-green`, `--w2-orange`, `--w2-pink`, `--w2-white`, and `--w2-ink`.
-- Effects: vertical gradients, glossy highlight pseudo-elements, inner glow, subtle drop shadows, starburst badges, and rounded tab borders.
-- Radius language: 8–12px buttons, 15–20px containers, pill tags, and circular badge/sticker shapes.
-- Layout: 960px-era centered widths, large CTAs, spacious modules, rounded tabs, and friendly mascot/sidebar areas.
-- Motion: hover glow intensification, accordion/slide reveals, and reduced-motion fallbacks for animated badges.
+- Proposed starting roles for a light surface use ink `#192940` on white, a quiet surrounding field `#edf4f9`, and white type on an action face that runs from `#32619a` through `#214c82` to `#173d70`. Keep the light rim at the edge, away from the label.
+- A 1px border, roughly 0.6rem corner radius and a shallow inset highlight give the action enough separation. Use a solid focus outline and keep the control border under forced colors. These are application choices.
+- Give a group the width its content needs. Use an intrinsic wrapping layout and enough inline room for long names before choosing a historical-looking centered width.
+- Use immediate state updates. A decorative hover or press style can be instantaneous and does not need a replay to convey feedback.
 
 ## Typography / Fonts
 
-Try Trebuchet MS or Lucida Grande with a system sans fallback. Set a welcoming headline in a larger bold face and use sentence case for short action labels. Place the label below the strongest reflection so its letterforms remain distinct. Compact regular text can carry instructions beside the control.
+Trebuchet MS or a system sans can give a contemporary revival a friendly heading. Keep the action label bold and in sentence case. Use ordinary text for errors and a consistent numeric style for readings. A label such as “Footbridge at the downstream entrance” should wrap while its value and unit stay together.
 
 ## Cultural / Ethical Notes
 
-Web 2.0 Gloss can imply trust, free participation, and perpetual beta enthusiasm. Do not use nostalgic badges or friendly copy to obscure pricing, privacy, data collection, or product maturity. Preserve contrast because white text over glossy saturated gradients can fail quickly.
+Keep account terms, visibility and payment or trial conditions visible at the point of commitment. Give dates and accessibility evidence their literal meaning. A badge or friendly illustration cannot substantiate a security, privacy or adoption claim. Historical interfaces are useful for analysis. Use original text, layouts and assets in a new product.
 
 ## Anti-Patterns
 
-- Calling Frutiger Aero's watery nature-glass world “Web 2.0 Gloss” without the startup-interface badge/button grammar.
-- Using gloss to make deceptive CTAs or hide pricing/privacy details.
-- Putting long text on reflection gradients.
-- Applying shiny badge clutter to serious civic, medical, or financial flows.
-- Treating any rounded modern button as Web 2.0 without era-specific reflection and beta optimism.
+- Giving unrelated promotions, cards and links the same depth as the contribution control.
+- Putting the reflection across the label or hiding the keyboard focus outline under a shadow.
+- Borrowing a beta label, ratings or trust marks without an underlying state or accountable source.
+- Treating a stored screenshot as evidence of animated gloss, service behavior or original timings.

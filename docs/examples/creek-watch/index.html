@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creek Watch</title>
+  <style>
+    :root {
+      font: 100%/1.55 "Trebuchet MS", system-ui, sans-serif;
+      color: #192940;
+      background: #edf4f9;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-inline-size: 62rem; margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
+    main > header { margin-block-end: 1.75rem; }
+    h1, h2, p { margin: 0; }
+    h1 { color: #173e69; font-size: 2.75rem; line-height: 1.03; }
+    h2 { font-size: 1.25rem; line-height: 1.2; }
+    header p { margin-block-start: .6rem; max-inline-size: 37ch; }
+    .note { font-size: .9rem; color: #425773; }
+    .proof { margin-block-start: 1rem; }
+    .panels { display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-start; }
+    .panel {
+      flex: 1 1 21rem;
+      min-inline-size: 0;
+      padding: clamp(.8rem, 2vw, 1.5rem);
+      border: 1px solid #a9bdd2;
+      border-radius: .85rem;
+      background: #fff;
+    }
+    .panels > :first-child { flex-grow: 1.25; }
+    h1, h2, label, li, p, button { overflow-wrap: anywhere; }
+    ul { list-style: none; margin: .8rem 0 0; padding: 0; }
+    li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .1rem 1rem;
+      border-block-start: 1px solid #cbd7e4;
+      padding: .65rem 0;
+    }
+    li span { min-inline-size: 0; }
+    li strong { color: #173e69; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    form { margin: 0; }
+    label { display: block; font-weight: 700; margin-block-start: .85rem; }
+    select, input {
+      display: block;
+      inline-size: 100%;
+      min-inline-size: 0;
+      min-block-size: 2.75rem;
+      margin-block-start: .3rem;
+      padding: .35em .45em;
+      border: 1px solid #627b93;
+      border-radius: .35rem;
+      background: #fbfdff;
+      color: inherit;
+      font: inherit;
+    }
+    button {
+      display: inline-block;
+      max-inline-size: 100%;
+      min-block-size: 2.75rem;
+      margin-block-start: 1rem;
+      padding: .5em .95em;
+      border: 1px solid #1b477f;
+      border-radius: .6rem;
+      background: #214c82 linear-gradient(#32619a 0%, #2a568b 46%, #214c82 47%, #173d70 100%);
+      box-shadow: inset 0 1px #6490ba, 0 2px 3px #172c4b33;
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:hover { border-color: #153254; background-color: #173d70; }
+    button:active { box-shadow: inset 0 1px 2px #173252; }
+    :focus-visible { outline: 3px solid #332987; outline-offset: 3px; }
+    #requirements { margin-block-start: .35rem; }
+    .error { margin-block-start: .45rem; font-weight: 700; color: #842522; }
+    [aria-invalid="true"] { border-color: #842522; }
+    [role="status"]:not(:empty) { margin-block-start: .7rem; }
+    @media (forced-colors: active) {
+      button, input, select { border-color: ButtonText; }
+      :focus-visible { outline-color: Highlight; }
+    }
+  </style>
+  <script defer src="proof.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Creek Watch</h1>
+      <p>Compare water levels at two neighborhood gauges and add the reading you saw.</p>
+      <p class="note proof">Practice board with sample data. Entries stay on this page until you reload.</p>
+    </header>
+    <div class="panels">
+      <section class="panel" aria-labelledby="readings-heading">
+        <h2 id="readings-heading">Neighbors’ readings</h2>
+        <ul id="readings">
+          <li><span>Footbridge at the downstream entrance</span><strong>40 cm</strong></li>
+          <li><span>Trailhead</span><strong>28 cm</strong></li>
+        </ul>
+      </section>
+      <section class="panel" aria-labelledby="add-heading">
+        <h2 id="add-heading">Your reading</h2>
+        <noscript><p class="note">This offline preview needs JavaScript to add an entry. The sample readings are available above.</p></noscript>
+        <form hidden novalidate>
+          <label for="gauge">Gauge</label>
+          <select id="gauge" required aria-describedby="gauge-error">
+            <option value="">Choose a gauge</option>
+            <option value="footbridge">Footbridge at the downstream entrance</option>
+            <option value="trailhead">Trailhead</option>
+          </select>
+          <p id="gauge-error" class="error" hidden></p>
+          <label for="level">Water level in centimeters</label>
+          <input id="level" type="number" min="0" max="250" step="1" inputmode="numeric" required aria-describedby="requirements level-error">
+          <p id="requirements" class="note">Enter a whole number from 0 to 250.</p>
+          <p id="level-error" class="error" hidden></p>
+          <button type="submit">Add a reading</button>
+          <p role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
