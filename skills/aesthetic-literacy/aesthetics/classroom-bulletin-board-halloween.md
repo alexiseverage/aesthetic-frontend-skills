@@ -12,64 +12,63 @@ subsets: []
 
 # Classroom Bulletin Board Halloween
 
-Classroom Bulletin Board Halloween is a teacher-made display system built from construction paper, scalloped borders, staples, laminated labels, student names, job pockets, sticker rewards, and friendly seasonal cutouts. It is instructional, collaborative, visibly handmade, and intentionally low-threat.
+Classroom Bulletin Board Halloween is a classroom or hallway display that puts seasonal pieces to work in a lesson or school routine. A cutout can hold a question, a yarn line can join a figure to its label, and a paper backdrop can frame a prompt for the class. The catalog label describes the practice.
 
 ## Scope
 
-Use it for elementary classroom tasks, progress, attendance, learning games, or family communication. The board needs a classroom purpose beyond decoration. Keep language inclusive, age-appropriate, and readable from a distance; do not import retail horror, gore, or punishment framing.
+Use it for a class word wall, read-and-reveal exercise, annotated diagram or shared routine. Within one recognizable board, make the subject and next action easy to find even if a reader skips the holiday imagery. The published evidence is concentrated in US physical education and supports a broader design direction with limited classroom coverage.
 
 ## 7-Dimension Profile
 
-**Palette**: Use bulletin-board cork or painted backing with construction-paper orange, purple, yellow, leaf green, white, and black. Reserve red for teacher marks or warnings and keep every label high contrast.
+**Palette**: Set a calm reading surface against a larger colored field. Orange combinations are useful, and green, red and purple backings appear in the teacher and school examples. Give small labels their own clear text contrast.
 
-**Type**: Use large teacher-lettering sans or slab capitals, cut-paper headings, marker notes, name-label print, and child-readable support type. Avoid decorative scripts and tiny faux-handwriting.
+**Type**: Pair large cut-letter or marker-like headings with short, plainly set labels. Real text should carry the lesson, link and state. Let longer labels wrap while their answer stays attached.
 
-**Texture**: Cork, construction paper fibers, scissor edges, staples, pushpins, laminate glare, dry-erase marker, yarn, glue residue, and reused border trim communicate classroom making.
+**Texture**: Use flat colored paper, individual mounted slips, and a narrow paper edge or shadow. Tie any texture or attachment to a piece someone can identify or use. Glare and dense patterns reduce the legibility of fine labels.
 
-**Shape**: Use scalloped borders, pockets, task strips, name leaves, paper-chain links, reward rosettes, clothespins, die-cut bats/pumpkins, and rectangular laminated labels. Shapes can be friendly but should stay organized.
+**Shape**: Repeat a recognizably cut shape where it holds a prompt or marks a piece. Use rectangles for long reading text. A seasonal figure can also stand still as the reference in a labeled diagram.
 
-**Motion**: Use sticker placement, name-card movement, task completion, page flip, or gentle paper lift. Reduced motion shows all assignments and statuses without bouncing decoration.
+**Motion**: Treat the settled paper state as the default. A reveal can open immediately, keeping the prompt, keyboard focus and answer together. Keep the same outcome under reduced motion.
 
-**Spatial**: Compose as one large board with a strong header, repeatable student/task zones, reward or progress area, and a teacher information corner. Preserve predictable scan order.
+**Spatial**: Use one visible board with a clear subject and one repeated local relationship, such as term-to-answer or label-to-diagram point. Preserve order and keep each pair together when the board becomes a single column.
 
-**Cultural markers**: Markers include room numbers, classroom jobs, curriculum prompts, attendance, teacher notes, student artwork, laminated icons, safe seasonal vocabulary, and family-facing reminders.
+**Cultural markers**: Classroom-made materials, practical curriculum copy, reused seasonal trim and benign Halloween shapes signal school use. A greeting can sit at the edge. The lesson belongs in the center.
 
 ## Non-Negotiables
 
-**Non-negotiables**: teacher-made board materiality + visible instructional purpose + repeatable student/task labels + friendly age-appropriate seasonal cues.
+**Non-negotiables**: a teacher-arranged board surface made of visible pieces, a clearly readable learning prompt or school use, and a seasonal piece or framing treatment that helps organize that content.
 
 ## Connotation
 
-**Mode:** contemporary school vernacular. Its appeal comes from communal making and practical classroom display, not from infantilizing users in unrelated products.
+**Mode:** contemporary school vernacular. The seasonal display can welcome the class through the way it presents shared work. Adapt the task to the local setting, pupil age and school calendar.
 
 ## Related / Subsets
 
-Unlike School Fall Festival it manages classroom learning rather than event logistics; unlike Halloween Store Vernacular it uses paper and lamination rather than disposable retail plastic; unlike Storybook Spooky Cute it is a display system, not a narrative world.
+For a leaf activity, Classroom Bulletin Board Halloween pairs each specimen word with the evidence or answer underneath. School Fall Festival would give visitors the leaf-booth location, hours and sign-up details. On an instructional board a single annotated figure can do the work: the teacher-authored [Scared to the Bones](https://www.pecentral.org/books/HalloweenBookCompressed2_11614.pdf#page=31) uses a skeleton and separate slips tied to the relevant places, with no student roster or progress mechanic.
 
 ## Frontend / UI Guidance
 
-Use task pockets, draggable name cards, sticker progress, attendance rows, assignment filters, and teacher note zones. Maintain large type, generous targets, plain-language status, and patterns/icons in addition to color.
+In Wendy Halford’s [Corny Class](https://www.pecentral.org/books/HalloweenBookCompressed2_11614.pdf#page=25), a paper candy-corn shape visibly marks each term. Halford describes its flap lifting to reveal the definition. For an original October leaf-reading board, put “Serrated edge” on a pale paper slip, with a small pumpkin-shaped tab at its edge. Use the term and an explicit action as the native disclosure label. Keep the answer beside the prompt in the open state. Use the same labels and actions in a quiet autumn treatment if families need an equivalent seasonal mode.
+
+The trial fails if tabbing lands on an unlabeled shape, if a longer term becomes clipped, or if the answer appears in a different card. On phones and at enlarged text, check that the first line names the same lesson and that the disclosure can still open and close with Space or Enter. No animated fold is necessary.
 
 ## CSS Translation
 
-- Roles: `--board`, `--paper-orange`, `--paper-purple`, `--marker-black`, `--laminate-white`, `--reward-yellow`.
-- Use scalloped masks, dashed cut lines, staple dots, paper shadows, and localized laminate highlights.
-- Mix square labels with safe rounded cutouts; do not turn every task into a pill.
-- Use a header band, task grid, progress marker, and teacher-note edge zone.
-- Motion: 150-300ms card placement; reduced motion uses direct state changes.
+- Choose one `--board` field and a pale `--reading-paper` that supports dark `--ink`. Set `--season-accent` on tabs or trim. For this trial use `#503964`, `#fff5da`, `#252030` and `#ffbb74`, respectively. These values are a screen proposal.
+- Make cards fit their own content and give each card a visible outline. Place an original CSS or illustrated cutout at the edge so it stays clear of the reading surface. A small hard offset can suggest one paper layer.
+- Use a two-column arrangement only when labels can wrap comfortably. Leave the DOM in reading order and give the native disclosure a visible focus outline and a generous hit area.
 
 ## Typography / Fonts
 
-Use a friendly, highly legible sans or slab with a plain text companion. Keep letterspacing normal for children and dyslexic readers; avoid all-caps paragraphs and novelty spooky faces.
+Use a sturdy, legible heading and a plain sans for instructions and terms. Keep the label in live text and allow natural wrapping. For a bilingual board, place the term and its translation on the same piece so the next line still belongs to the right answer.
 
 ## Cultural / Ethical Notes
 
-Use inclusive family language, avoid ranking children publicly, protect student names/data, and ensure decorations do not stigmatize disability, religion, or families that do not celebrate Halloween.
+Offer an equivalent task when families or schools use an autumn theme or no holiday theme. Use fictional sample records. Keep identifying information, diagnoses, attendance and individual progress out of a public classroom display. Choose original illustrations that fit the audience and avoid religious assumptions or frightening imagery.
 
 ## Anti-Patterns
 
-- Generic orange dashboard with bat icons.
-- Public leaderboards of named children.
-- Retail packaging, gore, or frightening monsters.
-- Every label rendered as a rounded software pill.
-- Decorative type too small to read across a classroom.
+- Orange dashboard with interchangeable bats and icons unrelated to the lesson.
+- Seasonal artwork between a term and its answer.
+- Shape-only controls, color-only progress or a public ranking of pupils.
+- Demonstrating a liftable paper flap by requiring dragging, hover, or animation to read the answer.
