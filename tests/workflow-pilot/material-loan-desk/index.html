@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Southbank Tool Library | Loan desk</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="desk.js" defer></script>
+</head>
+<body>
+  <div class="desk">
+    <header>
+      <span class="wordmark"><span class="library-mark" aria-hidden="true">↔</span> Southbank Tool Library</span>
+      <span class="opening">Desk open until 18:00</span>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Tool loan desk</h1>
+        <p>Choose a tool to check its borrowing time and reserve it for this session.</p>
+      </div>
+      <div class="layout">
+        <section class="inventory" aria-labelledby="inventory-title">
+          <h2 id="inventory-title">Available to borrow</h2>
+          <ul>
+            <li data-bay="C" data-duration="15 minutes" data-note="Includes a small bit set. Check the chuck before taking it to the bench.">
+              <div class="row-copy">
+                <button type="button" aria-haspopup="dialog" aria-controls="tool-details">Hand drill</button>
+                <p><span class="row-slot">Bay C · 15 minutes</span><span class="row-state"></span></p>
+              </div>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </li>
+            <li data-bay="B" data-duration="30 minutes" data-note="Includes a 4 mm and 5 mm hex bit. The wrench is set to its lowest setting for storage.">
+              <div class="row-copy">
+                <button type="button" aria-haspopup="dialog" aria-controls="tool-details">Adjustable torque wrench for bicycle maintenance</button>
+                <p><span class="row-slot">Bay B · 30 minutes</span><span class="row-state"></span></p>
+              </div>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </li>
+            <li data-bay="A" data-duration="20 minutes" data-note="Includes fender washers and two padded jaws. Return the jaws with the clamp.">
+              <div class="row-copy">
+                <button type="button" aria-haspopup="dialog" aria-controls="tool-details">Corner clamp</button>
+                <p><span class="row-slot">Bay A · 20 minutes</span><span class="row-state"></span></p>
+              </div>
+              <span class="row-arrow" aria-hidden="true">↗</span>
+            </li>
+          </ul>
+        </section>
+        <aside aria-labelledby="collection-title">
+          <div class="collection-icon" aria-hidden="true">↳</div>
+          <h2 id="collection-title">Tool collection</h2>
+          <p>Show your reservation to the desk volunteer. Bay labels are posted above the benches.</p>
+          <p class="session-status" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <dialog id="tool-details" aria-labelledby="tool-name">
+    <div class="detail-content">
+      <button type="button" class="close">Close details</button>
+      <h2 id="tool-name"></h2>
+      <p class="ticket"></p>
+      <p class="tool-note"></p>
+      <p class="reservation"></p>
+      <button type="button" class="reserve">Reserve this tool</button>
+    </div>
+  </dialog>
+</body>
+</html>
