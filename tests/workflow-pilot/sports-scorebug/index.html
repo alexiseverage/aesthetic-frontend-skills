@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dockside Cup replay</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="review.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="event">
+      <p>Futsal · Replay study</p>
+      <h1>Dockside Cup</h1>
+    </header>
+
+    <section class="review" aria-label="Match replay">
+      <section class="scoreboard" aria-label="Match score">
+        <div class="score-row">
+          <div class="team harbor" role="group" aria-label="Harbor Athletic">
+            <span>Harbor Athletic</span>
+            <strong id="harbor-score">2</strong>
+          </div>
+          <div class="team northbank" role="group" aria-label="Northbank Sporting Club">
+            <span>Northbank Sporting Club</span>
+            <strong id="northbank-score">1</strong>
+          </div>
+        </div>
+        <div class="game-state">
+          <div class="time">
+            <span>Period 2</span>
+            <strong id="clock" aria-label="6 minutes 42 seconds">06:42</strong>
+          </div>
+          <div class="possession">Possession <strong id="possession">Harbor Athletic</strong></div>
+        </div>
+      </section>
+
+      <div class="court" aria-hidden="true"><div class="court-lines"></div></div>
+      <p class="announcement" role="status" aria-atomic="true"></p>
+      <noscript><p>The score shows the opening replay moment.</p></noscript>
+
+      <section class="moments" aria-labelledby="moments-heading" hidden>
+        <h2 id="moments-heading">Review the play</h2>
+        <p>Select a moment to check the score, time remaining, and possession.</p>
+        <div class="choices">
+          <button type="button" aria-pressed="true">Harbor build-up</button>
+          <button type="button" aria-pressed="false">Northbank interception</button>
+          <button type="button" aria-pressed="false">Northbank equalizer</button>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
