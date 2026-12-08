@@ -126,6 +126,77 @@ def test_validate_skills_rejects_invalid_metadata_shape(tmp_path: Path):
     assert "metadata.hermes.tags must be an array of strings" in result.stdout
 
 
+def test_strict_dictionary_accepts_shipped_y2k_by_itself_and_in_its_catalog():
+    dictionary = REPO_ROOT / "skills" / "aesthetic-literacy" / "aesthetics"
+    selected = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(dictionary / "y2k.md"))
+    assert selected.returncode == 0, selected.stdout + selected.stderr
+    assert "OK    y2k.md (entry)" in selected.stdout
+    assert "1 full entries checked" in selected.stdout
+
+    catalog = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(dictionary))
+    assert catalog.returncode == 0, catalog.stdout + catalog.stderr
+    assert "OK    y2k.md (entry)" in catalog.stdout
+    assert "OK    early-internet.md (entry)" in catalog.stdout
+
+
+@pytest.mark.parametrize("problem", ["collision", "missing reference"])
+def test_strict_dictionary_reports_selected_entry_problem(tmp_path: Path, problem: str):
+    aliases = "[Shared Name]" if problem == "collision" else "[]"
+    subsets = "[unknown]" if problem == "missing reference" else "[]"
+    selected = write_dictionary_entry(
+        tmp_path, "selected.md",
+        f"slug: selected\nlabel: Selected\nfamily: test\nera: modern\naliases: {aliases}\n"
+        f"status: canonical\nevidence_level: standard\nrelated: [sibling]\nsubsets: {subsets}\n",
+        VALID_DICTIONARY_BODY + "\n## Scope\n## 7-Dimension Profile\n## Related / Subsets\n"
+        "## Frontend / UI Guidance\n## CSS Translation\n## Typography / Fonts\n"
+        "## Cultural / Ethical Notes\n## Anti-Patterns\n",
+    )
+    write_dictionary_entry(
+        tmp_path, "sibling.md", "slug: sibling\nlabel: Shared-Name\nfamily: test\n", "",
+    )
+    result = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    assert result.returncode == 1
+    assert "FAIL  selected.md" in result.stdout
+    if problem == "missing reference":
+        assert "Field 'subsets' references unknown dictionary slug: 'unknown'" in result.stdout
+    else:
+        assert "Identity 'shared name' conflicts across canonical owners" in result.stdout
+        assert "selected.md field 'aliases[0]'" in result.stdout
+        assert "sibling.md field 'label'" in result.stdout
+    assert "unknown dictionary slug: 'sibling'" not in result.stdout
+    assert "FAIL  sibling.md" not in result.stdout
+    assert "Missing required body label" not in result.stdout
+
+
+def test_unrelated_invalid_siblings_do_not_change_single_file_diagnostics(tmp_path: Path):
+    selected = write_dictionary_entry(
+        tmp_path, "legacy.md", "slug: legacy\nlabel: Legacy\nfamily: test\nredirect: canonical\n", "",
+    )
+    write_dictionary_entry(
+        tmp_path, "canonical.md", "slug: canonical\nlabel: Canonical\nfamily: test\n", VALID_DICTIONARY_BODY,
+    )
+    before = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    assert before.returncode == 0, before.stdout + before.stderr
+
+    for slug in ("alpha", "beta"):
+        write_dictionary_entry(
+            tmp_path, f"{slug}.md", f"slug: {slug}\nlabel: Conflicting Label\nfamily: test\n", "",
+        )
+    write_dictionary_entry(tmp_path, "malformed.md", "label: [unterminated\n", "")
+
+    after = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected))
+    assert (after.returncode, after.stdout, after.stderr) == (before.returncode, before.stdout, before.stderr)
+
+    catalog = run_validator("validate_dictionary.py", "--schema-mode", "strict", str(selected.parent))
+    assert catalog.returncode == 1
+    assert "OK    legacy.md (redirect)" in catalog.stdout
+    for slug in ("canonical", "alpha", "beta", "malformed"):
+        assert f"FAIL  {slug}.md" in catalog.stdout
+    assert "4 dictionary entries failed" in catalog.stdout
+    assert "conflicts across canonical owners" in catalog.stdout
+    assert not catalog.stderr
+
+
 def test_validate_dictionary_accepts_full_entry_and_counts_redirects(tmp_path: Path):
     write_dictionary_entry(
         tmp_path,

@@ -10,6 +10,8 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
+import yaml
+
 from validation_common import is_string_list, missing_body_markers, named_variants, normalize_identity, split_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -74,14 +76,11 @@ def redirect_target(frontmatter: dict[str, object]) -> tuple[str, str] | None:
     return None
 
 
-def collection_errors(paths: list[Path]) -> dict[Path, list[str]]:
+def collection_errors(frontmatters: dict[Path, dict[str, object]]) -> dict[Path, list[str]]:
     """Validate identities and redirect graphs that require collection-wide context."""
     errors: dict[Path, list[str]] = defaultdict(list)
     records: dict[str, tuple[Path, dict[str, object]]] = {}
-    for path in paths:
-        frontmatter, _ = split_frontmatter(path)
-        if frontmatter is None or "__frontmatter_type_error__" in frontmatter:
-            continue
+    for path, frontmatter in frontmatters.items():
         slug = frontmatter.get("slug")
         if isinstance(slug, str) and slug == path.stem:
             records[slug] = (path, frontmatter)
@@ -223,11 +222,11 @@ def target_schema_warnings(frontmatter: dict[str, object], body: str, known_slug
     return warnings
 
 
-def validate_entry(path: Path, *, schema_mode: str = "legacy", known_slugs: set[str] | None = None) -> tuple[list[str], list[str], bool]:
+def validate_entry(
+    path: Path, frontmatter: dict[str, object] | None, body: str, *, schema_mode: str, known_slugs: set[str],
+) -> tuple[list[str], list[str], bool]:
     errors: list[str] = []
     warnings: list[str] = []
-    known_slugs = known_slugs or set()
-    frontmatter, body = split_frontmatter(path)
     if frontmatter is None:
         return ["missing YAML frontmatter"], warnings, False
     if "__frontmatter_type_error__" in frontmatter:
@@ -279,7 +278,10 @@ def parse_args() -> argparse.Namespace:
         default="legacy",
         help="Target schema enforcement: legacy default, warn-only audit, or strict failures",
     )
-    parser.add_argument("root", nargs="?", default=str(DEFAULT_DICTIONARY_DIR), help="Dictionary directory or markdown file")
+    parser.add_argument(
+        "root", nargs="?", default=str(DEFAULT_DICTIONARY_DIR),
+        help="Dictionary directory or one entry (uses sibling Markdown entries for references and identities)",
+    )
     return parser.parse_args()
 
 
@@ -296,10 +298,27 @@ def main() -> None:
     full_entries = 0
     full_entry_failures = 0
     warning_count = 0
-    known_slugs = {path.stem for path in paths}
-    identity_errors = collection_errors(paths)
-    for path in paths:
-        errors, warnings, redirect = validate_entry(path, schema_mode=args.schema_mode, known_slugs=known_slugs)
+    selected = set(paths)
+    catalog_paths = sorted(selected.union(dictionary_paths(root.parent))) if root.is_file() else paths
+    known_slugs = {path.stem for path in catalog_paths}
+    frontmatters: dict[Path, dict[str, object]] = {}
+    results: dict[Path, tuple[list[str], list[str], bool]] = {}
+    for path in catalog_paths:
+        try:
+            frontmatter, body = split_frontmatter(path)
+        except (OSError, ValueError, yaml.YAMLError) as error:
+            if path in selected:
+                results[path] = ([f"Cannot read dictionary entry: {error}"], [], False)
+            continue
+        if frontmatter is not None:
+            frontmatters[path] = frontmatter
+        if path in selected:
+            results[path] = validate_entry(
+                path, frontmatter, body, schema_mode=args.schema_mode, known_slugs=known_slugs,
+            )
+
+    identity_errors = collection_errors(frontmatters)
+    for path, (errors, warnings, redirect) in results.items():
         errors.extend(identity_errors.get(path, []))
         if redirect:
             redirects += 1
