@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tool return register</title>
+  <style>
+    :root {
+      color: #231d16;
+      background: #f7f4eb;
+      font: 100%/1.55 system-ui, sans-serif;
+      color-scheme: light;
+    }
+    body {
+      margin: 0;
+      padding: clamp(.75rem, 4vw, 2.5rem);
+    }
+    main {
+      max-inline-size: 44rem;
+      margin-inline: auto;
+    }
+    h1, h2 {
+      font-family: Georgia, serif;
+      line-height: 1.15;
+    }
+    h1 { overflow-wrap: anywhere; }
+    h2 { margin-block-end: .5rem; }
+    h3 { font-size: 1rem; margin: 0; }
+    section {
+      border-block-start: .35rem solid #385452;
+      margin-block: 1.5rem;
+    }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li {
+      border-block-end: 1px solid #7b6e58;
+      padding: .75rem .25rem;
+      overflow-wrap: anywhere;
+    }
+    dl {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .25rem 1.5rem;
+      margin: .35rem 0;
+    }
+    dl div { min-inline-size: 0; }
+    dt { font-weight: 600; }
+    dd { margin-inline-start: 0; }
+    summary { inline-size: fit-content; cursor: pointer; }
+    details p { margin: .35rem 0; }
+    :focus-visible { outline: .14em solid currentColor; outline-offset: .12em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tool return register</h1>
+    <section aria-labelledby="drawers">
+      <h2 id="drawers">Drawer cabinet</h2>
+      <ul role="list">
+        <li>
+          <h3>Adjustable mortise marking gauge</h3>
+          <dl>
+            <div><dt>Assigned place</dt><dd>Drawer B2</dd></div>
+            <div><dt>Status</dt><dd>Checked out</dd></div>
+          </dl>
+          <details>
+            <summary>Marking gauge return notes</summary>
+            <p>Wipe the beam clean before returning the gauge to Drawer B2.</p>
+          </details>
+        </li>
+        <li>
+          <h3>Small try square</h3>
+          <dl>
+            <div><dt>Assigned place</dt><dd>Drawer B3</dd></div>
+            <div><dt>Status</dt><dd>Available</dd></div>
+          </dl>
+        </li>
+      </ul>
+    </section>
+    <section aria-labelledby="rail">
+      <h2 id="rail">Wall rail</h2>
+      <ul role="list">
+        <li>
+          <h3>Panel saw</h3>
+          <dl>
+            <div><dt>Assigned place</dt><dd>Hook C1</dd></div>
+            <div><dt>Status</dt><dd>Available</dd></div>
+          </dl>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

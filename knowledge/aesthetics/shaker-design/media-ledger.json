@@ -1,0 +1,1052 @@
+{
+  "media": [
+    {
+      "record_id": "hancock-brick",
+      "artifact_id": "hancock-brick",
+      "title": "Brick Dwelling built-in storage",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1830 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/1-built-ins.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "926x729",
+      "view": "Interior facing door and floor-to-ceiling cabinet",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The horizontal peg board crosses the plaster and resumes beyond a doorway. A wall-height unit at the right combines paneled doors, small paired drawers and wider drawers in the same frame."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-habs-cabinet",
+      "artifact_id": "hancock-brick",
+      "title": "Brick Dwelling built-in cabinet",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "HABS MA-723 · photograph 33, June 1962 · Hancock, MA",
+      "source_url": "https://www.loc.gov/resource/hhh.ma0100.photos/?sp=33",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ma/ma0100/ma0100/photos/077544pr.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "457x640",
+      "view": "Survey photograph 33, built-in at rear right and stove in foreground",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "One vertical band carries paired small drawers above wider drawers. Another carries doors. The peg board meets the built-in and continues on the adjoining wall."
+        }
+      ],
+      "handling": "Historic American Buildings Survey reproduction via Library of Congress. The catalog distinguishes federal survey images from incorporated third-party photographs. This record links the view without republishing it.",
+      "downloaded": true,
+      "duplicate_of": "hancock-brick"
+    },
+    {
+      "record_id": "hancock-habs-peg",
+      "artifact_id": "hancock-brick",
+      "title": "Brick Dwelling clothes peg board",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "HABS MA-723 · photograph 34, June 1962 · Hancock, MA",
+      "source_url": "https://www.loc.gov/resource/hhh.ma0100.photos/?sp=34",
+      "media_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/ma/ma0100/ma0100/photos/077545pr.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "640x460",
+      "view": "Survey photograph 34, profile of the board",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Turned pegs project from a flat wood board. Their larger end caps and the substantial mounting strip are legible in oblique light."
+        }
+      ],
+      "handling": "Historic American Buildings Survey reproduction via Library of Congress. This record links the view without republishing it.",
+      "downloaded": true,
+      "duplicate_of": "hancock-brick"
+    },
+    {
+      "record_id": "hancock-tall-case",
+      "artifact_id": "hancock-tall-case",
+      "title": "Tall Case of Drawers",
+      "creator": "Elder Grove Wright and Brother Thomas Damon",
+      "provenance": "1853, dated maker note transcribed by the museum · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2013/02/chest.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1139x1715",
+      "view": "Room photograph from crown to base",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "Two rows of split drawers sit above a graduated bank of full-width fronts. The case has its own cornice and thin base, and stands out from the wall and peg rail."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-blanket-1840",
+      "artifact_id": "hancock-blanket-1840",
+      "title": "Blanket Chest",
+      "creator": "Attributed to Elder Grove Wright",
+      "provenance": "c. 1840, attributed by the museum · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2012/09/McCue-lot70.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "579x651",
+      "view": "Front elevation, lower drawer fronts and upper field",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture"
+          ],
+          "observation": "The light upper field shows a strong grain pattern and meets a lower bank of amber drawers. The museum attributes the grain-painted finish to a probable later Shaker intervention."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-sewing-case",
+      "artifact_id": "hancock-sewing-case",
+      "title": "Sewing Case",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2013/11/4.-sewing-case-b.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "911x708",
+      "view": "Three-quarter view showing drawers and lowered leaf",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The upper bank divides into three small fronts above three wider drawers. The rear leaf sits vertically when stowed and the top remains available."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-tripod",
+      "artifact_id": "hancock-tripod",
+      "title": "Tripod Stand",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1830 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/5.-tripod-stand-RESIZE.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1592x2388",
+      "view": "In-room view showing top, shaft and feet",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A thin round top rests on a shaft that thickens toward the foot. Three legs curve out from the shaft, clearing space between the stand and chair."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-trestle",
+      "artifact_id": "hancock-trestle",
+      "title": "Trestle Table",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1830, museum attributes to a Hancock craftsperson · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/6.-trestle-tbl-RESIZE.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1592x2388",
+      "view": "End view with visible supports and open underside",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The long uninterrupted top spans curved braces and turned uprights with arched shoes. Open space continues along the long edges where people sit."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-counter",
+      "artifact_id": "hancock-counter",
+      "title": "Counter",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "1820 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/7.-counter-RESIZE.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2560x1706",
+      "view": "Front in window light, from worktop to floor",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "A broad unbroken top sits over red fronts. One-knob drawers and wider two-knob drawers meet at unequal widths within the same rectangular case."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-double-leaf",
+      "artifact_id": "hancock-double-leaf",
+      "title": "Double Drop-Leaf Table",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1830 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/8.-dbl-drop-leaf-tbl-MF-RESIZE.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1848x2782",
+      "view": "Front at one leaf up and one leaf down",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "The circular brass-colored knob stays on the fixed drawer front; opening one leaf increases the top on only that side. The photographed position establishes two states, with no measured duration."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-sewing-table",
+      "artifact_id": "hancock-sewing-table",
+      "title": "Sewing Table",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/9.-sewing-table-RESIZE.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2888x1925",
+      "view": "Front, closed rear leaf and two shallow drawers",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Two shallow red drawers sit directly below the work surface between long narrow legs. The folded leaf extends down behind the drawer case."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "hancock-sewing-table-detail",
+      "artifact_id": "hancock-sewing-table",
+      "title": "Sewing Table",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/9.-sewing-table-detail-RESIZE.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2560x1706",
+      "view": "Near view of side hardware, folded leaf and worn front edge",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "Two smaller pegs project from the side behind the front leg. The museum notes that the hardware may have been added later; its original purpose remains unconfirmed."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true,
+      "duplicate_of": "hancock-sewing-table"
+    },
+    {
+      "record_id": "hancock-blanket-1800",
+      "artifact_id": "hancock-blanket-1800",
+      "title": "Blanket Chest",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1800 · Hancock, MA · Hancock Shaker Village collection",
+      "source_url": "https://hancockshakervillage.org/online-exhibitions/mssachusetts-furniture-hancock-shaker-village-collection/",
+      "media_url": "https://hancockshakervillage.org/wp-content/uploads/2018/06/10.-blanket-chest-RESIZE.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "2888x1925",
+      "view": "Front and side, with drawer hardware absent",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "A broad lid and upper case sit over two drawers and small shaped feet. Dark marks remain where pulls are now absent; the exhibition qualifies the date of the red finish."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "met-north-family",
+      "artifact_id": "met-north-family",
+      "title": "North Family Dwelling retiring room",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1830–40 · New Lebanon, NY · 1972.187.1 · Metropolitan Museum of Art, American Wing",
+      "source_url": "https://www.metmuseum.org/art/collection/search/134",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48727/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1200x962",
+      "view": "Met period-room installation, full room",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "cultural-markers"
+          ],
+          "observation": "A dark rail carries a sconce and runs across the pale wall. Tall drawers occupy the end behind the stove. Freestanding furniture and objects are used in a later museum arrangement."
+        }
+      ],
+      "handling": "Metropolitan Museum of Art object photography, Friends of the American Wing Fund for the furniture shown individually. Linked here for analysis. Verify that record’s download terms separately before reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "met-blue-chest",
+      "artifact_id": "met-blue-chest",
+      "title": "Blanket Chest",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "1835–75 · 66.10.15 · Metropolitan Museum of Art, American Wing",
+      "source_url": "https://www.metmuseum.org/art/collection/search/1996",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/1996/48542/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1200x944",
+      "view": "Front and left edge, blue finish and lower drawer",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "A blue-green field crosses body and drawer. The lid seam, keyhole and two pulls distinguish openings. Worn edges reveal a different material tone, so the image supplies current appearance only."
+        }
+      ],
+      "handling": "Metropolitan Museum of Art object photography, Friends of the American Wing Fund for the furniture shown individually. Linked here for analysis. Verify that record’s download terms separately before reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "met-work-table",
+      "artifact_id": "met-work-table",
+      "title": "Work Table",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "1820–50 · New Lebanon, NY · 66.10.17 · Metropolitan Museum of Art, American Wing",
+      "source_url": "https://www.metmuseum.org/art/collection/search/10006",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/10006/48272/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1200x900",
+      "view": "Three-quarter view, rim, drawer and legs",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A thin raised perimeter outlines the top. One centered knob identifies a full-width drawer just below the work surface, with slim tapered legs opening the space underneath."
+        }
+      ],
+      "handling": "Metropolitan Museum of Art object photography, Friends of the American Wing Fund for the furniture shown individually. Linked here for analysis. Verify that record’s download terms separately before reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "met-rocker",
+      "artifact_id": "met-rocker",
+      "title": "Rocking Chair",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "1820–50 · 66.10.23 · Metropolitan Museum of Art, American Wing",
+      "source_url": "https://www.metmuseum.org/art/collection/search/6871",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/6871/48275/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "900x1200",
+      "view": "Three-quarter view, slats, woven seat and runners",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A run of arched slats fits between turned posts with small finials. The seat’s weave wraps the frame, and two curved runners visibly connect the bases of the posts."
+        }
+      ],
+      "handling": "Metropolitan Museum of Art object photography, Friends of the American Wing Fund for the furniture shown individually. Linked here for analysis. Verify that record’s download terms separately before reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "met-revolving",
+      "artifact_id": "met-revolving",
+      "title": "Revolving Chair",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "1840–70 · 66.10.26 · Metropolitan Museum of Art, American Wing",
+      "source_url": "https://www.metmuseum.org/art/collection/search/6861",
+      "media_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/6861/44888/main-image",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1010x1200",
+      "view": "Three-quarter view, seat pivot and foot",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Vertical spindles rise from a solid round seat on a central pivot and four curved feet. This construction breaks both the ladder-back and woven-seat patterns."
+        }
+      ],
+      "handling": "Metropolitan Museum of Art object photography, Friends of the American Wing Fund for the furniture shown individually. Linked here for analysis. Verify that record’s download terms separately before reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "canterbury-closets",
+      "artifact_id": "canterbury-closets",
+      "title": "Church Family Dwelling House closets",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "Dwelling begun 1793 with later expansions · Canterbury, NH · Lisa Mausolf photograph, 1992, National Park Service documentation",
+      "source_url": "https://npgallery.nps.gov/GetAsset/11e8b199-7515-47b8-84ad-c4cf2ee21951/",
+      "media_url": "https://npgallery.nps.gov/GetAsset/11e8b199-7515-47b8-84ad-c4cf2ee21951/#page=3",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1235x1661",
+      "view": "PDF p. 3, original caption below full room photograph",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Broad low drawers support a work-height surface under inward-opening window shutters. A narrower bank runs up beside the window and leaves a passage along the floor."
+        }
+      ],
+      "handling": "NPS nomination photograph by Lisa Mausolf, 1992. Reproduction terms unverified. Link-only.",
+      "downloaded": true
+    },
+    {
+      "record_id": "pleasant-hill-centre",
+      "artifact_id": "pleasant-hill-centre",
+      "title": "Centre Family Dwelling, Chair storage",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "1824–34 dwelling · Pleasant Hill, KY · Shaker Village of Pleasant Hill, published July 2020",
+      "source_url": "https://blog.shakervillageky.org/a-gift-to-be-simple/",
+      "media_url": "https://blog.shakervillageky.org/wp-content/uploads/2020/07/IMG_6033.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "3023x2829",
+      "view": "Present-day view of hanging chairs and window bays",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Two inverted chairs hang beside window openings. Blue-green wainscot, trim and peg board carry the wall structure behind brown chairs; the arrangement leaves the floor below open."
+        }
+      ],
+      "handling": "The linked institution supplies the reproduction, with individual photographer unlisted on the record. Inspection copy kept outside the repository. Link-only for this study. Reuse terms for this view were not established.",
+      "downloaded": true
+    },
+    {
+      "record_id": "pleasant-hill-dresser",
+      "artifact_id": "pleasant-hill-centre",
+      "title": "Centre Family Dwelling, Third-floor built-in dresser",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "1824–34 dwelling · Pleasant Hill, KY · published July 2020",
+      "source_url": "https://blog.shakervillageky.org/a-gift-to-be-simple/",
+      "media_url": "https://blog.shakervillageky.org/wp-content/uploads/2020/07/MG_0456_raw.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "1080x720",
+      "view": "Detail of drawer fronts, narrow seams and pulls",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "shape"
+          ],
+          "observation": "Four visible front divisions read through narrow horizontal seams and repeated knobs. Shallow depth of field preserves the close join and knob silhouette."
+        }
+      ],
+      "handling": "Photograph marked © Lone Dakota and published by Shaker Village of Pleasant Hill. Linked for analysis with no permission to embed or reuse recorded.",
+      "downloaded": true,
+      "duplicate_of": "pleasant-hill-centre"
+    },
+    {
+      "record_id": "sfo-mount-lebanon-chest",
+      "artifact_id": "sfo-mount-lebanon-chest",
+      "title": "Six-drawer chest",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Mount Lebanon, NY · L2012.2701.046 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/01_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 01, straight-on cabinet front",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "shape"
+          ],
+          "observation": "The museum catalogs six drawers. Two knob positions and a conspicuous center line repeat across the six horizontal levels. The photograph cannot show how the line is constructed."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-community-chairs",
+      "artifact_id": "sfo-community-chairs",
+      "title": "Community side chairs",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1852 / nineteenth century · Canterbury and Mount Lebanon · L2012.2701.056 and .055 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/02_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 02, paired chair fronts",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "shape"
+          ],
+          "observation": "Three curved slats and thin posts recur in both chairs. A light frame and a nearly black frame support similarly bright cane seats. The comparison plate is counted once rather than counting each chair separately."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-production-rockers",
+      "artifact_id": "sfo-production-rockers",
+      "title": "Production rocking chairs",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1870–75 and c. 1880–1920 · Mount Lebanon, NY · L2012.2701.060 and .052 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/03_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 03, adult and child rockers in one studio view",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The taller rocker uses four slats and a broad checked seat, while the child’s rocker repeats a smaller frame with three slats. Both have arcing runners. The comparison plate is counted once."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-three-drawer-table",
+      "artifact_id": "sfo-three-drawer-table",
+      "title": "Table",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840–50 · Mount Lebanon, NY · L2012.2701.048 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/04_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 04, straight-on work surface and apron",
+      "observations": [
+        {
+          "dimensions": [
+            "spatial",
+            "palette"
+          ],
+          "observation": "A brightly finished thin worktop sits over three aligned knobs on three small fronts. Long tapered legs leave a broad span open."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-oval-boxes",
+      "artifact_id": "sfo-oval-boxes",
+      "title": "Oval boxes",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1835–50 · Canterbury, NH, or Mount Lebanon, NY · five loans listed under the Oval Boxes caption · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/05_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": false,
+      "resolution": "656x525",
+      "view": "Gallery plate 05, group photograph of five boxes",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "palette"
+          ],
+          "observation": "Colored bentwood walls show finger-shaped overlapping joins and pin heads, most clearly on the lower right. The publisher does not map each caption ID to a position in the photo. Treat the arrangement as a contextual view without counting discrete works."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-blanket-chest",
+      "artifact_id": "sfo-blanket-chest",
+      "title": "Blanket chest",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Mount Lebanon, NY · L2012.2701.019 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/06_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 06, straight-on lid and drawer stack",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A high enclosed compartment has a single pale keyhole plate. Directly beneath it, the shallower drawer has a second pale keyhole plate and two dark knobs, with a taller drawer at bottom."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-work-stand",
+      "artifact_id": "sfo-work-stand",
+      "title": "Work stand",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Mount Lebanon, NY · L2012.2701.026 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/07_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 07, full tripod silhouette",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A circular top reads as a thin rim above a spindle and three curved legs. The comparably narrow Hancock stand shifts the curve toward each foot and has a ring near the base of the shaft."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-enfield-stand",
+      "artifact_id": "sfo-enfield-stand",
+      "title": "Sewing stand",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Enfield, CT · L2012.2701.025 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/08_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 08, full front, two stowage boxes below the top",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "A rectangular surface and two separate drawers fit above a single round post, leaving a conspicuous channel between the drawers."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-sewing-boxes",
+      "artifact_id": "sfo-sewing-boxes",
+      "title": "Sewing boxes",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1900–20 or converted c. 1900 · Sabbathday Lake, ME, and Mount Lebanon, NY · L2012.2701.012 and .013 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/09_inspired_desin_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 09, paired open and closed forms",
+      "observations": [
+        {
+          "dimensions": [
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "Arched handles and ribbon bows sit against bentwood walls with visible pins; lining and cushion are visible in the open example. These commercial goods complicate a universal rule of plain surfaces. The paired plate counts once."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-spool-holder",
+      "artifact_id": "sfo-spool-holder",
+      "title": "Spool holder with pincushion",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1910 · Mount Lebanon, NY · L2012.2701.039.01–07 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/10_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 10, spool positions below red cushion",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "spatial"
+          ],
+          "observation": "Spools occupy low positions around a turned base. Bright red fabric, bows and suspended accessories distinguish the pincushion above the wood and thread."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-basket",
+      "artifact_id": "sfo-basket",
+      "title": "Cat’s head basket",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1886 · Mount Lebanon, NY · L2012.2701.028 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/11_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 11, handle profile and broad weave",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "The wrapped rim widens above a more squared bottom, and a handle arches across the opening. The catalog documents initials on the handle, which are too small to read in this view."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-bowl",
+      "artifact_id": "sfo-bowl",
+      "title": "Chopping bowl",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Mount Lebanon, NY · L2012.2701.063 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/12_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 12, rim and exposed interior",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "texture"
+          ],
+          "observation": "A defined rim outlines a wide, open working volume. The continuous inner curve shows irregular grain and wear. The publisher links the bowl’s size to preparing food for many people."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-watervliet-chest",
+      "artifact_id": "sfo-watervliet-chest",
+      "title": "Six-drawer chest",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1840 · Watervliet, NY · L2012.2701.044 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/13_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 13, tall front showing split top and lower rows",
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial"
+          ],
+          "observation": "Two small fronts share the top row above four long fronts. The change of width is visible without changing the case perimeter. The base has a broad, low cutout."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-green-stool",
+      "artifact_id": "sfo-green-stool",
+      "title": "Stool",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1850 · Mount Lebanon, NY · L2012.2701.022 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/14_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 14, painted posts, rush seat and rungs",
+      "observations": [
+        {
+          "dimensions": [
+            "palette",
+            "texture"
+          ],
+          "observation": "Green painted legs and rungs visually separate the frame from a pale woven seat. The foot and top of each leg taper at different scales."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    },
+    {
+      "record_id": "sfo-seed-box",
+      "artifact_id": "sfo-seed-box",
+      "title": "Seed box",
+      "creator": "United Society of Believers in Christ’s Second Appearing (Shakers)",
+      "provenance": "c. 1880–90 · Mount Lebanon, NY · L2012.2701.042 · Benjamin Rose collection, SFO Museum exhibition",
+      "source_url": "https://www.sfomuseum.org/exhibitions/inspired-design-shaker-furniture-benjamin-rose-collection/gallery",
+      "media_url": "https://www.sfomuseum.org/sites/default/files/15_inspired_design_sfom.jpg",
+      "accessed_at": "2026-12-08",
+      "media_type": "still",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "qualifying_example": true,
+      "resolution": "656x525",
+      "view": "Gallery plate 15, commercial paper label across front",
+      "observations": [
+        {
+          "dimensions": [
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Large block words flank a compact centered label reading ‘Genuine Garden’. The place name sits at the right edge. This is outward-facing product identity on a physical container."
+        }
+      ],
+      "handling": "Benjamin Rose collection, photograph published by SFO Museum. The complete gallery image was legible for the observed feature. Link-only; contact the publisher about reuse.",
+      "downloaded": true
+    }
+  ]
+}
