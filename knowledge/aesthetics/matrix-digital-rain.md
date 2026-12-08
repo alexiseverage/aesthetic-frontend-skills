@@ -81,6 +81,12 @@ A second relationship survives when the spatial picture is removed. The *Revolut
 
 The film is a reference shared with techno-noir and cyberpunk. It also contains ordinary prompts, pale web pages and circular instruments. Green CRT text, sunglasses, pills and rain in an exterior scene each give poor discrimination in isolation. One defensible working boundary is whether separate cells, arranged into traces, can carry the picture or identify one changing record. A financial terminal instead preserves simultaneously legible values across its rows.
 
+## Display lettering in a receiver
+
+In [Carl Newton’s digital rain](https://carlnewton.github.io/digital-rain/), an upright mark has enough weight to read as a square-ended stroke. [Hamilton’s PSR MTX](https://www.hamiltonwatch.com/en-us/thematrixresurrections) keeps the green LCD time horizontal, with the rain pattern on the case back and packaging. Together these suggest a practical separation between display lettering and a reading someone needs to use. A receiver interface could build its large heading from broad cells and lift a few static pixels from their upper edges. A plain face keeps station names readable and tabular numerals keep adjacent frequencies aligned. The broken upper edges are a contemporary lettering choice. They make no claim about the film’s original alphabet.
+
 ## Research Updates
+
+- **2026-12-07** — Added the receiver lettering study and Hamilton’s maker account of the previously counted watch. The artifact count is unchanged.
 
 - **2026-12-07** — Initial study. Collected across effects production, theatrical promotion, print, terminal software, physical display and browser renderings. Grouped three secondary views under their film productions. Kept the greens of the terminal and the motion of the live renderer as separate kinds of evidence. Exact historical playback timing and original font metrics remain open.

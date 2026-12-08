@@ -48,13 +48,15 @@ A builder reads every spread twice. First they find the loose pieces. Then they 
 
 ## Frontend / UI Guidance
 
+When a control takes the form of a brick, give it a top, a printed front face and a short side that agree on the viewing angle. Set the studs on the top face at a constant pitch. Keep a smooth tile smooth. A row of interlocking pieces shows staggered joints between courses, while a single brick has no seam across its face. Use a narrow lit rim and a deeper contact shadow where two pieces meet.
+
 For a configurator, pair the available units with their precise positions in the result. Repeat the small silhouettes and live counts at the point of choice. For an onboarding sequence, show which module has just joined the working configuration and keep completed modules in view. When a part is too tiny to identify on a phone, enlarge the joint in a separate diagram or label it in words.
 
 ## Information Structure / Interaction
 
 **Source observation**: The [house guide, p. 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/11005_X_House.pdf#page=9) seats a brown strip across uprights with two arrows. The next view keeps the facade in place and shows the longer member across its front.
 
-**Proposed adaptation**: In a ferry reservation, make each sailing a distinct two-stud tile. Selecting it opens its own numbered seat plan. Keep the selected seat’s position and identifier intact as it joins the time on the boarding pass. Allow the passenger to change either choice.
+**Proposed adaptation**: In a ferry reservation, give each sailing a four-stud key with its time on the vertical face. A selected key seats lower in the same mount and gains a check. Show the seat plan on a separate plate. A free seat can present its two studs, while a taken seat can show the single central pin on the underside of a one-by-two piece. Keep the seat identifier printed on a readable face in both states. The same time and seat number appear on the boarding pass. Allow the passenger to change either choice.
 
 ## CSS Translation
 

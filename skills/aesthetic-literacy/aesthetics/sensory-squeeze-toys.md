@@ -48,6 +48,8 @@ Gummy / Jelly Design can give a rigid vessel a convincing soft appearance throug
 
 For a break planner, give each activity a distinct plump key. Pressing one increases its duration, broadens its sides and brings the new time into the fixed counter directly underneath. A separate total shows the consequence. For a music mixer, let each pad keep its pitch name while its depressed contour and a meter indicate the selected level. Include an ordinary keyboard control for every adjustment.
 
+For a **NeeDoh-inspired retail treatment**, start with the black board around the toy. Schylling’s Nice Cube carton exposes the cyan face through a broad window and keeps the product name on the lip above it. The brand mark fits two rows of swelling pink and orange letters inside one dark outline. A planner can give its own name that compact silhouette and cut three openings in one dark panel for its adjustable keys. Seat the crisp type and counters on the printed edge. Reserve soft highlights and displaced contours for the parts that yield.
+
 ## Information Structure / Interaction
 
 **Source observation**: Schylling’s Nice Cube shows the same object at rest, pressed flat and squeezed sideways on one carton. Its molded letterforms and softened corners remain visible across the comparison. Speks’ Scale photograph shows ridges collecting around a single fingertip.
