@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 426,
+  "fullEntryCount": 431,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -292,6 +292,16 @@
       "aliases": [
         "orchard education",
         "apple picking guide"
+      ]
+    },
+    {
+      "slug": "apulian-festival-luminarie",
+      "label": "Apulian Festival Luminarie",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Apulian luminarie",
+        "Salento festival light architecture"
       ]
     },
     {
@@ -606,6 +616,16 @@
       "aliases": [
         "Capsule vending display walls",
         "Gashapon display walls"
+      ]
+    },
+    {
+      "slug": "carnival-ball-paper-ephemera",
+      "label": "Carnival Ball Paper Ephemera",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "New Orleans krewe ball invitations",
+        "Carnival tableau invitations and admit cards"
       ]
     },
     {
@@ -2784,6 +2804,16 @@
       ]
     },
     {
+      "slug": "new-year-greeting-postcards",
+      "label": "New Year Greeting Postcards",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Antique New Year postcards",
+        "Illustrated New Year greetings"
+      ]
+    },
+    {
       "slug": "new-york-punk",
       "label": "New York Club Punk",
       "family": "historical-design-movements",
@@ -2932,6 +2962,26 @@
       "aliases": [
         "Bird’s-eye town views",
         "Panoramic town lithographs"
+      ]
+    },
+    {
+      "slug": "papel-picado-banners",
+      "label": "Papel Picado Banners",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Mexican perforated paper banners",
+        "Papel picado garlands"
+      ]
+    },
+    {
+      "slug": "paper-advent-calendars",
+      "label": "Paper Advent Calendars",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Illustrated window Advent calendars",
+        "Paper door Advent calendars"
       ]
     },
     {
