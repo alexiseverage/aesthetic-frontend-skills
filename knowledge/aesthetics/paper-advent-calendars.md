@@ -6,11 +6,16 @@ last_updated: "2026-12-14"
 source: "Anticipation: Advent Calendars in Europe"
 image_count: 12
 evidence_level: standard
+authoring_format: 1
 new_aesthetic: false
 aliases: ["Illustrated window Advent calendars", "Paper door Advent calendars"]
 ---
 
 # Paper Advent Calendars
+
+## Current Synthesis — 2026-12-14
+
+Die Weihnachtsstadt sets small numbers directly on the illustrated doors and shutters. The Frösi interior puts numbers on aligned chestnuts, a more regular arrangement within the same picture-as-calendar format. The additional opened views show a physical paper layer. The sample chiefly represents German examples. [Representative artifact](https://visit.smb.museum/media/images/originals/373/003/3373204.D;%2047%20B%20425;%20449-1983,e.jpg)
 
 Numbered flaps share a continuous printed scene. Doors can be shutters, roof details or objects inside the picture, and their numbering supplies an order different from the visual reading order. The scope is reusable paper-door composition in the Advent tradition.
 
@@ -28,22 +33,7 @@ Numbered flaps share a continuous printed scene. Doors can be shutters, roof det
 
 ## Image Descriptions
 
-Each observation describes the linked view of the work. Accessed 2026-12-14. Reference media was inspected in the browser and is linked for analysis. Rights and reuse follow the individual holders' statements.
-
-| Artifact ID | Title | Direct observation | Provenance and view |
-| --- | --- | --- | --- |
-| `800933` | Blumenhaus | The gold roof outlines a pink flower house. The light snowflake numbers are in the roof, while numbered double shutters lead toward the taller central door. | [Record](https://visit.smb.museum/object/obj-800933) · [Inspected view](https://visit.smb.museum/media/images/originals/319/001/1319451.D;%2047%20B%20262;%20187-1981.JPG) |
-| `801450` | Mutti bäckt | In the teal kitchen the edge of a drawer, a cupboard and the edge of a stool double as boundaries for printed numbers and fitted flaps. Day 24 sits on the baking board. | [Record](https://visit.smb.museum/object/obj-801450) · [Inspected view](https://visit.smb.museum/media/images/originals/319/001/1319528.D;%2047%20B%20440;%20973-1984,c.jpg) |
-| `801692` | Die Weihnachtsstadt | Tiny dark and light numerals follow shopfronts in a snowy town. Paired doors appear below signboards, and the church is larger than its neighbors. | [Record](https://visit.smb.museum/object/obj-801692) · [Inspected view](https://visit.smb.museum/media/images/originals/373/003/3373204.D;%2047%20B%20425;%20449-1983,e.jpg) |
-| `799967` | Frösi calendar interior | A green herringbone border holds two grids of chestnuts; yellow cross sections carry the irregularly ordered numbers. | [Record](https://visit.smb.museum/object/obj-799967) · [Inspected view](https://visit.smb.museum/media/images/originals/937/937133.D;%2047%20B%20891;%201026-1989;%20innen.jpg) |
-| `799943` | Fahrt zur Schulweihnachtsfeier | A long row of sleds puts numbers on packages and clothing. The snow-covered tree carries the finale near the center. | [Record](https://visit.smb.museum/object/obj-799943) · [Inspected view](https://visit.smb.museum/media/images/originals/570/001/1570680.D;%2047%20B%20888;%201025-1989.jpg) |
-| `812915` | Krippe | The paper structure stands above its background and several numbered flaps stand ajar. A gold star and manger scene identify its devotional subject. | [Record](https://visit.smb.museum/object/obj-812915) · [Inspected view](https://visit.smb.museum/media/images/originals/699/699520.N;%2047%20B;%202-2005.jpg) |
-| `783734` | Pfefferkuchenhaus mit Frau Holle | Blue woods frame a gold gingerbread house. Opened spots reveal small independent illustrations, and scattered dark sparkle follows parts of the scene. | [Record](https://visit.smb.museum/object/obj-783734) · [Inspected view](https://visit.smb.museum/media/images/originals/714/714230.D;%2047%20B%20176;%20288-1978.JPG) |
-| `783692` | Jahreszeiten, KMN Nr. 7 | Opened squares trace a staggered route from a sunlit upper field to a darker area with a snow-covered tree and small figures. | [Record](https://visit.smb.museum/object/obj-783692) · [Inspected view](https://visit.smb.museum/media/images/originals/714/714233.D;%2047%20B%20177;%20288-1978.JPG) |
-| `1449090` | Neustadt Adventskalender | A ring of shops encloses a large white square. Loose numerals and cut flaps occupy the surrounding illustrated streets and edges of the composition. | [Record](https://visit.smb.museum/object/obj-1449090) · [Inspected view](https://visit.smb.museum/media/images/originals/151/003/3151954.N;%2047%20B;%209-2010.jpg) |
-| `1499922` | Weihnachtsmarkt Chemnitz | Black numbers move across a saturated marketplace. They sit on bright shop fronts, the green tree and individual pictured objects. | [Record](https://visit.smb.museum/object/obj-1499922) · [Inspected view](https://visit.smb.museum/media/images/originals/947/002/2947030.N;%2047%20B;%20116-2010.JPG) |
-| `1074609` | Kleine Stadt | Snowy buildings form a long film-like front. Narrow shutters are numbered by facades, with a prominent pointed church portal. | [Record](https://visit.smb.museum/object/obj-1074609) · [Inspected view](https://visit.smb.museum/media/images/originals/926/004/4926286.N;%2047%20B;%2012-2008,a.jpg) |
-| `1554704` | Schlittenfahrt durch den Winterwald | Plain numbering and faint rectangular seams occupy almost blank snow between painted figures. A dotted blue border holds the panoramic illustration. | [Record](https://visit.smb.museum/object/obj-1554704) · [Inspected view](https://visit.smb.museum/media/images/originals/230/003/3230715.N;%2047%20B;%20400-2010,31.jpg) |
+The inspected views and their captions appear in the [Work and Claim Record](#work-and-claim-record-v1).
 
 ## Direct Media Audit
 
@@ -65,8 +55,87 @@ Complete original scans of 12 separate calendars were visually inspected. Berlin
 
 Christmas Wish Book Catalogs link pictured goods to order data via repeated codes. Paper Advent Calendars place the reveal at the opening. For a printed exception, the Frösi calendar has a regular two-page array but still puts opening numbers on parts of the image.
 
+## Work and Claim Record (v1)
+
+### Blumenhaus (800933)
+
+- **Work ID:** `800933`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `800933-view` · Still. Complete work view inspected on 2026-12-14. The gold roof outlines a pink flower house. The light snowflake numbers are in the roof, while numbered double shutters lead toward the taller central door. [Source record](https://visit.smb.museum/object/obj-800933) · [Inspected view](https://visit.smb.museum/media/images/originals/319/001/1319451.D;%2047%20B%20262;%20187-1981.JPG)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Mutti bäckt (801450)
+
+- **Work ID:** `801450`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `801450-view` · Still. Complete work view inspected on 2026-12-14. In the teal kitchen the edge of a drawer, a cupboard and the edge of a stool double as boundaries for printed numbers and fitted flaps. Day 24 sits on the baking board. [Source record](https://visit.smb.museum/object/obj-801450) · [Inspected view](https://visit.smb.museum/media/images/originals/319/001/1319528.D;%2047%20B%20440;%20973-1984,c.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Die Weihnachtsstadt (801692)
+
+- **Work ID:** `801692`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `801692-view` · Still. Complete work view inspected on 2026-12-14. Tiny dark and light numerals follow shopfronts in a snowy town. Paired doors appear below signboards, and the church is larger than its neighbors. [Source record](https://visit.smb.museum/object/obj-801692) · [Inspected view](https://visit.smb.museum/media/images/originals/373/003/3373204.D;%2047%20B%20425;%20449-1983,e.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Frösi calendar interior (799967)
+
+- **Work ID:** `799967`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `799967-view` · Still. Complete work view inspected on 2026-12-14. A green herringbone border holds two grids of chestnuts; yellow cross sections carry the irregularly ordered numbers. [Source record](https://visit.smb.museum/object/obj-799967) · [Inspected view](https://visit.smb.museum/media/images/originals/937/937133.D;%2047%20B%20891;%201026-1989;%20innen.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Fahrt zur Schulweihnachtsfeier (799943)
+
+- **Work ID:** `799943`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `799943-view` · Still. Complete work view inspected on 2026-12-14. A long row of sleds puts numbers on packages and clothing. The snow-covered tree carries the finale near the center. [Source record](https://visit.smb.museum/object/obj-799943) · [Inspected view](https://visit.smb.museum/media/images/originals/570/001/1570680.D;%2047%20B%20888;%201025-1989.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Krippe (812915)
+
+- **Work ID:** `812915`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `812915-view` · Still. Complete work view inspected on 2026-12-14. The paper structure stands above its background and several numbered flaps stand ajar. A gold star and manger scene identify its devotional subject. [Source record](https://visit.smb.museum/object/obj-812915) · [Inspected view](https://visit.smb.museum/media/images/originals/699/699520.N;%2047%20B;%202-2005.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Pfefferkuchenhaus mit Frau Holle (783734)
+
+- **Work ID:** `783734`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `783734-view` · Still. Complete work view inspected on 2026-12-14. Blue woods frame a gold gingerbread house. Opened spots reveal small independent illustrations, and scattered dark sparkle follows parts of the scene. [Source record](https://visit.smb.museum/object/obj-783734) · [Inspected view](https://visit.smb.museum/media/images/originals/714/714230.D;%2047%20B%20176;%20288-1978.JPG)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Jahreszeiten, KMN Nr. 7 (783692)
+
+- **Work ID:** `783692`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `783692-view` · Still. Complete work view inspected on 2026-12-14. Opened squares trace a staggered route from a sunlit upper field to a darker area with a snow-covered tree and small figures. [Source record](https://visit.smb.museum/object/obj-783692) · [Inspected view](https://visit.smb.museum/media/images/originals/714/714233.D;%2047%20B%20177;%20288-1978.JPG)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Neustadt Adventskalender (1449090)
+
+- **Work ID:** `1449090`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `1449090-view` · Still. Complete work view inspected on 2026-12-14. A ring of shops encloses a large white square. Loose numerals and cut flaps occupy the surrounding illustrated streets and edges of the composition. [Source record](https://visit.smb.museum/object/obj-1449090) · [Inspected view](https://visit.smb.museum/media/images/originals/151/003/3151954.N;%2047%20B;%209-2010.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Weihnachtsmarkt Chemnitz (1499922)
+
+- **Work ID:** `1499922`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `1499922-view` · Still. Complete work view inspected on 2026-12-14. Black numbers move across a saturated marketplace. They sit on bright shop fronts, the green tree and individual pictured objects. [Source record](https://visit.smb.museum/object/obj-1499922) · [Inspected view](https://visit.smb.museum/media/images/originals/947/002/2947030.N;%2047%20B;%20116-2010.JPG)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Kleine Stadt (1074609)
+
+- **Work ID:** `1074609`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `1074609-view` · Still. Complete work view inspected on 2026-12-14. Snowy buildings form a long film-like front. Narrow shutters are numbered by facades, with a prominent pointed church portal. [Source record](https://visit.smb.museum/object/obj-1074609) · [Inspected view](https://visit.smb.museum/media/images/originals/926/004/4926286.N;%2047%20B;%2012-2008,a.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Schlittenfahrt durch den Winterwald (1554704)
+
+- **Work ID:** `1554704`. Museum Europäischer Kulturen, Staatliche Museen zu Berlin. See the linked source for any credited maker, date, and material.
+- **Inspected view:** `1554704-view` · Still. Complete work view inspected on 2026-12-14. Plain numbering and faint rectangular seams occupy almost blank snow between painted figures. A dotted blue border holds the panoramic illustration. [Source record](https://visit.smb.museum/object/obj-1554704) · [Inspected view](https://visit.smb.museum/media/images/originals/230/003/3230715.N;%2047%20B;%20400-2010,31.jpg)
+- **Handling:** Linked for analysis. The source record governs attribution and reuse. No production reuse permission was established.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `primary-construction` · Observed | In `801692-view`, tiny dark and light numerals follow shopfronts in a snowy town. Paired doors appear below signboards, and the church is larger than its neighbors. | This supports the spatial claim for the named work. See the variation in the next row. |
+| `format-variation` · Observed | In `799967-view`, a green herringbone border holds two grids of chestnuts; yellow cross sections carry the irregularly ordered numbers. | This establishes a variant in the studied corpus and leaves broader prevalence open. |
+
 ## Research Updates
 
-### 2026-12-14
-
-Opened the linked complete views and recorded the layout, material and lettering distinctions that support the scope. Retained limited claims for maker coverage, time and motion where the media could not establish them.
+- 2026-12-14: Opened the linked complete views and recorded the layout, material and lettering distinctions that support the scope. Retained limited claims for maker coverage, time and motion where the media could not establish them. The versioned work record links each observation to a specific still view.
