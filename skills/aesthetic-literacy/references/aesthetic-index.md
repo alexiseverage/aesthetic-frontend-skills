@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 426
+- Full entries: 431
 - Redirect entries: 1
 - Families: 8
 
@@ -247,6 +247,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `bobbin-lace-borders` | Bobbin Lace Borders | Bobbin lace edging, Pillow lace borders |
 | `brazilian-cordel-woodcut` | Brazilian Cordel Woodcut | Cordel woodcut, Xilogravura de cordel |
 | `british-postwar-textile-abstraction` | British Postwar Textile Abstraction | British postwar abstract textiles |
+| `carnival-ball-paper-ephemera` | Carnival Ball Paper Ephemera | New Orleans krewe ball invitations, Carnival tableau invitations and admit cards |
 | `carved-cinnabar-lacquer` | Carved Cinnabar Lacquer | Carved red lacquer, Tihong lacquer |
 | `christmas-wish-book-catalogs` | Christmas Wish Book Catalogs | Department store Christmas catalog design, Christmas wishbook editorial |
 | `cigarette-pack-modernism` | Cigarette Pack Modernism | Reduced cigarette-pack graphics, Geometric tobacco-pack graphics |
@@ -291,9 +292,12 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `millefiori-glass` | Millefiori Glass | Millefiori |
 | `nastaliq-calligraphy` | Nastaʿlīq Calligraphy | Nastaliq, Nasta’liq, Nastaleeq, نستعلیق |
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
+| `new-year-greeting-postcards` | New Year Greeting Postcards | Antique New Year postcards, Illustrated New Year greetings |
 | `origami` | Origami | Paper folding |
 | `paint-by-number` | Paint by Number | Paint-by-numbers, Malen nach Zahlen |
 | `panoramic-birdseye-city-views` | Panoramic Bird’s-Eye City Views | Bird’s-eye town views, Panoramic town lithographs |
+| `papel-picado-banners` | Papel Picado Banners | Mexican perforated paper banners, Papel picado garlands |
+| `paper-advent-calendars` | Paper Advent Calendars | Illustrated window Advent calendars, Paper door Advent calendars |
 | `paper-quilling` | Paper Quilling | Paper filigree |
 | `paper-theatre` | Paper Theatre | Paper Theater, Toy Theatre, Toy Theater, Papiertheater, Théâtre de Papier, Juvenile Drama |
 | `patchwork-quilting` | Patchwork Quilting | Pieced quilts |
@@ -410,6 +414,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `alpine-winter-travel-posters` | Alpine Winter Travel Posters | Alpine Winter Tourism Posters, Vintage Alpine Ski Posters |
 | `american-traditional-tattoo-flash` | American Traditional Tattoo Flash | old-school tattoo flash, traditional American flash, sailor tattoo flash |
 | `animal-rights-campaign-graphics` | Animal-Rights Campaign Graphics | Animal rights advocacy graphics, Animal liberation campaign graphics |
+| `apulian-festival-luminarie` | Apulian Festival Luminarie | Apulian luminarie, Salento festival light architecture |
 | `architectural-property-editorial` | Architectural Property Editorial | Architecture-led property editorial, Architecture-led real estate editorial |
 | `b2b-quick-order-grid` | B2B Quick-Order Grid | quick order grid, B2B order pad, SKU quick order |
 | `basketball-magazine-editorial` | Basketball Magazine Editorial | hoops magazine editorial, basketball culture publishing |
