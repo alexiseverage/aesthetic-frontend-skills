@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 431,
+  "fullEntryCount": 437,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -302,6 +302,16 @@
       "aliases": [
         "Apulian luminarie",
         "Salento festival light architecture"
+      ]
+    },
+    {
+      "slug": "architectural-anamorphosis",
+      "label": "Architectural Anamorphosis",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Spatial anamorphosis",
+        "Perspective-localised painting"
       ]
     },
     {
@@ -659,6 +669,16 @@
         "cassette futurism",
         "analog futurism",
         "used-future interfaces"
+      ]
+    },
+    {
+      "slug": "cast-shadow-assemblages",
+      "label": "Cast-Shadow Assemblages",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Shadow assemblage art",
+        "Projected shadow sculptures"
       ]
     },
     {
@@ -1535,6 +1555,16 @@
       ]
     },
     {
+      "slug": "fata-morgana-horizons",
+      "label": "Fata Morgana Horizons",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Fata Morgana mirages",
+        "Superior mirage horizon studies"
+      ]
+    },
+    {
       "slug": "festival-of-britain-style",
       "label": "Festival of Britain Style",
       "family": "historical-design-movements",
@@ -1556,6 +1586,16 @@
         "diegetic UI",
         "screen graphics",
         "fictional interface"
+      ]
+    },
+    {
+      "slug": "figure-ground-tessellations",
+      "label": "Figure–Ground Tessellations",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Figurative tessellations",
+        "Interlocking silhouette repeats"
       ]
     },
     {
@@ -2985,6 +3025,17 @@
       ]
     },
     {
+      "slug": "paper-peepshows",
+      "label": "Paper Peepshows",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Tunnel books",
+        "Telescopic paper views",
+        "Paper peep shows"
+      ]
+    },
+    {
       "slug": "paper-quilling",
       "label": "Paper Quilling",
       "family": "material-print-craft",
@@ -3441,6 +3492,16 @@
         "rave poster",
         "candy rave",
         "90s rave flyer"
+      ]
+    },
+    {
+      "slug": "reverspective-rooms",
+      "label": "Reverspective Rooms",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Reverse perspective reliefs",
+        "Reverspective interiors"
       ]
     },
     {

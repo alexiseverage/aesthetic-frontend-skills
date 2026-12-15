@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 431
+- Full entries: 437
 - Redirect entries: 1
 - Families: 8
 
@@ -129,6 +129,8 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | --- | --- | --- |
 | `afrofuturism` | Afrofuturism | Afro-Futurism, Afro Futurism |
 | `agar-art` | Agar Art | Microbial agar art, Petri-dish art, Petri dish painting |
+| `architectural-anamorphosis` | Architectural Anamorphosis | Spatial anamorphosis, Perspective-localised painting |
+| `cast-shadow-assemblages` | Cast-Shadow Assemblages | Shadow assemblage art, Projected shadow sculptures |
 | `claymorphism` | Claymorphism | clay UI, puffy design, soft 3D |
 | `corporate-memphis` | Corporate Memphis / Illustration Flat | Alegria, Big Tech Art Style |
 | `cybersigilism` | Cybersigilism | cyber sigilism, post-human tattoo, nu-tribal cyber tattoo |
@@ -139,6 +141,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `organic-digital` | Organic Digital / Blobcore | blobcore |
 | `otherworld-domestic` | Otherworld Domestic | Coraline-inspired domestic uncanny, otherworld domestic design |
 | `postmodern-gothic-stagecraft` | Postmodern Gothic Stagecraft | Crooked gothic stage design |
+| `reverspective-rooms` | Reverspective Rooms | Reverse perspective reliefs, Reverspective interiors |
 | `scandi-noir` | Scandi Noir | Nordic noir, Nordic crime aesthetic, Scandinavian noir |
 | `solarpunk` | Solarpunk | — |
 | `storybook-gothic` | Storybook Gothic | fairytale gothic, fantasy gothic, story driven gothic, storybook gothic branding |
@@ -269,6 +272,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `ex-libris-bookplates` | Ex Libris Bookplates | Bookplates, Ex libris labels |
 | `fair-isle` | Fair Isle | Fair Isle Knitting, Fair Isle Colourwork |
 | `fairground-carnival-poster-art` | Fairground / Carnival Poster Art | circus broadside, showman poster, vintage carnival poster |
+| `figure-ground-tessellations` | Figure–Ground Tessellations | Figurative tessellations, Interlocking silhouette repeats |
 | `fine-line-tattoo` | Fine-Line Tattoo | fine line tattoo graphics |
 | `fluxus-editions` | Fluxus Editions | Fluxus multiples and editions |
 | `folding-fan-leaves` | Folding Fan Leaves | Pleated fan leaves, Folding fan painting |
@@ -298,6 +302,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `panoramic-birdseye-city-views` | Panoramic Bird’s-Eye City Views | Bird’s-eye town views, Panoramic town lithographs |
 | `papel-picado-banners` | Papel Picado Banners | Mexican perforated paper banners, Papel picado garlands |
 | `paper-advent-calendars` | Paper Advent Calendars | Illustrated window Advent calendars, Paper door Advent calendars |
+| `paper-peepshows` | Paper Peepshows | Tunnel books, Telescopic paper views, Paper peep shows |
 | `paper-quilling` | Paper Quilling | Paper filigree |
 | `paper-theatre` | Paper Theatre | Paper Theater, Toy Theatre, Toy Theater, Papiertheater, Théâtre de Papier, Juvenile Drama |
 | `patchwork-quilting` | Patchwork Quilting | Pieced quilts |
@@ -377,6 +382,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `engraved-celestial-atlas` | Engraved Celestial Atlas | Engraved star atlas |
 | `entomological-specimen-drawers` | Entomological Specimen Drawers | Pinned insect collection drawers, Entomological collection trays |
 | `european-heraldic-design` | European Heraldic Design | European armorial design |
+| `fata-morgana-horizons` | Fata Morgana Horizons | Fata Morgana mirages, Superior mirage horizon studies |
 | `guilloche-security-printing` | Guilloché Security Printing | Guilloche security printing, Security-print guilloché, Banknote guilloché |
 | `high-performance-hmi` | High-performance HMI | HP HMI, High Performance SCADA, high-performance SCADA graphics, process-operator graphics, operator-centered industrial UI |
 | `interstellar-message-diagrams` | Interstellar Message Diagrams | Interstellar pictograms, Extraterrestrial message graphics |
