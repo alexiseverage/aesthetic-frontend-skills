@@ -1,6 +1,6 @@
 ---
-slug: juggalo
-label: Juggalo
+slug: lot-choir
+label: Lot Choir
 first_researched: "2026-12-16"
 last_updated: "2026-12-16"
 source: "mixed"
@@ -8,10 +8,10 @@ image_count: 36
 evidence_level: standard
 new_aesthetic: false
 authoring_format: 1
-aliases: ["Juggalo graphics", "Juggalo aesthetic", "Juggalo fan art direction"]
+aliases: ["Juggalo", "Juggalo graphics", "Juggalo aesthetic", "Juggalo fan art direction"]
 ---
 
-# Juggalo
+# Lot Choir
 
 ## Current Synthesis — 2026-12-16
 
@@ -352,8 +352,10 @@ A useful test is to cover the character. On j160 the letter edges still flare ac
 
 ## Connections
 
-Clowncore builds a persona through misfit proportions. Fairground posters advertise attractions. Here a title recurs across records, wrestling, jerseys and gatherings as a sign of belonging. Thuggalo overlaps through those same channels and gives a smaller imprint an independent job. Compare the opposing sleeve badges of Chapter 17’s Southwest Séance jersey against the repeated shoulders on j162.
+Clowncore builds a persona through misfit proportions. Fairground posters advertise attractions. Here a title recurs across records, wrestling, jerseys and gatherings as a sign of belonging. Hem Cipher overlaps through those same channels and gives a smaller imprint an independent job. Compare the opposing sleeve badges of Chapter 17’s Southwest Séance jersey against the repeated shoulders on j162.
 
 ## Research Updates
 
 - 2026-12-16: Compared edition, programme and merchandise graphics. Retained monochrome and photographic exceptions and separated proposed interactions from print evidence.
+
+- 2026-12-16: Renamed the catalog entry from Juggalo to Lot Choir. The name pairs the meeting place outside a show with the crowd that knows the words. This editorial label describes design choices. People choose their own terms. The original corpus and credits stand.
