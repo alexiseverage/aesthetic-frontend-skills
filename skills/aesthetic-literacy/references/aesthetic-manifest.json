@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 437,
+  "fullEntryCount": 439,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -2259,6 +2259,17 @@
       ]
     },
     {
+      "slug": "juggalo",
+      "label": "Juggalo",
+      "family": "contemporary-lifestyle",
+      "status": "canonical",
+      "aliases": [
+        "Juggalo graphics",
+        "Juggalo aesthetic",
+        "Juggalo fan art direction"
+      ]
+    },
+    {
       "slug": "kidcore",
       "label": "Kidcore",
       "family": "contemporary-lifestyle",
@@ -4117,6 +4128,16 @@
       "status": "canonical",
       "aliases": [
         "Three-way file merge views"
+      ]
+    },
+    {
+      "slug": "thuggalo",
+      "label": "Thuggalo",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Thuggalo graphics",
+        "Thuggalo aesthetic"
       ]
     },
     {

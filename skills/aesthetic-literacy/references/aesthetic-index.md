@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 437
+- Full entries: 439
 - Redirect entries: 1
 - Families: 8
 
@@ -32,6 +32,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `goblincore` | Goblincore | mushroomcore, mosscore, dirtcore-adjacent |
 | `gorpcore` | Gorpcore | outdoorswear streetwear, trail utility fashion, hikingcore-adjacent |
 | `ivy-league-prep` | Ivy League Prep | Ivy style, Ivy League look |
+| `juggalo` | Juggalo | Juggalo graphics, Juggalo aesthetic, Juggalo fan art direction |
 | `kidcore` | Kidcore | kid core, kidcore aesthetic |
 | `magical-girl` | Magical Girl | mahou shoujo, magical heroine, transformation heroine aesthetic |
 | `maximalism` | Maximalism | more is more, decorative abundance, Eclectic Fashion-House Maximalism |
@@ -145,6 +146,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `scandi-noir` | Scandi Noir | Nordic noir, Nordic crime aesthetic, Scandinavian noir |
 | `solarpunk` | Solarpunk | — |
 | `storybook-gothic` | Storybook Gothic | fairytale gothic, fantasy gothic, story driven gothic, storybook gothic branding |
+| `thuggalo` | Thuggalo | Thuggalo graphics, Thuggalo aesthetic |
 
 ## historical-design-movements
 
