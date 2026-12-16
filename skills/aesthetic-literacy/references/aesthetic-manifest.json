@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 439,
+  "fullEntryCount": 440,
   "redirectCount": 1,
   "familyCount": 8,
   "entries": [
@@ -3390,6 +3390,13 @@
       "aliases": [
         "Tin Toy Graphics"
       ]
+    },
+    {
+      "slug": "probnaya",
+      "label": "PROBNAYA",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": []
     },
     {
       "slug": "psychedelic",

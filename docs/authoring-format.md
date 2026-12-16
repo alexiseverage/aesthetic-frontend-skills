@@ -35,7 +35,7 @@ The strict scan diagnoses versionless legacy records without making them fail on
 
 The versioned check validates the position and date of the current synthesis, the corresponding update, stable work and view references, claim bases and limits. It checks that a claim marked `Timed` cites playable or interactive evidence and a claim marked `Prevalence` supplies counts. Reviewers check that the declared basis, evidence type, names, sample, reading order and limits match the source. Preserve prior dated notes in the diff.
 
-Xlyk is the permanent research and enrichment exception. Its slug, label, canonical status, discoverability, application guidance and future wiki eligibility remain intact. Its declared count can remain zero. The new checks neither diagnose nor require format adoption for Xlyk. Exclude it from deficits, remediation queues, quality penalties and publication holds based on coverage. Apply asset permission checks when choosing to publish a reproduction. [Exception and inventory](research-inventory.md)
+Xlyk and PROBNAYA are the permanent research and enrichment exceptions. Both retain their canonical identities, discoverability, application guidance and future wiki eligibility. Xlyk’s declared count can remain zero. The new checks neither diagnose nor require format adoption for either entry. Exclude both from deficits, remediation queues, quality penalties and publication holds based on coverage. Apply asset permission checks when choosing to publish a reproduction. [Exception and inventory](research-inventory.md)
 
 ## Installed design outcome
 

@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 439
+- Full entries: 440
 - Redirect entries: 1
 - Families: 8
 
@@ -107,6 +107,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `palm-os-monochrome` | Palm OS Monochrome | PalmPilot monochrome UI, Classic Palm OS monochrome interface |
 | `pastel-slideshow-activism` | Pastel Slideshow Activism | pastel Instagram explainers, pastel social-justice carousels |
 | `personal-homepage-builder` | Personal Homepage Builder / Site-Builder Wizard | site builder wizard, GeoCities PageBuilder, homepage builder UI, WYSIWYG web editor |
+| `probnaya` | PROBNAYA | — |
 | `psychonaut-vault-web` | Psychonaut Vault Web | psychedelic reference vault web, psychonaut archive web |
 | `seapunk` | Seapunk | Sea punk |
 | `short-form-social-video-ui` | Short-Form Social Video UI | vertical social video interfaces, short-video feed vernacular |

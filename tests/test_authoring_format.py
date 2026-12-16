@@ -83,6 +83,12 @@ def test_substantive_revisions_require_an_explicit_version():
     assert "authoring_format: 1" in result.stdout
 
 
+def test_probnaya_remains_exempt_when_the_authoring_gate_is_requested():
+    result = validate(PROFILES / "probnaya.md", "--require-authoring-format")
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert "AUTHORING DIAGNOSTIC" not in result.stdout
+
+
 def test_xlyk_remains_exempt_when_the_authoring_gate_is_requested():
     result = validate(PROFILES / "xlyk.md", "--require-authoring-format")
     assert result.returncode == 0, result.stdout + result.stderr

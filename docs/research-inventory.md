@@ -16,6 +16,8 @@ The audit revision contains 426 canonical entries, one redirect, 77 limited prof
 
 Xlyk remains a canonical, discoverable entry with guidance available to Apply and eligible for a future wiki entry. The inventory retains its declared zero and limited evidence level, and the permanent exemption leaves its research queue and editorial work fields empty. Any separate choice to use an asset still requires permission for that use. [Xlyk catalog entry](../skills/aesthetic-literacy/aesthetics/xlyk.md)
 
+[PROBNAYA](../skills/aesthetic-literacy/aesthetics/probnaya.md) has the same permanent exemption and eligibility. Its profile counts the laboratory website once across all inspected views. The original audit totals below describe their pinned revision.
+
 ## Record a reviewed disposition
 
 Save the review as `knowledge/aesthetics/<slug>/research-disposition.json`. Commit it with the supporting profile or research notes and run the inventory at the resulting commit. The current revision’s review takes precedence over the approved baseline. Rerunning the same revision returns the same results regardless of working-tree edits.
