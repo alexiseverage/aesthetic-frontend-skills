@@ -240,8 +240,8 @@ def test_generator_writes_public_manifest_and_detects_stale_output(tmp_path):
     assert generated.returncode == 0, generated.stdout + generated.stderr
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     assert manifest["schemaVersion"] == 1
-    assert manifest["fullEntryCount"] == 439
-    assert manifest["redirectCount"] == 1
+    assert manifest["fullEntryCount"] == 440
+    assert manifest["redirectCount"] == 3
     assert manifest["familyCount"] == 8
     assert [entry["slug"] for entry in manifest["entries"]] == sorted(
         entry["slug"] for entry in manifest["entries"]
@@ -253,13 +253,29 @@ def test_generator_writes_public_manifest_and_detects_stale_output(tmp_path):
     redirects = [entry for entry in manifest["entries"] if entry["status"] == "redirect"]
     assert redirects == [
         {
+            "slug": "juggalo",
+            "label": "Juggalo → see Lot Choir",
+            "family": "contemporary-lifestyle",
+            "status": "redirect",
+            "aliases": [],
+            "redirect": "lot-choir",
+        },
+        {
             "slug": "quiet-luxury",
             "label": "Quiet Luxury → see Warm Minimalism",
             "family": "contemporary-lifestyle",
             "status": "redirect",
             "aliases": [],
             "redirect": "warm-minimalism",
-        }
+        },
+        {
+            "slug": "thuggalo",
+            "label": "Thuggalo → see Hem Cipher",
+            "family": "emerging-hybrid",
+            "status": "redirect",
+            "aliases": [],
+            "redirect": "hem-cipher",
+        },
     ]
 
     manifest_path.write_text("{}\n", encoding="utf-8")

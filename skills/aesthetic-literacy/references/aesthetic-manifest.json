@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 439,
-  "redirectCount": 1,
+  "fullEntryCount": 440,
+  "redirectCount": 3,
   "familyCount": 8,
   "entries": [
     {
@@ -2040,6 +2040,17 @@
       ]
     },
     {
+      "slug": "hem-cipher",
+      "label": "Hem Cipher",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Thuggalo",
+        "Thuggalo graphics",
+        "Thuggalo aesthetic"
+      ]
+    },
+    {
       "slug": "heritage-motorsport-livery",
       "label": "Heritage Motorsport Livery",
       "family": "vernacular-commercial",
@@ -2260,14 +2271,11 @@
     },
     {
       "slug": "juggalo",
-      "label": "Juggalo",
+      "label": "Juggalo → see Lot Choir",
       "family": "contemporary-lifestyle",
-      "status": "canonical",
-      "aliases": [
-        "Juggalo graphics",
-        "Juggalo aesthetic",
-        "Juggalo fan art direction"
-      ]
+      "status": "redirect",
+      "aliases": [],
+      "redirect": "lot-choir"
     },
     {
       "slug": "kidcore",
@@ -2427,6 +2435,18 @@
       "status": "canonical",
       "aliases": [
         "Lomographic photography"
+      ]
+    },
+    {
+      "slug": "lot-choir",
+      "label": "Lot Choir",
+      "family": "contemporary-lifestyle",
+      "status": "canonical",
+      "aliases": [
+        "Juggalo",
+        "Juggalo graphics",
+        "Juggalo aesthetic",
+        "Juggalo fan art direction"
       ]
     },
     {
@@ -4132,13 +4152,11 @@
     },
     {
       "slug": "thuggalo",
-      "label": "Thuggalo",
+      "label": "Thuggalo → see Hem Cipher",
       "family": "emerging-hybrid",
-      "status": "canonical",
-      "aliases": [
-        "Thuggalo graphics",
-        "Thuggalo aesthetic"
-      ]
+      "status": "redirect",
+      "aliases": [],
+      "redirect": "hem-cipher"
     },
     {
       "slug": "tiki-polynesian-pop",
@@ -4526,6 +4544,16 @@
       "aliases": [
         "encyclopedic wiki interfaces",
         "Wikipedia-like article design"
+      ]
+    },
+    {
+      "slug": "wild-feed",
+      "label": "Wild Feed",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "adventure broadcast editorial",
+        "action culture editorial"
       ]
     },
     {

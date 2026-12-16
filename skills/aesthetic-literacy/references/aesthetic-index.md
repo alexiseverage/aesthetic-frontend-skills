@@ -4,8 +4,8 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 439
-- Redirect entries: 1
+- Full entries: 440
+- Redirect entries: 3
 - Families: 8
 
 ## Lookup rules
@@ -32,8 +32,8 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `goblincore` | Goblincore | mushroomcore, mosscore, dirtcore-adjacent |
 | `gorpcore` | Gorpcore | outdoorswear streetwear, trail utility fashion, hikingcore-adjacent |
 | `ivy-league-prep` | Ivy League Prep | Ivy style, Ivy League look |
-| `juggalo` | Juggalo | Juggalo graphics, Juggalo aesthetic, Juggalo fan art direction |
 | `kidcore` | Kidcore | kid core, kidcore aesthetic |
+| `lot-choir` | Lot Choir | Juggalo, Juggalo graphics, Juggalo aesthetic, Juggalo fan art direction |
 | `magical-girl` | Magical Girl | mahou shoujo, magical heroine, transformation heroine aesthetic |
 | `maximalism` | Maximalism | more is more, decorative abundance, Eclectic Fashion-House Maximalism |
 | `mermaidcore` | Mermaidcore | Mermaid core, Mermaid aesthetic |
@@ -137,6 +137,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `cybersigilism` | Cybersigilism | cyber sigilism, post-human tattoo, nu-tribal cyber tattoo |
 | `glassmorphism` | Glassmorphism | — |
 | `gummy-jelly-design` | Gummy / Jelly Design | gummy aesthetic, jelly material design |
+| `hem-cipher` | Hem Cipher | Thuggalo, Thuggalo graphics, Thuggalo aesthetic |
 | `neubrutalism` | Neubrutalism | neo-brutalism, neobrutalism, new brutalism |
 | `neumorphism` | Neumorphism / Soft UI | neo-skeuomorphism, soft UI, neumorphic design |
 | `organic-digital` | Organic Digital / Blobcore | blobcore |
@@ -146,7 +147,6 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `scandi-noir` | Scandi Noir | Nordic noir, Nordic crime aesthetic, Scandinavian noir |
 | `solarpunk` | Solarpunk | — |
 | `storybook-gothic` | Storybook Gothic | fairytale gothic, fantasy gothic, story driven gothic, storybook gothic branding |
-| `thuggalo` | Thuggalo | Thuggalo graphics, Thuggalo aesthetic |
 
 ## historical-design-movements
 
@@ -494,6 +494,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `utopian-scholastic` | Utopian Scholastic | — |
 | `varsity-lettering-chenille` | Varsity Lettering & Chenille | letterman graphics, collegiate chenille lettering |
 | `wacky-pomo` | Wacky Pomo | Wonka Pomo |
+| `wild-feed` | Wild Feed | adventure broadcast editorial, action culture editorial |
 
 ## Browse by source form or interface task
 
@@ -523,4 +524,6 @@ These optional pilot assignments cover reviewed entries. For the full catalog, b
 
 | Slug | Label | Target |
 | --- | --- | --- |
+| `juggalo` | Juggalo → see Lot Choir | `lot-choir` |
 | `quiet-luxury` | Quiet Luxury → see Warm Minimalism | `warm-minimalism` |
+| `thuggalo` | Thuggalo → see Hem Cipher | `hem-cipher` |
