@@ -144,4 +144,3 @@ Keep a contributor’s words with their credit. Give a proposal, a simulation an
 - A terminal font everywhere flattens the difference between a question and its designation.
 - Motion behind unrelated text, a cursor that chases without reading anything, or a loading performance after the data is ready makes time meaningless.
 - A blue wash on every selection exhausts the active ink. Try a single square and a changed verb first.
-

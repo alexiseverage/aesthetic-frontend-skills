@@ -67,4 +67,3 @@ Swiss / International shares the order of the sheet. Xlyk makes several signals 
 ## Research Updates
 
 - 2026-12-16 — Compared desktop and phone layouts, the plate and its reverse, the index and expanded rows, typing and rest, and the changing figures against the documents.
-
