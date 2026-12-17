@@ -12,6 +12,8 @@ subsets: []
 
 # PROBNAYA
 
+origin: [probnaya.work](https://probnaya.work/)
+
 An independent computational laboratory. A pen crosses a sheet. By the time it comes round again, the first line has almost gone.
 
 ## Scope
