@@ -123,10 +123,13 @@ def test_reviewed_limitation_exits_the_queue_and_retains_residual_work(tmp_path)
         ["git", "show", f"{BASELINE}:{manifest_path}"], cwd=ROOT,
     ))
     entries = [entry for entry in manifest["entries"] if entry["slug"] in {"xlyk", "y2k"}]
+    current = json.loads((ROOT / manifest_path).read_text(encoding="utf-8"))
+    entries.append(next(entry for entry in current["entries"] if entry["slug"] == "probnaya"))
     (tmp_path / manifest_path).parent.mkdir(parents=True)
     (tmp_path / manifest_path).write_text(json.dumps({"entries": entries}), encoding="utf-8")
     profile_dir = tmp_path / "knowledge/aesthetics"
     profile_dir.mkdir(parents=True)
+    shutil.copyfile(ROOT / "knowledge/aesthetics/probnaya.md", profile_dir / "probnaya.md")
     for slug in ("xlyk", "y2k"):
         profile = subprocess.check_output(
             ["git", "show", f"{BASELINE}:knowledge/aesthetics/{slug}.md"], cwd=ROOT,
@@ -151,6 +154,16 @@ def test_reviewed_limitation_exits_the_queue_and_retains_residual_work(tmp_path)
     assert inventory("HEAD", repo=tmp_path) == first_report
     report = json.loads(first_report)
     y2k = next(entry for entry in report["entries"] if entry["slug"] == "y2k")
+
+    exempt = {entry["slug"]: entry for entry in report["entries"] if entry["research_exemption"]}
+    assert set(exempt) == {"xlyk", "probnaya"}
+    for entry in exempt.values():
+        assert entry["status"] == "canonical"
+        assert entry["application_eligible"] and entry["wiki_entry_eligible"]
+        assert entry["recommended_next_step"] is None
+        assert entry["editorial_signals"] == []
+        assert entry["review"] is None
+    assert exempt["probnaya"]["rights_review"]["status"] == "review-selected-media"
 
     assert report["queue"] == []
     assert y2k["evidence_level"] == "limited"

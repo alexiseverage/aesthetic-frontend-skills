@@ -12,7 +12,10 @@ import yaml
 
 FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---(?:\n|$)", re.DOTALL)
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-RESEARCH_EXEMPTIONS = {"xlyk": "Permanent named exception to research and enrichment policy."}
+RESEARCH_EXEMPTIONS = {
+    slug: "Permanent named exception to research and enrichment policy."
+    for slug in ("xlyk", "probnaya")
+}
 
 
 def split_frontmatter(path: Path) -> tuple[dict[str, Any] | None, str]:
