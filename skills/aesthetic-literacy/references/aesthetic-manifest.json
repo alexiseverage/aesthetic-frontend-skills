@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 441,
+  "fullEntryCount": 442,
   "redirectCount": 3,
   "familyCount": 8,
   "entries": [
@@ -1196,6 +1196,19 @@
         "Neo-Plasticism",
         "Mondrian style",
         "The Style"
+      ]
+    },
+    {
+      "slug": "death-black-metal",
+      "label": "Death & Black Metal Tape Trading",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Death Metal",
+        "Black Metal",
+        "Death Metal Demo Graphics",
+        "Black Metal Tape Trading",
+        "Extreme Metal Tape Trading"
       ]
     },
     {

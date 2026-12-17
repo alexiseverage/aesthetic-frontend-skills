@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 441
+- Full entries: 442
 - Redirect entries: 3
 - Families: 8
 
@@ -265,6 +265,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `cylinder-seal-impressions` | Cylinder Seal Impressions | Rolled cylinder seal impressions |
 | `daguerreotype-cases` | Cased Daguerreotypes | Daguerreotype cases, Cased daguerreian plates |
 | `dalarna-painted-cabinetry` | Dalarna Painted Cabinetry | Dalarna kurbits cupboards, Dalmåleri cupboard decoration |
+| `death-black-metal` | Death & Black Metal Tape Trading | Death Metal, Black Metal, Death Metal Demo Graphics, Black Metal Tape Trading, Extreme Metal Tape Trading |
 | `dotwork-tattoo` | Dotwork Tattoo | dotwork tattoo graphics |
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |
 | `ebru` | Ebru | Turkish paper marbling, Turkish marbling, ebru art |
