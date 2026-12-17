@@ -133,13 +133,15 @@ Skill-local references for installed users:
 | **Material / Print Craft** | 97 | brazilian-cordel-woodcut, cyanotype, harm-reduction-zine, risograph |
 | **Speculative / Robotics** | 19 | cassette-futurism, cyberpunk, space-western, steampunk |
 | **Technical / Institutional** | 47 | airline-timetable-modernism, bloomberg-terminal-monochrome, high-performance-hmi, sports-scorebug |
-| **Vernacular / Commercial** | 75 | chicano-lowrider-art, konbini-utility, lotto |
+| **Vernacular / Commercial** | 76 | chicano-lowrider-art, konbini-utility, lotto |
 
-440 full entries across 8 families.
+441 full entries across 8 families.
 
-**Compatibility redirects (1)**
+**Compatibility redirects (3)**
 
+- `juggalo` → `lot-choir`
 - `quiet-luxury` → `warm-minimalism`
+- `thuggalo` → `hem-cipher`
 <!-- END generated family summary -->
 
 Each entry specifies: palette, type, texture, shape, motion, spatial conventions, cultural markers, non-negotiables, connotation, and subsets/related aesthetics (where applicable). Fatigue notes appear where applicable.
