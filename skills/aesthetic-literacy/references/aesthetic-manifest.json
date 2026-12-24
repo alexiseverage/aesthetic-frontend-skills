@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 442,
+  "fullEntryCount": 452,
   "redirectCount": 3,
   "familyCount": 8,
   "entries": [
@@ -25,6 +25,17 @@
         "CK minimalism",
         "fashion minimalism",
         "Calvin Klein aesthetic"
+      ]
+    },
+    {
+      "slug": "2000s-flip-phones",
+      "label": "2000s Flip Phones",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Flip phone aesthetic",
+        "Clamshell phones",
+        "2000s cellphones"
       ]
     },
     {
@@ -1026,6 +1037,17 @@
       ]
     },
     {
+      "slug": "cozy-low-poly-rooms",
+      "label": "Cozy Low-Poly Rooms",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Cozy low poly",
+        "Low-poly room dioramas",
+        "Isometric cozy interiors"
+      ]
+    },
+    {
       "slug": "cpu-flame-graphs",
       "label": "CPU Flame Graphs",
       "family": "technical-institutional",
@@ -1174,6 +1196,17 @@
       "status": "canonical",
       "aliases": [
         "Dante Inferno maps"
+      ]
+    },
+    {
+      "slug": "daria-suburban-satire",
+      "label": "Daria Suburban Satire",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Daria",
+        "Lawndale deadpan",
+        "MTV Daria aesthetic"
       ]
     },
     {
@@ -2888,6 +2921,17 @@
       ]
     },
     {
+      "slug": "new-year-firework-skylines",
+      "label": "New Year Firework Skylines",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "New Years",
+        "New Year’s Eve fireworks",
+        "Midnight fireworks"
+      ]
+    },
+    {
       "slug": "new-year-greeting-postcards",
       "label": "New Year Greeting Postcards",
       "family": "material-print-craft",
@@ -3836,6 +3880,17 @@
       ]
     },
     {
+      "slug": "slice-of-life-anime",
+      "label": "Slice of Life Anime",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Slice of life",
+        "Nichijou-kei everyday scenes",
+        "Everyday anime vignettes"
+      ]
+    },
+    {
       "slug": "small-animal-examination-charts",
       "label": "Small-Animal Examination Charts",
       "family": "technical-institutional",
@@ -3852,6 +3907,28 @@
       "aliases": [
         "snowflake photomicrography",
         "snow crystal photographic plates"
+      ]
+    },
+    {
+      "slug": "snowy-night-streets",
+      "label": "Snowy Night Streets",
+      "family": "contemporary-lifestyle",
+      "status": "canonical",
+      "aliases": [
+        "Snow",
+        "Snowfall at night",
+        "Snow day streets"
+      ]
+    },
+    {
+      "slug": "soap-bubble-iridescence",
+      "label": "Soap Bubble Iridescence",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Bubbles",
+        "Soap bubbles",
+        "Thin film bubbles"
       ]
     },
     {
@@ -3992,6 +4069,18 @@
         "Streamline",
         "Style Paquebot",
         "Ocean Liner Style"
+      ]
+    },
+    {
+      "slug": "striped-convenience-forecourts",
+      "label": "Striped Convenience Store Forecourts",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "7-Eleven",
+        "Seven Eleven",
+        "7-11 gas station",
+        "Convenience store fascia"
       ]
     },
     {
@@ -4242,6 +4331,17 @@
       ]
     },
     {
+      "slug": "trl-request-countdown",
+      "label": "TRL Request Countdown",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "TRL",
+        "MTV TRL",
+        "Total Request Live"
+      ]
+    },
+    {
       "slug": "tropical-modernism",
       "label": "Tropical Modernism",
       "family": "historical-design-movements",
@@ -4452,6 +4552,17 @@
       "aliases": [
         "Vorticist",
         "BLAST style"
+      ]
+    },
+    {
+      "slug": "voxel-room-dioramas",
+      "label": "Voxel Room Dioramas",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Voxel bedrooms",
+        "3D pixel art rooms",
+        "Isometric voxel interiors"
       ]
     },
     {

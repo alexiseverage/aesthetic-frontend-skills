@@ -126,16 +126,16 @@ Skill-local references for installed users:
 <!-- BEGIN generated family summary -->
 | Family | Full Entries | Representative Slugs |
 |---|---|---|
-| **Contemporary Lifestyle** | 28 | balletcore, cottagecore, dark-academia, warm-minimalism |
-| **Digital / Internet-Native** | 71 | desktop-publishing, early-internet, vaporwave, y2k |
-| **Emerging / Hybrid** | 19 | glassmorphism, neubrutalism, organic-digital, solarpunk |
+| **Contemporary Lifestyle** | 29 | balletcore, cottagecore, dark-academia, warm-minimalism |
+| **Digital / Internet-Native** | 73 | desktop-publishing, early-internet, vaporwave, y2k |
+| **Emerging / Hybrid** | 20 | glassmorphism, neubrutalism, organic-digital, solarpunk |
 | **Historical Design Movements** | 84 | bauhaus, memphis, swiss-international |
 | **Material / Print Craft** | 98 | brazilian-cordel-woodcut, cyanotype, harm-reduction-zine, risograph |
 | **Speculative / Robotics** | 19 | cassette-futurism, cyberpunk, space-western, steampunk |
-| **Technical / Institutional** | 47 | airline-timetable-modernism, bloomberg-terminal-monochrome, high-performance-hmi, sports-scorebug |
-| **Vernacular / Commercial** | 76 | chicano-lowrider-art, konbini-utility, lotto |
+| **Technical / Institutional** | 48 | airline-timetable-modernism, bloomberg-terminal-monochrome, high-performance-hmi, sports-scorebug |
+| **Vernacular / Commercial** | 81 | chicano-lowrider-art, konbini-utility, lotto |
 
-442 full entries across 8 families.
+452 full entries across 8 families.
 
 **Compatibility redirects (3)**
 

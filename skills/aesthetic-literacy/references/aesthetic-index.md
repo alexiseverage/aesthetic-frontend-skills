@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 442
+- Full entries: 452
 - Redirect entries: 3
 - Families: 8
 
@@ -43,6 +43,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `piratecore` | Piratecore | pirate aesthetic, swashbuckler aesthetic |
 | `princesscore` | Princesscore | Princess core, Fairytale princess aesthetic |
 | `rainy-day` | Rainy Day | Rainy Day aesthetic, rain aesthetic |
+| `snowy-night-streets` | Snowy Night Streets | Snow, Snowfall at night, Snow day streets |
 | `storybook-spooky-cute` | Storybook Spooky Cute | spooky cute, friendly Halloween storybook |
 | `vampire-goth` | Vampire Goth | Vamp goth, Vampire romantic goth |
 | `warm-minimalism` | Warm Minimalism / Quiet Luxury | quiet luxury, warm minimal, stealth wealth, silent luxury, clean girl aesthetic, calm interface |
@@ -68,6 +69,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `clowncore` | Clowncore | clown core, clowncore aesthetic |
 | `commander-style-file-managers` | Commander-Style File Managers | Orthodox File Managers, Commander File Interfaces, Norton Commander-style Interfaces |
 | `cozy-life-sim-interfaces` | Cozy Life-Sim Interfaces | cozy life simulation UI, cozy inventory interfaces |
+| `cozy-low-poly-rooms` | Cozy Low-Poly Rooms | Cozy low poly, Low-poly room dioramas, Isometric cozy interiors |
 | `cute-arcade-puzzle-boards` | Cute Arcade Puzzle Boards | mascot puzzle-board aesthetic, cute action-puzzle graphics |
 | `cyberdelic-editorial` | Cyberdelic Editorial | Cyberdelic magazine graphics, 1990s cyberculture editorial |
 | `demoscene` | Demoscene | Demo Scene |
@@ -120,6 +122,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `vectorbloom` | Vectorbloom | Digital botanical ornament |
 | `vectordelia` | Vectordelia | Frutiger Metro |
 | `vectorheart` | Vectorheart | — |
+| `voxel-room-dioramas` | Voxel Room Dioramas | Voxel bedrooms, 3D pixel art rooms, Isometric voxel interiors |
 | `web-2-gloss` | Web 2.0 Gloss | Web 2.0 design, beta aesthetic |
 | `wiki-encyclopedia-vernacular` | Wiki Encyclopedia Vernacular | encyclopedic wiki interfaces, Wikipedia-like article design |
 | `xlyk` | Xlyk | — |
@@ -146,6 +149,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `postmodern-gothic-stagecraft` | Postmodern Gothic Stagecraft | Crooked gothic stage design |
 | `reverspective-rooms` | Reverspective Rooms | Reverse perspective reliefs, Reverspective interiors |
 | `scandi-noir` | Scandi Noir | Nordic noir, Nordic crime aesthetic, Scandinavian noir |
+| `soap-bubble-iridescence` | Soap Bubble Iridescence | Bubbles, Soap bubbles, Thin film bubbles |
 | `solarpunk` | Solarpunk | — |
 | `storybook-gothic` | Storybook Gothic | fairytale gothic, fantasy gothic, story driven gothic, storybook gothic branding |
 
@@ -369,6 +373,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 
 | Slug | Label | Aliases |
 | --- | --- | --- |
+| `2000s-flip-phones` | 2000s Flip Phones | Flip phone aesthetic, Clamshell phones, 2000s cellphones |
 | `air-cell-cushioning` | Air-Cell Cushioning | Bubble wrap |
 | `airline-timetable-modernism` | Airline Timetable Modernism | Mid-century airline timetables, Modernist airline schedules |
 | `analog-computer-patchboards` | Analog Computer Patchboards | Analog computer plugboards, Analogue computer patch fields |
@@ -438,6 +443,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `classroom-bulletin-board-halloween` | Classroom Bulletin Board Halloween | school Halloween bulletin board, classroom Halloween |
 | `claw-machine-cabinets` | Claw Machine Cabinets | Prize crane cabinets, Crane-game cabinet interfaces |
 | `convenience-store-backoffice` | Convenience-Store Back-Office Grid | c-store backoffice, convenience store operations dashboard, fuel retail backoffice |
+| `daria-suburban-satire` | Daria Suburban Satire | Daria, Lawndale deadpan, MTV Daria aesthetic |
 | `dia-de-los-muertos-calavera-graphics` | Dia de los Muertos Calavera Graphics | Day of the Dead graphics, calavera graphics |
 | `disco-sleeve-graphics` | Disco Sleeve Graphics | 1970s disco record sleeves, Disco album graphics |
 | `extreme-energy-drink-graphics` | Extreme Energy Drink Graphics | extreme energy packaging, high-impact energy-drink graphics |
@@ -467,6 +473,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `model-comp-cards` | Model Comp Cards | model composite cards, model sedcards, model z-cards, model zed cards |
 | `nagel-era-fashion-illustration` | Nagel-era Fashion Illustration | Nagel illustration, Nagel poster aesthetic, 1980s planar fashion illustration |
 | `new-age-dolphin-fantasy` | New Age Dolphin Fantasy | cosmic dolphin fantasy, visionary dolphin art aesthetic |
+| `new-year-firework-skylines` | New Year Firework Skylines | New Years, New Year’s Eve fireworks, Midnight fireworks |
 | `pakistani-truck-art` | Pakistani Truck Art | Pakistan Truck Art, Pakistani Truck Painting |
 | `pinball-backglass` | Pinball Backglass | Pinball backglass graphics, Electromechanical pinball backglass |
 | `plant-based-challenger-graphics` | Plant-Based Challenger Graphics | Plant-based challenger branding, Vegan challenger graphics |
@@ -484,14 +491,17 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `shokuhin-sanpuru-display` | Shokuhin Sanpuru Display | Japanese food-replica display, food sample display, shokuhin sampuru display |
 | `silver-face-hi-fi` | Silver-Face Hi-Fi | Silver-face stereo, Vintage silver hi-fi panels |
 | `slasher-vhs-rental` | Slasher VHS Rental | horror VHS, video-store slasher |
+| `slice-of-life-anime` | Slice of Life Anime | Slice of life, Nichijou-kei everyday scenes, Everyday anime vignettes |
 | `stage-magic-lithography` | Golden-Age Stage-Magic Lithography | golden-age magic posters, stage illusion lithography, conjuring posters |
 | `sticker-bomb-slap` | Sticker-Bomb / Slap Materiality | sticker bombing, sticker art, slaps, sticker graffiti, sticker slapping |
+| `striped-convenience-forecourts` | Striped Convenience Store Forecourts | 7-Eleven, Seven Eleven, 7-11 gas station, Convenience store fascia |
 | `surf-crush` | Surf Crush | — |
 | `tiki-polynesian-pop` | Tiki / Polynesian Pop | Polynesian Pop, tiki bar Americana, mid-century tiki |
 | `tokusatsu-miniature-set-design` | Tokusatsu Miniature Set Design | Tokusatsu practical model sets, Japanese miniature effects stages |
 | `toy-ooze-packaging` | Toy Ooze Packaging | Slime toy package design, Play gel packaging |
 | `trading-card-game-design` | Trading Card Game Design | TCG design, CCG frame design, collectible card UI |
 | `transparent-translucent-electronics` | Transparent / Translucent Electronics | clear electronics, see-through electronics, translucent hardware, clear-tech hardware |
+| `trl-request-countdown` | TRL Request Countdown | TRL, MTV TRL, Total Request Live |
 | `urbling` | UrBling | Urbling graphics |
 | `utopian-scholastic` | Utopian Scholastic | — |
 | `varsity-lettering-chenille` | Varsity Lettering & Chenille | letterman graphics, collegiate chenille lettering |
