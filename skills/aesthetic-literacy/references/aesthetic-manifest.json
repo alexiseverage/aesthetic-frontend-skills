@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 452,
+  "fullEntryCount": 462,
   "redirectCount": 3,
   "familyCount": 8,
   "entries": [
@@ -36,6 +36,19 @@
         "Flip phone aesthetic",
         "Clamshell phones",
         "2000s cellphones"
+      ]
+    },
+    {
+      "slug": "30-day-free-trial",
+      "label": "30 Day Free Trial",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "AIM progz",
+        "AOL progs",
+        "AOL faders",
+        "AOL punter skins",
+        "AOL warez tags"
       ]
     },
     {
@@ -1893,6 +1906,16 @@
       ]
     },
     {
+      "slug": "graphic-plastic-watches",
+      "label": "Graphic Plastic Watches",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Swatch watch design",
+        "Graphic watch straps"
+      ]
+    },
+    {
       "slug": "greek-black-figure",
       "label": "Greek Black-Figure",
       "family": "material-print-craft",
@@ -2143,6 +2166,17 @@
       ]
     },
     {
+      "slug": "hot-rod-flame-jobs",
+      "label": "Hot Rod Flame Jobs",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Kustom flames",
+        "Painted hot rod flames",
+        "Flame pinstriping"
+      ]
+    },
+    {
       "slug": "hotel-luggage-labels",
       "label": "Hotel Luggage Labels",
       "family": "vernacular-commercial",
@@ -2170,6 +2204,16 @@
       "aliases": [
         "Direct-response TV offer graphics",
         "DRTV offer screens"
+      ]
+    },
+    {
+      "slug": "instant-film-camera-faces",
+      "label": "Instant Film Camera Faces",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Instant camera design",
+        "Instant film camera controls"
       ]
     },
     {
@@ -2322,6 +2366,16 @@
       "status": "redirect",
       "aliases": [],
       "redirect": "lot-choir"
+    },
+    {
+      "slug": "jukebox-title-strips",
+      "label": "Jukebox Title Strips",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "Jukebox selector",
+        "Wallbox title cards"
+      ]
     },
     {
       "slug": "kidcore",
@@ -3210,6 +3264,16 @@
       ]
     },
     {
+      "slug": "pharmaceutical-cartons",
+      "label": "Pharmaceutical Cartons",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Medicine box design",
+        "Drug carton graphics"
+      ]
+    },
+    {
       "slug": "photographic-contact-sheet",
       "label": "Photographic Contact Sheet",
       "family": "material-print-craft",
@@ -3284,6 +3348,16 @@
       ]
     },
     {
+      "slug": "planetary-nebula-imaging",
+      "label": "Planetary Nebula Imaging",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Planetary nebula photography",
+        "Planetary nebula composites"
+      ]
+    },
+    {
       "slug": "plant-based-challenger-graphics",
       "label": "Plant-Based Challenger Graphics",
       "family": "vernacular-commercial",
@@ -3354,6 +3428,16 @@
       "aliases": [
         "Pocket sundial scales",
         "Diptych sundials"
+      ]
+    },
+    {
+      "slug": "portable-transistor-radios",
+      "label": "Portable Transistor Radios",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Pocket transistor radio",
+        "Transistor radio dials"
       ]
     },
     {
@@ -4176,6 +4260,16 @@
       ]
     },
     {
+      "slug": "tablet-blister-packs",
+      "label": "Tablet Blister Packs",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Blister foil",
+        "Pharmacy blister cards"
+      ]
+    },
+    {
       "slug": "tactical-sci-fi-utility-ui",
       "label": "Tactical Sci-Fi Utility UI",
       "family": "speculative-robotics",
@@ -4542,6 +4636,16 @@
       "status": "canonical",
       "aliases": [
         "Integrated circuit mask layout editors"
+      ]
+    },
+    {
+      "slug": "volumetric-glassware",
+      "label": "Volumetric Glassware",
+      "family": "technical-institutional",
+      "status": "canonical",
+      "aliases": [
+        "Graduated cylinders",
+        "Volumetric flasks"
       ]
     },
     {

@@ -127,15 +127,15 @@ Skill-local references for installed users:
 | Family | Full Entries | Representative Slugs |
 |---|---|---|
 | **Contemporary Lifestyle** | 29 | balletcore, cottagecore, dark-academia, warm-minimalism |
-| **Digital / Internet-Native** | 73 | desktop-publishing, early-internet, vaporwave, y2k |
+| **Digital / Internet-Native** | 74 | desktop-publishing, early-internet, vaporwave, y2k |
 | **Emerging / Hybrid** | 20 | glassmorphism, neubrutalism, organic-digital, solarpunk |
 | **Historical Design Movements** | 84 | bauhaus, memphis, swiss-international |
 | **Material / Print Craft** | 98 | brazilian-cordel-woodcut, cyanotype, harm-reduction-zine, risograph |
 | **Speculative / Robotics** | 19 | cassette-futurism, cyberpunk, space-western, steampunk |
-| **Technical / Institutional** | 48 | airline-timetable-modernism, bloomberg-terminal-monochrome, high-performance-hmi, sports-scorebug |
-| **Vernacular / Commercial** | 81 | chicano-lowrider-art, konbini-utility, lotto |
+| **Technical / Institutional** | 54 | airline-timetable-modernism, bloomberg-terminal-monochrome, high-performance-hmi, sports-scorebug |
+| **Vernacular / Commercial** | 84 | chicano-lowrider-art, konbini-utility, lotto |
 
-452 full entries across 8 families.
+462 full entries across 8 families.
 
 **Compatibility redirects (3)**
 
