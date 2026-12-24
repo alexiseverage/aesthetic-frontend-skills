@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 452
+- Full entries: 462
 - Redirect entries: 3
 - Families: 8
 
@@ -54,6 +54,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 
 | Slug | Label | Aliases |
 | --- | --- | --- |
+| `30-day-free-trial` | 30 Day Free Trial | AIM progz, AOL progs, AOL faders, AOL punter skins, AOL warez tags |
 | `8-bit-pixel` | 8-Bit / Pixel Aesthetic | pixel art, 8-bit, CGA aesthetic, pixel aesthetic |
 | `88x31-badge-webring` | 88×31 Badge & Webring Culture | 88x31 button, web badge, webring, 88x31 badge |
 | `ai-slop-synthetic-corporate-art` | AI Slop / Synthetic Corporate Art | AI slop, synthetic corporate art, AI-generated corporate illustration |
@@ -394,6 +395,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `fata-morgana-horizons` | Fata Morgana Horizons | Fata Morgana mirages, Superior mirage horizon studies |
 | `guilloche-security-printing` | Guilloché Security Printing | Guilloche security printing, Security-print guilloché, Banknote guilloché |
 | `high-performance-hmi` | High-performance HMI | HP HMI, High Performance SCADA, high-performance SCADA graphics, process-operator graphics, operator-centered industrial UI |
+| `instant-film-camera-faces` | Instant Film Camera Faces | Instant camera design, Instant film camera controls |
 | `interstellar-message-diagrams` | Interstellar Message Diagrams | Interstellar pictograms, Extraterrestrial message graphics |
 | `logic-waveform-viewers` | Logic Waveform Viewers | Digital timing waveform viewers |
 | `makeup-face-chart-studio` | Makeup Face-Chart Studio | makeup planning sheets, facechart studio |
@@ -404,7 +406,10 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `neuroanatomical-ink-drawing` | Neuroanatomical Ink Drawing | Neurohistological ink studies, Neural ink illustration, Neural ink drawing, Cajal-school neural drawing |
 | `nps-unigrid` | NPS Unigrid | National Park Service Unigrid, NPS Unigrid brochures, National Park Service Unigrid system |
 | `painted-ski-trail-cartography` | Painted Ski Trail Cartography | painted piste maps, winter resort panorama maps |
+| `pharmaceutical-cartons` | Pharmaceutical Cartons | Medicine box design, Drug carton graphics |
+| `planetary-nebula-imaging` | Planetary Nebula Imaging | Planetary nebula photography, Planetary nebula composites |
 | `polarized-crystal-photomicrography` | Polarized Crystal Photomicrography | Polarized-light crystal photography, Crystal interference photomicrography, Polarised crystal photomicrography, Birefringent crystal photography |
+| `portable-transistor-radios` | Portable Transistor Radios | Pocket transistor radio, Transistor radio dials |
 | `prescription-label-clarity` | Prescription Label Clarity | ClearRx style, prescription label design, medication label clarity |
 | `railroad-syntax-diagrams` | Railroad Syntax Diagrams | Syntax railroad diagrams |
 | `rpn-stack-calculators` | RPN Stack Calculators | Visible-stack postfix calculators |
@@ -415,9 +420,11 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `spooky-science-lab` | Spooky Science Lab | Halloween science lab, spooky STEM |
 | `sports-scorebug` | Sports Scorebug | score bug, broadcast score overlay, sports broadcast graphics |
 | `studded-brick-building-guides` | Studded Brick Building Guides | LEGO building instructions, Interlocking brick manuals, Stud-and-tube instruction diagrams |
+| `tablet-blister-packs` | Tablet Blister Packs | Blister foil, Pharmacy blister cards |
 | `teletext` | Teletext | Broadcast teletext, Teletext design, Ceefax-style teletext |
 | `three-way-merge-editors` | Three-Way Merge Editors | Three-way file merge views |
 | `vlsi-mask-layout-editors` | VLSI Mask Layout Editors | Integrated circuit mask layout editors |
+| `volumetric-glassware` | Volumetric Glassware | Graduated cylinders, Volumetric flasks |
 | `winter-solstice-alignment-diagrams` | Winter Solstice Alignment Diagrams | Midwinter sun alignment diagrams, Solstice passage diagrams |
 | `wireframe-modeling-workbench` | Wireframe Modeling Workbench | 3D modeling workbench aesthetic, mesh editor interface aesthetic, wireframe modeling UI |
 | `zebra-stripe-identification` | Zebra Stripe Identification | Zebra flank matching, Zebra photo-identification |
@@ -453,6 +460,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `fruit-crate-label-graphics` | Fruit Crate Label Graphics | Fruit box label graphics, Citrus crate label graphics |
 | `ghanaian-mobile-cinema-posters` | Ghanaian Mobile-Cinema Posters | Ghanaian hand-painted film posters, Ghanaian movie posters, Ghana painted cinema posters |
 | `global-village-coffeehouse` | Global Village Coffeehouse | GVC, Millennium Global Village, Millennium-Era Urbane-Sophistication World Vibes |
+| `graphic-plastic-watches` | Graphic Plastic Watches | Swatch watch design, Graphic watch straps |
 | `groovival` | Groovival | — |
 | `guochao` | Guochao | China-chic, guochao branding, guochao packaging, 国潮, Chinese heritage revival branding |
 | `halloween-store-vernacular` | Halloween Store Vernacular | seasonal Halloween retail, costume-store packaging |
@@ -460,9 +468,11 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `harvest-market-chalkboard` | Harvest Market Chalkboard | farm market chalkboard, harvest chalk menu |
 | `haunted-dark-ride` | Haunted Dark Ride | haunted-house ride, dark ride horror |
 | `heritage-motorsport-livery` | Heritage Motorsport Livery | Classic racing livery, Vintage motorsport graphics, Historic race-car liveries |
+| `hot-rod-flame-jobs` | Hot Rod Flame Jobs | Kustom flames, Painted hot rod flames, Flame pinstriping |
 | `hotel-luggage-labels` | Hotel Luggage Labels | Vintage hotel luggage labels, Hotel baggage labels |
 | `infomercial-offer-screens` | Infomercial Offer Screens | Direct-response TV offer graphics, DRTV offer screens |
 | `japanese-matchbox-label-graphics` | Japanese Matchbox Label Graphics | Japanese match labels, Raberu matchbox graphics |
+| `jukebox-title-strips` | Jukebox Title Strips | Jukebox selector, Wallbox title cards |
 | `konbini-utility` | Konbini Utility | Japanese convenience store utility, konbini design, convenience retail packaging utility |
 | `letterpress-auction-broadsides` | Letterpress Auction Broadsides | Public vendue bills |
 | `linen-motor-court-postcards` | Linen Motor-Court Postcards | Linen motel postcards |
