@@ -54,6 +54,12 @@ Use the narrow lip of the Gillian Conroy bezel to frame a mount choice. Keep the
 
 **Proposed adaptation**: Give the visitor independent choices of border and drop. Reflect both in a written workshop ticket. A collection filter could use the same cut-corner aperture to isolate inclusions at a shared magnification.
 
+## Image-Making / Art Direction
+
+**Source observation**: Sameer Din Faqir’s GIA photomicrograph shows a dark fernlike trace in a partially filled fissure. The fine branches disappear into a translucent green veil. The image does not establish what caused a similar mark in another stone.
+
+**Proposed adaptation**: Place just one branching patch below a polished step. Let it fade at uneven depths and repeat a fragment through a neighboring facet. Run a sharp reflection across both. For a setting comparison, echo the cut corners in a gold lip with a dark inner wall. Keep the inclusion visible in the same place when the buyer changes the surround. Separate the glint on the rim from the quieter gold reflected inside it. A pearl can carry a much softer version of the same light.
+
 ## CSS Translation
 
 Use stacked clipped contours with 14% corner cuts, a #06362b base and #eac47a highlights. Keep the rectangular keyboard outline outside the clipped element.

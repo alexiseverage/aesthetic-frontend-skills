@@ -54,6 +54,12 @@ In a field key, attach a selection to one node and carry its exact leaf outline 
 
 **Proposed adaptation**: Let the visitor compare the leaf and then identify the bloom from the crown. For a grower’s journal, mark dated observations at successive nodes and collect the flowers from one spur together.
 
+## Image-Making / Art Direction
+
+**Source observation**: In vodolej’s Hoya carnosa photograph, a bare runner arches between two groups of glossy leaves. One cluster turns far enough to expose the spokes behind the flowers.
+
+**Proposed adaptation**: Draw the runner first and let its weight change at a node. Turn several flowers sideways, keep a gap down to the hub and give each raised crown a pin of hard light. In a field guide, let the reader move from the entire branch to the crown without losing the current specimen. Leave a stretch of bare vine between consecutive annotations. Choose the phone crop around the junction of stalk and vine. A wall of perfect stars can conceal how the plant hangs.
+
 ## CSS Translation
 
 Try #193e2b on #fcf6df. Draw curved stems in SVG with tapering tips, mirror a leaf across its midrib and vary the angle of each flower. Use a solid berry ring around the selected label.

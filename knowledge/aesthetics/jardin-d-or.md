@@ -4,7 +4,7 @@ label: Jardin d’Or
 first_researched: "2026-12-25"
 last_updated: "2026-12-25"
 source: "ebay.com, gemmantia.com, etsy.com, pe.ebay.com and others"
-image_count: 30
+image_count: 31
 evidence_level: standard
 new_aesthetic: false
 authoring_format: 1
@@ -18,6 +18,8 @@ aliases: ["Emeralds", "emerald jewelry", "emerald jardin"]
 The bezel in `v3b3` repeats the stone’s clipped corners, while the web inside `v3a1` ignores them. A curved surface such as `v3f1` keeps the internal contrast without a rectilinear cut.
 
 The catalog name is an editorial description of Emeralds. It makes no claim to historical naming.
+
+The comparison in `detail-4` suggests a useful direction for the artwork. Separate the glint on the rim from the quieter gold reflected inside it. A pearl can carry a much softer version of the same light.
 
 ## Work and Claim Record (v1)
 
@@ -201,13 +203,20 @@ The catalog name is an editorial description of Emeralds. It makes no claim to h
 - **Inspected view:** `v3f13` · Still. 567x556. Complete composition and native central detail. 2026-12-25. [Publication](https://www.gems-plus.com/gemmes/emeraude-trapiche.php) · [Media](https://www.gems-plus.com/photos/E/EMET020517D_1.jpg)
 - **Handling:** Analysis and links only. Display, cropping and reuse rights unconfirmed.
 
+### Dendritic Patterns in Emerald, figure 8
+
+- **Work ID:** `jardin-d-or-detail`. Sameer Din Faqir, GIA. Digital reproduction, original date unverified.
+- **Inspected view:** `detail-4` · Still. 636x358. Complete frame, 2026-12-25. [Publication](https://www.gia.edu/gems-gemology/spring-2025-microworld-dendritic-patterns-in-emerald) · [Media](https://www.gia.edu/dam/migrated-assets/images/SP25-MW-Fig8-330108-636px.jpg)
+- **Handling:** Transient analysis only. Link to the publisher. No permission assumed for reproduction, cropping or redistribution.
+
 ### Claims
 
 | ID and basis | Claim, source and scope | Confidence and limit |
 |---|---|---|
-| `relationship` · Observed | The bezel in `v3b3` repeats the stone’s clipped corners, while the web inside `v3a1` ignores them. | High for the compositions identified. A curved surface such as `v3f1` keeps the internal contrast without a rectilinear cut.. |
+| `relationship` · Observed | The bezel in `v3b3` repeats the stone’s clipped corners, while the web inside `v3a1` ignores them. | High for the compositions identified. A curved surface such as `v3f1` keeps the internal contrast without a rectilinear cut. |
 | `boundary` · Inferred | From `v3b11` `v3a3` `v3b4` and `v3b3` `v3f10` `v3d5` we infer the following. Persistent body color, a visible interior below the polish and an enclosing edge precise enough to measure against it. | Strong as a design distinction within this selection. See the exception above. |
 | `adaptation` · Proposed | Give the visitor independent choices of border and drop. Reflect both in a written workshop ticket. A collection filter could use the same cut-corner aperture to isolate inclusions at a shared magnification. | Test the following brief by keyboard and at phone width. Use the narrow lip of the Gillian Conroy bezel to frame a mount choice. Keep the center fixed while changing the edge. On a narrow display place the chosen setting and its name together directly under the piece. |
+| `detail` · Observed | In `detail-4` — A black branching spray thins to fine dots against a bright green window. Below it a line of pale parallel needles ends abruptly against a dark diagonal. | High for this view alongside `v3a1`. The still establishes neither frequency nor timing. |
 
 ## Dimension Synthesis
 
@@ -223,7 +232,7 @@ The catalog name is an editorial description of Emeralds. It makes no claim to h
 
 ## Direct Media Audit
 
-30 still works across 27 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
+31 still works across 27 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
 
 ## Image Descriptions
 
@@ -258,6 +267,8 @@ The catalog name is an editorial description of Emeralds. It makes no claim to h
 - `v3f10` Thin radial walls meet at a small pale center under a circular reflection.
 - `v3f13` Dark fuzzy spokes show through a mint oval with a thin crescent highlight.
 
+- `detail-4` A black branching spray thins to fine dots against a bright green window. Below it a line of pale parallel needles ends abruptly against a dark diagonal.
+
 ## Analysis
 
 [GIA on green](https://www.gia.edu/seeing-green) connects prism shape and cutting choices. Its [description](https://www.gia.edu/emerald-description) locates emerald within beryl and its [overview](https://www.gia.edu/emerald) qualifies color boundaries. The cut can be used for other materials. Market attributions, treatment, date and origin cannot be authenticated here.
@@ -271,3 +282,5 @@ Brilliant Meridian distributes dark and white returns across a clear face. Here 
 ## Research Updates
 
 - 2026-12-25: Established the first comparison set for Jardin d’Or. Avoid inferring geographic origin from color. Keep attribution with historical carvings. Invent the mount and leave borrowed emblems out of it.
+
+- 2026-12-25: Compared `v3a1` with Dendritic Patterns in Emerald, figure 8 (`detail-4`). Added one still to the initial 30 works. The framing advice is a design proposal. Earlier movement evidence is unchanged.

@@ -54,6 +54,12 @@ In a cut viewer keep the outer measure still while changing the pattern inside. 
 
 **Proposed adaptation**: Echo each outline in its selector. Let the reader move the lamp and compare returns at the same setting. For a size guide, register silhouettes over the same millimeter rule instead.
 
+## Image-Making / Art Direction
+
+**Source observation**: In the Commons photograph Diamond displaying arrows, a sliver of light separates each broad arrowhead from the dark shaft beneath. Even the palest sectors contain smaller triangular returns.
+
+**Proposed adaptation**: Draw the gaps as carefully as the rays. Break a white return into a cool plane, a dark seam and one spectral edge. Use the same joint in the small cut diagrams. When the reader moves the lamp, exchange bright and dark planes inside a fixed girdle. A magnified view should reveal smaller reflections inside the large ones. Give the adjacent scale a single precise alignment mark. Reserve the widest band of color for light spilling beyond the stone.
+
 ## CSS Translation
 
 Try #0b172a on #f4f8ff with fine platinum rules. Use shared polygon vertices and a small number of split spectral edges. Keep control text off the reflections.

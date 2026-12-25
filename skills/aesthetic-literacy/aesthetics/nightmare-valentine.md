@@ -54,6 +54,12 @@ For an advice column let the answer cut across the edge of the letter and raise 
 
 **Proposed adaptation**: Mark one answer with an ink strike and repeat the chosen words in the verdict. In a late-night programme guide, attach the strike to the next screening and let the staircase show how far past midnight it runs.
 
+## Image-Making / Art Direction
+
+**Source observation**: Gematsu’s tower view 008 puts luminous treads over a void and a miniature elevation in the margin. In the suspended question, two answers hang at different heights.
+
+**Proposed adaptation**: Make the reader feel the drop twice. Crop a runaway stair behind the reply and set a tiny flock along a falling line of issue numbers. Interrupt the compressed title with a handwritten salutation. On selection reverse the ink on one ledge and let the next landing drift into view behind the stationary words. Keep the selected phrase visible when the reply changes. Let fleece catch the light against a black drop. Place the largest sheep close enough to interrupt a stair and shrink the rest almost to punctuation.
+
 ## CSS Translation
 
 Overlay a skewed pseudo-element on #160f18, alternate #ff418f and #fff4e7 backings and offset a sharp shadow by 5px. Keep focus outside the clipped ink.
