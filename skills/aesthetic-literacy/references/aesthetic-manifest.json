@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 462,
+  "fullEntryCount": 464,
   "redirectCount": 3,
   "familyCount": 8,
   "entries": [
@@ -1255,6 +1255,16 @@
         "Death Metal Demo Graphics",
         "Black Metal Tape Trading",
         "Extreme Metal Tape Trading"
+      ]
+    },
+    {
+      "slug": "death-note",
+      "label": "Death Note",
+      "family": "emerging-hybrid",
+      "status": "canonical",
+      "aliases": [
+        "Death Note gothic",
+        "Death Note notebook aesthetic"
       ]
     },
     {
@@ -3249,6 +3259,31 @@
       "aliases": [
         "Pennsylvania German illuminated document art",
         "Pennsylvania German Fraktur manuscripts"
+      ]
+    },
+    {
+      "slug": "persona",
+      "label": "Persona",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Persona JRPG",
+        "Persona series UI",
+        "Persona menus"
+      ],
+      "variants": [
+        {
+          "name": "Persona 3 Reload",
+          "emphasis": "A cool submerged field, sweeping blue silhouettes and a sharp contrasting slice through the current word."
+        },
+        {
+          "name": "Persona 4 Golden",
+          "emphasis": "Yellow broadcast rings, offset color bands and a black selection strip that breaks a round frame."
+        },
+        {
+          "name": "Persona 5 Royal",
+          "emphasis": "Red and black cutouts, uneven white lettering, comic panel interruptions and emphatic impact marks."
+        }
       ]
     },
     {
