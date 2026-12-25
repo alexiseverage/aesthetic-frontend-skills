@@ -4,7 +4,7 @@ label: Nightmare Valentine
 first_researched: "2026-12-25"
 last_updated: "2026-12-25"
 source: "kotsukotsutrophycomp.blog.jp, playstation.com, inside-games.jp, famitsu.com, play.asia and others"
-image_count: 33
+image_count: 34
 evidence_level: standard
 new_aesthetic: false
 authoring_format: 1
@@ -18,6 +18,8 @@ aliases: ["Catherine: Full Body", "Catherine Full Body UI", "romantic nightmare 
 The suspended answers in `v0a1` and the pink landing reply in `v0f6` make a choice feel exposed. The restraint of the booth in `v0f1` is as important as the spectacle of `v6a5`.
 
 The catalog name is an editorial description of Catherine: Full Body. It makes no claim to historical naming.
+
+The comparison in `detail-1` suggests a useful direction for the artwork. Let fleece catch the light against a black drop. Place the largest sheep close enough to interrupt a stair and shrink the rest almost to punctuation.
 
 ## Work and Claim Record (v1)
 
@@ -219,6 +221,12 @@ The catalog name is an editorial description of Catherine: Full Body. It makes n
 - **Inspected view:** `vc3` · Playable. 640x332. Silent GIF sampled at 0 ms, 1410 ms, 2820 ms, 4230 ms. 2026-12-25. [Publication](https://www.inverse.com/article/18659-competitive-catherine-guide-video-game) · [Media](https://imgix.bustle.com/inverse/88/af/3c/c7/b235/456c/a55e/7f5b9aa75e21/c3gif.gif)
 - **Handling:** Analysis and links only. Display, cropping and reuse rights unconfirmed.
 
+### Catherine Full Body, tower view 008
+
+- **Work ID:** `nightmare-valentine-detail`. ATLUS via Gematsu. Digital reproduction, original date unverified.
+- **Inspected view:** `detail-1` · Still. 1920x1080. Complete frame, 2026-12-25. [Publication](https://www.gematsu.com/2017/12/catherine-full-body-first-details-screenshots) · [Media](https://www.gematsu.com/wp-content/uploads/2017/12/zp-94774_Catherine-Full-Body_2017_12-27-17_008.jpg)
+- **Handling:** Transient analysis only. Link to the publisher. No permission assumed for reproduction, cropping or redistribution.
+
 ### Claims
 
 | ID and basis | Claim, source and scope | Confidence and limit |
@@ -227,6 +235,7 @@ The catalog name is an editorial description of Catherine: Full Body. It makes n
 | `boundary` · Inferred | From `v6a1` `v0e2` `v0f11` and `v6a3` `v0c4` `v0f3` we infer the following. An intimate dilemma, an abrasive typographic reply and a sense of dangerous vertical distance. | Strong as a design distinction within this selection. See the exception above. |
 | `movement` · Observed · Timed | The obstacle field changes under fixed corner markings in `vc4` and `vc3`. Those competitive clips give no timing for an editorial transition. | Moderate for visible changes at the sample times. Input behavior remains unknown. |
 | `adaptation` · Proposed | Mark one answer with an ink strike and repeat the chosen words in the verdict. In a late-night programme guide, attach the strike to the next screening and let the staircase show how far past midnight it runs. | Test the following brief by keyboard and at phone width. For an advice column let the answer cut across the edge of the letter and raise the next question by a step. On a narrow screen put the ledge over the letter. Keep both choices in reading order even when the stair reverses. |
+| `detail` · Observed | In `detail-1` — Two ranks of spike wheels bracket a staircase. Lit treads project into a dark gap. A pale vertical map keeps the full height visible beside the cropped ascent. | High for this view alongside `v0a1`. The still establishes neither frequency nor timing. |
 
 ## Dimension Synthesis
 
@@ -242,7 +251,7 @@ The catalog name is an editorial description of Catherine: Full Body. It makes n
 
 ## Direct Media Audit
 
-30 still works, plus three silent loops sampled at the offsets above across 24 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
+31 still works, plus three silent loops sampled at the offsets above across 25 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
 
 ## Image Descriptions
 
@@ -280,6 +289,8 @@ The catalog name is an editorial description of Catherine: Full Body. It makes n
 - `vc2` Two sides of a gap shift under a burst of white sparks, leaving a stepped path at the left.
 - `vc3` A dark column opens onto a lit landing. Red planes replace the white ones on the left.
 
+- `detail-1` Two ranks of spike wheels bracket a staircase. Lit treads project into a dark gap. A pale vertical map keeps the full height visible beside the cropped ascent.
+
 ## Analysis
 
 [Gematsu](https://www.gematsu.com/2018/09/catherine-full-body-details-story-puzzle-action-and-three-catherines) describes the dream ascent. [Pokde](https://pokde.net/review/catherine-full-body-review) situates choices in the bar and [RPGFan](https://www.rpgfan.com/review/catherine-full-body/) sets out the relationship stakes. Classic and promotional material supply comparisons across editions. Many publishers document a single studio’s work.
@@ -293,3 +304,5 @@ Persona turns a command into a heroic gesture. This reply exposes a doubt and pu
 ## Research Updates
 
 - 2026-12-25: Established the first comparison set for Nightmare Valentine. Credit ATLUS as inspiration. Invent the correspondence, animals and lettering. Avoid copied dialogue, characters, marks and coercive disclosure.
+
+- 2026-12-25: Compared `v0a1` with Catherine Full Body, tower view 008 (`detail-1`). Added one still to the initial 33 works. The framing advice is a design proposal. Earlier movement evidence is unchanged.

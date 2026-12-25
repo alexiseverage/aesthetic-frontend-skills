@@ -54,6 +54,12 @@ For a transfer proof, keep the editable name and the proof synchronized through 
 
 **Proposed adaptation**: Preserve a continuous underprint below the changing flecks. In an invitation editor carry the same mix into the chosen date numeral and keep the address in plain ink.
 
+## Image-Making / Art Direction
+
+**Source observation**: The Zinnia jar has several adjoining plates lit together. Deep purple gaps and thin edge views survive even in the pink flare.
+
+**Proposed adaptation**: Build a field at three scales. Start with dust, overlap a few broad plates and let a handful catch a sharp point of light. Keep the same particles under the pointer as it moves. Change which ones light up and carry those highlights into the chosen sample. Run the proof with a long name and a descending loop before adding a metal keyline. Use a bright lower bevel to join a broken run of reflections. Leave a hairline of the backing visible between that bevel and the cast shadow.
+
 ## CSS Translation
 
 Use a repeating high-resolution chip map clipped to text with a solid #fbc4f0 fallback on #270927. Mask a second grain layer with a narrow radial light. Disable automatic sweeps.

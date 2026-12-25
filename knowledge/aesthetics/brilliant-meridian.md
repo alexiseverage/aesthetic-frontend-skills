@@ -4,7 +4,7 @@ label: Brilliant Meridian
 first_researched: "2026-12-25"
 last_updated: "2026-12-25"
 source: "shimansky.com, rafjewels.com, jannpaul.com, diamondsbyrothschild.com, statestjewelers.com, ivyandrose.com and others"
-image_count: 33
+image_count: 34
 evidence_level: standard
 new_aesthetic: false
 authoring_format: 1
@@ -18,6 +18,8 @@ aliases: ["Diamonds", "diamond brilliance", "diamond facets"]
 Dark arrows divide the pale face in `v2a2`. The fan stretches sideways in `v2b2`, while `v2c9` opens a large center in a rounded square. Perfect radial repetition belongs to one useful cut family.
 
 The catalog name is an editorial description of Diamonds. It makes no claim to historical naming.
+
+The comparison in `detail-3` suggests a useful direction for the artwork. Give the adjacent scale a single precise alignment mark. Reserve the widest band of color for light spilling beyond the stone.
 
 ## Work and Claim Record (v1)
 
@@ -219,6 +221,12 @@ The catalog name is an editorial description of Diamonds. It makes no claim to h
 - **Inspected view:** `vz1` · Playable. 480x480. Silent GIF sampled at 0 ms, 2500 ms, 5000 ms, 7500 ms. 2026-12-25. [Publication](https://thewavvault.com/zh/products/diamond) · [Media](https://thewavvault.com/cdn/shop/files/Optimized_DIAMOND.gif?v=1701064574)
 - **Handling:** Analysis and links only. Display, cropping and reuse rights unconfirmed.
 
+### Diamond displaying arrows, 509861FDFD
+
+- **Work ID:** `brilliant-meridian-detail`. Wikimedia Commons, photographer unconfirmed. Digital reproduction, original date unverified.
+- **Inspected view:** `detail-3` · Still. 1584x1584. Complete frame, 2026-12-25. [Publication](https://commons.wikimedia.org/wiki/File:Diamond_displaying_%22arrows%22_-_509861FDFD.jpg) · [Media](https://upload.wikimedia.org/wikipedia/commons/d/d6/Diamond_displaying_%22arrows%22_-_509861FDFD.jpg)
+- **Handling:** Transient analysis only. Link to the publisher. No permission assumed for reproduction, cropping or redistribution.
+
 ### Claims
 
 | ID and basis | Claim, source and scope | Confidence and limit |
@@ -227,6 +235,7 @@ The catalog name is an editorial description of Diamonds. It makes no claim to h
 | `boundary` · Inferred | From `v2f1` `v2f4` `v2a3` and `v2b2` `v2c1` `v2a5` we infer the following. A registered axis, alternating planes, restrained spectral fire and exact correspondence between silhouette and label. | Strong as a design distinction within this selection. See the exception above. |
 | `movement` · Observed · Timed | The basket briefly hides the stone in `vvd1`. The outline stays put as wedges change value in `vz1`. These are presentation effects, with no calibrated optical response. | Moderate for visible changes at the sample times. Input behavior remains unknown. |
 | `adaptation` · Proposed | Echo each outline in its selector. Let the reader move the lamp and compare returns at the same setting. For a size guide, register silhouettes over the same millimeter rule instead. | Test the following brief by keyboard and at phone width. In a cut viewer keep the outer measure still while changing the pattern inside. On a phone move the key below the stone. If the apparent center jumps with each choice, the viewer cannot isolate the effect of the cut. |
+| `detail` · Observed | In `detail-3` — Eight dark shafts surround a pale star. Each outer arrowhead stops at a small pale joint before the shaft. Faint straw edges sit inside a largely silver face. | High for this view alongside `v2a2`. The still establishes neither frequency nor timing. |
 
 ## Dimension Synthesis
 
@@ -242,7 +251,7 @@ The catalog name is an editorial description of Diamonds. It makes no claim to h
 
 ## Direct Media Audit
 
-30 still works, plus three silent loops sampled at the offsets above across 29 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
+31 still works, plus three silent loops sampled at the offsets above across 30 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
 
 ## Image Descriptions
 
@@ -280,6 +289,8 @@ The catalog name is an editorial description of Diamonds. It makes no claim to h
 - `vvd2` The oval moves from right to left in profile and back while the band catches short white glints.
 - `vz1` A stationary side outline holds alternating dark wedges and a bright wash across the upper half.
 
+- `detail-3` Eight dark shafts surround a pale star. Each outer arrowhead stops at a small pale joint before the shaft. Faint straw edges sit inside a largely silver face.
+
 ## Analysis
 
 [GIA’s cut guide](https://4cs.gia.edu/en-us/diamond-cut/) separates brightness, fire and scintillation. Its [interactive account](https://4cs.gia.edu/interactive-4cs/cut/index.html) relates facets to light. The [research discussion](https://www.gia.edu/gia-news-research/gia-researchers-evaluate-light-performance-diamond-cut) cautions against assuming a single vocabulary. Sales images and diagrams can exaggerate contrast. The sample establishes graphic conventions alone.
@@ -293,3 +304,5 @@ Polarized Crystal Photomicrography can fill whole regions with interference colo
 ## Research Updates
 
 - 2026-12-25: Established the first comparison set for Brilliant Meridian. Describe artistic studies as illustrations. Avoid grading, value or provenance claims based on a simulated optical effect.
+
+- 2026-12-25: Compared `v2a2` with Diamond displaying arrows, 509861FDFD (`detail-3`). Added one still to the initial 33 works. The framing advice is a design proposal. Earlier movement evidence is unchanged.

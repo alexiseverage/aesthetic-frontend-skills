@@ -4,7 +4,7 @@ label: Disco Dust
 first_researched: "2026-12-25"
 last_updated: "2026-12-25"
 source: "glitterplanetuk.com, jelliwinkcosmetics.com, allthatglitterslab.com, counterculturediy.com, scentify.co.uk, hopefullycreated.com and others"
-image_count: 33
+image_count: 34
 evidence_level: standard
 new_aesthetic: false
 authoring_format: 1
@@ -18,6 +18,8 @@ aliases: ["Glitter", "glitter lettering", "glitter graphics"]
 The jar lip in `v1a1` separates a scatter from a dense bed. The same scales survive inside the ruby strokes of `v1f1`. Fine flash tips in `v1c1` lose the obvious hexagons while keeping isolated hot spots.
 
 The catalog name is an editorial description of Glitter. It makes no claim to historical naming.
+
+The comparison in `detail-2` suggests a useful direction for the artwork. Use a bright lower bevel to join a broken run of reflections. Leave a hairline of the backing visible between that bevel and the cast shadow.
 
 ## Work and Claim Record (v1)
 
@@ -219,6 +221,12 @@ The catalog name is an editorial description of Glitter. It makes no claim to hi
 - **Inspected view:** `vvc2` · Playable. 400x400. Silent GIF sampled at 0 ms, 100 ms, 200 ms. 2026-12-25. [Publication](https://www.icegif.com/glitter-14/) · [Media](https://www.icegif.com/wp-content/uploads/2022/06/icegif-128.gif)
 - **Handling:** Analysis and links only. Display, cropping and reuse rights unconfirmed.
 
+### Zinnia macro glitter
+
+- **Work ID:** `disco-dust-detail`. Unicorn Snot. Digital reproduction, original date unverified.
+- **Inspected view:** `detail-2` · Still. 1080x1080. Complete frame, 2026-12-25. [Publication](https://unicornsnot.com/products/macro-glitter-zinnia) · [Media](https://unicornsnot.com/cdn/shop/files/macro-glitter-zinnia-mguni60-287573.jpg?v=1752763775)
+- **Handling:** Transient analysis only. Link to the publisher. No permission assumed for reproduction, cropping or redistribution.
+
 ### Claims
 
 | ID and basis | Claim, source and scope | Confidence and limit |
@@ -227,6 +235,7 @@ The catalog name is an editorial description of Glitter. It makes no claim to hi
 | `boundary` · Inferred | From `v1a2` `v1a11` `v1e13` and `v1a13` `v1f13` `v1b2` we infer the following. A field of discrete reflective grains, selective glints and a clear boundary between loaded and bare areas. | Strong as a design distinction within this selection. See the exception above. |
 | `movement` · Observed · Timed | The swash holds while color changes in `vvb1`. Individual points change on a fixed ground in `vvc2` and `vvb6`. These short loops are evidence of separation, with no recommendation to repeat their flash rate. | Moderate for visible changes at the sample times. Input behavior remains unknown. |
 | `adaptation` · Proposed | Preserve a continuous underprint below the changing flecks. In an invitation editor carry the same mix into the chosen date numeral and keep the address in plain ink. | Test the following brief by keyboard and at phone width. For a transfer proof, keep the editable name and the proof synchronized through every color change. Fit to the longest stroke including the descender. If a narrow phone turns the counter into a solid patch, thin the outline before reducing type. |
+| `detail` · Observed | In `detail-2` — At the lower right of the jar a nearly white patch resolves into several separate pink plates. Dark gaps survive between them. The clear lip separates sharp grains from blurred ones outside. | High for this view alongside `v1a1`. The still establishes neither frequency nor timing. |
 
 ## Dimension Synthesis
 
@@ -242,7 +251,7 @@ The catalog name is an editorial description of Glitter. It makes no claim to hi
 
 ## Direct Media Audit
 
-30 still works, plus three silent loops sampled at the offsets above across 30 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
+31 still works, plus three silent loops sampled at the offsets above across 31 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
 
 ## Image Descriptions
 
@@ -280,6 +289,8 @@ The catalog name is an editorial description of Glitter. It makes no claim to hi
 - `vvb6` Small white crosses blink in place over pink bubble letters with an unbroken outline.
 - `vvc2` White specks change position across a fixed burgundy granular ground.
 
+- `detail-2` At the lower right of the jar a nearly white patch resolves into several separate pink plates. Dark gaps survive between them. The clear lip separates sharp grains from blurred ones outside.
+
 ## Analysis
 
 [Glitter Haven](https://glitterhaven.com.au/pages/cut-guide) distinguishes outline and particle size. [Brightex](https://brightex.com.pk/products/glitter-powder/) describes cut film. [Blackledge](https://archive.gfjc.fiu.edu/trace/docs/final/Blackledge_Glitter.pdf#page=7) discusses mixed particle color. Sales photography favors flash and saturation. A shiny flake alone cannot establish its composition.
@@ -293,3 +304,5 @@ Patterned Diffraction Foil carries a coordinated repeat across the sheet. Here a
 ## Research Updates
 
 - 2026-12-25: Established the first comparison set for Disco Dust. Distinguish a simulated finish from a product safety claim. Keep the light controllable and avoid rapid full-field flashes.
+
+- 2026-12-25: Compared `v1a1` with Zinnia macro glitter (`detail-2`). Added one still to the initial 33 works. The framing advice is a design proposal. Earlier movement evidence is unchanged.

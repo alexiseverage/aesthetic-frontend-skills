@@ -4,7 +4,7 @@ label: Waxflower Constellations
 first_researched: "2026-12-25"
 last_updated: "2026-12-25"
 source: "en.wikipedia.org, organicindiaseeds.com, organicseedshub.com, plantstudio.ae, hoyastoreaustralia.com.au and others"
-image_count: 30
+image_count: 31
 evidence_level: standard
 new_aesthetic: false
 authoring_format: 1
@@ -18,6 +18,8 @@ aliases: ["Hoya", "wax plant", "porcelain flower"]
 Compare the radiating stalks in `v4c10` with the hard little crowns above downy petals in `v4a3`. The needle foliage of `v4f2` resists a broad-leaf rule. The shared stalk and compact flower cluster still read together.
 
 The catalog name is an editorial description of Hoya. It makes no claim to historical naming.
+
+The comparison in `detail-5` suggests a useful direction for the artwork. Choose the phone crop around the junction of stalk and vine. A wall of perfect stars can conceal how the plant hangs.
 
 ## Work and Claim Record (v1)
 
@@ -201,6 +203,12 @@ The catalog name is an editorial description of Hoya. It makes no claim to histo
 - **Inspected view:** `v4f6` · Still. 600x600. Complete composition and native central detail. 2026-12-25. [Publication](https://mybageecha.com/products/hoya-australis-lisa-plant) · [Media](https://mybageecha.com/cdn/shop/files/Hoya_australis_Lisa_-3_600x600_crop_center.jpg?v=1750069033)
 - **Handling:** Analysis and links only. Display, cropping and reuse rights unconfirmed.
 
+### Wax plant, Hoya carnosa, 69731438
+
+- **Work ID:** `waxflower-constellations-detail`. vodolej via Adobe Stock and Iowa State University Extension. Digital reproduction, original date unverified.
+- **Inspected view:** `detail-5` · Still. 800x684. Complete frame, 2026-12-25. [Publication](https://yardandgarden.extension.iastate.edu/how-to/all-about-hoyas) · [Media](https://yardandgarden.extension.iastate.edu/files/inline-images/wax%20plant%20Hoya%20carnosa%20By%20vodolej%20AdobeStock_69731438.jpeg)
+- **Handling:** Transient analysis only. Link to the publisher. No permission assumed for reproduction, cropping or redistribution.
+
 ### Claims
 
 | ID and basis | Claim, source and scope | Confidence and limit |
@@ -208,6 +216,7 @@ The catalog name is an editorial description of Hoya. It makes no claim to histo
 | `relationship` · Observed | Compare the radiating stalks in `v4c10` with the hard little crowns above downy petals in `v4a3`. | High for the compositions identified. The needle foliage of `v4f2` resists a broad-leaf rule. |
 | `boundary` · Inferred | From `v4a4` `v4c13` `v4e11` and `v4e5` `v4c10` `v4b1` we infer the following. A weighted trailing line, repeated stems from a shared point and a change from matte outer flower to bright inner crown. | Strong as a design distinction within this selection. See the exception above. |
 | `adaptation` · Proposed | Let the visitor compare the leaf and then identify the bloom from the crown. For a grower’s journal, mark dated observations at successive nodes and collect the flowers from one spur together. | Test the following brief by keyboard and at phone width. In a field key, attach a selection to one node and carry its exact leaf outline into the specimen heading. Move the stalk behind the margin on phones. Keep every label clear of the bloom and its shadow. |
+| `detail` · Observed | In `detail-5` — Several slim runners loop across broad blades. Flower heads at different heights turn away from one another. Gaps in the low right cluster reveal pink spokes behind the stars. | High for this view alongside `v4a3`. The still establishes neither frequency nor timing. |
 
 ## Dimension Synthesis
 
@@ -223,7 +232,7 @@ The catalog name is an editorial description of Hoya. It makes no claim to histo
 
 ## Direct Media Audit
 
-30 still works across 24 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
+31 still works across 25 publication hosts. Count separately composed designs, specimens and plates once each, grouping alternate views and excluding unresolved matches. Compared source links, file hashes and visible arrangements. Hosts can share makers. Reproductions support relative color and shape. Exact production colors, techniques and typefaces remain open. No demonstration assets contribute to this count.
 
 ## Image Descriptions
 
@@ -258,6 +267,8 @@ The catalog name is an editorial description of Hoya. It makes no claim to histo
 - `v4f2` Thin green needles curve around a loose group of shallow milk white stars.
 - `v4f6` Strong side light divides a tight dome of ivory stars with raspberry eyes into light and shade.
 
+- `detail-5` Several slim runners loop across broad blades. Flower heads at different heights turn away from one another. Gaps in the low right cluster reveal pink spokes behind the stars.
+
 ## Analysis
 
 [NC State](https://plants.ces.ncsu.edu/plants/hoya-lacunosa/) describes the habit of lacunosa. [Penn State](https://extension.psu.edu/hoyas-as-houseplants) distinguishes houseplant forms and [UF/IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/hoya/) describes the trailing stems and flower clusters. These are cultivated views with a bias toward abundant blooms. Seller photos cannot verify cultivar identity.
@@ -271,3 +282,5 @@ Vectorbloom can extend a continuous graphic flourish across the page. Here each 
 ## Research Updates
 
 - 2026-12-25: Established the first comparison set for Waxflower Constellations. Keep species names tied to documented traits. Treat seller labels as leads and label stylized plates as illustrations.
+
+- 2026-12-25: Compared `v4a3` with Wax plant, Hoya carnosa, 69731438 (`detail-5`). Added one still to the initial 30 works. The framing advice is a design proposal. Earlier movement evidence is unchanged.
