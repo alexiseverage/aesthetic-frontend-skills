@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 464
+- Full entries: 470
 - Redirect entries: 3
 - Families: 8
 
@@ -47,6 +47,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `storybook-spooky-cute` | Storybook Spooky Cute | spooky cute, friendly Halloween storybook |
 | `vampire-goth` | Vampire Goth | Vamp goth, Vampire romantic goth |
 | `warm-minimalism` | Warm Minimalism / Quiet Luxury | quiet luxury, warm minimal, stealth wealth, silent luxury, clean girl aesthetic, calm interface |
+| `waxflower-constellations` | Waxflower Constellations | Hoya, wax plant, porcelain flower |
 | `whimsigothic` | Whimsigothic | Whimsigoth, Whimsical Mystical Gothic Celestial, Whimsy Goth |
 | `witchcore` | Witchcore | witch aesthetic, occult cottage, modern witch aesthetic |
 
@@ -107,6 +108,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `music-tracker-pattern-editors` | Music Tracker Pattern Editors | Module tracker pattern grids |
 | `myspace-chaos` | MySpace Chaos | MySpace aesthetic, profile customization era |
 | `napster-era-p2p-clients` | Napster-Era P2P Clients | early peer-to-peer client UI, Napster-era file-sharing interfaces |
+| `nightmare-valentine` | Nightmare Valentine | Catherine: Full Body, Catherine Full Body UI, romantic nightmare editorial |
 | `palm-os-monochrome` | Palm OS Monochrome | PalmPilot monochrome UI, Classic Palm OS monochrome interface |
 | `pastel-slideshow-activism` | Pastel Slideshow Activism | pastel Instagram explainers, pastel social-justice carousels |
 | `persona` | Persona | Persona JRPG, Persona series UI, Persona menus |
@@ -259,6 +261,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `balloon-twisting` | Balloon Twisting | Balloon modelling, Balloon sculpting |
 | `bobbin-lace-borders` | Bobbin Lace Borders | Bobbin lace edging, Pillow lace borders |
 | `brazilian-cordel-woodcut` | Brazilian Cordel Woodcut | Cordel woodcut, Xilogravura de cordel |
+| `brilliant-meridian` | Brilliant Meridian | Diamonds, diamond brilliance, diamond facets |
 | `british-postwar-textile-abstraction` | British Postwar Textile Abstraction | British postwar abstract textiles |
 | `carnival-ball-paper-ephemera` | Carnival Ball Paper Ephemera | New Orleans krewe ball invitations, Carnival tableau invitations and admit cards |
 | `carved-cinnabar-lacquer` | Carved Cinnabar Lacquer | Carved red lacquer, Tihong lacquer |
@@ -273,6 +276,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `daguerreotype-cases` | Cased Daguerreotypes | Daguerreotype cases, Cased daguerreian plates |
 | `dalarna-painted-cabinetry` | Dalarna Painted Cabinetry | Dalarna kurbits cupboards, Dalmåleri cupboard decoration |
 | `death-black-metal` | Death & Black Metal Tape Trading | Death Metal, Black Metal, Death Metal Demo Graphics, Black Metal Tape Trading, Extreme Metal Tape Trading |
+| `disco-dust` | Disco Dust | Glitter, glitter lettering, glitter graphics |
 | `dotwork-tattoo` | Dotwork Tattoo | dotwork tattoo graphics |
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |
 | `ebru` | Ebru | Turkish paper marbling, Turkish marbling, ebru art |
@@ -297,6 +301,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `jacquard-coverlets` | Figured American Coverlets | American figured and fancy coverlets |
 | `japanese-surimono` | Surimono Poetry Prints | Surimono, Privately printed poetry sheets |
 | `japanese-tattoo-composition` | Japanese Tattoo Composition | Japanese bodysuit composition, horimono composition, wabori composition |
+| `jardin-d-or` | Jardin d’Or | Emeralds, emerald jewelry, emerald jardin |
 | `jogakbo` | Jogakbo | jogak bo, 조각보, Korean patchwork wrapping cloth |
 | `kigumi-timber-joinery` | Kigumi Timber Joinery | Japanese interlocking timber joinery, Kigumi construction studies |
 | `klecksography-inkblot` | Klecksography / Inkblot Graphics | Klecksography, Folded inkblot graphics, Kleksographie, Klecksographie, Inkblot graphics |
@@ -452,6 +457,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `classroom-bulletin-board-halloween` | Classroom Bulletin Board Halloween | school Halloween bulletin board, classroom Halloween |
 | `claw-machine-cabinets` | Claw Machine Cabinets | Prize crane cabinets, Crane-game cabinet interfaces |
 | `convenience-store-backoffice` | Convenience-Store Back-Office Grid | c-store backoffice, convenience store operations dashboard, fuel retail backoffice |
+| `cornerstore-rx` | Cornerstore Rx | American Drugstore Retail, neighborhood pharmacy, drugstore circular |
 | `daria-suburban-satire` | Daria Suburban Satire | Daria, Lawndale deadpan, MTV Daria aesthetic |
 | `dia-de-los-muertos-calavera-graphics` | Dia de los Muertos Calavera Graphics | Day of the Dead graphics, calavera graphics |
 | `disco-sleeve-graphics` | Disco Sleeve Graphics | 1970s disco record sleeves, Disco album graphics |
