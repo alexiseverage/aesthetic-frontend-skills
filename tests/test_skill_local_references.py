@@ -240,7 +240,7 @@ def test_generator_writes_public_manifest_and_detects_stale_output(tmp_path):
     assert generated.returncode == 0, generated.stdout + generated.stderr
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     assert manifest["schemaVersion"] == 1
-    assert manifest["fullEntryCount"] == 462
+    assert manifest["fullEntryCount"] == 464
     assert manifest["redirectCount"] == 3
     assert manifest["familyCount"] == 8
     assert [entry["slug"] for entry in manifest["entries"]] == sorted(
