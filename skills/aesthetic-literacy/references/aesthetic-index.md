@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 462
+- Full entries: 464
 - Redirect entries: 3
 - Families: 8
 
@@ -109,6 +109,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `napster-era-p2p-clients` | Napster-Era P2P Clients | early peer-to-peer client UI, Napster-era file-sharing interfaces |
 | `palm-os-monochrome` | Palm OS Monochrome | PalmPilot monochrome UI, Classic Palm OS monochrome interface |
 | `pastel-slideshow-activism` | Pastel Slideshow Activism | pastel Instagram explainers, pastel social-justice carousels |
+| `persona` | Persona | Persona JRPG, Persona series UI, Persona menus |
 | `personal-homepage-builder` | Personal Homepage Builder / Site-Builder Wizard | site builder wizard, GeoCities PageBuilder, homepage builder UI, WYSIWYG web editor |
 | `probnaya` | PROBNAYA | — |
 | `psychonaut-vault-web` | Psychonaut Vault Web | psychedelic reference vault web, psychonaut archive web |
@@ -140,6 +141,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `claymorphism` | Claymorphism | clay UI, puffy design, soft 3D |
 | `corporate-memphis` | Corporate Memphis / Illustration Flat | Alegria, Big Tech Art Style |
 | `cybersigilism` | Cybersigilism | cyber sigilism, post-human tattoo, nu-tribal cyber tattoo |
+| `death-note` | Death Note | Death Note gothic, Death Note notebook aesthetic |
 | `glassmorphism` | Glassmorphism | — |
 | `gummy-jelly-design` | Gummy / Jelly Design | gummy aesthetic, jelly material design |
 | `hem-cipher` | Hem Cipher | Thuggalo, Thuggalo graphics, Thuggalo aesthetic |
@@ -541,6 +543,9 @@ These optional pilot assignments cover reviewed entries. For the full catalog, b
 | Variant | Parent slug | Emphasis |
 | --- | --- | --- |
 | Outrun | `synthwave` | Racing and night driving, with grid-road lines converging on a distant horizon and a stable foreground. |
+| Persona 3 Reload | `persona` | A cool submerged field, sweeping blue silhouettes and a sharp contrasting slice through the current word. |
+| Persona 4 Golden | `persona` | Yellow broadcast rings, offset color bands and a black selection strip that breaks a round frame. |
+| Persona 5 Royal | `persona` | Red and black cutouts, uneven white lettering, comic panel interruptions and emphatic impact marks. |
 
 ## Redirects / Superseded Entries
 
