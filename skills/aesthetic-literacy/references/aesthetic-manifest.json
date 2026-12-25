@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 464,
+  "fullEntryCount": 470,
   "redirectCount": 3,
   "familyCount": 8,
   "entries": [
@@ -605,6 +605,17 @@
       ]
     },
     {
+      "slug": "brilliant-meridian",
+      "label": "Brilliant Meridian",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Diamonds",
+        "diamond brilliance",
+        "diamond facets"
+      ]
+    },
+    {
       "slug": "british-postwar-textile-abstraction",
       "label": "British Postwar Textile Abstraction",
       "family": "material-print-craft",
@@ -1008,6 +1019,17 @@
       ]
     },
     {
+      "slug": "cornerstore-rx",
+      "label": "Cornerstore Rx",
+      "family": "vernacular-commercial",
+      "status": "canonical",
+      "aliases": [
+        "American Drugstore Retail",
+        "neighborhood pharmacy",
+        "drugstore circular"
+      ]
+    },
+    {
       "slug": "corporate-grunge",
       "label": "Corporate Grunge / Grunge™",
       "family": "historical-design-movements",
@@ -1378,6 +1400,17 @@
         "Midway-era fighting arenas",
         "Sega Genesis Mortal Kombat",
         "Mega Drive Mortal Kombat"
+      ]
+    },
+    {
+      "slug": "disco-dust",
+      "label": "Disco Dust",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Glitter",
+        "glitter lettering",
+        "glitter graphics"
       ]
     },
     {
@@ -2349,6 +2382,17 @@
       ]
     },
     {
+      "slug": "jardin-d-or",
+      "label": "Jardin d’Or",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Emeralds",
+        "emerald jewelry",
+        "emerald jardin"
+      ]
+    },
+    {
       "slug": "jogakbo",
       "label": "Jogakbo",
       "family": "material-print-craft",
@@ -3014,6 +3058,17 @@
         "1970s New York punk graphics",
         "CBGB-era band graphics",
         "New York club punk design"
+      ]
+    },
+    {
+      "slug": "nightmare-valentine",
+      "label": "Nightmare Valentine",
+      "family": "digital-internet-native",
+      "status": "canonical",
+      "aliases": [
+        "Catherine: Full Body",
+        "Catherine Full Body UI",
+        "romantic nightmare editorial"
       ]
     },
     {
@@ -4757,6 +4812,17 @@
       "aliases": [
         "Wax relief rubbings",
         "Wax-crayon texture transfer"
+      ]
+    },
+    {
+      "slug": "waxflower-constellations",
+      "label": "Waxflower Constellations",
+      "family": "contemporary-lifestyle",
+      "status": "canonical",
+      "aliases": [
+        "Hoya",
+        "wax plant",
+        "porcelain flower"
       ]
     },
     {
