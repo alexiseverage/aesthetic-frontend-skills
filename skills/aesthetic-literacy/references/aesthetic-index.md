@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 480
+- Full entries: 490
 - Redirect entries: 3
 - Families: 8
 
@@ -170,6 +170,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `art-nouveau` | Art Nouveau | Jugendstil, Stile Liberty, Modernisme, Modern Style |
 | `arts-and-crafts` | Arts and Crafts Movement | Arts & Crafts, William Morris style |
 | `atomic-age` | Atomic Age / Space Age | Googie, Space Age, Populuxe, Atomic Era, Doo-Wop |
+| `barbizon-school` | Barbizon School | École de Barbizon, School of Barbizon, Barbizon landscape painting |
 | `baroque-illusionistic-heaven-ceilings` | Baroque Illusionistic Heaven Ceilings | Baroque quadratura ceilings |
 | `bauhaus` | Bauhaus | Staatliches Bauhaus |
 | `beaux-arts` | Beaux-Arts | Beaux-Arts architecture, École des Beaux-Arts style, Academic classicism |
@@ -211,6 +212,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `mid-century-modern` | Mid-century Modern | MCM, Mid-Century, Midcentury Modern, Atomic Ranch |
 | `mingei` | Mingei | Mingei movement, Japanese folk craft movement |
 | `neo-geo` | Neo-Geo | Neo-Geometric Conceptualism, 1980s Neo-Geo |
+| `neo-impressionism` | Neo-Impressionism | Néo-impressionnisme, Pointillism, Neo-Impressionist division of color |
 | `new-objectivity` | New Objectivity / Neue Sachlichkeit | Neue Sachlichkeit, New Objectivity, Verism |
 | `new-wave-typography` | New Wave Typography / Swiss Punk | Swiss Punk, New Wave Design, Swiss New Wave, Weingart Style |
 | `new-york-punk` | New York Club Punk | 1970s New York punk graphics, CBGB-era band graphics, New York club punk design |
@@ -218,6 +220,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `orphism` | Orphism | Orphic Cubism |
 | `ospaaal-poster-design` | OSPAAAL Poster Design | OSPAAAL Posters, Tricontinental Solidarity Posters |
 | `pen-and-pixel` | Pen & Pixel / Bling Era Graphics | Pen and Pixel, bling era, No Limit aesthetic, Cash Money graphics, Southern rap album design |
+| `pictorialism` | Pictorialism | Pictorial photography, Photographic Pictorialism |
 | `pierrotcore` | Pierrotcore | pierrot core, pierrot aesthetic, harlequin, jestercore |
 | `piranesi-carceri` | Carceri Imaginary Prisons | Carceri d’invenzione, Piranesian prison etchings |
 | `plakatstil` | Plakatstil | German Poster Style, Sachplakat, Object Poster |
@@ -263,12 +266,14 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `anatomical-flap-atlases` | Anatomical Flap Atlases | Anatomical flap books, Anatomical fugitive sheets |
 | `autumn-field-guide-naturalism` | Autumn Field Guide Naturalism | fall field guide, naturalist autumn |
 | `balloon-twisting` | Balloon Twisting | Balloon modelling, Balloon sculpting |
+| `blackwork-ornament-prints` | Blackwork Ornament Prints | Blackwork engraving, Goldsmith blackwork prints, Schwarzornament |
 | `bobbin-lace-borders` | Bobbin Lace Borders | Bobbin lace edging, Pillow lace borders |
 | `brazilian-cordel-woodcut` | Brazilian Cordel Woodcut | Cordel woodcut, Xilogravura de cordel |
 | `brilliant-meridian` | Brilliant Meridian | Diamonds, diamond brilliance, diamond facets |
 | `british-postwar-textile-abstraction` | British Postwar Textile Abstraction | British postwar abstract textiles |
 | `carnival-ball-paper-ephemera` | Carnival Ball Paper Ephemera | New Orleans krewe ball invitations, Carnival tableau invitations and admit cards |
 | `carved-cinnabar-lacquer` | Carved Cinnabar Lacquer | Carved red lacquer, Tihong lacquer |
+| `chinese-rank-badges` | Chinese Rank Badges | Buzi, 補子, 补子, Mandarin squares, Chinese court rank insignia |
 | `christmas-wish-book-catalogs` | Christmas Wish Book Catalogs | Department store Christmas catalog design, Christmas wishbook editorial |
 | `cigarette-pack-modernism` | Cigarette Pack Modernism | Reduced cigarette-pack graphics, Geometric tobacco-pack graphics |
 | `cloisonne-enamel` | Cloisonné Enamel | Cloisonné enamelwork |
@@ -283,6 +288,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `disco-dust` | Disco Dust | Glitter, glitter lettering, glitter graphics |
 | `dotwork-tattoo` | Dotwork Tattoo | dotwork tattoo graphics |
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |
+| `dutch-delftware-tiles` | Dutch Delftware Tiles | Dutch painted tiles, Delft tiles, Delftse tegels |
 | `ebru` | Ebru | Turkish paper marbling, Turkish marbling, ebru art |
 | `edo-yokai-woodblock` | Edo Yōkai Woodblock | Edo supernatural woodblock, Edo yōkai prints |
 | `egyptian-broad-collars` | Egyptian Broad Collars | Wesekh collar, Usekh collar, Ancient Egyptian broad collar |
@@ -292,6 +298,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `ex-libris-bookplates` | Ex Libris Bookplates | Bookplates, Ex libris labels |
 | `fair-isle` | Fair Isle | Fair Isle Knitting, Fair Isle Colourwork |
 | `fairground-carnival-poster-art` | Fairground / Carnival Poster Art | circus broadside, showman poster, vintage carnival poster |
+| `favrile-glass` | Favrile Glass | Tiffany Favrile, Favrile art glass |
 | `figure-ground-tessellations` | Figure–Ground Tessellations | Figurative tessellations, Interlocking silhouette repeats |
 | `fine-line-tattoo` | Fine-Line Tattoo | fine line tattoo graphics |
 | `fluxus-editions` | Fluxus Editions | Fluxus multiples and editions |
@@ -311,10 +318,13 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `japanese-tattoo-composition` | Japanese Tattoo Composition | Japanese bodysuit composition, horimono composition, wabori composition |
 | `jardin-d-or` | Jardin d’Or | Emeralds, emerald jewelry, emerald jardin |
 | `jogakbo` | Jogakbo | jogak bo, 조각보, Korean patchwork wrapping cloth |
+| `kacho-e` | Kachō-e | Kachō-e prints, Kacho-e, 花鳥絵, Japanese bird and flower prints |
+| `katagami` | Katagami | 型紙, Japanese textile stencils, Ise katagami, 伊勢型紙 |
 | `kigumi-timber-joinery` | Kigumi Timber Joinery | Japanese interlocking timber joinery, Kigumi construction studies |
 | `klecksography-inkblot` | Klecksography / Inkblot Graphics | Klecksography, Folded inkblot graphics, Kleksographie, Klecksographie, Inkblot graphics |
 | `lava-flow-cartography` | Lava Flow Cartography | Volcanic flow map design, Lava extent atlas |
 | `mechanical-magic-lantern-slides` | Mechanical Magic Lantern Slides | Magic lantern movement slides, Chromatrope slide design |
+| `medieval-champleve` | Medieval Champlevé Enamel | Champlevé enamel, Medieval champleve, Émail champlevé |
 | `melodic-punk-label-sampler-packaging` | Melodic Punk Label-Sampler Packaging | Melodic punk label samplers |
 | `mezzotint` | Mezzotint | Manière noire, Schabkunst |
 | `millefiori-glass` | Millefiori Glass | Millefiori |

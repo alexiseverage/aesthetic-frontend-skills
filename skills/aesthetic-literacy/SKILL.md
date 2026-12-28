@@ -129,13 +129,13 @@ Skill-local references for installed users:
 | **Contemporary Lifestyle** | 30 | balletcore, cottagecore, dark-academia, warm-minimalism |
 | **Digital / Internet-Native** | 76 | desktop-publishing, early-internet, vaporwave, y2k |
 | **Emerging / Hybrid** | 21 | glassmorphism, neubrutalism, organic-digital, solarpunk |
-| **Historical Design Movements** | 88 | bauhaus, memphis, swiss-international |
-| **Material / Print Craft** | 106 | brazilian-cordel-woodcut, cyanotype, harm-reduction-zine, risograph |
+| **Historical Design Movements** | 91 | bauhaus, memphis, swiss-international |
+| **Material / Print Craft** | 113 | brazilian-cordel-woodcut, cyanotype, harm-reduction-zine, risograph |
 | **Speculative / Robotics** | 19 | cassette-futurism, cyberpunk, space-western, steampunk |
 | **Technical / Institutional** | 54 | airline-timetable-modernism, bloomberg-terminal-monochrome, high-performance-hmi, sports-scorebug |
 | **Vernacular / Commercial** | 86 | chicano-lowrider-art, konbini-utility, lotto |
 
-480 full entries across 8 families.
+490 full entries across 8 families.
 
 **Compatibility redirects (3)**
 
