@@ -17,7 +17,7 @@ new_aesthetic: false
 
 European ornament prints for metalworkers make a very small design legible through dark silhouettes and fine lines left light within them. A sheet can propose several fittings for the same object at their intended proportions.
 
-[Oval Case Decorated  with Schweifwerk in Two Variants, Surrounded by Smaller Motifs, Flowers and Two Birds Below (39.95.5)](https://www.metmuseum.org/art/collection/search/410770). Fine pale spirals cross a near solid egg shaped case between lighter flowers. A useful limit appears in [Small Motifs of Insects and Plants (42.86.4 (8))](https://www.metmuseum.org/art/collection/search/414271). Pale veins differentiate black wings on an open sheet.
+[Oval Case Decorated with Schweifwerk in Two Variants, Surrounded by Smaller Motifs, Flowers and Two Birds Below (39.95.5)](https://www.metmuseum.org/art/collection/search/410770). Fine pale spirals cross a near solid egg shaped case between lighter flowers. A useful limit appears in [Small Motifs of Insects and Plants (42.86.4 (8))](https://www.metmuseum.org/art/collection/search/414271). Pale veins differentiate black wings on an open sheet.
 
 ## Sources and context
 

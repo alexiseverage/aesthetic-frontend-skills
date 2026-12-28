@@ -54,7 +54,7 @@ In a short walk planner, let a choice of shaded intervals expose one pale stretc
 
 **Source observation**: [The Edge of the Woods at Monts-Girard, Fontainebleau Forest (96.27)](https://www.metmuseum.org/art/collection/search/437514). A faint track breaks the brown slope beside a coarse oak mass. Compare [Panoramic Landscape near the River Moselle (2003.40.1)](https://www.nga.gov/collection/art-object-page.127211.html). A wide plain opens beyond low rust brown scrub and a line of nearer roofs.
 
-**Proposed adaptation**: Pick “Window seat” from dark irregular banks and see the light stop at the chosen table..
+**Proposed adaptation**: Pick “Window seat” from dark irregular banks and see the light stop at the chosen table.
 
 ## CSS Translation
 

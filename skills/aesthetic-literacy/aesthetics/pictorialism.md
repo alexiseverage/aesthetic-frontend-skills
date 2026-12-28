@@ -54,7 +54,7 @@ In a reading archive, mark a passage by drawing one clear line of light out of a
 
 **Source observation**: [Morning (2010.76.14)](https://www.nga.gov/collection/art-object-page.150208.html). The distant valley fades behind a firm leaning pine. Compare [The Onion Field (2007.95.1)](https://www.nga.gov/collection/art-object-page.139501.html). Bright field tips hold detail below nearly continuous soft sky.
 
-**Proposed adaptation**: Mark “Chapter six” so one luminous line separates from a charcoal index and repeats on the pale mount..
+**Proposed adaptation**: Mark “Chapter six” so one luminous line separates from a charcoal index and repeats on the pale mount.
 
 ## CSS Translation
 

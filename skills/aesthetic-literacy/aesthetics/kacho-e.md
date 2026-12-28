@@ -54,7 +54,7 @@ For a bloom calendar, let a slanting list of stems point into a changing sightin
 
 **Source observation**: [A Bluebird and Poppies (JP2532)](https://www.metmuseum.org/art/collection/search/56945). A descending bird fills the interval between red flower and seedpod. Compare [Bairei Picture Album of One Hundred Birds (Bairei hyakuchō gafu) 楳嶺百鳥畫譜 (JIB4a–c)](https://www.metmuseum.org/art/collection/search/57539). Birds cross the gutter above spare low reeds.
 
-**Proposed adaptation**: Compare “Late train” against a branching spring route and see a small returning mark face the selected stop across a clear time gap..
+**Proposed adaptation**: Compare “Late train” against a branching spring route and see a small returning mark face the selected stop across a clear time gap.
 
 ## CSS Translation
 

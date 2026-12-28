@@ -24,8 +24,8 @@ Woven and embroidered insignia on official dress communicated rank through a ver
 China, Ming and Qing dynasties. Both civil and military systems varied over time. Birds and beasts have historical assignments that require a dated source.
 
 - [Mandarin Square - The Australian Museum](https://australian.museum/learn/cultures/international-collection/chinese/mandarin-square/)
-- [Rank Badge (buzi) , Cleveland Museum of Art](https://www.clevelandart.org/print/art/1948.70)
-- [Rank Badge (buzi) , Cleveland Museum of Art](https://www.clevelandart.org/art/1916.1329)
+- [Rank Badge (buzi), Cleveland Museum of Art](https://www.clevelandart.org/print/art/1948.70)
+- [Rank Badge (buzi), Cleveland Museum of Art](https://www.clevelandart.org/art/1916.1329)
 
 ## Direct Media Audit
 

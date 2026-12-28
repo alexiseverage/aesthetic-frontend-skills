@@ -52,9 +52,9 @@ For a stationery proof, pair a narrow central name with two selectable ends. Sho
 
 ## Information Structure / Interaction
 
-**Source observation**: [Oval Case Decorated  with Schweifwerk in Two Variants, Surrounded by Smaller Motifs, Flowers and Two Birds Below (39.95.5)](https://www.metmuseum.org/art/collection/search/410770). Fine pale spirals cross a near solid egg shaped case between lighter flowers. Compare [Small Motifs of Insects and Plants (42.86.4 (8))](https://www.metmuseum.org/art/collection/search/414271). Pale veins differentiate black wings on an open sheet.
+**Source observation**: [Oval Case Decorated with Schweifwerk in Two Variants, Surrounded by Smaller Motifs, Flowers and Two Birds Below (39.95.5)](https://www.metmuseum.org/art/collection/search/410770). Fine pale spirals cross a near solid egg shaped case between lighter flowers. Compare [Small Motifs of Insects and Plants (42.86.4 (8))](https://www.metmuseum.org/art/collection/search/414271). Pale veins differentiate black wings on an open sheet.
 
-**Proposed adaptation**: Compare “Narrow” and “Wide” by fitting two black apertures to a ruled gauge with pale cuts kept intact..
+**Proposed adaptation**: Compare “Narrow” and “Wide” by fitting two black apertures to a ruled gauge with pale cuts kept intact.
 
 ## CSS Translation
 

@@ -54,7 +54,7 @@ For a lighting selector, give each setting a shaped glass face. Let the chosen l
 
 **Source observation**: [Vase (1960.186)](https://www.clevelandart.org/art/1960.186). A plumed peak meets a pink reflection below a gold throat. Compare [Vase (1997.260)](https://www.clevelandart.org/art/1997.260). A single light streak describes the bulge of a nearly plain gold surface.
 
-**Proposed adaptation**: Adjust “Bass” to fill a pinched scale whose internal streak widens while the lip stays bright..
+**Proposed adaptation**: Adjust “Bass” to fill a pinched scale whose internal streak widens while the lip stays bright.
 
 ## CSS Translation
 

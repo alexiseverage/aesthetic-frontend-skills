@@ -24,7 +24,7 @@ The later name groups painters who worked around Barbizon and the forest of Font
 France, especially the mid-nineteenth century. Rousseau, Diaz and Daubigny give different weights to forest, riverbank and open ground. Corot supplies useful comparisons across sites.
 
 - [Théodore Rousseau - The Edge of the Woods at Monts-Girard, Fontainebleau Forest - The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/437514)
-- [Barbizon School , National Galleries of Scotland](https://www.nationalgalleries.org/art-and-artists/glossary-terms/barbizon-school)
+- [Barbizon School, National Galleries of Scotland](https://www.nationalgalleries.org/art-and-artists/glossary-terms/barbizon-school)
 - [La place de l’École de Barbizon dans l’histoire de l’art et en particulier dans celle du paysage au XIXe siècle](https://www.musee-peintres-barbizon.fr/sites/www.musee-peintres-barbizon.fr/files/media/downloads/livret-2-malle-multi-sensorielle.pdf#page=35)
 
 ## Direct Media Audit

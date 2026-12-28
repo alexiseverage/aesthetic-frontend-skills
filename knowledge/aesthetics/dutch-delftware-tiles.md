@@ -24,7 +24,7 @@ On Dutch tin-glazed wall tiles, independent little scenes can share a wall throu
 Netherlands, especially seventeenth and eighteenth centuries. Trades, animals, ships, flowers and biblical scenes recur in Dutch production. Utrecht was another major source.
 
 - ['Delftware': tin-glazed earthenware tiles · V&A](https://www.vam.ac.uk/articles/delftware-tiles)
-- [Delft Tiles , Historic Jamestowne](https://historicjamestowne.org/collections/artifacts/delft-tile/)
+- [Delft Tiles, Historic Jamestowne](https://historicjamestowne.org/collections/artifacts/delft-tile/)
 - [Utrecht tiles in Rundāle Palace – Rundāle Palace](https://rundale.net/en/museum/collection/the-tales-of-things/utrecht-tiles-in-rundale-palace/)
 
 ## Direct Media Audit

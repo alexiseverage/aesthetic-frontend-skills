@@ -23,7 +23,7 @@ Favrile was Tiffany’s name for a range of art glass. In the iridescent forms s
 
 Tiffany workshops in the United States from the 1890s. Louis Comfort Tiffany, the glassworkers and the furnaces associated with Arthur Nash matter to the story of these American art glasses.
 
-- [Tiffany Treasures: Favrile Glass from Special Collections , Corning Museum of Glass](https://whatson.cmog.org/exhibitions-galleries/tiffany-treasures-favrile-glass-special-collections)
+- [Tiffany Treasures: Favrile Glass from Special Collections, Corning Museum of Glass](https://whatson.cmog.org/exhibitions-galleries/tiffany-treasures-favrile-glass-special-collections)
 - [Favrile Vase – Works – Corning Museum of Glass](https://glasscollection.cmog.org/objects/57416/vase)
 - [# Innovations in Glass](https://www.lymanallyn.org/site/wp-content/uploads/2023/03/Tiffany-in-New-London_-english-version.pdf#page=5)
 

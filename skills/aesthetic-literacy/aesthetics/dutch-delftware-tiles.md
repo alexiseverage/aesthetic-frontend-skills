@@ -54,7 +54,7 @@ In a wall planner, let a visitor replace just one subject. Keep its neighbors an
 
 **Source observation**: [Tile (27.199.538)](https://www.metmuseum.org/art/collection/search/196323). Four dark finials converge into a compound cross between isolated figures. Compare [Tile (08.196.183)](https://www.metmuseum.org/art/collection/search/191010). A flower with corner curls sits beside two dense sprays without corners.
 
-**Proposed adaptation**: Reserve “Thursday” by inking one center under four unchanged sprigs and read its time in the key..
+**Proposed adaptation**: Reserve “Thursday” by inking one center under four unchanged sprigs and read its time in the key.
 
 ## CSS Translation
 

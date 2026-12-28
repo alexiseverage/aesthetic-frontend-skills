@@ -54,7 +54,7 @@ In a sequence editor, set one colored well for each part. Leave the order number
 
 **Source observation**: [Plaque, probably from a Reliquary Shrine (1953.275)](https://www.clevelandart.org/art/1953.275). Paired half circles frame small red accents between exposed rails. Compare [Pyx (1969.306)](https://www.clevelandart.org/art/1969.306). Broad gold leaves divide the pale circular flower panels.
 
-**Proposed adaptation**: Choose “Return” in a timetable well and see its platform incised on the broad adjoining rail..
+**Proposed adaptation**: Choose “Return” in a timetable well and see its platform incised on the broad adjoining rail.
 
 ## CSS Translation
 

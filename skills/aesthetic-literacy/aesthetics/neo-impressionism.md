@@ -54,7 +54,7 @@ For a palette comparison, hold the two source swatches still. Let readers change
 
 **Source observation**: [The Buoy (La bouée) (1950.16.231)](https://www.nga.gov/collection/art-object-page.39166.html). Stacked orange dashes carry the buoy down into blue water. Compare [The Sea at Camaret, The Red Rocks (1953.267)](https://www.clevelandart.org/art/1953.267). Pink and blue cuts run down rock faces against transverse dark water.
 
-**Proposed adaptation**: Book a crossing by choosing “Noon” in a pale horizontal channel and see a tighter countercolored edge repeat on the departure slip..
+**Proposed adaptation**: Book a crossing by choosing “Noon” in a pale horizontal channel and see a tighter countercolored edge repeat on the departure slip.
 
 ## CSS Translation
 

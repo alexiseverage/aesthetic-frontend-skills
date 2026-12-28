@@ -23,9 +23,9 @@ Kachō-e brings birds and flowers into a seasonal relationship. In the Japanese 
 
 Japanese bird and flower prints, especially the Edo period. The genre draws on earlier Chinese bird and flower painting. Hiroshige’s tall sheets and Hokusai’s wider works offer different balances of season and scale.
 
-- [Japanese Bird and Flower Prints , RISD Museum](https://risdmuseum.org/exhibitions-events/exhibitions/japanese-bird-and-flower-prints)
-- [Kacho-e , Exhibitions , Tikotin Museum of Japanese Art](https://www.tmja.org.il/eng/Exhibitions/503/Kacho-e)
-- [Sparrows and Rose Blossoms , Spencer Museum of Art](https://spencerart.ku.edu/art/collections-online/object/7152)
+- [Japanese Bird and Flower Prints, RISD Museum](https://risdmuseum.org/exhibitions-events/exhibitions/japanese-bird-and-flower-prints)
+- [Kacho-e, Exhibitions, Tikotin Museum of Japanese Art](https://www.tmja.org.il/eng/Exhibitions/503/Kacho-e)
+- [Sparrows and Rose Blossoms, Spencer Museum of Art](https://spencerart.ku.edu/art/collections-online/object/7152)
 
 ## Direct Media Audit
 

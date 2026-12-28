@@ -23,9 +23,9 @@ Japanese textile stencils make the strength of the material part of the drawing.
 
 Japan, especially nineteenth-century textile stencils. Ise makers describe carving laminated paper treated with persimmon tannin. Different cuts and reinforcements suit different designs.
 
-- [Fabric Stencils as Works of Art: Japanese Katagami , Worcester Art Museum](https://archive.worcesterart.org/exhibitions/fabric-stencils-japanese-katagami/)
+- [Fabric Stencils as Works of Art: Japanese Katagami, Worcester Art Museum](https://archive.worcesterart.org/exhibitions/fabric-stencils-japanese-katagami/)
 - [Ise Katagami dyeing with stencils - 伊勢形紙協同組合](https://isekatagami.or.jp/en/ise-katagami-dyeing-with-stencils/)
-- [The Ise-Katagami Patterns that Fascinated Europeans , December 2022 , Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202212/202212_08_en.html)
+- [The Ise-Katagami Patterns that Fascinated Europeans, December 2022, Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202212/202212_08_en.html)
 
 ## Direct Media Audit
 

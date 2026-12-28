@@ -23,8 +23,8 @@ Pictorialist photographers made the print itself an interpretation. Selective de
 
 International photography around the 1890s–1910s. The Linked Ring and Photo-Secession belonged to overlapping debates about photography as art. Gum printing, platinum and photogravure offered different kinds of intervention.
 
-- [Picture perfect: Pictorialism and its processes , NGV](https://www.ngv.vic.gov.au/essay/picture-perfect-pictorialism-and-its-processes/)
-- [The Alfred Stieglitz Collection , Pictorialism](https://archive.artic.edu/stieglitz/pictorialism/)
+- [Picture perfect: Pictorialism and its processes, NGV](https://www.ngv.vic.gov.au/essay/picture-perfect-pictorialism-and-its-processes/)
+- [The Alfred Stieglitz Collection, Pictorialism](https://archive.artic.edu/stieglitz/pictorialism/)
 - [International Pictorialism - The Metropolitan Museum of Art](https://www.metmuseum.org/essays/international-pictorialism)
 
 ## Direct Media Audit

@@ -54,7 +54,7 @@ For a museum study, separate the upper field, center and base in the reading key
 
 **Source observation**: [Rank badge with crane (30.75.980)](https://www.metmuseum.org/art/collection/search/60388). A bright beaded crane faces a red disc across sparse outlined clouds. Compare [Rank Badge (buzi) (1985.32)](https://www.clevelandart.org/art/1985.32). Two opposed birds fit between large blossoms without the later isolated disc.
 
-**Proposed adaptation**: Choose “North” to set a central textile bearing toward an upper point while the lower wave register labels the departure shore..
+**Proposed adaptation**: Choose “North” to set a central textile bearing toward an upper point while the lower wave register labels the departure shore.
 
 ## CSS Translation
 

@@ -54,7 +54,7 @@ For a fabric order, align a second length beside the first. Reverse the preview 
 
 **Source observation**: [Stencil with Pattern of Water Plants (Omodaka) (42.91.97)](https://www.metmuseum.org/art/collection/search/69301). Water spirals connect reed stems above a fine diagonal mesh. Compare [Stencil (55.175.64)](https://www.metmuseum.org/art/collection/search/70189). Deliberate breaks keep narrow arcs attached around open wings.
 
-**Proposed adaptation**: Select “Tuesday” to expose one run of slots across a repeating schedule with dates on the solid edge..
+**Proposed adaptation**: Select “Tuesday” to expose one run of slots across a repeating schedule with dates on the solid edge.
 
 ## CSS Translation
 
