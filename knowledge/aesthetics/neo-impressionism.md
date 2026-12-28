@@ -31,7 +31,7 @@ France and Belgium from the mid-1880s. The independent exhibitions in France and
 
 22 distinct stills, 15 from National Gallery of Art, Washington, 7 from Cleveland Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. National Gallery and Cleveland searches returned multiple impressions of the same designs and work outside the divisionist period. Count the two Cross park impressions once. Exclude the early studies without clear color separation, flat posters and monochrome drawings. The remaining selection favors French coastal work and includes transitional studies and prints. The palette of a print cannot establish pigment choice in an oil.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used full-frame IIIF images from Washington and Cleveland print scans. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

@@ -31,7 +31,7 @@ Western Europe, especially the twelfth and thirteenth centuries. Workshops aroun
 
 30 distinct stills, 8 from The Metropolitan Museum of Art, 22 from Cleveland Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. German and French plaques dominate. The related prophet plaques were represented once. Worn surfaces and restoration make original brilliance uncertain. Depressions are interpreted with process accounts.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals and Cleveland print scans. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

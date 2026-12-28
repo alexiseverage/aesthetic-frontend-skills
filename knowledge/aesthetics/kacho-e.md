@@ -31,7 +31,7 @@ Japanese bird and flower prints, especially the Edo period. The genre draws on e
 
 30 distinct stills, 29 from The Metropolitan Museum of Art, 1 from Cleveland Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. The selection leans toward tall Hiroshige sheets, tested against wider designs and open books. Repeat impressions count once. Closed covers and distant geese in landscape views were set aside.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals and Cleveland print scans. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

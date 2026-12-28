@@ -31,7 +31,7 @@ China, Ming and Qing dynasties. Both civil and military systems varied over time
 
 30 distinct stills, 27 from The Metropolitan Museum of Art, 3 from Cleveland Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. The sample emphasizes Qing objects. Matching front and back designs count once. The unfinished ground serves as evidence for the organization of a field only. No rank has been inferred from an image.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals and Cleveland print scans. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

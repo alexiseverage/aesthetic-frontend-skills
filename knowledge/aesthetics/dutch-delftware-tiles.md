@@ -31,7 +31,7 @@ Netherlands, especially seventeenth and eighteenth centuries. Trades, animals, s
 
 25 distinct stills, 21 from The Metropolitan Museum of Art, 4 from Cleveland Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. The Met reuses group photographs across accessions. Each photograph counts once, including the sixteen-tile panel. Of 66 candidate accessions, small scans and repeated photographs left 21 distinct views. Four Cleveland scenes add manganese evidence. Monochrome views support placement only.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals and Cleveland print scans. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

@@ -31,7 +31,7 @@ International photography around the 1890s–1910s. The Linked Ring and Photo-Se
 
 30 distinct stills, 30 from National Gallery of Art, Washington. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. The Washington collection favors White and Käsebier. Morning and A Landscape count together. Blue and brown impressions challenge a single warm palette. Softness alone cannot identify a process.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used full-frame IIIF images from Washington. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

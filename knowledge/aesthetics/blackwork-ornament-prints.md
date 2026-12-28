@@ -31,7 +31,7 @@ European goldsmith designs around 1585–1635 and their precursors. Designs by H
 
 30 distinct stills, 30 from The Metropolitan Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. The Met print collection includes copies and earlier sheet designs. Repeated handle impressions count once. Absolute size and execution in metal cannot be recovered from a scan alone.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

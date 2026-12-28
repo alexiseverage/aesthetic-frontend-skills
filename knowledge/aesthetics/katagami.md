@@ -31,7 +31,7 @@ Japan, especially nineteenth-century textile stencils. Ise makers describe carvi
 
 30 distinct stills, 30 from The Metropolitan Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. The Met sample favors intact paper sheets. Pinprick designs with insufficient contrast were excluded. The backing can remain visible through apertures. Finished fabric colors and the exact method of support are uncertain.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

@@ -31,7 +31,7 @@ Tiffany workshops in the United States from the 1890s. Louis Comfort Tiffany, th
 
 30 distinct stills, 15 from The Metropolitan Museum of Art, 15 from Cleveland Museum of Art. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. Monochrome records inform profile and relief only. Cleveland adds colored views and rough surfaces. Reflections depend on museum lighting. A label detail was excluded.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals and Cleveland print scans. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 

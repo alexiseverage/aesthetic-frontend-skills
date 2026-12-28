@@ -31,7 +31,7 @@ France, especially the mid-nineteenth century. Rousseau, Diaz and Daubigny give 
 
 31 distinct stills, 19 from The Metropolitan Museum of Art, 12 from National Gallery of Art, Washington. No playback or interactive evidence. Matched accession records, image hashes and repeated compositions. The two collections emphasize Corot and Rousseau. Comparisons include connected artists and sites outside the village. A study and a finished painting need not have been made in the same conditions.
 
-Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The Washington views use full-frame IIIF requests and the Cleveland views use print scans. No claims of calibrated color, measured historical timing or original typefaces.
+Reviewed complete museum images fitted to view, with whole-image measurements and selected native details. Dimensions identify source files. The review used Met collection originals and full-frame IIIF images from Washington. No claims of calibrated color, measured historical timing or original typefaces.
 
 ## Dimension Synthesis
 
