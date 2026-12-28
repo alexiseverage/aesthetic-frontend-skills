@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 480,
+  "fullEntryCount": 490,
   "redirectCount": 3,
   "familyCount": 8,
   "entries": [
@@ -458,6 +458,17 @@
       ]
     },
     {
+      "slug": "barbizon-school",
+      "label": "Barbizon School",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "École de Barbizon",
+        "School of Barbizon",
+        "Barbizon landscape painting"
+      ]
+    },
+    {
       "slug": "baroque-illusionistic-heaven-ceilings",
       "label": "Baroque Illusionistic Heaven Ceilings",
       "family": "historical-design-movements",
@@ -528,6 +539,17 @@
         "bio-mechanical",
         "biopunk",
         "flesh-machine"
+      ]
+    },
+    {
+      "slug": "blackwork-ornament-prints",
+      "label": "Blackwork Ornament Prints",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Blackwork engraving",
+        "Goldsmith blackwork prints",
+        "Schwarzornament"
       ]
     },
     {
@@ -800,6 +822,19 @@
         "Afiches Chicha",
         "Gráfica Chicha",
         "Peruvian Chicha Graphics"
+      ]
+    },
+    {
+      "slug": "chinese-rank-badges",
+      "label": "Chinese Rank Badges",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Buzi",
+        "補子",
+        "补子",
+        "Mandarin squares",
+        "Chinese court rank insignia"
       ]
     },
     {
@@ -1465,6 +1500,17 @@
       ]
     },
     {
+      "slug": "dutch-delftware-tiles",
+      "label": "Dutch Delftware Tiles",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Dutch painted tiles",
+        "Delft tiles",
+        "Delftse tegels"
+      ]
+    },
+    {
       "slug": "dvd-menu",
       "label": "DVD Menu",
       "family": "digital-internet-native",
@@ -1687,6 +1733,16 @@
       "aliases": [
         "Fata Morgana mirages",
         "Superior mirage horizon studies"
+      ]
+    },
+    {
+      "slug": "favrile-glass",
+      "label": "Favrile Glass",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Tiffany Favrile",
+        "Favrile art glass"
       ]
     },
     {
@@ -2509,6 +2565,30 @@
       ]
     },
     {
+      "slug": "kacho-e",
+      "label": "Kachō-e",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Kachō-e prints",
+        "Kacho-e",
+        "花鳥絵",
+        "Japanese bird and flower prints"
+      ]
+    },
+    {
+      "slug": "katagami",
+      "label": "Katagami",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "型紙",
+        "Japanese textile stencils",
+        "Ise katagami",
+        "伊勢型紙"
+      ]
+    },
+    {
       "slug": "kidcore",
       "label": "Kidcore",
       "family": "contemporary-lifestyle",
@@ -2793,6 +2873,17 @@
       ]
     },
     {
+      "slug": "medieval-champleve",
+      "label": "Medieval Champlevé Enamel",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Champlevé enamel",
+        "Medieval champleve",
+        "Émail champlevé"
+      ]
+    },
+    {
       "slug": "medieval-stained-glass",
       "label": "Medieval Stained Glass",
       "family": "historical-design-movements",
@@ -3047,6 +3138,17 @@
       "aliases": [
         "Neo-Geometric Conceptualism",
         "1980s Neo-Geo"
+      ]
+    },
+    {
+      "slug": "neo-impressionism",
+      "label": "Neo-Impressionism",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Néo-impressionnisme",
+        "Pointillism",
+        "Neo-Impressionist division of color"
       ]
     },
     {
@@ -3470,6 +3572,16 @@
         "Pichhwai",
         "Pichwai painting",
         "Pichhwai temple hanging"
+      ]
+    },
+    {
+      "slug": "pictorialism",
+      "label": "Pictorialism",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Pictorial photography",
+        "Photographic Pictorialism"
       ]
     },
     {
