@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 470
+- Full entries: 480
 - Redirect entries: 3
 - Families: 8
 
@@ -197,6 +197,8 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `grunge-typography` | Grunge Typography | grunge design, Carson grunge, deconstructionist typography, Ray Gun aesthetic |
 | `heavy-metal` | Heavy Metal | Heavy Metal Sleeve Art, Traditional Metal Graphics |
 | `high-tech-architecture` | High-Tech Architecture / Structural Expressionism | Structural Expressionism, High-tech architecture, Hi-tech architecture |
+| `hudson-river-school` | Hudson River School | Hudson River painters, Hudson River School landscape painting |
+| `impressionism` | Impressionism | French Impressionism, Impressionist painting, Impressionnisme |
 | `insular-manuscript-illumination` | Insular Manuscript Illumination | Insular illumination, Insular gospel-book ornament, Hiberno-Saxon manuscript illumination |
 | `isotype` | Isotype | ISOTYPE, Vienna Method of Pictorial Statistics, Wiener Methode der Bildstatistik, International System of Typographic Picture Education |
 | `italian-radical-design` | Italian Radical Design | Radical Design, Anti-design, Superstudio, Archizoom |
@@ -204,6 +206,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `lava-lamp-lighting` | Lava Lamp Lighting | Liquid motion lamp lighting, Wax motion lighting |
 | `light-and-space` | Light and Space | Light & Space, California Light and Space, Southern California Light and Space |
 | `ligne-claire` | Ligne Claire | Clear Line, Klare Lijn |
+| `medieval-stained-glass` | Medieval Stained Glass | Medieval leaded glass, Gothic stained glass, medieval grisaille glass |
 | `memphis` | Memphis / Post-Modern | Memphis-Milano, Memphis Design, Memphis Group |
 | `mid-century-modern` | Mid-century Modern | MCM, Mid-Century, Midcentury Modern, Atomic Ranch |
 | `mingei` | Mingei | Mingei movement, Japanese folk craft movement |
@@ -240,6 +243,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `tropical-modernism` | Tropical Modernism | Tropical Modernist architecture, Tropical Modernist design |
 | `ulm-school` | Ulm School / HfG Ulm | HfG Ulm, Ulm School of Design, Hochschule für Gestaltung Ulm |
 | `upa-graphic-modernism` | UPA Graphic Modernism | UPA modern cartoon graphics, United Productions of America graphic style |
+| `veduta` | Veduta | Vedute, Vedutismo, Italian view painting, Venetian veduta |
 | `vienna-secession` | Vienna Secession | Wiener Secession, Wiener Werkstätte, Secession Style |
 | `vorticism` | Vorticism | Vorticist, BLAST style |
 | `wabi-sabi-slow-living` | Wabi-Sabi / Slow Living | wabi-sabi, slow living aesthetic, wabi-cha |
@@ -281,6 +285,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `dungeon-synth` | Dungeon Synth Sleeve Culture | dungeon synth sleeve aesthetic |
 | `ebru` | Ebru | Turkish paper marbling, Turkish marbling, ebru art |
 | `edo-yokai-woodblock` | Edo Yōkai Woodblock | Edo supernatural woodblock, Edo yōkai prints |
+| `egyptian-broad-collars` | Egyptian Broad Collars | Wesekh collar, Usekh collar, Ancient Egyptian broad collar |
 | `embroidered-marking-samplers` | Embroidered Marking Samplers | Alphabet samplers, Needlework marking samplers |
 | `emo` | Emo | Emo Record Graphics, Emo Sleeve Design |
 | `english-bestiary-illumination` | English Bestiary Illumination | English illuminated bestiary, English book-of-beasts illumination |
@@ -291,6 +296,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `fine-line-tattoo` | Fine-Line Tattoo | fine line tattoo graphics |
 | `fluxus-editions` | Fluxus Editions | Fluxus multiples and editions |
 | `folding-fan-leaves` | Folding Fan Leaves | Pleated fan leaves, Folding fan painting |
+| `goryeo-celadon` | Goryeo Celadon | Koryŏ celadon, 고려청자, Goryeo cheongja |
 | `greek-black-figure` | Greek Black-Figure | Greek black-figure pottery, Black-figure vase painting |
 | `grosvenor-school-linocut` | Grosvenor School Colour Linocut | Grosvenor School linocuts, Grosvenor colour linocut |
 | `haeckelian-biological-plates` | Haeckelian Biological Plates | Haeckelian natural-history plates, Kunstformen-inspired biological plates |
@@ -298,6 +304,8 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `hanukkah-lamp-metalwork` | Hanukkah Lamp Metalwork | Hanukkah lamp design, Hanukkiah metalwork |
 | `harm-reduction-zine` | Harm Reduction Zine | mutual aid health zine, safer use zine, community care handout |
 | `historic-dinosaur-paleoart` | Historic Dinosaur Paleoart | vintage dinosaur illustration, historical dinosaur reconstruction, classic dinosaur paleoart |
+| `inro` | Inrō | Inro cases, Japanese lacquer medicine cases, 印籠 |
+| `iznik-ceramics` | İznik Ceramics | Iznik pottery, İznik çini, Iznik ware |
 | `jacquard-coverlets` | Figured American Coverlets | American figured and fancy coverlets |
 | `japanese-surimono` | Surimono Poetry Prints | Surimono, Privately printed poetry sheets |
 | `japanese-tattoo-composition` | Japanese Tattoo Composition | Japanese bodysuit composition, horimono composition, wabori composition |
@@ -344,6 +352,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `taller-de-grafica-popular` | Taller de Gráfica Popular | TGP print graphics, Workshop of Popular Graphic Art |
 | `theatre-playbill-typography` | Theatre Playbill Typography | Historic theatrical billing typography, Theatrical broadside typography |
 | `toile-de-jouy` | Toile de Jouy | Jouy Print |
+| `tsuba` | Tsuba | Japanese sword guards, sukashi tsuba, 鍔, 鐔 |
 | `tweed-trim-quilted-couture` | Tweed, Trim & Quilted Couture | tweed and trim couture |
 | `ufo-sighting-bulletins` | UFO Sighting Bulletins | UFO association newsletter, Flying saucer investigation bulletin |
 | `venetian-filigrana` | Venetian Filigrana Glass | Vetro a filigrana, Venetian filigree glass |
@@ -446,6 +455,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `apulian-festival-luminarie` | Apulian Festival Luminarie | Apulian luminarie, Salento festival light architecture |
 | `architectural-property-editorial` | Architectural Property Editorial | Architecture-led property editorial, Architecture-led real estate editorial |
 | `b2b-quick-order-grid` | B2B Quick-Order Grid | quick order grid, B2B order pad, SKU quick order |
+| `baseball-tobacco-cards` | Baseball Tobacco Cards | Early baseball cards, Baseball cigarette cards, T206 baseball cards, Old Judge baseball cards |
 | `basketball-magazine-editorial` | Basketball Magazine Editorial | hoops magazine editorial, basketball culture publishing |
 | `board-game-box-art` | Board Game Box Art | tabletop box cover art, modern board game packaging, boardgame cover art |
 | `bootleg-streetwear-logo-remix` | Bootleg / Parody Streetwear Logo Remix | bootleg logo, parody streetwear, brand flip, subversive logo, logo remix |
