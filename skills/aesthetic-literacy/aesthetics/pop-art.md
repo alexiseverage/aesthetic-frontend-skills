@@ -79,4 +79,4 @@ Pop Art borrows from branded media, comics, products, and celebrity systems. Con
 
 ## Evidence Notes
 
-The [2026-11-12 direct-media audit](../../../knowledge/aesthetics/pop-art.md#direct-media-audit) contains 30 unique works across AIC, V&A and SAAM. It corrects comic/dot/primary-only and no-painterly/no-volume absolutes, retains British/US print-sampling limits and separates proposed motion/fonts from historical evidence.
+The [2026-11-12 direct-media audit](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/pop-art.md#direct-media-audit) contains 30 unique works across AIC, V&A and SAAM. It corrects comic/dot/primary-only and no-painterly/no-volume absolutes, retains British/US print-sampling limits and separates proposed motion/fonts from historical evidence.

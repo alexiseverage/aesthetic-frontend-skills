@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Self-lit vessels containing moving, cohesive wax forms in transparent or translucent liquid. Bottle geometry, metal or molded supports, and limited light spill establish the object. The effect can serve as an ambient display, product finish study or motion vignette. [Research profile](../../../knowledge/aesthetics/lava-lamp-lighting.md)
+Self-lit vessels containing moving, cohesive wax forms in transparent or translucent liquid. Bottle geometry, metal or molded supports, and limited light spill establish the object. The effect can serve as an ambient display, product finish study or motion vignette. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/lava-lamp-lighting.md)
 
 ## 7-Dimension Profile
 

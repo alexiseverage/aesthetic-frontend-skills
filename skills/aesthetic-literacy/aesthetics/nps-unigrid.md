@@ -70,4 +70,4 @@ The NPS program and specific park publications carry their own credits and ident
 
 A picture-heavy landing page with incidental park labels loses the publication and lookup structure. Generic cards with unrelated gutters make the modules hard to connect. Avoid distressing the title band or relying on accent color alone to distinguish routes.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/nps-unigrid.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/nps-unigrid.md)

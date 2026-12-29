@@ -18,7 +18,7 @@ subsets: []
 
 The modernist corporate-information branch of printed airline timetables: strong carrier/date identity, geometric cover organization, route or index navigation and compact schedule/legend systems. The inspected corpus centers on 1960s editions with earlier/later context. It retains script, serif, photographic and illustrated exceptions; it is neither a claim that all timetable covers are Swiss design nor a digital airport departure-board aesthetic.
 
-Evidence: 30 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/airline-timetable-modernism.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 30 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/airline-timetable-modernism.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

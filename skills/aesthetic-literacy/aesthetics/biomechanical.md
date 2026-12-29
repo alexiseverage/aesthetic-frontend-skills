@@ -68,7 +68,7 @@ A compact system sans with monospaced technical labels is an application option,
 
 ## Cultural / Ethical Notes
 
-Credit the particular artists and practices that inform the design. Avoid treating every organic tattoo or all biological fiction as biomechanical. Research can inspect bodies as source material while the delivered web components express the grammar through their own construction. Do not reproduce tattoo photographs, protected creatures, artwork or logos without appropriate rights. [Research audit and limitations](../../../knowledge/aesthetics/biomechanical.md) separates direct observation from invented interface behavior.
+Credit the particular artists and practices that inform the design. Avoid treating every organic tattoo or all biological fiction as biomechanical. Research can inspect bodies as source material while the delivered web components express the grammar through their own construction. Do not reproduce tattoo photographs, protected creatures, artwork or logos without appropriate rights. [Research audit and limitations](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/biomechanical.md) separates direct observation from invented interface behavior.
 
 ## Anti-Patterns
 

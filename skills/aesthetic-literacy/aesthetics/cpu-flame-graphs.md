@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-CPU stack samples are aggregated by calling context. Frame width encodes inclusive sample count and height above the root encodes stack depth. [Research profile](../../../knowledge/aesthetics/cpu-flame-graphs.md)
+CPU stack samples are aggregated by calling context. Frame width encodes inclusive sample count and height above the root encodes stack depth. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cpu-flame-graphs.md)
 
 ## 7-Dimension Profile
 

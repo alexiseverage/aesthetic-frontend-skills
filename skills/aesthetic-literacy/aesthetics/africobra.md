@@ -16,7 +16,7 @@ subsets: []
 
 A visual language developed by the African Commune of Bad Relevant Artists, founded in Chicago in 1968 by Jeff Donaldson, Jae Jarrell, Wadsworth Jarrell, Barbara Jones-Hogu and Gerald Williams. It joins Black self-determination and community address to highly organized color, pattern, figurative art and expressive lettering.
 
-The [research profile](../../../knowledge/aesthetics/africobra.md) links 13 independently identified visual references and coverage limits.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/africobra.md) links 13 independently identified visual references and coverage limits.
 
 ## 7-Dimension Profile
 

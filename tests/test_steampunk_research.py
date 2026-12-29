@@ -22,7 +22,10 @@ def test_steampunk_reader_gets_the_direct_media_account_before_research_history(
     assert "Perth" in scope
     assert "red enamel" in scope
     assert "mechanical assembly" in scope
-    assert "../../../knowledge/aesthetics/steampunk.md" in scope
+    assert (
+        "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/"
+        "7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/steampunk.md"
+    ) in scope
 
 
 def test_reader_can_follow_the_finish_comparison_and_check_motion_separately():

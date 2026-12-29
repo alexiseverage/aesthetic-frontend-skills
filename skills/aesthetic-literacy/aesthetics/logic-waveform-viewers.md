@@ -16,7 +16,7 @@ subsets: []
 
 ## Scope
 
-Sampled digital signals share a time axis. A cursor intersects every lane at one instant so the reader can compare data, enable and clock transitions. [Research profile](../../../knowledge/aesthetics/logic-waveform-viewers.md)
+Sampled digital signals share a time axis. A cursor intersects every lane at one instant so the reader can compare data, enable and clock transitions. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/logic-waveform-viewers.md)
 
 ## 7-Dimension Profile
 

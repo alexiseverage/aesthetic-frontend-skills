@@ -16,7 +16,7 @@ subsets: []
 
 The public visual language of the 1951 Festival of Britain, focused on coordinated posters, transport maps, guides, and exhibition signs. It combines the compass-like identity developed by Abram Games with crisp directional diagrams, exhibition illustration and practical visit information.
 
-The [research profile](../../../knowledge/aesthetics/festival-of-britain-style.md) links 13 independently identified visual references and coverage limits.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/festival-of-britain-style.md) links 13 independently identified visual references and coverage limits.
 
 ## 7-Dimension Profile
 

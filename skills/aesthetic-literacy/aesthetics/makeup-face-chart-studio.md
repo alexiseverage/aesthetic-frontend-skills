@@ -16,7 +16,7 @@ subsets: []
 
 A working beauty graphic in which a printed or drawn face carries localized pigment and a record of the intended look. Product recipes, swatches, feature names, ruled notes and artist labels make it useful for planning and communication. Rich chart art and spare backstage sheets are both documented branches. A beauty portrait behind conventional controls does not establish this system.
 
-The [research profile](../../../knowledge/aesthetics/makeup-face-chart-studio.md) analyzes 30 unique works, with contemporary brand and individual-artist concentration disclosed. Exact invention history remains unknown; no universal face shape, complexion or pink palette is implied.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/makeup-face-chart-studio.md) analyzes 30 unique works, with contemporary brand and individual-artist concentration disclosed. Exact invention history remains unknown; no universal face shape, complexion or pink palette is implied.
 
 ## 7-Dimension Profile
 

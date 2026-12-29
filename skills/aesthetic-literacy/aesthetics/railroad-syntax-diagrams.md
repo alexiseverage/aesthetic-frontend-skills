@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A complete path from entry to exit spells a valid production. Bypasses mean optional phrases and return rails permit repetition. [Research profile](../../../knowledge/aesthetics/railroad-syntax-diagrams.md)
+A complete path from entry to exit spells a valid production. Bypasses mean optional phrases and return rails permit repetition. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/railroad-syntax-diagrams.md)
 
 ## 7-Dimension Profile
 

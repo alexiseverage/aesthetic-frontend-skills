@@ -20,7 +20,7 @@ Use Art Deco for hospitality, cultural institutions, luxury commerce, event page
 
 Do not use it as a blanket style for dense utility workflows. The aesthetic can support modern forms and product grids, but those elements need a calmer functional core with Deco geometry reserved for framing, hierarchy, and focal moments.
 
-Choose a particular medium, regional setting and market: luxury craft, vivid commercial graphics and affordable molded products do not share one compulsory palette. The [direct visual profile](../../../knowledge/aesthetics/art-deco.md) records thirty qualifying museum artifacts and three boundary comparisons.
+Choose a particular medium, regional setting and market: luxury craft, vivid commercial graphics and affordable molded products do not share one compulsory palette. The [direct visual profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/art-deco.md) records thirty qualifying museum artifacts and three boundary comparisons.
 
 ## 7-Dimension Profile
 

@@ -70,4 +70,4 @@ Credit design, engraving and fabrication separately where named, and preserve th
 
 A generic gold rectangle, mirrored stock flourishes, overload inside the reading area, and an indiscriminate pastel palette lose the relationship between carved boundary and functional reserve. Avoid treating every wavy edge as rocaille.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/french-rococo-ornament.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/french-rococo-ornament.md)

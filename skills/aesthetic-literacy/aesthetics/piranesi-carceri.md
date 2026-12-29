@@ -70,4 +70,4 @@ Credit Piranesi and identify the spaces as invented. The visitor studies archite
 
 All-over distressed texture obscures the difference between near and far. Stairs floating beside unrelated controls lose their structural purpose. An unreachable tab or obscure return route turns the disorientation of the print into a navigation defect.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/piranesi-carceri.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/piranesi-carceri.md)

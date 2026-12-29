@@ -81,4 +81,4 @@ Keep Godzilla's Japanese postwar/nuclear context distinct from later franchise s
 - Tiny serial text carrying essential values, unreadable armor texture or continuous quake effects.
 - Borrowed recognizable robots/monsters, decorative pseudo-Japanese, or nuclear catastrophe as context-free ornament.
 
-The [research profile](../../../knowledge/aesthetics/mecha-kaiju.md) records the 2026-11-12 direct inspection: 30 qualifying artifacts, three exclusions, separate motion observations and limits of the concentrated franchise sample.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/mecha-kaiju.md) records the 2026-11-12 direct inspection: 30 qualifying artifacts, three exclusions, separate motion observations and limits of the concentrated franchise sample.
