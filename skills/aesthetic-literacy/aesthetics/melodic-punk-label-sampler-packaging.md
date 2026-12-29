@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A low-priced compilation turns a label roster into a discovery tool. Series name, volume, band and numbered track work at different scales across the cover, spine, back and booklet. [Research profile](../../../knowledge/aesthetics/melodic-punk-label-sampler-packaging.md)
+A low-priced compilation turns a label roster into a discovery tool. Series name, volume, band and numbered track work at different scales across the cover, spine, back and booklet. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/melodic-punk-label-sampler-packaging.md)
 
 ## 7-Dimension Profile
 

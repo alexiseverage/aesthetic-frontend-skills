@@ -70,4 +70,4 @@ The collections include named makers and pieces made in childhood. Retain the co
 
 Avoid simulated stains across every surface, multicolored plaid, pixel art without thread direction, and a digital specimen hidden inside a generic card.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/embroidered-marking-samplers.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/embroidered-marking-samplers.md)

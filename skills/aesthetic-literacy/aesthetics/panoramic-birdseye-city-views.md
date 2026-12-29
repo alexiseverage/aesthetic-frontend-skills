@@ -70,4 +70,4 @@ The historical genre often promoted private businesses. Use a fictional communit
 
 A flat street diagram, decorative skyline or identical pin icons erase the relationship between the distant view and the close-up.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/panoramic-birdseye-city-views.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/panoramic-birdseye-city-views.md)

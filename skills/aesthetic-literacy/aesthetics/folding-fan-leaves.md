@@ -70,4 +70,4 @@ The evening program is fictional. Its ink and paper treatment draws on particula
 
 Parallel stripes or a freestanding fan picture cannot supply a shared pivot and a useful reading order.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/folding-fan-leaves.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/folding-fan-leaves.md)

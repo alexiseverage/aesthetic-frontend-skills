@@ -70,4 +70,4 @@ Limit any family details in an example to invented names. Identify an online kee
 
 Avoid a decorative font applied indiscriminately, birds spread behind editable text or copying a specific family’s religious language into an ordinary form. An overfull border should yield to the name.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/pennsylvania-german-fraktur.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/pennsylvania-german-fraktur.md)

@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Volcano maps show the relationship between terrain, vent or fissure geometry, and the observed or modeled coverage of lava. This entry focuses on cartographic design in archived and educational settings. [Research profile](../../../knowledge/aesthetics/lava-flow-cartography.md)
+Volcano maps show the relationship between terrain, vent or fissure geometry, and the observed or modeled coverage of lava. This entry focuses on cartographic design in archived and educational settings. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/lava-flow-cartography.md)
 
 ## 7-Dimension Profile
 

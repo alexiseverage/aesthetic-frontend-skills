@@ -70,4 +70,4 @@ Credit documented weavers and local institutions. Several studies record that me
 
 A continuous seamless chevron background hides the relationship between bands, joins and working space. Avoid generic “tribal” naming, simulated sacred or personal writing, and motifs placed behind important navigation or instructions.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/al-sadu-weaving.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/al-sadu-weaving.md)

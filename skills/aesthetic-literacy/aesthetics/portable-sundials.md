@@ -70,4 +70,4 @@ Label idealized equinox calculations as such and use local solar time. Historica
 
 Avoid rotating gears, arbitrary clock faces, continuous shimmer and a cast shadow disconnected from the chosen inputs.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/portable-sundials.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/portable-sundials.md)

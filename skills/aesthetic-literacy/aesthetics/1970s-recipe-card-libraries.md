@@ -102,4 +102,4 @@ Retain dated gender, geography and diet language when documenting the originals,
 - Counting fronts, backs, mirrored scans and contact-sheet surveys as separate independent cards.
 - Reusing a historical brand identity, uncredited reference photograph, diet promise or stereotype as decorative authenticity.
 
-Research and attributed examples: [1970s Recipe Card Libraries](../../../knowledge/aesthetics/1970s-recipe-card-libraries.md).
+Research and attributed examples: [1970s Recipe Card Libraries](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/1970s-recipe-card-libraries.md).

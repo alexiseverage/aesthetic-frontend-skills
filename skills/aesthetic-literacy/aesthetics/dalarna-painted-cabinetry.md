@@ -16,7 +16,7 @@ subsets: []
 
 Painted cupboards from the Dalarna dalmåleri tradition in Sweden. Their brushwork takes the shape of the furniture. Upper doors admit generous rising forms, narrower faces repeat a handful of marks, and dates or initials can take the crown. This entry concerns the painted furniture application within the broader regional practice.
 
-See the [research profile](../../../knowledge/aesthetics/dalarna-painted-cabinetry.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/dalarna-painted-cabinetry.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 

@@ -72,4 +72,4 @@ Keep maker and community credits with museum evidence. Do not copy named contemp
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/patchwork-quilting.md) records 30 unique inspected artifacts, claims and limits. [V&A introduction to quilting and patchwork](https://www.vam.ac.uk/articles/an-introduction-to-quilting-and-patchwork); [Art Institute of Chicago collection API](https://api.artic.edu/api/v1/artworks/search?q=pieced%20quilt&limit=40); [V&A collection search](https://api.vam.ac.uk/v2/objects/search?q=patchwork%20quilt&page_size=30).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/patchwork-quilting.md) records 30 unique inspected artifacts, claims and limits. [V&A introduction to quilting and patchwork](https://www.vam.ac.uk/articles/an-introduction-to-quilting-and-patchwork); [Art Institute of Chicago collection API](https://api.artic.edu/api/v1/artworks/search?q=pieced%20quilt&limit=40); [V&A collection search](https://api.vam.ac.uk/v2/objects/search?q=patchwork%20quilt&page_size=30).

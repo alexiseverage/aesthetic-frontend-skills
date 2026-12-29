@@ -70,4 +70,4 @@ Credit historical people and locations as the object records describe them. Seve
 
 Avoid decorative pseudo-script, letter spacing that disrupts joining, stretched lines that distort the hand, and images as the only source of text. Rotating ordinary Arabic lettering does not reproduce Nastaʿlīq. Avoid making the English controls, translation, and right-to-left specimen share one arbitrary reading direction.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/nastaliq-calligraphy.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/nastaliq-calligraphy.md)
