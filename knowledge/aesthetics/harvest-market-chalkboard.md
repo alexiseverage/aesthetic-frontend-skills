@@ -2,7 +2,8 @@
 slug: harvest-market-chalkboard
 label: Harvest Market Chalkboard
 first_researched: "2026-08-02"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
 image_count: 17
 evidence_level: standard
@@ -12,40 +13,46 @@ aliases: ["farm market chalkboard", "harvest chalk menu"]
 
 # Harvest Market Chalkboard
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis — 2026-12-29
 
+In Gerbil’s photograph of [Leucate market](#leucate-herb-stall) in France, a pink *Romarin* sits above a white price for 30 g. The framed slate stands in the sack it prices. Move one bag away from that row and the name, quantity and price could travel with it. At a [Kyoto vegetable stand](#kyoto-honor-box), a single green board serves several bags. A pink line separates the first offer from the next.
 
-## Earlier Dimension Synthesis (2026-08-02)
+In each case the goods supply the picture. Compare the [Blue Door breakfast menu](#blue-door-breakfast), where dotted lines connect descriptions to prices and drawings sit below the list. The [November study](#direct-media-audit) covers 17 signs and installations, including nine works from one studio. The menu explains one way to organize lettering. The two market photographs put a selling unit next to the crop. Even those views leave the harvest date and growing practices open.
 
-| Dimension | Canonical | Common | Variant |
-|---|---|---|---|
-| Palette | Source-artifact colors and accessible seasonal contrast. | Accent colors reserved for stamps, labels, warnings, or route markers. | Simplified high-contrast UI themes. |
-| Type | Artifact-specific display lettering paired with readable body text. | Label, ticket, classroom, map, retail, or instruction-sheet captions. | System-font approximations when custom type licensing is unclear. |
-| Texture | Material traces from paper, chalk, plastic, photo, crate, ticket, or print process. | Low-opacity procedural texture that preserves readability. | Flat production variants for dense interfaces. |
-| Shape | Native artifact shapes such as tags, cards, maps, placards, cutouts, boards, labels, or ledgers. | Borders and dividers that echo the source medium. | Modern component radii when usability requires restraint. |
-| Motion | Implied behavior from revealing, stamping, sorting, route progress, flicker, or page turns. | Slow and contextual transitions with reduced-motion fallbacks. | Intentional stillness for print-first or archival treatments. |
-| Spatial | Source layout logic: shelves, boards, maps, ledgers, specimen grids, poster frames, or instruction sheets. | Dense but scannable hierarchy. | More spacious responsive adaptations. |
-| Cultural markers | The markers named in the canonical dictionary entry. | Contextual seasonal, educational, retail, agricultural, memorial, or horror cues. | Broader adjacent fall/Halloween references used sparingly. |
+## Work and Claim Record (v1)
 
-## Earlier Image Descriptions (2026-08-02)
+Reopened three complete photographs on 2026-12-29. The Commons originals show the same compositions as the November views at larger source sizes. Each retains its [November identity](#image-descriptions).
 
-No reusable image corpus was committed in this pass. The profile is based on the user-provided expansion brief plus the corresponding canonical dictionary entry; future research should add linked visual examples with rights notes before raising `image_count` or `evidence_level`.
+### Leucate herb stall
 
-## Earlier Analysis (2026-08-02)
+- **Work ID:** `commons-1060586`. Gerbil, Leucate Village, Aude, farmers’ market.
+- **Inspected view:** `leucate-sacks` · Still. [Original photograph](https://upload.wikimedia.org/wikipedia/commons/9/98/Leucate_Village_%28Aude%29%2C_farmer%27s_market%2C_sweet_herbs.jpg), 2592×1944, front row of gridded slates.
+- **Handling:** Gerbil, [Commons](https://commons.wikimedia.org/wiki/File:Leucate_Village_(Aude),_farmer%27s_market,_sweet_herbs.jpg). CC BY-SA 3.0 per November record. Link only.
 
-Harvest Market Chalkboard is seasonal food signage: chalk menus, produce prices, crate displays, kraft labels, handwritten hierarchy, and chalk dust. It fits local commerce, recipe, menu, and market interfaces.
+### Kyoto honor box
 
-This maintainer profile was created from the supplied expansion brief and the canonical dictionary entry during the 2026-08-02 batch. Evidence is marked limited because no independent image corpus was added in this pass; future research should append source records, representative artifacts, and claim-level provenance before raising confidence.
+- **Work ID:** `commons-90024194`. Goat Tree Designs, Kyoto vegetable stand, Japan.
+- **Inspected view:** `kyoto-shelves` · Still. [Original photograph](https://upload.wikimedia.org/wikipedia/commons/b/bf/Honor_Box_Vegetable_Stand_in_Kyoto%2C_Japan_%2849868218768%29.jpg), 2448×3264, board below the lower shelf.
+- **Handling:** Goat Tree Designs, [Commons](https://commons.wikimedia.org/wiki/File:Honor_Box_Vegetable_Stand_in_Kyoto,_Japan_(49868218768).jpg). CC BY 2.0 per November record. Link only.
 
-## Connections
+### Blue Door breakfast
 
-Use the related and boundary notes in `skills/aesthetic-literacy/aesthetics/harvest-market-chalkboard.md` as the current production guidance. The main distinction for this batch is source-artifact logic: each aesthetic should preserve the native medium or setting rather than collapse into generic fall, Halloween, school, retail, farm, or spooky imagery.
+- **Work ID:** `harvest-market-chalkboard-pochis-breakfast`. Nancy Pochis Bank Art Studio, Blue Door Too.
+- **Inspected view:** `breakfast-board` · Still. [Full board](https://www.nancypochisbank.com/thirdfloorpress/wp-content/uploads/2019/01/BDFStooBreakfast-703x1024.jpg), 703×1024, four wraps and lower illustration.
+- **Handling:** [Studio portfolio](https://www.nancypochisbank.com/portfolio/blue-door-farm-stand-hand-lettering-illustration/). Link only. Photographer and reproduction rights unverified.
 
-## Research Updates
+### Claims
 
-Initial profile created on 2026-08-02 from the user-provided 20-aesthetic expansion list. Follow-up research should collect source/provenance records in the repository template format, with special cultural review for `dia-de-los-muertos-calavera-graphics`.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `local-unit` · Observed | In `leucate-sacks` the *Romarin* line pairs €1.60 with 30 g. The *Estragon* sign behind the front row uses 20 g. | High for those two signs. The units differ within one installation. |
+| `shared-sign` · Observed | In `kyoto-shelves`, 野菜 and a ¥100 line appear above a pink divider. A paper sign hangs separately between shelves. | High for position. The photograph cuts off the lower text. Avoid assigning that price to every bag. |
+| `reading-path` · Observed | The hatched heading in `breakfast-board` spans the menu. Dots run from each final ingredient line to the price. Waves, a cup and an egg occupy the lower panel. | High for a prepared-food menu, weak for seasonal market practice. |
+| `association` · Inferred | The sacks in `leucate-sacks` and divider in `kyoto-shelves` give the seller two ways to mark the extent of an offer. | Moderate across these locations. Update frequency and actual edits are unknown. |
 
 ## 2026-11-12 Direct-Media Correction
+
+> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
 
 Scope: Market and food-service chalk signage vocabulary; seasonal farm-market specimens identified separately.
 
@@ -55,7 +62,7 @@ This pass inspected **34 full-media records**, yielding **17 qualifying unique v
 
 The broader discovery pool contains 74 leads. A discovery lead is not an inspection. Ledger records: 34; discovery-only unresolved records: 0; downloaded analytical reference files: 16; generated reference artifacts: 0. Qualifying modalities: {'still': 17}. Film frames and repeated views do not add independent works.
 
-Source distribution: commons.wikimedia.org: 8, www.nancypochisbank.com: 9. Collections within Commons retain their individual creators/institutions. Single-creator commissions and a single game production remain concentrated evidence; domain count alone is not diversity.
+Source distribution: commons.wikimedia.org: 8, www.nancypochisbank.com: 9. Collections within Commons retain their individual creators/institutions. Single-creator commissions and a single game production remain concentrated evidence; domain count alone is not diversity. **[December correction](#research-updates) — This sample includes no game production.**
 
 ## Dimension Synthesis
 
@@ -122,6 +129,44 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 
 - [Nancy Pochis Bank commission records](https://www.nancypochisbank.com/portfolio/blue-door-farm-stand-hand-lettering-illustration/).
 
-## Research Updates
+### Research Updates — 2026-11-12
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
+
+## Research History
+
+The 2026-08-02 account follows. See the [dated correction](#research-updates) before using its claims.
+
+## Earlier Dimension Synthesis (2026-08-02)
+
+| Dimension | Canonical | Common | Variant |
+|---|---|---|---|
+| Palette | Source-artifact colors and accessible seasonal contrast. | Accent colors reserved for stamps, labels, warnings, or route markers. | Simplified high-contrast UI themes. |
+| Type | Artifact-specific display lettering paired with readable body text. | Label, ticket, classroom, map, retail, or instruction-sheet captions. | System-font approximations when custom type licensing is unclear. |
+| Texture | Material traces from paper, chalk, plastic, photo, crate, ticket, or print process. | Low-opacity procedural texture that preserves readability. | Flat production variants for dense interfaces. |
+| Shape | Native artifact shapes such as tags, cards, maps, placards, cutouts, boards, labels, or ledgers. | Borders and dividers that echo the source medium. | Modern component radii when usability requires restraint. |
+| Motion | Implied behavior from revealing, stamping, sorting, route progress, flicker, or page turns. | Slow and contextual transitions with reduced-motion fallbacks. | Intentional stillness for print-first or archival treatments. |
+| Spatial | Source layout logic: shelves, boards, maps, ledgers, specimen grids, poster frames, or instruction sheets. | Dense but scannable hierarchy. | More spacious responsive adaptations. |
+| Cultural markers | The markers named in the canonical dictionary entry. | Contextual seasonal, educational, retail, agricultural, memorial, or horror cues. | Broader adjacent fall/Halloween references used sparingly. |
+
+## Earlier Image Descriptions (2026-08-02)
+
+No reusable image corpus was committed in this pass. The profile is based on the user-provided expansion brief plus the corresponding canonical dictionary entry; future research should add linked visual examples with rights notes before raising `image_count` or `evidence_level`.
+
+## Earlier Analysis (2026-08-02)
+
+Harvest Market Chalkboard is seasonal food signage: chalk menus, produce prices, crate displays, kraft labels, handwritten hierarchy, and chalk dust. It fits local commerce, recipe, menu, and market interfaces.
+
+This maintainer profile was created from the supplied expansion brief and the canonical dictionary entry during the 2026-08-02 batch. Evidence is marked limited because no independent image corpus was added in this pass; future research should append source records, representative artifacts, and claim-level provenance before raising confidence.
+
+## Connections
+
+Use the related and boundary notes in `skills/aesthetic-literacy/aesthetics/harvest-market-chalkboard.md` as the current production guidance. The main distinction for this batch is source-artifact logic: each aesthetic should preserve the native medium or setting rather than collapse into generic fall, Halloween, school, retail, farm, or spooky imagery.
+
+### Earlier Research Updates
+
+Initial profile created on 2026-08-02 from the user-provided 20-aesthetic expansion list. Follow-up research should collect source/provenance records in the repository template format, with special cultural review for `dia-de-los-muertos-calavera-graphics`.
+
+## Research Updates
+
+- 2026-12-29: Retire the [August table](#earlier-dimension-synthesis-2026-08-02) as evidence for market lettering. It supplied neither an independent sample nor frequency bands. The [November records](#image-descriptions) support separate readings of the two stalls and the studio commissions. The generic reference to a game production in the November source summary does not apply to this study.

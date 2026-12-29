@@ -2,7 +2,8 @@
 slug: lotto
 label: Lotto Scratcher Commerce
 first_researched: "2026-06-26"
-last_updated: "2026-06-26"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 20
 evidence_level: standard
@@ -11,6 +12,56 @@ aliases: ["scratch-off", "scratch ticket", "instant-win ticket", "state lottery 
 ---
 
 # Lotto Scratcher Commerce
+
+## Current Synthesis — 2026-12-29
+
+On Wisconsin Lottery’s [Double Triple Dollars](#double-triple-dollars), the title and large prize line stay in place when pink circles give way to numbers. Smaller labels keep each trio of numbers with its prize. The more revealing comparison is [Wild Cherry Crossword](#wild-cherry-crossword). You can already read the puzzle words before scratching. The cherries above them hide the letters to look for. Each puzzle has its own key, and the keys switch sides to follow their grids.
+
+Both fronts make a compact advertisement double as a form. The play instructions determine what stays visible. These are two Wisconsin designs from the [June list](#image-descriptions), each shown in two states. The legacy count of 20 remains unverified. The artwork cannot identify a coating, demonstrate a gesture or establish how other states arrange tickets.
+
+## Work and Claim Record (v1)
+
+Reopened the complete issuer images and source texts on 2026-12-29. The keys below use game numbers. The original list numbers identify the corresponding references.
+
+### Double Triple Dollars
+
+- **Work ID:** `wi-2776`. Wisconsin Lottery, June item 1, [game 2776](https://wilottery.com/games/instant-games/double-triple-dollars-2776).
+- **Inspected view:** `dollars-covered` · Still. [Covered front](https://wilottery.com/sites/default/files/2026-06/WI%202776%20Double%20Triple%20Dollars%20FRONT%20V9%20OL.png), V9, 1200×2401.
+- **Inspected view:** `dollars-open` · Still. [Revealed front](https://wilottery.com/sites/default/files/2026-06/WI%202776%20Double%20Triple%20Dollars%20FRONT%20V9%20OL%20unc.png), V9, 1200×2401.
+- **Inspected view:** `dollars-rules` · Source text. [Issuer procedures](https://wilottery.com/games/instant-games/double-triple-dollars-features-procedures), section 6.
+- **Handling:** Issuer links only for both states. Artist and reproduction permissions unverified.
+
+### Wild Cherry Crossword
+
+- **Work ID:** `wi-2758`. Wisconsin Lottery, June item 4, [game 2758](https://wilottery.com/games/instant-games/wild-cherry-crossword-2758).
+- **Inspected view:** `cherry-covered` · Still. [Covered front](https://wilottery.com/sites/default/files/2026-04/WI%202758%20Wild%20Cherry%20Crossword%20FRONT%20C%20V6.png), V6, 580×1160.
+- **Inspected view:** `cherry-open` · Still. [Revealed front](https://wilottery.com/sites/default/files/2026-04/WI%202758%20Wild%20Cherry%20Crossword%20FRONT%20U%20V6.png), V6, 580×1160.
+- **Inspected view:** `cherry-rules` · Source text. [Issuer procedures](https://wilottery.com/games/instant-games/wild-cherry-crossword-features-procedures), opening instructions.
+- **Handling:** Issuer links only for both states. Artist and reproduction permissions unverified.
+
+### Coating account
+
+- **Work ID:** `us5925440a`. Ashraf T. Farag and James J. Carides, June item 8.
+- **Inspected view:** `coating-description` · Source text. [US5925440A](https://patents.google.com/patent/US5925440A/en), published 1999, description of release coats and masking materials.
+- **Handling:** Cite the text for process context only.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `number-fields` · Observed | Five dollar signs above fifteen framed games in `dollars-covered` correspond to a row of five numbers and fifteen ruled groups in `dollars-open`. A barcode appears below them. | High for placement. The images show endpoints only. |
+| `word-fields` · Observed | Two rows of cherries in `cherry-covered` become letters in `cherry-open`. The upper prize banner gives way to a barcode area while the side keys remain. | High for these fronts. Small codes have no verified interpretation here. |
+| `roles` · Documented | The player matches revealed letters to words in `cherry-rules`. The issuer requires ticket validation in `dollars-rules`. | High for these roles. The text does not identify each printed mark. |
+| `mask` · Documented | `coating-description` describes metallic latex among several possible masking materials. | High for that process. The ticket graphics alone cannot establish latex or debris. |
+| `demo` · Proposed | Both `cherry-covered` and `cherry-open` show the keys beside their grids. For a fictional, non-redeemable demo, keep each key readable during a partial reveal and offer a keyboard button to reveal the same result immediately. | Test legibility and equivalent access. No measured drag distance or coverage threshold. |
+
+## Direct Media Audit
+
+Four still views, two distinct ticket designs, one US state issuer. The procedure pages and patent add no designs. The June list identifies seven contemporary ticket fronts, two process references and one historical ticket. The Ohio note names five further games without comparable view records. This review neither adds those names to the sample nor reconstructs the declared corpus from them.
+
+## Research History
+
+The 2026-06-26 account follows. See the [dated correction](#research-updates) before using its claims.
 
 ## Dimension Synthesis
 
@@ -53,8 +104,12 @@ Related aesthetics from the dictionary and candidate set:
 - Adjacent to `b2b-quick-order-grid` only in grid density; lotto grids are play/reveal compartments, not procurement rows.
 - Future siblings could include `bingo-hall`, `sportsbook`, `pachinko-parlor`, or `racing-tote-board`, but none are part of this implementation pass.
 
-## Research Updates
+### Earlier Research Updates
 
 Initial profile created on 2026-06-26 from a 20-reference lotto corpus plus 10 technical/manufacturing/history references. Pinterest was used as public discovery only; official state lottery galleries and manufacturing/security references were weighted more heavily. Evidence is strongest on ticket fronts, scratch-layer production logic, and prize hierarchy, and weaker on ticket backs, retailer display strips, and close-up latex/foil macro photography.
 
 2026-06-26 realistic scratcher update: the Ohio Lottery Hot 7's, $50 Billion, $25/$50/$250, Let It Snow, and Fun 5s references show that the design should read as a loud printed retail artifact, not a clean digital commerce card. Strengthen implementation guidance around red/orange/yellow flame palettes, neon blue/purple/magenta gradients, gold foil headlines, black-outlined prize typography, instruction microcopy, price badge and lottery badge placement, void marker/serial/validation box production details, and repeated winning-number/your-number/prize cells. The scratch surface should be described as grey/silver latex over discrete cells, with ragged partial removal, dust, residue, and debris along the brush path; this supports gradual drag reveal and prevents full reveal on click. Preserve visible fictional, specimen, non-redeemable, no-cash-value framing so the aesthetic remains a demo literacy pattern rather than a real-money lottery product.
+
+## Research Updates
+
+- 2026-12-29: Withdraw the [June bands](#dimension-synthesis). The [original notes](#earlier-research-updates) report 20 references without an identifiable 20-work denominator or trait counts. Treat the latex, debris and drag claims in the [June analysis](#analysis) as process possibilities or design proposals. The [two-state comparison](#direct-media-audit) supplies no motion evidence.

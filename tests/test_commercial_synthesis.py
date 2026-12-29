@@ -1,0 +1,63 @@
+"""Read the commercial graphics comparisons before their source histories (#319)."""
+
+from synthesis_reader import read_sections
+
+
+def read_comparison(slug, date):
+    lead, claims, history = read_sections(slug)
+    assert date in history
+    if slug != "harvest-market-chalkboard":
+        assert "≥70%" in history
+    return lead, claims.split("\n## ", 1)[0]
+
+
+def test_wisconsin_ticket_states_are_distinct_from_web_behavior():
+    lead, evidence = read_comparison("lotto", "2026-06-26")
+    assert "Double Triple Dollars" in lead and "Wild Cherry Crossword" in lead
+    assert "Wisconsin" in lead and "unverified" in lead
+    assert " 20 " in lead
+    assert "2776" in evidence and "2758" in evidence
+    assert "US5925440A" in evidence
+    demo = next(line for line in evidence.splitlines() if "`demo`" in line)
+    assert "`cherry-covered`" in demo and "`cherry-open`" in demo
+    assert "· Proposed" in demo and "keyboard" in demo
+
+
+def test_market_units_have_a_place_beside_the_goods_unlike_a_cafe_list():
+    lead, evidence = read_comparison("harvest-market-chalkboard", "2026-08-02")
+    assert "Leucate" in lead and "Kyoto" in lead and "30 g" in lead
+    assert "Blue Door" in lead and "17" in lead
+    assert "commons-1060586" in evidence and "commons-90024194" in evidence
+    assert "BDFStooBreakfast" in evidence and "· Inferred" in evidence
+
+
+def test_box_titles_can_carry_the_theme_without_an_illustrated_scene():
+    lead, evidence = read_comparison("board-game-box-art", "2026-07-08")
+    assert "Take Time" in lead and "Ahoy" in lead and "TEN" in lead
+    assert "32" in lead and "clock" in lead
+    assert "Maud Chalmel" in evidence and "TEN_Rulebook.pdf#page=2" in evidence
+    assert "BG32" in evidence and "LIBELLUD_TAKETIME_BOX_LEFT_ML" in evidence
+
+
+def test_themed_service_is_read_alongside_the_appropriation_critique():
+    lead, evidence = read_comparison("tiki-polynesian-pop", "2026-07-08")
+    assert "Mai-Kai" in lead and "1956" in lead and "2009" in lead
+    assert "Pasifika" in lead and "Burke" in lead and "Kahiki" in lead
+    assert "History7.png" in evidence and "commons-172014429" in evidence
+    assert "abolish-the-tiki-bar" in evidence and "· Documented" in evidence
+
+
+def test_november_source_summaries_link_to_the_game_production_correction():
+    for slug in ("harvest-market-chalkboard", "tiki-polynesian-pop"):
+        _, record, history = read_sections(slug)
+        summary = next(line for line in record.splitlines() if "game production" in line)
+        assert "(#research-updates)" in summary
+        updates = history.split("## Research Updates")[1]
+        assert "2026-12-29" in updates and "game production" in updates
+
+
+def test_tiki_type_row_scopes_lettering_to_the_sign_and_vessel():
+    _, record, _ = read_sections("tiki-polynesian-pop")
+    row = next(line for line in record.splitlines() if line.startswith("| Type |"))
+    assert "(#research-updates)" in row
+    assert "(#san-francisco-bar)" in row and "(#kahiki-fireplace-mug)" in row
