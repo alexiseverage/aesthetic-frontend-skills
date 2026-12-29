@@ -2,7 +2,8 @@
 slug: ai-slop-synthetic-corporate-art
 label: AI Slop / Synthetic Corporate Art
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 18
 evidence_level: standard
@@ -12,96 +13,58 @@ aliases: ["AI slop", "synthetic corporate art", "AI-generated corporate illustra
 
 # AI Slop / Synthetic Corporate Art
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Safe SaaS pastels/blues/corals/greens, or oversaturated glossy feed-bait colors and uncanny synthetic realism. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
-| Type | Generic geometric sans, CTA slogans, platform captions, malformed generated text, and bland onboarding copy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
-| Texture | Frictionless vector smoothness, stock gloss, impossible cleanliness, synthetic depth, over-rendered detail, and absent hand-feel. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
-| Shape | Rounded vector humans, elastic limbs, simplified props, generic workplace tableaux, and malformed attention-bait objects. | Repeated UI modules echoing the source object model | Softened modern component variants |
-| Motion | Autoplay loops, feed-ready morphs, friendly corporate reassurance, and stop-scroll spectacle. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
-| Spatial | White-space onboarding scenes, pseudo-inclusive workplaces, endless feed tiles, impossible environments, and de-authored non-places. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
-| Cultural markers | Algorithm farming, SEO spam, generated nostalgia, fake authenticity, mislabeled AI content, Big Tech friendliness theater, and stock mimicry. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+Read the picture with the claim beside it. A Facebook post presents a [wooden dog](#wooden-dog) as the poster’s handiwork. Jason Koebler traces the images to Michael Jones and reports that other pages took them. The apparent grain lends weight to the false impression of authorship. In [Twilight Tunnel](#glasgow-promotion) a glowing passage and rows of colored swatches seem to specify what a ticket buys. One tiny label below the arch reads “DIM TIGHT”.
 
-## Image Descriptions
+Here “AI slop” describes synthetic imagery that lends a convincing surface to a hollow claim. The pictures alone cannot establish the tool, effort or intent behind a post. “Synthetic corporate art” remains a tentative extension. BUCK documents [Alegria](#facebook-alegria) as a commissioned illustration system with its own design team. Of [18 projects](#direct-media-audit), 12 are posts from Faithful. Only one is an event campaign. Corporate stock and moving images remain open questions.
 
-1. [https://example.invalid/source-packet] — See local parent research packet for source evidence.
+## Work and Claim Record (v1)
 
-## Analysis
+Reopened three complete archived views on 2026-12-29, fitted to screen. Dimensions follow the [November records](#individually-inspected-qualifying-records). The Alegria comparison uses studio documentation only.
 
-AI Slop / Synthetic Corporate Art is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: synthetic surface + attention/platform optimization + genericity or superficial legibility + loss of authorial specificity. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+### Wooden dog
 
-Treat critically and descriptively, not aspirationally; distinguish AI slop from thoughtful AI art.
+- **Work ID:** `as01`. AS01, wood-dog series attributed to Michael Jones. The post appears under Animals We Love.
+- **Inspected view:** `dog-post` · Still. [December 7 post with caption](https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2023/12/Screenshot-2023-12-16-at-7.04.02-PM.png), 1212×1598.
+- **Inspected view:** `dog-report` · Source text. [Jason Koebler, 404 Media, 18 December 2023](https://www.404media.co/facebook-is-being-overrun-with-stolen-ai-generated-images-that-people-think-are-real/), public opening and attribution following the image sequence.
+- **Handling:** Link to 404 Media’s capture and reporting. Rights to the image and screenshot unconfirmed.
 
-Source-grounded implementation brief:
+### Woven car
 
-### 12) `ai-slop-synthetic-corporate-art`
-- `knowledge/aesthetics/ai-slop-synthetic-corporate-art.md`
-  - Open with an uncertainty note: “synthetic corporate art” is not a stable canonical label in the source set; the strongest evidence supports an emergent hybrid between AI slop and Corporate Memphis/Alegria logic. Source: `surreal-goth-cyber-ai.md` / `ai-slop-synthetic-corporate-art`.
-- `skills/aesthetic-literacy/aesthetics/ai-slop-synthetic-corporate-art.md`
-  - Core dimensions: synthetic surface, attention-optimized genericity, branch split between friendly corporate vectors and uncanny feed-bait spectacle, frictionless or stop-scroll motion, de-authored space.
-  - Anti-pattern: treating it as neutral innovation or a stable classic style.
-- Boundary guardrail
-  - Keep separate from `corporate-memphis` as a pre-AI predecessor and from deliberate critical/experimental AI art. Source: `surreal-goth-cyber-ai.md` / `ai-slop-synthetic-corporate-art`.
+- **Work ID:** `ai09`. AI09, Interesting stories, image maker unknown.
+- **Inspected view:** `car-post` · Still. [December 22 post and warning](https://misinforeview.hks.harvard.edu/wp-content/uploads/2024/08/F9-old.png), 1118×1432.
+- **Inspected view:** `car-study` · Source text. [Renée DiResta and Josh A. Goldstein, 15 August 2024](https://misinforeview.hks.harvard.edu/article/how-spammers-and-scammers-leverage-ai-generated-images-on-facebook-for-audience-growth/), Figure 9 and Methods.
+- **Handling:** Link only to HKS Misinformation Review. No separate clearance for the archived post.
 
-## Connections
+### Glasgow promotion
 
-Related aesthetics from the dictionary and candidate set:
-- Distinct from `corporate-memphis`: Corporate Memphis is the pre-AI illustration ancestor; this slug describes synthetic/degraded AI abundance and platform slop.
+- **Work ID:** `aw09`. AW09, House of Illuminati, Willy’s Chocolate Experience. Individual illustrators unknown.
+- **Inspected view:** `tunnel` · Still. [Full campaign capture, third row](https://fakebelieve.blog/wp-content/uploads/2024/02/8.png), 1383×2810.
+- **Inspected view:** `event-analysis` · Source text. [William Dance, FakeBelieve, 27 February 2024](https://fakebelieve.blog/2024/02/27/generative-ai-images/), opening context and organizer account.
+- **Handling:** Link only to Dance’s archive. No reuse permission confirmed for the promotion or capture.
 
-## Research Updates
+### Facebook Alegria
 
-Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+- **Work ID:** `al01`. AL01, BUCK for Facebook, design lead Xoana Herrera.
+- **Inspected view:** `studio` · Source text. [BUCK project account](https://buck.co/work/facebook-alegria), introduction, Core Principles and credits.
+- **Handling:** Cite the studio. No reuse of illustrations or animations.
 
-### Parent research excerpt
+### Claims
 
-## `ai-slop-synthetic-corporate-art` — AI Slop / Synthetic Corporate Art
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `surface` · Observed | In `dog-post` stripes run along the dog’s flank while short marks crowd its face. The first-person caption claims handwork. | High for visible marks. The image cannot verify carving. |
+| `transfer` · Documented | In `dog-report` Koebler attributes the generated series to Jones and describes its unauthorized circulation across pages. | High for reported attribution. Individual posting motives remain unknown. |
+| `framing` · Observed | In `car-post` the basket weave continues over the bonnet and round wheel covers. A request for appreciation appears above the image and a warning below it. | High for placement. The warning belongs to the platform frame. |
+| `verification` · Documented | In `car-study` DiResta and Goldstein trace that warning to Congo Check and explain how repeated captions helped them find pages. | High for the study’s account. The selection favors repetition. |
+| `promise` · Observed | The pink panel in `tunnel` describes a dim passage. Beneath the illustrated arch one swatch bears the label “DIM TIGHT”. | High for the mismatch. The capture cannot show the actual venue. |
+| `promotion` · Documented | Dance identifies the organizer and describes generated promotional images in `event-analysis`. | Moderate for provenance. No production files checked. |
+| `commission` · Documented | BUCK dates Facebook’s approach to 2017 in `studio` and describes building a system with oversized limbs and flat shapes over the following year. | High for studio chronology. Alegria stays outside the sample. |
+| `reading` · Inferred | In `dog-post` and `tunnel` accumulated detail makes a claim look specific. Checking authorship or reading the labels exposes a gap. The repeatable shapes in `studio` provide no such evidence on their own. | Moderate for these examples. Neither a test for AI nor a judgment on Jones’s work. |
+| `desk` · Proposed | Pair each fictional promotion with its source credit. Let a reviewer flag a discrepancy like the one in `dog-report`. | Check that the credit stays visible when the image is unavailable. |
 
-Evidence count: 7 sources ([AI1]-[AI7])
-
-> [!warning] Unverified
-> “Synthetic corporate art” does not appear to be a stable, widely canonical label in the source set. The evidence supports two adjacent phenomena instead: (1) AI slop as high-volume, low-meaning synthetic content [AI1][AI2][AI3][AI6], and (2) Corporate Memphis / Alegria as the earlier big-tech flat-illustration template that contemporary AI-generated corporate visuals often imitate or cheapen further [AI4][AI5][AI7]. The safest repo treatment is to frame this slug as an emergent hybrid aesthetic rather than a settled movement.
-
-### Source bibliography / URLs
-
-- [AI1] defines AI slop operationally as brute-force spam for algorithms rather than humans.
-- [AI2] grounds the phenomenon in platform experience: Pinterest feeds, mislabeled human art, and reference pollution.
-- [AI3] broadens the cultural stakes: volume, vulgarity, changing standards of interestingness, and the cheapening of images.
-- [AI4] documents the predecessor style most likely to underwrite “synthetic corporate art”: Corporate Memphis as flat, scalable, homogenized big-tech illustration.
-- [AI5] explains Alegria/Corporate Memphis as engineered friendliness used to soften big-tech power and provide replicable, anonymous inclusivity.
-- [AI6] gives a compact definition of AI slop: high-volume, low-effort, synthetic attention-economy content, often banal but easy to process.
-- [AI7] gives the core visual grammar of Corporate Memphis: flat colors, disproportionate limbs, simple vector figures, bright/pastel friendliness, easy reproducibility.
-
-### Visual evidence summary
-
-- AI slop appears as endless, quick-turn synthetic images or videos optimized for feeds, clicks, and platform ranking rather than durable meaning [AI1][AI2][AI6].
-- On the image side, sources describe a flood of generic but eye-catching content: surreal horrors, nostalgia bait, clickbait junk, and visually “cheapened” outputs [AI1][AI3][AI6].
-- “Synthetic corporate art” is best understood as AI systems reusing the visual logic of Corporate Memphis/Alegria: flat vectors, friendly blob people, bright or mid-tone palettes, simplified inclusive bodies, and frictionless positivity [AI4][AI5][AI7].
-- The hybrid failure mode is important: AI can mass-produce bland corporate illustration, stock-photo-like pseudo-authenticity, or grotesque pseudo-surreal images depending on prompt and platform incentive [AI1][AI2][AI3].
-
-### Seven-dimension synthesis
-
-- Palette: two common branches dominate. Branch A: mid-tone corporate pastels and safe SaaS blues/corals/greens inherited from Alegria [AI4][AI5][AI7]. Branch B: oversaturated attention-bait colors, glossy highlights, and uncanny synthetic realism in feed-optimized slop [AI1][AI3][AI6].
-- Type: generic geometric sans, CTA-optimized platform text, slogan-ready captions, or no meaningful type at all; when text appears in slop contexts it is often generic, malformed, or purely bait-oriented [AI1][AI3][AI4].
-- Texture: frictionless smoothness, vector flatness, stock-photo gloss, impossible cleanliness, synthetic depth, or over-rendered junk detail; human hand-feel is usually absent [AI2][AI3][AI5][AI7].
-- Shape: Corporate branch uses rounded vector humans, simplified props, and elastic limbs; slop branch uses malformed yet instantly legible attention hooks, often with superficial competence but hidden incoherence [AI4][AI5][AI6][AI7].
-- Motion: autoplay loops, feed-ready morphs, short-form spectacle, and constant iteration. In corporate variants, motion is gentle and reassuring; in slop variants, motion exists to stop scrolling [AI1][AI3].
-- Spatial: white-space-heavy onboarding scenes, pseudo-inclusive workplace tableaux, endless feed tiles, or generic impossible environments with no lived specificity [AI2][AI4][AI5].
-- Cultural markers: algorithm farming, SEO spam, generated nostalgia, fake authenticity, “AI modified” contamination, Big Tech friendliness theater, stock-illustration mimicry, and quantity-over-meaning production [AI1][AI2][AI3][AI5][AI6].
-
-### Related-aesthetic boundaries
-
-- Distinct from `corporate-memphis`: Corporate Memphis is a historically specific pre-AI illustration system; this slug should describe the synthetic, post-generative extension or degradation of that logic, not overwrite the existing entry [AI4][AI5][AI7].
-- Distinct from `glitch` or deliberate internet-surrealism: AI slop is usually not intentionally critical or subculturally coded; its weirdness often comes from optimization, haste, or model failure [AI1][AI3][AI6].
-- Distinct from thoughtful AI art: sources repeatedly distinguish experimentation or intentional artistic use from the mass-produced, feed-chasing, low-meaning outputs labeled slop [AI3][AI6].
-
-### Implementation notes for dictionary entries
-
-- Strongly recommend that the final dictionary entry name the ambiguity directly. Candidate framing: “AI Slop / Synthe
-
-
-### 2026-11-12 — direct-media audit and definition correction
+## 2026-11-12 — direct-media audit and definition correction
 
 The inherited bibliography and placeholder source are retained as historical records, not verified media. Current metadata records **18 qualifying unique projects** from a broader48-version ledger. The earlier percentage headings were template labels, not measured frequencies. The critical label remains unstable: visual polish, AI use and corporate illustration do not individually establish slop. Provenance, editorial care, specificity and distribution context matter.
 
@@ -166,3 +129,99 @@ Context: [DiResta and Goldstein's primary study](https://misinforeview.hks.harva
 ### Application decision
 
 Retain the combined catalog identity with explicit uncertainty. Critical fictional quotation: a polished almost-STUDIO creative-review desk uses glossy procedural objects and deliberately hollow claims; inspect a claim, flag a concern, hold a sample and move to another brief. Its pastels, meaningless110% statistic, star/orbit forms, names and typography are original application choices, not copied feed posts or proof of a stable corporate-slop style. A useful, carefully authored critical showcase should remain high quality even while exposing superficial creative work. No person, disability stereotype, religious figure, real endorsement or deception is required. generated=false in analytical ledgers distinguishes externally published evidence from our new application assets, not human authorship. Corporate-provenance,30-work and motion gaps remain open.
+
+## Research History
+
+Read the [December correction](#research-updates) before using the July notes.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Safe SaaS pastels/blues/corals/greens, or oversaturated glossy feed-bait colors and uncanny synthetic realism. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
+| Type | Generic geometric sans, CTA slogans, platform captions, malformed generated text, and bland onboarding copy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
+| Texture | Frictionless vector smoothness, stock gloss, impossible cleanliness, synthetic depth, over-rendered detail, and absent hand-feel. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
+| Shape | Rounded vector humans, elastic limbs, simplified props, generic workplace tableaux, and malformed attention-bait objects. | Repeated UI modules echoing the source object model | Softened modern component variants |
+| Motion | Autoplay loops, feed-ready morphs, friendly corporate reassurance, and stop-scroll spectacle. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
+| Spatial | White-space onboarding scenes, pseudo-inclusive workplaces, endless feed tiles, impossible environments, and de-authored non-places. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
+| Cultural markers | Algorithm farming, SEO spam, generated nostalgia, fake authenticity, mislabeled AI content, Big Tech friendliness theater, and stock mimicry. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+
+## Image Descriptions
+
+1. [https://example.invalid/source-packet] — See local parent research packet for source evidence.
+
+## Analysis
+
+AI Slop / Synthetic Corporate Art is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: synthetic surface + attention/platform optimization + genericity or superficial legibility + loss of authorial specificity. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+
+Treat critically and descriptively, not aspirationally; distinguish AI slop from thoughtful AI art.
+
+Source-grounded implementation brief:
+
+### 12) `ai-slop-synthetic-corporate-art`
+- `knowledge/aesthetics/ai-slop-synthetic-corporate-art.md`
+  - Open with an uncertainty note: “synthetic corporate art” is not a stable canonical label in the source set; the strongest evidence supports an emergent hybrid between AI slop and Corporate Memphis/Alegria logic. Source: `surreal-goth-cyber-ai.md` / `ai-slop-synthetic-corporate-art`.
+- `skills/aesthetic-literacy/aesthetics/ai-slop-synthetic-corporate-art.md`
+  - Core dimensions: synthetic surface, attention-optimized genericity, branch split between friendly corporate vectors and uncanny feed-bait spectacle, frictionless or stop-scroll motion, de-authored space.
+  - Anti-pattern: treating it as neutral innovation or a stable classic style.
+- Boundary guardrail
+  - Keep separate from `corporate-memphis` as a pre-AI predecessor and from deliberate critical/experimental AI art. Source: `surreal-goth-cyber-ai.md` / `ai-slop-synthetic-corporate-art`.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+- Distinct from `corporate-memphis`: Corporate Memphis is the pre-AI illustration ancestor; this slug describes synthetic/degraded AI abundance and platform slop.
+
+### July research notes
+
+Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+
+### Parent research excerpt
+
+## `ai-slop-synthetic-corporate-art` — AI Slop / Synthetic Corporate Art
+
+Evidence count: 7 sources ([AI1]-[AI7])
+
+> [!warning] Unverified
+> “Synthetic corporate art” does not appear to be a stable, widely canonical label in the source set. The evidence supports two adjacent phenomena instead: (1) AI slop as high-volume, low-meaning synthetic content [AI1][AI2][AI3][AI6], and (2) Corporate Memphis / Alegria as the earlier big-tech flat-illustration template that contemporary AI-generated corporate visuals often imitate or cheapen further [AI4][AI5][AI7]. The safest repo treatment is to frame this slug as an emergent hybrid aesthetic rather than a settled movement.
+
+### Source bibliography / URLs
+
+- [AI1] defines AI slop operationally as brute-force spam for algorithms rather than humans.
+- [AI2] grounds the phenomenon in platform experience: Pinterest feeds, mislabeled human art, and reference pollution.
+- [AI3] broadens the cultural stakes: volume, vulgarity, changing standards of interestingness, and the cheapening of images.
+- [AI4] documents the predecessor style most likely to underwrite “synthetic corporate art”: Corporate Memphis as flat, scalable, homogenized big-tech illustration.
+- [AI5] explains Alegria/Corporate Memphis as engineered friendliness used to soften big-tech power and provide replicable, anonymous inclusivity.
+- [AI6] gives a compact definition of AI slop: high-volume, low-effort, synthetic attention-economy content, often banal but easy to process.
+- [AI7] gives the core visual grammar of Corporate Memphis: flat colors, disproportionate limbs, simple vector figures, bright/pastel friendliness, easy reproducibility.
+
+### Visual evidence summary
+
+- AI slop appears as endless, quick-turn synthetic images or videos optimized for feeds, clicks, and platform ranking rather than durable meaning [AI1][AI2][AI6].
+- On the image side, sources describe a flood of generic but eye-catching content: surreal horrors, nostalgia bait, clickbait junk, and visually “cheapened” outputs [AI1][AI3][AI6].
+- “Synthetic corporate art” is best understood as AI systems reusing the visual logic of Corporate Memphis/Alegria: flat vectors, friendly blob people, bright or mid-tone palettes, simplified inclusive bodies, and frictionless positivity [AI4][AI5][AI7].
+- The hybrid failure mode is important: AI can mass-produce bland corporate illustration, stock-photo-like pseudo-authenticity, or grotesque pseudo-surreal images depending on prompt and platform incentive [AI1][AI2][AI3].
+
+### Seven-dimension synthesis
+
+- Palette: two common branches dominate. Branch A: mid-tone corporate pastels and safe SaaS blues/corals/greens inherited from Alegria [AI4][AI5][AI7]. Branch B: oversaturated attention-bait colors, glossy highlights, and uncanny synthetic realism in feed-optimized slop [AI1][AI3][AI6].
+- Type: generic geometric sans, CTA-optimized platform text, slogan-ready captions, or no meaningful type at all; when text appears in slop contexts it is often generic, malformed, or purely bait-oriented [AI1][AI3][AI4].
+- Texture: frictionless smoothness, vector flatness, stock-photo gloss, impossible cleanliness, synthetic depth, or over-rendered junk detail; human hand-feel is usually absent [AI2][AI3][AI5][AI7].
+- Shape: Corporate branch uses rounded vector humans, simplified props, and elastic limbs; slop branch uses malformed yet instantly legible attention hooks, often with superficial competence but hidden incoherence [AI4][AI5][AI6][AI7].
+- Motion: autoplay loops, feed-ready morphs, short-form spectacle, and constant iteration. In corporate variants, motion is gentle and reassuring; in slop variants, motion exists to stop scrolling [AI1][AI3].
+- Spatial: white-space-heavy onboarding scenes, pseudo-inclusive workplace tableaux, endless feed tiles, or generic impossible environments with no lived specificity [AI2][AI4][AI5].
+- Cultural markers: algorithm farming, SEO spam, generated nostalgia, fake authenticity, “AI modified” contamination, Big Tech friendliness theater, stock-illustration mimicry, and quantity-over-meaning production [AI1][AI2][AI3][AI5][AI6].
+
+### Related-aesthetic boundaries
+
+- Distinct from `corporate-memphis`: Corporate Memphis is a historically specific pre-AI illustration system; this slug should describe the synthetic, post-generative extension or degradation of that logic, not overwrite the existing entry [AI4][AI5][AI7].
+- Distinct from `glitch` or deliberate internet-surrealism: AI slop is usually not intentionally critical or subculturally coded; its weirdness often comes from optimization, haste, or model failure [AI1][AI3][AI6].
+- Distinct from thoughtful AI art: sources repeatedly distinguish experimentation or intentional artistic use from the mass-produced, feed-chasing, low-meaning outputs labeled slop [AI3][AI6].
+
+### Implementation notes for dictionary entries
+
+- Strongly recommend that the final dictionary entry name the ambiguity directly. Candidate framing: “AI Slop / Synthe
+
+## Research Updates
+
+- 2026-12-29: Confirm the [November correction](#direct-media-audit) and withdraw the [July percentages](#dimension-synthesis). The [placeholder](#image-descriptions) and seven bibliography labels identify no inspected sample or trait counts. November counted 18 projects without measuring those rates or viewing motion. Keep the [corporate extension](#parent-research-excerpt) provisional. The [studio account](#facebook-alegria) supplies project credits because the individual portfolio link was unavailable.

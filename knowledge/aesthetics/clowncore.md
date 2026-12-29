@@ -2,7 +2,8 @@
 slug: clowncore
 label: Clowncore
 first_researched: "2026-07-29"
-last_updated: "2026-11-11"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 30
 evidence_level: standard
@@ -12,78 +13,51 @@ aliases: ["clown core", "clowncore aesthetic"]
 
 # Clowncore
 
-Current evidence correction: the 2026-11-11 direct-media audit below supersedes the earlier source-link count and unmeasured percentage headings. Thirty qualifying unique still works were inspected. The earlier ten numbered links are discovery/context records, not ten proven image inspections.
+## Current Synthesis — 2026-12-29
 
-## Dimension Synthesis
+[Kamran](#kamran) puts bright buttons on a pointed hat and paints a blue mouth that turns down at both ends. Those colors could suggest a party. The painted expression complicates the invitation. In a 2020 Dazed interview Kamran describes the pleasure of trying a different character each time. We can see the pose. Only the interview tells us what the practice means to Kamran.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Primary-color and candy-rainbow intensity anchored by red, yellow, blue, bubblegum pink, confetti brights, and carnival accents. | Mixed prints, saturated checker or diamond contrasts, sticker-sheet multicolor stacking. | Pastel clowncore, neon clowncore, dark clowncore, or Pierrot-adjacent black/white branches when clown coding remains explicit. |
-| Type | Playful display lettering, party signage, novelty captions, and inflated headline voices for identity moments. | Rounded or circus-tinted display faces paired with calmer condensed grotesk, mono, or readable sans support type. | Decorative serif or harlequin-inflected lettering for theatrical variants; avoid woodtype poster dominance. |
-| Texture | Face paint, greasepaint, pom-poms, ruffles, sequins, kandi beads, stickers, confetti, balloons, glossy toy plastic, costume trim. | Shiny plastic, felt, striped tights, paper-party supplies, sticker collage, moodboard layering. | Grime, photocopy abrasion, or moody fabric for clownpunk/dark branches. |
-| Shape | Polka dots, harlequin diamonds, rounded pom-poms, oversized collars, bows, buttons, balloons, clown silhouettes, ruff scallops. | Playful asymmetry, stacked accessories, toy-theatre frames, vanity/trunk compartments around a performer or prop. | Eerie long shadows, jagged punk badges, or restrained Pierrot tear/crescent symbols. |
-| Motion | Bounce, pop, confetti burst, rubbery entrance, quick-change reveal, mirror-bulb chase, juggling-path arcs. | Sticker peel, bead swing, ruffle flutter, compact flip, prop-trunk opening. | Slow eerie drift or jitter for dark clowncore/clownpunk; always provide reduced-motion freezes. |
-| Spatial | Playful clutter around a focal performer, makeup trunk, dressing room, playroom, party table, funhouse corner, or toy theatre. | Collectible clusters, edge decoration, self-portrait/profile framing, badge-board organization. | Broad circus/carnival venue space only as context, not the primary structure. |
-| Cultural markers | Clown makeup, red noses, painted stars/tears, rainbow hair, overalls, suspenders, ruffs, Peter Pan collars, circus tights, kandi, balloons, confetti, novelty props, clown OCs, clownblr, queer/trans self-fashioning. | Decora/kidcore/rave/emo adjacency, party-supply nostalgia, character play, reclaiming “clown” language. | Horror clown, clownpunk, dark clowncore, pastel or neon clowncore as named subset modes. |
+The emphasis shifts with the wearer. For [Sara Camposarcone](#sara-camposarcone), a folded yellow ruff above a blazer fits a personal wardrobe. In [Alexis Loftis’s fashion story](#sartorial-fashion-story), narrow stripes emerge from a heap of white fabric and end in enormous black shoes. Loftis draws on Pierrot for the white silhouette. Exaggerating one feature against another can carry the character even when the rainbow recedes.
 
-## Image Descriptions
+Dazed published 24 of the [30 stills](#direct-media-audit). They cannot date the first use of Clowncore, speak for everyone who dresses this way or tell us how a performance moves.
 
-1. https://www.dazeddigital.com/fashion/article/51055/1/clowncore-tiktok-circus-inspiration-2020-trend-clowns-gender-expression — Press evidence for clowncore as a 2020 TikTok/Instagram fashion and makeup trend with queer/trans self-expression.
-2. https://screenshot-media.com/culture/internet-culture/clowncore-aesthetic/ — Interview-based account of clowncore as escapist internet identity, makeup, fashion, Harajuku/decora overlap, and clownpunk adjacency.
-3. https://i-d.co/article/clowncore-tiktok-fashion-trend/ — 2024 fashion coverage documenting larger-scale TikTok usage, jewelry/kandi trading, and runway/editorial translation.
-4. https://www.pinterest.com/ideas/clowncore-aesthetic/957252283340/ — Moodboard evidence for clown dolls, sequins, stickers, party supplies, candy color, and profile-picture culture.
-5. https://www.tumblr.com/tagged/clowncore — Live tag evidence connecting clowncore to clown art, clown makeup, clown OCs, clownblr, and self-styled clown imagery.
-6. https://www.tumblr.com/tagged/circuscore — Adjacent tag evidence showing circuscore’s overlap with clowncore rather than a cleaner standalone boundary.
-7. https://www.pinterest.com/ideas/circuscore-aesthetic/960921198753/ — Search-board evidence for circuscore as broader circus imagery, useful as a related term rather than the primary slug.
-8. https://www.pinterest.com/ideas/jestercore-aesthetic/899381289139/ — Search-board evidence for jester adjacency and diamond/bell motifs.
-9. https://www.pinterest.com/ideas/pierrot-aesthetic/933919123503/ — Adjacent evidence for a distinct monochrome Pierrot lane rather than the default clowncore center.
-10. https://en.wikipedia.org/wiki/Clown — Historical/background source for clown performance, makeup, costume, and norm-reversal context.
+## Work and Claim Record (v1)
 
-## Analysis
+Reopened three complete stills and the accompanying accounts on 2026-12-29. Dimensions give the linked renditions, viewed fitted to screen. IDs follow the [November list](#qualifying-full-media-records).
 
-Clowncore is application-ready when the design system starts from embodied clown persona rather than from a carnival venue or vintage circus poster. The load-bearing pattern is explicit clown makeup or costume grammar + tactile festive/toy materiality + self-performance or character-play tone + bright celebratory chaos, with darker or Pierrot-inflected branches named as subsets instead of treated as the default.
+### Kamran
 
-The term is best framed as an internet-native contemporary aesthetic with distributed emergence across Instagram beauty, TikTok, Tumblr, Pinterest, and fashion/editorial coverage. Dazed and i-D both document strong queer/trans-friendly identity-performance readings; Screenshot Media adds interviews that connect clowncore to escapism, reclaiming “clown” language, Japanese fashion, decora, kidcore, rave, and clownpunk. Pinterest and Tumblr evidence supports the visual cluster: stickers, sequins, party supplies, clown dolls, OCs, makeup, and clownblr community circulation.
+- **Work ID:** `cl06`. CL06, @kamranmc, [Dazed gallery](https://www.dazeddigital.com/fashion/gallery/29195/2/clowncore), slide 06.
+- **Inspected view:** `cone` · Still. [Portrait with buttoned hat](https://images-prod.dazeddigital.com/1080/azure/dazed-prod/1290/8/1298798.jpg), 1080×1350.
+- **Inspected view:** `role` · Source text. [Hatti Rex, Dazed, 11 December 2020](https://www.dazeddigital.com/fashion/article/51055/1/clowncore-tiktok-circus-inspiration-2020-trend-clowns-gender-expression), Kamran’s comments following Jess Grillo.
+- **Handling:** Link only. Dazed captions the look with the account handle. Photographer and reuse terms unconfirmed.
 
-Source-grounded implementation brief:
+### Sara Camposarcone
 
-- `knowledge/aesthetics/clowncore.md`
-  - Evidence level is standard because the source set combines press/interview coverage, live tag pages, and moodboard/search surfaces documenting more than ten distinct recurring visual references.
-  - Treat `circuscore` as an adjacent broad-tent term, not a canonical alias. It may inform striped canopy or ringmaster motifs only when performer identity remains central.
-- `skills/aesthetic-literacy/aesthetics/clowncore.md`
-  - Core dimensions: primary/candy rainbow palette, playful display type, greasepaint/pom-pom/kandi/confetti texture, dots/diamonds/ruff shapes, bounce/pop/reveal motion, dressing-room or prop-trunk spatial logic.
-  - Anti-pattern: generic rainbow maximalism without clown signifiers; vintage circus posters without makeup/persona; horror-clown shock by default.
+- **Work ID:** `cl12`. CL12, Sara Camposarcone, credited by Input.
+- **Inspected view:** `ruff` · Still. [Green jacket against orange wall](https://imgix.bustle.com/uploads/image/2022/3/31/12803d66-9da2-4466-a4ac-0a43e126e280-screen-shot-2022-03-31-at-114352-am.jpg), 1000×1300.
+- **Inspected view:** `wardrobe` · Source text. [Maya Ernest, Input, 1 April 2022](https://www.inverse.com/input/style/clowncore-fashion-trend-tiktok), “Act a fool” gallery and interview.
+- **Handling:** Link only to Input’s reproduction. Separate photographer credit and permission unknown.
 
-## Connections
+### Sartorial fashion story
 
-Related aesthetics from the dictionary and candidate set:
+- **Work ID:** `cl25`. CL25, Alexis Loftis, styling and text, Sartorial Magazine.
+- **Inspected view:** `balloons` · Still. [Opening photograph by Britney Spangenberg](https://images.squarespace-cdn.com/content/v1/59fdd30f914e6b058fd9837e/b5edf49b-e7dd-460a-9511-057a359876b4/IMG_6663.jpg), 2500×1585.
+- **Inspected view:** `styling` · Source text. [Sartorial, 31 October 2022](https://sartorialmagazine.com/fashion-1/2022/10/30/clowncore-a-look-into-the-aesthetics-of-clowns), credits and Pierrot discussion. Date follows the page footer.
+- **Handling:** Link only. No permission confirmed for Spangenberg’s photograph. The shoot credits several models without assigning names to frames.
 
-- Distinct from `fairground-carnival-poster-art`: clowncore is performer, makeup, costume, prop, and internet identity language; fairground/carnival poster art is broadside, dense type, print wear, and showman-advertising hierarchy.
-- Distinct from `decora-kei`: both use bright accessories, but decora-kei centers Harajuku accessory stacking and kawaii self-styling; clowncore needs clown semiotics and absurd performance.
-- Distinct from `barbiecore`: clowncore is more primary/rainbow, costume-theatrical, and absurd than hot-pink doll-glam.
-- Distinct from `dreamcore-weirdcore`: dark clowncore may borrow unease, but clowncore remains embodied and performative rather than liminal image dislocation.
-- Distinct from `goblincore`: clowncore is synthetic, festive, theatrical, and performance-facing rather than muddy, foraged, creaturely, and anti-polish.
-- Related to `kidcore` through childhood nostalgia, stickers, toys, and party supplies; separated by kidcore’s playroom/supply object model.
-- Related to `pierrotcore` through clown lineage, but clowncore is brighter, contemporary, and persona-maximalist while pierrotcore is monochrome, theatrical, melancholic, and archival.
+### Claims
 
-## Research Updates
-
-Initial profile created on 2026-07-29 from the clowncore expansion synthesis and parent research packets. Source URLs were preserved from the research handoffs, and machine-local parent paths were intentionally excluded from this public artifact.
-
-### Parent research excerpt
-
-The strongest evidence names clowncore as a live community and fashion/makeup aesthetic: Dazed described a 2020 TikTok/Instagram movement; Screenshot Media documented interviews with practitioners; i-D reported later fashion uptake and nearly 210 million TikTok views; Tumblr and Pinterest show continuing tag/moodboard circulation. The synthesis recommends `clowncore` as a new primary slug while routing `circuscore`, `clownpunk`, `dark clowncore`, `pastel clowncore`, and `neon clowncore` into related/subset notes rather than standalone repo entries.
-
-
-### 2026-11-11 — Direct-media correction and interface translation
-
-**Correction.** The earlier `image_count: 10` was justified using press pages, tag/search pages and moodboards; those do not establish ten independently inspected media works. Preserve that history above, but replace the current count with the thirty directly inspected, deduplicated works below. Do not add the earlier ten to this count. No prevalence percentages were measured in this audit, so the older ≥70%/30–70% table labels are not empirical frequencies.
-
-**Classification retained:** contemporary internet-enabled clown self-styling, with fashion, beauty, queer/alternative nightlife and popular-performance variants. Distributed emergence is safer than naming a single inventor. Dazed’s 2020 creator interviews predate later accounts of a 2021 TikTok populariser; distinguish popularisation from origin. Not every image by a clown-associated makeup artist is Clowncore.
-
-**Context sources read:** [Dazed’s 2020 practitioner interviews](https://www.dazeddigital.com/fashion/article/51055/1/clowncore-tiktok-circus-inspiration-2020-trend-clowns-gender-expression), [Input’s 2022 interviews](https://www.inverse.com/input/style/clowncore-fashion-trend-tiktok), [Sartorial’s original editorial](https://sartorialmagazine.com/fashion-1/2022/10/30/clowncore-a-look-into-the-aesthetics-of-clowns), [Jessie Edelstein interview](https://www.dazeddigital.com/beauty/article/57544/1/jessie-edelsteins-clowncore-beauty-nightmares-ugly-glamour), [Alice Dodds interview](https://www.dazeddigital.com/beauty/article/57469/1/bimbos-bikers-and-clowns-enter-alice-dodds-carnival-of-beauty), [Dazed’s 2024 beauty context](https://www.dazeddigital.com/beauty/article/62942/1/everyone-is-wearing-clown-make-up-trend-everything-is-absurd-chappell-roan), and [SLUG’s maker interview](https://www.slugmag.com/arts/maekshift-is-sustainable-handmade-fashion/). The SLUG interview adds upcycling and everyday-clothing context; its images are not included in the thirty-work count.
-
-**Source limitations:** twenty-four qualifying works are published by Dazed, five by Input/Inverse, and one by Sartorial. Different independently authored makeup works count separately; repeated views of one outfit/event do not. The publishing concentration limits claims of universal community prevalence. Some contemporary event photos expose no individual photographer credit in the accessible gallery; attribution remains unresolved rather than invented. References are linked for analysis, not licensed for reuse.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `expression` · Observed | In `cone` four buttons climb the hat. The inner ends of two black brows turn up while the blue paint extends below the lip corners. | High for direction and color. The wearer’s feelings remain private. |
+| `play` · Documented | In `role` Kamran describes changing character. Rex also reports how trans participants use clown dress for self-expression. | High for these accounts. Avoid assigning anyone an identity from an outfit. |
+| `collar` · Observed | In `ruff` broad yellow folds spread almost as wide as the glasses. The blue and orange strips down the jacket each match a cuff. | High for scale and repetition. Fabric composition unknown. |
+| `outfit` · Documented | In `wardrobe` Camposarcone favors oversized collars and suggests that exaggerating a silhouette can work in one tone. | High for the wearer’s view. This particular jacket shows several colors. |
+| `contrast` · Observed | In `balloons` black and white stripes on the legs remain visible through the pale skirt. One black platform shoe rises above it. | High for the posed photograph. No step or jump observed. |
+| `reference` · Documented | In `styling` Loftis suggests pairing the volume of a white Pierrot costume with patterned tights. | High for the editorial advice. No claim of historical reconstruction. |
+| `character` · Inferred | The mouth in `cone`, collar in `ruff` and shoes in `balloons` change how the surrounding shapes read. Each exaggeration helps suggest a role without a circus setting. | Moderate across the three contexts. A bright palette on its own gives less information. |
+| `trunk` · Proposed | Frame a selected prop with pleats like those in `ruff`, keeping its printed name on a flat tab. | Test selection with color and motion removed. |
 
 ## Direct Media Audit
 
@@ -174,3 +148,84 @@ Proposed web values: cream `#F8EED5`, cobalt `#2544A2`, warm red `#B82C24`, yell
 A deliberate 260ms stamp-settle can acknowledge a completed action. Reduced motion reveals the final state immediately. No continuous chase or compulsory rubber bounce is needed. Current stills do not support treating those effects as canonical behavior.
 
 **Self-review:** corrected the inflated earlier source-link count, separated related communities from core examples, excluded the publisher placeholder, resolved seven duplicate views, retained monochrome/minimal variants, and kept type/motion confidence honest. Follow-up: direct creator attribution for event photography, native graphic/UI examples, and independent timed performance media before making historical motion claims.
+
+## Research History
+
+Read the [December correction](#research-updates) before using the July notes. The November notes below originally preceded the [audit](#direct-media-audit), now above.
+
+Current evidence correction: the 2026-11-11 direct-media audit below supersedes the earlier source-link count and unmeasured percentage headings. Thirty qualifying unique still works were inspected. The earlier ten numbered links are discovery/context records, not ten proven image inspections.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Primary-color and candy-rainbow intensity anchored by red, yellow, blue, bubblegum pink, confetti brights, and carnival accents. | Mixed prints, saturated checker or diamond contrasts, sticker-sheet multicolor stacking. | Pastel clowncore, neon clowncore, dark clowncore, or Pierrot-adjacent black/white branches when clown coding remains explicit. |
+| Type | Playful display lettering, party signage, novelty captions, and inflated headline voices for identity moments. | Rounded or circus-tinted display faces paired with calmer condensed grotesk, mono, or readable sans support type. | Decorative serif or harlequin-inflected lettering for theatrical variants; avoid woodtype poster dominance. |
+| Texture | Face paint, greasepaint, pom-poms, ruffles, sequins, kandi beads, stickers, confetti, balloons, glossy toy plastic, costume trim. | Shiny plastic, felt, striped tights, paper-party supplies, sticker collage, moodboard layering. | Grime, photocopy abrasion, or moody fabric for clownpunk/dark branches. |
+| Shape | Polka dots, harlequin diamonds, rounded pom-poms, oversized collars, bows, buttons, balloons, clown silhouettes, ruff scallops. | Playful asymmetry, stacked accessories, toy-theatre frames, vanity/trunk compartments around a performer or prop. | Eerie long shadows, jagged punk badges, or restrained Pierrot tear/crescent symbols. |
+| Motion | Bounce, pop, confetti burst, rubbery entrance, quick-change reveal, mirror-bulb chase, juggling-path arcs. | Sticker peel, bead swing, ruffle flutter, compact flip, prop-trunk opening. | Slow eerie drift or jitter for dark clowncore/clownpunk; always provide reduced-motion freezes. |
+| Spatial | Playful clutter around a focal performer, makeup trunk, dressing room, playroom, party table, funhouse corner, or toy theatre. | Collectible clusters, edge decoration, self-portrait/profile framing, badge-board organization. | Broad circus/carnival venue space only as context, not the primary structure. |
+| Cultural markers | Clown makeup, red noses, painted stars/tears, rainbow hair, overalls, suspenders, ruffs, Peter Pan collars, circus tights, kandi, balloons, confetti, novelty props, clown OCs, clownblr, queer/trans self-fashioning. | Decora/kidcore/rave/emo adjacency, party-supply nostalgia, character play, reclaiming “clown” language. | Horror clown, clownpunk, dark clowncore, pastel or neon clowncore as named subset modes. |
+
+## Image Descriptions
+
+1. https://www.dazeddigital.com/fashion/article/51055/1/clowncore-tiktok-circus-inspiration-2020-trend-clowns-gender-expression — Press evidence for clowncore as a 2020 TikTok/Instagram fashion and makeup trend with queer/trans self-expression.
+2. https://screenshot-media.com/culture/internet-culture/clowncore-aesthetic/ — Interview-based account of clowncore as escapist internet identity, makeup, fashion, Harajuku/decora overlap, and clownpunk adjacency.
+3. https://i-d.co/article/clowncore-tiktok-fashion-trend/ — 2024 fashion coverage documenting larger-scale TikTok usage, jewelry/kandi trading, and runway/editorial translation.
+4. https://www.pinterest.com/ideas/clowncore-aesthetic/957252283340/ — Moodboard evidence for clown dolls, sequins, stickers, party supplies, candy color, and profile-picture culture.
+5. https://www.tumblr.com/tagged/clowncore — Live tag evidence connecting clowncore to clown art, clown makeup, clown OCs, clownblr, and self-styled clown imagery.
+6. https://www.tumblr.com/tagged/circuscore — Adjacent tag evidence showing circuscore’s overlap with clowncore rather than a cleaner standalone boundary.
+7. https://www.pinterest.com/ideas/circuscore-aesthetic/960921198753/ — Search-board evidence for circuscore as broader circus imagery, useful as a related term rather than the primary slug.
+8. https://www.pinterest.com/ideas/jestercore-aesthetic/899381289139/ — Search-board evidence for jester adjacency and diamond/bell motifs.
+9. https://www.pinterest.com/ideas/pierrot-aesthetic/933919123503/ — Adjacent evidence for a distinct monochrome Pierrot lane rather than the default clowncore center.
+10. https://en.wikipedia.org/wiki/Clown — Historical/background source for clown performance, makeup, costume, and norm-reversal context.
+
+## Analysis
+
+Clowncore is application-ready when the design system starts from embodied clown persona rather than from a carnival venue or vintage circus poster. The load-bearing pattern is explicit clown makeup or costume grammar + tactile festive/toy materiality + self-performance or character-play tone + bright celebratory chaos, with darker or Pierrot-inflected branches named as subsets instead of treated as the default.
+
+The term is best framed as an internet-native contemporary aesthetic with distributed emergence across Instagram beauty, TikTok, Tumblr, Pinterest, and fashion/editorial coverage. Dazed and i-D both document strong queer/trans-friendly identity-performance readings; Screenshot Media adds interviews that connect clowncore to escapism, reclaiming “clown” language, Japanese fashion, decora, kidcore, rave, and clownpunk. Pinterest and Tumblr evidence supports the visual cluster: stickers, sequins, party supplies, clown dolls, OCs, makeup, and clownblr community circulation.
+
+Source-grounded implementation brief:
+
+- `knowledge/aesthetics/clowncore.md`
+  - Evidence level is standard because the source set combines press/interview coverage, live tag pages, and moodboard/search surfaces documenting more than ten distinct recurring visual references.
+  - Treat `circuscore` as an adjacent broad-tent term, not a canonical alias. It may inform striped canopy or ringmaster motifs only when performer identity remains central.
+- `skills/aesthetic-literacy/aesthetics/clowncore.md`
+  - Core dimensions: primary/candy rainbow palette, playful display type, greasepaint/pom-pom/kandi/confetti texture, dots/diamonds/ruff shapes, bounce/pop/reveal motion, dressing-room or prop-trunk spatial logic.
+  - Anti-pattern: generic rainbow maximalism without clown signifiers; vintage circus posters without makeup/persona; horror-clown shock by default.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+
+- Distinct from `fairground-carnival-poster-art`: clowncore is performer, makeup, costume, prop, and internet identity language; fairground/carnival poster art is broadside, dense type, print wear, and showman-advertising hierarchy.
+- Distinct from `decora-kei`: both use bright accessories, but decora-kei centers Harajuku accessory stacking and kawaii self-styling; clowncore needs clown semiotics and absurd performance.
+- Distinct from `barbiecore`: clowncore is more primary/rainbow, costume-theatrical, and absurd than hot-pink doll-glam.
+- Distinct from `dreamcore-weirdcore`: dark clowncore may borrow unease, but clowncore remains embodied and performative rather than liminal image dislocation.
+- Distinct from `goblincore`: clowncore is synthetic, festive, theatrical, and performance-facing rather than muddy, foraged, creaturely, and anti-polish.
+- Related to `kidcore` through childhood nostalgia, stickers, toys, and party supplies; separated by kidcore’s playroom/supply object model.
+- Related to `pierrotcore` through clown lineage, but clowncore is brighter, contemporary, and persona-maximalist while pierrotcore is monochrome, theatrical, melancholic, and archival.
+
+### July research notes
+
+Initial profile created on 2026-07-29 from the clowncore expansion synthesis and parent research packets. Source URLs were preserved from the research handoffs, and machine-local parent paths were intentionally excluded from this public artifact.
+
+### Parent research excerpt
+
+The strongest evidence names clowncore as a live community and fashion/makeup aesthetic: Dazed described a 2020 TikTok/Instagram movement; Screenshot Media documented interviews with practitioners; i-D reported later fashion uptake and nearly 210 million TikTok views; Tumblr and Pinterest show continuing tag/moodboard circulation. The synthesis recommends `clowncore` as a new primary slug while routing `circuscore`, `clownpunk`, `dark clowncore`, `pastel clowncore`, and `neon clowncore` into related/subset notes rather than standalone repo entries.
+
+
+### 2026-11-11 — Direct-media correction and interface translation
+
+**Correction.** The earlier `image_count: 10` was justified using press pages, tag/search pages and moodboards; those do not establish ten independently inspected media works. Preserve that history above, but replace the current count with the thirty directly inspected, deduplicated works below. Do not add the earlier ten to this count. No prevalence percentages were measured in this audit, so the older ≥70%/30–70% table labels are not empirical frequencies.
+
+**Classification retained:** contemporary internet-enabled clown self-styling, with fashion, beauty, queer/alternative nightlife and popular-performance variants. Distributed emergence is safer than naming a single inventor. Dazed’s 2020 creator interviews predate later accounts of a 2021 TikTok populariser; distinguish popularisation from origin. Not every image by a clown-associated makeup artist is Clowncore.
+
+**Context sources read:** [Dazed’s 2020 practitioner interviews](https://www.dazeddigital.com/fashion/article/51055/1/clowncore-tiktok-circus-inspiration-2020-trend-clowns-gender-expression), [Input’s 2022 interviews](https://www.inverse.com/input/style/clowncore-fashion-trend-tiktok), [Sartorial’s original editorial](https://sartorialmagazine.com/fashion-1/2022/10/30/clowncore-a-look-into-the-aesthetics-of-clowns), [Jessie Edelstein interview](https://www.dazeddigital.com/beauty/article/57544/1/jessie-edelsteins-clowncore-beauty-nightmares-ugly-glamour), [Alice Dodds interview](https://www.dazeddigital.com/beauty/article/57469/1/bimbos-bikers-and-clowns-enter-alice-dodds-carnival-of-beauty), [Dazed’s 2024 beauty context](https://www.dazeddigital.com/beauty/article/62942/1/everyone-is-wearing-clown-make-up-trend-everything-is-absurd-chappell-roan), and [SLUG’s maker interview](https://www.slugmag.com/arts/maekshift-is-sustainable-handmade-fashion/). The SLUG interview adds upcycling and everyday-clothing context; its images are not included in the thirty-work count.
+
+**Source limitations:** twenty-four qualifying works are published by Dazed, five by Input/Inverse, and one by Sartorial. Different independently authored makeup works count separately; repeated views of one outfit/event do not. The publishing concentration limits claims of universal community prevalence. Some contemporary event photos expose no individual photographer credit in the accessible gallery; attribution remains unresolved rather than invented. References are linked for analysis, not licensed for reuse.
+
+## Research Updates
+
+- 2026-12-29: Retain the [November correction](#2026-11-11--direct-media-correction-and-interface-translation). Withdraw the [July percentages](#dimension-synthesis). The [ten links](#image-descriptions) mix reporting, tags and boards without a named sample or trait totals. The [30 works](#direct-media-audit) replace that count. They establish neither frequencies nor the [proposed bounce](#analysis).
