@@ -1,0 +1,5 @@
+On the PDP-8/I panel, labeled rows of lamps line up above grouped switches. A photograph shows their arrangement. The transfer rules below belong to a proposed teaching exercise.
+
+Use one bank for both address and data. Load Address copies the switches’ octal 0031 into the address register. Set the switches to 2406 and Deposit that word at 0031. Clear the switches, then Examine. The visitor should see input 0000, address 0031 and data 2406. If all three read zero, the lamps can no longer verify the deposit.
+
+Keep the three labeled readings together on a narrow display. The bit columns can pan together or wrap in aligned groups of three. Let arrow keys move focus across the paddles, Space flip one bit and Tab reach the separate commands. Moving focus alone leaves every bit in place.
