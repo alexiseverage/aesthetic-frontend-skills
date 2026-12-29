@@ -5,6 +5,7 @@ family: historical-design-movements
 era: "Early modern European collecting/display traditions with later museum and contemporary cabinet continuations"
 aliases: ["Cabinet of curiosities", "Kunst- und Wunderkammer"]
 status: canonical
+interface_tasks: ["Organize a collection"]
 evidence_level: standard
 related: ["dark-academia", "art-nouveau", "piratecore"]
 subsets: []
