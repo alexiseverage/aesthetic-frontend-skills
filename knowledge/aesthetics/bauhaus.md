@@ -2,7 +2,8 @@
 slug: bauhaus
 label: Bauhaus
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Museum collections and directly inspected complete artifacts; link-only publication"
 image_count: 33
 evidence_level: standard
@@ -12,59 +13,54 @@ aliases: ['Staatliches Bauhaus']
 
 # Bauhaus
 
-## Source Summary
+## Current Synthesis — 2026-12-29
 
-Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+The [33-work study](#direct-media-audit) shows how Bauhaus workshops made construction visible. Follow the dark cloth across the posts of [Marcel Breuer’s chair](#wooden-armchair). In [Gunta Stölzl’s fabric](#furnishing-fabric), the band itself becomes an experiment in how tightly threads meet. Both read clearly without primary colors. [Otto Lindig’s vase](#vase) takes the experiment into curved clay and uneven glaze.
 
-- https://en.wikipedia.org/wiki/Bauhaus
-- https://en.wikipedia.org/wiki/Bauhaus_and_its_Sites_in_Weimar,_Dessau_and_Bernau
+The school operated from 1919 to 1933. Its growing interest in industrial production coexisted with craft. Herbert Bayer’s 1968 exhibition graphics belong to its later reception. The sample favors small objects and textiles from the V&A and Art Institute of Chicago. It offers little evidence for stage movement or the full range of architecture.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | primary red, yellow, blue with black, white, and gray; color should read as structural and pedagogical rather than atmospheric. | restrained neutrals and industrial finishes often dominate architecture and product applications. | digital implementations may reduce the primary palette load if accessibility or seriousness requires a calmer mix. |
-| Type | geometric sans, lower-case experimentation, modular lettering, and hierarchy treated as functional composition. | poster-like asymmetry, simple captions, and universal-signage aspirations are common. | ornate serif, script, or historical revival faces undermine the school’s formal program. |
-| Texture | glass, tubular steel, painted plaster, smooth paper, plywood, and other materials shown with industrial honesty. | matte textile and workshop materials appear in craft-connected work. | faux luxury surfaces weaken the mass-production/function frame. |
-| Shape | circles, squares, triangles, rectilinear frames, and visibly modular components derived from workshop and machine logic. | diagonals and grid intersections are common in graphic composition. | overly biomorphic or baroque shaping breaks the formal discipline. |
-| Motion | purposeful transitions, mechanical sequencing, and didactic reveal; motion should feel instructional, not ornamental. | modular assembly cues and geometric reconfiguration are common. | decorative bounce or atmospheric drift conflicts with the school’s function-first stance. |
-| Spatial | asymmetrical grid, generous white space, workshop clarity, and architecture/layout organized around rational use. | stage-like poster composition and orthogonal zoning are common. | digital implementations may soften severity but should preserve legible modular order. |
-| Cultural markers | Walter Gropius, Paul Klee, Wassily Kandinsky, Marcel Breuer, Dessau buildings, workshop pedagogy, function and mass-production synthesis. | German interwar modernism remains the core frame. | generic “minimal modern” without the school context loses historical specificity. |
+The three photographs below revisit the same views catalogued on 2026-11-12. Lowercase IDs correspond to the V&A accessions in the [full list](#complete-artifact-observations). No works added.
 
-## Image Descriptions
+### Wooden armchair
 
-No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+- **Work ID:** `vam-o58657`. Marcel Breuer, 1922. Timber and cloth, V&A.
+- **Inspected view:** `breuer-frame` · Still. Full three-quarter view, 1077×1400, reopened 2026-12-29. [Object](https://collections.vam.ac.uk/item/O58657/) · [Photograph](https://framemark.vam.ac.uk/collections/2006AU9915/full/!1400,1400/0/default.jpg)
+- **Handling:** V&A image 2006AU9915. Reuse unverified, link only.
 
-## Historical / Origin Notes
+### Furnishing fabric
 
-The Bauhaus operated as a German art school from 1919 to 1933, combining crafts and fine arts while trying to unify individual artistic vision with mass production and functional design.
+- **Work ID:** `vam-o267115`. Gunta Stölzl, 1924. Woven textile, V&A.
+- **Inspected view:** `stolzl-bands` · Still. Full sample, 1400×614, reopened 2026-12-29. [Object](https://collections.vam.ac.uk/item/O267115/) · [Photograph](https://framemark.vam.ac.uk/collections/2019LJ4045/full/!1400,1400/0/default.jpg)
+- **Handling:** V&A image 2019LJ4045. Reuse unverified, link only.
 
-## Notable practitioners, artifacts, regions, or institutions
+### Vase
 
-- Walter Gropius, Marcel Breuer, László Moholy-Nagy, Paul Klee, Wassily Kandinsky, and the Weimar/Dessau/Bernau sites are the key anchors.
-- The movement matters across architecture, furniture, typography, product design, and pedagogy; UI translation should treat it as a systems school, not just a primary-color mood board.
-- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+- **Work ID:** `vam-o10354`. Otto Lindig, circa 1923. Glazed ceramic, V&A.
+- **Inspected view:** `lindig-rim` · Still. Full vessel including lip and foot, 1400×1050, reopened 2026-12-29. [Object](https://collections.vam.ac.uk/item/O10354/) · [Photograph](https://framemark.vam.ac.uk/collections/2008BT2723/full/!1400,1400/0/default.jpg)
+- **Handling:** V&A image 2008BT2723. Reuse unverified, link only.
 
-## Analysis
+### School and exhibition history
 
-Bauhaus turns workshop modernism into a coherent language of geometric reduction, industrial honesty, and teaching-through-form, balancing abstraction with production discipline.
+- **Work ID:** `met-bauhaus`. Alexandra Griffith Winton, The Met, 2007, revised 2016.
+- **Inspected view:** `met-workshops` · Source text. [The Bauhaus, 1919–1933](https://www.metmuseum.org/essays/the-bauhaus-1919-1933), curriculum and workshops, reopened 2026-12-29.
+- **Handling:** Link to Winton’s essay only. Images excluded.
 
-Non-negotiables for implementation: geometric primary forms; function-led hierarchy; industrial/material honesty; modular composition with pedagogical clarity.
+### Museum retrospective
 
-Cultural sensitivity assessment: Low identity-risk but historically specific. Bauhaus belongs to interwar German modernism, migration under political pressure, and mass-production debates. Avoid collapsing it into generic startup minimalism.
+- **Work ID:** `archiv-posters`. Kristina Lowis, Bauhaus-Archiv, 2022.
+- **Inspected view:** `bayer-caption` · Source text. [Poster collection](https://www.bauhaus.de/en/discover/article/our-history-part-4-a-statement-with-a-message-the-poster-collection/), Bayer caption under “Old acquaintances”, reopened 2026-12-29.
+- **Handling:** Link only. The archive credits VG Bild-Kunst for the poster.
 
-## Connections
+### Claims
 
-`de-stijl` shares abstraction and primary-color rigor but is stricter about orthogonal purity; `ulm-school` extends Bauhaus rationalism into postwar systems design; `constructivism` overlaps in avant-garde geometry yet is more politically agitational and propagandistic.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
-
-## Dictionary Promotion Notes
-
-- Promote aliases into future lookup tooling: Staatliches Bauhaus.
-- Scope decision: `bauhaus` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `band` · Observed | In `breuer-frame` two dark bands span the back above the seat. In `stolzl-bands` narrow stripes alternate with broad open grids in cream and black. | High for visible spacing. Fiber composition unknown from the photographs. |
+| `curve` · Observed | In `lindig-rim` a brown and cream glaze crosses a rounded body and flared lip. | High for silhouette. The still cannot establish firing technique. |
+| `curriculum` · Documented | Winton describes a 1923 shift toward mass production alongside craft in `met-workshops`. Lowis dates Bayer’s anniversary poster to 1968 in `bayer-caption`. | Strong institutional context. The later poster cannot set a school-wide palette. |
+| `material` · Inferred | Compare the spacing of structural parts in `breuer-frame` with the changing density in `stolzl-bands`. Both make the assembly easy to read. | Moderate across these workshops. A right-angle rule would exclude `lindig-rim`. |
 
 ## 2026-11-12 — Direct visual research update
 
@@ -157,3 +153,62 @@ After the working target, additional textile, vessel/furniture and frame/publica
 ### Research Updates — 2026-11-12
 
 Appended a deduplicated 33-work direct-media audit, corrected earlier generic synthesis, and separated source-supported context, observed form and proposed application. Canonical identity, family and aliases are preserved.
+
+## Research History
+
+**2026-07-15 · Superseded.** See the [dated correction](#research-updates) before using the table below.
+
+## Source Summary
+
+Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+
+- https://en.wikipedia.org/wiki/Bauhaus
+- https://en.wikipedia.org/wiki/Bauhaus_and_its_Sites_in_Weimar,_Dessau_and_Bernau
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | primary red, yellow, blue with black, white, and gray; color should read as structural and pedagogical rather than atmospheric. | restrained neutrals and industrial finishes often dominate architecture and product applications. | digital implementations may reduce the primary palette load if accessibility or seriousness requires a calmer mix. |
+| Type | geometric sans, lower-case experimentation, modular lettering, and hierarchy treated as functional composition. | poster-like asymmetry, simple captions, and universal-signage aspirations are common. | ornate serif, script, or historical revival faces undermine the school’s formal program. |
+| Texture | glass, tubular steel, painted plaster, smooth paper, plywood, and other materials shown with industrial honesty. | matte textile and workshop materials appear in craft-connected work. | faux luxury surfaces weaken the mass-production/function frame. |
+| Shape | circles, squares, triangles, rectilinear frames, and visibly modular components derived from workshop and machine logic. | diagonals and grid intersections are common in graphic composition. | overly biomorphic or baroque shaping breaks the formal discipline. |
+| Motion | purposeful transitions, mechanical sequencing, and didactic reveal; motion should feel instructional, not ornamental. | modular assembly cues and geometric reconfiguration are common. | decorative bounce or atmospheric drift conflicts with the school’s function-first stance. |
+| Spatial | asymmetrical grid, generous white space, workshop clarity, and architecture/layout organized around rational use. | stage-like poster composition and orthogonal zoning are common. | digital implementations may soften severity but should preserve legible modular order. |
+| Cultural markers | Walter Gropius, Paul Klee, Wassily Kandinsky, Marcel Breuer, Dessau buildings, workshop pedagogy, function and mass-production synthesis. | German interwar modernism remains the core frame. | generic “minimal modern” without the school context loses historical specificity. |
+
+## Image Descriptions
+
+No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+
+## Historical / Origin Notes
+
+The Bauhaus operated as a German art school from 1919 to 1933, combining crafts and fine arts while trying to unify individual artistic vision with mass production and functional design.
+
+## Notable practitioners, artifacts, regions, or institutions
+
+- Walter Gropius, Marcel Breuer, László Moholy-Nagy, Paul Klee, Wassily Kandinsky, and the Weimar/Dessau/Bernau sites are the key anchors.
+- The movement matters across architecture, furniture, typography, product design, and pedagogy; UI translation should treat it as a systems school, not just a primary-color mood board.
+- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+
+## Analysis
+
+Bauhaus turns workshop modernism into a coherent language of geometric reduction, industrial honesty, and teaching-through-form, balancing abstraction with production discipline.
+
+Non-negotiables for implementation: geometric primary forms; function-led hierarchy; industrial/material honesty; modular composition with pedagogical clarity.
+
+Cultural sensitivity assessment: Low identity-risk but historically specific. Bauhaus belongs to interwar German modernism, migration under political pressure, and mass-production debates. Avoid collapsing it into generic startup minimalism.
+
+## Connections
+
+`de-stijl` shares abstraction and primary-color rigor but is stricter about orthogonal purity; `ulm-school` extends Bauhaus rationalism into postwar systems design; `constructivism` overlaps in avant-garde geometry yet is more politically agitational and propagandistic.
+
+## Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
+- 2026-12-29: The [July table](#dimension-synthesis) had zero inspected works and no trait counts. Withdraw its frequency bands and compulsory primary palette. The [November study](#direct-media-audit) counts 33 distinct works across periods, with no frequency coding. Rechecked the chair, cloth and vase and separated later exhibition graphics.
+
+## Dictionary Promotion Notes
+
+- Promote aliases into future lookup tooling: Staatliches Bauhaus.
+- Scope decision: `bauhaus` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.

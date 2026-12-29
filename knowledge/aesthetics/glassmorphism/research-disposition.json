@@ -1,5 +1,5 @@
 {
-  "disposition": "synthesis",
-  "rationale": "The appended direct research differentiates meaningful view-through layers from flat translucent styling. The opening percentage table and implementation survey still lead the reader ahead of the artifact evidence.",
-  "remaining_work": "Lead with representative examples of blurred and clear layers, noting foreground readability and source scope. Keep proposed browser behavior separate from observed artifacts."
+  "disposition": "documented-limitation",
+  "rationale": "The PlantFashion branch and Albert’s curved light show the depth cue at the boundary. The generator changes clarity, while the proposed search behavior remains a separate design choice.",
+  "remaining_work": "Reopen for shipping-product or accessibility claims with deployed interfaces, measured contrast across backgrounds, keyboard checks and disabled effects. Concept images alone cannot establish these outcomes."
 }
