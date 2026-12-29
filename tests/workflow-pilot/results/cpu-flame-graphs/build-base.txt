@@ -1,0 +1,11 @@
+### Proposed component notes
+
+**Direction** — Contemporary revival for both views. Assign CPU Flame Graphs to build cost and Logic Waveform Viewers to signal timing.
+
+- **Header and headings** — Label both captures “Fictional.” Use 14px bold monospace, sentence case, normal tracking and 4px spacing.
+- **Navigation** — Two compact horizontal tabs. Underline selection and outline keyboard focus independently.
+- **CPU pane** — Stack abutting grayscale rectangles upward within parent bounds. Compare inclusive widths above the 800-sample root. `compile` wins at 480/800 (60%) against `link` at 320/800 (40%). Left-to-right grouping reveals no execution order.
+- **Search input** — Press `/`, type `emit`. Use a 1px border and double focus outline. Hatch `emit` (80), `emit_ir` (240) and `emit_tag` (40). Report **320/800 (40%)** because `emit_tag` is already inside `emit_ir`.
+- **Zoom and readout** — Arrow to `compile`, press Enter. Expand it across the pane. Show `emit_ir` **240/480 (50% of branch), 240/800 (30% overall)**. Escape restores root.
+- **Timing pane** — Draw square pulses against one millisecond ruler. `ready` stays high 3–8 ms, `write` 6–10 ms. From 3 ms, press Next transition. The dashed shared cursor advances to 6 ms. `write` changes LOW→HIGH while `ready` remains HIGH. Traces stay fixed.
+- **300px dock** — Pin full frame names, tabular values and signal labels outside the scrolling plot. Use square outlined buttons with instant inversion and simple stroke icons.
