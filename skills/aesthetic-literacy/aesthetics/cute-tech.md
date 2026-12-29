@@ -22,19 +22,21 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 ## 7-Dimension Profile
 
-**Palette**: milk white, baby blue, blush pink, lavender, mint, warm silver. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Palette**: milk white, baby blue, blush pink, lavender, mint, warm silver.
 
-**Type**: rounded sans, short labels, icon-heavy status, mascot microcopy. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Type**: rounded sans, short labels, icon-heavy status, mascot microcopy.
 
-**Texture**: smooth plastic, plush/fur, soft-touch, inflatable/vinyl softness. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Texture**: smooth plastic, plush/fur, soft-touch, inflatable/vinyl softness.
 
-**Shape**: oversized face zones, tiny limbs, egg/bean bodies, high radii. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Shape**: oversized face zones, tiny limbs, egg/bean bodies, high radii.
 
-**Motion**: head tilt, blink, bounce, gaze-follow, nuzzle, sleep/wake loops. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Motion**: head tilt, blink, bounce, gaze-follow, nuzzle, sleep/wake loops.
 
-**Spatial**: desk, lap, bedside, child-height, living-room scale. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Spatial**: desk, lap, bedside, child-height, living-room scale.
 
-**Cultural markers**: kawaii cues, Tamagotchi, Baymax, aibo, LOVOT, Loona, Moflin. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Cultural markers**: kawaii cues, Tamagotchi, Baymax, aibo, LOVOT, Loona, Moflin.
+
+You can simplify cues for readability. When adapting these cues for a neighboring aesthetic, preserve its defining features and keep borrowed details secondary.
 
 ## Non-Negotiables
 
@@ -55,18 +57,16 @@ Because the entry is intended for practical frontend use, connotation should be 
 
 Related to companion-bot, which is narrower and relationship-role centered; related to chibi-mecha through mascotized machines.
 
-Related to companion-bot, which is narrower and relationship-role centered; related to chibi-mecha through mascotized machines.
-
 Metadata related slugs: `companion-bot`, `chibi-mecha`, `claymorphism`.
 No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with desk, lap, bedside, child-height, living-room scale and oversized face zones, tiny limbs, egg/bean bodies, high radii, then layer milk white, baby blue, blush pink, lavender, mint, warm silver., rounded sans, short labels, icon-heavy status, mascot microcopy, and smooth plastic, plush/fur, soft-touch, inflatable/vinyl softness. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start at desk, lap, bedside, child-height or living-room scale. Use oversized face zones, tiny limbs, egg or bean bodies and high radii. Layer milk white, baby blue, blush pink, lavender, mint and warm silver. Pair rounded sans, short labels, icon-heavy status and mascot microcopy with smooth plastic, plush or fur, soft-touch finishes and the softness of inflatables or vinyl. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
 
 ## CSS Translation
 
-- Color roles: translate milk white, baby blue, blush pink, lavender, mint, warm silver into named background, surface, accent, and text tokens; reserve common variants (Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact.) for depth or emphasis.
+- Color roles: translate milk white, baby blue, blush pink, lavender, mint and warm silver into named background, surface, accent, and text tokens. Reserve palette variants for depth or emphasis.
 - Surface effects: use smooth plastic, plush/fur, soft-touch, inflatable/vinyl softness with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
 - Shape language: build cards, badges, dividers, icons, and frames from oversized face zones, tiny limbs, egg/bean bodies, high radii rather than neutral rectangles alone.
 - Layout: organize pages around desk, lap, bedside, child-height, living-room scale with enough whitespace and hierarchy for product tasks.
