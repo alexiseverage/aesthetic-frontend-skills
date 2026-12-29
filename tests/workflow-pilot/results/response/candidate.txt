@@ -1,0 +1,33 @@
+# Pip — developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis. Web only. **Authentic** connotation, inferred from the evening ritual and desire for companionship.
+
+### Documented behavior
+
+The local Companion-Bot entry requires an ongoing relationship, domestic scale, approachable anatomy, soft materials or social gestures, and honest boundaries. It documents a tail wave after stroking, an idle wag and an interruptible trick. Movement alone cannot confirm a choice. The entry’s 400 ms ear dip is a suggested browser example, not documented hardware timing.
+
+### Proposed design tokens
+
+| Role | Specification |
+|---|---|
+| Background / surface | `#F8F3EB` / `#FFFFFF` |
+| Text / muted | `#292D31` / `#505B60` |
+| Action / error / accent | `#225F54` / `#87402F` / `#F0BE81` |
+| Typography | `system-ui, sans-serif`, sentence case, 0 tracking. Heading 600 24/32px, buttons 600 16/24px, feedback 400 16/24px |
+| Radii / spacing | 8/16/24px radii, 4/8/12/16/24/32px spacing |
+| Motion | 120ms feedback, 400ms gesture, ease-out |
+
+### Proposed components and responses
+
+Place Pip beside a book and window on a white, 24px-padded card with `box-shadow: 0 4px 16px #292D3110`. Give Pip a matte cream shell, charcoal face and fabric ears.
+
+- **Read together by the window** — Show “Reading together by the window.” Pip turns one ear toward the book.
+- **Keep my place until tomorrow** — After saving, show “Page 42 saved on this device.” Pip dips an ear toward the bookmark.
+
+Keep both rounded native buttons available. Stack on phones, align horizontally on laptops. Support Tab, Enter, Space and visible focus. Cancel interrupted gestures, discard stale results and announce the latest outcome immediately through `role="status"`. Report save failures honestly.
+
+### Flags and drift test
+
+Skip gestures under reduced motion. Keep text and controls independent of artwork. Disclose local storage limits. Amber on white measures 1.7:1, so flag it for contrast review. Dark mode remains unspecified.
+
+**Drift check:** Kawaii / Cute-Tech (`cute-tech`) emphasizes pastel finishes, oversized faces, tiny limbs and playful loops. If Pip still looks adorable but loses the shared routine, meaningful responses and continuity tomorrow, the design has drifted. Avoid decorative bouncing and guilt-based reminders.
