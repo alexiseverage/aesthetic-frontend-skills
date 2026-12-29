@@ -4,28 +4,16 @@
 from __future__ import annotations
 
 import re
-import string
 import sys
-from collections.abc import Iterator
+from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
+from markdown_it import MarkdownIt
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-# Inline links and reference definitions capture either an angle-delimited
-# destination or a bare one. Keep escapes intact until we know its boundaries.
-SPACE = r"[ \t]*(?:\n[ \t]*)?"
-ESCAPE_RE = re.compile(rf"\\([{re.escape(string.punctuation)}])")
-LABEL = r"\[(?:\\.|[^\]\\])*\]"
-ANGLE = r"<((?:\\.|[^<>\\\n])+)>"
-# A bare inline path may include a parenthesized filename like guide(v1).md.
-BARE = r"((?:\\.|[^()\\\s]|\((?:\\.|[^()\\\s])*\))+)"
-TITLE = r"""(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\((?:\\.|[^)\\])*\))"""
-# An odd number of backslashes before the opening bracket makes it literal.
-LINK_RE = re.compile(
-    rf"(?<!\\)(?:\\\\)*{LABEL}\({SPACE}(?:{ANGLE}|{BARE})(?:\s+{TITLE})?{SPACE}\)"
-)
-REFERENCE_RE = re.compile(r"^ {0,3}" + rf"{LABEL}:{SPACE}(?:{ANGLE}|(\S+))", re.M)
+MARKDOWN = MarkdownIt("commonmark", {"inline_definitions": True}).enable("table")
 FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 SKIP_DIRS = {".git", ".pytest_cache", "__pycache__", ".ruff_cache", ".worktrees"}
 
@@ -47,12 +35,28 @@ def outside_fences(text: str) -> str:
     return "\n".join(lines)
 
 
-def markdown_targets(text: str) -> Iterator[str]:
-    """Yield each inline destination and reference definition outside fenced examples."""
-    prose = outside_fences(text)
-    for pattern in (LINK_RE, REFERENCE_RE):
-        for match in pattern.finditer(prose):
-            yield ESCAPE_RE.sub(r"\1", match[1] or match[2])
+@dataclass
+class MarkdownTargets:
+    links: list[str]
+    images: list[str]
+    definitions: list[str]
+
+    def destinations(self) -> set[str]:
+        return set(self.links + self.images + self.definitions)
+
+
+def markdown_targets(text: str) -> MarkdownTargets:
+    """Keep each rendered link use separate from images and reference definitions."""
+    targets = MarkdownTargets([], [], [])
+    for block in MARKDOWN.parse(text):
+        if block.type == "definition":
+            targets.definitions.append(block.meta["url"])
+        for token in block.children or ():
+            if token.type == "link_open":
+                targets.links.append(token.attrs["href"])
+            elif token.type == "image":
+                targets.images.append(token.attrs["src"])
+    return targets
 
 
 def markdown_anchors(text: str) -> set[str]:
@@ -96,23 +100,23 @@ def target_error(source: Path, target: str, root: Path) -> str | None:
         return None
     target_path = Path(path_part)
     if target_path.is_absolute():
-        return f"absolute filesystem path is not portable in {source}: {target}"
+        return f"absolute filesystem path is not portable in {source}: {unquote(target)}"
 
     resolved_root = root.resolve()
     resolved = (source.parent / target_path).resolve()
     try:
         resolved.relative_to(resolved_root)
     except ValueError:
-        return f"relative link escapes validation root in {source}: {target}"
+        return f"relative link escapes validation root in {source}: {unquote(target)}"
     if not resolved.exists():
-        return f"broken relative link in {source}: {target}"
+        return f"broken relative link in {source}: {unquote(target)}"
     return None
 
 
 def validate_file(path: Path, root: Path) -> list[str]:
     errors: list[str] = []
     text = path.read_text(encoding="utf-8")
-    for target in markdown_targets(text):
+    for target in sorted(markdown_targets(text).destinations()):
         if not should_check(target):
             continue
         error = target_error(path, target, root)

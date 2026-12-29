@@ -4,7 +4,7 @@
 import argparse
 import re
 import subprocess
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -48,7 +48,7 @@ def local_error(source, target, skill):
 
 def validate(root):
     errors = []
-    citations = defaultdict(list)
+    citations = defaultdict(Counter)
     paths = [path for path in markdown_paths(root) if path.stem not in RESEARCH_EXEMPTIONS]
     if not paths:
         print(f"No markdown files found under {root}")
@@ -56,17 +56,21 @@ def validate(root):
     single_skill = (root / "SKILL.md").is_file()
     for path in paths:
         skill = root if single_skill else root / path.relative_to(root).parts[0]
-        for target in markdown_targets(path.read_text()):
+        targets = markdown_targets(path.read_text())
+        uses = Counter(targets.links)
+        for target in sorted(targets.destinations()):
             if target.startswith(BLOB):
                 revision, _, destination = target.removeprefix(BLOB).partition("/")
-                citations[revision].append(destination)
+                # Verify even unused definitions, which contribute zero reader links.
+                citations[revision][destination] += uses[target]
             elif should_check(target) or target.startswith("#"):
                 if error := local_error(path, target, skill):
                     errors.append(error)
 
-    for revision, targets in citations.items():
-        errors.extend(destination_errors(revision, targets))
-        print(f"{len(targets)} citations at {revision}")
+    for revision, counts in citations.items():
+        errors.extend(destination_errors(revision, sorted(counts)))
+        if counts.total():
+            print(f"{counts.total()} citations at {revision}")
     for error in errors:
         print(error)
     return not errors

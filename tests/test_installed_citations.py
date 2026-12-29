@@ -28,7 +28,7 @@ def installed(tmp_path):
 
 def test_merge_editor_proposal_preserves_both_research_records(installed):
     entry = (installed / "aesthetic-literacy/aesthetics/three-way-merge-editors.md").read_text()
-    targets = set(markdown_targets(entry))
+    targets = set(markdown_targets(entry).links)
     assert f"{BLOB}knowledge/aesthetics/three-way-merge-editors.md" in targets
     assert f"{REVIEW_BLOB}three-way-merge-editors.md#current-synthesis--2026-12-29" in targets
     motion = entry.split("**Motion**:")[1].split("**Spatial**")[0].lower()
@@ -38,7 +38,7 @@ def test_merge_editor_proposal_preserves_both_research_records(installed):
 
 def test_lotto_reader_can_separate_the_sample_from_the_proposed_brush(installed):
     entry = (installed / "aesthetic-literacy/aesthetics/lotto.md").read_text()
-    assert f"{REVIEW_BLOB}lotto.md#direct-media-audit" in markdown_targets(entry)
+    assert f"{REVIEW_BLOB}lotto.md#direct-media-audit" in markdown_targets(entry).links
     scope = entry.split("## Scope")[1].split("## 7-Dimension Profile")[0].lower()
     for detail in ("four stills", "two wisconsin", "covered", "revealed", "20", "standard", "unverified"):
         assert detail in scope
@@ -53,7 +53,7 @@ def test_lotto_reader_can_separate_the_sample_from_the_proposed_brush(installed)
 ])
 def test_reader_can_follow_the_local_entry_offline(installed, source, destination):
     entries = installed / "aesthetic-literacy/aesthetics"
-    assert f"{destination}.md" in markdown_targets((entries / f"{source}.md").read_text())
+    assert f"{destination}.md" in markdown_targets((entries / f"{source}.md").read_text()).links
     assert (entries / f"{destination}.md").is_file()
 
 
@@ -120,7 +120,7 @@ def missing_migrations(installed):
             if not entry.isfile():
                 continue
             released = entries.extractfile(entry).read().decode()
-            for link in markdown_targets(released):
+            for link in markdown_targets(released).links:
                 if not link.startswith("../../../"):
                     continue
                 target = link.removeprefix("../../../")
@@ -132,7 +132,7 @@ def missing_migrations(installed):
                     target = target.partition("#")[0] + "#direct-visual-research--2026-11-12"
                 expected[entry.name, BLOB + target] += 1
             current = (installed.parent / entry.name).read_text()
-            for target in markdown_targets(current):
+            for target in markdown_targets(current).links:
                 if target.startswith(BLOB):
                     actual[entry.name, target] += 1
     assert expected.total() == 262
@@ -153,8 +153,16 @@ def test_migration_needs_a_real_citation_outside_examples(installed):
 ~~~
 [ref]: {target}
 ~~~~
+> ```md
+> [Study]({target})
+> ```
+
+`[Study]({target})` and `[Study][ref]`
+
+![Unused as a link]({target})
+
 """
-    entry.write_text(examples)
+    entry.write_text(examples + f"[ref]: <{target}>\n")
     assert missing_migrations(installed) == {(source, target): 1}
 
     entry.write_text(examples + f"[Study][ref]\n\n[ref]:\n  <{target}> 'Report'\n")
@@ -297,3 +305,52 @@ def test_escaped_punctuation_in_real_links_and_literal_examples(tmp_path, valida
     result = check(skill, validator)
     assert result.returncode == 1
     assert "../outside.md" in result.stdout and "../notes.md" in result.stdout
+
+
+@pytest.mark.parametrize("validator", ["installed_citations.py", "validate_links.py"])
+def test_quoted_references_and_nested_labels_stay_within_the_install(tmp_path, validator):
+    skill = tmp_path / "skill"
+    skill.mkdir()
+    (skill / "SKILL.md").write_text("""[Study [PDF]](../outside.md "Source")
+[![Diagram](diagram.png)](../evidence.md "Evidence")
+[Read][ref]
+
+> [ref]: ../quoted.md
+> [unused]: ../unused.md
+
+> ```md
+> [Example](../fenced.md)
+> [example]: ../definition.md
+> ```
+
+`[Example](../inline.md)`
+""")
+    result = check(skill, validator)
+    assert result.returncode == 1
+    for target in ("../outside.md", "../evidence.md", "../quoted.md", "../unused.md", "diagram.png"):
+        assert target in result.stdout
+    for example in ("fenced.md", "definition.md", "inline.md"):
+        assert example not in result.stdout
+
+
+def test_citation_count_tracks_each_use_of_a_shared_reference(tmp_path):
+    target = f"{BLOB}knowledge/aesthetics/1990s-minimalism.md#direct-media-audit"
+    (tmp_path / "SKILL.md").write_text(f"""[First][ref] and [Second][REF].
+
+> [ref]: <{target}>
+""")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert f"2 citations at {REVISION}" in result.stdout
+
+
+def test_unused_pins_are_checked_without_counting_as_reader_citations(tmp_path):
+    (tmp_path / "SKILL.md").write_text(f"""[Study]({BLOB}knowledge/aesthetics/bauhaus.md)
+[Compare]({BLOB}knowledge/aesthetics/1990s-minimalism.md)
+
+[unused]: <{BLOB}knowledge/aesthetics/missing.md>
+""")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "missing research file" in result.stdout
+    assert f"2 citations at {REVISION}" in result.stdout
