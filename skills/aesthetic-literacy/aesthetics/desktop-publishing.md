@@ -22,7 +22,7 @@ subsets: []
 
 Desktop Publishing / Early Mac Aesthetic is the page-layout and bitmap-GUI language of mid-1980s personal computers, WYSIWYG publishing software, MacPaint, Aldus PageMaker, LaserWriter output, and amateur self-publishing. Use it for zines, newsletter-style blogs, design-history portfolios, retro-tech events, HyperCard-inspired experiments, and creative tooling references. It is production- and page-oriented, not just generic retro computing.
 
-This is a contemporary synthesis of related authoring and print practices, not one historical style doctrine. The [30-work research profile](../../../knowledge/aesthetics/desktop-publishing.md) distinguishes period publications, software documentation and current specimens of early digital type.
+This is a contemporary synthesis of related authoring and print practices, not one historical style doctrine. The [30-work research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/desktop-publishing.md) distinguishes period publications, software documentation and current specimens of early digital type.
 
 ## 7-Dimension Profile
 

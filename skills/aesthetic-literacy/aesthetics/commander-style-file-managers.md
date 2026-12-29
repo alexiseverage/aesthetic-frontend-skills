@@ -70,4 +70,4 @@ Retain developer and lineage attribution in the research. Many copies and ports 
 
 Avoid an inert terminal frame around unrelated content, two identical lists with undisclosed focus, or a bottom key legend whose actions do nothing. Dense list layouts lose their purpose when column data wraps away from the item or when the destination disappears before transfer.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/commander-style-file-managers.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/commander-style-file-managers.md)

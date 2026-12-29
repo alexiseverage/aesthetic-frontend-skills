@@ -16,7 +16,7 @@ subsets: []
 
 Consumer desktop Internet voice and webcam interfaces from the mid-1990s through the late 2000s. The shared grammar brings explicit presence, connection stages and short telephony controls into a desktop window. Some designs borrow handset or hardware shapes, while others put the same functions into a contact-led window.
 
-See the [research profile](../../../knowledge/aesthetics/early-desktop-calling.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/early-desktop-calling.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 

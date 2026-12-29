@@ -38,6 +38,10 @@ def installed(tmp_path):
      "leave unchanged information readable", "a definite settled state", ""),
     ("clockwork automatons", "steampunk",
      "Seat the reading within a bezel", "legible mechanical assembly", ""),
+    ("retrowave", "synthwave",
+     "copy on stable dark surfaces", "a coherent nostalgic world", "#direct-media-audit"),
+    ("clay UI", "claymorphism",
+     "explicit labels, focus rings", "light/dark edge modeling", "#direct-media-audit"),
 ])
 def test_choose_apply_and_audit_offline_then_follow_the_optional_citation(
     installed, alias, slug, apply, audit, fragment

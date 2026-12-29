@@ -16,7 +16,7 @@ subsets: []
 
 A descriptive interface grammar for portable creature-record systems: numbered entries, selected-specimen viewport, concise attributes, collection/discovery status, and practical search or reorder controls. Early LCD/pixel indexes, dual-screen records, contemporary portable console indexes and phone descendants share this information task while differing materially in appearance. It is not a name for all Pokémon art or a claim of one historical movement.
 
-The [research profile](../../../knowledge/aesthetics/handheld-creature-encyclopedias.md) documents 30 unique works, 26 complete published interface images and four official manuals with inspected screen diagrams. Pokémon dominates 29/30; Yo-kai Watch 3 provides a useful medal-binder comparison. Multiple states, platforms of HOME and close sequel recolors are deduplicated. The evidence supports this concentrated lineage rather than a universal account of all creature-collecting games.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/handheld-creature-encyclopedias.md) documents 30 unique works, 26 complete published interface images and four official manuals with inspected screen diagrams. Pokémon dominates 29/30; Yo-kai Watch 3 provides a useful medal-binder comparison. Multiple states, platforms of HOME and close sequel recolors are deduplicated. The evidence supports this concentrated lineage rather than a universal account of all creature-collecting games.
 
 ## 7-Dimension Profile
 

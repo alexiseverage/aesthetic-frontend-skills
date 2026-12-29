@@ -67,7 +67,7 @@ Use absent type, municipal signage, VHS captions, timestamps, and low-informatio
 
 ## Cultural / Ethical Notes
 
-Preserve attribution and the distinction between real places, community fiction and authored photographic interpretation. Reference photographs are not automatically reusable production assets. See the [research profile](../../../knowledge/aesthetics/liminal-space-backrooms.md). This aesthetic can produce unease or horror-adjacent ambiguity. Avoid it in contexts where users need reassurance, wayfinding, or stable identity confirmation.
+Preserve attribution and the distinction between real places, community fiction and authored photographic interpretation. Reference photographs are not automatically reusable production assets. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/liminal-space-backrooms.md). This aesthetic can produce unease or horror-adjacent ambiguity. Avoid it in contexts where users need reassurance, wayfinding, or stable identity confirmation.
 
 ## Anti-Patterns
 

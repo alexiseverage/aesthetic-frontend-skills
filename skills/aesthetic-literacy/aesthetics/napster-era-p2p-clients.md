@@ -82,4 +82,4 @@ Do not redistribute application screenshots, software or music merely because an
 - Inaccessible tiny labels, color-only state, fake online counts, compulsory waiting or simulated audio downloads.
 - Making bundled advertisements or opaque consent a nostalgic requirement.
 
-Research and attributed visual examples: [Napster-Era P2P Clients](../../../knowledge/aesthetics/napster-era-p2p-clients.md).
+Research and attributed visual examples: [Napster-Era P2P Clients](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/napster-era-p2p-clients.md).

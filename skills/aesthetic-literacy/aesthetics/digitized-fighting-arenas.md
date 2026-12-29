@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The player sees a place in side elevation. A few feet of usable floor in front of a whole imagined world carry the action. In Midway’s first three *Mortal Kombat* arcade games and *Ultimate Mortal Kombat 3*, layered scenery meets a narrow, sharply lettered score display. This entry covers that particular screen and cabinet lineage. Films, later polygonal games and fighting games generally have different art direction. The [research profile](../../../knowledge/aesthetics/digitized-fighting-arenas.md) examines 34 arcade works and the original 1993 Mega Drive / Genesis port’s screen system.
+The player sees a place in side elevation. A few feet of usable floor in front of a whole imagined world carry the action. In Midway’s first three *Mortal Kombat* arcade games and *Ultimate Mortal Kombat 3*, layered scenery meets a narrow, sharply lettered score display. This entry covers that particular screen and cabinet lineage. Films, later polygonal games and fighting games generally have different art direction. The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/digitized-fighting-arenas.md) examines 34 arcade works and the original 1993 Mega Drive / Genesis port’s screen system.
 
 ## 7-Dimension Profile
 

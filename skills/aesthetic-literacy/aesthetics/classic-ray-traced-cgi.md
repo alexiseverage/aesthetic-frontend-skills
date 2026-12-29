@@ -88,4 +88,4 @@ Credit original artists and separate renderer attribution from artwork permissio
 - Random geometric objects floating without a camera, ground or coherent light.
 - Fake progress detached from actual work; autoplay spin; inaccessible canvas-only settings.
 
-Research and attributed visual examples: [Classic Ray-Traced CGI](../../../knowledge/aesthetics/classic-ray-traced-cgi.md).
+Research and attributed visual examples: [Classic Ray-Traced CGI](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/classic-ray-traced-cgi.md).

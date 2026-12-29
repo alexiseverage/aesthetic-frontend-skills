@@ -16,7 +16,7 @@ subsets: []
 
 A descriptive interface language from life-simulation, town, farming and adjacent craft-management games: recognizable possessions and materials, pockets or inventory wells, friendly category tabs, recipe/letter/book surfaces, and dialogue that treats the player as a neighbor. The organizing chrome, selection and feedback must carry the character of the world. A countryside screenshot inside a standard card is insufficient.
 
-The [research profile](../../../knowledge/aesthetics/cozy-life-sim-interfaces.md) documents 30 deduplicated works: 28 complete published game-interface images and two official Nintendo manuals with inspected screen diagrams. Different screens from one authored game system count once. Farm/RPG and management examples are identified as adjacent variants, not proof that every game or scene in those genres is cozy. The modern term is not retroactively assigned as a historical movement name.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cozy-life-sim-interfaces.md) documents 30 deduplicated works: 28 complete published game-interface images and two official Nintendo manuals with inspected screen diagrams. Different screens from one authored game system count once. Farm/RPG and management examples are identified as adjacent variants, not proof that every game or scene in those genres is cozy. The modern term is not retroactively assigned as a historical movement name.
 
 ## 7-Dimension Profile
 

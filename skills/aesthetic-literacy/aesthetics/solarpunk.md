@@ -80,4 +80,4 @@ Use readable humanist sans-serifs, warm slab/serif support, cooperative-poster l
 - Sterile corporate eco branding that removes people and politics.
 - Pure cottage garden nostalgia with no renewable technology or future-building claim.
 
-Research trace: [direct media audit and exclusions](../../../knowledge/aesthetics/solarpunk.md#direct-media-audit--2026-11-12).
+Research trace: [direct media audit and exclusions](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/solarpunk.md#direct-media-audit--2026-11-12).

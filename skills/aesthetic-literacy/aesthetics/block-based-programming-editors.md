@@ -16,7 +16,7 @@ subsets: []
 
 Editors that expose writing and ordering instructions as visible shapes. The palette, assembled workspace and stage have separate jobs. Ports, value shapes, nested sections and command families can express valid structural relationships directly.
 
-See the [research profile](../../../knowledge/aesthetics/block-based-programming-editors.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/block-based-programming-editors.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 
