@@ -1,6 +1,10 @@
 """Read the commercial graphics comparisons before their source histories (#319)."""
 
-from synthesis_reader import read_sections
+import json
+
+import yaml
+
+from synthesis_reader import PROFILES, read_sections
 
 
 def read_comparison(slug, date):
@@ -21,6 +25,18 @@ def test_wisconsin_ticket_states_are_distinct_from_web_behavior():
     demo = next(line for line in evidence.splitlines() if "`demo`" in line)
     assert "`cherry-covered`" in demo and "`cherry-open`" in demo
     assert "· Proposed" in demo and "keyboard" in demo
+
+
+def test_lotto_declared_count_carries_the_open_evidence_limit():
+    lead, record, _ = read_sections("lotto")
+    profile = yaml.safe_load(lead.split("---", 2)[1])
+    assert (profile["image_count"], profile["evidence_level"]) == (20, "standard")
+    limitation = profile["evidence_limitations"]
+    assert "20" in limitation and "unverified" in limitation and "Wisconsin" in limitation
+    review = json.loads((PROFILES / "lotto/research-disposition.json").read_text())
+    assert review["disposition"] == "research"
+    assert "e8404a9cf9bd8221dfdab6adb59d9a8b10b425a1/knowledge/aesthetics/lotto.md" in record
+    assert "e5d319b0eb09c13efe2ba3569a4ca8b458875b5e/knowledge/aesthetics/lotto.md" in record
 
 
 def test_market_units_have_a_place_beside_the_goods_unlike_a_cafe_list():
