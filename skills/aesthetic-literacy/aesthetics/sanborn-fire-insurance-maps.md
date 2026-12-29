@@ -70,4 +70,4 @@ Historical colors vary by edition. The model uses an explicit local key. Its fic
 
 Tinting a square grid without public streets, projecting footprints or construction keys loses the survey hierarchy.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/sanborn-fire-insurance-maps.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/sanborn-fire-insurance-maps.md)
