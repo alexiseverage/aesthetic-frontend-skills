@@ -1,0 +1,23 @@
+## Evidence
+
+**Cubicle-Era Groupware** (`cubicle-era-groupware`) is the indexed match for classic office groupware. Its defining features are business-record hierarchy, compact commands, inset fields, explicit status and stateful workflows. Mail interfaces establish the folder tree, record list and preview arrangement.
+
+**AOL Channel Desktop** (`aol-channel-desktop`) shares squared controls, bevels and compact menus. Its distinctive structure is a persistent subscriber shell surrounding individually styled destinations, with keyword navigation and separate mail/connection status. Even without pictures, named channels, distinctive headings and persistent utilities would identify the current destination.
+
+Choose **Cubicle-Era Groupware, with mail preview emphasis**. The stage manager needs to distinguish records and complete a transaction. Mail preview is a documented arrangement within the parent aesthetic, not a separate indexed variant.
+
+## Proposed developer handoff
+
+**Connotation:** Nostalgic quotation. Preserve the compact working environment without simulated operating-system errors or decorative office photography.
+
+**Visual tokens:** Gray surround `#C7C8C3`, paper `#FFFFF8`, ink `#1B2228`, muted `#46515A`, navy `#133F73`, secondary `#407A7E`, highlight `#FFF2B1`. Use Arial/system sans-serif, 14/20px regular, 16/22px bold headings, normal tracking, sentence case and tabular dates. Apply 1–2px bevels, 0/2/4px radii, 4/8/12/16/24/32px spacing and immediate state changes.
+
+**Desktop:** Place a navy title bar and raised command rail above folders, a structured list and an inset preview. Keep a bottom status strip. Select **Loans → Pending**. Search by item number. Show both kits’ identifiers alongside their names, status and due dates.
+
+**Preview:** Repeat **PortableTheatreLightingController · Item 72 · Pending**, display the stored due date, then offer **Record return — item 72**. Persist by unique ID locally. On success, update counts and announce “Item 72 returned · Saved locally.” On failure, retain Pending and show an inline error.
+
+**Phone:** Stack folder path, selected record and preview. Preserve a labelled back link, wrap the full name, use 16px inputs and 44px targets.
+
+**Verification:** Remove all images. Confirm location, selection and actions remain readable through live text, borders and visible focus. Check contrast, reduced motion and persistence after reload. No dark variant is specified.
+
+The actual due date was unavailable. No records or files were changed.

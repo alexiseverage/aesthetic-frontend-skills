@@ -1,0 +1,34 @@
+## Evidence
+
+**AOL Channel Desktop** (`aol-channel-desktop`, alias America Online channel aesthetic) presents a persistent subscriber-service desktop surrounding independently designed channels. Compact menus, raised controls, inset fields, keyword access and separate mail/connection indicators establish the service identity. The UK Mac example (AO12) supports an orange/yellow emphasis. Historical mobile layouts, exact fonts and animation timings remain undocumented.
+
+**Early Internet / Web 1.0** (`early-internet`) centres on a named homepage keeper, annotated links, personal recommendations and routes back to their collection. Its identity comes from individual authorship. AOL’s shared service and distinct destinations better suit the festival.
+
+## Proposed developer handoff
+
+**Direction** — AOL Channel Desktop, UK Mac emphasis. Use *nostalgic quotation* for the responsive festival website.
+
+### Tokens and cultural markers
+
+| Property | Proposed implementation |
+|---|---|
+| Colour | Orange `#E87820` surround, yellow `#FFD65A` toolbar, cream `#FFFBE9` reading surface, ink `#111111`, cobalt `#163C9F` actions |
+| Type | Arial, system-ui, sans-serif, 16/22px regular, 16/20px bold controls, 24/28px bold headings, normal tracking |
+| Construction | Square buttons, 2px panel radius, contrasting 2px bevels, inset fields, compact 4px spacing grid |
+| Motion | Immediate state changes, no simulated connection delay |
+
+Include labelled pixel icons, channel menus, Keyword and Mail. Avoid copied branding, fake sign-in and compulsory dial-up sounds.
+
+### Navigation and components
+
+- **Desktop** — Keep the service toolbar visible above a directory and active channel window. Give Sailings a blue ruled timetable and Workshops a warm, workshop-style numbered programme. Use live HTML headings and underlined record links.
+- **Lookup** — Keyword opens matching channels or unique records. “Friday Social” returns two labelled choices, **Sailings › Friday Social** and **Workshops › Friday Social**, each with its own URL. Show inline no-match feedback.
+- **Location** — Display **Festival › Workshops › Lantern Boatbuilding for Beginners**, linked ancestors, a pressed channel button and `aria-current`. Preserve this context on direct entry.
+- **Mail** — Keep local unread count and connection status separate. Opening and closing the message restores the visitor’s record and focus.
+- **Phone** — Reflow the toolbar, stack secondary content, wrap full titles and retain 44px targets.
+
+### Verification flags
+
+Test with images disabled, keyboard navigation and reduced motion. Check accent and focus contrast. No dark variant specified.
+
+*Sources: project-local [AOL entry](.agents/skills/aesthetic-literacy/aesthetics/aol-channel-desktop.md) and [Early Internet entry](.agents/skills/aesthetic-literacy/aesthetics/early-internet.md). No files edited.*
