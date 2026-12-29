@@ -2,7 +2,8 @@
 slug: neumorphism
 label: Neumorphism / Soft UI
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Direct artifact and live-site inspection; source links and original analysis only"
 image_count: 31
 evidence_level: standard
@@ -11,6 +12,64 @@ aliases: ["neo-skeuomorphism", "soft UI", "neumorphic design"]
 ---
 
 # Neumorphism / Soft UI
+
+## Current Synthesis — 2026-12-29
+
+In [Adam Giebl’s generator](#generator) choose Pressed. The pale square seems to sink into its own background. The shadow now sits inside the upper left edge, with light inside the opposite corner. In both settings the center matches the surrounding field. [Nugraha Jati Utama’s Omnimote](#omnimote) suggests a similar continuous surface in near black, even with vivid channel logos.
+
+Relief can describe a panel while a different cue identifies its state. Open the middle row in [Themesberg’s accordion](#accordion). The whole panel still looks raised. A cross replaces a plus beside the expanded section.
+
+Of [31 works](#direct-media-audit), 28 are Dribbble stills. Only three are live examples. A raised key in a rendering tells us little about its behavior or how easily a user can find it.
+
+## Work and Claim Record (v1)
+
+Reopened on 2026-12-29. The two interactive checks used headless Chromium at 1400×1000. Each site counts once in the [November list](#complete-artifact-observations). Compared settled states without measuring transitions.
+
+### Generator
+
+- **Work ID:** `live-neo-generator`. Adam Giebl, Neumorphism.io.
+- **Inspected view:** `shape` · Interactive. [Shape selector](https://neumorphism.io/), initial Flat and fourth option Pressed with default gray and upper left light.
+- **Handling:** Link only. No reuse of Giebl’s code or captures.
+
+### Omnimote
+
+- **Work ID:** `dribbble-25572938`. Nugraha Jati Utama, [Omnimote, Tablet App v2](https://dribbble.com/shots/25572938-Omnimote-Tablet-App-v2).
+- **Inspected view:** `remote` · Still. [Complete tablet composition](https://cdn.dribbble.com/userupload/20629782/file/original-2014b8f038e28eb4e50d052083546788.webp?resize=1600x1200), 1600×1200 rendition fitted to screen.
+- **Handling:** Link only. No clearance established for mockup or service marks.
+
+### Accordion
+
+- **Work ID:** `live-neo-themesberg`. Themesberg, Neumorphism UI.
+- **Inspected view:** `components` · Interactive. [Default Accordion](https://demo.themesberg.com/neumorphism-ui/), Neumorphism Components row before and after click.
+- **Handling:** Link only. No reproduction rights assumed for Themesberg’s demo.
+
+### Naming account
+
+- **Work ID:** `neo-account`. Michał Malewicz, *Neumorphism in user interfaces*.
+- **Inspected view:** `comment` · Source text. [Opening paragraph](https://hype4.academy/articles/design/neumorphism-in-user-interfaces).
+- **Handling:** Link and paraphrase only. Images uncleared.
+
+### Contrast calculation
+
+- **Work ID:** `channel-proposal`. Original selection example using the [November proposal](#proposed-frontend-application). Outside the count.
+- **Inspected view:** `pairs` · Source text. Solid sRGB hex values for label #263f4b and focus #315b65, each against #e4e9ed. Calculated on 2026-12-29 using the [WCAG contrast formula](https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio).
+- **Handling:** Original calculation. No screenshot sampled.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `reversal` · Observed | In `shape` Flat has light outside the upper left and shade outside the lower right. Pressed reverses the pair inside the square. Both readouts show #e0e0e0 as background. | High for these settings. This is a preview selection, separate from physical button travel. |
+| `keys` · Observed | In `remote` a fine light edge picks out the tops of the numbered keys against charcoal. The red power glyph and colored service badges stand apart. | High for this image. No activation observed. |
+| `expansion` · Observed | In `components` the second row shows a plus when closed and a cross with a paragraph below when open. The pale highlight remains above the whole group. | High for both states. No duration inferred. |
+| `word` · Documented | In `comment` Malewicz credits Jason Kelley with a suggested term in a discussion of an existing trend. | Strong for the attribution. The account alone cannot settle priority. |
+| `continuity` · Inferred | The opposing edges in `shape` and `components` let the face share the surrounding material. The dark keys in `remote` suggest the same effect. | Moderate across the examples. A light theme is optional. |
+| `selection` · Proposed | Give a selected channel in `remote` a check and Selected label. Put a separate outline around the focused channel. Use the colors in `pairs` on a pale variant. | Turn off shadows and move focus to another channel. The selected channel should remain clear. |
+| `contrast` · Measured | For `pairs`, divide the lighter relative luminance plus 0.05 by the darker plus 0.05. The label gives 9.06:1 and the focus outline gives 6.10:1. | High for the two solid pairs rounded to two decimals. Actual edges, gradients and the original dark mockup remain untested. |
+
+## Research History
+
+The 2026-07-15 account follows. See the [dated corrections](#research-updates) before using its estimates.
 
 > Origin: A late-2010s interface style that uses soft extrusion, same-surface controls, and light/dark shadow pairs to make components appear pressed into or raised from a background plane. Provenance is strong for the general description of the style, and the main implementation challenge is already evident in its visual logic: low contrast and weak affordance boundaries.
 
@@ -59,6 +118,7 @@ Anti-patterns for implementation: using neumorphism across large multisection ap
 ## Research Updates
 
 - 2026-07-15 — Initial limited research profile created from the style summary and accessibility references.
+- 2026-12-29: Withdraw the [bands](#dimension-synthesis). The [July summary](#image-descriptions) had no inspected sample or trait counts. The [November audit](#direct-media-audit) supports a separate count. Rechecked the [generator](#generator) and [accordion](#accordion) without deriving a standard press duration.
 
 ## 2026-11-12 — Direct visual research update
 

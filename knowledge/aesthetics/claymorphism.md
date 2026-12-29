@@ -2,7 +2,8 @@
 slug: claymorphism
 label: Claymorphism
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: primary naming account, direct creator-published UI/illustration media, actual animated playback and a live CSS demonstration
 image_count: 31
 evidence_level: standard
@@ -11,6 +12,50 @@ aliases: ["clay UI", "puffy design", "soft 3D"]
 ---
 
 # Claymorphism
+
+## Current Synthesis — 2026-12-29
+
+Look at the two play buttons halfway down [Milan’s comparison](#neu-v-clay). The mint disc gets its lift from the light and shadow around it. The white disc also darkens **inside** its lower edge. Its face seems to swell towards you. That change from a flat face to a dome helps distinguish a clay control from its Neumorphism neighbor.
+
+[Marcuz’s wallet](#wallet-sign-in) keeps that swollen edge on green buttons against charcoal. A pale page is optional. So is the specific shadow recipe in [Michał Malewicz’s account](#naming-and-technique). He describes soft illustration in use before he applies the name to interface surfaces.
+
+The [31 works](#direct-media-audit) include 30 Dribbble presentations and one live CSS demonstration. Some model only an illustration. They offer little evidence of how a shipped control responds to a press.
+
+## Work and Claim Record (v1)
+
+Reopened two complete stills fitted to screen and one author account on 2026-12-29. Sizes identify the files. Both sheets keep their [November IDs](#individually-inspected-media-descriptions).
+
+### Neu V Clay
+
+- **Work ID:** `cl-30`. Milan, [Dribbble comparison sheet](https://dribbble.com/shots/17346234-Neu-V-Clay).
+- **Inspected view:** `discs` · Still. [Mint and violet columns](https://cdn.dribbble.com/userupload/35168963/file/original-29bb8d90257cc45950b5b7f2b41a818a.png), 1600×1200, third row.
+- **Handling:** Link only to Milan’s sheet. Reuse unconfirmed.
+
+### Wallet sign-in
+
+- **Work ID:** `cl-04`. Marcuz, [NFT Wallet Mobile App](https://dribbble.com/shots/17247509-NFT-Wallet-Mobile-App-Login-And-Sign-up-Screens).
+- **Inspected view:** `login` · Still. [Register on the left and Sign In on the right](https://cdn.dribbble.com/userupload/34961945/file/original-cb126d4348390d4cc99b849ef3569189.png), 1600×1200.
+- **Handling:** Link only to Marcuz’s mockup. Separate safe illustration credit and permissions unresolved.
+
+### Naming and technique
+
+- **Work ID:** `clay-account`. Michał Malewicz, *Claymorphism in User Interfaces*.
+- **Inspected view:** `inflation` · Source text. [Hype4](https://hype4.academy/articles/design/claymorphism-in-user-interfaces), sections on fluffy 3D, inflation and shadows.
+- **Handling:** Link and paraphrase only. No illustration rights assumed.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `rim` · Observed | In `discs` both controls carry open triangles. A lavender band curves inside the white circle at lower right. Its mint counterpart casts shade beyond a flatter face. | High for this pair. The two columns also differ in ground color. |
+| `accent` · Observed | In `login` green light runs along the tops of both actions. The bottom edges turn deep green. The dark password field above Sign In has little such modeling. | High for the contrast within this sheet. Rendering method unknown. |
+| `lineage` · Documented | In `inflation` Malewicz recalls seeing Pitch use soft 3D imagery and describes giving controls a dome and a separate cast shadow. | Strong for his account. The [November study](#primary-context-and-source-diversity) dates his formulation to December 2021. Priority beyond that account remains open. |
+| `volume` · Inferred | Shade within the edge lets the controls in `discs` and `login` read as rounded objects distinct from their grounds. | Moderate across these two works. The buttons alone cannot establish a user preference. |
+| `playback` · Proposed | Try one outer and two inset shadows on a play button like the white disc in `discs`. | Check the dome against dark and pale grounds. Keep a visible focus outline and a text label when shadows disappear. |
+
+## Research History
+
+The 2026-07-15 account follows. See the [dated corrections](#research-updates) before using its estimates.
 
 > Origin: A soft-3D interface style built from rounded opaque surfaces, inflated geometry, and pronounced inner/outer shadowing that makes components feel molded rather than flat. Evidence for the exact label is weaker than for the visual pattern itself, so current frontend guidance should be treated as careful synthesis rather than as a settled design-system doctrine.
 
@@ -66,6 +111,7 @@ Anti-patterns for implementation: treating any big border-radius plus shadow as 
 ## Research Updates
 
 - 2026-07-15 — Initial limited research profile created with an explicit uncertainty note. Future work should replace the search-trail placeholder with a primary or strongly attributable source for the term’s origin and wider adoption.
+- 2026-12-29: Withdraw the [bands](#dimension-synthesis). The [July sources](#image-descriptions) supply no visual denominator or trait counts. Replace the [naming uncertainty](#analysis) with [Malewicz’s account](#naming-and-technique). The [November audit](#direct-media-audit) supplies a separate work count. Its playback notes do not prescribe a spring.
 
 ## Direct Media Audit
 

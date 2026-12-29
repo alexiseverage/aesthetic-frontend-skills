@@ -2,7 +2,8 @@
 slug: solarpunk
 label: Solarpunk
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "2026-11-12 direct media audit; 28 qualifying unique artifacts; see audit below"
 image_count: 28
 evidence_level: standard
@@ -11,6 +12,68 @@ aliases: []
 ---
 
 # Solarpunk
+
+## Current Synthesis — 2026-12-29
+
+Follow the wrench on [Ona Abram Gil’s cover](#roof-repair). One person holds it up to another sitting beside a solar panel. A hammer and boards sit on the same patched roof. The drawing gives renewable energy a social setting by showing who can keep the equipment working. [Commando Jugendstil’s rural panel](#shade-and-power) takes a quieter route. The accompanying story explains how farmers use one canopy for both shade and electricity.
+
+[Jessica Antonelli’s flower-framed portrait](#solarpunk-celebrity) belongs to the same magazine. The portrait alone leaves that relationship open, so it stays outside the 28 works used for this study. [39 of 40 inspected images](#direct-media-audit--2026-11-12), including the comparisons, came through Solarpunk Magazine. These pictures tell us much more about editorial imagination than about operating farms or who owns the panels.
+
+A [2008 proposal](#early-use) names a literary genre. [Adam Flynn’s 2014 notes](#manifesto-notes) make a case for community control of infrastructure. That social argument comes from writers and participants. We cannot recover it from foliage alone.
+
+## Work and Claim Record (v1)
+
+Reopened three complete images fitted to screen and the linked texts on 2026-12-29. Dimensions identify the source files. Work IDs correspond to the [November observations](#full-media-observations).
+
+### Roof repair
+
+- **Work ID:** `sp31`. SP31, Ona Abram Gil, Solarpunk Magazine, issue 8.
+- **Inspected view:** `wrench` · Still. [Cover](https://solarpunkmagazine.com/wp-content/uploads/2023/03/SPM-Cover-Art-Full-Size-A4-Document.jpg), 1414×2000, lower half.
+- **Inspected view:** `credit` · Source text. [Issue 8 description](https://solarpunkmagazine.com/shop/solarpunk-magazine-issue-8/), released 14 March 2023.
+- **Handling:** Link only. The publisher credits Gil for the cover art. Layout credit and reuse terms unresolved.
+
+### Shade and power
+
+- **Work ID:** `sp04`. SP04, Commando Jugendstil, October 2023.
+- **Inspected view:** `sheep` · Still. [Dome and grazing sheep](https://i0.wp.com/solarpunkmagazine.com/wp-content/uploads/2023/11/Vignetta_SP_08_EN-1.png?fit=1920%2C1080&ssl=1), 1920×1080.
+- **Inspected view:** `agrosolar` · Source text. [Panel 7](https://solarpunkmagazine.com/art-panels-by-commando-jugendstil/), discussion of shade and rural energy. The filename contains 08.
+- **Handling:** Link only. No reuse grant established for this panel.
+
+### Solarpunk Celebrity
+
+- **Work ID:** `sp23`. SP23, Jessica Antonelli, excluded comparison.
+- **Inspected view:** `flowers` · Still. [Issue 17 cover](https://solarpunkmagazine.com/wp-content/uploads/2024/09/Solarpunk-Magazine-Issue-17-Cover.jpg), 1545×2000.
+- **Inspected view:** `title` · Source text. [Issue 17 description](https://solarpunkmagazine.com/shop/solarpunk-magazine-issue-17/), published 10 September 2024.
+- **Handling:** Link only. The issue credits Antonelli for the artwork. Separate cover design and permissions unverified.
+
+### Early use
+
+- **Work ID:** `bees`. Republic of the Bees, 27 May 2008.
+- **Inspected view:** `ship` · Source text. [From Steampunk to Solarpunk](https://republicofthebees.wordpress.com/2008/05/27/from-steampunk-to-solarpunk/), cargo ship example and genre proposal.
+- **Handling:** Cite text only. No ship image reuse.
+
+### Manifesto notes
+
+- **Work ID:** `flynn`. Adam Flynn, Project Hieroglyph, updated 8 September 2014.
+- **Inspected view:** `agency` · Source text. [Notes toward a manifesto](https://hieroglyph.asu.edu/2014/09/Solarpunk-notes-toward-a-manifesto/), passages on reuse and rooftop solar.
+- **Handling:** Link and paraphrase only.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `tools` · Observed | In `wrench` the raised tool points toward an open hand below a dark gridded panel. Boards overlap on the orange roof. | High for placement. Which part needs repair is unclear. |
+| `field` · Observed | In `sheep` striped triangles cover part of a dome. Plants show through the lower sections. | High for visible forms. Neither glass nor paint medium confirmed. |
+| `use` · Documented | In `agrosolar` the collective imagines shade for crops and local energy from the same installation. | Strong for the story. No performance data. |
+| `publishing` · Documented | The publisher names Gil in `credit` and Antonelli and her work in `title`. | Strong for cover art, independent of selection for this study. |
+| `portrait` · Observed | In `flowers` orange blooms sit among pink and blue locks around a face. | High for the visible motif. The frame gives little information about a shared task. |
+| `politics` · Documented | In `ship` sail-assisted freight prompts the name for a genre. In `agency` Flynn connects rooftop power with independence and collective action. | Dated proposals. Neither establishes a single origin for every practice. |
+| `care` · Inferred | In `wrench` a tool links people to equipment. In `sheep` the text in `agrosolar` supplies the missing account of who benefits. | Moderate for these works. Excluding `flowers` limits the visual argument without questioning its editorial place. |
+| `roster` · Proposed | Pair each garden canopy with its next maintenance shift and available tools, following `wrench`. | Hide the illustration and check that a volunteer can still find the task and sign up. |
+
+## Research History
+
+The 2026-07-15 account follows. See the [dated corrections](#research-updates) before using its estimates.
 
 ## Source Summary
 
@@ -67,6 +130,7 @@ Cultural sensitivity assessment: medium-to-high context risk. Solarpunk can be f
 ## Research Updates
 
 - 2026-07-15: Initial limited-evidence profile created from movement overviews, architecture writing, journalism, and an academic abstract. A follow-up image corpus should separate core visual canon from AI-generated or purely speculative render trends, especially around mega-green towers.
+- 2026-12-29: Withdraw the [bands](#dimension-synthesis). The [July sources](#source-summary) give no inspected visual sample or trait counts. Narrow the [origin claim](#historical--origin-notes) to the dated [genre proposal](#early-use). In the [November list](#full-media-observations) supply Gil’s missing SP31 art credit, qualify SP04’s medium and count SP34 only as a second view of SP11. SP23 remains excluded.
 
 ## Dictionary Promotion Notes
 
