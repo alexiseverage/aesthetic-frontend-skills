@@ -1,0 +1,45 @@
+# Practice-room directory · Developer handoff
+
+## Evidence and direction
+
+The local index maps **Enchanted woodland aesthetic** to **Fairycore** (`fairycore`).
+
+| Direction | Defining qualities |
+|---|---|
+| Fairycore | Translucent layers, branching veins, tapered wings and luminous details surrounding a grounded center. Conveys woodland enchantment. |
+| Cottagecore | Warm muted colors, soft serifs, handmade textiles, rounded paper shapes and intimate domestic groupings. Conveys pastoral comfort and slow living. |
+
+Both support stillness. Fairycore better expresses an enchanted retreat through the directory’s structure itself.
+
+The entry documents dark accents and monochrome examples. A complete dark theme, typography, responsive behavior and motion timings are design proposals.
+
+## Proposed tokens
+
+**Dark Fairycore · Contemporary revival**
+
+| Role | Value |
+|---|---|
+| Background / surface | `#0D1C19` / `#192E29` |
+| Text / muted | `#F5F1E5` / `#BDCCC3` |
+| Primary / secondary / accent | `#C2EBCB` / `#97ACAB` / `#F2D697` |
+| Title / room names | Georgia, serif · 400 · 44/52px italic, 22/30px regular |
+| Details / controls | system-ui, sans-serif · 400/600 · 16/24px |
+| Case / tracking | Sentence case · normal |
+| Radii / spacing | 8/24/70px · 4/8/12/16/24/36px |
+| Texture / motion | `background: #C2EBCB14` on edges · 100/160ms ease-out fades |
+
+## Visitor experience
+
+**Desktop:** Center a 760px-wide accordion beneath “Practice rooms.” Asymmetric petal headings extend into overlapping translucent margins. Opening a room reveals **Hours** and **Access instructions** on an opaque, generously padded panel. A fine branching stem connects both sections to their heading.
+
+**Phone:** Shorten the decorative tips, reduce the title to 34px and retain 16px gutters. Let “North annex rehearsal room with adjustable piano bench” wrap completely beside a reserved disclosure chevron. Keep details inline and targets at least 44px tall.
+
+**Without color or illustrations:** Tapered silhouettes, overlapping edges, branching dividers, small dew-like state markers and open intervals preserve the woodland identity. Avoid generic floral prints and fairy portraits.
+
+## Implementation flags
+
+Use native disclosure controls, explicit expanded-state text and a separate 3px focus ring. Underline links. Keep motion optional and disable transitions under reduced motion.
+
+Proposed text/surface contrast is 12.7:1, muted text 8.6:1. Verify composited edges and interactive states during implementation.
+
+*Based exclusively on the project’s installed skills, index and two dictionary entries. No files edited or interface tested.*

@@ -66,11 +66,13 @@ A useful application is **Dewleaf Garden Journal — botanical accordion and obs
 
 Build the interface itself from this geometry: Tapered asymmetric petal tabs, fine branching edges, dew-point markers and overlapping translucent membranes. Its material treatment is equally structural: Original SVG wing veins, low-opacity translucent layers and sparse dew highlights; no large fairy portrait. Keep semantic text and controls in HTML; do not use a source screenshot, portrait or generic image card as the main aesthetic carrier.
 
-Buttons use the named geometry, a visible pressed/selected edge and readable labels. Cards become the artifact's trays, drawers, record planes or framed work areas; avoid identical marketing rectangles. Inputs sit on an opaque reading plane with persistent labels, a visible focus outline and inline errors. Navigation states use a border/shape and text as well as color. The header and headings carry display treatment while metadata and body copy remain readable.
+In Angela Jarman’s *Ariana Sage Lavender Copper* (FA11), copper veins divide transparent panels with open intervals between them. Try that spacing in the journal. Run a fine stem from each petal heading down the outer margin of its notes. Branch once beside each observation, then leave a gap before the next heading. Even without flowers, you can trace a note back to its heading.
 
-Dividers should express a material join or meaningful section boundary. Underline textual links. Badges state real local quantities, edition/selection/status or dates. A modal is optional: use it only for necessary detail, with a named close control, focus return and Escape behavior; otherwise prefer inline disclosure. Alerts pair status text with an icon or border and an appropriate live region. Original icons follow the artifact's visual vocabulary and need accessible names when used alone.
+Keep buttons legible with a pressed edge. Give the open heading a distinct outline and text cue, separate from the visible keyboard focus ring on all controls. Keep persistent labels, fields, inline errors and body text on an opaque center.
 
-On desktop, retain the artifact's characteristic hierarchy and silhouette. On narrow screens, stack secondary planes after the primary task, reflow labels/fields and keep important ornament visible without shrinking the entire composition. Use at least 44px practical touch targets and 16px form text; long labels, validation and user-entered text must wrap. Prevent page-wide overflow and keep any essential table scroller labelled.
+Underline textual links. Badges state real local quantities, edition/selection/status or dates. A modal is optional: use it only for necessary detail, with a named close control, focus return and Escape behavior; otherwise prefer inline disclosure. Alerts pair status text with an icon or border and an appropriate live region. Original icons follow the artifact's visual vocabulary and need accessible names when used alone.
+
+Let translucent tips overlap in the wide margins. As space tightens, shorten the tips first. Keep the stem clear of wrapping labels, errors and user text. Reflow fields and reserve room for the disclosure marker. Use at least 44px touch targets and 16px form text. Prevent page-wide overflow and label any essential table scroller.
 
 ## CSS Translation
 

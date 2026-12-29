@@ -1,0 +1,38 @@
+## Direction and evidence
+
+**AIM / Classic Instant Messenger** (`aim-classic-instant-messenger`), emphasizing its Macintosh variant. Use **nostalgic quotation** for the offline museum drill.
+
+Classic AIM organizes a compact desktop around people, availability and personal conversations. Documented Macintosh examples support striped title bars and native controls. Grouped presence, editable away messages, bold red/blue speaker names and separate transcript and composer regions establish its identity.
+
+**AOL Channel Desktop** (`aol-channel-desktop`) organizes a subscriber service around distinct destinations, keyword navigation, mail and connection status. Its hierarchy suits exploring services. Classic AIM better serves a technician choosing one colleague and preparing a reply.
+
+## Proposed implementation
+
+### Tokens
+
+| Role | Value |
+|---|---|
+| Desktop / chrome / fields | `#477B79` / `#C3C3C3` / `#FFFFFF` |
+| Text / muted | `#111111` / `#4A4A4A` |
+| Selection / speaker accent | `#000080` / `#B02020` |
+| Controls / headings | Arial, system-ui, sans-serif, 14/18px, 400/700 |
+| Transcript / composer | Same stack, 16/22px, 400 |
+| Geometry | 0/2/4px radii, 1–2px bevels |
+| Spacing | 4/8/12/16/24/32px |
+| Motion | Immediate state changes, 0ms |
+
+Use natural casing, normal tracking and repeating horizontal CSS stripes on title bars.
+
+### Component behavior
+
+**Desktop.** Place a narrow Buddy List beside a conversation window. Group colleagues under Lighting and Collections. Show Available or Away alongside each name, with personal away text. Selecting **NorthGalleryLightingCoordinator** reveals the last exchange above a formatting strip, labeled inset reply field and raised **Save Draft** button.
+
+**Phone.** Show the team list first. Selection opens the conversation with a back control, persistent recipient and availability, transcript and composer. Wrap long names using `overflow-wrap: anywhere`. Preserve drafts between views. Use 44px touch targets.
+
+### Recognition and flags
+
+Without logos or artwork, striped Macintosh chrome, square pressed controls, inset fields, personal away text and colored speaker prefixes carry the dial-up character. Avoid promotional cards, channel directories and simulated connection delays.
+
+Keep all drill data local. Announce draft saves inline, provide 3px focus outlines and verify selection and accent contrast. No dark variant or animation is required.
+
+Exact tokens and responsive behavior are contemporary proposals. No files were edited.

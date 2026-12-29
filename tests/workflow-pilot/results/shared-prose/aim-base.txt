@@ -1,0 +1,40 @@
+## Direction and evidence
+
+**AIM / Classic Instant Messenger** (`aim-classic-instant-messenger`), with Macintosh emphasis. The Macintosh treatment is a documented variant within the parent entry. Use **nostalgic quotation** for the offline museum drill.
+
+| Direction | Documented characteristics |
+|---|---|
+| Classic AIM | Compact native windows, grouped presence, personal away messages, bold red/blue speaker names and separate transcript and composer. Macintosh examples feature striped title bars. |
+| AOL Channel Desktop (`aol-channel-desktop`) | Persistent subscriber-service shell, keyword navigation, mail utilities and visually distinct channel destinations. |
+
+Classic AIM fits because the technician’s primary destination is a person. AOL Channel Desktop organizes access to services and content.
+
+## Proposed developer handoff
+
+### Desktop
+
+Place a narrow **Buddy List** beside a wider conversation window. Group colleagues under two collapsible team headings, Lighting and Conservation. Each row shows a screen name and textual Available/Away status.
+
+Selecting **NorthGalleryLightingCoordinator** highlights the row and opens their conversation. Show their away message, the last exchange with named speakers, a thin formatting strip and a labeled reply field. A raised **Save Draft** button confirms “Saved locally.” Nothing is transmitted.
+
+### Phone
+
+Show the grouped roster first. Selection opens the conversation at full width, with an underlined Back to Teams link and persistent recipient identity. Wrap long names using `overflow-wrap:anywhere`. Preserve transcript-above-composer order, drafts, 44px touch targets and 16px input text.
+
+### Visual tokens
+
+| Role | Proposed values |
+|---|---|
+| Desktop / chrome / fields | `#477B79` / `#C3C3C3` / `#FFFFFF` |
+| Ink / muted / selection / accent | `#111111` / `#4A4A4A` / `#000080` / `#B02020` |
+| Type | Arial, system-ui, sans-serif. Controls 14/18px, messages 16/22px, headings and speakers bold. Natural case, normal tracking. |
+| Construction | Striped gray title bars, 1px rules, 2px bevels, square buttons, 2px window corners, 4–32px spacing scale |
+| Motion | Immediate selection, pressed edges and status updates. No required animation. |
+
+### Recognition and flags
+
+Without logos or artwork, the striped Macintosh windows, inset white fields, grouped availability, personal away text and colored speaker prefixes carry the identity. Avoid channel tiles, oversized branding and simulated connection sequences.
+
+Use visible focus outlines and announced save feedback. Verify final contrast and long-name wrapping. Light mode only. Numeric tokens and responsive behavior are contemporary proposals, not historical measurements.
+
+*Sources limited to the installed project skills, local index and both canonical entries. No files edited.*

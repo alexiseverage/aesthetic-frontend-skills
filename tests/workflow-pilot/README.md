@@ -10,6 +10,8 @@ The [DTCG JSON export trial](tokens.md) checks the worked example and a machine-
 
 The [Classic Ray-Traced CGI label-backing trial](raytrace-label.md) compares fixed-view material studies and checks the 320 px version with scripts and GPU rendering disabled.
 
+The [AIM and Fairycore shared prose trial](results/shared-prose/README.md) compares handoffs for a museum team directory and practice-room disclosures, including long labels and missing artwork.
+
 ## Repeat a run
 
 Set `package` to an AFS checkout at the desired revision. Run these commands from the checkout containing this fixture. The destination project must be new.
