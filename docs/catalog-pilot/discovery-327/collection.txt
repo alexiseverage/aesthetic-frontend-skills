@@ -1,0 +1,8 @@
+I am browsing "Organize a collection". For each independent brief pick the closest convincing direction listed in that browse row, or say no match if the core relationships are missing. Give the exact label, slug and a short reason grounded in the entry, under 65 words per brief. No edits.
+
+A. A supper club wants to retrieve a particular dish by course and number, see the plated meal then consult the preparation on the other side of the same printed piece.
+B. An exhibition of carved vessels, shells and instruments pairs small objects in separate fitted spaces around a larger showpiece. Each needs an accession identity and a record of how it arrived, including gaps.
+C. A hobbyist wants to personally introduce a set of links to fan pages, with a sentence explaining why each is worth following.
+D. An event organizer needs a single oversized typographic concert poster, with only the date, headline act and venue.
+
+Use only this project's .agents/skills/aesthetic-literacy. Read SKILL.md, extract only the requested browse row from references/aesthetic-index.md and consult the linked local entries. No other rows, folders, global skills, research or external sources. Prefix every command with rtk.
