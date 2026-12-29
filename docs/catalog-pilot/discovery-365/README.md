@@ -68,7 +68,7 @@ intended surfaces. No interface was built or timed.
 3. Run [prepare.sh](../../../tests/workflow-pilot/prepare.sh) with the export
    and a fresh destination for each prompt and arm. Leave the identical
    starter files unused. From each project feed the prompt on stdin to
-   `rtk proxy codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -`.
+   `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -`.
    On 2026-12-29 all four sessions used CLI 0.166.0, gpt-6.3-astra and
    reasoning effort none. Logs showed only local Literacy reads, including
    SKILL.md, the index and the selected entries. All four projects stayed
