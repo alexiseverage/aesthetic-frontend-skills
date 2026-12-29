@@ -2,7 +2,8 @@
 slug: coastal-grandmother
 label: Coastal Grandmother
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Direct artifact and live-site inspection; source links and original analysis only"
 image_count: 31
 evidence_level: standard
@@ -12,94 +13,69 @@ aliases: ["Nancy Meyers chic", "coastal auntie", "easy coastal luxury"]
 
 # Coastal Grandmother
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Ecru, cream, white, oatmeal, sand, khaki, sea-glass neutrals, chambray, and soft navy. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
-| Type | Home-lifestyle serif or humanist sans, magazine-friendly headings, and mature calm hierarchy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
-| Texture | Linen, cashmere, cotton poplin, ceramic, wicker/rattan, table linen, rumple, and natural fibers. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
-| Shape | Oversized button-downs, cardigans, relaxed trousers, sun hats, robes, sandals, kitchen objects, and porch silhouettes. | Repeated UI modules echoing the source object model | Softened modern component variants |
-| Motion | Slow linen drift, porch-fan rotation, page turns, condensation dots, and gentle hospitality pacing. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
-| Spatial | Airy kitchens, porches, beach-house domesticity, hosting surfaces, flowers, and comfortable gathering zones. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
-| Cultural markers | Nancy Meyers films, Diane Keaton/Meryl Streep references, hosting, flowers, magazines, iced tea, piano, linen shirts, and cardigans. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+What makes a room look ready for someone? [Jenni Kayne’s Dume chair](#dume-chair) offers a soft seat in a quiet room. That could also suit warm minimalism. The snack mix rising over the rim of [Farmhouse Pottery’s bowl](#agrarian-bowl) and the [rust-red linen towel](#st-barts-hand-towel) draped over a pale basin suggest what a guest might do next. For the domestic branch of Coastal Grandmother, this sense of use gives an easy, tactile interior its hospitality. The towel shows how much color a single useful object can bring.
 
-## Image Descriptions
+[Lex Nicoleta’s description](#naming-and-film) connects cooking and interiors with Nancy Meyers films. *Something’s Gotta Give* dates to 2003. The [2022 street-style reading](#street-style) and [retail advice](#home-furnishings) make different selections from that world. The [31 objects](#direct-media-audit) here come from three upscale shops. They tell us little about actual households, their means or how they identify.
 
-1. [https://www.buzzfeednews.com/article/kelseyweekman/coastal-grandmother-aesthetic-lex-nicoleta] — Source evidence for Coastal Grandmother: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-2. [https://www.vogue.com/article/street-style-fashion-week-coastal-grandmother-trend] — Source evidence for Coastal Grandmother: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-3. [https://www.nytimes.com/wirecutter/reviews/coastal-grandmother-style] — Source evidence for Coastal Grandmother: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+## Work and Claim Record (v1)
 
-## Analysis
+Reopened three complete product images and the cited texts on 2026-12-29. IDs match the [November records](#complete-artifact-observations). These are separate product settings. Individual photographers and permission to reproduce the images remain unverified.
 
-Coastal Grandmother is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: breezy natural-fiber wardrobe + coastal domestic hosting cues + calm neutral palette + mature leisure script. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+### Dume chair
 
-Avoid universalizing class-coded affluent whiteness or mature femininity as beachfront leisure only.
+- **Work ID:** `jk-7388066218157`. [Jenni Kayne, Dume Chair](https://www.jennikayne.com/products/dume-chair-sand-hemp).
+- **Inspected view:** `seat` · Still. [Three-quarter view on pale floorboards](https://cdn.shopify.com/s/files/1/0565/1234/8333/files/hemp-dume-chair-upholstered-furniture-sand-1.jpg?v=1762183523), 864×1037.
+- **Handling:** Link only to Jenni Kayne’s image.
 
-Source-grounded implementation brief:
+### St. Barts hand towel
 
-### 4) `coastal-grandmother`
-- `knowledge/aesthetics/coastal-grandmother.md`
-  - Treat it as an internet-era label built from Nancy Meyers domestic leisure imagery, hosting rituals, and easy-luxury natural fibers. Source: `fashion-lifestyle.md` / `coastal-grandmother`.
-- `skills/aesthetic-literacy/aesthetics/coastal-grandmother.md`
-  - Core dimensions: ecru/sand/chambray palette, linen/cashmere/cotton textures, relaxed shirting/cardigan shapes, breezy slow motion, kitchen/porch hospitality space.
-  - Anti-pattern: generic quiet luxury minimalism.
-- Boundary guardrail
-  - Keep homemaking/hosting signal, not clothing alone. Source: `fashion-lifestyle.md` / `coastal-grandmother`.
+- **Work ID:** `roughlinen-7433042460769`. Rough Linen, St. Barts Linen Hand Towel.
+- **Inspected view:** `basin` · Still. [Towel below wall tap](https://cdn.shopify.com/s/files/1/1084/5358/files/sedona-handtowel.png?v=1776776480), 1024×1024.
+- **Inspected view:** `towel-label` · Source text. [Rough Linen product title and description](https://www.roughlinen.com/products/st-barts-linen-hand-towel-1).
+- **Handling:** Link only to Rough Linen’s image.
 
-## Connections
+### Agrarian bowl
 
-Related aesthetics from the dictionary and candidate set:
-- Distinct from `quiet-luxury` and `warm-minimalism`: hosting, kitchen/porch domesticity, linen ease, and Nancy Meyers coastal character scripts are load-bearing.
+- **Work ID:** `farmhouse-14881331904879`. Farmhouse Pottery, Agrarian Bowl, Small, Stone.
+- **Inspected view:** `snacks` · Still. [Bowl filled with popcorn and nuts](https://cdn.shopify.com/s/files/1/0796/3039/files/POT_767_ALT.jpg?v=1770056509), 1080×1350.
+- **Inspected view:** `bowl-copy` · Source text. [Farmhouse Pottery listing](https://www.farmhousepottery.com/products/agrarian-small-bowl-stone), structured product description for POT767.
+- **Handling:** Link only to Farmhouse Pottery’s image.
 
-## Research Updates
+### Naming and film
 
-Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+- **Work ID:** `hypebae-trend`. Collette Grimes, Hypebae, 2022.
+- **Inspected view:** `nicoleta` · Source text. [Opening paragraphs and quoted account](https://hypebae.com/2022/4/tiktok-coast-grandma-trend-aesthetic-nancy-meyers).
+- **Handling:** Cite the text only. The social video was not inspected.
 
-### Parent research excerpt
+### Street style
 
-## `coastal-grandmother` — Coastal Grandmother
+- **Work ID:** `vogue-fashion`. Irene Kim, Vogue, 28 May 2022.
+- **Inspected view:** `kim` · Source text. [Opening paragraph and Milan spring 2019 caption](https://www.vogue.com/article/street-style-fashion-week-coastal-grandmother-trend).
+- **Handling:** Cite the article only. No runway or street photography reused.
 
-Evidence count: 3 core sources
+### Home furnishings
 
-### Bibliography
-1. Kelsey Weekman, "TikTok Is Suddenly Obsessed With Living Like A Middle-Aged Divorcé," BuzzFeed News (2022). https://www.buzzfeednews.com/article/kelseyweekman/coastal-grandmother-aesthetic-lex-nicoleta
-2. Irene Kim, "Try Out Street Style's 'Coastal Grandmother' Trend This Memorial Day Weekend," Vogue (2022). https://www.vogue.com/article/street-style-fashion-week-coastal-grandmother-trend
-3. Zoe Vanderweide, "Stylish Wirecutter-Approved Pieces to Help You Unleash Your Inner Coastal Grandmother," Wirecutter / New York Times (2022). https://www.nytimes.com/wirecutter/reviews/coastal-grandmother-style
+- **Work ID:** `sunset-home`. Kristin Scharkey, Sunset, updated 21 April 2023.
+- **Inspected view:** `rummo` · Source text. [Carla Rummo interview](https://sunset.com/home-garden/design/coastal-grandmother-trend-home), porch gatherings and Serena & Lily’s decor selection.
+- **Handling:** Cite only. No article images reused.
 
-### Visual evidence summary
-BuzzFeed News is the best origin source: Lex Nicoleta coins/propels the term around Nancy Meyers heroines, especially Meryl Streep in `It's Complicated`, with neutral flowing tops, self-care domesticity, hosting, fresh flowers, magazines, kitchens, and button-down shirts ([1]). Vogue compresses the street-style translation into breezy oversized button-ups, cool hats, cozy knits, and ecru-toned summer layering ([2]). Wirecutter turns the object vocabulary into retail specifics: linen shirt, cashmere cardigan, linen robe, leather sandals/huaraches, white sneakers, and "easy luxury" geared toward life's simple pleasures ([3]).
+### Claims
 
-### Seven-dimension synthesis
-- Palette: Ecru, cream, white, oatmeal, sand, pale khaki, sea-glass neutrals, faded chambray, and occasional soft navy. Contrast is low to medium, sun-softened rather than stark ([1], [2], [3]).
-- Type: Clean, readable serif or tasteful humanist sans with editorial/home-lifestyle overtones. Type should feel mature, calm, and magazine-friendly rather than trend-chasing.
-- Texture: Linen, light cashmere, cotton poplin, wicker/rattan-adjacent home textures, ceramic/table linen, breezy drape, and lightly rumpled natural fibers are core ([1], [3]).
-- Shape: Oversized button-downs, easy cardigans, relaxed trousers, roomy shirting, sun hats, open robes, low-stress sandals, and table/homeware silhouettes. Nothing body-con or aggressively tailored ([1], [2], [3]).
-- Motion: Slow, domestic, breezy, and unhurried. Motion should evoke doors opening to sea air, fabric drift, gentle page turns, or hosting rituals rather than kinetic trendiness.
-- Spatial: Airy rooms, kitchen-is-center domestic scenes, porch/patio/beach-house layouts, uncluttered but lived-in surfaces, and comfortable hosting zones are important ([1]).
-- Cultural markers: Nancy Meyers films, Diane Keaton/Meryl Streep references, hosting, fresh flowers, magazines, deli sandwiches, iced tea, piano, Williams Sonoma, linen shirting, cardigans, and tasteful beach-house leisure ([1], [2], [3]).
-
-### Related-aesthetic boundaries
-- Versus `warm-minimalism`: both like neutrals and restraint, but coastal grandmother is softer, more domestic, and more coastal/home-hosting coded; warm minimalism is cleaner, pricier, and more design-system polished.
-- Versus `cottagecore`: cottagecore is rural, handmade, floral, and whimsical; coastal grandmother is affluent-adult, seaside, and Nancy Meyers domestic rather than pastoral fantasy.
-- Versus `quiet-luxury`: coastal grandmother overlaps with "easy luxury" materials, but it is less stealth-wealth formal and more approachable, hosting-oriented, and film-character specific ([1], [3]).
-- Versus `scandinavian-modern`: both can be light and airy, but coastal grandmother needs East/West Coast leisure cues, linens, and homemaking signals.
-
-### Implementation notes for dictionary entry
-- Non-negotiables: breezy natural-fiber wardrobe + Nancy Meyers/coastal domestic lifestyle cues + calm neutral palette + leisure/hosting connotation.
-- Connotation mode: contemporary internet formulation built from older cinematic/lifestyle references. The term is internet-new, but the visual language is older and heavily character/media-driven ([1]).
-- Important note for downstream durability: coastal grandmother is as much lifestyle-script as fashion look. Dictionary entry should keep homemaking, kitchen, porch, flowers, and hosting in the cultural markers rather than treating it as clothing-only.
-- Possible aliases: Nancy Meyers chic, coastal auntie, East Coast/West Coast grandmother variants. These should be treated as explanatory phrases, not necessarily canonical aliases.
-
-### Website-showcase guidance
-Loading indicator is the assigned website component. Best direction: slow linen-soft progress bars, shell or sun arcs, iced-tea condensation dots, pages turning, or gentle porch-fan rotation. Use cream/ecru/sand with muted blue-green accents. The component should feel hospitable and calm, like waiting in a well-styled kitchen, not like an app spinner.
-
-### Cultural-sensitivity / caution notes
-This aesthetic can slide into coded class fantasy very quickly: beachfront property, domestic staff vibes, and "effortless" taste all imply privilege. Keep the tone aspirational but not
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `seat-shape` · Observed | In `seat` tall plain side panels surround two lighter cushion faces. The rounded edges soften the square outline. | High for silhouette. The chair alone gives no evidence of hosting. |
+| `drape` · Observed | In `basin` one hem falls well below the other. Rust red cuts across the pale rectangular sink. | High for relative contrast. The warm lighting limits color inference. |
+| `serving` · Observed | In `snacks` horizontal ridges run around a speckled grey bowl. Brown and white pieces rise above its rounded lip. | High for placement. A staged serving leaves the intended guests unknown. |
+| `making` · Documented | `bowl-copy` describes a hand-thrown vessel. `towel-label` identifies the cloth as linen. | High for maker statements. Surface ridges alone cannot establish process. |
+| `name` · Documented | `nicoleta` dates the Meyers film to 2003 and reports Nicoleta’s claim to have named the style. `kim` applies the label to shirts, hats and knits in 2022. The lead caption dates the street look to the Milan spring 2019 shows. | High for reported usage. First use and the photographed wearers’ own terminology remain open. |
+| `merchandising` · Documented | In `rummo` Serena & Lily’s marketing executive associates porch gatherings with the trend and describes its retail selection in blues, linens and rattan. | High for one retailer’s interpretation. No endorsement of the three products above is implied. |
+| `hosting` · Inferred | Read alongside `nicoleta` and `rummo`, the filled vessel in `snacks` and reachable cloth in `basin` suggest preparations for company more strongly than the pale upholstery in `seat`. | Moderate as a design reading. A rust towel can fit this setting without establishing a trend-wide color rule. |
 
 ## 2026-11-12 — Direct visual research update
 
-Earlier sections are retained as research history. Current synthesis below supersedes unmeasured percentage language, zero-corpus claims and inferred motion in the earlier pass. Only the audited works below contribute to current metadata.
+The [earlier sections](#research-history) remain available. This November update supersedes unmeasured percentage language, zero-corpus claims and inferred motion in the earlier pass. Only the audited works below contribute to current metadata.
 
 ### Direct Media Audit
 
@@ -140,6 +116,8 @@ Proposed palette: linen #f4efdf, ink #3d5143, sage #8d9c7b, pale blue #adc0c7 an
 Pair a warm readable serif such as Georgia with a straightforward sans for quantities and controls. Avoid fine low-contrast luxury type and faux handwritten recipe text that cannot be read.
 
 ### Complete artifact observations
+
+See the [process clarification](#research-updates) for the Agrarian Bowl.
 
 Source titles, makers and dates are metadata; visual statements are direct observations. Context interpretation is supported by the sources above. CSS values and interaction timing proposals are not historical measurements.
 
@@ -185,3 +163,96 @@ The target has been reached after material, palette, layout and boundary variati
 ### Research Updates — 2026-11-12
 
 Added a 31-work deduplicated audit and corrected the canonical seven-dimension guidance. Slug, label, family, aliases and related identities remain intact.
+
+## Research History
+
+The July 2026 source packet follows. See the [dated correction](#research-updates) on percentages, naming and the maker’s account of production.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Ecru, cream, white, oatmeal, sand, khaki, sea-glass neutrals, chambray, and soft navy. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
+| Type | Home-lifestyle serif or humanist sans, magazine-friendly headings, and mature calm hierarchy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
+| Texture | Linen, cashmere, cotton poplin, ceramic, wicker/rattan, table linen, rumple, and natural fibers. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
+| Shape | Oversized button-downs, cardigans, relaxed trousers, sun hats, robes, sandals, kitchen objects, and porch silhouettes. | Repeated UI modules echoing the source object model | Softened modern component variants |
+| Motion | Slow linen drift, porch-fan rotation, page turns, condensation dots, and gentle hospitality pacing. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
+| Spatial | Airy kitchens, porches, beach-house domesticity, hosting surfaces, flowers, and comfortable gathering zones. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
+| Cultural markers | Nancy Meyers films, Diane Keaton/Meryl Streep references, hosting, flowers, magazines, iced tea, piano, linen shirts, and cardigans. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+
+## Image Descriptions
+
+1. [https://www.buzzfeednews.com/article/kelseyweekman/coastal-grandmother-aesthetic-lex-nicoleta] — Source evidence for Coastal Grandmother: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+2. [https://www.vogue.com/article/street-style-fashion-week-coastal-grandmother-trend] — Source evidence for Coastal Grandmother: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+3. [https://www.nytimes.com/wirecutter/reviews/coastal-grandmother-style] — Source evidence for Coastal Grandmother: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+
+## Analysis
+
+Coastal Grandmother is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: breezy natural-fiber wardrobe + coastal domestic hosting cues + calm neutral palette + mature leisure script. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+
+Avoid universalizing class-coded affluent whiteness or mature femininity as beachfront leisure only.
+
+Source-grounded implementation brief:
+
+### 4) `coastal-grandmother`
+- `knowledge/aesthetics/coastal-grandmother.md`
+  - Treat it as an internet-era label built from Nancy Meyers domestic leisure imagery, hosting rituals, and easy-luxury natural fibers. Source: `fashion-lifestyle.md` / `coastal-grandmother`.
+- `skills/aesthetic-literacy/aesthetics/coastal-grandmother.md`
+  - Core dimensions: ecru/sand/chambray palette, linen/cashmere/cotton textures, relaxed shirting/cardigan shapes, breezy slow motion, kitchen/porch hospitality space.
+  - Anti-pattern: generic quiet luxury minimalism.
+- Boundary guardrail
+  - Keep homemaking/hosting signal, not clothing alone. Source: `fashion-lifestyle.md` / `coastal-grandmother`.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+- Distinct from `quiet-luxury` and `warm-minimalism`: hosting, kitchen/porch domesticity, linen ease, and Nancy Meyers coastal character scripts are load-bearing.
+
+### Earlier Research Updates
+
+Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+
+### Parent research excerpt
+
+## `coastal-grandmother` — Coastal Grandmother
+
+Evidence count: 3 core sources
+
+### Bibliography
+1. Kelsey Weekman, "TikTok Is Suddenly Obsessed With Living Like A Middle-Aged Divorcé," BuzzFeed News (2022). https://www.buzzfeednews.com/article/kelseyweekman/coastal-grandmother-aesthetic-lex-nicoleta
+2. Irene Kim, "Try Out Street Style's 'Coastal Grandmother' Trend This Memorial Day Weekend," Vogue (2022). https://www.vogue.com/article/street-style-fashion-week-coastal-grandmother-trend
+3. Zoe Vanderweide, "Stylish Wirecutter-Approved Pieces to Help You Unleash Your Inner Coastal Grandmother," Wirecutter / New York Times (2022). https://www.nytimes.com/wirecutter/reviews/coastal-grandmother-style
+
+### Visual evidence summary
+BuzzFeed News is the best origin source: Lex Nicoleta coins/propels the term around Nancy Meyers heroines, especially Meryl Streep in `It's Complicated`, with neutral flowing tops, self-care domesticity, hosting, fresh flowers, magazines, kitchens, and button-down shirts ([1]). Vogue compresses the street-style translation into breezy oversized button-ups, cool hats, cozy knits, and ecru-toned summer layering ([2]). Wirecutter turns the object vocabulary into retail specifics: linen shirt, cashmere cardigan, linen robe, leather sandals/huaraches, white sneakers, and "easy luxury" geared toward life's simple pleasures ([3]).
+
+### Seven-dimension synthesis
+- Palette: Ecru, cream, white, oatmeal, sand, pale khaki, sea-glass neutrals, faded chambray, and occasional soft navy. Contrast is low to medium, sun-softened rather than stark ([1], [2], [3]).
+- Type: Clean, readable serif or tasteful humanist sans with editorial/home-lifestyle overtones. Type should feel mature, calm, and magazine-friendly rather than trend-chasing.
+- Texture: Linen, light cashmere, cotton poplin, wicker/rattan-adjacent home textures, ceramic/table linen, breezy drape, and lightly rumpled natural fibers are core ([1], [3]).
+- Shape: Oversized button-downs, easy cardigans, relaxed trousers, roomy shirting, sun hats, open robes, low-stress sandals, and table/homeware silhouettes. Nothing body-con or aggressively tailored ([1], [2], [3]).
+- Motion: Slow, domestic, breezy, and unhurried. Motion should evoke doors opening to sea air, fabric drift, gentle page turns, or hosting rituals rather than kinetic trendiness.
+- Spatial: Airy rooms, kitchen-is-center domestic scenes, porch/patio/beach-house layouts, uncluttered but lived-in surfaces, and comfortable hosting zones are important ([1]).
+- Cultural markers: Nancy Meyers films, Diane Keaton/Meryl Streep references, hosting, fresh flowers, magazines, deli sandwiches, iced tea, piano, Williams Sonoma, linen shirting, cardigans, and tasteful beach-house leisure ([1], [2], [3]).
+
+### Related-aesthetic boundaries
+- Versus `warm-minimalism`: both like neutrals and restraint, but coastal grandmother is softer, more domestic, and more coastal/home-hosting coded; warm minimalism is cleaner, pricier, and more design-system polished.
+- Versus `cottagecore`: cottagecore is rural, handmade, floral, and whimsical; coastal grandmother is affluent-adult, seaside, and Nancy Meyers domestic rather than pastoral fantasy.
+- Versus `quiet-luxury`: coastal grandmother overlaps with "easy luxury" materials, but it is less stealth-wealth formal and more approachable, hosting-oriented, and film-character specific ([1], [3]).
+- Versus `scandinavian-modern`: both can be light and airy, but coastal grandmother needs East/West Coast leisure cues, linens, and homemaking signals.
+
+### Implementation notes for dictionary entry
+- Non-negotiables: breezy natural-fiber wardrobe + Nancy Meyers/coastal domestic lifestyle cues + calm neutral palette + leisure/hosting connotation.
+- Connotation mode: contemporary internet formulation built from older cinematic/lifestyle references. The term is internet-new, but the visual language is older and heavily character/media-driven ([1]).
+- Important note for downstream durability: coastal grandmother is as much lifestyle-script as fashion look. Dictionary entry should keep homemaking, kitchen, porch, flowers, and hosting in the cultural markers rather than treating it as clothing-only.
+- Possible aliases: Nancy Meyers chic, coastal auntie, East Coast/West Coast grandmother variants. These should be treated as explanatory phrases, not necessarily canonical aliases.
+
+### Website-showcase guidance
+Loading indicator is the assigned website component. Best direction: slow linen-soft progress bars, shell or sun arcs, iced-tea condensation dots, pages turning, or gentle porch-fan rotation. Use cream/ecru/sand with muted blue-green accents. The component should feel hospitable and calm, like waiting in a well-styled kitchen, not like an app spinner.
+
+### Cultural-sensitivity / caution notes
+This aesthetic can slide into coded class fantasy very quickly: beachfront property, domestic staff vibes, and "effortless" taste all imply privilege. Keep the tone aspirational but not
+
+## Research Updates
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). The three references lack a named work denominator and trait counts. [November’s object sample](#complete-artifact-observations) offers no such coding. The [July summary](#visual-evidence-summary) attributes the name to Nicoleta. The BuzzFeed News link was inaccessible on review, so retain the attribution through [Grimes’s report](#naming-and-film) without claiming priority. For the [bowl](#agrarian-bowl), distinguish the visible ridges from the maker’s process statement. Stills supply no motion timing.

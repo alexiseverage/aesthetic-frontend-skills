@@ -2,7 +2,8 @@
 slug: balletcore
 label: Balletcore
 first_researched: "2026-07-08"
-last_updated: "2026-11-11"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 31
 evidence_level: standard
@@ -12,99 +13,60 @@ aliases: ["ballet aesthetic", "dancer off-duty", "ballet rehearsal style"]
 
 # Balletcore
 
-Current evidence: the 2026-11-11 update below replaces the earlier three-source count with 31 inspected garment-design artifacts from three primary dancewear collections. This is a rehearsal-material corpus, not a count of 31 independent contemporary fashion outfits or dancers who identify with the label. Earlier percentage headings are unmeasured synthesis, not survey findings.
+## Current Synthesis — 2026-12-29
 
-## Dimension Synthesis
+In rehearsal-inspired Balletcore, follow the line through a change of layer. On [Capezio’s pink wrap](#ribbed-knit-wrap-sweater) the crossing edges leave a triangle of black leotard visible. [Bloch](#celeste-knit-wrap-top) repeats the ribbing below the leotard in long warmers. [RubiaWear’s grey jumper](#storm-jumper) keeps the long ribs but lets the knit pool over the shoes. A loose silhouette can carry that sense of practice too.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Blush, cream, satin ivory, dove gray, soft taupe, peach, nude, and black leotard contrast. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
-| Type | Poised serif or soft sans, elongated proportions, recital/program accents, and airy hierarchy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
-| Texture | Tulle, ribbed knit, jersey, satin, mesh, pointe ribbon, tights, and worn warm-up layers. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
-| Shape | Wrap closures, long lines, leotards, ballet flats, ribbons, leg warmers, shrugs, and barre anchors. | Repeated UI modules echoing the source object model | Softened modern component variants |
-| Motion | Controlled float, pirouette loops, ribbon spirals, tulle fades, and precise vertical lift. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
-| Spatial | Airy studio/stage/barre orientation, centered axes, generous breathing room, and rehearsal-layer density. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
-| Cultural markers | Ballet flats, pointe references, leotards, tights, wrap sweaters, tulle, ribbons, barre, and off-duty dancer pragmatism. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+The [31 designs](#direct-media-audit) come from three dancewear suppliers. They show what the companies sell. [Jeraldine Mendoza](#studio-accounts) describes what changes in class as she sheds layers with the heat. [Vogue used the name Balletcore in 2022](#fashion-history) for a fashion revival of much older borrowings. How often people styling themselves under that name wear these pieces remains open.
 
-## Image Descriptions
+## Work and Claim Record (v1)
 
-1. [https://www.vogue.com/article/balletcore-a-look-back-at-how-designers-have-been-inspired-by-dance] — Source evidence for Balletcore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-2. [https://www.vogue.com/article/ballerinas-on-balletcore] — Source evidence for Balletcore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-3. [https://www.whowhatwear.com/balletcore-trend] — Source evidence for Balletcore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+Reopened three complete publisher stills, a product description and two articles on 2026-12-29. Lowercase IDs correspond to [November’s garment numbers](#qualifying-full-media-garment-records). The articles supply context. No photographer credits or reproduction permissions were established for these product views.
 
-## Analysis
+### Ribbed Knit Wrap Sweater
 
-Balletcore is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: dance-derived silhouette + rehearsal/stage material vocabulary + poised body-trained motion + feminine restraint. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+- **Work ID:** `ba01`. BA01, [Capezio](https://www.capezio.com/products/ribbed-sweater-knit-wrap-sweater).
+- **Inspected view:** `wrap-front` · Still. [Upper body through thighs](https://cdn.shopify.com/s/files/1/0840/3150/4659/files/11381_pnk_1.jpg?v=1779825856), 1080×1440.
+- **Inspected view:** `wrap-details` · Source text. [Capezio product details](https://www.capezio.com/products/ribbed-sweater-knit-wrap-sweater), Knit Wrap Sweater with Improved Fit.
+- **Handling:** Link only to Capezio’s image.
 
-Avoid trivializing dancer labor or reducing ballet to childlike costume fantasy.
+### Celeste Knit Wrap Top
 
-Source-grounded implementation brief:
+- **Work ID:** `ba12`. BA12, [Bloch](https://us.blochworld.com/products/ladies-celeste-knit-wrap-top-light-pink).
+- **Inspected view:** `celeste-front` · Still. [Full length, hands at waist](https://cdn.shopify.com/s/files/1/0193/9085/7315/files/Yyuna15Q.jpg?v=1756982428), 800×1200.
+- **Handling:** Link only to Bloch’s image.
 
-### 2) `balletcore`
-- `knowledge/aesthetics/balletcore.md`
-  - Balance historical balletomania and contemporary fashion revival with dancer testimony about rehearsal realism. Source: `fashion-lifestyle.md` / `balletcore`.
-  - Include the tension between stage fantasy and practical warm-up layering. Source: `fashion-lifestyle.md` / `balletcore`.
-- `skills/aesthetic-literacy/aesthetics/balletcore.md`
-  - Core dimensions: blush/cream/graphite palette, tulle/knit/jersey texture, wrapped and elongated silhouette, poised vertical motion, airy stage/barre spatiality.
-  - Anti-pattern: collapsing into `coquette` through excessive bows, sugar, and flirtiness.
-- Boundary guardrail
-  - Dance-derived discipline and body-training cues are mandatory. Source: `fashion-lifestyle.md` / `balletcore`.
+### Storm Jumper
 
-## Connections
+- **Work ID:** `ba32`. BA32, [RubiaWear](https://rubiawear.com/products/storm-jumper).
+- **Inspected view:** `storm-front` · Still. [Full length, crossed legs](https://cdn.shopify.com/s/files/1/1722/3805/files/2026-09-22_5365_websize.jpg?v=1793319348), 1065×1600.
+- **Handling:** Link only to RubiaWear’s image.
 
-Related aesthetics from the dictionary and candidate set:
-- Distinct from `coquette`: Balletcore is disciplined, posture-aware, and dance-derived rather than flirt/lingerie/romance coded.
+### Fashion history
 
-## Research Updates
+- **Work ID:** `vogue-runway`. Laird Borrelli-Persson, Vogue, 24 November 2022.
+- **Inspected view:** `mears` · Source text. [Introduction before Off-Duty Dancer](https://www.vogue.com/article/balletcore-a-look-back-at-how-designers-have-been-inspired-by-dance), including Patricia Mears’s account.
+- **Handling:** Cite the article only. No runway photography reused.
 
-Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+### Studio accounts
 
-### Parent research excerpt
+- **Work ID:** `vogue-studio`. Hannah Jackson, Vogue, 6 December 2023.
+- **Inspected view:** `interviews` · Source text. [Opening interviews](https://www.vogue.com/article/ballerinas-on-balletcore), Mendoza, Cassandra Trenary and Eva Alt.
+- **Handling:** Cite the article only. No portraits reused.
 
-## `balletcore` — Balletcore
+### Claims
 
-Evidence count: 3 core sources
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `overlap` · Observed | The black V in `wrap-front` shows above a diagonal fold. In `celeste-front` black separates the pink ribbed top and warmers. | High for placement. The Capezio view leaves the fastening out of sight. |
+| `tie` · Documented | Capezio specifies a self-tie in `wrap-details` and suggests layering over a leotard or street clothes. | High for construction and recommended use. The fastening arrangement in this pose remains unclear. |
+| `volume` · Observed | In `storm-front` a single visible strap supports a slanting neckline. Grey ribs run down to broad folds at the feet. | High for the visible styling. The position of a second strap is unclear. |
+| `borrowing` · Documented | In `mears` the curator traces practice wear in fashion to the 1930s and 1940s and identifies a 1970s revival. Borrelli-Persson connects the 2022 trend to Miu Miu. | High for the attribution. First use of the name remains open. |
+| `class` · Documented | In `interviews` Mendoza removes warm-ups in stages. Alt associates street fashion’s version with childhood classes. Trenary alters clothes for rehearsal. | High for these individual accounts. The catalogue cannot establish typical class dress. |
+| `line` · Inferred | The diagonal meeting long ribs in `wrap-front`, `celeste-front` and `storm-front` connects fitted and loose styling. The context in `interviews` helps distinguish a practice layer from generic knitwear. | Moderate for the rehearsal branch. Neither a body type nor a pink palette defines participation. |
+| `schedule` · Proposed | Try the overlap in `wrap-front` on a class schedule. Let a narrow band cross the margin of the selected row while every time stays on the same vertical line. | Check that selection remains clear with motion off. No duration follows from these stills. |
 
-### Bibliography
-1. Laird Borrelli-Persson, "Balletcore: A Look Back at How Designers Have Been Inspired by Dance," Vogue (2022). https://www.vogue.com/article/balletcore-a-look-back-at-how-designers-have-been-inspired-by-dance
-2. Hannah Jackson, "What Ballerinas Really Think of Balletcore," Vogue (2024). https://www.vogue.com/article/ballerinas-on-balletcore
-3. Jasmine Fox-Suliaman, "The Balletcore Aesthetic Has Gone Viral—Here's What It Is," Who What Wear (2024). https://www.whowhatwear.com/balletcore-trend
-
-### Visual evidence summary
-Vogue's history piece ties the trend to practice wear and long arcs of "balletomania," highlighting leotards, tights, leg warmers, wrap layers, tutus/tulle, and off-duty dancer styling from Miu Miu, Sandy Liang, MM6, and others ([1]). The later Vogue piece adds an important corrective from professional dancers: real rehearsal wear is layered, utilitarian, sometimes grungy, with knitwear, baggy warmups, puffer vests, cut-up garments, and mismatched leg warmers, not just dainty pink fantasy ([2]). Who What Wear frames balletcore as an aesthetic with staying power because it fuses high-brow art, girlhood/femininity performance, and high-fashion adoption ([3]).
-
-### Seven-dimension synthesis
-- Palette: Blush pink, cream, dove gray, black leotard black, pale peach, soft taupe, satin ivory, and occasional warm nude dominate. Black is important as rehearsal contrast, not as goth intrusion ([1], [2]).
-- Type: Delicate, refined, lightly romantic serif or soft sans. Letterforms should feel poised and elongated rather than sugary or childish. Script can appear sparingly for recital/program notes, but too much script turns it coquette ([1], [3]).
-- Texture: Tulle, knit rib, jersey, satin, mesh, pointe-ribbon ties, matte tights, wrap-cardigan softness, and lightly worn rehearsal fabric. A key nuance from dancers: balletcore texture is not only pristine satin; it also includes layered warm-up pragmatism ([2]).
-- Shape: Long line, wrap closures, Mary Janes/ballet flats, ribbons, leg warmers, bodysuit silhouettes, cropped shrugs, and skirt lengths ranging from short rehearsal wrap skirts to romantic ankle tulle ([1], [2], [3]).
-- Motion: Graceful, vertical, floating, controlled, and body-aware. Animations should feel weightless and precise, not bouncy kawaii. Ease curves can be soft but should preserve balance and posture ([1]).
-- Spatial: Airy and centered, with room around key elements. However, rehearsal-informed variants can layer items around the body more densely; the interface version should prioritize elegant spacing with one focal axis, like barre/stage orientation ([1], [2]).
-- Cultural markers: Ballet flats, leotards, wrap sweaters, tights, tulle, ribbons, pointe references, barre/studio/stage imagery, Miu Miu/Sandy Liang fashion references, and dancer/off-duty mood ([1], [2], [3]).
-
-### Related-aesthetic boundaries
-- Versus `coquette`: both can use pink, bows, and femininity, but balletcore is disciplined, body-trained, and dance-derived; coquette is flirtier, more lingerie/girlhood/romance coded.
-- Versus `soft girl`: balletcore is more formalized, posture-conscious, and art-institution adjacent.
-- Versus `barbiecore`: balletcore is pale, poised, and graceful; barbiecore is louder, pinker, shinier, and more performatively pop.
-- Versus `dark-academia`: both can be cultural-performance aesthetics, but balletcore is bodily and ethereal where dark academia is bookish and sepia.
-
-### Implementation notes for dictionary entry
-- Non-negotiables: dance-derived silhouette logic + soft rehearsal/stage material vocabulary + poised, weightless motion + feminine restraint rather than sugary excess.
-- Include the dancer critique: authentic balletcore should leave room for rehearsal realism, not only consumer pink-tutu fantasy ([2]). This is an important anti-caricature guardrail.
-- Connotation mode: contemporary revival with roots in historical balletomania. It is a revived fashion-language loop, not a wholly new internet-born aesthetic ([1]).
-- Strong alias caution: "ballet aesthetic" is descriptive; not every ballerina-inspired look is balletcore unless the silhouette/material/motion system is legible.
-
-### Website-showcase guidance
-Loading indicator is the assigned website component. Best direction: pirouette rings, ribbon spirals, barre-like progress bars, tulle-layer fades, or orbiting pointes/ribbons. Use soft pink/cream/graphite with generous whitespace. Avoid saccharine glitter overload; the best reference point is rehearsal poise plus runway polish.
-
-### Cultural-sensitivity / caution notes
-Do not trivialize ballet labor or use pointe/dancer imagery in ways that ignore training, injury, and discipline. The Vogue dancer interviews make clear that balletcore can become flattening if it only copies the childlike costume stereotype ([2]).
-
-### Unresolved ambiguities
-- In current internet usage, balletcore sometimes merges w
-
-
-### 2026-11-11 — Practice materials, qualification limits and UI translation
+## 2026-11-11 — Practice materials, qualification limits and UI translation
 
 **Count correction:** the earlier three entries were context links, not three proven full-image inspections. The current `image_count: 31` counts individually identified garment designs inspected in complete publisher-supplied images. Do not add the old three URLs. Color/size variants, extra model poses and another accessory visible in a product photo are not extra works. The underlying artifact is a named garment design, not each frame of a catalogue shoot.
 
@@ -133,6 +95,8 @@ Rights: publisher product photography and garment designs remain with their owne
 | Cultural boundary | Practice clothing is useful source grammar; commercial models are not evidence of an ideal dancer body, and not all warm-ups or generic soft fashion qualify. Rehearsal poise differs from coquette romance and manufactured doll-pop gloss. | Medium-high for rehearsal branch; fashion/community sampling remains limited |
 
 ### Qualifying full-media garment records
+
+For the fastening in BA01 and the strap in BA32, see the [December clarification](#research-updates).
 
 - **BA01 — Ribbed Knit Wrap Sweater**. Capezio; independently identified garment design. 1080×1440; [product source](https://www.capezio.com/products/ribbed-sweater-knit-wrap-sweater) · [inspected complete media](https://cdn.shopify.com/s/files/1/0840/3150/4659/files/11381_pnk_1.jpg?v=1779825856). Pale blush fine-rib wrap sweater crosses diagonally over a black leotard; long fitted sleeves, broad neck opening and narrow tied waist make material layering and controlled tension visible. Practice-material reference; not evidence that every dancer identifies with Balletcore. No font or motion timing inferred.
 
@@ -205,3 +169,102 @@ Proposed web values, not sampled historic measurements: studio `#F5F0E9`, knit-p
 Proposed motion is a 200ms lateral selected-state adjustment; reduced motion changes the final selection immediately. No automatic spinner, infinite pirouette, ribbon orbit or mandatory floating content follows from these references. Respect training and labor without giving medical or technique advice.
 
 Self-review corrected the source-count/date errors, removed an unsupported gender requirement, distinguished designs from repeated photos, recorded two adjacent exclusions, and retained practical/saturated/loose variants. Follow-up remains: broader contemporary-fashion and practitioner-led visual sampling, native graphic/UI references, and timed dance media before claiming historical motion values. Those gaps are explicit; the material corpus does not certify all seven dimensions equally.
+
+## Research History
+
+The November preface and the July 2026 packet follow. Read the [correction](#research-updates) before using the table, interview date or proposed requirements.
+
+Current evidence: the [2026-11-11 audit](#direct-media-audit) replaces the earlier three-source count with 31 inspected garment-design artifacts from three primary dancewear collections. This is a rehearsal-material corpus, not a count of 31 independent contemporary fashion outfits or dancers who identify with the label. Earlier percentage headings are unmeasured synthesis, not survey findings.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Blush, cream, satin ivory, dove gray, soft taupe, peach, nude, and black leotard contrast. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
+| Type | Poised serif or soft sans, elongated proportions, recital/program accents, and airy hierarchy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
+| Texture | Tulle, ribbed knit, jersey, satin, mesh, pointe ribbon, tights, and worn warm-up layers. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
+| Shape | Wrap closures, long lines, leotards, ballet flats, ribbons, leg warmers, shrugs, and barre anchors. | Repeated UI modules echoing the source object model | Softened modern component variants |
+| Motion | Controlled float, pirouette loops, ribbon spirals, tulle fades, and precise vertical lift. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
+| Spatial | Airy studio/stage/barre orientation, centered axes, generous breathing room, and rehearsal-layer density. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
+| Cultural markers | Ballet flats, pointe references, leotards, tights, wrap sweaters, tulle, ribbons, barre, and off-duty dancer pragmatism. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+
+## Image Descriptions
+
+1. [https://www.vogue.com/article/balletcore-a-look-back-at-how-designers-have-been-inspired-by-dance] — Source evidence for Balletcore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+2. [https://www.vogue.com/article/ballerinas-on-balletcore] — Source evidence for Balletcore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+3. [https://www.whowhatwear.com/balletcore-trend] — Source evidence for Balletcore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+
+## Analysis
+
+Balletcore is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: dance-derived silhouette + rehearsal/stage material vocabulary + poised body-trained motion + feminine restraint. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+
+Avoid trivializing dancer labor or reducing ballet to childlike costume fantasy.
+
+Source-grounded implementation brief:
+
+### 2) `balletcore`
+- `knowledge/aesthetics/balletcore.md`
+  - Balance historical balletomania and contemporary fashion revival with dancer testimony about rehearsal realism. Source: `fashion-lifestyle.md` / `balletcore`.
+  - Include the tension between stage fantasy and practical warm-up layering. Source: `fashion-lifestyle.md` / `balletcore`.
+- `skills/aesthetic-literacy/aesthetics/balletcore.md`
+  - Core dimensions: blush/cream/graphite palette, tulle/knit/jersey texture, wrapped and elongated silhouette, poised vertical motion, airy stage/barre spatiality.
+  - Anti-pattern: collapsing into `coquette` through excessive bows, sugar, and flirtiness.
+- Boundary guardrail
+  - Dance-derived discipline and body-training cues are mandatory. Source: `fashion-lifestyle.md` / `balletcore`.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+- Distinct from `coquette`: Balletcore is disciplined, posture-aware, and dance-derived rather than flirt/lingerie/romance coded.
+
+### Earlier Research Updates
+
+Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+
+### Parent research excerpt
+
+## `balletcore` — Balletcore
+
+Evidence count: 3 core sources
+
+### Bibliography
+1. Laird Borrelli-Persson, "Balletcore: A Look Back at How Designers Have Been Inspired by Dance," Vogue (2022). https://www.vogue.com/article/balletcore-a-look-back-at-how-designers-have-been-inspired-by-dance
+2. Hannah Jackson, "What Ballerinas Really Think of Balletcore," Vogue (2024). https://www.vogue.com/article/ballerinas-on-balletcore
+3. Jasmine Fox-Suliaman, "The Balletcore Aesthetic Has Gone Viral—Here's What It Is," Who What Wear (2024). https://www.whowhatwear.com/balletcore-trend
+
+### Visual evidence summary
+Vogue's history piece ties the trend to practice wear and long arcs of "balletomania," highlighting leotards, tights, leg warmers, wrap layers, tutus/tulle, and off-duty dancer styling from Miu Miu, Sandy Liang, MM6, and others ([1]). The later Vogue piece adds an important corrective from professional dancers: real rehearsal wear is layered, utilitarian, sometimes grungy, with knitwear, baggy warmups, puffer vests, cut-up garments, and mismatched leg warmers, not just dainty pink fantasy ([2]). Who What Wear frames balletcore as an aesthetic with staying power because it fuses high-brow art, girlhood/femininity performance, and high-fashion adoption ([3]).
+
+### Seven-dimension synthesis
+- Palette: Blush pink, cream, dove gray, black leotard black, pale peach, soft taupe, satin ivory, and occasional warm nude dominate. Black is important as rehearsal contrast, not as goth intrusion ([1], [2]).
+- Type: Delicate, refined, lightly romantic serif or soft sans. Letterforms should feel poised and elongated rather than sugary or childish. Script can appear sparingly for recital/program notes, but too much script turns it coquette ([1], [3]).
+- Texture: Tulle, knit rib, jersey, satin, mesh, pointe-ribbon ties, matte tights, wrap-cardigan softness, and lightly worn rehearsal fabric. A key nuance from dancers: balletcore texture is not only pristine satin; it also includes layered warm-up pragmatism ([2]).
+- Shape: Long line, wrap closures, Mary Janes/ballet flats, ribbons, leg warmers, bodysuit silhouettes, cropped shrugs, and skirt lengths ranging from short rehearsal wrap skirts to romantic ankle tulle ([1], [2], [3]).
+- Motion: Graceful, vertical, floating, controlled, and body-aware. Animations should feel weightless and precise, not bouncy kawaii. Ease curves can be soft but should preserve balance and posture ([1]).
+- Spatial: Airy and centered, with room around key elements. However, rehearsal-informed variants can layer items around the body more densely; the interface version should prioritize elegant spacing with one focal axis, like barre/stage orientation ([1], [2]).
+- Cultural markers: Ballet flats, leotards, wrap sweaters, tights, tulle, ribbons, pointe references, barre/studio/stage imagery, Miu Miu/Sandy Liang fashion references, and dancer/off-duty mood ([1], [2], [3]).
+
+### Related-aesthetic boundaries
+- Versus `coquette`: both can use pink, bows, and femininity, but balletcore is disciplined, body-trained, and dance-derived; coquette is flirtier, more lingerie/girlhood/romance coded.
+- Versus `soft girl`: balletcore is more formalized, posture-conscious, and art-institution adjacent.
+- Versus `barbiecore`: balletcore is pale, poised, and graceful; barbiecore is louder, pinker, shinier, and more performatively pop.
+- Versus `dark-academia`: both can be cultural-performance aesthetics, but balletcore is bodily and ethereal where dark academia is bookish and sepia.
+
+### Implementation notes for dictionary entry
+- Non-negotiables: dance-derived silhouette logic + soft rehearsal/stage material vocabulary + poised, weightless motion + feminine restraint rather than sugary excess.
+- Include the dancer critique: authentic balletcore should leave room for rehearsal realism, not only consumer pink-tutu fantasy ([2]). This is an important anti-caricature guardrail.
+- Connotation mode: contemporary revival with roots in historical balletomania. It is a revived fashion-language loop, not a wholly new internet-born aesthetic ([1]).
+- Strong alias caution: "ballet aesthetic" is descriptive; not every ballerina-inspired look is balletcore unless the silhouette/material/motion system is legible.
+
+### Website-showcase guidance
+Loading indicator is the assigned website component. Best direction: pirouette rings, ribbon spirals, barre-like progress bars, tulle-layer fades, or orbiting pointes/ribbons. Use soft pink/cream/graphite with generous whitespace. Avoid saccharine glitter overload; the best reference point is rehearsal poise plus runway polish.
+
+### Cultural-sensitivity / caution notes
+Do not trivialize ballet labor or use pointe/dancer imagery in ways that ignore training, injury, and discipline. The Vogue dancer interviews make clear that balletcore can become flattening if it only copies the childlike costume stereotype ([2]).
+
+### Unresolved ambiguities
+- In current internet usage, balletcore sometimes merges w
+
+## Research Updates
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). Three context links supplied no named sample of inspected works or trait counts. The [November audit](#direct-media-audit) grouped 31 designs after two exclusions and did not measure those rates. Jackson’s [article](#studio-accounts) confirms 2023 in place of [2024](#bibliography). The [July analysis](#analysis) also overstates gender and motion requirements. The November correction stands. In BA01 the [maker describes the tie](#ribbed-knit-wrap-sweater). Its position is unclear in the photograph. In BA32 only one strap is visible.
