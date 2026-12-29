@@ -2,8 +2,7 @@
 
 import json
 
-import yaml
-
+from scripts.validation_common import parse_frontmatter
 from synthesis_reader import PROFILES, read_sections
 
 
@@ -29,7 +28,7 @@ def test_wisconsin_ticket_states_are_distinct_from_web_behavior():
 
 def test_lotto_declared_count_carries_the_open_evidence_limit():
     lead, record, _ = read_sections("lotto")
-    profile = yaml.safe_load(lead.split("---", 2)[1])
+    profile, _ = parse_frontmatter(lead)
     assert (profile["image_count"], profile["evidence_level"]) == (20, "standard")
     limitation = profile["evidence_limitations"]
     assert "20" in limitation and "unverified" in limitation and "Wisconsin" in limitation

@@ -5,18 +5,46 @@ from __future__ import annotations
 
 import re
 import sys
+from collections.abc import Iterator
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 LINK_RE = re.compile(r"(!?)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+REFERENCE_RE = re.compile(r"^ {0,3}\[[^\]\n]+\]:[ \t]*(?:\n[ \t]*)?(?:<([^>\n]+)>|(\S+))", re.M)
+FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 SKIP_DIRS = {".git", ".pytest_cache", "__pycache__", ".ruff_cache", ".worktrees"}
+
+
+def outside_fences(text: str) -> str:
+    """Ignore examples delimited by backticks or tildes, including longer outer fences."""
+    lines = []
+    fence = ""
+    for line in text.splitlines():
+        marker = FENCE_RE.match(line)
+        if fence:
+            if marker and marker[1].startswith(fence) and not marker[2].strip():
+                fence = ""
+        elif marker and not (marker[1].startswith("`") and "`" in marker[2]):
+            fence = marker[1]
+            lines.append("")
+        else:
+            lines.append(line)
+    return "\n".join(lines)
+
+
+def markdown_targets(text: str) -> Iterator[str]:
+    prose = outside_fences(text)
+    for link in LINK_RE.finditer(prose):
+        yield link[2]
+    for reference in REFERENCE_RE.finditer(prose):
+        yield reference[1] or reference[2]
 
 
 def markdown_anchors(text: str) -> set[str]:
     """GitHub section IDs for the plain ATX headings used in the research profiles."""
     anchors = set()
-    for heading in re.findall(r"^#{1,6}[ \t]+(.+)$", text, re.MULTILINE):
+    for heading in re.findall(r"^#{1,6}[ \t]+(.+)$", outside_fences(text), re.MULTILINE):
         base = re.sub(r"[^\w -]", "", heading.strip().lower()).replace(" ", "-")
         anchor = base
         number = 0
@@ -70,8 +98,7 @@ def target_error(source: Path, target: str, root: Path) -> str | None:
 def validate_file(path: Path, root: Path) -> list[str]:
     errors: list[str] = []
     text = path.read_text(encoding="utf-8")
-    for match in LINK_RE.finditer(text):
-        target = match.group(2)
+    for target in markdown_targets(text):
         if not should_check(target):
             continue
         error = target_error(path, target, root)

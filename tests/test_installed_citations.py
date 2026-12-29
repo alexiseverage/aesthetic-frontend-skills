@@ -12,6 +12,8 @@ from pathlib import Path
 
 import pytest
 
+from scripts.validation_common import RESEARCH_EXEMPTIONS
+
 ROOT = Path(__file__).resolve().parents[1]
 REVISION = "7dc483829105af89edf7b8d75594d5fafbb7439c"
 BLOB = f"https://github.com/alexiseverage/aesthetic-frontend-skills/blob/{REVISION}/"
@@ -63,9 +65,9 @@ def test_choose_apply_and_audit_offline_then_follow_the_optional_citation(
     assert f"]({BLOB}knowledge/aesthetics/{slug}.md{fragment})" in entry
 
 
-def check(installation):
+def check(installation, validator="installed_citations.py"):
     return subprocess.run(
-        [sys.executable, ROOT / "scripts/installed_citations.py", installation],
+        [sys.executable, ROOT / "scripts" / validator, installation],
         cwd=installation.parent, capture_output=True, text=True,
     )
 
@@ -76,7 +78,7 @@ def test_every_released_checkout_only_reference_still_reaches_the_same_work(inst
         ["git", "show", f"{REVISION}:{literacy}/references/aesthetic-manifest.json"], cwd=ROOT,
     ))
     paths = [f"{literacy}/aesthetics/{entry['slug']}.md" for entry in manifest["entries"]
-             if entry["slug"] not in {"xlyk", "probnaya"}]
+             if entry["slug"] not in RESEARCH_EXEMPTIONS]
     archive = subprocess.check_output(["git", "archive", REVISION, "--", *paths], cwd=ROOT)
     expected = Counter()
     actual = Counter()
@@ -163,3 +165,30 @@ def test_heading_in_a_local_reference_must_be_available_offline(installed):
     template.write_text(template.read_text().replace("#typography-tokens", "#missing-tokens"))
     result = check(installed)
     assert result.returncode != 0 and "token-template.md#missing-tokens" in result.stdout
+
+
+@pytest.mark.parametrize("validator", ["installed_citations.py", "validate_links.py"])
+def test_reference_definition_must_resolve_within_the_install(installed, validator):
+    entry = installed / "aesthetic-literacy/aesthetics/bauhaus.md"
+    entry.write_text("""[Study][p]
+
+```md
+[example]: missing.md
+[example](lost.md)
+```
+
+[p]: ../../../knowledge/aesthetics/bauhaus.md "Study"
+""")
+    result = check(installed, validator)
+    assert result.returncode != 0
+    assert "../../../knowledge/aesthetics/bauhaus.md" in result.stdout
+    assert "missing.md" not in result.stdout and "lost.md" not in result.stdout
+
+
+def test_example_headings_do_not_create_installed_anchors(installed):
+    guide = installed / "aesthetic-literacy/SKILL.md"
+    target = "references/canonical-entry-example.md#anti-patterns"
+    guide.write_text(guide.read_text() + f"\n[Failures]({target})\n")
+    result = check(installed)
+    assert result.returncode != 0
+    assert "broken local anchor" in result.stdout and target in result.stdout
