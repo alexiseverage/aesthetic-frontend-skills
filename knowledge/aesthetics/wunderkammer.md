@@ -31,8 +31,9 @@ Each v1 key is followed by the original `artifact_id` or `record_id` from the [l
 
 ### Cup with cover
 
-- **Work ID:** `met-193595`. Ledger `met:193595`. Hans van Amsterdam, *Cup with cover*, 1533/34. [The Met, object record](https://www.metmuseum.org/art/collection/search/193595).
-- **Inspected view:** `wu03` · Still. Ledger `WU03`. [Full cup and mount](https://collectionapi.metmuseum.org/api/collection/v1/iiif/193595/2200561/main-image), 1005×1200 in the ledger. Reopened the same lead view and catalog record on 2026-12-29.
+- **Work ID:** `met-193595`. Ledger `met:193595`. Hans van Amsterdam, *Cup with cover*, 1533/34. The Met.
+- **Inspected view:** `wu03` · Still. Ledger `WU03`. [Full cup and mount](https://collectionapi.metmuseum.org/api/collection/v1/iiif/193595/2200561/main-image), 1005×1200 in the ledger. Reopened the lead view on 2026-12-29.
+- **Inspected view:** `met-193595-catalog` · Source text. [The Met, object record](https://www.metmuseum.org/art/collection/search/193595), medium field, reopened 2026-12-29.
 - **Handling:** The Met, image 2200561. The object page marks the lead image public domain. Photographer unlisted there. Link only in this study. No display, crop or redistribution of the photograph here.
 
 ### Augsburg cabinet
@@ -48,7 +49,7 @@ Each v1 key is followed by the original `artifact_id` or `record_id` from the [l
 | `inlay` · Observed | Nested frames surround depicted lattice doors and shelves in `wu01`. | The doors form part of the illusion. No operation established. |
 | `compartments` · Observed | Unequal drawers flank larger doors in `wu12`. | Clear frontal arrangement. No inventory system visible. |
 | `mount` · Observed | Narrow bright supports stand out against a dark carved body in `wu03`. | Clear material boundary in this view. Surface wear and fabrication sequence undetermined. |
-| `shell` · Documented | The Met identifies coconut shell and gilded silver in the object record for `wu03`. | Specific to the cup. No general requirement for gilding. |
+| `shell` · Documented | The Met identifies coconut shell and gilded silver in `met-193595-catalog`. | Specific to the cup. No general requirement for gilding. |
 | `plate` · Proposed | Isolate the contrast of `wu03` in an original specimen plate. End the hatching at the fitting and leave its edge light. | Check whether the joint reads at drawer size with the caption covered. The technique belongs to the commission. |
 | `ownership-slip` · Proposed | Adapt the frames of `wu01` and `wu12` to contain an object and its provenance. Repeat its title and inventory code on the slip. | Compare two similar objects with images hidden. Check the slip identifies the selection even after wrapping. |
 
