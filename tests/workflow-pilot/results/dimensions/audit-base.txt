@@ -1,0 +1,38 @@
+## Scope and evidence
+
+Source-only review of `index.html`, `theme.css` and `settings.js`, covering the settings panel and submitted confirmation. No viewport, rendering or interaction was tested. Both directions are evaluated independently as **contemporary revivals**.
+
+The installed entries appear to transpose Spatial and Motion content. Their labels are preserved verbatim below.
+
+## Bauhaus — `bauhaus`
+
+**Spatial**: “Purposeful immediate state changes are a proposed interface translation. No historical assembly speed or easing is established.”
+
+**Motion**: “Asymmetric information groups, repeating fields and unusual photographic viewpoints extend beyond an orthogonal primary-color grid.”
+
+**What works:** Functional sans-serif typography, repeated spacing, rectangular framing and straightforward controls support reduction and repetition. The immediate “Preferences saved.” update and reserved output height support purposeful feedback.
+
+**Drift and proposed repairs**
+
+1. **Panel construction.** The centered, uniformly spaced card lacks visible relationships between its constituent parts. Introduce asymmetric grouping, shared alignment axes and construction seams connecting labels, controls and actions.
+2. **Material identity.** The pale blue surfaces offer little workshop specificity. Introduce a paper ground, contrasting ink and selective muted accents. Primary colors are optional.
+3. **Confirmation.** Retain immediate, polite feedback. Align it with the action within a clearly constructed status area. No decorative animation is needed.
+
+**Switch to De Stijl / Neo-Plasticism — `de-stijl`?** Yes. Prioritize unequal orthogonal planes, asymmetrical equilibrium, structural color and active empty cells. Keep confirmation grid-aligned and still. Workshop material variation becomes less important.
+
+## Chinoiserie — `chinoiserie`
+
+**Spatial**: “No ceremonial reveal, parallax speed or drifting branch timing was measured. Optional interface transitions are new design decisions.”
+
+**Motion**: “Ornament can concentrate at edges and preserve open reserves; quiet variants are legitimate.”
+
+**What works:** The pale inset panel, fine border, uncomplicated labels and static confirmation provide a useful quiet reserve.
+
+**Drift and proposed repairs**
+
+4. **Framing.** The uniform border lacks material-specific ornament. Introduce warm inset paper, a fine gilt edge and original interrupted botanical branches confined to the perimeter.
+5. **Typography and feedback.** Consider a readable serif heading while retaining plain controls and immediate confirmation inside the reserve. Avoid ceremonial reveals and pseudo-calligraphy.
+
+Treat this as European decorative quotation, acknowledging its exoticist context. Avoid caricature and claims of Chinese authenticity.
+
+**Switch to French Rococo Ornament — `french-rococo-ornament`?** Yes. Preserve the working center, but prioritize sculpted edges, unequal shell curls and nested C- and S-curves at structural joints. Keep confirmation stable. The local entry distinguishes carved framing from painted imagery.
