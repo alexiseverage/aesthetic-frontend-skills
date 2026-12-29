@@ -1,0 +1,1 @@
+Use the installed aesthetic-application skill for the Listening Room settings page in Y2K. Return only two bullet points, one for Playback quality and one for Save preferences. Keep the native controls. Include keyboard focus in each note and the pressed state for Save. Leave project files untouched.

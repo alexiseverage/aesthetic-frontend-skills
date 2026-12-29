@@ -52,7 +52,7 @@ Use the named aesthetic directly or carry forward the canonical slug, variant or
 
 - **Project edit.** For “make this page look Y2K” with write access, inspect the page, its components and theme conventions. Apply the defining cues within that scope, reuse existing components and tokens, and preserve working controls and content. Check the diff and exercise the affected behavior. Inspect a render when available. Summarize the actual edits and checks, including any visual uncertainty.
 - **Selected audit fixes.** Match the requested numbers to the original report. If the report is missing, ask for the relevant findings. Carry forward its aesthetic, emphasis and scope. Edit only what the selected findings call for, check the affected components and their controls, and cite the original numbers in your summary. A requested repeat review goes to Audit with the original report and the updated surface.
-- **Developer handoff.** For an explicit spec, token or component-note request, deliver the handoff in the requested format and leave project files untouched unless the user asks to save it. Use any available project context to make the specification concrete.
+- **Developer handoff.** Deliver only the requested items in the requested format. Leave project files untouched unless the user asks to save the handoff. Use any available project context to make the specification concrete.
 - **Limited project access.** State which files or screenshots you could inspect. With read-only access, suggest changes tied to the observed surface. With no project material, ask for the relevant component, theme or screenshot, or provide a clearly labeled proposal. Distinguish suggested changes from edits and checks you performed.
 
 ## Compatibility / Tooling
@@ -80,7 +80,7 @@ Skill-local references for installed users:
 - `references/output-contract.md` — developer handoff shape and quality bar
 - `references/token-template.md` — complete token table scaffold
 - `references/css-translation-patterns.md` — CSS implementation patterns by aesthetic dimension
-- `references/component-notes-contract.md` — required component-note coverage
+- `references/component-notes-contract.md` — scoped example and full component coverage
 
 ## Knowledge Base Path
 
@@ -93,6 +93,8 @@ Before producing tokens or component notes, load the canonical dictionary entry 
 Do not load root research logs for normal app-design workflows. Root `knowledge/aesthetics/` profiles and append-only logs are provenance, maintenance, or research resources; load them only when the user explicitly asks for provenance, maintenance, or research detail, or when the canonical entry flags uncertainty that must be source-checked.
 
 ## 6-Step Application Workflow
+
+Resolve the aesthetic, variant, mode and constraints before drafting. If the requested format excludes commentary, use these decisions to guide the output silently. For raw JSON, return just the object, without a preamble, Markdown fence or extra fields.
 
 ### Step 1 — Confirm the aesthetic
 
@@ -116,7 +118,9 @@ Choose and state one of the four connotation modes:
 | **Ironic pastiche** | Knowing exaggeration for wit or commentary | Editorial, creative projects |
 | **Contemporary revival** | Filtered through current design sensibility, fresh interpretation | Modern tech products with heritage positioning |
 
-If the user has not specified, infer from context and state your inference explicitly. Ask if uncertain.
+The entry’s Connotation describes what the source means to its audience. Keep its specific language and cultural context even when it suggests a mode. Choose the mode for this project from the user’s stated intent or infer it from the purpose and audience. Explain the inference when the format allows. Ask if uncertain.
+
+For example, Sanborn Fire Insurance Maps convey civic precision through surveys made for insurance underwriting. Keep streets, parcels, keyed footprints and the address index connected. A reconstruction of a dated sheet uses **authentic** mode and follows that edition’s key. An affectionate neighborhood souvenir uses **nostalgic quotation** and borrows the sheet’s lettering for a walk through familiar addresses. A fictional market finder uses **contemporary revival** and circles the chosen stall’s address while preserving the construction tint and its local key.
 
 ### Step 3 — Gather constraints
 
@@ -157,7 +161,7 @@ Do not produce an unresolved blend. Unresolved blends produce incoherent output.
 
 ### Step 6 — Deliver the requested result
 
-For an edit, implement the decisions on the requested surface and report the result as described above. For a developer handoff, use the four sections below, adapting the format to the request.
+For an edit, implement the decisions on the requested surface and report the result as described above. For a full developer handoff, use all four sections below. For a partial handoff, limit coverage to the requested sections, tokens or controls. Keep the defining cues in the decisions you supply.
 
 ---
 
@@ -207,7 +211,7 @@ Load [EXAMPLES.md](EXAMPLES.md) when uncertain about output format, token table 
 - **Never output prose descriptions instead of tokens.** The developer needs `#C0C0C0`, not "metallic surfaces". Every output must be an implementable value.
 - **Don't declare an aesthetic incompatible with WCAG AA without checking.** Raw brutalism (black on white, white on black) trivially meets AA. Identify the actual conflicting color pairs — don't make blanket incompatibility claims.
 - **Never leave a blend unresolved.** "Combining the elegance of X with the clean lines of Y" is a brief, not a spec. Name the conflict dimension and produce explicit per-dimension decisions.
-- **Always include Cultural Markers in the handoff.** Tokens without the include/avoid cultural signal lists produce a generic spec that could be anything. Cultural markers are non-negotiable output.
+- **Include Cultural Markers in every full handoff.** Explain which signals to include and avoid so a developer can preserve the direction.
 
 ## References
 

@@ -8,6 +8,15 @@ import pytest
 from jsonschema import validate
 
 
+def test_scoped_export_matches_the_verified_five_token_import():
+    tests = Path(__file__).resolve().parent
+    template = tests.parent / "skills/aesthetic-application/references/token-template.md"
+    verified = tests / "workflow-pilot/results/json-handoff.tokens.json"
+    example = re.search(r"^```json\n(.*?)^```$", template.read_text(), re.M | re.S)
+    assert example, "Missing scoped JSON export"
+    validate(json.loads(example[1]), {"const": json.loads(verified.read_text())})
+
+
 @pytest.fixture
 def tokens():
     skill = Path(__file__).resolve().parents[1] / "skills/aesthetic-application"
