@@ -1,0 +1,40 @@
+## Evidence
+
+The installed index resolves “psychonaut archive web” to **Psychonaut Vault Web** (`psychonaut-vault-web`). Pale indexes are documented within this direction, without a separate variant slug.
+
+| Dimension | Psychonaut Vault Web | Psychedelic (`psychedelic`) |
+|---|---|---|
+| Palette | Cream indexes, blue links, celestial surrounds | Optically charged color relationships |
+| Type | Ordinary document faces, attributed rows | Sculptural, distorted lettering |
+| Texture | Plain reading fields, decorated edges | Drawn lines, stipple, layered inks |
+| Shape | Ruled indexes, recursive frames | Swollen contours, ripples |
+| Motion | Primarily still | Still optical tension |
+| Space | Linked taxonomy, bounded reading columns | Immersive poster composition |
+| Culture | Volunteer-maintained reference networks | 1960s counterculture and music posters |
+
+The archive’s defining requirements are navigable taxonomy, explicit provenance, practical reading surfaces and an authored exploratory frame. Psychedelic prioritizes perceptual immersion.
+
+## Proposal
+
+**Psychonaut Vault Web, pale index emphasis.** Inferred connotation mode is nostalgic quotation.
+
+### Tokens and markers
+
+- Cream background `#FFF8DE`, white reading surface `#FFFFFF`, ink `#211C2B`, metadata `#51475C`, links `#173B91`, rules `#776483`, plum accent `#542B70`.
+- Georgia, serif for 16px/1.55 copy and bold 24px/1.2 headings. Arial, sans-serif for 16px/1.4 navigation. Monospace record IDs. Natural case and normal tracking.
+- Flat surfaces, 1px rules, square controls, 3px panels, 4/8/12/16/24/36px spacing. Immediate transitions.
+- Frame the collective’s masthead with nested CSS contours and typographic stars. Avoid neon poster fills and warped navigation.
+
+### Finding and reading
+
+**Desktop:** Keep a dense, underlined section rail beside a 68ch reading column. Mark **Sky — current section** with a border and text. Group records by year. Give each duplicate a distinct local ID and fully attributed link, including **Northern Lights After Midnight — Noor — 2018**.
+
+Open the record with a breadcrumb, repeated byline, ID and inline **Show notes** disclosure. Change it to **Hide notes** when expanded. Provide **Back to Sky · 2018**.
+
+**Phone:** Stack the section index above results, wrap complete bylines, retain breadcrumbs and use 44px targets. Keep secondary links below notes.
+
+### Flags
+
+Use semantic offline HTML, visible focus outlines and persistent underlines. Verify contrast and keyboard navigation with images disabled. No animation or dark variant required.
+
+The journal contents were unavailable in the permitted sources, so Noor’s actual notes remain unverified. No edits made.

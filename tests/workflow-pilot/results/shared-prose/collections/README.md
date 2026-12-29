@@ -52,10 +52,23 @@ Run `node check.cjs` here with `@playwright/test` and matching Chromium availabl
 
 **Finding 1, resolved.** At 320 px and doubled text the first proof stranded the final letter of “Observatory”. Letting the position take only its content width and reclaiming some horizontal padding kept the word intact. This fix belongs to the proof. No cross-browser or screen-reader speech claim follows.
 
+**Finding 2, resolved.** After reordering the plates, C-37 showed C-31’s Pier collection history because each plate used its position in the list. The proof now looks up the history by inventory number. The [reorder check](check.cjs) moves C-31 to the end before loading the controls and verifies each title and ownership record.
+
 ## Reproduction and rollback
 
 Start at `963f402`. For each candidate substitute only its installed entry from `35a41b0` or apply the linked trial wording for the two unchanged entries. On 2026-12-29 each arm and repeat used [prepare.sh](../../../prepare.sh) in a separate new project. Remove the three listening-room files and commit the clean fixture. Feed the linked prompt to `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -`. All 14 distinct sessions used CLI 0.166.0, `gpt-6.3-astra` and reasoning effort `none`. Logs show project Literacy, Application, index and both entries, with no research or outside example inputs. All projects stayed clean. Saved replies normalize trailing whitespace.
 
 We applied the [permanent exclusions before comparing files or rows](../../../../../docs/current-synthesis-301.md#checks). Each baseline matched the eligible export. Only its target file changed in each candidate, and adopted files matched the trials. Ordered eligible manifest records and index lines matched across all pairs and fresh exports of `963f402`, `c126a2b`, `35a41b0` and `d7935b3`. The research commits `75b50ef` and `c126a2b` use dated observations already in the profiles. They add no new inspection, counts or dispositions.
 
-We counted complete installed Markdown by splitting on whitespace. Restore any one installed entry from `963f402` to withdraw its recommendation independently. Keep the evidence and trial record. The repository checks are separate from these editorial decisions. Strict v1 validation passed for all three revised profiles, `make check` passed generated artifact checks and 223 tests, and `skills add . -l --full-depth` found the three public skills.
+We counted complete installed Markdown by splitting on whitespace. To withdraw one recommendation, reverse only its responsive paragraph from `35a41b0`. From the repository root, set `slug` to `dungeon-synth`, `new-age-dolphin-fantasy` or `wunderkammer`. Inspect the patch before applying it.
+
+```sh
+slug=wunderkammer
+entry="skills/aesthetic-literacy/aesthetics/$slug.md"
+git diff 35a41b0^ 35a41b0 -- "$entry"
+git diff 35a41b0^ 35a41b0 -- "$entry" | git apply --reverse
+```
+
+We tested each reversal independently after #327. Each body matched `963f402` and each entry kept its current frontmatter, including Wunderkammer’s “Organize a collection” task from `4653398`. Restoring the whole file would drop that task. Keep the evidence and trial record.
+
+The repository checks are separate from these editorial decisions. On review, strict v1 validation passed for all three revised profiles, `make check` passed generated artifact checks and 226 tests, and `skills add . -l --full-depth` found the three public skills.

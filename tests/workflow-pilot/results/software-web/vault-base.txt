@@ -1,33 +1,40 @@
 ## Evidence
 
-The installed index maps “psychonaut archive web” to **Psychonaut Vault Web** (`psychonaut-vault-web`). Pale indexes are documented examples within this direction. The pale emphasis is a project choice.
+The installed Aesthetic Literacy index resolves **psychonaut archive web** to **Psychonaut Vault Web** (`psychonaut-vault-web`).
 
-Psychonaut Vault Web combines navigable taxonomies, attributed documents, quiet reading surfaces and an exploratory frame. Cream indexes, underlined links, ruled rows and dated bylines recur in volunteer-maintained archives.
+Its defining features are a navigable taxonomy, attributed documents, practical reading surfaces and an authored exploratory frame. Pale cream indexes, ordinary document typography, underlined links, ruled rectangles and dense directories are documented characteristics. Stillness is appropriate.
 
-**Psychedelic** (`psychedelic`) draws on counterculture posters, using optically charged colors, sculptural lettering, flowing contours and dense drawn textures to create immersion. Both directions can be still. The archive direction better supports distinguishing similarly titled journals while preserving curiosity.
+**Psychedelic** (`psychedelic`) derives from counterculture poster design. Distorted lettering, organic contours, layered inks and optical tension create immersion. Its expressive composition would compete with identifying similarly titled records.
 
 ## Proposed developer handoff
 
-**Direction — Psychonaut Vault Web, pale index emphasis, nostalgic quotation.**
+Use **Psychonaut Vault Web, pale index emphasis**, in nostalgic quotation mode. Treat the emphasis as a design choice within the canonical direction.
 
-| Token | Proposed value |
+### Visual specification
+
+| Role | Proposed value |
 |---|---|
-| Page / reading surface | `#FFF7D9` / `#FFFFFF` |
-| Ink / metadata | `#241B32` / `#554961` |
-| Link / visited / accent | `#173B91` / `#653777` / `#91420A` |
-| Body / headings | Georgia, serif, 16px/1.55 regular, 24px/1.2 bold |
-| Index / metadata | Arial, sans-serif 16px / monospace 14px |
-| Spacing | 4, 8, 12, 16, 24, 36px |
-| Geometry / motion | Square controls, 3px panels, 1px rules, immediate transitions |
+| Background / reading surface | `#FFF8DC` / `#FFFFFF` |
+| Ink / secondary text | `#211C2B` / `#51465F` |
+| Links / visited / accent | `#183D89` / `#653575` / `#653575` |
+| Body | Georgia, serif, 16px/1.55 |
+| Headings | Georgia, serif, bold 24px/1.25 |
+| Index / metadata | Arial, sans-serif, 16px / monospace, 14px |
+| Geometry | 1px rules, square controls, 3px panels |
+| Spacing / motion | 4/8/12/16/24/36px, immediate transitions |
 
-**Recognition.** Use a live-text collective masthead, nested CSS contour borders, sparse typographic stars, grouped underlined destinations and contributor credits. Keep reading surfaces opaque and untextured. Avoid neon poster treatments and image-dependent navigation.
+Keep natural casing and normal tracking. Frame the masthead with nested CSS borders and typographic stars. Include a volunteer-maintained credit and genuine update date. Avoid neon swirls and image-dependent navigation.
 
-**Desktop.** Place a compact section rail beside a bounded reading column. Follow **Field Journals → Sky → 2018**. Show both matching titles as separate ruled rows, each with its writer, year and unique record ID. Make the complete identifying line clickable.
+### Finding and reading the record
 
-**Phone.** Stack the section index and records, wrap long titles, preserve breadcrumbs and provide 44px touch targets.
+**Desktop:** Place a compact section directory beside a 65ch reading column. Follow **Field journals → Sky → 2018**. Show both matching titles as separate underlined links, each accompanied by its author, year and unique record ID. Include those identifiers in each link’s accessible name.
 
-**Record.** Repeat *Northern Lights After Midnight · Noor · 2018* above an inline **Read notes** disclosure. Mark Sky with a border, bold text and `aria-current`. Keep **Back to Sky** visible. Use local HTML links, native controls and 3px focus outlines.
+Open **Northern Lights After Midnight — Noor — 2018**. Repeat its attribution above the entry. Expand **Field notes** inline using native disclosure. Keep the breadcrumb, bordered current-section label and return link visible.
 
-**Flags.** Proposed text colors pass AA against cream. Verify interaction states and image-free navigation. No dark variant or animation required.
+**Phone:** Stack the breadcrumb, section selector, wrapping record rows and reading column. Move secondary directories below the content. Preserve the decorative text frame, 44px targets and 3px focus outlines.
 
-The permitted files contain no Noor journal or notes. This is a proposed retrieval flow, not a verified reading of the record. No edits made.
+### Verification flags
+
+Test offline with images disabled, keyboard navigation and duplicate records. Blue links on cream calculate to 9.53:1 contrast. Verify remaining states separately. No motion dependency or automatic dark theme is proposed.
+
+The journal content was outside the permitted evidence, so this describes the intended reading flow. Noor’s notes remain unverified.

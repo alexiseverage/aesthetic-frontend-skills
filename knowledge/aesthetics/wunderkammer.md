@@ -21,18 +21,18 @@ The [audit](#direct-media-audit) concentrates on crafted objects, with 23 of 30 
 
 ## Work and Claim Record (v1)
 
-The existing 2026-11-12 observations cover complete museum photographs. Work IDs use a hyphen for the ledger’s colon, and view codes appear in lowercase.
+Each v1 key is followed by the original `artifact_id` or `record_id` from the [ledger](../media-audits/wunderkammer.json). The existing 2026-11-12 observations cover complete museum photographs.
 
 ### Gubbio studiolo
 
-- **Work ID:** `met-198556`. Francesco di Giorgio Martini and other makers, [The Met](https://www.metmuseum.org/essays/collecting-for-the-kunstkammer).
-- **Inspected view:** `wu01` · Still. [Inlaid walls](https://collectionapi.metmuseum.org/api/collection/v1/iiif/198556/471562/main-image), 1200×961.
+- **Work ID:** `met-198556`. Ledger `met:198556`. Francesco di Giorgio Martini and other makers, [The Met](https://www.metmuseum.org/essays/collecting-for-the-kunstkammer).
+- **Inspected view:** `wu01` · Still. Ledger `WU01`. [Inlaid walls](https://collectionapi.metmuseum.org/api/collection/v1/iiif/198556/471562/main-image), 1200×961.
 - **Handling:** The Met, image 471562. Photographer and reuse terms unverified. Link only.
 
 ### Augsburg cabinet
 
-- **Work ID:** `met-195335`. Augsburg, southern Germany, [The Met](https://www.metmuseum.org/essays/collecting-for-the-kunstkammer).
-- **Inspected view:** `wu12` · Still. [Cabinet front](https://collectionapi.metmuseum.org/api/collection/v1/iiif/195335/2533576/main-image), 1200×816.
+- **Work ID:** `met-195335`. Ledger `met:195335`. Augsburg, southern Germany, [The Met](https://www.metmuseum.org/essays/collecting-for-the-kunstkammer).
+- **Inspected view:** `wu12` · Still. Ledger `WU12`. [Cabinet front](https://collectionapi.metmuseum.org/api/collection/v1/iiif/195335/2533576/main-image), 1200×816.
 - **Handling:** The Met, image 2533576. Photographer and reuse terms unverified. Link only.
 
 ### Claims

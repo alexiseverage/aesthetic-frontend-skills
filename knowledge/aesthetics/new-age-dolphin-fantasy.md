@@ -21,18 +21,18 @@ New Age Dolphin Fantasy is a descriptive label here. The [thirty-work sample](#d
 
 ## Work and Claim Record (v1)
 
-These are the existing 2026-11-12 observations of two complete works in 1920×1080 room presentations. The ledger uses a colon after the artist in the work IDs and uppercase view codes. Wall lettering and furnishings are outside the observation.
+Each v1 key is followed by the original `artifact_id` or `record_id` from the [ledger](../media-audits/new-age-dolphin-fantasy.json). These are the existing 2026-11-12 observations of two complete works in 1920×1080 room presentations. Wall lettering and furnishings are outside the observation.
 
 ### Mystic Orcas
 
-- **Work ID:** `lassen-mystic-orcas`. Christian Riese Lassen, [official gallery](https://www.lassenart.com/mystic-orcas/).
-- **Inspected view:** `do14` · Still. [Mounted work](https://www.lassenart.com/wp-content/uploads/2021/09/lassen-gallery-mystic-orcas-1-2.jpg), above and below the surface.
+- **Work ID:** `lassen-mystic-orcas`. Ledger `lassen:mystic-orcas`. Christian Riese Lassen, [official gallery](https://www.lassenart.com/mystic-orcas/).
+- **Inspected view:** `do14` · Still. Ledger `DO14`. [Mounted work](https://www.lassenart.com/wp-content/uploads/2021/09/lassen-gallery-mystic-orcas-1-2.jpg), above and below the surface.
 - **Handling:** Lassen gallery presentation. Reproduction credit and permissions unverified. Link only.
 
 ### Endless Harmony
 
-- **Work ID:** `lassen-endless-harmony`. Christian Riese Lassen, [official gallery](https://www.lassenart.com/endless-harmony/).
-- **Inspected view:** `do01` · Still. [Mounted work](https://www.lassenart.com/wp-content/uploads/2021/09/lassen-gallery-endless-harmony-1-2.jpg), 1920×1080 presentation only.
+- **Work ID:** `lassen-endless-harmony`. Ledger `lassen:endless-harmony`. Christian Riese Lassen, [official gallery](https://www.lassenart.com/endless-harmony/).
+- **Inspected view:** `do01` · Still. Ledger `DO01`. [Mounted work](https://www.lassenart.com/wp-content/uploads/2021/09/lassen-gallery-endless-harmony-1-2.jpg), 1920×1080 presentation only.
 - **Handling:** Lassen gallery presentation. Reproduction credit and permissions unverified. Link only.
 
 ### Claims

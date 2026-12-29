@@ -1,48 +1,41 @@
-## Evidence and direction
+## Evidence
 
-The installed index resolves **psychonaut archive web** to **Psychonaut Vault Web** (`psychonaut-vault-web`). Pale indexes are a documented emphasis within that entry, without a separate variant slug.
+The installed Aesthetic Literacy index resolves “psychonaut archive web” to **Psychonaut Vault Web** (`psychonaut-vault-web`). Pale indexes are a documented treatment within that direction.
 
-| Psychonaut Vault Web | Psychedelic (`psychedelic`) |
-|---|---|
-| Volunteer-maintained reference networks, 1990s–2000s | Counterculture poster tradition, 1966–1972 |
-| Pale indexes, ordinary type, ruled rectangles, attributed documents | Optical color tension, sculptural lettering, organic contours, layered inks |
-| Dense subject navigation and quiet reading areas framed by exploratory ornament | Immersive compositions where lettering becomes imagery |
+| Dimension | Psychonaut Vault Web | Psychedelic (`psychedelic`) |
+|---|---|---|
+| Palette | Cream indexes, blue links, celestial surrounds | Optically charged color relationships |
+| Type | Ordinary document faces, bold labels | Sculptural, distorted lettering |
+| Texture | Quiet reading fields, patterned edges | Stipple, hatching, layered inks |
+| Shape | Ruled rectangles, organic frames | Ripples, swollen contours |
+| Motion | Primarily still | Optical movement can remain static |
+| Space | Dense taxonomy, bounded reading columns | Immersive poster composition |
+| Culture | Volunteer documentation, attribution | Counterculture, concert posters |
 
-Both support stillness. The decisive distinction is whether visitors explore an attributed collection or experience a sensory composition.
+The archive’s essentials are navigable subjects, identifiable documents, practical reading surfaces and an authored exploratory frame. These suit the collective’s retrieval task.
+
+The permitted files contain no matching journal or notes. Noor’s record and its duplicate come from the brief. Their contents remain unverified.
 
 ## Proposed developer handoff
 
-**Direction:** Psychonaut Vault Web, pale index emphasis, nostalgic quotation. Preserve the collective’s earnest curiosity.
+**Psychonaut Vault Web · pale index · nostalgic quotation.** Offline HTML with system fonts.
 
-### Tokens
-
-| Role | Proposed value |
+| Token | Proposed value |
 |---|---|
-| Background / surface | `#FFF8DA` / `#FFFFFF` |
-| Text / metadata | `#251D35` / `#554961` |
-| Links / secondary / accent | `#183E91` / `#633C79` / `#794719` |
-| Headings / reading | Georgia, serif, 700 24px/1.2 and 400 16px/1.55 |
-| Navigation / metadata | Arial, sans-serif, 400 16px/1.4 |
-| Tracking / case | Normal, sentence case |
-| Radii / spacing | 0/3/10px, 4/8/12/16/24/36px |
-| Motion / texture | 0ms linear, flat opaque surfaces |
+| Surround / index | `#241D32` / `#FFF8DB` |
+| Ink / metadata | `#241D32` / `#50465B` |
+| Links / rules / focus | `#153C91` / `#675779` / `#683885` |
+| Body | Georgia, serif 400 16px/1.55 |
+| Heading / controls | Arial, sans-serif 700 22px/1.2 and 16px/1.4 |
+| Geometry / spacing | 0/3/10px radii, 4/8/12/16/24/36px spacing |
+| Motion | Immediate, 0ms |
 
-### Navigation and reading
+Use natural case and normal tracking. Frame the volunteer masthead with nested CSS borders and text stars. Keep flat, opaque reading panels, thin rules and permanently underlined links. Avoid neon spectacle and decorative lettering in records.
 
-**Desktop:** Place a dense, underlined subject index beside a 68ch reading column. Frame the live-text masthead with nested CSS contours and star punctuation. Use thin purple rules, a collective credit and update date. Avoid neon poster treatments and distorted labels.
+**Desktop:** Place the subject index beside a 65ch reader. Follow **Field journals → Sky → Northern Lights After Midnight — Noor — 2018 → Show notes**. Give each contributor a distinct local record ID and complete linked byline. Repeat subject, title, author and year above inline notes.
 
-**Visitor journey:** Choose **Sky → 2018**. Display both matching records separately, each with its author and year inside the accessible link. Give each a unique local ID.
+**Phone:** Stack the same hierarchy. Wrap each complete record together. Retain breadcrumbs and a **Back to Sky** link. Mark current subject and record with a border, explicit text and `aria-current`.
 
-> **Northern Lights After Midnight**
-> Noor · 2018 · Sky
-> ▸ Show field notes
+Use 44px targets, outlined native controls and 3px focus rings. Keep errors inline and announced. Pictures and icons are optional throughout.
 
-Repeat that identity above the opened journal. Expand notes inline using native `<details>`. Mark the current record with `aria-current`, a border and visible “Current” text. Retain breadcrumbs and a **Back to Sky** link.
-
-**Phone:** Stack index and document. Wrap each title with its byline and date, preserve location above the notes, and provide 44px targets and 3px focus outlines. Keep all navigation and content in offline HTML.
-
-### Flags
-
-Proposed foreground colors exceed AA contrast against cream. No dark mode or motion dependency. Verify keyboard navigation and image-disabled layouts before release.
-
-The permitted skill files contain no matching journal text, so Noor’s actual notes remain unverified. No files were edited.
+**Flags:** Ink/index contrast is 15.2:1. Verify remaining states. No motion dependency or separate dark theme proposed.

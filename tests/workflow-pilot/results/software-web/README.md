@@ -7,7 +7,7 @@ For #320 we took the [buddy list pilot](../shared-prose/README.md) one step furt
 | [Harbor festival](aol.txt) | [Baseline](aol-base.txt) · [Candidate](aol-candidate.txt) | [AOL Channel Desktop](aol.patch) | Keep | 1,412 → 1,418 (+6) |
 | [Tool loans](office.txt) | [Baseline](office-base.txt) · [Candidate](office-candidate.txt) · [Repeat baseline](office-base-repeat.txt) · [Repeat candidate](office-candidate-repeat.txt) | [Cubicle-Era Groupware](office.patch) | Keep | 1,409 → 1,411 (+2) |
 | [Student festival](portal.txt) | [Baseline](portal-base.txt) · [Candidate](portal-candidate.txt) · [Repeat baseline](portal-base-repeat.txt) · [Repeat candidate](portal-candidate-repeat.txt) | [Flash Portal Vernacular](portal.patch) | Keep | 1,412 → 1,416 (+4) |
-| [Field journals](vault.txt) | [Baseline](vault-base.txt) · [Candidate](vault-candidate.txt) | [Psychonaut Vault Web](vault.patch) | Keep | 1,457 → 1,463 (+6) |
+| [Field journals](vault.txt) | [Baseline](vault-base.txt) · [Candidate](vault-candidate.txt) · [Repeat baseline](vault-base-repeat.txt) · [Repeat candidate](vault-candidate-repeat.txt) | [Psychonaut Vault Web](vault.patch) | Keep | 1,457 → 1,463 (+6) |
 
 ## AOL Channel Desktop
 
@@ -35,9 +35,11 @@ The first candidate repeats Iris on the vote panel before submission. We repeate
 
 ## Psychonaut Vault Web
 
-Both replies use a pale, ruled index and exploratory frame to distinguish the archive from Psychedelic poster lettering. Sky and 2018 narrow the set. The writer resolves the tie. Both give the full identifying line as the link, repeat Noor and the year above the notes and offer a route back to Sky. Neither claims access to the fictional notes. **Keep** the original. The candidate specifies wrapping the byline with the title more explicitly. The baseline already keeps them in the same link and names the open record. Neither loses the return path.
+All four handoffs distinguish a pale, ruled archive with an exploratory frame from Psychedelic poster lettering. Both first replies identify Noor’s journal by title, writer and year within Sky, repeat the attribution above inline notes and keep a route back. Neither claims to have read the fictional notes.
 
-[PV05 and PV07](../../../../knowledge/aesthetics/psychonaut-vault-web.md) document dated, underlined entries in Peter Meyer’s Serendipity index and the departmental hierarchy in the Hyperreal archive by Lamont Granquist and contributors. The offline disclosure is an application proposal. Recalculating solid sRGB contrast for all five proposed foregrounds against each cream background gives minima of 6.55:1 for the baseline and 7.22:1 for the candidate. This checks only those pairs.
+The first candidate assigns a record ID to each contributor. That distinguishes these two writers but leaves multiple journals by one writer ambiguous. We repeated the pair. The repeat candidate gives each record a stable URL. The repeat baseline already gives each record its own ID and repeats it with the byline above the notes. Both wrap complete bylines on phones. **Keep** the original. Repeating the subject in the heading adds context, but the baseline already identifies Sky and the chosen record without imagery.
+
+[PV05 and PV07](../../../../knowledge/aesthetics/psychonaut-vault-web.md) document dated, underlined entries in Peter Meyer’s Serendipity index and the departmental hierarchy in the Hyperreal archive by Lamont Granquist and contributors. The offline disclosure is an application proposal. The first filtered pair’s reported solid sRGB contrasts reproduced at 9.53:1 for blue links on cream in the baseline and 15.2:1 for ink on cream in the candidate. These checks concern different color pairs and say nothing about other states.
 
 ## Why the nine passages stay
 
@@ -59,12 +61,14 @@ Each entry also retains its system font alternatives, long-name checks and reduc
 
 ## Reproduce the comparison
 
-Start from [963f402](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/963f4022fe07f44677ea93f88988d4b5f0ec530c) on each side. Apply only the linked trial patch in a separate candidate checkout with `git apply --unidiff-zero`. Use [prepare.sh](../../prepare.sh) to install into a new project for each arm and repetition. Remove index.html, settings.js and theme.css and commit the empty starter with its installed skills. From that project, pass the linked prompt on stdin to `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -`. Keep the log and response outside the project.
+Start from [963f402](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/963f4022fe07f44677ea93f88988d4b5f0ec530c) on each side. In the trial exports only, omit both [`RESEARCH_EXEMPTIONS`](../../../../scripts/validation_common.py) entry paths before copying files. Drop the corresponding rows from `aesthetic-index.md` and filter `aesthetic-manifest.json` entries by slug. Leave summary headers unchanged and outside the comparison. Apply only the linked patch to the filtered candidate with `git apply --unidiff-zero`. Only then use [prepare.sh](../../prepare.sh) to install into a new project for each arm and repetition. Remove index.html, settings.js and theme.css and commit the empty starter with its installed skills. From that project, pass the linked prompt on stdin to `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -`. Keep the log and response outside the project.
 
-A second reviewer independently compared the four first pairs and identified the same duplicate-name cues. All 12 handoffs selected the requested canonical slugs and retained the requested emphases. The two archive sessions also searched the installed files for the fictional title and found no record. No run used external research.
+The original runs used full installs. Both original archive sessions searched across those installs for the fictional title. We discarded that pair and ran the archive brief twice on fresh, filtered packages. The other ten sessions searched the index and read specific entries. We replayed their queries on the filtered index and recovered the same eligible matches. We also checked each retained install against the corresponding filtered export, excluding paths and rows before comparison. Only the target entry differed between each baseline and candidate.
+
+A second reviewer independently identified the same duplicate-name cues for the original directory, groupware and portal pairs. An independent review of the replacement archive pairs confirmed that both baselines preserve attribution and return context and that the candidate shows no consistent gain. All 14 retained handoffs selected the requested canonical slugs and preserved the requested emphases. No run used external research.
 
 The 2026-12-29 runs used Codex CLI 0.166.0, model `gpt-6.3-astra`, effort `none`. The logs show local Literacy, Application, index and requested entry reads. The fictional briefs and handoffs are saved with trailing whitespace normalized. Comparison covered the requested entries and their neighbors, relevant lookup rows and metadata. Word counts split the complete installed file on whitespace.
 
 These judgments concern proposed specifications. No interaction changed. We did not render or operate a project, so label fit, keyboard operation, persistence and announcements are unverified. Reopen a case if a new brief exposes ambiguity in the selected item or its owner. The patches are trial artifacts only. Installed change is zero words per entry. To roll back this record, revert the review commit. No research or package rollback is required.
 
-All four patches reproduced their trial files byte for byte. Separately, `make check` passed including strict validation, generated artifact freshness and 221 tests. `skills add . -l --full-depth` found all three public skills.
+All four patches reproduced their trial files byte for byte. On review, `make check` passed including strict validation, generated artifact freshness and 226 tests. `skills add . -l --full-depth` found all three public skills.

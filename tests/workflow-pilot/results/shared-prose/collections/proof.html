@@ -95,9 +95,9 @@
   </section>
   <section class="cabinet" aria-label="Loan collection">
     <div class="drawers">
-      <button aria-pressed="false">C-31 · Nautilus cup with gilt stem</button>
-      <button aria-pressed="false">C-37 · North coast engraved nautilus drinking cup</button>
-      <button aria-pressed="false">C-48 · Nautilus cup with coral foot</button>
+      <button aria-pressed="false" data-inventory="C-31">C-31 · Nautilus cup with gilt stem</button>
+      <button aria-pressed="false" data-inventory="C-37">C-37 · North coast engraved nautilus drinking cup</button>
+      <button aria-pressed="false" data-inventory="C-48">C-48 · Nautilus cup with coral foot</button>
     </div>
     <section id="slip" aria-label="Provenance" aria-live="polite">
       <strong>Choose a cup</strong>
@@ -116,11 +116,11 @@
     details.hidden = !details.hidden
     event.target.setAttribute('aria-expanded', !details.hidden)
   }
-  const histories = [
-    '1992 · Pier collection',
-    '1904 · Coast collection. Ownership unknown until 1998 · Harbour museum.',
-    '2014 · City collection'
-  ]
+  const histories = {
+    'C-31': '1992 · Pier collection',
+    'C-37': '1904 · Coast collection. Ownership unknown until 1998 · Harbour museum.',
+    'C-48': '2014 · City collection'
+  }
   const compact = matchMedia('(max-width: 42rem)')
   function placeSlip() {
     const active = document.querySelector('[aria-pressed=true]')
@@ -130,12 +130,12 @@
   }
   compact.addEventListener('change', placeSlip)
   const cups = document.querySelectorAll('.drawers button')
-  cups.forEach((cup, index) => {
+  cups.forEach(cup => {
     cup.onclick = () => {
       cups.forEach(item => item.setAttribute('aria-pressed', item === cup))
       const slip = document.querySelector('#slip')
       slip.querySelector('strong').textContent = cup.textContent
-      slip.querySelector('p').textContent = histories[index]
+      slip.querySelector('p').textContent = histories[cup.dataset.inventory]
       placeSlip()
     }
   })

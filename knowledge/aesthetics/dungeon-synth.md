@@ -21,18 +21,18 @@ This account concerns sleeve design. The [audit](#direct-media-audit) favors the
 
 ## Work and Claim Record (v1)
 
-Lowercase view IDs map to the existing ledger records. The links identify the corresponding release URLs used as work keys. Both observations come from the 2026-11-12 inspection of full publications fitted to a 1280×720 viewport.
+Each v1 key is followed by the original `artifact_id` or `record_id` from the [ledger](../media-audits/dungeon-synth.json). Both observations come from the 2026-11-12 inspection of full publications fitted to a 1280×720 viewport.
 
 ### Enchantment of the Ring
 
-- **Work ID:** `secret-stairways-enchantment`. Secret Stairways, [release](https://secretstairways.bandcamp.com/album/enchantment-of-the-ring).
-- **Inspected view:** `ds31` · Still. [Unfolded J-card](https://f4.bcbits.com/img/a0216647154_10.jpg), full panel layout.
+- **Work ID:** `secret-stairways-enchantment`. Ledger `https://secretstairways.bandcamp.com/album/enchantment-of-the-ring`. Secret Stairways, [release](https://secretstairways.bandcamp.com/album/enchantment-of-the-ring).
+- **Inspected view:** `ds31` · Still. Ledger `DS31`. [Unfolded J-card](https://f4.bcbits.com/img/a0216647154_10.jpg), full panel layout.
 - **Handling:** Secret Stairways publication. Artwork credit and permissions unverified. Link only.
 
 ### Medieval Journeys
 
-- **Work ID:** `gothmog-medieval-journeys`. Gothmog, [remaster published by A Spell Enraged](https://a-spell-enraged.bandcamp.com/album/medieval-journeys-remastered).
-- **Inspected view:** `ds33` · Still. [Unfolded J-card](https://f4.bcbits.com/img/a1462983899_10.jpg), front, spine and numbering field.
+- **Work ID:** `gothmog-medieval-journeys`. Ledger `https://a-spell-enraged.bandcamp.com/album/medieval-journeys-remastered`. Gothmog, [remaster published by A Spell Enraged](https://a-spell-enraged.bandcamp.com/album/medieval-journeys-remastered).
+- **Inspected view:** `ds33` · Still. Ledger `DS33`. [Unfolded J-card](https://f4.bcbits.com/img/a1462983899_10.jpg), front, spine and numbering field.
 - **Handling:** A Spell Enraged publication. Artwork credit and permissions unverified. Link only.
 
 ### Claims

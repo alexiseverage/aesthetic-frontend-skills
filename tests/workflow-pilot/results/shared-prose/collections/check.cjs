@@ -1,8 +1,33 @@
 // Manual composition proof. Run with @playwright/test available on NODE_PATH.
 const assert = require('node:assert/strict');
+const { readFileSync } = require('node:fs');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { chromium } = require('@playwright/test');
+
+async function checkReorderedCups(page) {
+  // Change the markup before the proof registers any click handlers.
+  const source = readFileSync(path.join(__dirname, 'proof.html'), 'utf8');
+  const reordered = await page.evaluate(html => {
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    const drawers = doc.querySelector('.drawers');
+    drawers.append(drawers.firstElementChild);
+    return doc.documentElement.outerHTML;
+  }, source);
+  await page.setContent('<!doctype html>' + reordered);
+  const slip = page.getByRole('region', { name: 'Provenance' });
+  for (const [id, history] of [
+    ['C-37', '1904 · Coast collection. Ownership unknown until 1998 · Harbour museum.'],
+    ['C-48', '2014 · City collection'],
+    ['C-31', '1992 · Pier collection'],
+  ]) {
+    const cup = page.getByRole('button', { name: new RegExp(id) });
+    await cup.click();
+    assert.equal(await slip.locator('strong').textContent(), await cup.textContent());
+    assert.equal(await slip.locator('p').textContent(), history);
+  }
+  console.log('OK reordered cups');
+}
 
 async function inspect(page, width, enlarged, fallback) {
   await page.goto(pathToFileURL(path.join(__dirname, 'proof.html')).href);
@@ -59,6 +84,9 @@ async function inspect(page, width, enlarged, fallback) {
 (async () => {
   const browser = await chromium.launch({ chromiumSandbox: true });
   try {
+    const reordered = await browser.newPage();
+    await checkReorderedCups(reordered);
+    await reordered.close();
     for (const width of [1080, 320]) {
       for (const enlarged of [false, true]) {
         for (const fallback of [false, true]) {
