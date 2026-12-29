@@ -140,7 +140,7 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 - Cinémathèque française historical exhibition and decorator pages redirect to institution-wide maintenance notice; no archival drawing media could be viewed there.
 - Commons TheGolem.ogv is deleted, confirmed deletion log28December2021.
 - Caligari Commons adaptive player stalled; original576×448 stream accepted10:00–10:30 fragment but returned black during observation, so not counted as watched scene.
-- Nosferatu Commons and original stream played opening titles and late cyan-tinted scene; observed intervals recorded separately, no universal UI cadence inferred.
+- Nosferatu Commons and original stream played opening titles and late cyan-tinted scene; observed intervals recorded separately, no universal UI cadence inferred. [See the playback correction](#research-updates).
 
 ### Context sources
 
@@ -187,3 +187,4 @@ Initial profile created on 2026-08-02 from the user-provided 20-aesthetic expans
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
 
 - 2026-12-29: Retire the [August type and motion rows](#earlier-dimension-synthesis-2026-08-02) as evidence. No percentage bands or inspected sample were given. Narrow the [November support map](#dimension-synthesis) to the [set still](#caligari-set) for the roof, [period publicity](#berlin-publicity) for the spiral and [logged playback](#nosferatu) for the two cards. Keep the original mixed count of 16, including US comparisons and the museum reconstruction. The [generic game reference](#direct-media-audit) has no matching entry in the [work list](#image-descriptions). Reopen timing with independent playable copies and documented restoration histories.
+- 2026-12-29: The [November access note](#exclusions-and-remaining-access-gaps) overstates how much of *Nosferatu* played. The [inspection log](#image-descriptions) records advancing playback only at 00:04 and 00:31. The cyan frame at 01:26:12 was paused and gives no evidence of movement in that scene.

@@ -2,18 +2,11 @@
 
 import re
 
-from synthesis_reader import read_corrected_study
-
-
-def read_movement(slug, target="dimension-synthesis"):
-    lead, record, updates = read_corrected_study(slug, "2026-07-15", target)
-    first = lead.split("\n## ", 2)[1]
-    assert first.startswith("Current Synthesis")
-    return first.partition("\n")[2], record, updates
+from synthesis_reader import read_current_synthesis
 
 
 def test_swiss_programme_logic_survives_both_rotation_and_the_photographic_crop():
-    lead, record, updates = read_movement("swiss-international")
+    lead, record, updates = read_current_synthesis("swiss-international")
     assert "Beethoven" in lead and "Giselle" in lead and re.search(r"\b28\b", lead)
     assert "ng-1955a" in record and "1955a.jpg" in record
     assert "ng-1955b" in record and "1955b.jpg" in record
@@ -22,16 +15,23 @@ def test_swiss_programme_logic_survives_both_rotation_and_the_photographic_crop(
 
 
 def test_streamline_readers_can_check_the_chair_material_against_the_museum():
-    lead, record, updates = read_movement("streamline-moderne")
+    lead, record, updates = read_current_synthesis("streamline-moderne")
     assert "Silver Jubilee" in lead and "blender" in lead and "Airline" in lead
     assert "vam-O58656" in record and "vam-o58656" in record
     assert "2006AU4432" in record and "Teichman" in record
     assert "1939" in record and "1934" in record
     assert "leather" in updates and "vinyl" in updates and re.search(r"\b31\b", updates)
+    construction = " ".join(
+        row.lower() for row in record.splitlines()
+        if "· Documented" in row and "`airline-record`" in row
+    )
+    assert "plywood" in construction and "seat" in construction and "upright" in construction
+    assert "mortise" in construction and "tenon" in construction
+    assert "side" in updates.lower() and "laminat" in updates.lower()
 
 
 def test_atomic_poster_and_portable_tv_stay_distinct_from_the_tree_lighting_sample():
-    lead, record, updates = read_movement("atomic-age")
+    lead, record, updates = read_current_synthesis("atomic-age")
     assert "Nitsche" in lead and "RCA" in lead and "Tri-Lite" in lead
     assert re.search(r"\b30\b", lead) and re.search(r"\b32\b", lead)
     assert re.search(r"\b27\b", lead) and "Wisconsin" in lead
@@ -42,8 +42,8 @@ def test_atomic_poster_and_portable_tv_stay_distinct_from_the_tree_lighting_samp
 
 
 def test_brutalist_readers_can_separate_the_frame_from_the_skin_and_later_web_use():
-    lead, record, updates = read_movement(
-        "brutalism", "earlier-dimension-synthesis-2026-07-15"
+    lead, record, updates = read_current_synthesis(
+        "brutalism", correction_target="earlier-dimension-synthesis-2026-07-15"
     )
     assert "Weaver" in lead and "Chatham" in lead and re.search(r"\b28\b", lead)
     assert "precast" in lead and "web" in lead.lower()
