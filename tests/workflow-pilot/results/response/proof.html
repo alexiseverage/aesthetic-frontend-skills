@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip’s evening reading room</title>
+<style>
+  * { box-sizing: border-box; min-width: 0 }
+  body { margin: 0; padding: 16px; font: 1rem/1.4 system-ui, sans-serif;
+    background: #efe7d8; color: #263739 }
+  main { max-width: 870px; margin: 6vh auto; border: 1px solid #baa88a;
+    border-radius: 32px; background: #fffbf3; padding: 24px;
+    box-shadow: 0 12px 32px #5b41251a, inset 0 -5px 0 #e9dfd1 }
+  main, section, article { display: grid; gap: 16px }
+  main { grid-template-columns: 1fr 1.3fr; align-items: start }
+  article { border: 1px solid #c3b397; border-radius: 16px;
+    background: #fff; padding: 16px }
+  h1, h2, p { margin: 0 }
+  h1 { font-size: 1.5rem; font-weight: 650 }
+  h2 { font: 1.5rem/1.3 Georgia, serif }
+  article p { font: 1.125rem/1.5 Georgia, serif }
+  small { display: block; font-size: .875rem; color: #4e5d5d }
+  button { border: 2px solid #226359; background: #fff; color: #164f48;
+    border-radius: 16px; padding: 10px; min-height: 48px; font: inherit;
+    font-weight: 600; cursor: pointer }
+  button[aria-pressed=true] { background: #18554e; color: white;
+    box-shadow: inset 0 0 0 3px #fff, inset 0 0 0 5px #18554e }
+  button:focus-visible { outline: 3px solid #893c12; outline-offset: 3px }
+  [role=status] { border-left: 5px solid #ae561f; padding: 8px 12px;
+    background: #faead2; font-weight: 600 }
+  .window { position: relative; display: grid; justify-items: center;
+    height: 190px; border-radius: 20px 20px 8px 8px; box-shadow: inset 0 0 0 5px #d6baa0;
+    background: radial-gradient(circle at 12% 23%, #fff3bc 0 17px, transparent 18px),
+      linear-gradient(to top, #9c7151 14%, #dbac78 14% 24%, transparent 24%),
+      linear-gradient(90deg, transparent 72%, #d6baa0 72% 74%, transparent 74%),
+      linear-gradient(#263852, #708898 75%) }
+  .dock { position: absolute; bottom: 21px; height: 70px; width: 112px;
+    border: 2px solid #a78b70; border-radius: 44px 44px 26px 26px;
+    background: radial-gradient(ellipse at 50% 78%, #465452 0 6px, transparent 7px),
+      linear-gradient(#b79c7b, #fff6de 70%, #dcc3a1);
+    box-shadow: 0 4px 0 #263739, 0 10px 7px #4e2c2155 }
+  img { position: absolute; width: 156px; bottom: 59px; transform-origin: 50% 85% }
+  @media (max-width: 47em) {
+    body { padding: 8px }
+    main { margin: auto; padding: 12px; grid-template-columns: 1fr }
+    article { padding: 8px }
+  }
+</style>
+<main>
+  <article>
+    <small>Page 42</small>
+    <h2>The Night Ferry</h2>
+    <p>The last light on the pier slid past the round window. A gull flew at our side, still as a mark on the glass.</p>
+  </article>
+  <section aria-label="Evening reading">
+    <div class="window" aria-hidden="true">
+      <div class="dock"></div>
+      <img src="pip.svg" alt="" onerror="this.parentNode.replaceWith(Object.assign(document.createElement('small'), {textContent:'Pip’s picture is unavailable.'}))">
+    </div>
+    <h1>Read with Pip</h1>
+    <button aria-pressed="false">Read together by the window</button>
+    <button aria-pressed="false">Keep my place until tomorrow</button>
+    <p role="status">Pip · Shall we read?</p>
+    <small>Save in this browser only. Reading again clears the bookmark.</small>
+  </section>
+</main>
+<script>
+  const [read, keep] = document.querySelectorAll('button');
+  const reply = document.querySelector('[role=status]');
+  const key = 'afs-pip-night-ferry';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let gesture;
+  reduced.onchange = () => gesture?.cancel();
+  function show(button, message) {
+    gesture?.cancel();
+    read.setAttribute('aria-pressed', button === read);
+    keep.setAttribute('aria-pressed', button === keep);
+    reply.textContent = 'Pip · ' + message;
+  }
+  function turn(degrees) {
+    if (reduced.matches) return;
+    gesture = document.querySelector('img')?.animate?.(
+      [{ transform: 'none' }, { transform: 'rotate(' + degrees + 'deg)' }, { transform: 'none' }],
+      { duration: 400, easing: 'ease-in-out' }
+    );
+  }
+  try {
+    if (localStorage.getItem(key) === '42') show(keep, 'Welcome back to page 42.');
+  } catch {
+    show(null, 'Bookmarks unavailable. You can still read.');
+  }
+  read.onclick = () => {
+    try {
+      localStorage.removeItem(key);
+    } catch {
+      show(read, 'Let’s read page 42. Bookmark unavailable.');
+      return;
+    }
+    show(read, 'Let’s read page 42.');
+    turn(-9);
+  };
+  keep.onclick = () => {
+    try {
+      localStorage.setItem(key, '42');
+    } catch {
+      show(null, 'Couldn’t save page 42. Try again.');
+      return;
+    }
+    show(keep, 'Page 42 saved. See you tomorrow.');
+    turn(9);
+  };
+</script>

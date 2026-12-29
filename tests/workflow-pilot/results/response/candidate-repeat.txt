@@ -1,0 +1,36 @@
+# Pip — developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis. Web only. **Authentic** connotation, inferred from the everyday evening ritual.
+
+### Documented behavior
+
+The local Companion-Bot entry requires an ongoing relationship, domestic scale, an approachable face, soft materials or social gestures, and honest boundaries. It documents touch-responsive tail movement and interruptible tricks in physical robots. Neither establishes browser timings. Movement alone cannot confirm a choice.
+
+Kawaii / Cute-Tech (`cute-tech`) shares domestic scale and softness. Its defining combination includes pastel colors, oversized faces, tiny limbs and rounded toy-like bodies. An ongoing relationship is optional.
+
+### Proposed specification
+
+| Token | Value |
+|---|---|
+| Background / surface | `#F6F1E8` / `#FFFFFF` |
+| Text / muted / face | `#252A30` / `#555E65` / `#303840` |
+| Action / accent | `#286354` / `#E8AE68` |
+| Typography | `system-ui, sans-serif`, sentence case, normal tracking |
+| Heading / body / button | 600 24/32px · 400 16/24px · 600 16/24px |
+| Radii / spacing | 8, 16, 24px / 4, 8, 12, 16, 24, 32px |
+| Motion | 150ms feedback, 400ms gesture, ease-out |
+
+### Components and responses
+
+Place matte, cream-colored Pip beside a book and window, with a charcoal face and small fabric ears. Use a white card, 24px padding and a subtle inset seam. Stack controls on phones and arrange alongside Pip on laptops.
+
+- **Read together by the window** — “Let’s read here. Page 42.” Pip turns toward the book.
+- **Keep my place until tomorrow** — “Page 42 saved on this device.” Pip settles beside the bookmark. Confirm only after saving succeeds.
+
+Keep both native buttons available via Tab, Enter and Space. Use visible focus, persistent `role="status"` text and inline save errors. Cancel unfinished gestures on reversal. The latest choice wins, including pending saves.
+
+### Flags and drift test
+
+Skip gestures under reduced motion. Missing artwork must leave Pip’s name, choices and result intact. Reserve amber for decoration. Dark mode remains unspecified. Avoid implied awareness or guilt.
+
+**Drift test:** Remove the artwork. If the evening ritual, remembered page and responsive acknowledgment disappear with it, Pip has drifted toward Cute-Tech.

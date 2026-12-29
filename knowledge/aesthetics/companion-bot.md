@@ -52,7 +52,9 @@ The 2026-12-29 ledger counts a **device design** once. Editions that change the 
 
 Hasbro supplies 8 of 30, Sony 6, Ageless Innovation 3, Yukai, Energize Lab and Elephant Robotics 2 each. Seven more suppliers contribute one each. The five Sony press views cover 1999–2003. Publication dates for most other pictures are unknown. English sales and help pages and Japanese product records overrepresent manufacturers. This is a purposeful comparison of devices, with no household field observations or estimate of market frequency.
 
-Discovery also checked pet robots, social companions, animal play guides and Japanese robot archives. Outside the detailed ledger, discard the Joy for All collection tiles, the two Anki wordmark buttons, the MarsCat specification table and TV inset, and the Newborn Kitten group photo. They are weak or redundant views. The beagle Zoomer guide did not yield a usable full render. The PARO home link failed, so the study uses a UK product image and separately indexed manual text. Further examples would be most useful as continuous trials rather than more catalog poses.
+Discovery also checked pet robots, social companions, animal play guides and Japanese robot archives. Outside the detailed ledger, discard the Joy for All collection tiles, the two Anki wordmark buttons, the MarsCat specification table and TV inset, and the Newborn Kitten group photo. They are weak or redundant views. The beagle Zoomer guide did not yield a usable full render. Further examples would be most useful as continuous trials rather than more catalog poses.
+
+The PARO home link failed. The [U.S. manual](https://www.parorobots.com/pdf/PARO%20Manual-2015-09.pdf) remains a discovery lead only. I could not verify the indexed passage on printed page 15 directly. The [UK distributor’s photograph and account](#paro) supply the evidence for this design.
 
 ## Work and Claim Record (v1)
 
@@ -179,7 +181,6 @@ Stills are complete linked views fitted for inspection. Dimensions are source pi
 
 - **Work ID:** `paro`. Published by PARO Seal UK.
 - **Inspected view:** `paro-view` · Still. 1200×726. Black eyes, nose and whisker tips pick out the face against the white coat. A flat flipper extends level with the muzzle. [Source](https://www.paroseal.co.uk/) · [View](https://www.paroseal.co.uk/public/site/images/homepage-section7-white.jpg)
-- **Inspected view:** `paro-guide` · Source text. [PARO Robots U.S. manual, Introduction to PARO, printed p. 15, indexed text only. Direct host availability uncertain](https://www.parorobots.com/pdf/PARO%20Manual-2015-09.pdf)
 - **Inspected view:** `paro-account` · Source text. [PARO Seal UK, About, attribution to Takanori Shibata and care setting](https://www.paroseal.co.uk/)
 - **Handling:** Link only. Reuse unconfirmed.
 
@@ -283,7 +284,7 @@ Stills are complete linked views fitted for inspection. Dimensions are source pi
 | `contact` · Observed · Timed | In the opening second of `lovot-view` the arms extend then drop alongside the body. The hand is already there. A dissolve near the end of the inspected interval breaks continuity. | Moderate for the arm path. Return to a low pose cannot establish a return to sleep. |
 | `uncued` · Observed · Timed | In `metacat-lamp` the head turns and comes back toward centre without visible petting. In `metacat-view` a head lift precedes the passing ball. | Moderate within the clips. Absence of visible contact cannot rule out sound or an earlier trigger. |
 | `editing` · Observed · Timed | The viewpoint switches between lifting and stepping in `emo-view`. In `emo-name` the label appears over a shot of a reader. | High for the cuts. Neither verifies recognition, tracking accuracy or an autonomous reaction to being moved. |
-| `positioning` · Documented | KEYi promotes interaction and charging in `loona-copy`. GROOVE X presents closeness as a goal in `lovot-copy`. WIPO discusses the same product’s patents in `wipo-lovot`. The PARO guide describes touch sensing and autonomous activity in `paro-guide`. Its UK distributor discusses care in `paro-account`. | Attribution only. Product positioning supplies no clinical outcome. |
+| `positioning` · Documented | KEYi promotes interaction and charging in `loona-copy`. GROOVE X presents closeness as a goal in `lovot-copy`. WIPO discusses the same product’s patents in `wipo-lovot`. PARO’s UK distributor describes use in care facilities in `paro-account`. | Attribution only. Product positioning supplies no clinical outcome. |
 | `period` · Documented | `sony-years` places the first AIBO shipment in 1999. `sony-touch` describes movable ears and head, chin and back sensing for ERS-210 in 2000. | Good for dated practice. Do not project ERS-1000 commands back onto these bodies. |
 | `role` · Inferred | Compare `vector-view` and `cozmo-view` with `anki-pair`. A repeated role beside a person distinguishes the companion pitch better than the similarly lit eyes. | Moderate for this comparison. An educational device could also become a companion. |
 | `handoff` · Proposed | Give an interruptible check-in a visible result of its own. A second choice replaces the first result and ends the earlier gesture. The companion settles while the latest outcome remains readable. | Test with the gesture suppressed and the keyboard alone. This is an interface hypothesis for #325. |
@@ -350,5 +351,7 @@ Initial profile created on 2026-07-07 from the robotics aesthetic expansion synt
 ## Research Updates
 
 - 2026-12-29: Correction to the [2026-07-07 synthesis](#research-history), frequency bands, application readiness and claimed ten works. Reference 1 now identifies Loona. References 2 and 3 describe the same LOVOT. Reference 4 points to PARO, reviewed through the alternate records above. Four links yield three identifiable device lines and zero recoverable July work-and-view pairs. No ledger or trait numerators support any of the seven bands. Withdraw them all. Replace the inherited count with the 30 newly inspected designs, including those three, with no July additions. The trust assertion remains unsupported. Standard is retained for the documented distinctions in play, with no installed revision.
+
+- 2026-12-29: Withdraw the touch and autonomous behavior attribution to `paro-guide` pending direct inspection of the [manual passage](#direct-media-audit). The [photograph](#paro) still counts once.
 
 **Disposition.** [Document the limitation](companion-bot/research-disposition.json). Reopen the timing question for continuous recordings from independent makers showing an idle baseline, accepted and ignored actions, an interruption and a stable final state in the same view. Seek direct observation in homes alongside demonstrations. Keep clinical claims outside this design comparison.

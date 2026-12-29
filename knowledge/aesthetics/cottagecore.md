@@ -79,9 +79,10 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-109834776831161425`. Magic_Cauldron@treehouse.technopagans.de, tagged post.
 - **Inspected view:** `fed-109834776831161425-1` · Still. [2023-02-09](https://treehouse.technopagans.de/@Magic_Cauldron/109834776831161425), attachment 1 · [1440×1440](https://treehouse.technopagans.de/system/media_attachments/files/109/834/769/146/991/737/original/4b78b006bd6fe7e5.webp). An orange diamond template repeats the lime cut shape. Pale floral units meet around a cream hexagon on an intense pink ground. A needle and trailing thread sit by the loose white pieces.
+- **Inspected view:** `fed-109834776831161425-caption` · Source text. [2023-02-09 caption](https://treehouse.technopagans.de/@Magic_Cauldron/109834776831161425). Magic_Cauldron names the Geranium pattern in German, describes specially made templates and plans a cushion cover. The tags include CottageCore.
 - **Inspected view:** `fed-110753327571537490-1` · Still. [2023-07-21](https://treehouse.technopagans.de/@Magic_Cauldron/110753327571537490), attachment 1 · [1441×1439](https://treehouse.technopagans.de/system/media_attachments/files/110/753/324/677/666/022/original/d66f34e5a5ac06e2.jpg). Original post key `fed-110753327571537490`. Lime diamonds join pale floral hexagons. An intense blue surround fills most of the outer hoop. Scissors, pins and loose thread share the work surface with red, orange and striped scraps.
+- **Inspected view:** `fed-110753327571537490-caption` · Source text. [2023-07-21 caption](https://treehouse.technopagans.de/@Magic_Cauldron/110753327571537490). Magic_Cauldron describes trying batting for the first time and seeing the stitching give the surface depth. The caption leaves the pattern unnamed.
 - **Inspected view:** `fed-109834776831161425-2` · Still. [2023-02-09](https://treehouse.technopagans.de/@Magic_Cauldron/109834776831161425), attachment 2 · [1440×1440](https://treehouse.technopagans.de/system/media_attachments/files/109/834/769/274/842/511/original/220a6c3b629c886a.webp). Nested orange diamonds overlap similar hexagons on a laptop. Both shapes have a small handle on the central piece.
-- **Inspected view:** `fed-109834776831161425-caption` · Source text. Linked post captions. In German the maker names the Geranium pattern, a planned cushion cover and specially made templates. The July post describes trying batting.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Daisy quilt
@@ -102,6 +103,7 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-797351645381725041`. sewnbysarahtonin@pixelfed.social, tagged post.
 - **Inspected view:** `fed-797351645381725041-1` · Still. [2025-02-18](https://pixelfed.social/p/sewnbysarahtonin/797351645381725041), attachment 1 · [1080×1080](https://pxscdn.com/public/m/_v2/787490594954636245/758e75a50-ddd61a/YtLvAx0aco7i/7yzO2aWYzzcHUY3e0I7JwjRwdnkW8bFIoJ7kQHKU.jpg). Seams follow the outline of four low orange caps and white stalks. White dots vary in spacing and cut off at the edges.
+- **Inspected view:** `fed-797351645381725041-caption` · Source text. [2025-02-18 caption](https://pixelfed.social/p/sewnbysarahtonin/797351645381725041). The maker mentions making more coasters.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Spring bed quilts
@@ -136,8 +138,9 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-112447875469842116`. cozypixelfluff@mastodon.social, tagged post.
 - **Inspected view:** `fed-112447875469842116-1` · Still. [2024-05-16](https://mastodon.social/@cozypixelfluff/112447875469842116), attachment 1 · [1440×1440](https://files.mastodon.social/media_attachments/files/112/447/874/182/113/045/original/b7a938f9c8386603.jpg). A purple flower with a yellow center fills a teal square on a tiny easel. Loose strands lie behind it alongside a vivid yellow tool.
-- **Inspected view:** `fed-112435555216008989-1` · Still. [2024-05-13](https://mastodon.social/@cozypixelfluff/112435555216008989), attachment 1 · [1440×1440](https://files.mastodon.social/media_attachments/files/112/435/554/845/784/810/original/b7b5ad5c87f7f5f8.jpg). Original post key `fed-112435555216008989`. The flower sits in a hoop below two previews and a numbered key. A needle and a loose teal loop meet an incomplete edge on charcoal cloth.
-- **Inspected view:** `fed-112447875469842116-caption` · Source text. Linked post caption. The chart credits Allison Mitchell. The maker explains choosing a small wooden easel for home display.
+- **Inspected view:** `fed-112447875469842116-caption` · Source text. [2024-05-16 caption](https://mastodon.social/@cozypixelfluff/112447875469842116). The maker explains choosing a small wooden easel to display the finished piece.
+- **Inspected view:** `fed-112435555216008989-1` · Still. [2024-05-13](https://mastodon.social/@cozypixelfluff/112435555216008989), attachment 1 · [1440×1440](https://files.mastodon.social/media_attachments/files/112/435/554/845/784/810/original/b7b5ad5c87f7f5f8.jpg). Original post key `fed-112435555216008989`. The flower sits in a hoop below two previews and a numbered key. A needle and a loose teal loop meet an incomplete edge on charcoal cloth. The printed chart above the hoop credits Allison Mitchell.
+- **Inspected view:** `fed-112435555216008989-caption` · Source text. [2024-05-13 caption](https://mastodon.social/@cozypixelfluff/112435555216008989). The stitcher describes starting the teal background with the aid of charts.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Cross-stitched cat
@@ -158,21 +161,24 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-115385476101958257`. badstitch@socel.net, tagged post.
 - **Inspected view:** `fed-115385476101958257-1` · Still. [2025-10-16](https://socel.net/@badstitch/115385476101958257), attachment 1 · [1080×1080](https://cdn.masto.host/socelnet/media_attachments/files/115/385/469/327/313/699/original/c9e47fa3d049fcf9.png). Four scenes share brown open-weave cloth. A stitched pink pot pours toward a tiny cup. Scissors, petals and a blue dish surround the stitching.
+- **Inspected view:** `fed-115385476101958257-caption` · Source text. [2025-10-16 caption](https://socel.net/@badstitch/115385476101958257). The maker connects Cottagecore to tea dyeing and cross-stitch and advertises a second palette.
 - **Inspected view:** `fed-115543731265721873-1` · Still. [2025-11-13](https://socel.net/@badstitch/115543731265721873), attachment 1 · [1080×1080](https://cdn.masto.host/socelnet/media_attachments/files/115/543/728/792/222/194/original/f3b26b7807cebcdb.png). Original post key `fed-115543731265721873`. The same pink pot and blue stems on brown cloth seen square on, with coiled thread and a large serif banner.
+- **Inspected view:** `fed-115543731265721873-caption` · Source text. [2025-11-13 caption](https://socel.net/@badstitch/115543731265721873). The maker announces an archive date for the sampler and again mentions the alternate palette.
 - **Inspected view:** `fed-115385476101958257-2` · Still. [2025-10-16](https://socel.net/@badstitch/115385476101958257), attachment 2 · [1080×1080](https://cdn.masto.host/socelnet/media_attachments/files/115/385/469/072/147/334/original/94375330b9bc6031.png). Orange replaces pink against black. The same pouring pot, bent plume, pointed hat and four divisions remain.
-- **Inspected view:** `fed-115385476101958257-caption` · Source text. Linked post caption. The maker connects Cottagecore to tea dyeing and cross-stitch, and advertises a second palette.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Open shawl
 
 - **Work ID:** `fed-871456500852333644`. PassionOnFire@pixelfed.social, tagged post.
 - **Inspected view:** `fed-871456500852333644-1` · Still. [2025-09-10](https://pixelfed.social/p/PassionOnFire/871456500852333644), attachment 1 · [998×1350](https://pxscdn.com/public/m/_v2/859203789069887316/9c67e908a-279c2f/y5ii8Cm69S0Q/5BEcu8kyW31ucfNb0hSdI374n1m5zqpSNKn2qDIY.jpg). The room and dark clothing show through a pale pink and lavender net. Its widest edge reaches from hand to hand above a low point.
+- **Inspected view:** `fed-871456500852333644-caption` · Source text. [2025-09-10 caption](https://pixelfed.social/p/PassionOnFire/871456500852333644). The maker offers the shawl for sale or barter.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Giant butterfly
 
 - **Work ID:** `fed-971081132318080214`. TeakupCrochet@pixelfed.social, tagged post.
 - **Inspected view:** `fed-971081132318080214-1` · Still. [2026-06-12](https://pixelfed.social/p/TeakupCrochet/971081132318080214), attachment 1 · [1013×1350](https://pixelfed.social/storage/m/_v2/795733108157084401/b5862bd14-4506fa/AHfWxaVyWnZj/jn5MAlzC42LJrc02DtW3EmEdIa64CidcpVWiMwka.jpg). Soft pale fibers surround two blue ovals. Orange and yellow wings project well past the sawn stump. Lawn fills most of the view.
+- **Inspected view:** `fed-971081132318080214-caption` · Source text. [2026-06-12 caption](https://pixelfed.social/p/TeakupCrochet/971081132318080214). The French caption identifies a large crocheted butterfly.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Bedsheet apron
@@ -207,6 +213,7 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-828453668004787359`. CloudyColors@pixelfed.social, tagged post.
 - **Inspected view:** `fed-828453668004787359-1` · Still. [2025-05-15](https://pixelfed.social/p/CloudyColors/828453668004787359), attachment 1 · [1080×1328](https://pxscdn.com/public/m/_v2/786203441308611166/208209554-471e9e/KYmf2S6y4IRK/LQlrcuM6nKKZxDCTS4Yl4YaEGUsPZMDdz56dpOfF.jpg). Two rough golden loaves on a rack over a glossy black surface sit above two tied sprigs bracketing a curved green pepper on a white board.
+- **Inspected view:** `fed-828453668004787359-caption` · Source text. [2025-05-15 caption](https://pixelfed.social/p/CloudyColors/828453668004787359). The author describes baking bread and growing greens at home.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Cherry and chocolate bread
@@ -221,12 +228,14 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-105930680013253959`. gemma@dannythe.site, tagged post.
 - **Inspected view:** `fed-105930680013253959-1` · Still. [2021-03-22](https://dannythe.site/@gemma/105930680013253959), attachment 1 · [1281×1279](https://cdn.masto.host/dannythesite/media_attachments/files/105/930/679/721/602/274/original/f1a9814fa5b0d618.jpeg). Thick green slices project above dark liquid in a clip-top jar. A thin orange seal repeats the warmer color lower down.
+- **Inspected view:** `fed-105930680013253959-caption` · Source text. [2021-03-22 caption](https://dannythe.site/@gemma/105930680013253959). The poster describes a first attempt at pickling.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Cheese and pie
 
 - **Work ID:** `fed-109343797984616448`. saikoroparty@dice.camp, tagged post.
 - **Inspected view:** `fed-109343797984616448-1` · Still. [2022-11-14](https://dice.camp/@saikoroparty/109343797984616448), attachment 1 · [1200×735](https://cdn.masto.host/dicecamp/media_attachments/files/109/343/785/074/186/826/original/b7bbdac352a01ab0.png). A wedge breaks the round white form beside a glossy golden lattice. A rolling pin and flour bag sit just behind the board.
+- **Inspected view:** `fed-109343797984616448-caption` · Source text. [2022-11-14 caption](https://dice.camp/@saikoroparty/109343797984616448). The poster names cheese and apple pie and tags the post with baking and CottageCore.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Terrace breakfast
@@ -247,7 +256,9 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-116290819682419317`. wildsown@mastodon.social, tagged post.
 - **Inspected view:** `fed-116290819682419317-1` · Still. [2026-03-25](https://mastodon.social/@wildsown/116290819682419317), attachment 1 · [2656×3122](https://files.mastodon.social/media_attachments/files/116/290/807/789/564/126/original/836bbf2168bad921.jpg). Upright white serrated blades carry pink handwritten capitals. CHERVIL repeats in two separate pots. A green rim cuts across the soil in front.
+- **Inspected view:** `fed-116290819682419317-caption` · Source text. [2026-03-25 caption](https://mastodon.social/@wildsown/116290819682419317). wildsown names chervil, dill and sorrel and explains the reuse of plastic knives.
 - **Inspected view:** `fed-3mhvkdue2oc2r-1` · Still. wildsown.bsky.social@bsky.brid.gy [2026-03-25](https://fed.brid.gy/r/https://bsky.app/profile/did:plc:izyfbasgk4x7uojlkuruqksz/post/3mhvkdue2oc2r), attachment 1 · [1701×2000](https://cordyceps.us-west.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did:plc:izyfbasgk4x7uojlkuruqksz&cid=bafkreifjtruiyk72kfduteqsc3szumuyprknzyfsvdl2i3xjzht52vjqay). Original post key `fed-3mhvkdue2oc2r`. Same folds, letters and pot rims in the smaller file.
+- **Inspected view:** `fed-3mhvkdue2oc2r-caption` · Source text. [2026-03-25 caption](https://fed.brid.gy/r/https://bsky.app/profile/did:plc:izyfbasgk4x7uojlkuruqksz/post/3mhvkdue2oc2r). The bridged wildsown.bsky.social post repeats the herb list and label material.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Aromatics tags
@@ -268,13 +279,14 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-117611384978721987`. controlfreak@todon.eu, tagged post.
 - **Inspected view:** `fed-117611384978721987-1` · Still. [2026-11-13](https://todon.eu/@controlfreak/117611384978721987), attachment 1 · [478×800](https://todon.eu/system/media_attachments/files/117/611/354/042/185/573/original/9faf3fe2e38acc17.jpg). Tall yellow flowers stand above vivid orange disks and scattered violet petals. Leaves spill toward the board along the left edge.
-- **Inspected view:** `fed-117611384978721987-caption` · Source text. Linked post caption. The gardener describes tending food crops and planting for bees.
+- **Inspected view:** `fed-117611384978721987-caption` · Source text. In the [2026-11-13 caption](https://todon.eu/@controlfreak/117611384978721987), controlfreak describes tending food crops and flowers that provide forage for bees.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Lit cottage
 
 - **Work ID:** `fed-692733380502120296`. anikareisa@pixelfed.de, tagged post.
 - **Inspected view:** `fed-692733380502120296-1` · Still. [2024-05-05](https://pixelfed.de/p/anikareisa/692733380502120296), attachment 1 · [1013×1350](https://pixelfed.de/storage/m/_v2/686912691514878676/7321b8e85-c3df53/vsQhHfm6O5QJ/fGHhNLCW4mIdfFXfJcClObmUfxEKv3gguGSHV0Ob.jpg). Amber bulbs pick out the entry, eaves and posts of a red cabin. Window light reaches the steps and nearby grass against a dark blue sky.
+- **Inspected view:** `fed-692733380502120296-caption` · Source text. [2024-05-05 caption](https://pixelfed.de/p/anikareisa/692733380502120296). The German caption calls it a favorite place. Tags include Sweden and travel memories.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### The Crafter
@@ -304,18 +316,21 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-771338818093594841`. EugeniaLoli@pixelfed.social, tagged post.
 - **Inspected view:** `fed-771338818093594841-1` · Still. [2024-12-08](https://pixelfed.social/p/EugeniaLoli/771338818093594841), attachment 1 · [1024×1024](https://pxscdn.com/public/m/_v2/495699973550816234/9da63c77d-bc90ba/2ctHVsbbd3Zz/F03jFIR4HfvzQwZ2PaqQqrxomy8HO60EuEB4gfch.jpg). A brown figure hangs from a red and white striped sweet on a green branch. The right half is almost bare.
+- **Inspected view:** `fed-771338818093594841-caption` · Source text. [2024-12-08 caption](https://pixelfed.social/p/EugeniaLoli/771338818093594841). The artist names Christmas cookies and watercolor.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Tomato support
 
 - **Work ID:** `fed-104333127600709047`. emmikatjohnson@mastodon.art, tagged post.
 - **Inspected view:** `fed-104333127600709047-1` · Still. [2020-06-12](https://mastodon.art/@emmikatjohnson/104333127600709047), attachment 1 · [1199×711](https://cf.mastohost.com/v1/AUTH_91eb37814936490c95da7b85993cc2ff/mastodonart/media_attachments/files/005/819/991/original/fdb020746e0cdebe.jpg). Irregular white lettering crosses a dark wire support around vivid red tomatoes. The pot stands against flat mint.
+- **Inspected view:** `fed-104333127600709047-caption` · Source text. [2020-06-12 caption](https://mastodon.art/@emmikatjohnson/104333127600709047). The artist describes tending a garden and asks readers what they grow.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Keukenhof Tulip Gardens 2
 
 - **Work ID:** `keukenhof-2`. Targeman, Commons photograph (comparison or exclusion only).
 - **Inspected view:** `keukenhof-2-full` · Still. [2007-04-29](https://commons.wikimedia.org/wiki/File:Keukenhof_Tulip_Gardens_2.JPG), file page · [1152×864](https://upload.wikimedia.org/wikipedia/commons/d/d8/Keukenhof_Tulip_Gardens_2.JPG). A broad bank of purple and white tulips fills the foreground. Orange and scarlet bands cross the picture in front of a thatched structure and dark trees.
+- **Inspected view:** `keukenhof-2-summary` · Source text. Targeman’s [file summary](https://commons.wikimedia.org/wiki/File:Keukenhof_Tulip_Gardens_2.JPG#Summary) identifies Keukenhof in Lisse, the Netherlands, and dates the photograph to 29 April 2007.
 - **Handling:** Targeman, linked Commons license section · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Credit, link license, indicate changes and share adaptations alike. No reproduction here.
 
 ### Trauttmansdorff bed
@@ -349,8 +364,9 @@ For each social reproduction the linked post supplies the account credit and cap
 
 - **Work ID:** `fed-110828664427922576`. theandreaborden@sunny.garden, tagged post (comparison or exclusion only).
 - **Inspected view:** `fed-110828664427922576-1` · Still. [2023-08-04](https://sunny.garden/@theandreaborden/110828664427922576), attachment 1 · [1252×1657](https://media.mastodon.sunny.garden/media_attachments/files/110/828/661/831/054/476/original/0386762fb6c93189.jpeg). Loose yellow, peach and pink heads rest inside a broad brown basket. A handle curves around the planted area behind.
+- **Inspected view:** `fed-110828664427922576-caption` · Source text. [2023-08-04 caption](https://sunny.garden/@theandreaborden/110828664427922576). theandreaborden describes a phone photograph of a garden harvest from the previous year.
 - **Inspected view:** `fed-110826464257518910-1` · Still. meatsackjimmy@sunny.garden [2023-08-03](https://sunny.garden/@meatsackjimmy/110826464257518910), attachment 1 · [1252×1657](https://media.mastodon.sunny.garden/media_attachments/files/110/826/396/034/661/746/original/6aa0497b5b44d727.jpeg). Original post key `fed-110826464257518910`. The yellow center, crossing white spray, leaves and background match the other basket despite different file hashes.
-- **Inspected view:** `fed-110828664427922576-caption` · Source text. Linked post captions. Matching composition and similar first-person captions across different names. Original attribution unresolved.
+- **Inspected view:** `fed-110826464257518910-caption` · Source text. [2023-08-03 caption](https://sunny.garden/@meatsackjimmy/110826464257518910). meatsackjimmy also describes a phone photograph from the previous year in near-identical language. Original attribution remains unresolved. Exclude both posts.
 - **Handling:** Linked account credit per attachment. Analysis and links only.
 
 ### Tumblr study
@@ -366,7 +382,8 @@ For each social reproduction the linked post supplies the account credit and cap
 | `cloth` · Observed | [Geranium](#geranium-pieces) repeats the loose lime diamond beside small floral prints in `fed-109834776831161425-1`. [Daisies](#daisy-quilt) exposes the reverse in `fed-794423617739737051-1`. | High for the fabrics and edges. The stages and uses differ. |
 | `account` · Documented | The makers use Cottagecore in `fed-109834776831161425-caption` and `fed-794423617739737051-caption`. The strip cover account `fed-979139182116386372-caption` explicitly values color. | High for their posts. No inference of an exclusive identity. |
 | `coverage` · Measured | Whole-frame HSV S ≥ 128 coverage by the method in [Analysis](#analysis) is 65.8% in `fed-109834776831161425-1`, 43.2% in `fed-110753327571537490-1`, 5.4% in `fed-794423617739737051-1`, 21.5% in `fed-979139182116386372-1` and 64.5% in `keukenhof-2-full`. | Repeatable for these files. Includes backgrounds. No measure of thread color or prevalence. |
-| `garden` · Observed | In `keukenhof-2-full`, flower bands extend across the garden toward a small roof. In `fed-117611384978721987-1`, orange and yellow flowers crowd a bed. | High for visible similarity. The second poster discusses cultivation in `fed-117611384978721987-caption`. The first source locates a public garden. |
+| `garden` · Observed | In `keukenhof-2-full`, flower bands extend across the garden toward a small roof. In `fed-117611384978721987-1`, orange and yellow flowers crowd a bed. | High for visible similarity. Neither image identifies who tended the flowers. |
+| `cultivation` · Documented | Targeman locates Keukenhof in Lisse in `keukenhof-2-summary`. In `fed-117611384978721987-caption`, controlfreak describes tending crops and tags the spring flowers Cottagecore. | High for the two accounts. The photographer’s description leaves any community affiliation unknown. |
 | `exception` · Inferred | A muted field cannot be required across self-tagged work given `fed-109834776831161425-1` and `fed-110753327571537490-1`. The display in `keukenhof-2-full` shows why vivid flowers alone are insufficient. | Strong for an exception in published scenes. Neither popularity nor recognition without context tested. |
 | `usage` · Documented | The baker declines the label in `fed-109503956166535034-caption`. The blanket maker uses it explicitly in `fed-111167303445049115-caption`. | High for their own wording. Neither speaks for a whole community. |
 | `context` · Documented | `fed-101181354754986056-caption` locates the tag by 2018. `allen-abstract` distinguishes community overlap and direct radicalization on Tumblr. | Dated use and an attributed study only. No first-use claim or political classification of makers. |
@@ -505,5 +522,7 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 ## Research Updates
 
 - 2026-12-29: Withdraw the [July frequency bands](#earlier-dimension-synthesis-2026-07-15) for every dimension. That pass had no image corpus. Preserve [November’s 22 vocabulary works](#direct-media-audit-1) and exclusions. Add 34 distinct community works. The [current comparison](#current-synthesis--2026-12-29) supersedes a compulsory low-saturation reading. The evidence level remains standard. No installed guidance changed here.
+
+- 2026-12-29: Separate the [Geranium](#geranium-pieces) and [basket](#cut-flower-basket) captions by post. Locate the [pansy chart credit](#celestial-purple-pansy) in the May 13 photograph. Attribute cultivation to the [grower’s caption](#spring-bed). The basket remains excluded and the counts stand.
 
 **[Disposition](cottagecore/research-disposition.json).** Document the limitation. Does the same range appear within a single project under comparable lighting and outside this network? Reopen on dated maker accounts from independent communities showing comparable stages or paired versions of the same object. Seek three independent continuous playable sources before inferring any timing.

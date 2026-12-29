@@ -1,0 +1,42 @@
+# Pip — Developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis for a web-only reading companion.
+**Connotation:** Authentic, expressing contemporary domestic companionship.
+
+## Documented aesthetic behavior
+
+The project catalog defines Companion-Bot through an ongoing relationship, approachable face and body, soft materials, responsive gestures and explicit capability boundaries. Named routines and gentle acknowledgements build familiarity.
+
+Kawaii / Cute-Tech (`cute-tech`) shares domestic scale, soft finishes and expressive movement. Its defining cues include pastel combinations, oversized faces, tiny limbs and rounded bodies. Companionship is optional there. Desk-pet is a requested emphasis within Companion-Bot, with no separate catalog entry.
+
+## Proposed design tokens
+
+| Property | Specification |
+|---|---|
+| Color | Background `#F6F2EA`, surface `#FFFFFF`, text/face `#263238`, muted `#526260`, primary `#28645B`, secondary `#DCEAE4`, accent `#E7B978` |
+| Type | Nunito Sans, system-ui, sans-serif. Heading 700 24/32px, body 400 16/24px, actions 600 16/24px. Normal tracking, sentence case |
+| Material | Matte shell, fabric ears, `box-shadow: 0 4px 12px #26323814` |
+| Radii | 8/16/28px |
+| Motion | 160/420ms ease-out |
+| Spacing | 4/8/12/16/24/32px, sparse |
+
+## Proposed interaction
+
+Place Pip beside an open book on a shallow windowsill. Start with **“What shall we do tonight?”**
+
+| Choice | Pip’s response |
+|---|---|
+| Read together by the window | Turns toward the book, ears lift. “I’m here. Let’s read.” |
+| Keep my place until tomorrow | Settles beside a bookmark. “Page 42 saved. See you tomorrow.” |
+
+Use the actual page and confirm successful local storage before promising a save. Restore the bookmark on return. Disclose browser-local storage and provide Clear bookmark.
+
+Both native buttons remain available. Latest choice wins immediately. Cancel previous gestures and stale announcements. Preserve keyboard focus.
+
+Stack controls on phones, arrange alongside Pip on laptops. Use visible focus rings, 44px minimum targets, `aria-pressed` and a polite live status. Reduced motion swaps static poses. Missing artwork leaves Pip’s name, response and controls intact.
+
+## Flags and drift test
+
+Reserve amber for decoration. Dark mode remains unspecified. Avoid unsolicited tracking, guilt and implied sentience.
+
+**Hide the artwork and disable motion.** Does Pip still acknowledge your choice, remember your place and welcome you back? If only pastel styling, blinking and playful proportions communicate personality, the design has drifted toward Cute-Tech.

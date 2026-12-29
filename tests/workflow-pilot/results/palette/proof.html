@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garden Lane notebook</title>
+<style>
+  * { box-sizing: border-box; min-width: 0 }
+  body {
+    margin: 0 auto; max-width: 1040px; padding: 4vw 3vw;
+    color: #392d26; font: 1.125rem/1.45 Georgia, serif;
+    background: repeating-linear-gradient(#f8f2e544 0 8px, transparent 8px 16px),
+                repeating-linear-gradient(90deg,#d4dbc4 0 8px,#bdc9ab 8px 16px);
+  }
+  main { background: #fffcf5; padding: 3vw; border-radius: 4px 24px 8px 16px;
+    box-shadow: 1px 4px 12px #45412d33 }
+  header { font-style: italic; border-bottom: 3px double #ab8567; padding-bottom: 10px }
+  h1 { font-size: 2.25rem; line-height: 1.2; font-weight: normal; margin: 18px 0 24px }
+  section { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center }
+  #cover img { display: block; width: 100%; height: auto }
+  #cover { font-size: 1rem }
+  fieldset, legend { margin: 0; border: 0; padding: 0 }
+  legend { font-weight: bold }
+  label { display: flex; gap: 10px; padding: 12px; align-items: center;
+    font: 1rem/1.5 Arial, sans-serif; margin: 12px 0;
+    min-height: 48px; border: 1px solid #726959; border-radius: 9px }
+  input { width: 20px; height: 20px; flex: none; margin: 0; accent-color: #36563c }
+  label:has(:checked) { background: #dfe7d4 }
+  label:focus-within { outline: 3px solid #79364a; outline-offset: 2px }
+  [role=status] { border-top: 2px dashed #ab8567; margin-top: 12px;
+    padding-top: 16px; font-size: 1.25rem; font-style: italic }
+  strong { display: block; font-size: 1rem; margin-bottom: 4px; font-style: normal; color: #79364a }
+  @media (max-width: 52em) {
+    section { grid-template-columns: auto; gap: 14px }
+    h1 { font-size: 1.5rem; margin: 12px 0 16px }
+    label { padding: 8px }
+    [role=status], header { font-size: 1rem }
+  }
+</style>
+<main>
+  <header>Garden Lane &nbsp;·&nbsp; Neighbors’ notebook</header>
+  <h1>Jo’s tea towel prints</h1>
+  <section>
+    <div id="cover"></div>
+    <div>
+      <fieldset>
+        <legend>Choose a trial</legend>
+        <label><input type="radio" name="flower" value="Marigold" checked
+          data-source="kitchen window box" data-tip="I folded the towel around the whole bloom.">
+          <span>Marigold from the kitchen window box</span></label>
+        <label><input type="radio" name="flower" value="Hollyhock"
+          data-source="shared courtyard" data-tip="I laid the petals out one by one.">
+          <span>Hollyhock from the shared courtyard</span></label>
+      </fieldset>
+      <div role="status"></div>
+    </div>
+  </section>
+</main>
+<script>
+  const cover = new URLSearchParams(location.search).get('cover');
+  const garden = cover === 'garden';
+  const image = new Image();
+  image.alt = garden ? 'Round and open blooms in a flower bed' :
+    'Tea towel with round marigold prints beside rings of separate hollyhock petals';
+  image.onerror = () => image.replaceWith('Illustration unavailable. ' + image.alt + '.');
+  image.src = 'flowers.svg#' + (garden || cover === 'muted' ? cover : 'bright');
+  document.querySelector('#cover').append(image);
+  if (garden) {
+    document.querySelector('h1').textContent = 'Flowers in bloom';
+    document.querySelector('legend').textContent = 'Choose a flower';
+  }
+  function update() {
+    const { value, dataset } = document.querySelector('input:checked');
+    const heading = document.createElement('strong');
+    heading.textContent = value + ' · ' + (garden ? dataset.source : 'Jo’s tip');
+    document.querySelector('[role=status]').replaceChildren(heading, garden ? '' : '“' + dataset.tip + '”');
+  }
+  document.querySelector('fieldset').onchange = update;
+  update();
+</script>
