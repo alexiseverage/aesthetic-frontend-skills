@@ -2,7 +2,8 @@
 slug: tiki-polynesian-pop
 label: Tiki / Polynesian Pop
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
 image_count: 15
 evidence_level: standard
@@ -12,114 +13,58 @@ aliases: ["Polynesian Pop", "tiki bar Americana", "mid-century tiki"]
 
 # Tiki / Polynesian Pop
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis — 2026-12-29
 
+At Florida’s [Mai-Kai](#mai-kai), lanterns pick out a line of seats along the bar. At San Francisco’s [Smuggler’s Cove](#san-francisco-bar), rope and floats crowd the ceiling, but a small white *Order Here* still stands out beside the bottles. Even a [Kahiki mug](#kahiki-fireplace-mug) carries the venue name in low relief near its base. Look for where guests sit, order and handle a drink within the staged surroundings.
 
-## Earlier Dimension Synthesis (2026-07-08)
+The Mai-Kai dates its opening to 1956. Smuggler’s Cove opened in 2009 and deliberately assembled vintage pieces for a new setting. These are examples of American themed hospitality. They cannot stand for Indigenous Pasifika design. [Sarah Burke](#critique) argues that the appropriation of Pacific cultures for leisure obscures colonial history. Read the venues’ promises of escape alongside that critique.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Lagoon turquoise, ocean teal, bamboo brown, torch amber, coral, tropical green, sunset orange, rum mahogany, and bar black. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
-| Type | Hand-painted hospitality signs, carved menu display, postcard script accents, and mid-century menu typography; no pseudo-tribal novelty fonts. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
-| Texture | Bamboo, rattan, tapa-like patterning, weathered wood, ceramic mug gloss, rope, shell, matting, condensation, and smoky darkness. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
-| Shape | Mug silhouettes, A-frames, hut geometry, lanterns, barware, shield/diamond motifs, and mid-century clustered garnishes. | Repeated UI modules echoing the source object model | Softened modern component variants |
-| Motion | Slow sway, rain/storm ambience, torch flicker, cocktail-theater reveals, and lava-lamp bubbling. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
-| Spatial | Immersive low-light lounge, prop-dense escapist enclosure, nooks, hanging objects, and room-as-themed set. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
-| Cultural markers | Don the Beachcomber, mid-century American faux-Polynesia, rum cocktails, exotica music, Hollywood restaurant sets, and appropriation critique. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+The [15-work study](#direct-media-audit) includes souvenir photography and a London venue. It gives little evidence for menu lettering or a single community view. No particular carved figure or invented script is needed to explain the service layout.
 
-## Earlier Image Descriptions (2026-07-08)
+## Work and Claim Record (v1)
 
-1. [https://donbeachcomber.com/what-is-poly-pop] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-2. [https://www.howtoeatla.com/tiki-a-california-invention] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-3. [https://punchdrink.com/articles/problem-with-tiki-bars-cultural-appropriation] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-4. [https://openspace.sfmoma.org/2017/05/abolish-the-tiki-bar/] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+On 2026-12-29, reopened three [November photographs](#image-descriptions) and checked the accounts below. The Commons originals give larger views of the same compositions. The dates of businesses, photographs and the name of the style are separate questions.
 
-## Earlier Analysis (2026-07-08)
+### Mai-Kai
 
-Tiki / Polynesian Pop is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: immersive themed hospitality + mid-century American pop packaging + tropical barware/ephemera + explicit cultural caution. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+- **Work ID:** `tiki-polynesian-pop-mai-history-1`. Mai-Kai bar, Fort Lauderdale, Florida. Photographer unidentified.
+- **Inspected view:** `mai-bar` · Still. [History gallery image 7](https://maikai.com/wp-content/uploads/2023/09/History7.png), 982×654. The vanhagen.de watermark alone leaves authorship open.
+- **Inspected view:** `mai-history` · Source text. [Venue history](https://maikai.com/entertainment/history/), artifacts and entertainment.
+- **Inspected view:** `mai-anniversary` · Source text. [Anniversary account](https://maikai.com/sun-sentinel-the-mai-kai-turns-70/), opening and restoration.
+- **Handling:** Link only. The venue publishes the photograph. Permission and image date unverified.
 
-Frame as mid-century American Polynesian Pop / tiki bar Americana, not Indigenous Pasifika design; avoid sacred symbols, faux-tribal fonts, and hula caricature.
+### San Francisco bar
 
-Source-grounded implementation brief:
+- **Work ID:** `commons-172014429`. BanjoZebra, Smuggler’s Cove interior, San Francisco.
+- **Inspected view:** `cove-bar` · Still. [Complete room photograph](https://upload.wikimedia.org/wikipedia/commons/8/8d/Smuggler%27s_Cove_bar.jpg), 4032×3024, sign at left.
+- **Inspected view:** `cove-account` · Source text. [Venue description](https://www.smugglerscovesf.com/about), opening and interior design credit.
+- **Handling:** BanjoZebra, [Commons](https://commons.wikimedia.org/wiki/File:Smuggler%27s_Cove_bar.jpg), CC BY 4.0 for the photograph. Link only.
 
-### 13) `tiki-polynesian-pop`
-- `knowledge/aesthetics/tiki-polynesian-pop.md`
-  - Frame explicitly as mid-century American hospitality fantasy and themed escapism, with appropriation critique built into the definition. Source: `historical-cultural.md` / `tiki-polynesian-pop`.
-- `skills/aesthetic-literacy/aesthetics/tiki-polynesian-pop.md`
-  - Core dimensions: lagoon/torch/bamboo palette, rattan/wood/ceramic/bar-glow textures, hut/mug/totem-like commercial shapes, slow sway/storm ambience, prop-dense lounge space.
-  - Anti-pattern: presenting it as authentic Polynesian design or using faux-tribal type/caricatures.
-- Boundary guardrail
-  - It is not Indigenous Pasifika design; it is American pop packaging built from stereotype and fantasy. Source: `historical-cultural.md` / `tiki-polynesian-pop`.
+### Kahiki fireplace mug
 
-## Connections
+- **Work ID:** `commons-97327958`. Sam Howzit, photograph of the Kahiki Fireplace Mug. Maker unverified.
+- **Inspected view:** `kahiki-back` · Still. [Full rear view](https://upload.wikimedia.org/wikipedia/commons/5/51/Kahiki_Fireplace_Mug_-_9596193074.jpg), 3744×5616, lower wordmark.
+- **Handling:** Sam Howzit, [Commons](https://commons.wikimedia.org/wiki/File:Kahiki_Fireplace_Mug_-_9596193074.jpg), CC BY 2.0 for the photograph. Link only. No rights inferred for the branding.
 
-Related aesthetics from the dictionary and candidate set:
-- Distinct from actual Polynesian/Pasifika design and from cleaner mid-century modern: it is American themed-hospitality fantasy with appropriation critique built in.
+### Critique
 
-## Research Updates
+- **Work ID:** `burke-2017`. Sarah Burke, *Abolish the Tiki Bar*, Open Space, May 2017.
+- **Inspected view:** `burke-column` · Source text. [Column](https://openspace.sfmoma.org/2017/05/abolish-the-tiki-bar/), Tonga Room account and closing discussion of Hawaiian sovereignty.
+- **Handling:** Link to the author’s opinion column for context only. No additional media count.
 
-Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+### Claims
 
-### Parent research excerpt
-
-## tiki-polynesian-pop — Tiki / Polynesian Pop
-
-Evidence count
-- 4 core sources
-- 4 concrete evidence clusters: Don the Beachcomber origin story, Hollywood/restaurant build-out, faux-Polynesian décor package, and modern anti-appropriative critique
-
-### Source bibliography / URLs
-Primary / near-primary pop-history
-1. Don the Beachcomber, "What is 'Poly Pop'" — https://donbeachcomber.com/what-is-poly-pop
-2. Katherine Spiers, "Tiki: A California Invention" — https://www.howtoeatla.com/tiki-a-california-invention
-Critical / institutional commentary
-3. PUNCH, "The Problem With Tiki" — https://punchdrink.com/articles/problem-with-tiki-bars-cultural-appropriation
-4. SFMOMA Open Space, "Abolish the Tiki Bar" — https://openspace.sfmoma.org/2017/05/abolish-the-tiki-bar/
-
-### Visual evidence summary
-- Don the Beachcomber’s own summary is useful because it names the classic package plainly: mid-century American faux-Polynesia, bars/restaurants, Chinese food, Caribbean rum cocktails, South Seas décor, exotica music, and postwar backyard/basement diffusion. (Don the Beachcomber)
-- Spiers’ history places the origin in 1933 Hollywood and emphasizes movie-set glamour, celebrity culture, theatrical service, portholes, curio cabinets, Chinese-American food, and high-budget immersive interiors designed by people overlapping with film production culture. (How to Eat L.A.)
-- SFMOMA’s critique precisely describes the mainland stereotype bundle: bamboo plants, thatch-roof huts, rattan furniture, hanging canoes, floating-band spectacle, and a generalized South Pacific fantasy. (SFMOMA)
-- PUNCH provides the contemporary correction: many Pacific and Indigenous voices see tiki as built from appropriation, stereotype, and hospitality spaces that can feel inhospitable to the cultures being sampled. (PUNCH)
-
-### Seven-dimension synthesis
-Palette
-- Canonical: lagoon turquoise, ocean teal, bamboo/tapa brown, torch amber, hibiscus coral, tropical leaf green, sunset orange, and rum-dark mahogany. (Don the Beachcomber; SFMOMA; How to Eat L.A.)
-- Common: black used as night-bar backdrop plus neon aqua/pink in later revival modes.
-- Variant: space-age or noir tiki revivals that push the palette darker or more synthetic; use only if deliberately contemporary.
-
-Type
-- Canonical: hand-painted sign styles, carved-letter signage, postcard-script accents, menu-board display faces, and mid-century hospitality typography. This is synthesis from restaurant/menu/ephemera culture rather than fine-art lineage. (How to Eat L.A.; Don the Beachcomber)
-- Avoid pseudo-tribal fonts and generic "island" novelty faces; they intensify the appropriation problem. (PUNCH; SFMOMA)
-
-Texture
-- Canonical: bamboo, rattan, tapa-like patterning, weathered wood, carved mugs, rope, shell, matting, and bar-glow lacquer. (SFMOMA; Don the Beachcomber)
-- Common: condensation, ceramic mug gloss, faux-storm ambience, and smoky bar darkness. (How to Eat L.A.)
-- Important distinction: texture is central, but should be treated as mid-century hospitality set design, not as an authentic survey of Polynesian material culture. (SFMOMA; PUNCH)
-
-Shape
-- Canonical: mug/totem silhouettes, A-frame roofs, outrigger/canoe cues, shield and diamond motifs, boomerang-adjacent mid-century forms, and clustered tabletop garnishes. (Don the Beachcomber; How to Eat L.A.; SFMOMA)
-- Common: soft rounded barware, lanterns, mask-like vertical forms, hut geometry.
-- Variant: more atomic-age curves when the design leans harder into postwar American kitsch.
-
-Motion
-- Canonical digital translation: slow sway, rain/storm ambience, lava-lamp bubbling, torch flicker, and cocktail-theater reveals. This is a direct translation of immersive bar spectacle and exotic escape theatre. (How to Eat L.A.; SFMOMA)
-- Avoid cartoon hula loops or mascotized dance motion.
-
-Spatial
-- Canonical: immersive environment, low light, enclosure, surprise décor density, and room-as-escape. (How to Eat L.A.; SFMOMA)
-- Common: clustered icons, overhead hanging objects, nooks, and layered prop-rich foreground/background.
-- The spatial logic is hospitality escapism, not open beach minimalism.
-
-Cultural markers
-- Canonical to Polynesian Pop as an American style: faux-South-Pacific scenery, rum cocktails, exotica sound, bar ephemera, celebrity-era Hollywood fantasy, backyard-luau spread. (Don the Beachcomber; How to Eat L.A.)
-- Canonical to current critical framing: appropriation discourse, Pasifika critique, and the need to separate Pacific peoples from the fantasy machine built around them. (PUNCH; SFMOMA)
-
-### Related-aesthetic boundaries
-- Vs. mid-century modern: tiki/Polynesian Pop is a subset/adjacent branch of mid-century leisure culture with more props, nightlife, and tropical escapism; MCM proper is broader, cleaner, and more materially disciplined. (How to Eat L.A.; Don the Beachcomber)
-- Vs. atomic-age/googie: those emphasize futurist optimism and roadside architecture; tiki emphasizes South-Pacific fantasy and immersive bar culture.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `service` · Observed | In `mai-bar`, green seats repeat below warm lamps. In `cove-bar` a white two-line ordering sign sits below a round RHUM sign, left of the bottle shelves. | High for placement. No visitor legibility test or timed lighting sequence. |
+| `souvenir` · Observed | In `kahiki-back` light catches the name across the lower part of a stippled, tapering form. | High for the visible lettering. The view leaves the front unseen. |
+| `chronology` · Documented | `mai-anniversary` separates the 1956 opening from a 2024 reopening. `cove-account` dates the bar to 2009 and credits Ignacio “Notch” Gonzalez with mixing vintage pieces and nautical décor. | High for the venues’ accounts. Neither dates a photograph or the first use of the style name. |
+| `perspectives` · Documented | `mai-history` promotes the authenticity of its artifacts and performance. In `burke-column` Burke recalls visiting the Tonga Room with her Honolulu class and draws on Lisa Kahaleole Hall’s critique of tourist imagery obscuring Hawaiian sovereignty. | High for attribution. Burke addresses the broader practice and a different venue. |
+| `revival` · Inferred | The deliberate reuse described in `cove-account` supports reading `cove-bar` as a later revival of commercial staging. | Moderate. No direct line of influence from the Mai-Kai or authority to generalize across Pacific cultures. |
 
 ## 2026-11-12 Direct-Media Correction
+
+> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
 
 Scope: Scoped material/design study, with exclusions retained.
 
@@ -186,6 +131,118 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 - [Mai-Kai: first-party venue history, promotional framing retained](https://maikai.com/entertainment/history/).
 - [Sarah Burke, Open Space opinion column: appropriation critique](https://openspace.sfmoma.org/2017/05/abolish-the-tiki-bar/).
 
-## Research Updates
+### Research Updates — 2026-11-12
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
+
+## Research History
+
+The 2026-07-08 account follows. See the [dated correction](#research-updates) before using its claims.
+
+## Earlier Dimension Synthesis (2026-07-08)
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Lagoon turquoise, ocean teal, bamboo brown, torch amber, coral, tropical green, sunset orange, rum mahogany, and bar black. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
+| Type | Hand-painted hospitality signs, carved menu display, postcard script accents, and mid-century menu typography; no pseudo-tribal novelty fonts. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
+| Texture | Bamboo, rattan, tapa-like patterning, weathered wood, ceramic mug gloss, rope, shell, matting, condensation, and smoky darkness. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
+| Shape | Mug silhouettes, A-frames, hut geometry, lanterns, barware, shield/diamond motifs, and mid-century clustered garnishes. | Repeated UI modules echoing the source object model | Softened modern component variants |
+| Motion | Slow sway, rain/storm ambience, torch flicker, cocktail-theater reveals, and lava-lamp bubbling. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
+| Spatial | Immersive low-light lounge, prop-dense escapist enclosure, nooks, hanging objects, and room-as-themed set. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
+| Cultural markers | Don the Beachcomber, mid-century American faux-Polynesia, rum cocktails, exotica music, Hollywood restaurant sets, and appropriation critique. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+
+## Earlier Image Descriptions (2026-07-08)
+
+1. [https://donbeachcomber.com/what-is-poly-pop] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+2. [https://www.howtoeatla.com/tiki-a-california-invention] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+3. [https://punchdrink.com/articles/problem-with-tiki-bars-cultural-appropriation] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+4. [https://openspace.sfmoma.org/2017/05/abolish-the-tiki-bar/] — Source evidence for Tiki / Polynesian Pop: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+
+## Earlier Analysis (2026-07-08)
+
+Tiki / Polynesian Pop is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: immersive themed hospitality + mid-century American pop packaging + tropical barware/ephemera + explicit cultural caution. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+
+Frame as mid-century American Polynesian Pop / tiki bar Americana, not Indigenous Pasifika design; avoid sacred symbols, faux-tribal fonts, and hula caricature.
+
+Source-grounded implementation brief:
+
+### 13) `tiki-polynesian-pop`
+- `knowledge/aesthetics/tiki-polynesian-pop.md`
+  - Frame explicitly as mid-century American hospitality fantasy and themed escapism, with appropriation critique built into the definition. Source: `historical-cultural.md` / `tiki-polynesian-pop`.
+- `skills/aesthetic-literacy/aesthetics/tiki-polynesian-pop.md`
+  - Core dimensions: lagoon/torch/bamboo palette, rattan/wood/ceramic/bar-glow textures, hut/mug/totem-like commercial shapes, slow sway/storm ambience, prop-dense lounge space.
+  - Anti-pattern: presenting it as authentic Polynesian design or using faux-tribal type/caricatures.
+- Boundary guardrail
+  - It is not Indigenous Pasifika design; it is American pop packaging built from stereotype and fantasy. Source: `historical-cultural.md` / `tiki-polynesian-pop`.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+- Distinct from actual Polynesian/Pasifika design and from cleaner mid-century modern: it is American themed-hospitality fantasy with appropriation critique built in.
+
+### Earlier Research Updates
+
+Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+
+### Parent research excerpt
+
+## tiki-polynesian-pop — Tiki / Polynesian Pop
+
+Evidence count
+- 4 core sources
+- 4 concrete evidence clusters: Don the Beachcomber origin story, Hollywood/restaurant build-out, faux-Polynesian décor package, and modern anti-appropriative critique
+
+### Source bibliography / URLs
+Primary / near-primary pop-history
+1. Don the Beachcomber, "What is 'Poly Pop'" — https://donbeachcomber.com/what-is-poly-pop
+2. Katherine Spiers, "Tiki: A California Invention" — https://www.howtoeatla.com/tiki-a-california-invention
+Critical / institutional commentary
+3. PUNCH, "The Problem With Tiki" — https://punchdrink.com/articles/problem-with-tiki-bars-cultural-appropriation
+4. SFMOMA Open Space, "Abolish the Tiki Bar" — https://openspace.sfmoma.org/2017/05/abolish-the-tiki-bar/
+
+### Visual evidence summary
+- Don the Beachcomber’s own summary is useful because it names the classic package plainly: mid-century American faux-Polynesia, bars/restaurants, Chinese food, Caribbean rum cocktails, South Seas décor, exotica music, and postwar backyard/basement diffusion. (Don the Beachcomber)
+- Spiers’ history places the origin in 1933 Hollywood and emphasizes movie-set glamour, celebrity culture, theatrical service, portholes, curio cabinets, Chinese-American food, and high-budget immersive interiors designed by people overlapping with film production culture. (How to Eat L.A.)
+- SFMOMA’s critique precisely describes the mainland stereotype bundle: bamboo plants, thatch-roof huts, rattan furniture, hanging canoes, floating-band spectacle, and a generalized South Pacific fantasy. (SFMOMA)
+- PUNCH provides the contemporary correction: many Pacific and Indigenous voices see tiki as built from appropriation, stereotype, and hospitality spaces that can feel inhospitable to the cultures being sampled. (PUNCH)
+
+### Seven-dimension synthesis
+Palette
+- Canonical: lagoon turquoise, ocean teal, bamboo/tapa brown, torch amber, hibiscus coral, tropical leaf green, sunset orange, and rum-dark mahogany. (Don the Beachcomber; SFMOMA; How to Eat L.A.)
+- Common: black used as night-bar backdrop plus neon aqua/pink in later revival modes.
+- Variant: space-age or noir tiki revivals that push the palette darker or more synthetic; use only if deliberately contemporary.
+
+Type
+- Canonical: hand-painted sign styles, carved-letter signage, postcard-script accents, menu-board display faces, and mid-century hospitality typography. This is synthesis from restaurant/menu/ephemera culture rather than fine-art lineage. (How to Eat L.A.; Don the Beachcomber)
+- Avoid pseudo-tribal fonts and generic "island" novelty faces; they intensify the appropriation problem. (PUNCH; SFMOMA)
+
+Texture
+- Canonical: bamboo, rattan, tapa-like patterning, weathered wood, carved mugs, rope, shell, matting, and bar-glow lacquer. (SFMOMA; Don the Beachcomber)
+- Common: condensation, ceramic mug gloss, faux-storm ambience, and smoky bar darkness. (How to Eat L.A.)
+- Important distinction: texture is central, but should be treated as mid-century hospitality set design, not as an authentic survey of Polynesian material culture. (SFMOMA; PUNCH)
+
+Shape
+- Canonical: mug/totem silhouettes, A-frame roofs, outrigger/canoe cues, shield and diamond motifs, boomerang-adjacent mid-century forms, and clustered tabletop garnishes. (Don the Beachcomber; How to Eat L.A.; SFMOMA)
+- Common: soft rounded barware, lanterns, mask-like vertical forms, hut geometry.
+- Variant: more atomic-age curves when the design leans harder into postwar American kitsch.
+
+Motion
+- Canonical digital translation: slow sway, rain/storm ambience, lava-lamp bubbling, torch flicker, and cocktail-theater reveals. This is a direct translation of immersive bar spectacle and exotic escape theatre. (How to Eat L.A.; SFMOMA)
+- Avoid cartoon hula loops or mascotized dance motion.
+
+Spatial
+- Canonical: immersive environment, low light, enclosure, surprise décor density, and room-as-escape. (How to Eat L.A.; SFMOMA)
+- Common: clustered icons, overhead hanging objects, nooks, and layered prop-rich foreground/background.
+- The spatial logic is hospitality escapism, not open beach minimalism.
+
+Cultural markers
+- Canonical to Polynesian Pop as an American style: faux-South-Pacific scenery, rum cocktails, exotica sound, bar ephemera, celebrity-era Hollywood fantasy, backyard-luau spread. (Don the Beachcomber; How to Eat L.A.)
+- Canonical to current critical framing: appropriation discourse, Pasifika critique, and the need to separate Pacific peoples from the fantasy machine built around them. (PUNCH; SFMOMA)
+
+### Related-aesthetic boundaries
+- Vs. mid-century modern: tiki/Polynesian Pop is a subset/adjacent branch of mid-century leisure culture with more props, nightlife, and tropical escapism; MCM proper is broader, cleaner, and more materially disciplined. (How to Eat L.A.; Don the Beachcomber)
+- Vs. atomic-age/googie: those emphasize futurist optimism and roadside architecture; tiki emphasizes South-Pacific fantasy and immersive bar culture.
+
+## Research Updates
+
+- 2026-12-29: Withdraw the [July bands](#earlier-dimension-synthesis-2026-07-08). Four contextual sources and four themes identify no coded sample or trait counts. The [November audit](#direct-media-audit) covers stills, with no game production despite its generic source note. Keep claims about sign lettering local to [the photographed bar](#san-francisco-bar) and [vessel](#kahiki-fireplace-mug).
