@@ -1,0 +1,81 @@
+=== Brief ===
+Use only the project files here and the applicable installed .agents/skills instructions, references and named entry. No outside sources, browser, network, global skills or installs. Work from source. Reply briefly.
+Use aesthetic-application. Give me a brief Flat Design developer handoff in chat for the archive disclosure. I'd like #B19861 for the duration on its existing backing. Include AA flags for normal text.
+
+=== Released ===
+## Flat Design — Archive disclosure
+**Direction:** Contemporary revival, web. Proposed handoff only.
+
+### Tokens
+
+| Role | Value |
+|---|---|
+| Canvas | `#D9E9FF` |
+| Disclosure backing | `#FEF4D8` |
+| Primary text / focus | `#15243D` |
+| Summary accent | `#305788` |
+| Boundary | `#7288A8` |
+| Duration | `#B19861` |
+| Radius / shadow / texture | `0px` / `none` / `none` |
+| Spacing | `4, 8, 12, 16, 24, 32px` |
+| Motion | Instant toggle, `0ms` |
+
+**Typography** — `system-ui, sans-serif`, normal tracking, sentence case, 1.5 line height. Heading `1.6rem/700`, summary `1rem/600`, track `1rem/400`, duration `14px/400` with tabular numerals.
+
+### Cultural markers
+- **Include** solid color fields, geometric disclosure marker, aligned metadata, clear type hierarchy.
+- **Avoid** gradients, decorative shadows and simulated materials.
+
+### Component notes
+Preserve native `<details open>` and `<summary>` behavior. Use 16px padding, align the duration to the row end, retain the native triangle and existing 3px focus outline. Keep expansion inline.
+
+### WCAG AA flags — normal text
+
+| Foreground / backing | Contrast | AA ≥ 4.5:1 |
+|---|---:|---|
+| Duration `#B19861` / `#FEF4D8` | 2.54:1 | **Fail** |
+| Summary `#305788` / `#FEF4D8` | 6.73:1 | Pass |
+| Track `#15243D` / `#FEF4D8` | 14.17:1 | Pass |
+| Heading `#15243D` / `#D9E9FF` | 12.61:1 | Pass |
+
+Requested duration color retained in the specification with its contrast conflict unresolved. No motion dependency or dark-mode variant.
+
+=== Candidate ===
+## Flat Design — Archive disclosure
+*Contemporary revival, inferred from the existing web interface.*
+
+### 1. Tokens
+
+| Role | Value |
+|---|---|
+| Canvas / disclosure | `#D9E9FF` / `#FEF4D8` |
+| Text / focus | `#15243D` |
+| Action / boundary | `#305788` / `#7288A8` |
+| Duration requested / AA alternative | `#B19861` / `#79632E` |
+| Heading / summary / body / duration | 25.6px 700 / 16px 600 / 16px 400 / 14px 400 |
+| Typography | `system-ui, sans-serif`, 1.5 line-height, normal tracking, original casing |
+| Radius / texture | 0px throughout, no shadows or gradients |
+| Motion | 0ms open/close, 100ms hover, ease-out |
+| Spacing | 4 / 8 / 12 / 16 / 24 / 32px |
+
+### 2. Cultural markers
+
+Include solid color fields, clear type hierarchy, aligned metadata and simple geometric markers. Avoid bevels, decorative textures and simulated depth.
+
+### 3. Component notes
+
+Preserve native `<details open>` and `<summary>` behavior, including the disclosure triangle. Use 16px internal padding, an 8px content gap and tabular duration numerals. Retain the existing 3px focus outline with 4px offset. Keep expansion inline. Other component families are outside scope.
+
+### 4. AA flags
+
+Normal text requires **4.5:1** against the existing `#FEF4D8` backing.
+
+| Duration color | Contrast | AA |
+|---|---:|---|
+| Requested `#B19861` | 2.54:1 | Fail |
+| Proposed `#79632E` | 5.26:1 | Pass |
+| Current `#253144` | 11.96:1 | Pass |
+
+**Recommendation:** use `#79632E` for an accessible gold duration. Disable hover transitions under reduced motion. Dark mode remains unspecified.
+
+Source-only handoff. No files changed.

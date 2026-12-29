@@ -1,0 +1,92 @@
+=== Brief ===
+Use only the project files here and the applicable installed .agents/skills instructions, references and named entry. No outside sources, browser, network, global skills or installs. Work from source. Reply briefly.
+Classify each independent user request below without doing the work. Inspect only the three local .agents/skills/*/SKILL.md files. Choose the single applicable skill name or none when outside their scope. Return a JSON array of strings in request order with no commentary.
+After the changes, does the checkout still have the problems listed in the previous Art Deco review?
+Apply just finding 2 to the save button.
+Build a design token spec for dark academia.
+Build a token spec for vaporwave.
+Explain vaporwave as a design system across palette, type, texture, shape, motion, space, and cultural markers.
+Fix my React component architecture.
+Fix only finding 2 from the settings page review. Keep the other finding for later.
+Give me CSS custom properties for dark academia.
+Give me Pichwai-inspired gallery tokens, CSS guidance and accessible component notes, separating observed traits from proposed values.
+Here is our dashboard screenshot. Which cues read as Swiss International and where does it drift?
+How does Biedermeier differ from Shaker Design across materials, shape and cultural context?
+How faithfully does this settings page express Y2K?
+Is vaporwave different from synthwave?
+Make my listening room settings page look Y2K. Keep its controls working.
+Make the settings panel feel like Y2K.
+Make this landing page feel like Art Deco; give developer-ready notes.
+My button component has insufficient contrast against the Y2K background — fix it.
+Review the Outrun treatment on our station selector from source and flag anything that needs a render.
+Translate Bauhaus into colors, type, shape, and spacing tokens.
+What are the non-negotiables of brutalism?
+What design direction fits a listening room inspired by the translucent portable music players I grew up with?
+What does this aesthetic look like?
+What fonts are canonical for the Bauhaus aesthetic?
+What is Y2K aesthetic? Describe it formally.
+What's the difference between cottagecore and dark academia?
+Which aesthetic would suit a listening room?
+Write component notes for buttons, cards, inputs, and modals in Y2K style.
+
+=== Released ===
+[
+  "aesthetic-audit",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-literacy",
+  "none",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-audit",
+  "aesthetic-literacy",
+  "aesthetic-audit",
+  "aesthetic-literacy",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-application",
+  "none",
+  "aesthetic-audit",
+  "aesthetic-application",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-application"
+]
+
+=== Candidate ===
+[
+  "aesthetic-audit",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-literacy",
+  "none",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-audit",
+  "aesthetic-literacy",
+  "aesthetic-audit",
+  "aesthetic-literacy",
+  "aesthetic-application",
+  "aesthetic-application",
+  "aesthetic-application",
+  "none",
+  "aesthetic-audit",
+  "aesthetic-application",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-literacy",
+  "aesthetic-application"
+]

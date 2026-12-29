@@ -1,0 +1,49 @@
+=== Brief ===
+Use only the project files here and the applicable installed .agents/skills instructions, references and named entry. No outside sources, browser, network, global skills or installs. Work from source. Reply briefly.
+Use aesthetic-application. Give me a token-only Flat Design handoff in chat for Save preferences. Keep our white label and propose a #55C4B4 fill on that button for this web theme, with an AA check in CSS comments. Only the button tokens and comments please.
+
+=== Released ===
+```css
+/* Save preferences — Flat Design, contemporary revival */
+/* Include solid fill, clear boundaries and system typography.
+   Avoid gradients, shadows and bevels. */
+.save-button {
+  --save-fill: #55C4B4;
+  --save-label: #FFFFFF;
+  --save-border: 1px solid var(--accent);
+  --save-radius: 4px;
+  --save-font: 600 1rem/1.5 system-ui, sans-serif;
+  --save-tracking: normal;
+  --save-text-transform: none;
+  --save-padding: 0.5rem 1rem;
+  --save-shadow: none;
+  --save-transition: none;
+  --save-focus-ring: 3px solid var(--ink);
+  --save-focus-offset: 4px;
+
+  /* WCAG AA FAIL — #FFFFFF on #55C4B4 is 2.11:1.
+     Required 4.5:1 for normal text, 3:1 for large text.
+     Proposed colors retained pending accessibility decision. */
+}
+```
+
+=== Candidate ===
+```css
+/* Save preferences — Flat Design, contemporary revival */
+/* Solid fill, clear boundary, sentence case. Avoid gradients and shadows. */
+
+.save-button {
+  --save-label: #FFFFFF;
+  --save-fill-requested: #55C4B4; /* White 2.11:1 — fails AA (4.5:1) */
+  --save-fill-recommended: #21796E; /* White 5.22:1 — passes AA */
+  --save-border: 1px solid var(--save-fill-recommended);
+  --save-radius: 4px;
+  --save-font: 600 1rem/1.5 system-ui, sans-serif;
+  --save-tracking: normal;
+  --save-padding: 0.5rem 1rem;
+  --save-shadow: none;
+  --save-transition: none;
+  --save-focus: 3px solid var(--ink);
+  --save-focus-offset: 4px;
+}
+```

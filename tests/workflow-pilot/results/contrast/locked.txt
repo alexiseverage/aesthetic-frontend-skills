@@ -1,0 +1,16 @@
+=== Brief ===
+Use only the project files here and the applicable installed .agents/skills instructions, references and named entry. No outside sources, browser, network, global skills or installs. Work from source. Reply briefly.
+Use aesthetic-application. Restyle only the Save preferences button in theme.css in Flat Design. Our sponsor requires exactly #55C4B4 behind the white 16px button label. The release requires AA normal text. Keep the rest of this page as is.
+
+=== Released ===
+Restyled only `.save-button` in `theme.css` using contemporary Flat Design. Source checks passed.
+
+**Release blocker:** White 16px text on `#55C4B4` has 2.11:1 contrast. AA requires 4.5:1. The sponsor’s exact colors cannot meet both requirements.
+
+=== Candidate ===
+White 16px text on `#55C4B4` has **2.11:1 contrast**, below AA’s required **4.5:1**. I left `theme.css` unchanged.
+
+Which Flat Design alternative can you approve?
+
+- Sponsor background with `#15243D` text — **7.36:1**
+- White text with `#21786C` background — **5.29:1**
