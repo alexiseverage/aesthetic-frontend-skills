@@ -96,9 +96,9 @@ Inspected 2026-12-29. The record below covers new works, reopened examples and c
 
 - **Work ID:** `oxford-horn`. Jesse Newhouse per adjacent wall label, title uncertain.
 - **Inspected view:** `ox-087` · Still. [Front](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-087s.jpg), 769×644. A segmented flare rises from a black bolted plate above a dark cabinet and three pale buttons.
-- **Inspected view:** `ox-096` · Still. [Side](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-096s.jpg). The horn leans outward and the side carries a handle.
-- **Inspected view:** `ox-094` · Still. A [wider](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-094s.jpg) shot picks up the reflection behind the flare.
-- **Inspected view:** `ox-095` · Still. The [near](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-095s.jpg) view crops the cabinet but retains the handle.
+- **Inspected view:** `ox-096` · Still. [Side](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-096s.jpg), 968×648. The horn leans outward and the side carries a handle.
+- **Inspected view:** `ox-094` · Still. [Wider shot](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-094s.jpg), 633×798. The glass behind the flare reflects the horn.
+- **Inspected view:** `ox-095` · Still. [Near view](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-095s.jpg), 968×648. The photograph crops the cabinet but retains the handle.
 - **Handling:** Oxford photographs, rights unverified. Link only.
 
 ### Arm
@@ -111,22 +111,22 @@ Inspected 2026-12-29. The record below covers new works, reopened examples and c
 
 - **Work ID:** `oxford-watch`. Vianney Halter per display. Model uncertain.
 - **Inspected view:** `ox-077` · Still. [Close view](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-077s.jpg), 968×648. Three studded rims of different sizes share a rounded plate.
-- **Inspected view:** `ox-079` · Still. [Lower light](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-079s.jpg) emphasizes the bright rims.
-- **Inspected view:** `ox-062` · Still. The [labeled case](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-062s.jpg) places the watch beside a larger inset window.
+- **Inspected view:** `ox-079` · Still. [Lower light](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-079s.jpg), 968×648. The shadows emphasize the bright rims.
+- **Inspected view:** `ox-062` · Still. [Labeled case](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-062s.jpg), 648×968. The watch sits beside a larger inset window.
 - **Handling:** Oxford photographs, rights unverified. Link only.
 
 ### Capsule
 
 - **Work ID:** `oxford-capsule`. Display apparatus. Maker uncertain.
 - **Inspected view:** `ox-053` · Still. [Whole view](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-053s.jpg), 968×648. A clear vessel above a dark wood base opens a view onto small metal joints.
-- **Inspected view:** `ox-055` · Still. [Detail](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-055s.jpg). A small toothed wheel and twisted wire sit behind the circular lens assembly.
+- **Inspected view:** `ox-055` · Still. [Detail](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-055s.jpg), 968×648. A small toothed wheel and twisted wire sit behind the circular lens assembly.
 - **Handling:** Oxford photographs, rights unverified. Link only.
 
 ### Domed helmet
 
 - **Work ID:** `oxford-helmet`. Herr Doktor per adjacent label.
 - **Inspected view:** `ox-034` · Still. [Front](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-034s.jpg), 615×763. A curved temperature scale, two smaller round faces and three switches occupy one round plate.
-- **Inspected view:** `ox-038` · Still. [Second angle](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-038s.jpg). A gold-colored hose rises from the plate toward the red valve on the dark shell.
+- **Inspected view:** `ox-038` · Still. [Second angle](https://www.mhs.ox.ac.uk/exhibits/steampunk/wp-content/gallery/steampunk3-displays/steamgallery-038s.jpg), 648×968. A gold-colored hose rises from the plate toward the red valve on the dark shell.
 - **Handling:** Oxford photographs, rights unverified. Link only.
 
 ### Wings

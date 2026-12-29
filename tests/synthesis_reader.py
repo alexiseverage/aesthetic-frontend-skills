@@ -14,9 +14,21 @@ def read_sections(slug):
     return lead, record, history
 
 
-def read_lifestyle(slug, source_date, correction_target="dimension-synthesis"):
+def read_corrected_study(slug, source_date, correction_target):
     lead, record, history = read_sections(slug)
-    assert source_date in history and "≥70%" in history
-    _, updates = history.split("\n## Research Updates\n")
+    original, updates = history.split("\n## Research Updates\n")
+    assert source_date in original and "≥70%" in original
     assert "2026-12-29" in updates and f"](#{correction_target})" in updates
-    return lead, record.split("\n## ", 1)[0]
+    return lead, record.split("\n## ", 1)[0], updates
+
+
+def read_lifestyle(slug, source_date, correction_target="dimension-synthesis"):
+    lead, record, _ = read_corrected_study(slug, source_date, correction_target)
+    return lead, record
+
+
+def read_july_brief(slug, correction_target="research-history"):
+    lead, record, updates = read_corrected_study(slug, "2026-07-07", correction_target)
+    opening = lead.split("\n## ", 2)[1]
+    assert opening.startswith("Current Synthesis")
+    return opening.lower(), record, updates
