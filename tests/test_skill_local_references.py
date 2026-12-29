@@ -66,6 +66,16 @@ def test_application_examples_give_the_contrast_and_normal_text_verdict(foregrou
     assert re.search(rf"\b(?:{verdict})\b.*?\bAA\b.*?\bnormal text\b", pair[2], re.IGNORECASE), pair[2]
 
 
+def test_scoped_component_example_covers_only_the_two_requested_controls():
+    contract = (AESTHETIC_APPLICATION / "references/component-notes-contract.md").read_text()
+    sample = re.search(r"^```markdown\n(.*?)^```$", contract, re.M | re.S)
+    assert sample, "Missing copyable two-control handoff"
+    quality, save = sample[1].splitlines()
+    assert quality.startswith("- **Playback quality**") and "focus" in quality.lower()
+    assert save.startswith("- **Save preferences**") and "focus" in save.lower()
+    assert "press" in save.lower()
+
+
 def test_installed_family_summary_matches_the_public_catalog():
     skill = (AESTHETIC_LITERACY / "SKILL.md").read_text(encoding="utf-8")
     manifest = json.loads(
