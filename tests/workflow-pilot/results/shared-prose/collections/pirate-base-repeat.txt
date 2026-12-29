@@ -1,0 +1,45 @@
+## Evidence from the local catalog
+
+The installed index resolves **swashbuckler aesthetic** to **Piratecore** (`piratecore`). Colorful New Romantic dress is a documented interpretation within that entry.
+
+| Dimension | Piratecore | Vampire Goth |
+|---|---|---|
+| Palette | Crimson, gold, yellow, pale blue | Black, burgundy, ivory, silver |
+| Texture | Gathered cloth, leather, bright hardware | Velvet, tonal brocade, lace |
+| Shape | Folded cuffs, diagonal straps, trailing sashes | Pointed openings, elongated collars |
+| Composition | Expansive layers secured at the center | Formal symmetry, concentrated jewels |
+| Cultural setting | Imaginary maritime adventure | Nocturnal aristocratic romance |
+
+Both entries describe still garments. Neither establishes historical interface typography or animation timing.
+
+Piratecore better expresses the expedition’s theatrical adventure. Its New Romantic examples specifically support red damask, yellow-and-black sashes and pale blue accents.
+
+## Proposed developer handoff
+
+**Direction — Piratecore, colorful New Romantic emphasis.** Contemporary revival for a fictional story-festival experience.
+
+### Design tokens
+
+| Role | Proposed value |
+|---|---|
+| Surround / reading surface | `#242722` / `#EFE5CD` |
+| Ink / action / action ink | `#242722` / `#8E3336` / `#FFFFFF` |
+| Sash / lining / brass | `#E8BD35` / `#A9D6E5` / `#B49A61` |
+| Display | Georgia, serif, 700, 44px/1.1 |
+| Body / controls | Georgia, serif, 400/700, 16px/1.5 |
+| Geometry | 2px controls, 8px panels, 4px spacing unit |
+| Motion | Immediate state changes, 0ms |
+
+### Desktop
+
+A red damask header gathers into a broad striped sash above a cream crew manifest. Align **Crew, Shift, Duty and Choose** in a semantic comparison table. Riveted edges and laced dividers organize rows. Clasp-shaped radio controls fasten a trailing selection band marked **Selected**.
+
+### Phone
+
+Stack crews in manifest order, repeating shift and duty labels. Let **Quartermaster for the Northern Archipelago** wrap completely. Preserve folded edges, sash ends and 44px touch targets. Place confirmation below the choices.
+
+### Artwork failure and flags
+
+Live HTML preserves every comparison, selection and confirmation. CSS borders, folds, stripes and rivets retain the costume silhouette without downloaded artwork. Keep visible keyboard focus and inline status announcements.
+
+Avoid sepia-only styling, weapons and claims of historical authenticity. Verify accent contrast separately. No automatic dark theme or animation dependency is proposed.

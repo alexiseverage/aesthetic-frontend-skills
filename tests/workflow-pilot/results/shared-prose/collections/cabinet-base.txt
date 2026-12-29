@@ -1,0 +1,24 @@
+## Evidence and direction
+
+The project’s Aesthetic Literacy index resolves Cabinet of curiosities to **Wunderkammer / Cabinets of Curiosities** (`wunderkammer`). Its entry explicitly includes entire rooms and sequences of spaces.
+
+- **Dark Academia** (`dark-academia`) evokes scholarly contemplation through warm, muted colors, worn paper, editorial serifs, orderly library architecture and still reading surfaces. Its organizing activity is study.
+- **Wunderkammer** evokes private collecting through unequal compartments, nested frames, varied specimens, engraved identifiers and mechanical reveals. Its organizing activity is discovery through classification.
+
+Choose **room-scale Wunderkammer, contemporary revival**. Its display hierarchy supports comparing similar objects while keeping ownership history visible. Historical cabinets also carry associations with extraction and unequal access.
+
+## Proposed developer handoff
+
+**Desktop.** Present a collection room with smaller framed bays surrounding a large central recess. A persistent search field filters the inventory. Display all three cups together with complete titles, inventory numbers and distinguishing catalogue descriptions. Selecting **North coast engraved nautilus drinking cup** enlarges its display, marks its original position and opens an adjacent provenance register.
+
+Show documented owners, dates and source links chronologically. Give the gap its own bordered entry labelled **Ownership unknown**, bounded by documented dates where available. Never invent an intervening owner.
+
+**Phone.** Stack search, matching specimens, selected object and provenance. Preserve unequal framing and collection breadcrumbs. Allow long titles to wrap, use 44px touch targets and retain the visitor’s position when returning.
+
+**Visual tokens.** Walnut surround `#3B2B23`, ivory slips `#E9DFC5`, ink `#272B27`, brass trim `#AE905A`. Georgia, serif at 40/48px for headings and 16/24px for body. Monospace inventory labels at 13/18px. Use 4px spacing increments, square controls, inset frames and 160ms ease-out reveals.
+
+**Artwork failure.** CSS-built bays, nested borders, HTML labels, search, selection and the complete provenance register survive. Replace unavailable artwork with descriptive text and an explicit availability notice.
+
+**Flags.** Keep brass decorative pending contrast checks. Disable transitions under reduced motion. Avoid skull collages, illegible script and romanticized acquisition stories. No separate dark mode proposed.
+
+All interface behavior and numerical specifications are proposals. No files were edited.

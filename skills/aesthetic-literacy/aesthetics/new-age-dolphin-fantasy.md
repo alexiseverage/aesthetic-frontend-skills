@@ -70,7 +70,7 @@ Buttons use the named geometry, a visible pressed/selected edge and readable lab
 
 Dividers should express a material join or meaningful section boundary. Underline textual links. Badges state real local quantities, edition/selection/status or dates. A modal is optional: use it only for necessary detail, with a named close control, focus return and Escape behavior; otherwise prefer inline disclosure. Alerts pair status text with an icon or border and an appropriate live region. Original icons follow the artifact's visual vocabulary and need accessible names when used alone.
 
-On desktop, retain the artifact's characteristic hierarchy and silhouette. On narrow screens, stack secondary planes after the primary task, reflow labels/fields and keep important ornament visible without shrinking the entire composition. Use at least 44px practical touch targets and 16px form text; long labels, validation and user-entered text must wrap. Prevent page-wide overflow and keep any essential table scroller labelled.
+Let the bright waterline divide the luminous scene from an opaque reading surface. Keep dark reef detail at the outer edges. On phones, trim those edges first and reflow controls below their title. An original inline cetacean silhouette against a moon can carry the scene if backgrounds fail. Use at least 44px practical touch targets and 16px form text; long labels, validation and user-entered text must wrap. Prevent page-wide overflow and keep any essential table scroller labelled.
 
 ## CSS Translation
 

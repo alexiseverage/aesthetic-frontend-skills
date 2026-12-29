@@ -2,7 +2,8 @@
 slug: new-age-dolphin-fantasy
 label: New Age Dolphin Fantasy
 first_researched: "2026-11-12"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Original artist-published marine fantasy works, primary artist biographies and complete attributed print/collectible presentations"
 image_count: 30
 evidence_level: standard
@@ -11,6 +12,36 @@ aliases: ["cosmic dolphin fantasy", "visionary dolphin art aesthetic"]
 ---
 
 # New Age Dolphin Fantasy
+
+## Current Synthesis — 2026-12-29
+
+Christian Riese Lassen’s *Mystic Orcas* places swimmers below a moonlit breach. A bright waterline makes the two worlds legible at once. *Endless Harmony* achieves the same sense of depth entirely underwater, with pale rays behind the dolphins and dark coral below.
+
+New Age Dolphin Fantasy is a descriptive label here. The [thirty-work sample](#direct-media-audit) concentrates on three artists. It establishes neither a shared name among them nor a date for a revival. Even within Lassen’s work, orcas and the divided horizon are options.
+
+## Work and Claim Record (v1)
+
+These are the existing 2026-11-12 observations of two complete works in 1920×1080 room presentations. The ledger uses a colon after the artist in the work IDs and uppercase view codes. Wall lettering and furnishings are outside the observation.
+
+### Mystic Orcas
+
+- **Work ID:** `lassen-mystic-orcas`. Christian Riese Lassen, [official gallery](https://www.lassenart.com/mystic-orcas/).
+- **Inspected view:** `do14` · Still. [Mounted work](https://www.lassenart.com/wp-content/uploads/2021/09/lassen-gallery-mystic-orcas-1-2.jpg), above and below the surface.
+- **Handling:** Lassen gallery presentation. Reproduction credit and permissions unverified. Link only.
+
+### Endless Harmony
+
+- **Work ID:** `lassen-endless-harmony`. Christian Riese Lassen, [official gallery](https://www.lassenart.com/endless-harmony/).
+- **Inspected view:** `do01` · Still. [Mounted work](https://www.lassenart.com/wp-content/uploads/2021/09/lassen-gallery-endless-harmony-1-2.jpg), 1920×1080 presentation only.
+- **Handling:** Lassen gallery presentation. Reproduction credit and permissions unverified. Link only.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `split` · Observed | A bright line separates breaching and submerged orcas in `do14`. | Clear at composition scale. No movement measured. |
+| `backlight` · Observed | Pale rays outline two dolphins above dark coral in `do01`. | Visible without a split horizon. The second room view adds no work. |
+| `waterline` · Proposed | Adapt the division in `do14` to separate the scene from readable controls. Keep an original cetacean silhouette and moon independent of the background. | Hide the backdrop. Check whether both the subject and the labels survive. The screen layout is a new design. |
 
 ## Source / Evidence Links
 
@@ -321,3 +352,5 @@ All source motion remains unknown. The modern player may be intentionally still 
 ## Research Updates
 
 2026-11-12 — Initial deep profile. Forty individually recorded works/suites, thirty qualifying and ten excluded boundaries. Three related glass poses grouped once; repeated room views grouped once. Primary artist and publisher context supports material/composition; type, motion, audio and responsive behavior remain explicit application proposals. Implementing-agent self-review checked source support, uniqueness, boundaries and application inference; no independent reviewer is claimed.
+
+- 2026-12-29: Connected the proposed waterline and fallback to two existing gallery records. No new inspection, chronology, reproduction clearance or change to the sample.

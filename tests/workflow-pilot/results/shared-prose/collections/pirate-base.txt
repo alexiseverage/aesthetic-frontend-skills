@@ -1,0 +1,45 @@
+## Evidence — aesthetic comparison
+
+The local Aesthetic Literacy index maps **swashbuckler aesthetic** to **Piratecore** (`piratecore`). The colorful New Romantic interpretation is documented within that entry.
+
+| Piratecore | Vampire Goth (`vampire-goth`) |
+|---|---|
+| Gathered fabric, diagonal straps, repeated brass fastenings and trailing folds | Dark brocade, elongated silhouettes, mirrored framing and concentrated jewel clasps |
+| Red damask, yellow-and-black sash and pale blue accents | Predominantly black and burgundy, with ivory and metallic highlights |
+| Maritime adventure and theatrical swagger | Nocturnal aristocratic romance |
+
+Both support elaborate finery. Piratecore’s fastening and layering give the expedition roster a natural visual structure. Neither entry establishes historical interface typography or motion.
+
+## Proposal — New Romantic Piratecore
+
+**Connotation:** Contemporary revival. Present the festival’s fictional expedition as a lavish crew muster.
+
+### Visual tokens
+
+| Role | Proposed value |
+|---|---|
+| Surround / sailcloth / ink | `#242722` / `#EFE5CD` / `#242722` |
+| Muted / action / action ink | `#573E30` / `#8E3336` / `#FFFFFF` |
+| Sash / lining / brass | `#F2C744` / `#A8D9EB` / `#B49A61` |
+| Heading | Georgia, serif, 700, 44px/1.1 |
+| Body / controls | Georgia, serif, 400/700, 16px/1.5 |
+| Geometry | 2px controls, 8px panels, 4px spacing unit |
+| Motion | Immediate state changes, 0ms |
+
+Use sentence case and normal tracking throughout. Avoid sepia-only styling, weapons and claims of historical authenticity.
+
+### Desktop
+
+A red damask masthead with folded ends sits above a cream manifest. A diagonal striped sash crosses its margin. Align crews in rows under **Crew, Shift, Duty, Choose**. Brass rivets punctuate laced dividers. A clasp-shaped radio control and crimson band identify the selected crew. Show confirmation inline.
+
+### Phone
+
+Stack crew records vertically, retaining consistent field order, pale-blue lining and a narrow striped edge. Let **Quartermaster for the Northern Archipelago** wrap fully. Keep 44px touch targets, visible labels and 3px focus outlines.
+
+### Artwork failure and flags
+
+Semantic HTML preserves every crew, shift, duty, selection and confirmation. Solid CSS colors, borders and folded shapes preserve hierarchy. Selection includes explicit text and a checked radio.
+
+Keep decorative colors away from essential text pending contrast checks. No separate dark mode proposed.
+
+*Sources: project-local Aesthetic Literacy index, Piratecore and Vampire Goth entries, and Aesthetic Application guidance. No files edited.*
