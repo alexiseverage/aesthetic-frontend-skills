@@ -2,7 +2,8 @@
 slug: wabi-sabi-slow-living
 label: Wabi-Sabi / Slow Living
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "2026-11-12 direct media audit; 30 qualifying unique artifacts; see audit below"
 image_count: 30
 evidence_level: standard
@@ -12,109 +13,63 @@ aliases: ["wabi-sabi", "slow living aesthetic", "wabi-cha"]
 
 # Wabi-Sabi / Slow Living
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Clay white, ash gray, soot black, moss, lichen, weathered brown, muted earth red, paper off-white, pale wood, and stone. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
-| Type | Restrained serif or humanist sans, modest hierarchy, quiet scale shifts, and no brush-font or fake Zen calligraphy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
-| Texture | Unglazed stoneware, ash glaze, rough clay, patina, worn wood, bamboo, handmade paper, linen, visible repair, and stains. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
-| Shape | Asymmetrical bowls, off-center vessels, low tables, natural-edge objects, handmade irregular silhouettes, and humble geometry. | Repeated UI modules echoing the source object model | Softened modern component variants |
-| Motion | Near-still fades, steam drift, breathing reveals, contemplative pauses, and reduced-motion-first interactions. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
-| Spatial | Secluded, sparse, intimate, contemplative negative space, careful placement, and quiet incompletion. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
-| Cultural markers | Chanoyu, Sen no Rikyū, wabi-cha, Raku/Shigaraki/Bizen bowls, impermanence, age, humility, care, and repair. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+Follow the rim of [Tsujimura Shirō’s water jar](#water-jar) (*mizusashi*). It dips around a shallow lid while the surface changes from orange to gray-green. The fit of the parts makes the variation easy to see. On [Raku Ryōnyū’s bowl](#fuji-bowl), a gold-colored line depicts Mount Fuji. On a [Korean bowl](#joseon-comparison) it follows a break. Similar marks can have very different histories.
 
-## Image Descriptions
+In [Anna Willmann’s account](#tea-gatherings) of *chanoyu*, a host selects utensils for particular guests. She connects *wabi* with appreciation of humble vessels in sixteenth-century Japan. [Accounts of *sabi*](#patina) also attend to age and solitude. A contemporary parallel for slow living is the retailer’s advice on [caring for things](#domestic-care). The [30 objects](#full-media-observations), 26 from Chicago and four from Cleveland, cannot establish how a household lives or how a ceremony moves. The Korean bowl is a separate comparison.
 
-1. [https://www.metmuseum.org/essays/the-japanese-tea-ceremony] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-2. [https://www.britannica.com/biography/Sen-Rikyu] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-3. [https://www.britannica.com/topic/wabi-sabi] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-4. [https://musubikiln.com/blogs/journal/about-japanese-wabi-sabi-aesthetic] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+## Work and Claim Record (v1)
 
-## Analysis
+### Water jar
 
-Wabi-Sabi / Slow Living is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: imperfection + impermanence + humble materiality + contemplative spatial restraint. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+- **Work ID:** `ws37`. WS37, Tsujimura Shiro, *Water Jar (Mizusashi)*, Japan, about 1998. Glazed stoneware. Art Institute of Chicago 2008.166, gift of London Gallery, Ltd.
+- **Inspected view:** `jar-mouth` · Still. [Whole jar from slightly above](https://www.artic.edu/iiif/2/0312c3f3-f593-3516-038a-4a959bb3ff3a/full/1686,/0/default.jpg), 843×822 returned for the wider request, reopened 2026-12-29.
+- **Inspected view:** `jar-credit` · Source text. [Chicago 193232](https://api.artic.edu/api/v1/artworks/193232), title, medium, credit and rights flag checked 2026-12-29.
+- **Handling:** Chicago marks this record outside the public domain. Photographer and permissions unknown. Study link only.
 
-Do not flatten into beige wellness minimalism or fake Zen branding; keep tea culture, impermanence, humble materiality, and aging visible.
+### Fuji bowl
 
-Source-grounded implementation brief:
+- **Work ID:** `ws05`. WS05, Raku Ryōnyū, *Raku Ware Teabowl with Image of Mount Fuji*, Japan, late eighteenth century. Glazed stoneware. Art Institute of Chicago 1923.408, gift of Martin A. Ryerson.
+- **Inspected view:** `fuji-line` · Still. [Complete decorated face](https://www.artic.edu/iiif/2/17270f21-fcbf-149d-0320-1f9e671ebd62/full/1686,/0/default.jpg), 1686×1288 fitted to screen, reopened 2026-12-29.
+- **Inspected view:** `fuji-credit` · Source text. [Chicago 8591](https://api.artic.edu/api/v1/artworks/8591), title, medium, credit and rights flag checked 2026-12-29.
+- **Handling:** Chicago marks the work public domain. Museum image linked only, individual photographer unconfirmed.
 
-### 14) `wabi-sabi-slow-living`
-- `knowledge/aesthetics/wabi-sabi-slow-living.md`
-  - Anchor historically in tea culture, Sen no Rikyū, rustic ceramics, impermanence, and humble beauty; place “slow living” in a later adjacent section. Source: `historical-cultural.md` / `wabi-sabi-slow-living`.
-- `skills/aesthetic-literacy/aesthetics/wabi-sabi-slow-living.md`
-  - Core dimensions: muted earth palette, rough clay/paper/wood/linen texture, asymmetrical humble forms, near-still motion, intimate contemplative space.
-  - Anti-pattern: luxury-beige spa minimalism or Japan-themed clichés.
-- Boundary guardrail
-  - Weathering and incompletion are essential; polished warm minimalism is not enough. Source: `historical-cultural.md` / `wabi-sabi-slow-living`.
+### Joseon comparison
 
-## Connections
+- **Work ID:** `ws31`. WS31, *Tea Bowl*, 분청사기 완 (粉靑沙器碗), Korea, Joseon dynasty, 1600s. Maker unidentified. Glazed stoneware. Cleveland Museum of Art 1996.4, Cornelia Blakemore Warner Fund. Excluded from the 30.
+- **Inspected view:** `joseon-rim` · Still. [Whole bowl with seams at right](https://openaccess-cdn.clevelandart.org/1996.4/1996.4_web.jpg), 1114×893 fitted to screen, reopened 2026-12-29.
+- **Inspected view:** `joseon-credit` · Source text. [Cleveland record](https://www.clevelandart.org/art/1996.4), object description, image alternative text and access statement checked 2026-12-29.
+- **Handling:** Cleveland permits copying, modification and distribution. Museum image linked only, individual photographer unconfirmed.
 
-Related aesthetics from the dictionary and candidate set:
-- Distinct from `warm-minimalism`, `quiet-luxury`, and `scandinavian-modern`: weathering, irregularity, incompletion, and humble impermanence are required.
+### Tea gatherings
 
-## Research Updates
+- **Work ID:** `willmann-tea`. Anna Willmann, Metropolitan Museum of Art, 2011.
+- **Inspected view:** `host-utensils` · Source text. [The Japanese Tea Ceremony](https://www.metmuseum.org/essays/the-japanese-tea-ceremony), opening account and sixteenth-century shift, reopened 2026-12-29.
+- **Handling:** Link only. No comparative illustrations counted.
 
-Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+### Patina
 
-### Parent research excerpt
+- **Work ID:** `parkes-loughnane`. Graham Parkes and Adam Loughnane, Stanford Encyclopedia of Philosophy.
+- **Inspected view:** `sabi-meanings` · Source text. [Japanese Aesthetics](https://plato.stanford.edu/entries/japanese-aesthetics/), section 5 on *sabi*, read 2026-12-29.
+- **Handling:** Link only.
 
-## wabi-sabi-slow-living — Wabi-Sabi / Slow Living
+### Domestic care
 
-Evidence count
-- 4 core sources
-- 6 concrete tea-ceremony / ceramic evidence clusters from the Met page (Raku, Shino, Oribe, Shigaraki, Bizen, rustic tea utensils) plus Britannica/Sen no Rikyū framing
+- **Work ID:** `musubi-care`. Team MUSUBI, 2026-05-28.
+- **Inspected view:** `care-advice` · Source text. [What Is Wabi-Sabi?](https://musubikiln.com/blogs/journal/about-japanese-wabi-sabi-aesthetic), introduction and lacquerware section, reopened 2026-12-29.
+- **Handling:** Link only. Commercial context, no product images counted.
 
-### Source bibliography / URLs
-Primary / institutional
-1. The Metropolitan Museum of Art, "The Japanese Tea Ceremony" — https://www.metmuseum.org/essays/the-japanese-tea-ceremony
-2. Encyclopaedia Britannica, "Sen Rikyū" — https://www.britannica.com/biography/Sen-Rikyu
-3. Encyclopaedia Britannica, "wabi-sabi" — https://www.britannica.com/topic/wabi-sabi
-Secondary / commercial but useful for contemporary lifestyle translation
-4. Musubi Kiln, "About Japanese Wabi Sabi Aesthetic" — https://musubikiln.com/blogs/journal/about-japanese-wabi-sabi-aesthetic
+### Claims
 
-### Visual evidence summary
-- The Met explains wabi through tea culture: beauty found in rustic Korean and Japanese vessels, unrefined or imperfect forms, natural ash glazes, asymmetry, rough clay surfaces, and connoisseurial appreciation of humble objects. (Met)
-- The Met’s examples of Shigaraki, Bizen, Raku, Shino, and Oribe establish the tactile vocabulary: fiery orange clay, speckled feldspar bumps, deep reddish-brown surfaces, hand-molded bowls, and kiln-produced unpredictability. (Met)
-- Britannica’s Sen Rikyū article grounds the historical pivot: deliberate simplicity, appreciation of the old and faded, smaller and more secluded tea houses, rustic tea bowls, and wabi/sabi as formal ideals rather than just mood words. (Britannica, Sen Rikyū)
-- Musubi is not a primary authority, but it is useful for contemporary translation into everyday objects, care, patina, and the way modern lifestyle discourse turns wabi-sabi into a domestic ethic. Use cautiously and label it contemporary interpretation. (Musubi Kiln)
-
-### Seven-dimension synthesis
-Palette
-- Canonical: clay white, ash gray, soot black, moss/lichen green, weathered brown, muted earth red, and the subdued off-whites of paper, plaster, and linen. (Met; Britannica, Sen Rikyū)
-- Common: soft plant greens, tea green, pale wood, smoke, and stone.
-- Variant: warmer beige/greige wellness palettes in contemporary "slow living" adaptations; these are adjacent, not the historical core. (Musubi Kiln as contemporary reading)
-
-Type
-- Canonical translation for digital work: restrained serif or humanist sans with low contrast in hierarchy, modest scale shifts, and plenty of breathing room. The historical system is object/space/ritual driven rather than typographic, so typography should communicate quietness, age, and non-showiness rather than literal Japanese stylization. (Met; Britannica)
-- Avoid brush-font cliché, Zen quote aesthetics, or fake shodō pastiche.
-
-Texture
-- Canonical: unglazed or irregular stoneware, natural ash glaze, rough clay, patina, worn wood, bamboo, handmade paper, and visible repair or aging. (Met; Britannica, wabi-sabi; Musubi Kiln)
-- Common: matte textiles, linen, softened edges, weathering, and subtle stain/age traces.
-- Texture should feel touched by time rather than distressed for effect.
-
-Shape
-- Canonical: asymmetrical bowls, slightly off-center vessels, modest hut-like enclosure, low tables, natural-edge objects, and forms shaped by hand or kiln contingency. (Met; Britannica, Sen Rikyū)
-- Common: rounded but irregular silhouettes, small openings, compressed proportions, and humble utilitarian geometry.
-- Avoid perfect circles, luxury polish, or overdesigned sculptural drama.
-
-Motion
-- Canonical digital motion: minimal, slow, almost imperceptible. Good cues are steam drift, breathing fades, and gentle reveal-by-presence. This is synthesis from chanoyu ritual and the emphasis on contemplation. (Met; Britannica)
-- Avoid delight animations or high-friction transitions.
-
-Spatial
-- Canonical: secluded, sparse, intimate, and deliberately scaled down; Britannica notes Sen Rikyū’s move toward smaller tea spaces, while the Met emphasizes withdrawal from the mundane world in a hut-like room. (Britannica, Sen Rikyū; Met)
-- Common: negative space that feels contemplative rather than luxury-empty; placement matters more than quantity.
-- Variant: modern slow-living interiors may enlarge the scale, but if too airy/polished they drift into Scandinavian or warm minimalism instead. (Musubi Kiln; compare repo warm-minimalism/scandinavian-modern entries)
-
-Cultural markers
-- Canonical: chanoyu, rustic tea bowls, natural imperfection, weathering, age, connoisseurship of humble objects, and the ideals of wabi and sabi. (Met; Britannica)
-- Contemporary adjacent markers: slow routines, care for objects over time, repair, handmade domesticity, anti-perfection stance. (Musubi Kiln)
-
-### Related-aesthetic boundaries
-- Vs. warm minimalism / quiet luxury: warm minimalism is polished, aspirational, and editorial; wabi-sabi accepts weathering, irregularity, and incompletion. The repo’s warm-minimalism entry even notes wabi-sabi as a related but less polished system. (rep
-
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `fit` · Observed | In `jar-mouth` a pale disk sits within a thick wavering rim between two small lugs. Horizontal ridges cross the change in color. | High for visible edges. Color is an estimate. The photograph leaves the firing sequence and the lid’s seal unknown. |
+| `marks` · Observed | In `fuji-line` a light outline rises from a cluster of dots to a flattened peak on glossy black. In `joseon-rim` two thin lines descend from the lip and branch across the ridges. | High for shape and position. Appearance alone cannot identify gold or a treatment. |
+| `vessels` · Documented | Chicago identifies the jar in `jar-credit` and names Fuji in `fuji-credit`. Cleveland’s image description in `joseon-credit` identifies mended fractures. Its curator discusses everyday Korean bowls later prized for tea in Japan. | Strong for the names. The account concerns a type of bowl. This example’s kiln, itinerary and repair materials remain open. |
+| `tea-context` · Documented | In `host-utensils` Willmann describes hosts selecting utensils and tea masters including Sen no Rikyū valuing rustic Korean and Japanese vessels alongside Chinese treasures. In `sabi-meanings` Parkes and Loughnane discuss solitude and patina. | Strong for these readings. They leave the date of the compound term open. |
+| `modern-reading` · Documented | In `care-advice` the retailer discusses changes in lacquerware through repeated use and care. | Strong for this commercial reading alone. Its advice concerns a different material. |
+| `variation` · Inferred | The rim and lid in `jar-mouth` let the eye follow an irregular surface around a useful opening. Compare `fuji-line` and `joseon-rim` before reading an irregular line as wear. | Moderate across this comparison. A slow living interpretation extends the concern with care into the home. The photographs establish neither compulsory damage nor ritual timing. |
 
 ## Direct media audit — 2026-11-12
 
@@ -300,3 +255,113 @@ Japanese, 1883-1959. [Provenance](https://www.artic.edu/artworks/39094); [inspec
 
 Tsujimura Shiro
 Japanese, born 1947. [Provenance](https://www.artic.edu/artworks/193232); [inspected media](https://www.artic.edu/iiif/2/0312c3f3-f593-3516-038a-4a959bb3ff3a/full/1686,/0/default.jpg). Accessed 2026-11-12; 843 × 822. Directly observed: Tsujimura water jar has a thick uneven lip and two small side lugs. Orange clay and gray-green ash-like glaze divide its granular surface, with isolated light inclusions and an inset low lid. Coherent joins and slight asymmetry preserve the sense of a usable object. Static object photograph establishes neither typography nor motion timing. Rights/handling: Image copyright retained by artist/institution; linked analytical viewing only. No download or production reuse..
+
+## Research History
+
+The 2026-07-08 brief and its excerpt below predate direct inspection. The excerpt ends mid-word in the original. See the [correction](#research-updates).
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Clay white, ash gray, soot black, moss, lichen, weathered brown, muted earth red, paper off-white, pale wood, and stone. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
+| Type | Restrained serif or humanist sans, modest hierarchy, quiet scale shifts, and no brush-font or fake Zen calligraphy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
+| Texture | Unglazed stoneware, ash glaze, rough clay, patina, worn wood, bamboo, handmade paper, linen, visible repair, and stains. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
+| Shape | Asymmetrical bowls, off-center vessels, low tables, natural-edge objects, handmade irregular silhouettes, and humble geometry. | Repeated UI modules echoing the source object model | Softened modern component variants |
+| Motion | Near-still fades, steam drift, breathing reveals, contemplative pauses, and reduced-motion-first interactions. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
+| Spatial | Secluded, sparse, intimate, contemplative negative space, careful placement, and quiet incompletion. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
+| Cultural markers | Chanoyu, Sen no Rikyū, wabi-cha, Raku/Shigaraki/Bizen bowls, impermanence, age, humility, care, and repair. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+
+## Image Descriptions
+
+1. [https://www.metmuseum.org/essays/the-japanese-tea-ceremony] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+2. [https://www.britannica.com/biography/Sen-Rikyu] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+3. [https://www.britannica.com/topic/wabi-sabi] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+4. [https://musubikiln.com/blogs/journal/about-japanese-wabi-sabi-aesthetic] — Source evidence for Wabi-Sabi / Slow Living: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+
+## Analysis
+
+Wabi-Sabi / Slow Living is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: imperfection + impermanence + humble materiality + contemplative spatial restraint. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+
+Do not flatten into beige wellness minimalism or fake Zen branding; keep tea culture, impermanence, humble materiality, and aging visible.
+
+Source-grounded implementation brief:
+
+### 14) `wabi-sabi-slow-living`
+- `knowledge/aesthetics/wabi-sabi-slow-living.md`
+  - Anchor historically in tea culture, Sen no Rikyū, rustic ceramics, impermanence, and humble beauty; place “slow living” in a later adjacent section. Source: `historical-cultural.md` / `wabi-sabi-slow-living`.
+- `skills/aesthetic-literacy/aesthetics/wabi-sabi-slow-living.md`
+  - Core dimensions: muted earth palette, rough clay/paper/wood/linen texture, asymmetrical humble forms, near-still motion, intimate contemplative space.
+  - Anti-pattern: luxury-beige spa minimalism or Japan-themed clichés.
+- Boundary guardrail
+  - Weathering and incompletion are essential; polished warm minimalism is not enough. Source: `historical-cultural.md` / `wabi-sabi-slow-living`.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+- Distinct from `warm-minimalism`, `quiet-luxury`, and `scandinavian-modern`: weathering, irregularity, incompletion, and humble impermanence are required.
+
+## Research Updates
+
+Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+
+- 2026-11-12: The [object study](#full-media-observations) retained 30 works and seven comparisons.
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). Four sources and six thematic clusters give no denominator of inspected works or trait counts. November did no frequency coding. Qualify July’s [weathering requirement](#connections) with WS37’s fitted parts. In [WS05](#fuji-bowl) the image and title support a motif but leave the application technique open. [WS31](#joseon-comparison) has a museum description of mending without a treatment record. The earlier slow fades remain design proposals.
+
+### Parent research excerpt
+
+## wabi-sabi-slow-living — Wabi-Sabi / Slow Living
+
+Evidence count
+- 4 core sources
+- 6 concrete tea-ceremony / ceramic evidence clusters from the Met page (Raku, Shino, Oribe, Shigaraki, Bizen, rustic tea utensils) plus Britannica/Sen no Rikyū framing
+
+### Source bibliography / URLs
+Primary / institutional
+1. The Metropolitan Museum of Art, "The Japanese Tea Ceremony" — https://www.metmuseum.org/essays/the-japanese-tea-ceremony
+2. Encyclopaedia Britannica, "Sen Rikyū" — https://www.britannica.com/biography/Sen-Rikyu
+3. Encyclopaedia Britannica, "wabi-sabi" — https://www.britannica.com/topic/wabi-sabi
+Secondary / commercial but useful for contemporary lifestyle translation
+4. Musubi Kiln, "About Japanese Wabi Sabi Aesthetic" — https://musubikiln.com/blogs/journal/about-japanese-wabi-sabi-aesthetic
+
+### Visual evidence summary
+- The Met explains wabi through tea culture: beauty found in rustic Korean and Japanese vessels, unrefined or imperfect forms, natural ash glazes, asymmetry, rough clay surfaces, and connoisseurial appreciation of humble objects. (Met)
+- The Met’s examples of Shigaraki, Bizen, Raku, Shino, and Oribe establish the tactile vocabulary: fiery orange clay, speckled feldspar bumps, deep reddish-brown surfaces, hand-molded bowls, and kiln-produced unpredictability. (Met)
+- Britannica’s Sen Rikyū article grounds the historical pivot: deliberate simplicity, appreciation of the old and faded, smaller and more secluded tea houses, rustic tea bowls, and wabi/sabi as formal ideals rather than just mood words. (Britannica, Sen Rikyū)
+- Musubi is not a primary authority, but it is useful for contemporary translation into everyday objects, care, patina, and the way modern lifestyle discourse turns wabi-sabi into a domestic ethic. Use cautiously and label it contemporary interpretation. (Musubi Kiln)
+
+### Seven-dimension synthesis
+Palette
+- Canonical: clay white, ash gray, soot black, moss/lichen green, weathered brown, muted earth red, and the subdued off-whites of paper, plaster, and linen. (Met; Britannica, Sen Rikyū)
+- Common: soft plant greens, tea green, pale wood, smoke, and stone.
+- Variant: warmer beige/greige wellness palettes in contemporary "slow living" adaptations; these are adjacent, not the historical core. (Musubi Kiln as contemporary reading)
+
+Type
+- Canonical translation for digital work: restrained serif or humanist sans with low contrast in hierarchy, modest scale shifts, and plenty of breathing room. The historical system is object/space/ritual driven rather than typographic, so typography should communicate quietness, age, and non-showiness rather than literal Japanese stylization. (Met; Britannica)
+- Avoid brush-font cliché, Zen quote aesthetics, or fake shodō pastiche.
+
+Texture
+- Canonical: unglazed or irregular stoneware, natural ash glaze, rough clay, patina, worn wood, bamboo, handmade paper, and visible repair or aging. (Met; Britannica, wabi-sabi; Musubi Kiln)
+- Common: matte textiles, linen, softened edges, weathering, and subtle stain/age traces.
+- Texture should feel touched by time rather than distressed for effect.
+
+Shape
+- Canonical: asymmetrical bowls, slightly off-center vessels, modest hut-like enclosure, low tables, natural-edge objects, and forms shaped by hand or kiln contingency. (Met; Britannica, Sen Rikyū)
+- Common: rounded but irregular silhouettes, small openings, compressed proportions, and humble utilitarian geometry.
+- Avoid perfect circles, luxury polish, or overdesigned sculptural drama.
+
+Motion
+- Canonical digital motion: minimal, slow, almost imperceptible. Good cues are steam drift, breathing fades, and gentle reveal-by-presence. This is synthesis from chanoyu ritual and the emphasis on contemplation. (Met; Britannica)
+- Avoid delight animations or high-friction transitions.
+
+Spatial
+- Canonical: secluded, sparse, intimate, and deliberately scaled down; Britannica notes Sen Rikyū’s move toward smaller tea spaces, while the Met emphasizes withdrawal from the mundane world in a hut-like room. (Britannica, Sen Rikyū; Met)
+- Common: negative space that feels contemplative rather than luxury-empty; placement matters more than quantity.
+- Variant: modern slow-living interiors may enlarge the scale, but if too airy/polished they drift into Scandinavian or warm minimalism instead. (Musubi Kiln; compare repo warm-minimalism/scandinavian-modern entries)
+
+Cultural markers
+- Canonical: chanoyu, rustic tea bowls, natural imperfection, weathering, age, connoisseurship of humble objects, and the ideals of wabi and sabi. (Met; Britannica)
+- Contemporary adjacent markers: slow routines, care for objects over time, repair, handmade domesticity, anti-perfection stance. (Musubi Kiln)
+
+### Related-aesthetic boundaries
+- Vs. warm minimalism / quiet luxury: warm minimalism is polished, aspirational, and editorial; wabi-sabi accepts weathering, irregularity, and incompletion. The repo’s warm-minimalism entry even notes wabi-sabi as a related but less polished system. (rep
