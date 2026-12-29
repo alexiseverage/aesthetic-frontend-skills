@@ -1,0 +1,34 @@
+## Evidence — choosing the direction
+
+The installed Aesthetic Literacy index resolves **Flash animation portal aesthetic** to **Flash Portal Vernacular** (`flash-portal-vernacular`).
+
+| Dimension | Flash Portal Vernacular | Early Video-Sharing Channels (`early-video-sharing-channels`) |
+|---|---|---|
+| Palette | Blue/navy or industrial contrasts | Creator-selected colors |
+| Type | Compact sans, bold condensed headings | Expressive masthead, utility text |
+| Texture | Bevels, gradients, inset wells | Personalized surrounds, glossy controls |
+| Shape | Framed stages, tabs, rank rows | Thin-bordered modules, landscape player |
+| Motion | User-triggered stage transitions | Playback within largely static chrome |
+| Space | Community rankings surround a work | Profile and upload library surround media |
+| Culture | Submissions, judging, awards | Self-expression, subscriptions, favorites |
+
+Choose **Flash Portal Vernacular** for festival participation. Miniclip’s friendlier blue rounded modules support the requested emphasis within that direction. The essential relationship is community judging around an identifiable creator’s playable work.
+
+## Proposal — developer handoff
+
+**Intent:** Nostalgic quotation. All values and responsive behaviors below are contemporary proposals.
+
+**Tokens:** Background `#DCEEFF`, surface `#FFFFFF`, ink `#102B46`, muted `#405B73`, primary `#075BA5`, secondary `#123E70`, accent `#FFD45C`. Arial/sans-serif 16/24px, regular body, bold controls. Arial Narrow/sans-serif 700, 28/32px headings. Normal tracking, sentence case. Radii 4/8/12px. Spacing 4/8/12/16/24/32px. Inset highlights, 2px navy seams, 100–180ms ease-out presses.
+
+**Find and orient:** Use a live-text festival masthead, raised category tabs, ranked submission rows and underlined links. Persistently label search “Title or creator.” Show separate selectable records:
+
+- **North Wind Over The Salt Flats — Iris**
+- **North Wind Over The Salt Flats — Leo**
+
+Give each a unique ID and URL. Repeat title and creator above the framed stage. Mark the active row with an inset border and “Selected,” plus a breadcrumb back to Shorts.
+
+**Preview and vote:** Provide beveled Play, Pause and Restart controls, actual progress and a text description. Save the vote against the submission ID locally. Announce “Vote saved on this device — Iris.” Avoid fabricated totals and autoplay.
+
+**Responsive checks:** Desktop pairs rankings with stage. Phone stacks the selected work and voting above secondary rankings. Wrap titles, retain 44px targets, visible focus and text-labelled icons. Test without images, verify contrast and disable decorative motion under reduced motion. Dark mode remains unspecified.
+
+No files edited.

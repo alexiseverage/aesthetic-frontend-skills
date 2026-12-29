@@ -1,0 +1,34 @@
+## Evidence from the installed catalog
+
+**Flash Portal Vernacular** (`flash-portal-vernacular`) matches the alias “Flash animation portal aesthetic.” Its defining relationship is community judging around a bounded, playable work. Compact sans-serif navigation, bold headings, beveled controls, ranked rows, creator credits and user-triggered playback establish that relationship. Miniclip documents a friendly blue, rounded treatment within this direction.
+
+**Early Video-Sharing Channels** (`early-video-sharing-channels`) centers the creator’s personalized space. Author-selected colors, patterned backgrounds, expressive mastheads, square modules, underlined metadata and landscape playback organize profiles, uploads and subscriptions. Motion belongs primarily to the video.
+
+The distinction is **judging a submission versus browsing someone’s channel**. The festival fits Flash Portal Vernacular.
+
+## Proposed developer handoff
+
+**Direction:** Friendly blue Flash Portal Vernacular, using nostalgic quotation. The following values and responsive behaviors are contemporary proposals.
+
+| Token | Proposed value |
+|---|---|
+| Background / panel | `#103D70` / `#F0F7FF` |
+| Ink / muted | `#102B46` / `#405976` |
+| Primary / secondary / accent | `#0757A5` / `#83CFFF` / `#FFD45C` |
+| Headings | Arial Narrow, sans-serif, 700, 32/36px |
+| Body / controls | Arial, sans-serif, 16/24px, 400/700 |
+| Construction | 8px rounded panels, 4px buttons, 2px beveled borders |
+| Spacing / motion | 4/8/12/16/24/32px, 120ms ease-out presses |
+
+### Navigation and identity
+
+- **Masthead:** Student Festival → Animation → Ranked Shorts. Mark the current destination with text, a raised tab and `aria-current`.
+- **Desktop:** Place compact ranked submissions beside an inset stage. Underline each complete destination link, including **North Wind Over The Salt Flats — Iris** and **North Wind Over The Salt Flats — Leo**. Give each submission a unique URL and ID.
+- **Phone:** Wrap the selected title and creator together above the stage. Stack playback, voting and rankings below. Preserve 44px targets.
+- **State:** Repeat Iris’s credit on the stage and vote panel. Mark the active row “Now previewing.” Provide Play, Pause, Restart and actual progress. Save votes by submission ID and announce “Your vote for Iris is saved on this device.”
+
+### Acceptance checks
+
+Disable images. Navigation, rankings, credits, selected work and vote state must remain identifiable through HTML text, borders and control geometry. Avoid fabricated scores and autoplay. Check contrast and keyboard focus, honor reduced motion and keep errors inline. No automatic dark theme is specified.
+
+No files edited.

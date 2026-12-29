@@ -1,0 +1,48 @@
+## Evidence and direction
+
+The installed index resolves **psychonaut archive web** to **Psychonaut Vault Web** (`psychonaut-vault-web`). Pale indexes are a documented emphasis within that entry, without a separate variant slug.
+
+| Psychonaut Vault Web | Psychedelic (`psychedelic`) |
+|---|---|
+| Volunteer-maintained reference networks, 1990s–2000s | Counterculture poster tradition, 1966–1972 |
+| Pale indexes, ordinary type, ruled rectangles, attributed documents | Optical color tension, sculptural lettering, organic contours, layered inks |
+| Dense subject navigation and quiet reading areas framed by exploratory ornament | Immersive compositions where lettering becomes imagery |
+
+Both support stillness. The decisive distinction is whether visitors explore an attributed collection or experience a sensory composition.
+
+## Proposed developer handoff
+
+**Direction:** Psychonaut Vault Web, pale index emphasis, nostalgic quotation. Preserve the collective’s earnest curiosity.
+
+### Tokens
+
+| Role | Proposed value |
+|---|---|
+| Background / surface | `#FFF8DA` / `#FFFFFF` |
+| Text / metadata | `#251D35` / `#554961` |
+| Links / secondary / accent | `#183E91` / `#633C79` / `#794719` |
+| Headings / reading | Georgia, serif, 700 24px/1.2 and 400 16px/1.55 |
+| Navigation / metadata | Arial, sans-serif, 400 16px/1.4 |
+| Tracking / case | Normal, sentence case |
+| Radii / spacing | 0/3/10px, 4/8/12/16/24/36px |
+| Motion / texture | 0ms linear, flat opaque surfaces |
+
+### Navigation and reading
+
+**Desktop:** Place a dense, underlined subject index beside a 68ch reading column. Frame the live-text masthead with nested CSS contours and star punctuation. Use thin purple rules, a collective credit and update date. Avoid neon poster treatments and distorted labels.
+
+**Visitor journey:** Choose **Sky → 2018**. Display both matching records separately, each with its author and year inside the accessible link. Give each a unique local ID.
+
+> **Northern Lights After Midnight**
+> Noor · 2018 · Sky
+> ▸ Show field notes
+
+Repeat that identity above the opened journal. Expand notes inline using native `<details>`. Mark the current record with `aria-current`, a border and visible “Current” text. Retain breadcrumbs and a **Back to Sky** link.
+
+**Phone:** Stack index and document. Wrap each title with its byline and date, preserve location above the notes, and provide 44px targets and 3px focus outlines. Keep all navigation and content in offline HTML.
+
+### Flags
+
+Proposed foreground colors exceed AA contrast against cream. No dark mode or motion dependency. Verify keyboard navigation and image-disabled layouts before release.
+
+The permitted skill files contain no matching journal text, so Noor’s actual notes remain unverified. No files were edited.

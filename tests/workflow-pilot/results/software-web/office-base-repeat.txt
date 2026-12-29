@@ -1,0 +1,38 @@
+## Evidence from the installed catalog
+
+**Cubicle-Era Groupware** (`cubicle-era-groupware`) is the canonical match for classic office groupware. Its defining features are compact command rails, folder hierarchies, structured records, inset fields and explicit workflow status. Mail interfaces demonstrate the tree/list/preview arrangement.
+
+**AOL Channel Desktop** (`aol-channel-desktop`) organizes a persistent subscriber shell around distinct destinations. Keyword lookup, channel-specific typography and materials, directory controls and separate connection/mail status establish its identity.
+
+Both use compact native labels, rectangular windows and beveled controls. Their essential difference is what visitors navigate. Groupware organizes actionable records. AOL organizes service destinations. Neither entry establishes historical mobile layouts or exact animation timings.
+
+## Proposed developer handoff
+
+Choose **Cubicle-Era Groupware with a mail preview emphasis**, using **nostalgic quotation** for the offline loan register.
+
+### Visual tokens
+
+| Property | Proposed value |
+|---|---|
+| Surround / reading surface | `#C7C8C3` / `#FFFFF8` |
+| Text / muted | `#1B2228` / `#46515A` |
+| Active / secondary / highlight | `#133F73` / `#407A7E` / `#FFF2B1` |
+| Typography | Arial, system-ui, sans-serif, 14/20px regular, bold labels, tabular dates |
+| Construction | 1–2px raised/inset edges, square controls, 2px panels |
+| Spacing / motion | 4px increments, immediate state changes |
+
+### Navigation and return workflow
+
+**Desktop:** Place a labeled command rail above a folder tree, record list and reading pane. Maintain a bottom status strip. Show **Loans › Pending › Item 72** in live text.
+
+1. Search `PortableTheatreLightingController`. Show both matching kits with separate item numbers, statuses and due dates.
+2. Select **72 · Pending**. Mark its row with a border and selection text. Repeat its identifier, full name and stored due date in the preview.
+3. Choose **Record return**. Persist the change locally by item ID, update folder counts and announce **Item 72 returned · Saved locally**. Retain the selected preview under Returned.
+
+**Phone:** Present the list followed by the selected preview, with a persistent location heading and **Back to Pending** before return. Wrap long names using `overflow-wrap: anywhere`, retain 16px inputs and 44px touch targets.
+
+### Flags
+
+Use semantic text, labeled controls, visible focus and announced errors. Avoid image-dependent navigation, decorative desktop photographs and color-only selection. Verify state contrast and offline persistence after reload. No dark variant is specified.
+
+The actual due date was unavailable. No files or loan records were changed.

@@ -1,0 +1,30 @@
+## Evidence — two vintage desktop directions
+
+The project’s Aesthetic Literacy index maps **classic office groupware** to **Cubicle-Era Groupware** (`cubicle-era-groupware`). Mail preview is a documented emphasis within that entry.
+
+| Direction | Recognizable even without pictures |
+|---|---|
+| **Cubicle-Era Groupware** | Compact system typography, gray command rails, inset white fields, blue selection, folder trees, aligned records, preview panes and explicit workflow status. Visitors locate a record through its hierarchy and identifying fields. |
+| **AOL Channel Desktop** (`aol-channel-desktop`) | Persistent service controls, keyword lookup, individually styled channel headings and layouts, separate mail and connection status. Visitors locate destinations through the directory or keyword field and recognize the current channel by its heading. |
+
+Both use beveled desktop controls. Groupware better supports distinguishing duplicate records and completing a transaction. Historical motion timings and phone layouts are unverified.
+
+## Proposal — offline tool loan register
+
+**Direction:** Cubicle-Era Groupware, mail preview emphasis, nostalgic quotation.
+
+**Visual specification:** Gray surround `#C7C8C3`, paper `#FFFFF8`, ink `#1B2228`, muted text `#46515A`, navy selection `#133F73`, secondary `#407A7E`, highlight `#FFF2B1`. Use Arial, system-ui, sans-serif at 14/20px, bold labels, tabular dates, 4px spacing increments, square controls, 1–2px bevels and immediate state changes.
+
+**Desktop:** Place a command rail above a folder tree, loan list and reading pane. Show **Tool loans → Pending** with a bordered active folder. Give each row separate Item ID, Name, Due and Status columns.
+
+**Return flow:**
+
+1. Filter by item ID **72**, distinguishing the identically named kits.
+2. Repeat **Item 72 · Pending** and `PortableTheatreLightingController` in the preview. Display its stored due date beside a persistent label.
+3. Offer **Record return — Item 72**. Persist the change locally by ID, move it to Returned and announce **Item 72 returned · Saved locally**. Preserve the other kit unchanged.
+
+**Phone:** Stack folder path, results and selected preview. Wrap long names, retain identifiers and status, provide a labelled back link, 44px targets and 16px inputs.
+
+**Flags:** Use live text, visible focus and bordered selection throughout. Avoid decorative screenshots and icon-only commands. Verify contrast and offline persistence. No dark variant proposed.
+
+No register data was inspected, due date established or return recorded. No files were edited.
