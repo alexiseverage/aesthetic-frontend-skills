@@ -1,0 +1,29 @@
+## Direction and historic evidence
+
+**Minicomputer Switch Consoles** suits the memory activity. Historic consoles used binary switch registers, separate transfer commands and indicator lamps. Four groups of three bits represent a twelve-bit word in octal.
+
+**Analog Computer Patchboards** suits signal rerouting. Historic patchboards used fixed, named sockets and physical leads to establish circuits. Moving a plug changes the signal path.
+
+## Proposed component handoff
+
+**Mode — Contemporary revival.** Both activities are fictional simulations. The following layouts, keyboard mappings and command behavior are proposals.
+
+At 360px, stack two six-bit banks, preserving octal triplets. Align numbered paddles beneath round inset address and data lamps. Keep all three octal readouts visible above separate command buttons.
+
+### Keyboard walkthrough
+
+Tab enters the switch bank. Arrow keys move focus, Space toggles a paddle, and Tab reaches commands. Enter activates them. Shift+Tab returns to the bank.
+
+| Action | Visible result |
+|---|---|
+| Start | All paddles down. Switches `0000`. Address and data blank. |
+| Raise bit 7 | Switches `0200`. |
+| Activate Load Address | Address lamps show `0200`. Paddles hold. |
+| Raise bit 9 | Switches `1200`. Address remains `0200`. |
+| Activate Deposit | Data lamps show `1200`. “Saved at 0200.” |
+| Raise bit 0 | Switches `1201`. Data remains `1200`. |
+| Activate Examine | “Read 0200 → 1200.” Switches remain `1201`. No write. |
+
+Keep focus outlines independent of paddle position. Avoid decorative blinking and cables.
+
+For rerouting, move the visible lead between fixed inputs, update the textual route and keep monitoring separate.
