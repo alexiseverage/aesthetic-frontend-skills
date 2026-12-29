@@ -33,11 +33,11 @@ Use it for robot companions, mascot assistants, elder-care or family-care interf
 
 **Shape**: Readable face zone, domestic scale, animal or mascot anatomy, rounded body volumes, expressive eyes or display panels, and limb/tail/head forms tied to relationship cues.
 
-**Motion**: Gaze-follow, name response, nuzzle, tail/head movement, charging rituals, breathing/idling states, and gentle acknowledgement. Motion is social feedback, not mere animation.
+**Motion**: What did the visitor invite? Yukai’s Qoobo guide shows a tail wave after a stroke and a wag at idle. Movement alone can’t confirm a choice. Sony’s aibo guide lists “Stop” to interrupt a trick. Neither example sets a browser timing. A glance, nuzzle or turn toward a charging dock can also acknowledge a request.
 
 **Spatial**: Sofa, desk, bedroom, care facility, clinic, family room, charging dock, and close-range domestic contexts. Interfaces should feel safe near people.
 
-**Cultural markers**: Loneliness relief, family bonding, named robot pets, memory rituals, companion routines, emotional support, care check-ins, and trust through stylization.
+**Cultural markers**: Named robot pets, shared family routines, memory rituals, care check-ins and greetings by name.
 
 ## Non-Negotiables
 
@@ -45,14 +45,14 @@ Use it for robot companions, mascot assistants, elder-care or family-care interf
 
 - A persistent companion or pet-like relationship role.
 - Domestic scale and approachable body/face grammar.
-- Soft material or social-motion cues that reduce threat.
+- Soft materials or a recognizable social gesture.
 - Clear boundary-setting so care does not become deception.
 
 ## Connotation
 
 **Mode:** contemporary social-robotics companion mode.
 
-It suggests trust, comfort, care, and domestic companionship. Stylization is a safety feature: it keeps the object distinct from an uncanny android while preserving emotional readability.
+It suggests trust, comfort, care, and domestic companionship. A stylized face can signal attention without human realism. Neither trust nor a therapeutic effect follows from appearance.
 
 ## Related / Subsets
 
@@ -64,6 +64,10 @@ No canonical subsets are defined yet.
 ## Frontend / UI Guidance
 
 Use named states, care routines, conversational prompts, simple consent boundaries, charging/docking status, and gentle feedback loops. Keep critical settings explicit; never let mascot warmth hide privacy, safety, or autonomy controls.
+
+A blinking bunny on a bedtime switch reads as Cute-Tech. Give it a nightly ritual. When “Lights out” succeeds, immediately show “Moss · Night light off. Goodnight.” Keep the text and selected toggle button visible together. Use `aria-pressed="true"` on the selected button and `aria-pressed="false"` on the other.
+
+Then dip one ear toward the switch and return it to rest over a suggested 400 ms. Keep body, controls and status still. Switch back mid-dip to cancel the gesture and update both selection and text immediately. Keep both choices keyboard accessible. Skip the dip for reduced motion.
 
 ## CSS Translation
 

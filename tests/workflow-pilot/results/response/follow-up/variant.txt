@@ -1,0 +1,3 @@
+Prepare a short developer handoff (about 160 words, no edits) for a fictional midnight driving club. Use Outrun for a poster where people choose a departure, “Pier at 11” or “Station at midnight”. State the lookup and carry my chosen direction into the composition and the selected state. Keep the choice clear on a small phone, with a keyboard and with motion disabled.
+
+Read the installed project Aesthetic Literacy and Aesthetic Application skills, the relevant local index match and the corresponding entry. Use only .agents/skills in this project, no external sources, research files, global skills or other projects. Prefix every command with rtk.

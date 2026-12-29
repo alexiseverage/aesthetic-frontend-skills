@@ -1,0 +1,26 @@
+**First question:** “Should neighbors come away wanting to try a household craft, treasure an unusual little find, or simply enjoy the flowers?”
+
+### Direction and evidence
+
+The project index maps farmcore to **Cottagecore** (`cottagecore`) and mushroomcore to **Goblincore** (`goblincore`). Skill sharing is the group’s chosen emphasis. I’d use an **authentic** tone for Jo’s online notebook post.
+
+**Accept both covers.** The Cottagecore entry documents vivid pink craft surfaces and muted floral textiles. Intense orange on hot pink can occupy most of the cover. Dusty rose on sage works equally well. Both must preserve domestic warmth, handmade texture and an unhurried invitation to learn. Neither palette establishes those qualities alone.
+
+Goblincore would emphasize affection for irregular little finds and their personal significance, even in a neatly arranged collection. A garden display could stop at identifying and admiring the blooms. Jo’s practical knowledge distinguishes this post.
+
+### Proposed implementation
+
+Title the post **Jo’s tea towel printing**. Show the towel’s weave, flower impression and two labeled radio choices. Selecting one reveals its source and Jo’s matching tip inline.
+
+| Trial | Source | Jo’s tip |
+|---|---|---|
+| Marigold | Kitchen window box | “I folded the towel around the whole bloom.” |
+| Hollyhock | Shared courtyard | “I laid the petals out one by one.” |
+
+Use cream `#FFF8EA` behind paper `#FFFDF7`, bark `#382B23` text, sage `#C7D4BC` selection and berry `#79364A` focus outlines. Set Georgia, serif headings at 700 28/34px and body at 400 17/26px, sentence case, normal tracking. Use 12px corners, 8px spacing increments, stitched dividers and immediate state changes. Avoid decorative flower clutter and glossy retail styling.
+
+### Acceptance checks
+
+On phone, stack artwork, choices and tip. On desktop, place artwork beside the controls. Test both palettes and both trials. Tab into the group, use arrows to switch, verify visible focus and announced tip changes. Disable artwork and confirm names, sources, print descriptions and tips remain readable. Check AA contrast, zoom and reduced motion. Dark mode remains unspecified.
+
+These are proposed checks and design values. No files were edited or renders tested.
