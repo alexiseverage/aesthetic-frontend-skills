@@ -1,120 +1,84 @@
 #!/usr/bin/env python3
-"""Check the exact outstanding package escapes and the migrated research citations."""
+"""Check standalone skill links and verify public citations against their cited Git trees."""
 
 import argparse
-import csv
-import json
+import re
 import subprocess
-from collections import Counter
+from collections import defaultdict
 from pathlib import Path
+from urllib.parse import unquote
 
-from validate_links import LINK_RE, REPO_ROOT, markdown_anchors, should_check, target_error
+from validate_links import LINK_RE, REPO_ROOT, markdown_anchors, markdown_paths, should_check, target_error
 from validation_common import RESEARCH_EXEMPTIONS
 
-REVISION = "7dc483829105af89edf7b8d75594d5fafbb7439c"
-BLOB = f"https://github.com/alexiseverage/aesthetic-frontend-skills/blob/{REVISION}/"
-INVENTORY = REPO_ROOT / "docs/citations"
-
-
-def references(skill):
-    manifest = json.loads((skill / "references/aesthetic-manifest.json").read_text())
-    for entry in manifest["entries"]:
-        slug = entry["slug"]
-        if slug in RESEARCH_EXEMPTIONS:
-            continue
-        path = skill / "aesthetics" / f"{slug}.md"
-        for match in LINK_RE.finditer(path.read_text()):
-            target = match[2]
-            if target.startswith(BLOB) or (should_check(target) and target_error(path, target, skill)):
-                yield entry["family"], slug, target
-
-
-def pinned(released):
-    target = released.removeprefix("../../../")
-    # The released links named a missing heading in these two dated research profiles.
-    if target in {
-        "knowledge/aesthetics/arts-and-crafts.md#research-updates--2026-11-12",
-        "knowledge/aesthetics/vienna-secession.md#research-updates--2026-11-12",
-    }:
-        target = target.partition("#")[0] + "#direct-visual-research--2026-11-12"
-    return BLOB + target
-
-
-def expected(inventory):
-    for path in sorted(inventory.glob("*.tsv")):
-        with path.open() as rows:
-            for row in csv.DictReader(rows, delimiter="\t"):
-                slug, released = row["entry"], row["released"]
-                if slug in RESEARCH_EXEMPTIONS:
-                    continue
-                target = {"pending": released, "pinned": pinned(released)}[row["status"]]
-                yield path.stem, slug, target
+BLOB = "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/"
 
 
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=REPO_ROOT, text=True)
 
 
-def destination_errors(references):
-    """Check the public commit, even if the checkout has newer research."""
-    citations = [target.removeprefix(BLOB) for _, _, target in references if target.startswith(BLOB)]
-    paths = {target.partition("#")[0] for target in citations}
-    if not paths:
+def destination_errors(revision, citations):
+    """Check the cited commit, even if the checkout has newer research."""
+    if not re.fullmatch(r"[0-9a-f]{40}", revision):
+        yield f"expected a pinned revision: {BLOB}{revision}/{citations[0]}"
         return
-    files = set(git("ls-tree", "-r", "--name-only", REVISION, "--", *sorted(paths)).splitlines())
+    try:
+        files = set(git("ls-tree", "-r", "--name-only", revision).splitlines())
+    except subprocess.CalledProcessError:
+        yield f"cannot verify citations without commit {revision}. Fetch the cited revision first."
+        return
     for target in citations:
         path, _, fragment = target.partition("#")
         if path not in files:
-            yield f"missing research file at {REVISION}: {target}"
-        elif fragment and fragment not in markdown_anchors(git("show", f"{REVISION}:{path}")):
-            yield f"broken research anchor at {REVISION}: {target}"
+            yield f"missing research file at {revision}: {target}"
+        elif fragment and fragment not in markdown_anchors(git("show", f"{revision}:{path}")):
+            yield f"broken research anchor at {revision}: {target}"
 
 
-def validate(skill, inventory):
-    wanted, found = Counter(expected(inventory)), Counter(references(skill))
-    for reference in (found - wanted).elements():
-        print("unexpected:", *reference)
-    for reference in (wanted - found).elements():
-        print("missing:", *reference)
-    errors = list(destination_errors(found))
+def local_error(source, target, skill):
+    error = target_error(source, target, skill)
+    if error:
+        return error
+    path, _, fragment = target.partition("#")
+    destination = source.parent / unquote(path) if path else source
+    if fragment and destination.suffix == ".md" and unquote(fragment) not in markdown_anchors(destination.read_text()):
+        return f"broken local anchor in {source}: {target}"
+
+
+def validate(root):
+    errors = []
+    citations = defaultdict(list)
+    paths = [path for path in markdown_paths(root) if path.stem not in RESEARCH_EXEMPTIONS]
+    if not paths:
+        print(f"No markdown files found under {root}")
+        return False
+    single_skill = (root / "SKILL.md").is_file()
+    for path in paths:
+        skill = root if single_skill else root / path.relative_to(root).parts[0]
+        for match in LINK_RE.finditer(path.read_text()):
+            target = match[2]
+            if target.startswith(BLOB):
+                revision, _, destination = target.removeprefix(BLOB).partition("/")
+                citations[revision].append(destination)
+            elif should_check(target) or target.startswith("#"):
+                if error := local_error(path, target, skill):
+                    errors.append(error)
+
+    for revision, targets in citations.items():
+        errors.extend(destination_errors(revision, targets))
+        print(f"{len(targets)} citations at {revision}")
     for error in errors:
         print(error)
-    pending = [slug for _, slug, target in found.elements() if not target.startswith(BLOB)]
-    print(f"{len(pending)} pending in {len(set(pending))} entries, {found.total() - len(pending)} pinned")
-    return wanted == found and not errors
-
-
-def migrate(skill, inventory, families):
-    changes = [(family, slug, target) for family, slug, target in expected(inventory)
-               if family in families and not target.startswith(BLOB)]
-    errors = list(destination_errors((family, slug, pinned(target)) for family, slug, target in changes))
-    if errors:
-        raise SystemExit("\n".join(errors))
-    for family, slug, target in changes:
-        path = skill / "aesthetics" / f"{slug}.md"
-        data = path.read_bytes()
-        old = f"]({target})".encode()
-        if data.count(old) != 1:
-            raise SystemExit(f"Review ambiguous reference in {path}: {target}")
-        path.write_bytes(data.replace(old, f"]({pinned(target)})".encode()))
-        print(family, slug, target)
-    for family in families:
-        ledger = inventory / f"{family}.tsv"
-        ledger.write_text(ledger.read_text().replace("\tpending\n", "\tpinned\n"))
+    return not errors
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("skill", type=Path, nargs="?", default=REPO_ROOT / "skills/aesthetic-literacy")
-    parser.add_argument("--inventory", type=Path, default=INVENTORY)
-    parser.add_argument("--migrate", nargs="+", choices=sorted(p.stem for p in INVENTORY.glob("*.tsv")))
+    parser.add_argument("root", type=Path, nargs="?", default=REPO_ROOT / "skills",
+                        help="directory of installed skills or a single skill directory")
     args = parser.parse_args()
-    if not validate(args.skill, args.inventory):
-        return 1
-    if args.migrate:
-        migrate(args.skill, args.inventory, args.migrate)
-        return int(not validate(args.skill, args.inventory))
-    return 0
+    return int(not validate(args.root))
 
 
 if __name__ == "__main__":

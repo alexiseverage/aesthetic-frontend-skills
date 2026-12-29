@@ -12,6 +12,7 @@ validate:
 	python3 scripts/validate_trigger_evals.py
 	python3 scripts/validate_dictionary.py --schema-mode strict
 	python3 scripts/validate_links.py
+	python3 scripts/installed_citations.py
 
 audit:
 	python3 scripts/audit_aesthetic_schema.py --strict
