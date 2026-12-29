@@ -69,7 +69,7 @@ Buttons use the named geometry, a visible pressed/selected edge and readable lab
 
 Dividers should express a material join or meaningful section boundary. Underline textual links. Badges state real local quantities, edition/selection/status or dates. A modal is optional: use it only for necessary detail, with a named close control, focus return and Escape behavior; otherwise prefer inline disclosure. Alerts pair status text with an icon or border and an appropriate live region. Original icons follow the artifact's visual vocabulary and need accessible names when used alone.
 
-On desktop, retain the artifact's characteristic hierarchy and silhouette. On narrow screens, stack secondary planes after the primary task, reflow labels/fields and keep important ornament visible without shrinking the entire composition. Use at least 44px practical touch targets and 16px form text; long labels, validation and user-entered text must wrap. Prevent page-wide overflow and keep any essential table scroller labelled.
+Lay the J-card open with its edition code on the spine between cover and notes. On narrow screens, turn the spine into a horizontal heading over that edition’s tracks. Keep side and position beside each wrapped title. Reflow fields and retain the cover frame. Use at least 44px practical touch targets and 16px form text; long labels, validation and user-entered text must wrap. Prevent page-wide overflow and keep any essential table scroller labelled.
 
 ## CSS Translation
 
