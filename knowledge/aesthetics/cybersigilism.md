@@ -2,7 +2,8 @@
 slug: cybersigilism
 label: Cybersigilism
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 51
 evidence_level: standard
@@ -11,6 +12,64 @@ aliases: ["cyber sigilism", "post-human tattoo", "nu-tribal cyber tattoo"]
 ---
 
 # Cybersigilism
+
+## Current Synthesis — 2026-12-29
+
+In [Brandon Durbin’s post](#durbin) a black hook narrows to a point around a patch of skin. Find the same opening from another angle. It helps you follow the design around the arm. In [Rose’s post](#rose) the space between paired hooks reads as a heart. [0p4qu3’s collarbone pieces](#collarbones) need very little fill. Fine lines bend down toward each other at the center of the chest. Look for the way a taper shapes the space it leaves on the body.
+
+What that space means to a wearer is a separate question. [Aingelblood and Pradagoth](#accounts) give different accounts of the politics of the work. Scholar Kimberly Baltzer-Jaray challenges any reading of the 1990s “tribal” revival that sets aside cultural appropriation.
+
+Dazed supplies 42 of the [51 stills](#direct-media-audit). Tattoodo supplies nine. The photographs cannot identify someone’s community or establish the meaning of a particular mark.
+
+## Work and Claim Record (v1)
+
+Reopened three complete stills fitted to screen on 2026-12-29, plus the linked credits and interviews. File sizes below are in pixels. Work and view IDs follow the [November ledger](../media-audits/cybersigilism.json) with original case retained beside normalized view IDs.
+
+### Durbin
+
+- **Work ID:** `tattoodo-1899901`. [Tattoodo 1899901](https://www.tattoodo.com/tattoos/1899901) credits Brandon Durbin as uploader. Caption “D A R K N E S S”.
+- **Inspected view:** `cs-1899901` · Still. CS-1899901, [three angles of one arm](https://d1kq2dqeox7x40.cloudfront.net/images/posts/89c786a4-d6d0-414e-9bed-9f4cce99bb2b.jpg), 1080×1080.
+- **Handling:** Link only. Artist role beyond the upload, wearer credit, photographer and permissions unconfirmed.
+
+### Rose
+
+- **Work ID:** `tattoodo-1881693`. [Tattoodo 1881693](https://www.tattoodo.com/tattoos/1881693) credits Rose as uploader.
+- **Inspected view:** `cs-1881693` · Still. CS-1881693, [black paired hooks](https://d1kq2dqeox7x40.cloudfront.net/images/posts/46ed5d84-97ac-4677-aa78-6ace402e22db.jpg), 1440×1440.
+- **Handling:** Link only. No separate maker, wearer or camera credit verified. Permissions unknown.
+
+### Collarbones
+
+- **Work ID:** `dazed-1396079`. [Dazed](https://editors.dazeddigital.com/beauty/article/65676/1/tattoo-inspiration-7-cybersigilism-artists-follow-nu-tribal-giger-y2k-instagram), 26 February 2026, identifies Kyle, @0p4qu3, as the artist in this gallery.
+- **Inspected view:** `dz-1396079` · Still. DZ-1396079, [paired collarbone lines](https://images-prod.dazeddigital.com/1080/azure/dazed-prod/1390/6/1396079.jpg), 1080×810.
+- **Handling:** Link only. Photographer, wearer credit and reuse unconfirmed. Do not extend the gallery credit to adjacent tattoos.
+
+### Accounts
+
+- **Work ID:** `gq-interviews`. Alex Nino Gheciu, GQ, 3 December 2025.
+- **Inspected view:** `voices` · Source text. [Aingelblood’s opening recollection and Pradagoth’s Berlin account](https://www.gq.com/story/whats-a-cybersigilism-tattoo-and-why-are-you-seeing-them-everywhere).
+- **Handling:** Cite interviews only. No photo rights assumed.
+
+### Revival critique
+
+- **Work ID:** `george-interviews`. Cassidy George, 032c, 26 February 2025.
+- **Inspected view:** `critique` · Source text. [Kimberly Baltzer-Jaray on appropriation](https://www.032c.com/blogs/culture/cybersigilism-the-forever-trend), part II.
+- **Handling:** Cite interview only. No design or photograph reuse.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `wrap` · Observed | In `cs-1899901` the small round opening low on the right in the first panel appears nearer the center in the second. A fine curved strand crosses the adjoining gap. | High for the repeated feature. Count the triptych once. |
+| `opening` · Observed | In `cs-1881693` the inward spikes almost meet above and below a heart-shaped opening. | High for shape. Meaning unknown. |
+| `pair` · Observed | In `dz-1396079` narrow outlines track the collarbones. Several thin hooks drop from each cluster of small enclosed spaces. | High for visible placement. Technique unknown. |
+| `practice` · Documented | In `voices` Aingelblood recalls experiments in 2018, claims some naming credit and connects the work to bodily autonomy. Pradagoth stresses the visual appeal over politics. | Strong for individual positions. No precise coinage date or sole inventor established. |
+| `revival` · Documented | In `critique` Baltzer-Jaray sees continuity with “tribal” tattooing and points to the colonial history of Western borrowing. | Attributed interpretation. No specific lineage assigned to these three works. |
+| `placement` · Inferred | Reading gaps together with tapered ends connects dense `cs-1899901` and sparse `dz-1396079` across different parts of the body. | Moderate across these works. Their publication tags alone cannot settle the category. |
+| `frame` · Proposed | Draw a new frame around a selected object. Adapt the spacing in `dz-1396079` to its contour. | Keep the caption clear and test at small size. Leave personal designs and culturally specific symbols with their makers. |
+
+## Research History
+
+The 2026-11-12 study follows, then the July brief. The [dated corrections](#research-updates) explain which credits are secure.
 
 ## Dimension Synthesis
 
@@ -112,17 +171,15 @@ The proposed web translation is original ornament framed around a useful focal o
 - `nu-goth-pastel-goth`: overlapping fashion contexts do not make all alternative-fashion graphics Cybersigilism.
 - Meaning-bearing bindrunes and culturally specific tattoo systems require their own provenance and meaning; visual similarity is insufficient to treat them as generic marks.
 
-## Research Updates
-
 ### 2026-11-12 — Direct-media correction and expansion
 
 Supersedes the July profile's unsupported frequency percentages, mandatory chrome/type implications and asserted pulse/scan motion. Fifty-one qualifying unique still artifacts were individually inspected, with duplicate and boundary exclusions recorded. Current frontmatter reflects this auditable linked corpus. The earlier synthesis is retained below as historical research, including its limitations; its speculative animation recommendations are not current evidence.
 
 ### Historical profile — 2026-07-08
 
-# Cybersigilism
+## July Dimension Synthesis
 
-## Dimension Synthesis
+The [correction](#research-updates) withdraws these estimates.
 
 | Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
 |---|---|---|---|
@@ -134,11 +191,11 @@ Supersedes the July profile's unsupported frequency percentages, mandatory chrom
 | Spatial | Body-centric and contour-following: skin, garment panels, intimate surfaces, and mirrored anatomical placement. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
 | Cultural markers | Post-human beauty discourse, Y2K tribal revival, H.R. Giger, tattoo flash, occult sigils, nightlife scenes, and self-customization. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
 
-## Image Descriptions
+## July Image Descriptions
 
 1. Historical placeholder: the July pass did not provide inspectable media links. The current linked-media audit above supersedes that placeholder.
 
-## Analysis
+## July Analysis
 
 Cybersigilism is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: black linework + anatomy-hugging sigil geometry + post-human/biomechanical connotation + body-ornament logic. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
 
@@ -155,7 +212,7 @@ Source-grounded implementation brief:
 - Boundary guardrail
   - The body-ornament logic matters more than generic “future” signifiers. Source: `surreal-goth-cyber-ai.md` / `cybersigilism`.
 
-## Connections
+## July Connections
 
 Related aesthetics from the dictionary and candidate set:
 - Distinct from `cyberpunk` and `cybergoth`: Cybersigilism is monochrome anatomy-following tattoo/body ornament, not megacity neon or rave gear.
@@ -163,6 +220,7 @@ Related aesthetics from the dictionary and candidate set:
 ## Research Updates
 
 Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+- 2026-12-29: Withdraw the [July bands](#july-dimension-synthesis). The [placeholder](#july-image-descriptions) gave no named sample or trait counts. The [November audit](#direct-media-audit) supplies a separate count. Narrow [Durbin and Rose credits](#image-descriptions) to the verified uploaders. No photographic evidence establishes pulse or scan timing.
 
 ### Parent research excerpt
 

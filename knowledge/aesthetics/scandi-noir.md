@@ -2,7 +2,8 @@
 slug: scandi-noir
 label: Scandi Noir
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "2026-11-12 direct media audit; 29 qualifying unique artifacts; see audit below"
 image_count: 29
 evidence_level: standard
@@ -11,6 +12,56 @@ aliases: ["Nordic noir", "Nordic crime aesthetic", "Scandinavian noir"]
 ---
 
 # Scandi Noir
+
+## Current Synthesis — 2026-12-29
+
+A place can make an investigation harder even in daylight. In [Insomnia](#insomnia), the BFI describes how the midnight sun keeps a detective awake with his guilt. The still offers a different clue. A blue door blocks most of our view while leaving one eye visible. There is plenty of light on the door and very little information about the room.
+
+In [Trom](#trom), a journalist comes home to investigate a death among people who know each other. MHz Choice puts the two leads against green cliffs and sea under a bright orange-red title. Its trailer brings the coastline and a news page into the same investigation. Keep the cover lettering separate from the photography and the plot.
+
+MHz Choice supplies 27 of the [29 works](#direct-media-audit--2026-11-12). This is stronger evidence for how distributors sell Nordic crime stories than for how a whole episode looks or moves.
+
+## Work and Claim Record (v1)
+
+Reopened two complete stills fitted to screen and the text sources on 2026-12-29. Sizes give publisher renditions. The [November observations](#full-media-observations) supply the earlier trailer view. The distributor still links the trailer. Direct playback could not be verified again.
+
+### Insomnia
+
+- **Work ID:** `sn30`. SN30, Erik Skjoldbjærg, director, Norway, 1997.
+- **Inspected view:** `door` · Still. [BFI image](https://player.bfi.org.uk/sites/default/files/hero-images/insomnia_1.jpg), 1920×1080, left edge of door.
+- **Inspected view:** `sun` · Source text. [BFI Player](https://player.bfi.org.uk/subscription/film/watch-insomnia-1997-online), synopsis and director’s description.
+- **Handling:** Link only. BFI hosts the image. Separate still credit and clearance unknown.
+
+### Trom
+
+- **Work ID:** `sn17`. SN17, REinvent Studios per distributor, Danish-Faroese series. The SN33 cover is another view.
+- **Inspected view:** `sn33` · Still. [MHz Choice key art](https://mhzchoice.com/wp-content/uploads/2024/11/TTROMM-C-00000T-scaled.jpg), 2560×1440.
+- **Inspected view:** `sn17-trailer` · Playable. [Distributor trailer](https://www.youtube.com/watch?v=VCoDCjslBSo), muted playback on 2026-11-12 at 00:00–00:10 and 00:20–00:30, adaptive 640×360 to 1280×720.
+- **Inspected view:** `faroes` · Source text. [Emma W, MHz Choice, 9 December 2024](https://mhzchoice.com/trailer-nordic-noir-series-trom/), announcement and synopsis.
+- **Handling:** Link only to cover and trailer. Designer, photographer and individual reuse rights unverified.
+
+### Nordic Noir Production Values
+
+- **Work ID:** `production-values`. Anne Marit Waade and Pia Majbritt Jensen, 2013.
+- **Inspected view:** `export` · Source text. [Journal abstract](https://journals.aau.dk/index.php/ak/article/view/2830), *The Killing* and *The Bridge*.
+- **Handling:** Link and paraphrase only.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `screen` · Observed | In `door` the pale paneling and metal hook occupy the right side. A strip of face shows at the edge against a dark wall. | High for framing. Time of day unknown from this view. |
+| `light` · Documented | In `sun` the BFI links a cover-up and the midnight sun to the detective’s insomnia. It attributes the use of light as dramatic force to the director. | Strong for the stated reversal. No shot sequence inferred. |
+| `coast` · Observed | In `sn33` sloping green banks frame two figures. Red-orange capitals cross their clothes. | High for key art. No episode grade inferred. |
+| `reporting` · Observed · Timed | The November `sn17-trailer` record places a coastal view and a laptop news page at 00:00–00:10 and a phone profile in the 00:20–00:30 interval. | Moderate for recorded excerpts only. No new timing or episode rhythm claimed. |
+| `return` · Documented | In `faroes` a journalist’s inquiry into a local activist’s death conflicts with the police investigation. | Strong for the distributor’s synopsis. |
+| `branding` · Documented | In `export` the authors discuss light and location as creative and marketing decisions. | Published by 2013. Other series, no claim about first use of the name. |
+| `pressure` · Inferred | The isolation in `sn33` gains force from the close relationships in `faroes`. The light in `sun` adds a different pressure to another inquiry. | Moderate across two stories. Neither snow nor night is essential. |
+| `brief` · Proposed | In a fictional case register pair the last sighting with the local ferry timetable. Use the crossing in place of a generic blue tint to suggest the isolation in `sn33`. | Check that a reader can identify the last possible departure in plain text. |
+
+## Research History
+
+The 2026-07-08 account follows. See the [dated corrections](#research-updates) before using its estimates.
 
 ## Dimension Synthesis
 
@@ -58,6 +109,7 @@ Related aesthetics from the dictionary and candidate set:
 ## Research Updates
 
 Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+- 2026-12-29: Withdraw the [bands](#dimension-synthesis) and qualify the [cold palette and institutional type](#analysis). The [July bibliography](#image-descriptions) offers no visual denominator or trait counts. In the [November audit](#direct-media-audit--2026-11-12) SN32, SN33 and SN34 belong to SN15, SN17 and SN18 respectively. Keep trailer timing with those excerpts.
 
 ### Parent research excerpt
 
