@@ -25,19 +25,19 @@ Run this from your project and select all three skills for your agent. Apply and
 
 <table>
   <tr>
-    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=prescription-label-clarity"><img src="screenshots/readme/prescription-label-clarity.webp" alt="A bold drug name and dosage block beside an amber bottle" width="480" height="210" /><br /><strong>Prescription Label Clarity</strong></a></td>
+    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=prescription-label-clarity"><img src="screenshots/readme/prescription-label-clarity.webp" alt="A white Paperleaf training label on amber shows the recipient, instructions and yellow warning beside dose and refill controls." width="480" height="210" /><br /><strong>Prescription Label Clarity</strong></a></td>
     <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=polish-poster-school"><img src="screenshots/readme/polish-poster-school.webp" alt="An eye-shaped flower on an ochre theatre poster with irregular black lettering" width="480" height="210" /><br /><strong>Polish Poster School</strong></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=harm-reduction-zine"><img src="screenshots/readme/harm-reduction-zine.webp" alt="A halftone field, chunky type and a tilted pocket checklist" width="480" height="210" /><br /><strong>Harm Reduction Zine</strong></a></td>
+    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=harm-reduction-zine"><img src="screenshots/readme/harm-reduction-zine.webp" alt="A black and yellow Pack a Care Kit headline sits beside a tilted four-item pocket checklist." width="480" height="210" /><br /><strong>Harm Reduction Zine</strong></a></td>
     <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=claymorphism"><img src="screenshots/readme/claymorphism.webp" alt="The Pebble habit board pairs rounded lettering with a stack of apricot, mint and lilac clay pebbles" width="480" height="210" /><br /><strong>Claymorphism</strong></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=risograph"><img src="screenshots/readme/risograph.webp" alt="Fluorescent pink and cyan ink overlap on a cream print-fair programme" width="480" height="210" /><br /><strong>Risograph</strong></a></td>
-    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=y2k"><img src="screenshots/readme/y2k.webp" alt="A silver System Alert 2000 dialog with an iridescent title bar, a rainbow progress bar and glossy pill buttons" width="480" height="210" /><br /><strong>Y2K</strong></a></td>
+    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=risograph"><img src="screenshots/readme/risograph.webp" alt="Ink and registration controls sit beside a cream proof where overlapping pink and blue shapes print dark navy." width="480" height="210" /><br /><strong>Risograph</strong></a></td>
+    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=y2k"><img src="screenshots/readme/y2k.webp" alt="A silver System Alert 2000 dialog shows a rainbow title bar, a rollover test at 0% and glossy controls." width="480" height="210" /><br /><strong>Y2K</strong></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=decora-kei"><img src="screenshots/readme/decora-kei.webp" alt="A candy-colored sticker card framed by a row of glossy charms" width="480" height="210" /><br /><strong>Decora Kei</strong></a></td>
+    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=decora-kei"><img src="screenshots/readme/decora-kei.webp" alt="A star and cherries hang from a pink sparkle kit card surrounded by translucent charms and beads." width="480" height="210" /><br /><strong>Decora Kei</strong></a></td>
     <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=web-2-gloss"><img src="screenshots/readme/web-2-gloss.webp" alt="The PocketFiles organizer has glossy blue tabs, a green beta sticker and a gold seal" width="480" height="210" /><br /><strong>Web 2.0 Gloss</strong></a></td>
   </tr>
   <tr>

@@ -49,7 +49,7 @@ A grounded contemporary quotation can use a fictional public-records desk, infra
 
 ## Related / Subsets
 
-`scandinavian-modern` shares some functional architecture but need not contain the noir’s social unease. `film-noir` contributes crime and moral ambiguity; Nordic settings and institutions change its expression. `techno-noir` often foregrounds futuristic technology and neon, which are not required here. No canonical subsets are declared.
+`scandinavian-modern` shares some functional architecture but need not contain the noir’s social unease. [Classic Film Noir](classic-film-noir.md) contributes crime and moral ambiguity; Nordic settings and institutions change its expression. `techno-noir` often foregrounds futuristic technology and neon, which are not required here. No canonical subsets are declared.
 
 ## Frontend / UI Guidance
 

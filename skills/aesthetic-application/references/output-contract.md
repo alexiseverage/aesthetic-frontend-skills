@@ -5,14 +5,20 @@ This contract is the installed-user handoff shape for `aesthetic-application`. I
 ## Inputs to resolve first
 
 - Confirmed canonical slug from `aesthetic-literacy/references/aesthetic-index.md` or a direct `aesthetics/<slug>.md` load.
-- For a named variant, record the requested name and its documented emphasis alongside that slug. Show the effect of the emphasis in the component notes for the requested surface.
+- For a named variant, record the requested name and its documented emphasis alongside that slug. Reflect the emphasis in the requested output.
 - Canonical dictionary entry loaded from `aesthetic-literacy/aesthetics/<slug>.md`.
-- Connotation mode: authentic, nostalgic quotation, ironic pastiche, or contemporary revival.
+- Preserve the entry’s cultural meaning. Choose authentic, nostalgic quotation, ironic pastiche or contemporary revival according to the brief’s intent and audience.
 - Platform and constraints: web/native/print, dark mode, reduced motion, and known accessibility requirements.
 
 Do not load root research logs for routine app design. Use root `knowledge/aesthetics/` only for provenance, maintenance, or research requests, or when the canonical entry explicitly marks a high-risk ambiguity.
 
+## Scope
+
+For a partial handoff, return only what the user requested. Keep their names, approved values and format. Use the inputs above to guide the choices even when the output has no place for a rationale. A raw token export contains only the requested tokens. A request for component notes alone needs no separate token table.
+
 ## Required output sections
+
+Include all four sections in a full handoff.
 
 1. Token Specification
    - Color roles with hex values.

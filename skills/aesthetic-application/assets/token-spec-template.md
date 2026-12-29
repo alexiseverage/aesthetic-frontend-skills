@@ -1,6 +1,6 @@
 # Token Specification Template
 
-A flat, system-agnostic table of all token values. Translate into your project's token system (CSS custom properties, Tailwind config, DTCG JSON, Sass variables, Swift/Android tokens, etc.).
+Use this table for a full handoff. For a partial request, deliver only the [requested tokens](../references/token-template.md) in the requested format.
 
 | Token | Category | Value | Notes |
 |---|---|---|---|

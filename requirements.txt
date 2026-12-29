@@ -1,6 +1,9 @@
 # Runtime dependency for scripts/validate_profile.py
 pyyaml>=6.0
 
-# Planned validator and local regression-test dependencies
+# Markdown validation and installed citation checks
+markdown-it-py>=4.0,<5
+
+# Validator and local regression-test dependencies
 jsonschema>=4.0
 pytest>=8.0

@@ -1,6 +1,6 @@
 # Component Notes Template
 
-Brief, implementable notes for key UI components. Populate only the components relevant to the current design system scope.
+Use these prompts to write brief, implementable notes. For a full handoff, follow the [twelve-category contract](../references/component-notes-contract.md). For a partial handoff, populate only the requested controls.
 
 ---
 

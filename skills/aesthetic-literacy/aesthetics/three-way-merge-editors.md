@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A common ancestor and two revised versions explain the origin of each change. Independent changes can be retained together while divergent edits need a decision. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/three-way-merge-editors.md)
+A common ancestor and two revised versions explain the origin of each change. Independent changes can be retained together while divergent edits need a decision. See the [original study](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/three-way-merge-editors.md) and the [December correction on keyboard behavior](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/800565f4c85101e2fc3de12558a278ead9d4244e/knowledge/aesthetics/three-way-merge-editors.md#current-synthesis--2026-12-29).
 
 ## 7-Dimension Profile
 
@@ -26,7 +26,7 @@ A common ancestor and two revised versions explain the origin of each change. In
 
 **Shape**: Rows share anchors across versions; a missing line still has an alignment position.
 
-**Motion**: Accepting a source changes the result and unresolved count together, while both original alternatives remain inspectable.
+**Motion**: The stills show the choices and unresolved count. They cannot establish what changes after a keypress. In the proposed interaction, accepting a source updates the result and count together. Keep focus on the same line and both alternatives available for review.
 
 **Spatial**: Keep ancestor, branches and assembled result identifiable through pane order or explicit labels.
 
