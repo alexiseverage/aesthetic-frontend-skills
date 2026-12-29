@@ -4,7 +4,7 @@ Started at `f11d99c480e339241167ca56c47140a79814cb96` and integrated `7efdbe8`. 
 
 ## Decision
 
-The [December correction](../knowledge/aesthetics/post-apocalyptic-scavenged-tech.md#research-updates) preserves the four July references. None identifies the ten claimed inspections or supplies the counts behind the frequency bands. The new evidence supports a narrower decision. Naughty Dog identifies the tape holding Ellie’s straps together. The Wand Company explains how it simulates dirt on a replica with intact controls. Guerrilla describes a part taken from a machine and used as armor. A fastening can support reuse even when the maker reports no previous failure.
+The [December correction](../knowledge/aesthetics/post-apocalyptic-scavenged-tech.md#research-updates) preserves the four July references. None identifies the ten claimed inspections or supplies the counts behind the frequency bands. The new evidence supports a narrower decision. Naughty Dog identifies the tape holding Ellie’s straps together. The Wand Company explains how it simulates dirt on a replica with intact controls. Guerrilla describes a part taken from a machine and used as armor. Whether an earlier guard failed remains unknown.
 
 Keep standard evidence for those distinctions. The [audit](../knowledge/aesthetics/post-apocalyptic-scavenged-tech.md#direct-media-audit) identifies 17 Mad Max designs among 30 qualifying works. Both taped packs come from one game. Reopen with an independent maker account or paired views showing the damage beneath a binding. The cargo inspection remains a proposal. No motion or installation change follows.
 

@@ -15,13 +15,13 @@ aliases: ["scavenged tech", "junkyard robotics", "wasteland tech"]
 
 ## Current Synthesis — 2026-12-29
 
-What would come apart if you took the patch away? On [Ellie’s backpack](#ellies-backpack) in *The Last of Us Part I*, gray bands cross the shoulder straps. Naughty Dog says duct tape holds the straps together. The pins and purple charm tell us about the owner but do nothing to hold the pack up. The view cannot tell us whether the underlying fabric tore or a seam failed.
+What would come apart if you took the patch away? On [Ellie’s backpack](#ellies-backpack) in *The Last of Us Part I*, gray bands cross the shoulder straps. Naughty Dog says duct tape holds the straps together. The pins and purple charm tell us about the owner but do nothing to hold the pack up. We cannot see whether the tape covers a break or reinforces an intact strap.
 
 Now compare [Joel’s taped pocket](#joels-backpack) with [Tess’s exposed closures](#tesss-backpack-excluded). Both packs have holes. Tess’s clasps look intact. On The Wand Company’s [Pip-Boy replica](#pip-boy-3000-mk-v-excluded), dark streaks surround the selector and settle into corners. The maker describes painting them there. The **repair** reading needs a specific job for the added material, such as keeping a strap in one piece. Wear alone gives no such account.
 
 **Scavenging** can involve building something new. Guerrilla describes a machine plate laced onto [a bracer](#nora-huntress). Matt Boug’s [mechanical arm](#furiosas-mechanical-arm) incorporates the outline of a spanner in a linkage. Neither view establishes that an earlier piece of equipment broke.
 
-The [30 designs](#direct-media-audit) include 17 from *Mad Max*. The strongest evidence for tape repairs comes from two bags in one game. Confidence is moderate for distinguishing the kinds of attachment and low for inferring damage beneath them. The [July estimates](#research-history) are withdrawn.
+The [30 designs](#direct-media-audit) include 17 from *Mad Max*. Both taped bags come from one game. Only Ellie’s guide explains what the tape holds together. Confidence is moderate for distinguishing the kinds of attachment and low for inferring damage beneath them. The [July estimates](#research-history) are withdrawn.
 
 ## Dimension Synthesis
 
@@ -49,7 +49,7 @@ On 2026-12-29 the review followed individual prop, costume, vehicle and equipmen
 | Guerrilla guides | 9 | Six outfits, a pack and two weapons show how pieces can become armor, a small fastener or ornament. Front and reverse views change what can be inferred. |
 | Street Machine fleet report | 8 | The speaker tower, claw and raised platform change what the vehicle can carry. An empty socket or exposed frame alone cannot show restoration. |
 | VPLP Design | 1 | A patterned sail suggests patching but the architect distinguishes sailing and effects builds without certifying any tear. |
-| Naughty Dog guides | 3 | Two pack captions locate repairs. The third prop has borrowed parts and no documented failure. Five other objects test intact fittings and unrepaired damage. |
+| Naughty Dog guides | 3 | One caption identifies the tape holding Ellie’s straps together. Another locates patches on Joel’s bag. Any damage beneath the tape remains unknown. The third prop has borrowed parts and no documented failure. Five other objects test intact fittings and unrepaired damage. |
 | Mad Max Movies | 2 | Two 1985 displays show a spotted covering over mesh and a carrier with an exposed frame. Both predate the later fleet. Neither proves where material was lost. |
 
 **Reconciliation.** The private ledger records 50 full still views of 39 designs. Nine groups have 11 additional views. Exclude nine designs, including all four views of the Pip-Boy, the Apollo rover, five Naughty Dog comparisons, Sylens’ collar and the small El Dorado image. That leaves **30 qualifying designs**, all stills, meeting the ten-work floor and thirty-work working target. Zero unresolved duplicate candidates, thumbnail-only ledger records, retained media files or generated images. Source texts contribute no images. No playbacks, physical measurements or trait tallies. Dimensions below are inspection conditions.
@@ -73,7 +73,7 @@ All view, source and handling checks date to **2026-12-29**. Each linked guide o
 
 - **Work ID:** `joel-pack`. Naughty Dog, *The Last of Us Part I*, game prop render. [guide](https://secure.cdn.us.playstation.com/the-last-of-us-part-i/cosplay-guides/the-last-of-us-part-i-cosplay-guide-joel.pdf)
 - **Inspected view:** `joel-pack-p9` · Still. [1250×704](https://secure.cdn.us.playstation.com/the-last-of-us-part-i/cosplay-guides/the-last-of-us-part-i-cosplay-guide-joel.pdf#page=9) Joel guide p. 9. Gray patches sit on the upper flap and wrap around the base of the front pocket. Small dark holes remain visible lower down the flap, away from the patches. Brown closure straps pass through rectangular buckles.
-- **Inspected view:** `joel-pack-text` · Source text. Backpack caption and details. Worn canvas has holes. The guide locates tape repairs on top and on the front pocket.
+- **Inspected view:** `joel-pack-text` · Source text. Backpack caption and details. Worn canvas has holes. The guide locates duct tape patches on top and on the front pocket. It does not say whether the patches cover holes.
 - **Handling:** Naughty Dog guide art. Page 2 grants no commercial license. Link only.
 
 ### Tess’s backpack (excluded)
