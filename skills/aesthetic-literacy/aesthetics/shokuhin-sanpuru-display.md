@@ -80,4 +80,4 @@ Credit food-replica craft as a living commercial practice. Do not imply that gen
 - Dense shelf decoration that separates labels from dishes or obscures controls.
 - Treating cultural identity as a bundle of sushi, kanji and mascot faces.
 
-Research and attributed visual examples: [Shokuhin Sanpuru Display](../../../knowledge/aesthetics/shokuhin-sanpuru-display.md).
+Research and attributed visual examples: [Shokuhin Sanpuru Display](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/shokuhin-sanpuru-display.md).

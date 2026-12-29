@@ -53,3 +53,11 @@ The verifier initially rejected two missing headings. The [Arts and Crafts](http
 In a skills-only project, **William Morris style** and **Wiener Secession** led to local guidance on visible construction and integrated ornament respectively. **Solari Departure Boards** led to keeping unchanged fields readable and checking the settled state. **Clockwork automatons** led to a reading inside a bezel and a check for legible mechanical assembly. All four offline lookups worked before and after migration. The optional research links left the installation before migration and now point to the published profiles. Reading those profiles still requires a connection.
 
 To roll back this batch, revert the #350 commit, including the three ledgers, two heading corrections and corresponding tests. The pilot baseline is `ae26d1d`.
+
+## Vernacular / Commercial and Contemporary Lifestyle batch #349
+
+Both inventories matched the pilot by family, entry and exact destination. [Vernacular / Commercial](vernacular-commercial.tsv) had 48 links in 47 entries and [Contemporary Lifestyle](contemporary-lifestyle.tsv) had 18 links in 17 entries. Infomercial Offer Screens and Maximalism each cite both a profile and a specific section. All 66 destinations passed verification at the cited release, including those two sections and Barbiecore's Direct Media Audit. The migration retired exactly 66 exceptions and left both families with zero pending links.
+
+In a fresh skills-only installation, **DRTV offer screens** led to Infomercial Offer Screens. Apply describes updating the contents and total together. Audit checks for a stable action strip. **Decorative abundance** led to Maximalism, where Apply starts with a clear user path and Audit checks how hierarchy, rhythm and story organize the layers. Both journeys worked offline before and after migration. The optional links previously left the installation and now open the published Live Home Shopping Graphics and Eclectic Fashion-House Maximalism sections when connected.
+
+A byte comparison with `68817e4` found only the 66 destination changes in the distributed skills. To roll back, revert the #349 commit with its two inventories, entry edits and reader tests together.

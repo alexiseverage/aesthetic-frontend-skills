@@ -16,7 +16,7 @@ subsets: []
 
 A basketball-culture publishing system where player/personality, forceful mastheads and feature lettering, compact story hooks and purposeful image/type overlap create a recognizable editorial hierarchy. Covers invite reading; feature openers connect expressive title graphics to standfirst, byline and stable body columns. A photograph of a basketball player behind default UI is insufficient.
 
-The [research profile](../../../knowledge/aesthetics/basketball-magazine-editorial.md) analyzes 33 unique design works. It is deliberately candid about concentration: SLAM provides 32, with a separate ESPN issue/type system as a comparison. This supports a useful SLAM-centered vernacular, not a universal theory of every basketball magazine or global fan culture.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/basketball-magazine-editorial.md) analyzes 33 unique design works. It is deliberately candid about concentration: SLAM provides 32, with a separate ESPN issue/type system as a comparison. This supports a useful SLAM-centered vernacular, not a universal theory of every basketball magazine or global fan culture.
 
 ## 7-Dimension Profile
 

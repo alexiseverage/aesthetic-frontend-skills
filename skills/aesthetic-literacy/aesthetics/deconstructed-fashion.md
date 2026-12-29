@@ -89,4 +89,4 @@ Do not infer an object's environmental impact from reuse or distress alone. Orig
 - Applying uniform grunge noise instead of showing specific materials, layers and joins.
 - Copying a house's label or stitch signature, inventing historical fonts, or claiming sustainability from appearance.
 
-Research and attributed visual examples: [Deconstructed Fashion](../../../knowledge/aesthetics/deconstructed-fashion.md).
+Research and attributed visual examples: [Deconstructed Fashion](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/deconstructed-fashion.md).

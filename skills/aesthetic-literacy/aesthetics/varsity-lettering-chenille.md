@@ -16,7 +16,7 @@ subsets: []
 
 A textile-based affiliation system built from large initials or team names, contrasting layered borders, garment placement and smaller achievement markers. Letter sweaters, award jackets and manufacturers’ patch catalogs supply the visual grammar. Looped chenille is a prominent branch; flat felt, knitted letters, satin and embroidery are documented alternatives. This descriptive category does not encompass every school logo or all preppy clothing.
 
-The [research profile](../../../knowledge/aesthetics/varsity-lettering-chenille.md) analyzes 30 unique artifacts, including institutional garments, dealer photographs and three manufacturers’ construction catalogs. The evidence is concentrated in US collections; dealer attributions are not authenticated history.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/varsity-lettering-chenille.md) analyzes 30 unique artifacts, including institutional garments, dealer photographs and three manufacturers’ construction catalogs. The evidence is concentrated in US collections; dealer attributions are not authenticated history.
 
 ## 7-Dimension Profile
 

@@ -44,7 +44,7 @@ Nostalgic quotation of direct-response sales graphics, expressed through a clear
 
 ## Related / Subsets
 
-**[Live Home Shopping Graphics](../../../knowledge/aesthetics/infomercial-offer-screens.md#live-home-shopping-graphics)** uses a persistent product code, current price and ordering region over a changing studio feed. Secondary price, payment, availability and timer fields update according to the active item. Place an item change within the same read order, and make every deadline or availability field attributable to its actual state.
+**[Live Home Shopping Graphics](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/infomercial-offer-screens.md#live-home-shopping-graphics)** uses a persistent product code, current price and ordering region over a changing studio feed. Secondary price, payment, availability and timer fields update according to the active item. Place an item change within the same read order, and make every deadline or availability field attributable to its actual state.
 
 Sports Scorebug describes live game status, while an infomercial rail asks for a response to an offer. Web2 Gloss shares glossy buttons but not the demonstration/price/contact hierarchy. Konbini Utility shares commercial clarity with a different retail information architecture.
 
@@ -73,4 +73,4 @@ Use original product names and diagrams. Make costs, contents and conditions exp
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/infomercial-offer-screens.md) records 30 audited unique artifacts and claim limits. [Ronco SEC filing, advertising context](https://www.sec.gov/Archives/edgar/data/869498/000119312505152846/dsb2.htm); [Shark preserved program](https://archive.org/details/shark-powerhead-infomercial); [Time Life preserved program](https://archive.org/details/greatest-love-songs-of-the-60s); [Revitacel preserved program](https://archive.org/details/capture-a-3198).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/infomercial-offer-screens.md) records 30 audited unique artifacts and claim limits. [Ronco SEC filing, advertising context](https://www.sec.gov/Archives/edgar/data/869498/000119312505152846/dsb2.htm); [Shark preserved program](https://archive.org/details/shark-powerhead-infomercial); [Time Life preserved program](https://archive.org/details/greatest-love-songs-of-the-60s); [Revitacel preserved program](https://archive.org/details/capture-a-3198).

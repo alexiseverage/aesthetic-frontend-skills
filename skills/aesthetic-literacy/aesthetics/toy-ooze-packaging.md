@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Retail packaging makes a soft, unstable material legible on the shelf. Early play gel tubs, illustrated accessory boxes, foil pouches and contemporary charm jars use solid containers to hold a graphic language of drips, tears, flashes and stretched lettering. [Research profile](../../../knowledge/aesthetics/toy-ooze-packaging.md)
+Retail packaging makes a soft, unstable material legible on the shelf. Early play gel tubs, illustrated accessory boxes, foil pouches and contemporary charm jars use solid containers to hold a graphic language of drips, tears, flashes and stretched lettering. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/toy-ooze-packaging.md)
 
 ## 7-Dimension Profile
 

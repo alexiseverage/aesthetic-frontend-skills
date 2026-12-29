@@ -16,7 +16,7 @@ subsets: []
 
 An architecture-led property-publishing system in which photographs, spatial narrative, architect/history credits and practical listing information form one editorial object. This is a descriptive cross-agency cluster rather than a named historical movement. It includes richly furnished period houses as well as spare modern buildings; beige minimal interiors alone do not define it.
 
-Evidence: 30 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/architectural-property-editorial.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 30 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/architectural-property-editorial.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

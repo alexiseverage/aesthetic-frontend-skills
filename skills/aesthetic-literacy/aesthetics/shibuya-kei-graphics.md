@@ -104,7 +104,7 @@ Every Japanese cover called Shibuya-kei; decorative fake Japanese; mandatory cit
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/shibuya-kei-graphics.md) records 31 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/shibuya-kei-graphics.md) records 31 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [First-person Mitsuo Shindo interview, originally 2015, on sampling and making older references fresh.](https://true-false.io/masatoyamaguchi/blogs/text/shindo)
 - [Primary studio history: Kyoto formation, Pizzicato Five work and Tokyo move.](https://groovisions.com/about/)

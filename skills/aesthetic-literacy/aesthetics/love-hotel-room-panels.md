@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A Japanese love hotel lobby can present its rooms as a bank of little illuminated interiors. Each window is an addressable choice with a room number, an availability indication and a tariff. The panel belongs to a tradition of discreet, largely self-directed arrival. [Research profile](../../../knowledge/aesthetics/love-hotel-room-panels.md)
+A Japanese love hotel lobby can present its rooms as a bank of little illuminated interiors. Each window is an addressable choice with a room number, an availability indication and a tariff. The panel belongs to a tradition of discreet, largely self-directed arrival. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/love-hotel-room-panels.md)
 
 ## 7-Dimension Profile
 

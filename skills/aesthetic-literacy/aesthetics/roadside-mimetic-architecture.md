@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A coffee pot, duck or shoe becomes an inhabitable building. Its outline advertises across a moving driver's field of vision, while a door or service opening explains at close range how it works. A conventional shop with a sign on top has a different relationship to its subject. [Research profile](../../../knowledge/aesthetics/roadside-mimetic-architecture.md)
+A coffee pot, duck or shoe becomes an inhabitable building. Its outline advertises across a moving driver's field of vision, while a door or service opening explains at close range how it works. A conventional shop with a sign on top has a different relationship to its subject. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/roadside-mimetic-architecture.md)
 
 ## 7-Dimension Profile
 

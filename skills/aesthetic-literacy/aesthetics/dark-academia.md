@@ -93,4 +93,4 @@ Dark Academia carries critiques of whiteness, Eurocentrism, elitism, class privi
 - Removing hierarchy under the excuse of text-heavy density; scholarly interfaces still need legibility.
 ## Evidence Lens
 
-The [dated direct-media profile](../../../knowledge/aesthetics/dark-academia.md) identifies complete artifacts, comparisons, source concentration and remaining gaps. Its `standard` label denotes the schema floor, not completion of the thirty-work target. Historical material vocabulary must not be mistaken for evidence of contemporary community origins; proposed frontend values remain application decisions.
+The [dated direct-media profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/dark-academia.md) identifies complete artifacts, comparisons, source concentration and remaining gaps. Its `standard` label denotes the schema floor, not completion of the thirty-work target. Historical material vocabulary must not be mistaken for evidence of contemporary community origins; proposed frontend values remain application decisions.

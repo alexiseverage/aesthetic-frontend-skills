@@ -12,7 +12,7 @@ subsets: []
 
 # Slasher VHS Rental
 
-Slasher VHS Rental combines horror sleeve hierarchy with physical home-video anatomy and a video-store inventory layer: emphatic titles, painted or photographic threats, repeated spines, cassette windows, rental stickers, catalogue codes and tiny billing blocks. Characters are common, while isolated objects and locations also carry menace. The composition should communicate a circulating media copy. See the [32-design research profile](../../../knowledge/aesthetics/slasher-vhs-rental.md) for evidence and limits.
+Slasher VHS Rental combines horror sleeve hierarchy with physical home-video anatomy and a video-store inventory layer: emphatic titles, painted or photographic threats, repeated spines, cassette windows, rental stickers, catalogue codes and tiny billing blocks. Characters are common, while isolated objects and locations also carry menace. The composition should communicate a circulating media copy. See the [32-design research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/slasher-vhs-rental.md) for evidence and limits.
 
 ## Scope
 

@@ -24,6 +24,10 @@ def installed(tmp_path):
 
 
 @pytest.mark.parametrize("alias, slug, apply, audit, fragment", [
+    ("DRTV offer screens", "infomercial-offer-screens",
+     "package selector updates contents and total", "stable action/contact tier", "#live-home-shopping-graphics"),
+    ("decorative abundance", "maximalism",
+     "Start with a clear user path", "hierarchy, rhythm, and story", "#bounded-application-eclectic-fashion-house-maximalism"),
     ("Sanborn insurance atlas sheets", "sanborn-fire-insurance-maps",
      "original building tint", "keyed building footprints", ""),
     ("CK minimalism", "1990s-minimalism",

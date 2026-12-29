@@ -16,7 +16,7 @@ A living Chicana/o and Mexican American practice of personal and shared expressi
 
 ## Scope
 
-Use for respectful community, craft, editorial or vehicle-art projects grounded in specific makers and histories. Declare an inspired adaptation rather than impersonating a real club. The [research profile](../../../knowledge/aesthetics/chicano-lowrider-art.md) inspects 35 distinct works with substantial U.S. magazine/show and Impala bias.
+Use for respectful community, craft, editorial or vehicle-art projects grounded in specific makers and histories. Declare an inspired adaptation rather than impersonating a real club. The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/chicano-lowrider-art.md) inspects 35 distinct works with substantial U.S. magazine/show and Impala bias.
 
 ## 7-Dimension Profile
 

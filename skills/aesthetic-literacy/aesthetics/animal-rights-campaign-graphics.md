@@ -16,7 +16,7 @@ subsets: []
 
 A descriptive advocacy-communication cluster in which an animal subject, an ethical demand or editorial argument, campaign attribution and an action/reading path form a clear hierarchy. The evidence spans photographic posters, typographic quotes, editorial covers and campaign banners. Rights, welfare and conservation are distinct positions; the entry does not flatten every organization into a single movement or prescribe shock imagery.
 
-Evidence: 30 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/animal-rights-campaign-graphics.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 30 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/animal-rights-campaign-graphics.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

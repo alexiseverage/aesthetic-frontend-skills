@@ -81,4 +81,4 @@ Surviving sheets include racial caricatures, stereotyped headdresses, exoticized
 - Counting rearranged/recolored copies as independently authored designs.
 - Reusing stereotypes, sacred imagery or an artist's drawing as free decoration.
 
-Research and attributed visual examples: [American Traditional Tattoo Flash](../../../knowledge/aesthetics/american-traditional-tattoo-flash.md).
+Research and attributed visual examples: [American Traditional Tattoo Flash](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/american-traditional-tattoo-flash.md).

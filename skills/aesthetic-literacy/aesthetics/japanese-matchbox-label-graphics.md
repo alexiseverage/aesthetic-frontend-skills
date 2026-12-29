@@ -74,4 +74,4 @@ Use original business names and drawings. Do not copy brands, racist caricatures
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/japanese-matchbox-label-graphics.md) records 30 unique inspected artifacts, claims and limits. [Tokyo Metropolitan Library](https://www.library.metro.tokyo.lg.jp/english/bunkaweek/2022/matchlabel/); [Japan Match Industrial Association: Rankei Library](https://www.match.or.jp/en/virtual-museum/lankei-library/); [Kuandachakupt, 2013 design research](https://ir.library.osaka-u.ac.jp/repo/ouka/all/56286/jjsd63_114.pdf).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/japanese-matchbox-label-graphics.md) records 30 unique inspected artifacts, claims and limits. [Tokyo Metropolitan Library](https://www.library.metro.tokyo.lg.jp/english/bunkaweek/2022/matchlabel/); [Japan Match Industrial Association: Rankei Library](https://www.match.or.jp/en/virtual-museum/lankei-library/); [Kuandachakupt, 2013 design research](https://ir.library.osaka-u.ac.jp/repo/ouka/all/56286/jjsd63_114.pdf).

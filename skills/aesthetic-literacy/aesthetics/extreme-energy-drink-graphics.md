@@ -16,7 +16,7 @@ subsets: []
 
 A descriptive commercial visual system built around emphatic product emblems, forceful lettering, concentrated contrast and the idea of contained energy. Its clearest artifacts are tall beverage packages, action-sport sponsorship graphics, retail displays and compressed digital campaigns. This is a useful cross-brand category, not a documented movement or a synonym for every energy-drink brand.
 
-The inspected corpus includes torn organic marks, metallic crests, blackletter ornament, angular stars, radial linework, distilled condensed type and rough illustration. Neon green on black is one recognizable branch; silver, white, gold, blue and saturated red also belong. Quiet wellness packaging and celebrity photography alone do not establish this aesthetic. See the [research profile](../../../knowledge/aesthetics/extreme-energy-drink-graphics.md) for 30 directly inspected, deduplicated artifacts and source bias.
+The inspected corpus includes torn organic marks, metallic crests, blackletter ornament, angular stars, radial linework, distilled condensed type and rough illustration. Neon green on black is one recognizable branch; silver, white, gold, blue and saturated red also belong. Quiet wellness packaging and celebrity photography alone do not establish this aesthetic. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/extreme-energy-drink-graphics.md) for 30 directly inspected, deduplicated artifacts and source bias.
 
 ## 7-Dimension Profile
 
