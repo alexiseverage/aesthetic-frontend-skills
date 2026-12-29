@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 import tarfile
+from collections import Counter
 from pathlib import Path
 
 from audit_media import audit
@@ -25,6 +26,34 @@ EDITORIAL_PHRASES = {
     "generic-dimension-synthesis": "The listed full-artifact observations support the retained canonical guidance",
     "shared-seasonal-type-row": "Artifact-specific display lettering paired with readable body text.",
     "legacy-percentage-heading": "Canonical (≥70%)",
+}
+
+
+# Fixed reviews from #289 at 1d0000a. Later dispositions change the live queue only.
+EDITORIAL_COHORTS = {
+    "research": """
+        casino chibi-mecha companion-bot cottagecore cute-tech dieselpunk kidcore nanopunk
+        post-apocalyptic-scavenged-tech space-western steampunk uncanny-android
+    """.split(),
+    "synthesis": """
+        1990s-minimalism ai-slop-synthetic-corporate-art anime-mecha-realism apple-core-tech
+        art-deco art-nouveau arts-and-crafts atomic-age balletcore barbiecore bauhaus biomechanical
+        board-game-box-art brutalism cassette-futurism chinoiserie claymorphism clowncore
+        coastal-grandmother cyberpunk cybersigilism dark-academia dreamcore-weirdcore
+        fairground-carnival-poster-art frutiger-aero german-expressionist-horror glassmorphism
+        glitch gorpcore gothic-revival harvest-market-chalkboard lotto maximalism mecha-kaiju
+        neumorphism new-wave-typography scandi-noir skeuomorphism solarpunk streamline-moderne
+        swiss-international synthwave tiki-polynesian-pop vaporwave vienna-secession wabi-sabi-slow-living
+    """.split(),
+    "shared_prose": """
+        aim-classic-instant-messenger aol-channel-desktop cubicle-era-groupware dungeon-synth fairycore
+        flash-portal-vernacular ivy-league-prep mermaidcore new-age-dolphin-fantasy palm-beach-prep
+        piratecore princesscore psychonaut-vault-web vampire-goth wunderkammer
+    """.split(),
+    "copy": """
+        cassette-futurism chibi-mecha cute-tech nanopunk post-apocalyptic-scavenged-tech
+        space-western uncanny-android
+    """.split(),
 }
 
 
@@ -126,21 +155,74 @@ def reviewed_disposition(snapshot, paths, commit, slug):
     }
 
 
-def inventory(revision):
+COPY_MARKERS = {
+    "malformed-dimension": ("7-Dimension Profile", re.compile(
+        r"Common extensions include Adjacent aesthetics|Variant treatments include Mainstream adaptations"
+    )),
+    "stray-css": ("CSS Translation", re.compile(r"\(Adjacent aesthetics can borrow this dimension")),
+    "stray-punctuation": (None, re.compile(r"\.,")),
+}
+
+
+def scan_installed(slug, body, findings, passages):
+    section, previous = "", None
+    # Headings and fenced examples break adjacency, even without surrounding blank lines.
+    blocks = re.split(r"(^#{1,6} .*$|^```[\s\S]*?^```$|^~~~[\s\S]*?^~~~$)|\n[ \t]*\n+", body, flags=re.M)
+    for block in blocks:
+        if not block or not block.strip():
+            continue
+        block = block.strip("\n")
+        if block.startswith("#"):
+            section = block.lstrip("# ").strip()
+            previous = None
+            continue
+        if block.startswith(("```", "~~~")):
+            previous = None
+            continue
+        matches = {"adjacent-duplicate": 0} if block == previous else {}
+        for kind, (heading, pattern) in COPY_MARKERS.items():
+            if heading is None or section == heading:
+                if match := pattern.search(block):
+                    matches[kind] = match.start()
+        for kind, position in matches.items():
+            findings.append({
+                "slug": slug, "section": section, "kind": kind,
+                "excerpt": block[max(0, position - 50):position + 120],
+            })
+        for line in block.splitlines():
+            if len(line.split()) >= 15:
+                passages.setdefault(line, set()).add(slug)
+        previous = block
+
+
+def inventory(revision, *, editorial=False):
     commit = git("rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}")
     commit = commit.decode("ascii").strip()
-    archive = git("archive", commit, "--", MANIFEST, "knowledge")
+    sources = [MANIFEST, "knowledge"]
+    if editorial:
+        sources.append("skills/aesthetic-literacy/aesthetics")
+        for slug in RESEARCH_EXEMPTIONS:
+            sources.extend((f":(exclude)**/aesthetics/{slug}.md", f":(exclude)knowledge/aesthetics/{slug}",
+                            f":(exclude)knowledge/media-audits/{slug}.json"))
+    archive = git("archive", commit, "--", *sources)
     baseline_reviews = json.loads(git("cat-file", "blob", BASELINE_REVIEWS_BLOB))
     entries, redirects, queue = [], [], []
+    findings, passages = [], {}
     with tarfile.open(fileobj=io.BytesIO(archive)) as snapshot:
         paths = set(snapshot.getnames())
         manifest = json.load(snapshot.extractfile(MANIFEST))
-        for entry in sorted(manifest["entries"], key=lambda entry: entry["slug"]):
+        candidates = manifest["entries"]
+        if editorial:
+            candidates = [entry for entry in candidates if entry["slug"] not in RESEARCH_EXEMPTIONS]
+        for entry in sorted(candidates, key=lambda entry: entry["slug"]):
             slug = entry["slug"]
             canonical_file = f"skills/aesthetic-literacy/aesthetics/{slug}.md"
             if entry["status"] == "redirect":
                 redirects.append({**entry, "source": source_url(commit, canonical_file)})
                 continue
+            if editorial:
+                installed = snapshot.extractfile(canonical_file).read().decode("utf-8")
+                scan_installed(slug, parse_frontmatter(installed)[1], findings, passages)
             profile_file = f"knowledge/aesthetics/{slug}.md"
             profile, body = parse_frontmatter(snapshot.extractfile(profile_file).read().decode("utf-8"))
             exemption = RESEARCH_EXEMPTIONS.get(slug)
@@ -174,7 +256,7 @@ def inventory(revision):
             if needs_research and not exemption:
                 queue.append(slug)
 
-    return {
+    report = {
         "revision": commit,
         "audit_baseline_revision": BASELINE_REVISION,
         "manifest_source": source_url(commit, MANIFEST),
@@ -189,14 +271,34 @@ def inventory(revision):
         "redirects": redirects,
         "queue": queue,
     }
+    if editorial:
+        eligible = {entry["slug"] for entry in entries}
+        cohorts = {name: sorted(eligible.intersection(slugs)) for name, slugs in EDITORIAL_COHORTS.items()}
+        totals = Counter(item["kind"] for item in findings)
+        report["editorial"] = {
+            "cohorts": cohorts,
+            "counts": {
+                **{name: len(slugs) for name, slugs in cohorts.items()},
+                "distinct": len(set().union(*cohorts.values())),
+                **{kind: totals[kind] for kind in ("adjacent-duplicate", *COPY_MARKERS)},
+            },
+            "findings": findings,
+            "shared_passages": [
+                {"excerpt": line[:170], "slugs": sorted(slugs), "words": len(line.split())}
+                for line, slugs in passages.items() if len(slugs) > 1
+            ],
+        }
+    return report
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--revision", default="HEAD", help="Git commit or ref (default: HEAD)")
+    parser.add_argument("--editorial", action="store_true",
+                        help="Exclude research exceptions and report advisory copy findings")
     args = parser.parse_args()
     try:
-        report = inventory(args.revision)
+        report = inventory(args.revision, editorial=args.editorial)
     except subprocess.CalledProcessError as error:
         parser.error(error.stderr.decode("utf-8").strip())
     except (KeyError, OSError, ValueError) as error:
