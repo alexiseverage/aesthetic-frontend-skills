@@ -2,7 +2,8 @@
 slug: apple-core-tech
 label: Apple-core Tech
 first_researched: "2026-07-07"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 20
 evidence_level: standard
@@ -12,43 +13,54 @@ aliases: ["minimalist tech robotics", "Apple-core robotics", "seamless consumer 
 
 # Apple-core Tech
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | white, off-white, silver, graphite, black glass, pale blue highlights. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Type | system sans, sparse product microcopy, quiet hierarchy. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Texture | satin aluminum, glass, ceramic shells, frosted translucency, hidden seams. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Shape | rounded monoliths, orbs, lamp-like heads, pebble bodies. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Motion | gentle micro-tilts, lean-ins, projection reveals, smooth domestic motion. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Spatial | sparse domestic staging, object-as-hero, focused low-clutter cards. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Cultural markers | Apple design discipline, ELEGNT, ElliQ/Ballie, hidden complexity. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+[Kuri](#kuri) has a seam across its forehead. A grey oval crosses the divide between the white casing and black base, following the curve of both. On [temi V3](#temi-v3) a tall white support connects two dark areas, the screen above and the opening at the base. Read the enclosure as one object with a few distinct places for information or hardware. [Ballie](#ballie) keeps that distinction in yellow. A face, a seamless surface and white ceramic are all optional.
 
-## Image Descriptions
+Apple-core Tech is a catalog comparison across manufacturers. The [20 projects](#direct-media-audit) include award selections and interface concepts. [ElliQ](#elliq) contributes a screen study. Its app layout says little about the finish of its casing. Neither a common Apple design credit nor a date of community adoption is established. The November ELEGNT frame samples provide no playback evidence.
 
-1. [https://machinelearning.apple.com/research/elegnt-expressive-functional-movement](https://machinelearning.apple.com/research/elegnt-expressive-functional-movement) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
-2. [https://arxiv.org/html/2501.12493v1](https://arxiv.org/html/2501.12493v1) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
-3. [https://fuseproject.com/case-studies/elliq](https://fuseproject.com/case-studies/elliq) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
-4. [https://ifdesign.com/en/winner-ranking/project/ballie/699101](https://ifdesign.com/en/winner-ranking/project/ballie/699101) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
+## Work and Claim Record (v1)
 
-## Analysis
+Reopened whole images and their source pages on 2026-12-29 at the listed image dimensions. Uppercase codes identify the November records. The November table mentions AP16 as another ElliQ view, without a matching image locator in the public list. Leave its color and material claims open.
 
-Apple-core Tech is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+### Kuri
 
-For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+- **Work ID:** `ap10`. AP10, Mayfield Robotics, Kuri. Triple Ring Technologies publishes the comparison.
+- **Inspected view:** `kuri-dock` · Still. [Front three-quarter and docked side views](https://www.tripleringtech.com/wp-content/uploads/2024/02/MFD_02_Product_01.jpg), 1920×1080.
+- **Inspected view:** `kuri-optics` · Source text. [Triple Ring case study](https://www.tripleringtech.com/case-studies/mayfield-robotics-kuri/), Overview and Challenge.
+- **Handling:** Link only. Individual image credit and reuse rights unverified.
 
-## Connections
+### temi V3
 
-Related to warm-minimalism through restraint, but cooler and more embodied; related to Bauhaus clarity, but less exposed/geometric.
+- **Work ID:** `ap14`. AP14, temi, V3 product image.
+- **Inspected view:** `temi-mast` · Still. [Three-quarter view](https://robotemi.wpenginepowered.com/wp-content/uploads/2018/09/temi3_White_45Degree.jpg), 600×806.
+- **Handling:** [Manufacturer](https://www.robotemi.com/product/temi-sales-contact/), link only. Image and screen content reuse unverified.
 
-## Research Updates
+### Ballie
 
-Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+- **Work ID:** `ap04`. AP04, Samsung, CES 2024 publicity.
+- **Inspected view:** `ballie-floor` · Still. [Floor-level press still](https://snr-2019-presskits-production.s3.amazonaws.com/a_day_in_the_life_with_ballie_an_ai_companion_robot_for_the_home/images/ballie-ces-2024-video.png), 747×522.
+- **Handling:** [Samsung Newsroom](https://news.samsung.com/us/samsung-ballie-ai-companion-robot-home-video-ces-2024/), link only. Still reuse unverified.
 
+### ElliQ
 
-### 2026-11-12 — audited consumer-robotics comparison
+- **Work ID:** `ap08`. AP08, Evan Sornstein, Elli-Q interface study.
+- **Inspected view:** `elliq-app` · Still. [Slide 8](https://evansornstein.com/wp-content/uploads/2025/09/Slide8.jpeg), 1800×1350, four screens in one sheet.
+- **Handling:** [Designer portfolio](https://evansornstein.com/elli-q/), link only. Sheet and embedded imagery reuse unverified.
 
-The old ten-reference inheritance remains history; it was not ten individually described media artifacts and is not added to this run. Current metadata records **20 qualifying unique still-led projects**. The percentage headings above were a template, not measured frequencies. This is an existing curated comparison label for restrained consumer robotics, not a verified self-named historical movement or an assertion that these manufacturers share Apple's authorship.
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `seams` · Observed | In `kuri-dock` a thin line arcs above two dark circles. The side oval ends over narrow vertical slots. Wheels appear below the docked body. | High for visible edges. No evidence that the oval opens. |
+| `optics` · Documented | `kuri-optics` describes Triple Ring and Mayfield integrating optical guidance for home navigation. | High for the stated design brief. The image alone cannot assign a function to each aperture. |
+| `contrast` · Observed | In `temi-mast` the black screen surround and dark base opening interrupt the white casing. In `ballie-floor` a dark rectangle sits beside a round yellow panel. | High for placement. Finish and exact materials remain unknown. |
+| `hierarchy` · Observed | The second screen in `elliq-app` isolates a white question on dark teal. The fourth groups orange interest labels on lighter teal. | High for composition. No transition or hardware visible. |
+| `unity` · Inferred | `kuri-dock`, `temi-mast` and `ballie-floor` keep a continuous outline around contrasting inserts. | Moderate across these three products. No claim about ease of use or response to input. |
+
+## 2026-11-12 — audited consumer-robotics comparison
+
+The old ten-reference inheritance remains history; it was not ten individually described media artifacts and is not added to this run. Current metadata records **20 qualifying unique still-led projects**. The percentage headings below were a template, not measured frequencies. This is an existing curated comparison label for restrained consumer robotics, not a verified self-named historical movement or an assertion that these manufacturers share Apple's authorship.
 
 ## Direct Media Audit
 
@@ -117,3 +129,42 @@ Context: [Apple ELEGNT research](https://machinelearning.apple.com/research/eleg
 ### Application decision
 
 Retain identity and relationships, replace filler and false material/motion universals. Contemporary fictional product quotation: original light dial, restrained off-white/graphite enclosure, quiet hierarchy, intentional status color and low-clutter room control. Read/Focus/Unwind change the lamp state, brightness drives the drawn dial, and the pausable focus timer performs a real local workflow. All fonts, hex values,270-degree dial, timing and15/25/45-minute choices are proposed application values. No robot/person photograph, Apple logo, camera/microphone access or claim of actual home-device control is needed. Source-motion and30-work research targets remain open.
+
+## Research History
+
+**2026-07-07 · Superseded.** See the [dated correction](#research-updates) before using the table or reference count.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | white, off-white, silver, graphite, black glass, pale blue highlights. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Type | system sans, sparse product microcopy, quiet hierarchy. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Texture | satin aluminum, glass, ceramic shells, frosted translucency, hidden seams. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Shape | rounded monoliths, orbs, lamp-like heads, pebble bodies. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Motion | gentle micro-tilts, lean-ins, projection reveals, smooth domestic motion. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Spatial | sparse domestic staging, object-as-hero, focused low-clutter cards. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Cultural markers | Apple design discipline, ELEGNT, ElliQ/Ballie, hidden complexity. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+
+## Image Descriptions
+
+1. [https://machinelearning.apple.com/research/elegnt-expressive-functional-movement](https://machinelearning.apple.com/research/elegnt-expressive-functional-movement) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
+2. [https://arxiv.org/html/2501.12493v1](https://arxiv.org/html/2501.12493v1) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
+3. [https://fuseproject.com/case-studies/elliq](https://fuseproject.com/case-studies/elliq) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
+4. [https://ifdesign.com/en/winner-ranking/project/ballie/699101](https://ifdesign.com/en/winner-ranking/project/ballie/699101) — Source evidence retained from the robotics expansion research corpus for Apple-core Tech.
+
+## Analysis
+
+Apple-core Tech is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+
+For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+
+## Connections
+
+Related to warm-minimalism through restraint, but cooler and more embodied; related to Bauhaus clarity, but less exposed/geometric.
+
+## Research Updates
+
+Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). Four links supply no named ten-work denominator or trait counts. The [November comparison](#direct-media-audit) lists 20 projects without frequency coding. Correct AP10 from front and rear to front three-quarter and side. AP08 supports app hierarchy alone. Hold AP16 finish claims until its exact view is located.
