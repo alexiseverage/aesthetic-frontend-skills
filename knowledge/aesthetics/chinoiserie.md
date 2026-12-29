@@ -2,7 +2,8 @@
 slug: chinoiserie
 label: Chinoiserie
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Museum collections and directly inspected complete artifacts; link-only publication"
 image_count: 32
 evidence_level: standard
@@ -12,104 +13,54 @@ aliases: ["European chinoiserie", "chinoiserie revival", "East Asian fantasy orn
 
 # Chinoiserie
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Lacquer black, deep red, porcelain white, cobalt, celadon, jade, gilt, coral, peach, and Rococo pastels. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
-| Type | Elegant serif display and restrained fine-detail labels; no generic brush-script or pseudo-calligraphy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
-| Texture | Lacquer gloss, porcelain sheen, gilding, painted wallpaper, silk, carved density, and screen-panel surfaces. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
-| Shape | Asymmetrical cartouches, fret borders, pagodas, branches, cranes, rocks, parasols, porcelain vessels, and panels. | Repeated UI modules echoing the source object model | Softened modern component variants |
-| Motion | Slow ceremonial panel reveals, delicate parallax, branch/trellis drift, and curtain/screen transitions. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
-| Spatial | Layered panels, inset scenes, ornamented borders, screen/cabinet logic, and aristocratic room envelopes. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
-| Cultural markers | European fantasy of China/East Asia, export porcelain, lacquer, pagodas, bamboo/trellis, colonial trade, and exoticism critique. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+Look between the scene and the edge of the [Meissen saucer](#meissen-saucer) made around 1723. A strip of white porcelain separates the painted scrolls from the gold rim. On [French cotton](#chinoiseries) around 1780, the garlands run on to the next scene. The surface changes how a European fantasy of China is framed. The textile can repeat across a room without a single central panel.
 
-## Image Descriptions
+Keep the maker, market and viewpoint in the caption. Chinese workshops produced export papers for European rooms. English makers also produced imitations. The [V&A](#paper-trade) and [Met](#critical-reception) accounts complicate the idea of a universally admired luxury. The Met examines how the fantasy sustained stereotypes of race and gender and how contemporary artists contest them.
 
-1. [https://www.vam.ac.uk/collections/chinoiserie] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-2. [https://www.metmuseum.org/essays/exoticism-in-the-decorative-arts] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-3. [https://www.metmuseum.org/press-releases/monstrous-beauty] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-4. [https://www.britannica.com/art/chinoiserie] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+The [November audit](#direct-media-audit) mixes eighteenth-century objects with later revivals, including Laura Ashley’s 1985 fabric. Of 32 works, 18 come from the V&A, eight from Cleveland and six from Chicago. British and French decorative arts predominate. This sample cannot establish a typical palette, a naming date or a rule for identifying Chinese work from its ornament.
 
-## Analysis
+## Work and Claim Record (v1)
 
-Chinoiserie is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: lacquer/porcelain surface logic + asymmetrical ornamental framing + European exoticist connotation + elite decorative density. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+Reopened the following records and complete stills on 2026-12-29. The two photographs revisit [November works](#complete-artifact-observations). The essays add context only. No reproductions published.
 
-Use as European chinoiserie or critical quotation, not as authentic Chinese design; avoid fake calligraphy, pan-Asian motif soup, and racialized exotic fantasy.
+### Meissen saucer
 
-Source-grounded implementation brief:
+- **Work ID:** `cma-99563`. Meissen Porcelain Factory, Germany, about 1723. Cleveland Museum of Art, 1919.186, gift of Rev. Alfred Duane Pell.
+- **Inspected view:** `saucer-face` · Still. [Complete front](https://openaccess-cdn.clevelandart.org/1919.186/1919.186_web.jpg), 750×689.
+- **Inspected view:** `saucer-credit` · Source text. [Cleveland, details and description](https://www.clevelandart.org/art/1919.186).
+- **Handling:** Cleveland marks the work open for copying, modification and distribution. Museum image, photographer unlisted. Analytical download only. Link without cropping or reuse.
 
-### 8) `chinoiserie`
-- `knowledge/aesthetics/chinoiserie.md`
-  - Define clearly as European decorative fantasy about China/East Asia, rooted in trade, ornament, and exoticism, not as a native Chinese design system. Source: `historical-cultural.md` / `chinoiserie`.
-  - Include the colonial/exoticist critique and modern racialized-fantasy cautions. Source: `historical-cultural.md` / `chinoiserie`.
-- `skills/aesthetic-literacy/aesthetics/chinoiserie.md`
-  - Core dimensions: lacquer/porcelain/gilt palette, high-detail refined typography, glossy decorative texture, pagoda/trellis/asymmetrical cartouche shapes, panelized immersive space.
-  - Anti-pattern: generic pan-Asian restaurant branding or fake brush-script “Asian” clichés.
-- Boundary guardrail
-  - Keep it distinct from `rococo`, `japonisme`, and actual Chinese visual traditions. Source: `historical-cultural.md` / `chinoiserie`.
+### Chinoiseries
 
-## Connections
+- **Work ID:** `aic-57141`. *Chinoiseries (Furnishing Fabric)*, Jouy-en-Josas, France, about 1780. Art Institute of Chicago, 1965.777, purchased with funds provided by Mrs. Howell B. Erminger, Jr.
+- **Inspected view:** `cotton-repeat` · Still. [Full museum image](https://www.artic.edu/iiif/2/1500b7a9-6c69-dab6-a06f-7d9bc9d9e1d3/full/843,/0/default.jpg), 843×1280. The repeat runs beyond the image.
+- **Inspected view:** `cotton-credit` · Source text. [Chicago collection record](https://api.artic.edu/api/v1/artworks/57141), artist, medium and public domain fields.
+- **Handling:** Chicago flags the work as public domain. Museum image, photographer unlisted. Analytical download only. Link without cropping or reproducing the scenes.
 
-Related aesthetics from the dictionary and candidate set:
-- Distinct from `rococo`, japonisme, guochao, and authentic Chinese visual traditions; it is European fantasy ornament rooted in trade, exoticism, and decorative invention.
+### Paper trade
 
-## Research Updates
+- **Work ID:** `vam-paper-trade`. Victoria and Albert Museum, *Chinese wallpapers and the chinoiserie style*.
+- **Inspected view:** `paper-markets` · Source text. [Guangzhou panel, Shenstone passage and Ord House repeat](https://www.vam.ac.uk/articles/chinese-wallpapers-and-the-chinoiserie-style).
+- **Handling:** Cite the museum and link only. No transfer of illustration rights assumed.
 
-Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+### Critical reception
 
-### Parent research excerpt
+- **Work ID:** `met-monstrous-beauty`. Metropolitan Museum of Art, *Monstrous Beauty*, 2025.
+- **Inspected view:** `revision` · Source text. [Opening curatorial statement and Shipwrecks and Sirens](https://www.metmuseum.org/exhibitions/monstrous-beauty-a-feminist-revision-of-chinoiserie/mb-inside-the-exhibition).
+- **Handling:** Cite the Met and link only. No exhibition image permissions assumed.
 
-## chinoiserie — Chinoiserie
+### Claims
 
-Evidence count
-- 4 core sources
-- 13 concrete V&A collection exemplars surfaced on the main collection page (mirror, wallpaper, japanned dressing table, Badminton Bed, porcelain groups, etc.)
-
-### Source bibliography / URLs
-Primary / institutional
-1. V&A, "Chinoiserie – Explore the Collections" — https://www.vam.ac.uk/collections/chinoiserie
-2. The Metropolitan Museum of Art, "Exoticism in the Decorative Arts" — https://www.metmuseum.org/essays/exoticism-in-the-decorative-arts
-3. The Metropolitan Museum of Art, "Met Exhibition to Reimagine the History of Chinoiserie Through a Feminist Lens" — https://www.metmuseum.org/press-releases/monstrous-beauty
-Secondary reference
-4. Encyclopaedia Britannica, "chinoiserie" — https://www.britannica.com/art/chinoiserie
-
-### Visual evidence summary
-- The V&A collection page shows British 18th-century furniture, wallpapers, porcelain groups, and ornament prints translating Chinese, Japanese, and broader East Asian motifs into European decorative schemes rather than documenting direct East Asian originals. The object set includes lacquered/japanned furniture, blue-and-white ceramics, asymmetrical ornament, and printed pattern books by Pillement. (V&A)
-- Britannica explicitly defines chinoiserie as fanciful European interpretation rather than accurate depiction, and ties it to Baroque/Rococo asymmetry, gilding, lacquering, blue-and-white ceramics, ornamental figures, and pagoda/garden forms. (Britannica)
-- The Met’s exoticism essay places the style inside a larger history of European fantasies of the non-West, imperial trade, and decorative novelty. (Met, Exoticism)
-- The Met’s 2025 "Monstrous Beauty" framing is critical for current use: chinoiserie also helped construct enduring racialized fantasies around Asian women and the "exotic East," so contemporary reuse cannot be treated as neutral ornament. (Met, Monstrous Beauty)
-
-### Seven-dimension synthesis
-Palette
-- Canonical: lacquer black, deep red, porcelain white, cobalt blue, celadon/jade greens, and gilt accents, drawn from japanned furniture, export porcelain, and Rococo gilding. (V&A; Britannica)
-- Common: coral, peach, pale green, and powdered pastels when the style merges with Rococo interiors or painted wallpaper. (Britannica; V&A)
-- Variant: high-contrast noir-black interiors and 1920s/1930s revival palettes; use only if explicitly doing later revival rather than core 18th-century mode. (Britannica)
-
-Type
-- Historical chinoiserie is object- and surface-led more than typographic, so typography in a digital entry should be treated as translational synthesis rather than as a historical given. Based on ornament prints, lacquer panels, and export ceramics, the strongest direction is elegant serif display or restrained calligraphic accenting with high contrast and fine detail, never generic brush-script "Asian" pastiche. (V&A; Met, Monstrous Beauty)
-
-Texture
-- Canonical: lacquer/japanning gloss, porcelain sheen, gilded ornament, painted wallpaper, and carved/printed surface density. (V&A; Britannica)
-- Common: silk and textile softness, screen-like panels, and reflective surfaces associated with elite interiors. (Britannica; Met, Exoticism)
-- Avoid: faux-cracked parchment, pseudo-calligraphy, or texture libraries that imply "ancient East" generically; that reproduces exoticist flattening rather than historically specific European decorative borrowing. (Met, Monstrous Beauty)
-
-Shape
-- Canonical: asymmetrical cartouches, fret/lattice borders, pagoda silhouettes, scrolling branches, cranes, rocks, parasols, and porcelain vessel profiles. (Britannica; V&A)
-- Common: curved mirrors, scalloped frames, pierced ornament, and nested room-within-room panels. (V&A)
-- Variant: Regency bamboo, trellis, or pavilion-heavy revivals. (Britannica)
-
-Motion
-- Historical source material is static decorative art, but digital translation should feel slow, ceremonial, and drifting rather than kinetic or playful. Suggested motion language: reveal by curtain/panel, floating lantern-like transitions, delicate parallax on branch/trellis motifs. This is synthesis from the ornamental density and asymmetry of collection objects. (V&A; Britannica)
-
-Spatial
-- Canonical: layered surfaces, framed panels, inset scenes, and ornamented borders that turn walls, screens, cabinets, and beds into immersive decorative envelopes. (V&A; Britannica)
-- Common: asymmetry inside otherwise aristocratic European room planning; the style often sits inside Baroque/Rococo spatial containers rather than replacing them wholesale. (Britannica)
-- For web: think compartmentalized panels, border systems, and carefully staged focal objects rather than open modernist space.
-
-Cultural markers
-- Canonical signifiers: pagodas, pseudo-Chinese landscapes, export porcelain, lacquer, bamboo/trellis, birds, flowering branches, parasols, and imagined courtly figures. (Britannica; V&A)
-- Critical marker for modern treatment: the style is inseparable from Europe
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `reserve` · Observed | In `saucer-face`, four points project from the red and gold scrolls into the white gap. Fine foliage follows the circular rim. | High for the visible edge. Glare obscures part of the lower curve. |
+| `repeat` · Observed | In `cotton-repeat`, the shelter at upper left returns lower down. Red branches cross the pale space diagonally to link neighboring scenes. | High for recurrence. The view gives no installed room dimensions. |
+| `credits` · Documented | Cleveland suggests Johann Gregor Herold as a possible painter in `saucer-credit`. Chicago credits Jean Baptiste Pillement after Pierre Charles Canot’s engravings and Christophe-Philippe Oberkampf as manufacturer of the copperplate-printed cotton in `cotton-credit`. | High for museum attributions. The painter remains uncertain. |
+| `reception` · Documented | In `paper-markets`, the V&A distinguishes Chinese mural sets sold in London from English repeats around 1700. William Shenstone mocked collectors’ displays of wealth. | High for the reported objection. The museum also documents sustained demand. |
+| `critique` · Documented | In `revision` the Met connects colonial trade and exoticism with persistent stereotypes and presents Asian and Asian American women artists’ challenges to them. | High for the exhibition’s interpretation. Individual makers’ intentions remain open. |
+| `frame` · Inferred | In `saucer-face` ornament closes around the scene. In `cotton-repeat` it carries the eye beyond it. | Moderate for these European objects. A border alone cannot identify provenance. |
 
 ## 2026-11-12 — Direct visual research update
 
@@ -196,3 +147,110 @@ After the working target, additional textile, vessel/furniture and frame/publica
 ### Research Updates — 2026-11-12
 
 Appended a deduplicated 32-work direct-media audit, corrected earlier generic synthesis, and separated source-supported context, observed form and proposed application. Canonical identity, family and aliases are preserved.
+
+## Research History
+
+The 2026-07-08 brief and its parent excerpt follow. See the [correction](#research-updates) before using the table.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Lacquer black, deep red, porcelain white, cobalt, celadon, jade, gilt, coral, peach, and Rococo pastels. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
+| Type | Elegant serif display and restrained fine-detail labels; no generic brush-script or pseudo-calligraphy. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
+| Texture | Lacquer gloss, porcelain sheen, gilding, painted wallpaper, silk, carved density, and screen-panel surfaces. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
+| Shape | Asymmetrical cartouches, fret borders, pagodas, branches, cranes, rocks, parasols, porcelain vessels, and panels. | Repeated UI modules echoing the source object model | Softened modern component variants |
+| Motion | Slow ceremonial panel reveals, delicate parallax, branch/trellis drift, and curtain/screen transitions. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
+| Spatial | Layered panels, inset scenes, ornamented borders, screen/cabinet logic, and aristocratic room envelopes. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
+| Cultural markers | European fantasy of China/East Asia, export porcelain, lacquer, pagodas, bamboo/trellis, colonial trade, and exoticism critique. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+
+## Image Descriptions
+
+1. [https://www.vam.ac.uk/collections/chinoiserie] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+2. [https://www.metmuseum.org/essays/exoticism-in-the-decorative-arts] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+3. [https://www.metmuseum.org/press-releases/monstrous-beauty] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+4. [https://www.britannica.com/art/chinoiserie] — Source evidence for Chinoiserie: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+
+## Analysis
+
+Chinoiserie is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: lacquer/porcelain surface logic + asymmetrical ornamental framing + European exoticist connotation + elite decorative density. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+
+Use as European chinoiserie or critical quotation, not as authentic Chinese design; avoid fake calligraphy, pan-Asian motif soup, and racialized exotic fantasy.
+
+Source-grounded implementation brief:
+
+### 8) `chinoiserie`
+- `knowledge/aesthetics/chinoiserie.md`
+  - Define clearly as European decorative fantasy about China/East Asia, rooted in trade, ornament, and exoticism, not as a native Chinese design system. Source: `historical-cultural.md` / `chinoiserie`.
+  - Include the colonial/exoticist critique and modern racialized-fantasy cautions. Source: `historical-cultural.md` / `chinoiserie`.
+- `skills/aesthetic-literacy/aesthetics/chinoiserie.md`
+  - Core dimensions: lacquer/porcelain/gilt palette, high-detail refined typography, glossy decorative texture, pagoda/trellis/asymmetrical cartouche shapes, panelized immersive space.
+  - Anti-pattern: generic pan-Asian restaurant branding or fake brush-script “Asian” clichés.
+- Boundary guardrail
+  - Keep it distinct from `rococo`, `japonisme`, and actual Chinese visual traditions. Source: `historical-cultural.md` / `chinoiserie`.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+- Distinct from `rococo`, japonisme, guochao, and authentic Chinese visual traditions; it is European fantasy ornament rooted in trade, exoticism, and decorative invention.
+
+### July log
+
+Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+
+### Parent research excerpt
+
+## chinoiserie — Chinoiserie
+
+Evidence count
+- 4 core sources
+- 13 concrete V&A collection exemplars surfaced on the main collection page (mirror, wallpaper, japanned dressing table, Badminton Bed, porcelain groups, etc.)
+
+### Source bibliography / URLs
+Primary / institutional
+1. V&A, "Chinoiserie – Explore the Collections" — https://www.vam.ac.uk/collections/chinoiserie
+2. The Metropolitan Museum of Art, "Exoticism in the Decorative Arts" — https://www.metmuseum.org/essays/exoticism-in-the-decorative-arts
+3. The Metropolitan Museum of Art, "Met Exhibition to Reimagine the History of Chinoiserie Through a Feminist Lens" — https://www.metmuseum.org/press-releases/monstrous-beauty
+Secondary reference
+4. Encyclopaedia Britannica, "chinoiserie" — https://www.britannica.com/art/chinoiserie
+
+### Visual evidence summary
+- The V&A collection page shows British 18th-century furniture, wallpapers, porcelain groups, and ornament prints translating Chinese, Japanese, and broader East Asian motifs into European decorative schemes rather than documenting direct East Asian originals. The object set includes lacquered/japanned furniture, blue-and-white ceramics, asymmetrical ornament, and printed pattern books by Pillement. (V&A)
+- Britannica explicitly defines chinoiserie as fanciful European interpretation rather than accurate depiction, and ties it to Baroque/Rococo asymmetry, gilding, lacquering, blue-and-white ceramics, ornamental figures, and pagoda/garden forms. (Britannica)
+- The Met’s exoticism essay places the style inside a larger history of European fantasies of the non-West, imperial trade, and decorative novelty. (Met, Exoticism)
+- The Met’s 2025 "Monstrous Beauty" framing is critical for current use: chinoiserie also helped construct enduring racialized fantasies around Asian women and the "exotic East," so contemporary reuse cannot be treated as neutral ornament. (Met, Monstrous Beauty)
+
+### Seven-dimension synthesis
+Palette
+- Canonical: lacquer black, deep red, porcelain white, cobalt blue, celadon/jade greens, and gilt accents, drawn from japanned furniture, export porcelain, and Rococo gilding. (V&A; Britannica)
+- Common: coral, peach, pale green, and powdered pastels when the style merges with Rococo interiors or painted wallpaper. (Britannica; V&A)
+- Variant: high-contrast noir-black interiors and 1920s/1930s revival palettes; use only if explicitly doing later revival rather than core 18th-century mode. (Britannica)
+
+Type
+- Historical chinoiserie is object- and surface-led more than typographic, so typography in a digital entry should be treated as translational synthesis rather than as a historical given. Based on ornament prints, lacquer panels, and export ceramics, the strongest direction is elegant serif display or restrained calligraphic accenting with high contrast and fine detail, never generic brush-script "Asian" pastiche. (V&A; Met, Monstrous Beauty)
+
+Texture
+- Canonical: lacquer/japanning gloss, porcelain sheen, gilded ornament, painted wallpaper, and carved/printed surface density. (V&A; Britannica)
+- Common: silk and textile softness, screen-like panels, and reflective surfaces associated with elite interiors. (Britannica; Met, Exoticism)
+- Avoid: faux-cracked parchment, pseudo-calligraphy, or texture libraries that imply "ancient East" generically; that reproduces exoticist flattening rather than historically specific European decorative borrowing. (Met, Monstrous Beauty)
+
+Shape
+- Canonical: asymmetrical cartouches, fret/lattice borders, pagoda silhouettes, scrolling branches, cranes, rocks, parasols, and porcelain vessel profiles. (Britannica; V&A)
+- Common: curved mirrors, scalloped frames, pierced ornament, and nested room-within-room panels. (V&A)
+- Variant: Regency bamboo, trellis, or pavilion-heavy revivals. (Britannica)
+
+Motion
+- Historical source material is static decorative art, but digital translation should feel slow, ceremonial, and drifting rather than kinetic or playful. Suggested motion language: reveal by curtain/panel, floating lantern-like transitions, delicate parallax on branch/trellis motifs. This is synthesis from the ornamental density and asymmetry of collection objects. (V&A; Britannica)
+
+Spatial
+- Canonical: layered surfaces, framed panels, inset scenes, and ornamented borders that turn walls, screens, cabinets, and beds into immersive decorative envelopes. (V&A; Britannica)
+- Common: asymmetry inside otherwise aristocratic European room planning; the style often sits inside Baroque/Rococo spatial containers rather than replacing them wholesale. (Britannica)
+- For web: think compartmentalized panels, border systems, and carefully staged focal objects rather than open modernist space.
+
+Cultural markers
+- Canonical signifiers: pagodas, pseudo-Chinese landscapes, export porcelain, lacquer, bamboo/trellis, birds, flowering branches, parasols, and imagined courtly figures. (Britannica; V&A)
+- Critical marker for modern treatment: the style is inseparable from Europe
+
+## Research Updates
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). Four references and 13 collection leads in the [brief](#chinoiserie--chinoiserie) give no inspected denominator. The [November audit](#direct-media-audit) counts 32 still works without trait tallies. Retain the [critique of exoticism](#analysis). Qualify the density requirement with the [saucer’s open ground](#meissen-saucer) and expand the [textile credit](#chinoiseries) beyond the designer alone. The proposed reveals have no historical timing evidence.

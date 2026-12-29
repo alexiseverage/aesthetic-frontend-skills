@@ -2,7 +2,8 @@
 slug: german-expressionist-horror
 label: German Expressionist Horror
 first_researched: "2026-08-02"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
 image_count: 16
 evidence_level: standard
@@ -12,40 +13,66 @@ aliases: ["expressionist horror", "caligari expressionism"]
 
 # German Expressionist Horror
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis — 2026-12-29
 
+Follow the pale stripe up the [Caligari roof](#caligari-set). It cuts left across a dark plane before the roof doubles back toward open sky. The windows lean away from the path. In Weimar-era horror the ground itself can feel unstable. Reviewing the film in February 1920, [Wilhelm Meyer](#a-berlin-review) praised the stillness of its distorted viewpoint and credited the Expressionist painters. He explicitly contrasted that effect with flicker.
 
-## Earlier Dimension Synthesis (2026-08-02)
+The [Marmorhaus poster](#berlin-publicity) winds the words *Du musst Caligari werden* into a spiral above a level date. In 1921 [Goldwyn](#american-publicity) set the US title on a zigzag and advertised an “impressionistic” manner. These are competing descriptions and distinct publicity designs. Neither shows an intertitle.
 
-| Dimension | Canonical | Common | Variant |
-|---|---|---|---|
-| Palette | Source-artifact colors and accessible seasonal contrast. | Accent colors reserved for stamps, labels, warnings, or route markers. | Simplified high-contrast UI themes. |
-| Type | Artifact-specific display lettering paired with readable body text. | Label, ticket, classroom, map, retail, or instruction-sheet captions. | System-font approximations when custom type licensing is unclear. |
-| Texture | Material traces from paper, chalk, plastic, photo, crate, ticket, or print process. | Low-opacity procedural texture that preserves readability. | Flat production variants for dense interfaces. |
-| Shape | Native artifact shapes such as tags, cards, maps, placards, cutouts, boards, labels, or ledgers. | Borders and dividers that echo the source medium. | Modern component radii when usability requires restraint. |
-| Motion | Implied behavior from revealing, stamping, sorting, route progress, flicker, or page turns. | Slow and contextual transitions with reduced-motion fallbacks. | Intentional stillness for print-first or archival treatments. |
-| Spatial | Source layout logic: shelves, boards, maps, ledgers, specimen grids, poster frames, or instruction sheets. | Dense but scannable hierarchy. | More spacious responsive adaptations. |
-| Cultural markers | The markers named in the canonical dictionary entry. | Contextual seasonal, educational, retail, agricultural, memorial, or horror cues. | Broader adjacent fall/Halloween references used sparingly. |
+The [November audit](#direct-media-audit) lists 16 works against a target of 30. Eight concern Caligari, including a museum model. The 15 still works also include American comparisons. Only [Nosferatu](#nosferatu) has logged playback, from a later restoration. The two opening samples leave the length of each card unknown.
 
-## Earlier Image Descriptions (2026-08-02)
+## Work and Claim Record (v1)
 
-No reusable image corpus was committed in this pass. The profile is based on the user-provided expansion brief plus the corresponding canonical dictionary entry; future research should add linked visual examples with rights notes before raising `image_count` or `evidence_level`.
+Reopened three complete stills and the source texts on 2026-12-29. The playback samples come from the [2026-11-12 record](#image-descriptions). No new playback or timing measurement. All images are linked for study only, without retention, display, cropping or production reuse.
 
-## Earlier Analysis (2026-08-02)
+### Caligari set
 
-German Expressionist Horror uses stark contrast, jagged geometry, theatrical typography, painted shadow, and distorted space to make unease structural. It is a modernist horror grammar, not simply black-and-white Halloween styling.
+- **Work ID:** `german-expressionist-horror-lacma-caligari-set`. Unknown photographer, Robert Wiene’s *Das Cabinet des Dr. Caligari*. Los Angeles County Museum of Art, Robert Gore Rifkind Center for German Expressionist Studies.
+- **Inspected view:** `roof-still` · Still. [Full published set photograph](https://unframed.lacma.org/sites/default/files/attachments/M82_287_1e.jpg), 600×458.
+- **Inspected view:** `roof-caption` · Source text. [Britt Salvesen, LACMA, 2014](https://unframed.lacma.org/2014/10/15/haunted-screens-german-cinema-1920s), set caption and Madness and Magic.
+- **Inspected view:** `production` · Source text. [Filmportal](https://www.filmportal.de/film/das-cabinet-des-dr-caligari_cb123ff9496d416c972e6cd8aaec08ca), Bauten, shooting dates and Uraufführung.
+- **Handling:** Credit LACMA’s Rifkind Center for the photograph and the two publishers for their records. Reproduction rights unconfirmed.
 
-This maintainer profile was created from the supplied expansion brief and the canonical dictionary entry during the 2026-08-02 batch. Evidence is marked limited because no independent image corpus was added in this pass; future research should append source records, representative artifacts, and claim-level provenance before raising confidence.
+### A Berlin review
 
-## Connections
+- **Work ID:** `meyer-filmkunst`. My (Dr. Wilhelm Meyer), *Filmkunst des Malers*, Vossische Zeitung, 29 February 1920.
+- **Inspected view:** `meyer-critique` · Source text. [Filmportal transcription](https://www.filmportal.de/node/6103/material/758441), discussion of the three painters.
+- **Handling:** Attribute the reading to Meyer and link the transcription. No facsimile rights assumed.
 
-Use the related and boundary notes in `skills/aesthetic-literacy/aesthetics/german-expressionist-horror.md` as the current production guidance. The main distinction for this batch is source-artifact logic: each aesthetic should preserve the native medium or setting rather than collapse into generic fall, Halloween, school, retail, farm, or spooky imagery.
+### Berlin publicity
 
-## Research Updates
+- **Work ID:** `commons-119531649`. Unsigned poster, Marmorhaus, Berlin, 26 February 1920.
+- **Inspected view:** `berlin-poster` · Still. [Complete file](https://upload.wikimedia.org/wikipedia/commons/c/c9/1920-02_anonyme_K%C3%BCnstlerInnen_Plakat_Du_musst_Caligari_werden%2C_im_Marmorhaus_am_Donnerstag%2C_den_26._Februar.jpg), 346×500. Large words and date legible.
+- **Handling:** [Commons record](https://commons.wikimedia.org/wiki/File:1920-02_anonyme_K%C3%BCnstlerInnen_Plakat_Du_musst_Caligari_werden,_im_Marmorhaus_am_Donnerstag,_den_26._Februar.jpg) cites Olaf Brill, marks public domain and requests a separate US tag. Designer unknown. Link only.
 
-Initial profile created on 2026-08-02 from the user-provided 20-aesthetic expansion list. Follow-up research should collect source/provenance records in the repository template format, with special cultural review for `dia-de-los-muertos-calavera-graphics`.
+### American publicity
+
+- **Work ID:** `commons-59458595`. Goldwyn Pictures Corp., press book ad in *Exhibitors Herald*, 11 June 1921, p. 65.
+- **Inspected view:** `goldwyn-ad` · Still. [Full ad](https://upload.wikimedia.org/wikipedia/commons/9/98/Das_Cabinet_des_Dr._Caligari_%281920%29_-_American_Ad_1921.jpg), 407×766. Small bottom copy degraded.
+- **Handling:** [Commons record](https://commons.wikimedia.org/wiki/File:Das_Cabinet_des_Dr._Caligari_(1920)_-_American_Ad_1921.jpg) marks US public domain. File metadata credits Michael A. Dean. Link only.
+
+### Nosferatu
+
+- **Work ID:** `nosferatu-film-1922`. F. W. Murnau, Prana-Film, 1922.
+- **Inspected view:** `restoration` · Source text. [Commons description](https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm), restoration and intertitle sources.
+- **Inspected view:** `november-stream` · Playable. [WebM](https://upload.wikimedia.org/wikipedia/commons/7/78/Nosferatu_%281922%29.webm), 1440×1080 source. November browser playback sampled at 00:04 and 00:31. The 01:26:12 frame was paused.
+- **Handling:** Cite the film and restoration separately. No rights to publish footage, frames or soundtrack assumed.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `roof` · Observed | In `roof-still` a light stripe bends above a triangular dark area. Two slanted windows sit just below the upper stretch. | High for direction and contrast. A photograph cannot separate painted from cast shadows throughout. |
+| `dates` · Documented | Salvesen dates the set photo to 1919 and describes hand-painted scenery in `roof-caption`. Filmportal credits Hermann Warm, Walter Reimann and Walter Röhrig in `production`, with filming in December 1919 and January 1920 and the Berlin premiere on 26 February. | High for the distinct events. Exact shutter date unknown. |
+| `review` · Documented | Meyer values calm distortion and names the three painters in `meyer-critique`. | High for one contemporary critical reading. No projection speed follows. |
+| `lettering` · Observed | In `berlin-poster` the command curls inside a square-edged frame and the date sits beneath a script venue name. In `goldwyn-ad` horizontal lines of sales copy lead to a tilted title in widening capitals. | High for layouts. The small files cannot establish a typeface. |
+| `vocabulary` · Inferred | Read against `meyer-critique`, the word “impressionistic” in `goldwyn-ad` shows that promotional and critical labels could diverge. | Moderate. One advertisement cannot establish American consensus. |
+| `version` · Documented | `restoration` identifies Luciano Berritúa’s 2006 restoration for the Friedrich Wilhelm Murnau Foundation and describes surviving German titles and reconstructions by trickWILK. | Moderate for the upload description. Individual sampled cards remain unattributed. |
+| `card-samples` · Observed · Timed | The November log for `november-stream` records a handwritten title at 00:04 and a cast card with dotted leaders at 00:31. | Moderate for these two positions only. No cut point, period projection rhythm or interface cadence established. |
 
 ## 2026-11-12 Direct-Media Correction
+
+> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
 
 Scope: Expressionist horror print/set vocabulary plus marked later/neighboring manifestations; no universal historical motion claim.
 
@@ -113,7 +140,7 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 - Cinémathèque française historical exhibition and decorator pages redirect to institution-wide maintenance notice; no archival drawing media could be viewed there.
 - Commons TheGolem.ogv is deleted, confirmed deletion log28December2021.
 - Caligari Commons adaptive player stalled; original576×448 stream accepted10:00–10:30 fragment but returned black during observation, so not counted as watched scene.
-- Nosferatu Commons and original stream played opening titles and late cyan-tinted scene; observed intervals recorded separately, no universal UI cadence inferred.
+- Nosferatu Commons and original stream played opening titles and late cyan-tinted scene; observed intervals recorded separately, no universal UI cadence inferred. [See the playback correction](#research-updates).
 
 ### Context sources
 
@@ -121,6 +148,43 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 - [LACMA curator: set drawings and atmosphere](https://unframed.lacma.org/2014/11/19/myths-and-legends-german-expressionist-cinema).
 - [BFI: film distinctions](https://www.bfi.org.uk/lists/10-great-german-expressionist-films).
 
+## Research History
+
+The August brief precedes the media audit in date. See the [correction](#research-updates) for limits on its lettering and motion claims.
+
+## Earlier Dimension Synthesis (2026-08-02)
+
+| Dimension | Canonical | Common | Variant |
+|---|---|---|---|
+| Palette | Source-artifact colors and accessible seasonal contrast. | Accent colors reserved for stamps, labels, warnings, or route markers. | Simplified high-contrast UI themes. |
+| Type | Artifact-specific display lettering paired with readable body text. | Label, ticket, classroom, map, retail, or instruction-sheet captions. | System-font approximations when custom type licensing is unclear. |
+| Texture | Material traces from paper, chalk, plastic, photo, crate, ticket, or print process. | Low-opacity procedural texture that preserves readability. | Flat production variants for dense interfaces. |
+| Shape | Native artifact shapes such as tags, cards, maps, placards, cutouts, boards, labels, or ledgers. | Borders and dividers that echo the source medium. | Modern component radii when usability requires restraint. |
+| Motion | Implied behavior from revealing, stamping, sorting, route progress, flicker, or page turns. | Slow and contextual transitions with reduced-motion fallbacks. | Intentional stillness for print-first or archival treatments. |
+| Spatial | Source layout logic: shelves, boards, maps, ledgers, specimen grids, poster frames, or instruction sheets. | Dense but scannable hierarchy. | More spacious responsive adaptations. |
+| Cultural markers | The markers named in the canonical dictionary entry. | Contextual seasonal, educational, retail, agricultural, memorial, or horror cues. | Broader adjacent fall/Halloween references used sparingly. |
+
+## Earlier Image Descriptions (2026-08-02)
+
+No reusable image corpus was committed in this pass. The profile is based on the user-provided expansion brief plus the corresponding canonical dictionary entry; future research should add linked visual examples with rights notes before raising `image_count` or `evidence_level`.
+
+## Earlier Analysis (2026-08-02)
+
+German Expressionist Horror uses stark contrast, jagged geometry, theatrical typography, painted shadow, and distorted space to make unease structural. It is a modernist horror grammar, not simply black-and-white Halloween styling.
+
+This maintainer profile was created from the supplied expansion brief and the canonical dictionary entry during the 2026-08-02 batch. Evidence is marked limited because no independent image corpus was added in this pass; future research should append source records, representative artifacts, and claim-level provenance before raising confidence.
+
+## Connections
+
+Use the related and boundary notes in `skills/aesthetic-literacy/aesthetics/german-expressionist-horror.md` as the current production guidance. The main distinction for this batch is source-artifact logic: each aesthetic should preserve the native medium or setting rather than collapse into generic fall, Halloween, school, retail, farm, or spooky imagery.
+
+### August log
+
+Initial profile created on 2026-08-02 from the user-provided 20-aesthetic expansion list. Follow-up research should collect source/provenance records in the repository template format, with special cultural review for `dia-de-los-muertos-calavera-graphics`.
+
 ## Research Updates
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
+
+- 2026-12-29: Retire the [August type and motion rows](#earlier-dimension-synthesis-2026-08-02) as evidence. No percentage bands or inspected sample were given. Narrow the [November support map](#dimension-synthesis) to the [set still](#caligari-set) for the roof, [period publicity](#berlin-publicity) for the spiral and [logged playback](#nosferatu) for the two cards. Keep the original mixed count of 16, including US comparisons and the museum reconstruction. The [generic game reference](#direct-media-audit) has no matching entry in the [work list](#image-descriptions). Reopen timing with independent playable copies and documented restoration histories.
+- 2026-12-29: The [November access note](#exclusions-and-remaining-access-gaps) overstates how much of *Nosferatu* played. The [inspection log](#image-descriptions) records advancing playback only at 00:04 and 00:31. The cyan frame at 01:26:12 was paused and gives no evidence of movement in that scene.

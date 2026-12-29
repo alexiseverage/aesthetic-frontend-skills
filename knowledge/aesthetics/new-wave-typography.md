@@ -2,7 +2,8 @@
 slug: new-wave-typography
 label: New Wave Typography / Swiss Punk
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: 2026-11-12 original museum media inspection and curatorial context; earlier text synthesis retained
 image_count: 31
 evidence_level: standard
@@ -12,55 +13,67 @@ aliases: ["Swiss Punk", "New Wave Design", "Swiss New Wave", "Weingart Style"]
 
 # New Wave Typography / Swiss Punk
 
-> Origin: A late-20th-century typographic approach that deliberately breaks strict Swiss grid orthodoxy through irregular spacing, angle shifts, weight collisions, and expressive composition. Provenance is strongest for the anti-grid typographic definition itself; interface translation should therefore stay careful about where expressive disruption helps and where it destroys usability.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+On [Wolfgang Weingart’s 1974 letterpress poster](#basel-letterpress), the small lines at the top still read like a form while the large black letters below share strokes and turn into puzzles. On [April Greiman’s 1977 film poster](#film-poster), even the small print follows the slope of the colored bands. The experiment changes how you read the letters while leaving a structure you can follow. A diagonal alone tells little. [Armin Hofmann](#theatre-season) already used one to separate a theatre name from its season in 1965.
 
-- https://en.wikipedia.org/wiki/New_Wave_(design)
-- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
-- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+[Weingart](#teaching-and-naming) attributes “New Wave” and “Swiss Punk” to Americans and disputes the idea that his teaching prescribed a style. Greiman’s diagonals precede her [first Macintosh in 1984](#hybrid-imagery). By 1987 her [*Pacific Wave*](#pacific-wave) makes the title itself appear to recede across the sheet. The [31 stills](#individually-inspected-image-descriptions) include predecessors and quieter commissions, with 16 records from Chicago alone. They leave motion and the first use of either name open.
 
-The original text-only synthesis below is retained as history. The 2026-11-12 direct-media review supersedes its universal palette, sans-only and motion prescriptions.
+## Work and Claim Record (v1)
 
-## Dimension Synthesis
+### Basel letterpress
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | black/white with sharp accent colors, poster-like contrast, editorial restraint around type experiments | red, cyan, acid yellow, photocopy neutrals | soft decorative palettes that undercut the typographic tension |
-| Type | varying weights in one word, irregular spacing, angled setting, typographic collision as structure | condensed grotesks, modular sans, grid-breaking captions | calm neutral UI type scales with no expressive typography |
-| Texture | mostly typographic texture from overlap, scale shifts, and print-era reproduction tension | halftone traces, poster grain, photocopy residue | glassy polished interface texture |
-| Shape | slanted baselines, text blocks as shapes, abrupt crops, bars/rules serving type rhythm | rotated labels, diagonal dividers, off-axis captions | fully orthogonal app chrome with no compositional friction |
-| Motion | minimal but assertive: directional slides, abrupt reflow, type-driven reveals | step shifts, headline snap-ins | ornamental motion that competes with already aggressive typography |
-| Spatial | broken or subverted grids, asymmetric editorial fields, deliberate tension between order and disruption | poster modules, magazine hero layouts | dense transactional forms where misalignment harms comprehension |
-| Cultural markers | post-Swiss typographic rebellion, Wolfgang Weingart lineage, expressive anti-neutral editorial systems | poster/magazine experimentation, design-school revival | generic “bold type” stripped of grid tension |
+- **Work ID:** `nw-26`. Wolfgang Weingart, *NR. 4*, Kunstgewerbeschule, Basel, 1974. Letterpress. Cooper Hewitt 1997-19-140.
+- **Inspected view:** `basel-four` · Still. [Complete sheet](https://www.cooperhewitt.org/wp-content/uploads/2015/05/weingart.jpg), 726×1024 fitted to screen, reopened 2026-12-29.
+- **Handling:** Cooper Hewitt image, gift of anonymous donor. Photographer and reuse rights unconfirmed. Study link only.
 
-## Image Descriptions
+### Film poster
 
-No dedicated image corpus was collected during this pass. The profile is grounded in a direct typographic summary and accessibility references instead:
+- **Work ID:** `nw-25`. April Greiman, *Please Please Me, Anyone Will Do*, Pacific Coast Films, Los Angeles, 1977. Offset lithograph. Cooper Hewitt 1997-19-286.
+- **Inspected view:** `film-stripes` · Still. [Complete sheet](https://www.cooperhewitt.org/wp-content/uploads/2015/05/greiman.jpg), 687×1024 fitted to screen, reopened 2026-12-29.
+- **Handling:** Cooper Hewitt image, gift of Ken Friedman. Photographer and reuse rights unconfirmed. Study link only.
 
-1. [https://en.wikipedia.org/wiki/New_Wave_(design)] — strongest source in this pass; explicitly defines New Wave typography as defying strict grid arrangement, with inconsistent letterspacing, varying typeweights, and non-right-angle setting.
-2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline when expressive typography becomes the primary carrier of structure.
-3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — baseline for keeping already-high-tension type systems from becoming overanimated.
+### Theatre season
 
-## Analysis
+- **Work ID:** `nw-24`. Armin Hofmann, Stadttheater Basel, 1965/66 season, 1965. Offset lithograph. Cooper Hewitt 1997-19-144.
+- **Inspected view:** `season-slash` · Still. [Complete sheet](https://www.cooperhewitt.org/wp-content/uploads/2015/05/hoffman.jpg), 720×1018 fitted to screen, reopened 2026-12-29.
+- **Handling:** Cooper Hewitt image, gift of Ken Friedman. Photographer and reuse rights unconfirmed. Study link only.
 
-The defining evidence for New Wave typography is formal rather than thematic: the cited overview explicitly identifies grid defiance, inconsistent spacing, weight variation within words, and angled typesetting. That supports a frontend translation in which type itself becomes the visual engine — especially in editorial heroes, poster-like landing pages, event graphics, and arts-culture sites.
+### Pacific Wave
 
-Representative interface patterns are oversized typographic hero blocks, off-axis pull quotes, angled labels, abrupt cropping, and navigation systems where type clusters define mood before icons or illustrations do. The style is strongest in expressive editorial or campaign contexts where visual friction is part of the message.
+- **Work ID:** `nw-03`. April Greiman, *Pacific Wave, Museo Fortuny*, published 1987. Color offset lithograph. V&A E.1499-2010.
+- **Inspected view:** `wave-title` · Still. [Complete poster](https://framemark.vam.ac.uk/collections/2011EN9649/full/!1400,1400/0/default.jpg), 1050×1400 fitted to screen, reopened 2026-12-29.
+- **Inspected view:** `wave-credit` · Source text. [V&A object record](https://api.vam.ac.uk/v2/museumobject/O1176678), designer, publication and technique checked 2026-12-29.
+- **Handling:** V&A reproduction of Greiman’s poster. Individual photographer and reuse rights unconfirmed. Study link only.
 
-Accessibility constraints are sharp. Irregular spacing, angle changes, and overlapping type can all undermine readability if extended beyond display contexts. Body copy, forms, and core navigation should usually remain more disciplined than the hero treatment, and motion should not add further instability to already-tense compositions.
+### Poster credits
 
-Anti-patterns for implementation: using New Wave distortion for all text, rotating dense paragraphs, mistaking random misalignment for typographic intelligence, and importing the label without the post-Swiss tension between discipline and rebellion. The evidence supports a targeted expressive typographic system, not generalized chaos.
+- **Work ID:** `davidson-friedman`. Gail Davidson, Cooper Hewitt, 2015.
+- **Inspected view:** `print-captions` · Source text. [The Dan Friedman Collection](https://www.cooperhewitt.org/2015/05/20/the-dan-friedman-collection/), three captions and closing discussion of Greiman, reopened 2026-12-29.
+- **Handling:** Link only. Captions identify the three sheets above.
 
-## Connections
+### Teaching and naming
 
-- `swiss-international` — direct foil; New Wave Typography rebels against the stricter grid discipline associated with Swiss modernism.
-- `desktop-publishing` — can overlap in editorial/page-making contexts, though Desktop Publishing is tool/workspace oriented rather than typographic rebellion oriented.
-- `web-2-gloss` — near-opposite mood: Web 2.0 Gloss is rounded and reassuring where New Wave is typographically abrasive and experimental.
+- **Work ID:** `tam-weingart`. Keith Tam, *Wolfgang Weingart’s typographic landscape*, article and interview transcript.
+- **Inspected view:** `basel-teaching` · Source text. [Question on fashion and trends, pp. 6–7](https://keithtam.net/wp-content/uploads/2019/07/weingart_article_qa_keithtam.pdf#page=6), read 2026-12-29.
+- **Handling:** Link only. The article’s illustration permissions do not extend to this study.
 
-## Research Updates
+### Hybrid imagery
 
-- 2026-07-15 — Initial limited research profile created from a direct typographic summary and accessibility references.
+- **Work ID:** `moma-first-look`. Museum of Modern Art, New York, 2025.
+- **Inspected view:** `greiman-terms` · Source text. [April Greiman installation](https://www.moma.org/calendar/exhibitions/5827), opening description, reopened 2026-12-29.
+- **Handling:** Link only. No installation photographs counted.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `two-scales` · Observed | In `basel-four` closely ruled lines flank the number. Below, a T-like top shares a stem with two short bars and a U-shaped bend. | High for the joins. The small text is too fine to transcribe reliably. |
+| `title-size` · Observed | In `wave-title` white letters get smaller as they climb the black field above a bright rectangular panel. A second, finer line rises more steeply. | High for direction and relative size. Fine text remains hard to read. |
+| `directions` · Observed | In `film-stripes` the green subtitle continues into a green stripe. The distributor credit follows a parallel line near the foot. In `season-slash` a sloping rule divides two blocks of horizontal type. | High for placement. The sheets give no sequence of eye movements. |
+| `printing` · Documented | Davidson’s `print-captions` distinguish Weingart’s letterpress from the two offset prints. The V&A also records color offset in `wave-credit`. Davidson stresses the disruptive effect of Greiman’s diagonals. | Strong for the published credits. Her reading concerns the image as a whole. |
+| `names` · Documented | In `basel-teaching` Weingart recalls presenting experiments in 1972 and credits Greiman with bringing them to commercial work. He distinguishes American naming from his aims in Basel. In `greiman-terms` MoMA attributes “hybrid imagery” to Greiman and dates her first Macintosh to 1984. | Strong for these attributed accounts. Neither establishes a single founder or dates a digital origin for the print experiments. |
+| `reading` · Inferred | In `basel-four` the contrast lies between two scales of type. In `film-stripes` the text aligns with bands that cut across the image. In `wave-title` the narrowing letters suggest depth. In `season-slash` the rule divides information without changing the baselines. | Moderate for this distinction. A modern screen with tilted labels alone would reproduce a feature shared with the predecessor. |
 
 ## Direct Media Audit
 
@@ -133,4 +146,58 @@ The initial profile's mandatory restrained palette, exclusively sans-serif requi
 
 Do not collapse this into punk-zine roughness, generic Memphis confetti, 1990s distressed typography or contemporary kinetic-type spectacle. Material/reproduction layers and intentional hierarchy should carry the distinction. A frontend journal can let readers move between compositions while preserving a stable reading pane and clear controls; no historical responsive behavior or animation is implied.
 
+## Research History
+
+The 2026-07-15 origin note and estimates predate the poster study. See the [correction](#research-updates).
+
+> Origin: A late-20th-century typographic approach that deliberately breaks strict Swiss grid orthodoxy through irregular spacing, angle shifts, weight collisions, and expressive composition. Provenance is strongest for the anti-grid typographic definition itself; interface translation should therefore stay careful about where expressive disruption helps and where it destroys usability.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/New_Wave_(design)
+- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+
+The original text-only synthesis below is retained as history. The 2026-11-12 direct-media review supersedes its universal palette, sans-only and motion prescriptions.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | black/white with sharp accent colors, poster-like contrast, editorial restraint around type experiments | red, cyan, acid yellow, photocopy neutrals | soft decorative palettes that undercut the typographic tension |
+| Type | varying weights in one word, irregular spacing, angled setting, typographic collision as structure | condensed grotesks, modular sans, grid-breaking captions | calm neutral UI type scales with no expressive typography |
+| Texture | mostly typographic texture from overlap, scale shifts, and print-era reproduction tension | halftone traces, poster grain, photocopy residue | glassy polished interface texture |
+| Shape | slanted baselines, text blocks as shapes, abrupt crops, bars/rules serving type rhythm | rotated labels, diagonal dividers, off-axis captions | fully orthogonal app chrome with no compositional friction |
+| Motion | minimal but assertive: directional slides, abrupt reflow, type-driven reveals | step shifts, headline snap-ins | ornamental motion that competes with already aggressive typography |
+| Spatial | broken or subverted grids, asymmetric editorial fields, deliberate tension between order and disruption | poster modules, magazine hero layouts | dense transactional forms where misalignment harms comprehension |
+| Cultural markers | post-Swiss typographic rebellion, Wolfgang Weingart lineage, expressive anti-neutral editorial systems | poster/magazine experimentation, design-school revival | generic “bold type” stripped of grid tension |
+
+## Image Descriptions
+
+No dedicated image corpus was collected during this pass. The profile is grounded in a direct typographic summary and accessibility references instead:
+
+1. [https://en.wikipedia.org/wiki/New_Wave_(design)] — strongest source in this pass; explicitly defines New Wave typography as defying strict grid arrangement, with inconsistent letterspacing, varying typeweights, and non-right-angle setting.
+2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline when expressive typography becomes the primary carrier of structure.
+3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — baseline for keeping already-high-tension type systems from becoming overanimated.
+
+## Analysis
+
+The defining evidence for New Wave typography is formal rather than thematic: the cited overview explicitly identifies grid defiance, inconsistent spacing, weight variation within words, and angled typesetting. That supports a frontend translation in which type itself becomes the visual engine — especially in editorial heroes, poster-like landing pages, event graphics, and arts-culture sites.
+
+Representative interface patterns are oversized typographic hero blocks, off-axis pull quotes, angled labels, abrupt cropping, and navigation systems where type clusters define mood before icons or illustrations do. The style is strongest in expressive editorial or campaign contexts where visual friction is part of the message.
+
+Accessibility constraints are sharp. Irregular spacing, angle changes, and overlapping type can all undermine readability if extended beyond display contexts. Body copy, forms, and core navigation should usually remain more disciplined than the hero treatment, and motion should not add further instability to already-tense compositions.
+
+Anti-patterns for implementation: using New Wave distortion for all text, rotating dense paragraphs, mistaking random misalignment for typographic intelligence, and importing the label without the post-Swiss tension between discipline and rebellion. The evidence supports a targeted expressive typographic system, not generalized chaos.
+
+## Connections
+
+- `swiss-international` — direct foil; New Wave Typography rebels against the stricter grid discipline associated with Swiss modernism.
+- `desktop-publishing` — can overlap in editorial/page-making contexts, though Desktop Publishing is tool/workspace oriented rather than typographic rebellion oriented.
+- `web-2-gloss` — near-opposite mood: Web 2.0 Gloss is rounded and reassuring where New Wave is typographically abrasive and experimental.
+
+## Research Updates
+
+- 2026-07-15 — Initial limited research profile created from a direct typographic summary and accessibility references.
 - 2026-11-12: Appended 31 directly inspected museum artifacts with context, boundary examples and a claim map; updated evidence/count without erasing the initial pass. Strengthened type, material and spatial confidence while leaving actual motion unknown. Preserved canonical identity and lookup aliases.
+- 2026-12-29: Withdraw the [July percentages](#dimension-synthesis). July had no inspected sample or trait counts. The [November records](#individually-inspected-image-descriptions) cover 31 works without measuring those rates. Qualify the [anti-grid account](#research-history) in light of Weingart’s testimony, nw-03 and nw-24 through nw-26. The continuity of the rules and the alignment of the credits matter alongside disruption.
