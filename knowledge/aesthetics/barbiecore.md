@@ -2,7 +2,8 @@
 slug: barbiecore
 label: Barbiecore
 first_researched: "2026-07-08"
-last_updated: "2026-11-11"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 35
 evidence_level: standard
@@ -12,95 +13,61 @@ aliases: ["Barbie aesthetic", "Barbie pink aesthetic", "doll-pop glam"]
 
 # Barbiecore
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | Hot pink, bubblegum, fuchsia, glossy white, black, metallic silver, lavender, and candy brights. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
-| Type | Rounded glamorous display type, polished pop sans, doll-packaging hierarchy, and legible labels. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
-| Texture | Gloss, satin, patent, sequins, metallics, faux fur, crystals, shiny plastics, and beauty-counter polish. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
-| Shape | Dollhouse curves, hearts, stars, platforms, vanity objects, and sculpted hyperfeminine cards. | Repeated UI modules echoing the source object model | Softened modern component variants |
-| Motion | Peppy performative entrances, sparkle flashes, premiere-night pop, and theatrical readable state changes. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
-| Spatial | Showroom, vanity table, dreamhouse, spotlight, and product-display staging. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
-| Cultural markers | Barbie doll history, pink spectacle, convertibles, rollerblades, celebrity cosplay, tiaras, and runway pink. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+Look at what the pink frame reveals. Mattel’s [ski chalet](#ski-chalet) presents a furnished miniature through a clear window. Outside the box the open wall still lets you look in. Robert Best’s [Pink Collection gown](#pink-collection-doll-4) lifts at the front to show off embroidered boots. Even the paler [film doll](#movie-gingham) coordinates pink gingham down to the belt. That attention to staging and accessories gives Barbiecore a doll-world context beyond a wash of hot pink.
 
-## Image Descriptions
+The [1959 doll and 1962 house](#design-museum-exhibition) predate the [2022 fashion coverage](#summer-fashion) by decades. Alice Cary uses the name to connect Valentino looks to the film publicity. Of the [35 commercial designs](#direct-media-audit), 34 come from Mattel’s catalogue and one from a museum shop. How people interpret the style independently remains open.
 
-1. [https://www.vogue.com/article/barbie-fashion-is-everywhere-this-summer] — Source evidence for Barbiecore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
-2. [https://www.cnn.com/2023/06/22/style/paris-hilton-remember-when-barbiecore] — Source evidence for Barbiecore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+## Work and Claim Record (v1)
 
-## Analysis
+Reopened three complete Mattel images and the linked texts on 2026-12-29. Lowercase keys match the [November numbers](#individually-inspected-qualifying-records). No product photographer or reproduction licence was verified. Keep product photography, character designs and marks out of reuse pending individual clearance.
 
-Barbiecore is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: high-chroma pink dominance + doll/pop glamour + glossy surface + self-aware mainstream spectacle. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+### Ski chalet
 
-Use the source-backed boundary notes; do not reduce the aesthetic to palette alone or flatten adjacent traditions into a generic moodboard.
+- **Work ID:** `bb12`. BB12, Mattel, [Mini Barbie Land, JFY51](https://shop.mattel.com/products/barbie-mini-barbie-land-doll-house-playset-ski-chalet-jfy51).
+- **Inspected view:** `chalet-pair` · Still. [Box at left and open rooms at right](https://cdn.shopify.com/s/files/1/0600/0141/9429/files/2909aea93f8d071c44266e593e2207234fcc261f.jpg?v=1763414525), 2000×2000.
+- **Handling:** Link only to Mattel’s composite. One design in both presentations.
 
-Source-grounded implementation brief:
+### Pink Collection Doll 4
 
-### 3) `barbiecore`
-- `knowledge/aesthetics/barbiecore.md`
-  - Frame as a recurring doll/pop-glam lineage intensified by the 2022–2023 film/runway cycle, not just a one-season meme. Source: `fashion-lifestyle.md` / `barbiecore`.
-- `skills/aesthetic-literacy/aesthetics/barbiecore.md`
-  - Core dimensions: high-chroma pink dominance, glossy/patent/sequin texture, figure-forward glam silhouette, pop-performative motion, showroom-like spatial logic.
-  - Anti-pattern: “any pink aesthetic.”
-- Boundary guardrail
-  - Distinguish from `y2k`, `mcbling`, and generic maximalism while acknowledging overlap. Source: `fashion-lifestyle.md` / `barbiecore`.
+- **Work ID:** `bb15`. BB15, Mattel Creations, HBX96, Robert Best, released 28 September 2022.
+- **Inspected view:** `gown-front` · Still. [Full length, raised front hem](https://cdn.shopify.com/s/files/1/0568/1132/3597/products/r2xst2seo17342mrr7xk.jpg?v=1708501556), 2000×2000.
+- **Inspected view:** `best` · Source text. [Mattel specifications and The Details](https://creations.mattel.com/products/barbie-pink-collection-doll-4-hbx96), designer statement on the boots.
+- **Handling:** Link only to Mattel’s photograph and credit Best for the design.
 
-## Connections
+### Movie gingham
 
-Related aesthetics from the dictionary and candidate set:
-- Distinct from generic pink, `y2k`, and `mcbling`: it needs doll/pop-glam spectacle, glossy surface, and Barbie-coded hyperfemininity.
+- **Work ID:** `bb23`. BB23, Mattel Creations, HPJ96, Robert Best and Linda Kyaw-Merschon.
+- **Inspected view:** `checks` · Still. [Front with raised hand](https://cdn.shopify.com/s/files/1/0568/1132/3597/files/bzzyzhoignczfphlhc4n.jpg?v=1770669933), 2000×2000.
+- **Inspected view:** `movie-credit` · Source text. [Mattel product description and designer field](https://creations.mattel.com/products/barbie-the-movie-doll-hpj96).
+- **Handling:** Link only to Mattel’s product image. The doll credits concern this toy.
 
-## Research Updates
+### Design Museum exhibition
 
-Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+- **Work ID:** `museum-history`. Design Museum, *Barbie: The Exhibition*.
+- **Inspected view:** `overview` · Source text. [Exhibition overview](https://designmuseum.org/exhibitions-and-displays/barbie-the-exhibition), 1962 house caption.
+- **Inspected view:** `highlights` · Source text. [Exhibition highlights](https://designmuseum.org/exhibitions-and-displays/barbie-the-exhibition/10-unmissable-highlights-from-barbietheexhibition), debut, Dream Furniture and Magical Mansion.
+- **Handling:** Cite only. No exhibition images reproduced.
 
-### Parent research excerpt
+### Summer fashion
 
-## `barbiecore` — Barbiecore
+- **Work ID:** `vogue-summer`. Alice Cary, Vogue, 29 June 2022.
+- **Inspected view:** `cary` · Source text. [Barbiecore Is Everywhere This Summer](https://www.vogue.com/article/barbie-fashion-is-everywhere-this-summer), film set and Valentino coverage.
+- **Handling:** Cite only. No celebrity photographs reused.
 
-Evidence count: 2 core sources
+### Claims
 
-### Bibliography
-1. Alice Cary, "Barbiecore Is Everywhere This Summer," Vogue (2022). https://www.vogue.com/article/barbie-fashion-is-everywhere-this-summer
-2. Leah Dolan, "Remember when Paris Hilton wore a Barbie-branded handbag to a Britney Spears concert?" CNN Style (2023). https://www.cnn.com/2023/06/22/style/paris-hilton-remember-when-barbiecore
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `rooms` · Observed | In `chalet-pair` a white slide borders the rooms both inside and outside the clear shell. A television and fireplace occupy the same pink wall in both views. | High for placement. The composite cannot demonstrate play behavior. |
+| `framing` · Observed | In `gown-front` broad solid fuchsia folds part above a narrow field of pink and silver motifs on black. | High for contrast. For the embroidery, see Mattel’s account below. |
+| `pattern` · Observed | In `checks` the small pink and white squares turn diagonally at the belt and sit inside a white buckle. | High for pattern direction. No calibrated color measurement. |
+| `purpose` · Documented | `best` credits Best, specifies taffeta and embroidery and explains how the gown draws attention to the boots. `movie-credit` names both designers and links the gingham dress to the film. | High for product credits. Best’s stated intent applies to HBX96 alone. |
+| `chronology` · Documented | `highlights` dates the doll to 1959 and the opulent pink mansion to 1991. `overview` dates the first house to 1962. `cary` applies Barbiecore to film styling and Valentino looks in 2022. | High for dates and usage. Neither priority in naming nor a formal Valentino collaboration follows. |
+| `display` · Inferred | `chalet-pair` and `gown-front` frame a smaller attraction. `checks` keeps the coordination while softening the pink. | Moderate for these product branches. A checked dress in isolation could support other readings. |
 
-### Visual evidence summary
-Vogue documents the 2022 breakout around Margot Robbie's Barbie film stills, hot pink Valentino Pink PP, celebrity adoption, metallic separates, and the "more is more" ethos ([1]). CNN supplies the longer lineage: Barbie launched in 1959; 1990s designer-Barbie collaborations and 1990s/early-2000s super-feminine runway looks prefigure the term; Paris Hilton's 2001 hot-pink, tiara, glossy-lip, furry Barbie-bag look becomes a pre-Barbiecore pop-cultural prototype ([2]). Together they show Barbiecore as both film-boosted microtrend and recurring hyperfeminine pop spectacle.
-
-### Seven-dimension synthesis
-- Palette: Hot pink is canonical, especially saturated bubblegum/fuchsia/Valentino-pink ranges, with supporting white, glossy black, metallic silver, lavender, and candy brights. Pale pink alone is insufficient; some degree of high-chroma pink insistence is required ([1], [2]).
-- Type: Rounded, bubbly, glamorous display treatments and polished sans-serif support text. Typography can be playful and shiny, but should still read as mainstream pop rather than twee scrapbook.
-- Texture: Gloss, satin, patent, sequins, metallics, faux fur, crystals, shiny plastics, and polished beauty-surface finishes are central ([1], [2]).
-- Shape: Figure-hugging minis, platform shoes, flared trousers, dollhouse curves, heart/star accessories, roller-disco references, and sculpted hyper-feminine silhouettes ([1], [2]).
-- Motion: Peppy, performative, camera-aware, and extroverted. Motion can be bouncier and more overtly pop than in most adjacent aesthetics; this is one of the few aesthetics that tolerates theatricality well ([1]).
-- Spatial: Maximal but legible. Barbiecore likes spotlight composition, vanity-table layouts, dreamhouse staging, and product-display confidence more than cluttered chaos. It is glamorous showroom space, not messy maximalism ([1], [2]).
-- Cultural markers: Barbie doll history, Mattel iconography, movie tie-ins, pink convertibles/rollerblades, celebrity cosplay, Y2K starlet energy, tiaras, and fashion-week hot pink runway moments ([1], [2]).
-
-### Related-aesthetic boundaries
-- Versus `y2k`: barbiecore often borrows Y2K celebrity styling, but it is more narrowly organized around Barbie-coded hyperfemininity and pink spectacle than general millennium futurism or mall-pop nostalgia ([2]).
-- Versus `maximalism`: barbiecore is a specific glam-pop subset; maximalism accepts many palettes and motifs, while barbiecore needs doll/Barbie-coded femininity and pink centrality.
-- Versus `coquette`: coquette is softer, flirtier, lace-and-ribbon romanticism; barbiecore is louder, shinier, and more commercial-pop.
-- Versus `warm-minimalism`: essentially opposite in palette temperature, finish, and restraint.
-
-### Implementation notes for dictionary entry
-- Non-negotiables: high-chroma pink dominance + hyperfeminine glam object vocabulary + glossy/pop surface treatment + knowingly performative attitude.
-- Connotation mode can alternate between nostalgic quotation and contemporary revival. The 2022 wave is a contemporary revival through film/paparazzi/runway culture, but many references intentionally quote 1990s/2000s celebrity Barbie performance ([1], [2]).
-- Important framing nuance: barbiecore is not simply "pink." It is pink plus doll/pop glamour plus mainstream spectacle.
-- Likely aliases: Barbie aesthetic, Barbie pink aesthetic. Avoid treating McBling as a synonym; overlap exists, but McBling is more trash-glam celebrity tabloid/Y2K-luxury coded.
-
-### Website-showcase guidance
-Toast/notification is the assigned website component. This is a strong fit: glamorous pop-up cards, glossy rounded corners, sparkle or flash accents, playful entrance motion, and bold hierarchy. Use one hero pink plus white/metallic support. Toast states can riff on doll packaging, vanity labels, or premiere-night announcements. Keep readability high; a Barbie-pink object with illegible white text will fail instantly.
-
-### Cultural-sensitivity / caution notes
-Barbiecore carries obvious femininity politics. Avoid implying that hyperfemininity is inherently childish, trivial, or limited to a single body type. Better framing: self-aware, mainstream pop femininity with runway and celebrity amplification ([1], [2]).
-
-### Unresolved ambiguities
-- The boundary between barbiecore and pink-led Y2K/McBling can blur in celebrity examples; downstream entry should mention Y2K adjacency explicitly.
-- Film-marketing-era Barbiecore may over-index on specific 2022-2023 references; dictionary entry should preserve the deeper doll
-
-
-### 2026-11-11 — direct-media audit and people-free application
+## 2026-11-11 — direct-media audit and people-free application
 
 The inherited two source links remain historical bibliography, not two individually inspected pictures to add to the new count. Current metadata records **35 qualifying unique still-led designs/projects**. Earlier percentage columns were a template, not measured frequencies, and performative motion was a proposed translation, not observed timing. The working target of 30 is met; additional volume does not establish exact fonts, source motion or a universal body/gender ideal.
 
@@ -110,9 +77,11 @@ The inherited two source links remain historical bibliography, not two individua
 
 Coverage includes Mattel playsets/furniture, Signature/film fashion, Dragon Glassware collaboration and a Design Museum retail installation. These are three useful making contexts but heavily dependent on the Barbie commercial universe, not independent proof of every community's Barbiecore fashion practice. Product SKU is a discovery key, not sufficient uniqueness: finish and scale variants were visually regrouped. Public Mattel product JSON pages 1–4 and the Creations collection exposed a broader 85-candidate pool. Valentino Pink PP and museum design-history pages were read as context; no unviewed Valentino image is counted. Museum photographs of one shop remain one project.
 
+See the [December correction](#research-updates) to the museum dates and the scope of the following ID ranges.
+
 Context: the [Design Museum exhibition](https://designmuseum.org/exhibitions/barbie-the-exhibition) treats the doll as a designed world spanning fashion, furniture, architecture and vehicles. Its [highlights](https://designmuseum.org/exhibitions/barbie-the-exhibition/10-unmissable-highlights-from-barbietheexhibition) include the 1962 house and 1978 Dream Furniture; this history includes colors beyond pink. The museum's [2024–2025 shop](https://designmuseum.org/exhibitions/barbie-the-exhibition/barbie-the-exhibition-shop) explicitly translates Dreamhouse staging into a retail environment. [Valentino Pink PP](https://www.valentino.com/en-sk/fashionshow/valentino-pink-pp-collection) is adjacent runway context, not evidence that all monochrome pink design is Barbiecore. Earlier 2022/2023 reporting remains the term/revival context; no sole-origin claim is made.
 
-### Current claim-to-artifact map
+### November claim-to-artifact map
 
 | Dimension | Observed support / variants | Confidence and limits |
 |---|---|---|
@@ -199,3 +168,98 @@ Context: the [Design Museum exhibition](https://designmuseum.org/exhibitions/bar
 ### Application decision
 
 Keep the catalog identity and relationships. Contemporary revival can stage an original, people-free miniature desk set: curved lamp, vanity mirror, memo pad, toy-box frame, clear shine layer, finish selection and actual accessory controls. Pink Hour's wordmark, hex values, type stack, dimensions and interaction timings are proposed application choices. No Barbie logo, doll, celebrity portrait, body ideal or licensed film prop is needed. Shiny materials and theatrical packaging must not obscure readable controls. Separate Barbiecore's glossy aspirational toy world from Balletcore's rehearsal materials, Y2K's period technology and McBling's conspicuous accessory vocabulary.
+
+## Research History
+
+This July 2026 account predates the product audit. See [corrections to the bands, palette and exhibition references](#research-updates).
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | Hot pink, bubblegum, fuchsia, glossy white, black, metallic silver, lavender, and candy brights. | Neighbor palettes only when the object model remains intact | Accessibility-first simplifications with solid contrast fields |
+| Type | Rounded glamorous display type, polished pop sans, doll-packaging hierarchy, and legible labels. | Support labels and metadata tuned to the domain | Decorative display accents used sparingly |
+| Texture | Gloss, satin, patent, sequins, metallics, faux fur, crystals, shiny plastics, and beauty-counter polish. | Interface chrome that preserves source material logic | Flatter reduced-texture variants for legibility |
+| Shape | Dollhouse curves, hearts, stars, platforms, vanity objects, and sculpted hyperfeminine cards. | Repeated UI modules echoing the source object model | Softened modern component variants |
+| Motion | Peppy performative entrances, sparkle flashes, premiere-night pop, and theatrical readable state changes. | State transitions linked to the core workflow | Static print-first or reduced-motion fallbacks |
+| Spatial | Showroom, vanity table, dreamhouse, spotlight, and product-display staging. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
+| Cultural markers | Barbie doll history, pink spectacle, convertibles, rollerblades, celebrity cosplay, tiaras, and runway pink. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
+
+## Image Descriptions
+
+1. [https://www.vogue.com/article/barbie-fashion-is-everywhere-this-summer] — Source evidence for Barbiecore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+2. [https://www.cnn.com/2023/06/22/style/paris-hilton-remember-when-barbiecore] — Source evidence for Barbiecore: used to ground history, visual vocabulary, cultural framing, and boundary cautions.
+
+## Analysis
+
+Barbiecore is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: high-chroma pink dominance + doll/pop glamour + glossy surface + self-aware mainstream spectacle. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
+
+Use the source-backed boundary notes; do not reduce the aesthetic to palette alone or flatten adjacent traditions into a generic moodboard.
+
+Source-grounded implementation brief:
+
+### 3) `barbiecore`
+- `knowledge/aesthetics/barbiecore.md`
+  - Frame as a recurring doll/pop-glam lineage intensified by the 2022–2023 film/runway cycle, not just a one-season meme. Source: `fashion-lifestyle.md` / `barbiecore`.
+- `skills/aesthetic-literacy/aesthetics/barbiecore.md`
+  - Core dimensions: high-chroma pink dominance, glossy/patent/sequin texture, figure-forward glam silhouette, pop-performative motion, showroom-like spatial logic.
+  - Anti-pattern: “any pink aesthetic.”
+- Boundary guardrail
+  - Distinguish from `y2k`, `mcbling`, and generic maximalism while acknowledging overlap. Source: `fashion-lifestyle.md` / `barbiecore`.
+
+## Connections
+
+Related aesthetics from the dictionary and candidate set:
+- Distinct from generic pink, `y2k`, and `mcbling`: it needs doll/pop-glam spectacle, glossy surface, and Barbie-coded hyperfemininity.
+
+### Earlier Research Updates
+
+Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
+
+### Parent research excerpt
+
+## `barbiecore` — Barbiecore
+
+Evidence count: 2 core sources
+
+### Bibliography
+1. Alice Cary, "Barbiecore Is Everywhere This Summer," Vogue (2022). https://www.vogue.com/article/barbie-fashion-is-everywhere-this-summer
+2. Leah Dolan, "Remember when Paris Hilton wore a Barbie-branded handbag to a Britney Spears concert?" CNN Style (2023). https://www.cnn.com/2023/06/22/style/paris-hilton-remember-when-barbiecore
+
+### Visual evidence summary
+Vogue documents the 2022 breakout around Margot Robbie's Barbie film stills, hot pink Valentino Pink PP, celebrity adoption, metallic separates, and the "more is more" ethos ([1]). CNN supplies the longer lineage: Barbie launched in 1959; 1990s designer-Barbie collaborations and 1990s/early-2000s super-feminine runway looks prefigure the term; Paris Hilton's 2001 hot-pink, tiara, glossy-lip, furry Barbie-bag look becomes a pre-Barbiecore pop-cultural prototype ([2]). Together they show Barbiecore as both film-boosted microtrend and recurring hyperfeminine pop spectacle.
+
+### Seven-dimension synthesis
+- Palette: Hot pink is canonical, especially saturated bubblegum/fuchsia/Valentino-pink ranges, with supporting white, glossy black, metallic silver, lavender, and candy brights. Pale pink alone is insufficient; some degree of high-chroma pink insistence is required ([1], [2]).
+- Type: Rounded, bubbly, glamorous display treatments and polished sans-serif support text. Typography can be playful and shiny, but should still read as mainstream pop rather than twee scrapbook.
+- Texture: Gloss, satin, patent, sequins, metallics, faux fur, crystals, shiny plastics, and polished beauty-surface finishes are central ([1], [2]).
+- Shape: Figure-hugging minis, platform shoes, flared trousers, dollhouse curves, heart/star accessories, roller-disco references, and sculpted hyper-feminine silhouettes ([1], [2]).
+- Motion: Peppy, performative, camera-aware, and extroverted. Motion can be bouncier and more overtly pop than in most adjacent aesthetics; this is one of the few aesthetics that tolerates theatricality well ([1]).
+- Spatial: Maximal but legible. Barbiecore likes spotlight composition, vanity-table layouts, dreamhouse staging, and product-display confidence more than cluttered chaos. It is glamorous showroom space, not messy maximalism ([1], [2]).
+- Cultural markers: Barbie doll history, Mattel iconography, movie tie-ins, pink convertibles/rollerblades, celebrity cosplay, Y2K starlet energy, tiaras, and fashion-week hot pink runway moments ([1], [2]).
+
+### Related-aesthetic boundaries
+- Versus `y2k`: barbiecore often borrows Y2K celebrity styling, but it is more narrowly organized around Barbie-coded hyperfemininity and pink spectacle than general millennium futurism or mall-pop nostalgia ([2]).
+- Versus `maximalism`: barbiecore is a specific glam-pop subset; maximalism accepts many palettes and motifs, while barbiecore needs doll/Barbie-coded femininity and pink centrality.
+- Versus `coquette`: coquette is softer, flirtier, lace-and-ribbon romanticism; barbiecore is louder, shinier, and more commercial-pop.
+- Versus `warm-minimalism`: essentially opposite in palette temperature, finish, and restraint.
+
+### Implementation notes for dictionary entry
+- Non-negotiables: high-chroma pink dominance + hyperfeminine glam object vocabulary + glossy/pop surface treatment + knowingly performative attitude.
+- Connotation mode can alternate between nostalgic quotation and contemporary revival. The 2022 wave is a contemporary revival through film/paparazzi/runway culture, but many references intentionally quote 1990s/2000s celebrity Barbie performance ([1], [2]).
+- Important framing nuance: barbiecore is not simply "pink." It is pink plus doll/pop glamour plus mainstream spectacle.
+- Likely aliases: Barbie aesthetic, Barbie pink aesthetic. Avoid treating McBling as a synonym; overlap exists, but McBling is more trash-glam celebrity tabloid/Y2K-luxury coded.
+
+### Website-showcase guidance
+Toast/notification is the assigned website component. This is a strong fit: glamorous pop-up cards, glossy rounded corners, sparkle or flash accents, playful entrance motion, and bold hierarchy. Use one hero pink plus white/metallic support. Toast states can riff on doll packaging, vanity labels, or premiere-night announcements. Keep readability high; a Barbie-pink object with illegible white text will fail instantly.
+
+### Cultural-sensitivity / caution notes
+Barbiecore carries obvious femininity politics. Avoid implying that hyperfemininity is inherently childish, trivial, or limited to a single body type. Better framing: self-aware, mainstream pop femininity with runway and celebrity amplification ([1], [2]).
+
+### Unresolved ambiguities
+- The boundary between barbiecore and pink-led Y2K/McBling can blur in celebrity examples; downstream entry should mention Y2K adjacency explicitly.
+- Film-marketing-era Barbiecore may over-index on specific 2022-2023 references; dictionary entry should preserve the deeper doll
+
+## Research Updates
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). The two press accounts give neither a named set of coded works nor trait numerators. [November’s 35](#direct-media-audit) were never coded for those bands. [Movie gingham](#movie-gingham) qualifies the [high-chroma requirement](#implementation-notes-for-dictionary-entry). Keep hot pink as a strong fashion cue. Read the November ranges against the [individual records](#individually-inspected-qualifying-records). BB18 and BB35 are boundary references outside the 35. The [museum overview](#design-museum-exhibition) supplies the 1962 date. The highlights tie 1978 to the A-Frame house and leave the furniture launch date open.
