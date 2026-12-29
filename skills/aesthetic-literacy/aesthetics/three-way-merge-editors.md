@@ -51,7 +51,9 @@ Publish a concert program by combining venue and running-order edits and choosin
 
 ## Frontend / UI Guidance
 
-Publish a concert program by combining venue and running-order edits and choosing a headline. Accepting a source changes the result and unresolved count together, while both original alternatives remain inspectable. On narrow screens preserve the relationship between labels and active values. Provide a keyboard path to the same operation.
+**Proposed exercise.** Combine independent venue and running-order edits in a concert program. Two conflicts remain, one over the headline and one over the ticket price. On a narrow screen, stack the readings or switch among them under one heading. Keep each source label beside its text. Keep the headline as the anchor as you move by keyboard from the ancestor through both alternatives to the result. Match the headlines even if different amounts of introductory text push them onto different lines.
+
+Accept one headline with Enter. Show it in the result as the unresolved count falls from two to one. Only the price remains open. Keep focus at the headline and all three sources available for review. If inspecting the rejected wording changes the decision or jumps to the next dispute, separate browsing from acceptance.
 
 ## CSS Translation
 

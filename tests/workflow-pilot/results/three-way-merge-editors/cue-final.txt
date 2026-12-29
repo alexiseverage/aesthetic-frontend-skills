@@ -1,0 +1,29 @@
+## Three-Way Merge Editors · 380px sidebar
+
+**Mode — Contemporary revival**
+
+A two-pane comparison shows differences between independent texts. Here, the shared draft establishes why deleting Q12 and rewriting Q12 are incompatible decisions. The result is a separate, assembled script.
+
+### Proposed layout
+
+Stack four labelled readings under one cue heading. Use a 48px ruled cue gutter, 96px source column and 12px outer padding. Align cue IDs using tabular figures.
+
+**1 unresolved**
+
+| Cue | Source | Reading |
+|---|---|---|
+| Q12 | Draft | Hold amber |
+| Q12 | Lighting | − Removed |
+| Q12 | Direction | ~ Fade amber |
+| Q12 | Result | ? Unresolved |
+| Q13 | All versions | Doors |
+
+Use blue for Lighting, violet for Direction and amber for unresolved status. Restrict tinted bands to changed rows. Set readings at 14px and result text at 16px. Keep focus visibly outlined independently of selection.
+
+### Keyboard walkthrough
+
+1. **Tab** enters Q12 at Draft. **↓** moves to Lighting. Browsing leaves the result unchanged.
+2. **Enter** accepts Lighting. Immediately show **0 unresolved**, mark Lighting **✓ Accepted**, and display **Q12 · Removed** in the result gutter. The assembled script omits Q12. Q13 remains Doors.
+3. Focus stays on Lighting. **↓** inspects Direction’s “Fade amber”. **↓** reviews the result. Neither movement changes the decision.
+
+Keep all three source readings available after acceptance. Avoid collapsing resolved disputes or automatically advancing focus.
