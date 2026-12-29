@@ -1,0 +1,26 @@
+## Evidence from the installed catalog
+
+**Dungeon Synth Sleeve Culture** (`dungeon-synth`) connects an authored fantasy world with the physical structure of a small-label release. Its defining features are painted or printed surfaces, a cover–spine–track-list hierarchy and compact edition identifiers. The entry documents vivid blues, lavender, pinks, greens and warm yellows alongside monochrome examples. Full-color painting is a documented emphasis within the parent aesthetic, without a separate canonical slug.
+
+**8-Bit / Pixel Aesthetic** (`8-bit-pixel`) uses a functional raster, repeated tiles, stepped silhouettes, constrained colors and compact readouts. It suits a game-like collection browser. The sleeve direction better supports distinguishing identical covers through edition metadata and locating tracks within a physical release.
+
+## Proposed developer handoff
+
+**Direction — Dungeon Synth Sleeve Culture, full-color painted emphasis, contemporary revival.** Keep the collection compact and intentionally still.
+
+| Token | Proposed value |
+|---|---|
+| Surround / paper / ink | `#191A17` / `#DFDCC8` / `#191A17` |
+| Muted / secondary / accent | `#515746` / `#656D49` / `#BCA46A` |
+| Headings / body | Georgia, serif, 700 36/40px and 400 16/24px |
+| Edition metadata | monospace, 400 14/20px, tabular numerals |
+| Geometry / spacing | Square controls, 3px panels, 1px double rules, 4px spacing unit |
+| Motion | Immediate state changes, 0ms |
+
+**Desktop.** Show two unfolded J-cards side by side. Each pairs a framed, full-color painted landscape with a narrow catalog-code spine and opaque paper track list. Search both local track lists together. Highlight the matching row and explicitly mark the other edition’s absence. Keep side and position beside “Under the Northern Observatory at First Snow.” An **Add to request** button copies the edition code, title and position into the local request.
+
+**Phone.** Stack editions. Rotate each spine into a horizontal heading above its tracks. Wrap the complete title beside a fixed position column. Use 44px touch targets and visible keyboard focus.
+
+**Artwork failure.** Retain the ruled frame, artist, release, label, reissue year, catalog code, searchable tracks and request controls as live text. Show “Artwork unavailable” inline. Avoid decorative runes and pixel-game controls.
+
+**Verification flag.** Test contrast, enlarged text and offline operation. No actual edition match or track position is established by the supplied brief. No files edited.

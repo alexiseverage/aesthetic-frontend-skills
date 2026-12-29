@@ -1,0 +1,38 @@
+## Evidence from the local catalog
+
+**Vamp Goth** is an alias for **Vampire Goth** (`vampire-goth`). Its defining features are dark material depth, elongated tailoring, concentrated jewel or clasp details and nocturnal romance. Patterned brocade frames quieter central fabric. A documented gold coat supports the requested emphasis, although gold is an exception within the predominantly dark collection.
+
+**Gothic Revival** (`gothic-revival`) draws its identity from medievalist architecture, structural tracery, carved surfaces and historically organized ornament. It can be luminous or solemn. Its architectural hierarchy would foreground the exhibition setting, while Vampire Goth foregrounds the costumes.
+
+Neither entry establishes historical interface typography, responsive layouts or animation timings.
+
+## Proposed developer handoff
+
+**Direction:** Vampire Goth, gold brocade emphasis, contemporary revival. Assume a responsive web interface.
+
+### Visual tokens
+
+| Role | Proposed value |
+|---|---|
+| Background / reading surface | `#171019` / `#251A28` |
+| Text / secondary text | `#F1E8DA` / `#CCC1CE` |
+| Brocade / burgundy / silver | `#C9A55B` / `#651C31` / `#BEB7C5` |
+| Display | Georgia, serif, 48px/1.15 |
+| Titles / languages | Georgia, serif, 20px/1.4 and 16px/1.5 |
+| Control / panel radius | 2px / 6px |
+| Spacing | 4, 8, 12, 18, 26, 40px |
+| Selection | Immediate, no animation |
+
+### Visitor experience
+
+**Desktop.** Mirrored gold scrolling brocade flanks a fitted, opaque central panel. A tall pointed neckline frames “Choose your audio tour.” Each horizontal radio row aligns a complete title, language and silver clasp. Fine gold rules separate choices. Selection closes the clasp and displays “Selected.”
+
+**Phone.** Retain narrow brocade borders and the pointed heading. Stack each language beneath its title. Allow “The Countess and the House of Winter Roses” to wrap naturally without truncation. Make the entire row tappable, at least 44px high.
+
+**Artwork failure.** CSS borders, dark planes, pointed geometry and HTML radio controls survive. Titles, languages, selection text and keyboard focus remain fully functional. Keep ornament independent of content.
+
+### Implementation flags
+
+Use a 3px focus outline. Verify gold and selected-state contrast. Preserve stillness under reduced motion. Avoid fang icons, blood effects and cathedral tracery. No autoplay.
+
+No files edited.

@@ -1,0 +1,33 @@
+## Evidence
+
+The installed index maps “psychonaut archive web” to **Psychonaut Vault Web** (`psychonaut-vault-web`). Pale indexes are documented examples within this direction. The pale emphasis is a project choice.
+
+Psychonaut Vault Web combines navigable taxonomies, attributed documents, quiet reading surfaces and an exploratory frame. Cream indexes, underlined links, ruled rows and dated bylines recur in volunteer-maintained archives.
+
+**Psychedelic** (`psychedelic`) draws on counterculture posters, using optically charged colors, sculptural lettering, flowing contours and dense drawn textures to create immersion. Both directions can be still. The archive direction better supports distinguishing similarly titled journals while preserving curiosity.
+
+## Proposed developer handoff
+
+**Direction — Psychonaut Vault Web, pale index emphasis, nostalgic quotation.**
+
+| Token | Proposed value |
+|---|---|
+| Page / reading surface | `#FFF7D9` / `#FFFFFF` |
+| Ink / metadata | `#241B32` / `#554961` |
+| Link / visited / accent | `#173B91` / `#653777` / `#91420A` |
+| Body / headings | Georgia, serif, 16px/1.55 regular, 24px/1.2 bold |
+| Index / metadata | Arial, sans-serif 16px / monospace 14px |
+| Spacing | 4, 8, 12, 16, 24, 36px |
+| Geometry / motion | Square controls, 3px panels, 1px rules, immediate transitions |
+
+**Recognition.** Use a live-text collective masthead, nested CSS contour borders, sparse typographic stars, grouped underlined destinations and contributor credits. Keep reading surfaces opaque and untextured. Avoid neon poster treatments and image-dependent navigation.
+
+**Desktop.** Place a compact section rail beside a bounded reading column. Follow **Field Journals → Sky → 2018**. Show both matching titles as separate ruled rows, each with its writer, year and unique record ID. Make the complete identifying line clickable.
+
+**Phone.** Stack the section index and records, wrap long titles, preserve breadcrumbs and provide 44px touch targets.
+
+**Record.** Repeat *Northern Lights After Midnight · Noor · 2018* above an inline **Read notes** disclosure. Mark Sky with a border, bold text and `aria-current`. Keep **Back to Sky** visible. Use local HTML links, native controls and 3px focus outlines.
+
+**Flags.** Proposed text colors pass AA against cream. Verify interaction states and image-free navigation. No dark variant or animation required.
+
+The permitted files contain no Noor journal or notes. This is a proposed retrieval flow, not a verified reading of the record. No edits made.

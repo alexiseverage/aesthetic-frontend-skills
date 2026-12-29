@@ -1,0 +1,27 @@
+## Evidence and direction
+
+**Dungeon Synth Sleeve Culture** (`dungeon-synth`) connects an authored fantasy world with the physical structure of a small-label release. Painted washes, distinctive lettering, framed illustrations, narrow spines and compact edition details establish its identity. The full-color painted variant supports saturated blues, lavender, greens and warm manuscript colors. It is a documented variation within the parent aesthetic.
+
+**8-Bit / Pixel Aesthetic** (`8-bit-pixel`) uses a functional raster, repeated tiles, stepped silhouettes, constrained colors and compact readouts. It excels at communicating discrete states. Sleeve culture better supports this task because edition identity and track sequencing already belong to its visual hierarchy.
+
+Both accommodate still interfaces. Proceed with **Dungeon Synth Sleeve Culture, full-color painted emphasis, contemporary revival**.
+
+## Proposed developer handoff
+
+**Desktop.** Present two compact, unfolded J-cards together. Each has a framed painted landscape, a narrow spine carrying its catalog code, and cream track-list notes. Show label, reissue year and edition identifier independently of the shared artwork.
+
+A labeled local search highlights “Under the Northern Observatory at First Snow” within the matching edition. Keep its side and track number beside the complete title. An **Add to listening request** button records the edition, title and position together, with inline confirmation.
+
+**Phone.** Stack editions vertically. Turn each spine into a horizontal heading above its tracks. Preserve the cover frame, wrap long titles beside fixed-width position labels and provide 44px touch targets.
+
+**Artwork unavailable.** Retain the framed paper surface, double rules, live artist and release headings, edition identifiers, searchable track lists and request controls. Show “Artwork unavailable” inside the frame. The entire lookup remains usable offline.
+
+**Implementation tokens**
+
+- Surround `#191A17`, paper `#DFDCC8`, ink `#191A17`, muted `#515746`, decorative gold `#BCA46A`.
+- Georgia/serif headings 36px bold, body 16/24px, monospace metadata 14/20px.
+- 4px spacing unit, square controls, 3px panels, immediate state changes and 3px focus outlines.
+
+Reserve painted texture for artwork and margins. Avoid invented runes, pixel ornament and color-only selection. Verify contrast and keyboard operation. Actual reissue identifiers and track positions must come from the local catalog.
+
+*Sources are the two project-local dictionary entries and application guidance. No files were changed.*

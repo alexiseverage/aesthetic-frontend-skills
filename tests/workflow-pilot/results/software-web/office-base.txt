@@ -1,0 +1,23 @@
+## Evidence — local aesthetic catalog
+
+**Cubicle-Era Groupware** (`cubicle-era-groupware`) is the indexed match for classic office groupware. Its recognizable structure combines compact commands, folder trees, structured records, preview panes and explicit workflow status. Pale gray controls, inset white fields, blue selections, dense system typography and crisp bevels reinforce that hierarchy.
+
+**AOL Channel Desktop** (`aol-channel-desktop`) organizes a subscriber service around distinct destinations. Persistent menus, keyword lookup, individually styled channel headings and separate mail/connection status establish orientation. Its channel materials and typography vary considerably.
+
+The distinction is **finding a destination versus managing a record**. Both support compact vintage windows. Groupware better serves repeated loan processing. Mail preview is a documented layout emphasis within groupware, with no separate indexed variant. Historical motion timing and mobile layouts are unverified.
+
+## Proposal — developer handoff
+
+Use **Cubicle-Era Groupware with mail preview emphasis**, in nostalgic quotation mode.
+
+**Desktop.** Place a blue *Tool Loan Register* title bar above a raised command rail. Arrange a folder tree, loan list and selected-record preview across three panes. Keep a bottom status strip. Show the current path as *Loans › Pending › Item 72*.
+
+**Record workflow.** Search by name or ID. Give both identically named kits separate rows with persistent ID, status and tabular due-date columns. Select **72 — Pending**. Repeat `PortableTheatreLightingController`, ID, status and the stored due date in the preview. Offer **Record return** inline. Persist only item 72 locally, update folder counts and announce *Item 72 returned · Saved on this device*. Retain its preview under Returned.
+
+**Phone.** Stack the folder selector, results and preview. Preserve the path, selected ID and labelled Back action. Wrap long names, use 16px inputs and 44px touch targets.
+
+**Implementation tokens.** Use `#C7C8C3` chrome, `#FFFFF8` paper, `#1B2228` ink and `#133F73` active bars. Set Arial/system sans at 14–16px, bold labels, 4px spacing increments, square controls, 1–2px bevels and immediate state changes.
+
+**Image-free acceptance.** Use live HTML labels, underlined links, bordered selections, visible focus and announced errors. Avoid photographic decoration and fake system dialogs. Verify contrast and offline persistence after reload.
+
+No register data was inspected, due date established or return recorded. No files changed.
