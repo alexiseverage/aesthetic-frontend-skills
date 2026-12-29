@@ -42,6 +42,8 @@ You can simplify cues for readability. When adapting these cues for a neighborin
 
 ## Connotation
 
+Space Western borrows the frontier journey from Westerns and sets it in science fiction. A single bounty notice can read as homage to genre fans. Repeating it on every task can wear thin and slip into parody.
+
 A remote stop can suggest mutual dependence. Show the work people do there. Remoteness alone says nothing about danger or who lives on the land.
 
 ## Related / Subsets

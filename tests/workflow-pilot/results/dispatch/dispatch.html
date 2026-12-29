@@ -61,8 +61,8 @@
     border-radius: 6px; box-shadow: inset 2px 2px var(--cream), inset -2px -2px var(--ink);
   }
   .console .launches { margin-top: 1rem; }
-  .console h1, .console h2 { font: bold 1rem/1.45 Arial, sans-serif; text-transform: uppercase; }
-  .console p {
+  .console h2 { font: bold 1rem/1.45 Arial, sans-serif; text-transform: uppercase; }
+  .console h1, .console p {
     padding: .5rem; color: var(--cream); background: var(--ink);
     border: .2rem inset var(--tan); font: 1rem/1.4 "Courier New", monospace;
   }
@@ -112,12 +112,13 @@
     main.className = 'console';
     document.querySelector('#unit').textContent = 'Moon relay · Job reader';
     const request = document.querySelector('#request');
-    const readings = Array.from(document.querySelectorAll('header p, section p'));
+    const readings = Array.from(document.querySelectorAll('header h1, header p, section p'));
     request.textContent = 'Job 07 · ' + request.textContent;
     const loaded = readings.map(el => el.textContent);
     media.hidden = false;
     media.onclick = () => {
       assign.hidden = !assign.hidden;
+      if (!sent) record.textContent = assign.hidden ? 'No job loaded' : 'Pending';
       media.textContent = assign.hidden ? 'Insert job 07' : 'Eject job 07';
       readings.forEach((el, i) => { el.textContent = assign.hidden ? 'No media' : loaded[i]; });
     };
