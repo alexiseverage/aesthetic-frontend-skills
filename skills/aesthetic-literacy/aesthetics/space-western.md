@@ -22,19 +22,21 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 ## 7-Dimension Profile
 
-**Palette**: desert tan, faded red, cream, gunmetal, dusty blue, display amber. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Palette**: desert tan, faded red, cream, gunmetal, dusty blue, display amber.
 
-**Type**: frontier signage, utilitarian sans, bounty-dossier labels. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Type**: frontier signage, utilitarian sans, bounty-dossier labels.
 
-**Texture**: worn leather, chipped paint, dust, cockpit clutter, hard-use metal. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Texture**: worn leather, chipped paint, dust, cockpit clutter, hard-use metal.
 
-**Shape**: service droids, patched ships, holsters, cantina terminals. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Shape**: service droids, patched ships, holsters, cantina terminals.
 
-**Motion**: draw, drift, hover, dock, ambush, quick burst action. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Motion**: draw, drift, hover, dock, ambush, quick burst action.
 
-**Spatial**: cantinas, docks, dusty outposts, ship interiors, frontier towns. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Spatial**: cantinas, docks, dusty outposts, ship interiors, frontier towns.
 
-**Cultural markers**: Cowboy Bebop, Firefly, Star Wars frontier droids, bounty hunters. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Cultural markers**: Cowboy Bebop, Firefly, Star Wars frontier droids, bounty hunters.
+
+You can simplify cues for readability. When adapting these cues for a neighboring aesthetic, preserve its defining features and keep borrowed details secondary.
 
 ## Non-Negotiables
 
@@ -55,18 +57,16 @@ Because the entry is intended for practical frontend use, connotation should be 
 
 Adjacent to cassette-futurism through analog machinery and to dieselpunk through grit, but defined by frontier staging and travel culture.
 
-Adjacent to cassette-futurism through analog machinery and to dieselpunk through grit, but defined by frontier staging and travel culture.
-
 Metadata related slugs: `cassette-futurism`, `dieselpunk`, `cyberpunk`.
 No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with cantinas, docks, dusty outposts, ship interiors, frontier towns and service droids, patched ships, holsters, cantina terminals, then layer desert tan, faded red, cream, gunmetal, dusty blue, display amber., frontier signage, utilitarian sans, bounty-dossier labels, and worn leather, chipped paint, dust, cockpit clutter, hard-use metal. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start with cantinas, docks, dusty outposts, ship interiors or frontier towns. Add service droids, patched ships, holsters and cantina terminals. Layer desert tan, faded red, cream, gunmetal, dusty blue and display amber. Pair frontier signage, utilitarian sans and bounty-dossier labels with worn leather, chipped paint, dust, cockpit clutter and hard-use metal. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
 
 ## CSS Translation
 
-- Color roles: translate desert tan, faded red, cream, gunmetal, dusty blue, display amber into named background, surface, accent, and text tokens; reserve common variants (Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact.) for depth or emphasis.
+- Color roles: translate desert tan, faded red, cream, gunmetal, dusty blue and display amber into named background, surface, accent, and text tokens. Reserve palette variants for depth or emphasis.
 - Surface effects: use worn leather, chipped paint, dust, cockpit clutter, hard-use metal with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
 - Shape language: build cards, badges, dividers, icons, and frames from service droids, patched ships, holsters, cantina terminals rather than neutral rectangles alone.
 - Layout: organize pages around cantinas, docks, dusty outposts, ship interiors, frontier towns with enough whitespace and hierarchy for product tasks.
