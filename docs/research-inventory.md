@@ -1,5 +1,17 @@
 # Research inventory
 
+## Current research queue
+
+From the repository root, run the editorial inventory for the checked-out commit. It excludes the permanent exceptions before counting and ignores uncommitted edits.
+
+```sh
+python3 scripts/research_inventory.py --editorial --revision HEAD > current.json
+```
+
+Read `revision`, `counts.research_queue` and `queue` together. For each queued slug, check `stated_limitation`, `review` and `recommended_next_step` in `entries`. For example, at the [2026-12-29 release](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/7dc483829105af89edf7b8d75594d5fafbb7439c) only [Lotto](../knowledge/aesthetics/lotto.md#direct-media-audit) remained in the queue. The inherited count and rating alone cannot resolve that review.
+
+## Original audit — 2026-12-08
+
 Run the inventory from a checkout that includes the inventory script and the catalog revision you want to examine. It reads the committed manifest, research profiles, and ledgers for that revision and prints JSON. The default revision is `HEAD`.
 
 ```sh
@@ -20,7 +32,7 @@ Xlyk remains a canonical, discoverable entry with guidance available to Apply an
 
 ## Editorial review for [#289](https://github.com/alexiseverage/aesthetic-frontend-skills/issues/289)
 
-Use `--editorial` for this initiative. It excludes permanent exceptions before reading profiles, ledgers or installed copy and before computing any totals. The original command and historical triage remain unchanged. In a shallow clone, also fetch the reviewed revision with `git fetch --no-tags --depth=1 origin 1d0000a89db8485698b84c9e6506c3d5fd7572b4`.
+Use `--editorial` to reproduce the [2026-12-28 baseline](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/1d0000a89db8485698b84c9e6506c3d5fd7572b4). It excludes permanent exceptions before reading profiles, ledgers or installed copy and before computing any totals. The original command and historical triage remain unchanged. In a shallow clone, also fetch the reviewed revision with `git fetch --no-tags --depth=1 origin 1d0000a89db8485698b84c9e6506c3d5fd7572b4`.
 
 ```sh
 python3 scripts/research_inventory.py --editorial --revision 1d0000a89db8485698b84c9e6506c3d5fd7572b4 > reviewed.json
@@ -51,6 +63,8 @@ Use `research` to keep an active research item in the queue. Use `synthesis` or 
 
 
 ## December 2026 rollout review
+
+**Historical snapshot at [2026-12-08 · bfe46cc](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/bfe46cc0e00623e003a8b5a8f806428503d38124).** The totals and dispositions below describe that checkout. For later work, run the [current research queue](#current-research-queue) command. The editorial report omits permanent exceptions, so its canonical total has a different scope.
 
 The [pinned audit](research-inventory-baseline.json) assigns 76 research tickets. The reviewed catalog contains a committed disposition for all 76. Of these, 73 document an evidence limit and three identify rights review as the next step. All four [media count differences](media-count-reconciliation.md) reconcile against the checked ledgers.
 

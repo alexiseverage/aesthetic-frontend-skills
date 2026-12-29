@@ -7,6 +7,7 @@ authoring_format: 1
 source: mixed
 image_count: 20
 evidence_level: standard
+evidence_limitations: The inherited count of 20 and standard rating remain unverified. Four stills document two Wisconsin designs, each covered and revealed.
 new_aesthetic: false
 aliases: ["scratch-off", "scratch ticket", "instant-win ticket", "state lottery scratcher"]
 ---
@@ -57,7 +58,16 @@ Reopened the complete issuer images and source texts on 2026-12-29. The keys bel
 
 ## Direct Media Audit
 
-Four still views, two distinct ticket designs, one US state issuer. The procedure pages and patent add no designs. The June list identifies seven contemporary ticket fronts, two process references and one historical ticket. The Ohio note names five further games without comparable view records. This review neither adds those names to the sample nor reconstructs the declared corpus from them.
+The [December comparison](../../docs/current-synthesis-319.md) records four Wisconsin Lottery stills of two designs. Count the covered and revealed fronts of game 2776 together and do the same for 2758. The procedures and patent add no designs. In 2758 the words are visible in both states. The cherries conceal the letters used to check those words. The stills show no brush path, timing or completion threshold.
+
+### June work list search
+
+The 2026-12-29 search covered the profile history, earlier files named for Lotto and changes mentioning the issuer sites or game names. This check added no media.
+
+- The [original June 26 profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/e8404a9cf9bd8221dfdab6adb59d9a8b10b425a1/knowledge/aesthetics/lotto.md#image-descriptions) reports 20 references plus ten background sources. Its numbered list mixes four Wisconsin and three South Carolina games (1–7), two process sources (8–9) and one historical paper ticket (10). The two checked designs are already items 1 and 4.
+- The [later June 26 note](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/e5d319b0eb09c13efe2ba3569a4ca8b458875b5e/knowledge/aesthetics/lotto.md#research-updates) names five Ohio games after the count was declared. Neither the note nor the [accompanying review](https://github.com/alexiseverage/aesthetic-frontend-skills/pull/9) identifies the views inspected or establishes which belonged to the original sample.
+
+The search did not recover a list of 20 distinct works. Keep [research open](lotto/research-disposition.json). Reassess the count and rating together if the original records surface or an independent study documents complete, attributable views across issuers. Seek at least ten distinct designs, aiming for 30. Check backs and physical coatings separately. A claim about the reveal in motion needs a recorded or observed sequence.
 
 ## Research History
 
@@ -113,3 +123,4 @@ Initial profile created on 2026-06-26 from a 20-reference lotto corpus plus 10 t
 ## Research Updates
 
 - 2026-12-29: Withdraw the [June bands](#dimension-synthesis). The [original notes](#earlier-research-updates) report 20 references without an identifiable 20-work denominator or trait counts. Treat the latex, debris and drag claims in the [June analysis](#analysis) as process possibilities or design proposals. The [two-state comparison](#direct-media-audit) supplies no motion evidence.
+- 2026-12-29: The [work list search](#june-work-list-search) left the count and rating unverified. The inventory now carries that limitation alongside the declaration.
