@@ -1,0 +1,5 @@
+**Source observation**: In the Linux tar profile, calls to read directory entries and check file status occupy separate shelves. Their callees fit above them. Width compares inclusive samples along each path. Left-to-right order cannot tell which event came first. Logic Waveform Viewers align signal changes on a shared time scale for that question.
+
+**Proposed exercise**: In a fictional image export profile, filter covers 150 of 500 CPU stack samples and includes filter_row with 60. Search for “filter”. Mark both frames with an outline or hatch and report 150/500 samples. A result of 210 counts the same 60 twice.
+
+Zoom into filter by pointer or keyboard. Now filter_row spans 40% of the selected branch (60/150) and still accounts for 12% of the capture (60/500). On a narrow screen keep the full name, unit and both labeled fractions together, beside the plot or below it. Try removing color and finding the widest branch again. Keep keyboard focus distinct from search and selection.
