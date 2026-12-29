@@ -1,0 +1,32 @@
+## Direction and evidence
+
+Choose **Wunderkammer / Cabinets of Curiosities** (`wunderkammer`), with a furniture-scale emphasis and a contemporary revival approach. Kunst- und Wunderkammer is an indexed alias. Furniture scale is an emphasis within the entry.
+
+The local catalog documents unequal compartments, nested frames, varied specimens and legible inventory and provenance. It also identifies the interplay between natural forms and crafted mounts. Dark Academia (`dark-academia`) shares warm woods, brass and serif lettering, but its organizing subject is scholarly life. Here, the visitor’s attention belongs on the objects and their histories.
+
+## Illustrator — proposed commission
+
+Commission two original engraved-style specimen plates. Draw each complete flint in profile at a common scale and orientation. Follow the stone’s irregular contours with curved hatching. Stop the hatching precisely where brass grips stone. Reserve a clean highlight along each collar and expose a clear interval of stone between the double collars.
+
+Supply separate scalable plates without lettering, stains or decorative scratches. Keep inventory numbers in live HTML.
+
+## Developer — proposed treatment
+
+Build two small selectable drawers around a larger framed inspection recess. Use layered wood bands, inset label plates and an opaque provenance slip.
+
+- **R-17 — River flint in a single brass collar**
+  North workshop.
+- **R-71 — River flint in a double brass collar**
+  South workshop. Earlier owner unknown.
+
+Repeat the selected ID and full title on both plate and slip. Place the slip beside the specimen on desktop and directly beneath it inside the same frame on phones.
+
+Use walnut `#3B2B23`, ivory `#E9DFC5`, ink `#272B27` and decorative brass `#AE905A`. Set Georgia/serif body text at 16px/1.5, monospace IDs at 13px, square controls and 4px spacing increments. Make selection immediate.
+
+## Acceptance gates
+
+- Cover captions at actual drawer size. Reject either plate if viewers cannot count collars and locate their grip.
+- Switch repeatedly using keyboard and touch. Reject mismatched records, color-only selection, clipped labels or targets below 44px.
+- Disable all artwork on both layouts. Require both mounts to remain distinguishable and each history independently readable. Reject invented provenance.
+
+These are proposed delivery tests. No artwork or implementation was inspected or edited.
