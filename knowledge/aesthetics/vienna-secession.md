@@ -2,7 +2,8 @@
 slug: vienna-secession
 label: Vienna Secession
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: V&A, Art Institute of Chicago, MAK and the Secession; direct artifact inspection
 image_count: 30
 evidence_level: standard
@@ -12,64 +13,62 @@ aliases: ['Wiener Secession', 'Wiener Werkstätte', 'Secession Style']
 
 # Vienna Secession
 
-## Source Summary
+## Current Synthesis — 2026-12-29
 
-Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+The tails of the three letters S in [Alfred Roller’s exhibition poster](#sixteenth-exhibition) sweep down past little shields to a dense block of type. On [Olbrich’s exhibition building](#secession-building), broad white walls draw attention to the gold around the entrance and dome. Both concentrate ornament by leaving much of the frame open. Roller achieves it with black curves and small red shapes.
 
-- https://en.wikipedia.org/wiki/Vienna_Secession
-- https://en.wikipedia.org/wiki/Wiener_Werkstätte
+The Vienna Secession formed in 1897. In 1903 Hoffmann, Moser and Waerndorfer founded the Wiener Werkstätte as a separate craft enterprise. [Hoffmann’s basket](#silver-basket) belongs to that workshop. Four institutions supplied the [30-work study](#direct-media-audit), yet 27 records credit Moser, his school or Hoffmann, including collaborative and attributed work (vs-03 through vs-27, vs-29 and vs-30). Their work gives little basis for generalizing to every exhibitor.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | cream, black, white, muted olive, burgundy, silver, and especially gold used as ornamental emphasis. | soft pastel and jewel accents appear in decorative and interior applications. | digital implementations may reduce metallic richness, but the elegant contrast should remain legible. |
-| Type | tall condensed capitals, proto-geometric lettering, decorative wordmarks, and disciplined spacing integrated with ornament. | clean serif support and exhibition labeling are common. | overly casual or purely utilitarian type misses the decorative-total-design ambition. |
-| Texture | gilded surface, polished plaster, bentwood, marble, inlay, printed ornament, and finely crafted decorative finish. | textiles, ceramics, and metalwork textures are common across the broader workshop network. | raw industrial roughness clashes with the Secession’s refined finish. |
-| Shape | squares, grids, circles, checker ornament, floral stylization, and controlled linear decoration. | framed panels, medallions, and repeating border motifs are common. | fully organic whiplash curves belong more to neighboring Art Nouveau variants than to the Secession’s geometric discipline. |
-| Motion | ceremonial reveal, pattern unfurling, and slow decorative emphasis; motion should feel composed and cultured. | shimmer or gilded highlight can support the mode in moderation. | aggressive kinetic effects break the salon/exhibition dignity. |
-| Spatial | total-design interiors, gallery-like framing, balanced decorative fields, and strong threshold/portal emphasis. | poster and page layouts often integrate image, border, and type as one unit. | digital implementations may simplify ornament but should preserve framing and proportion. |
-| Cultural markers | Gustav Klimt, Koloman Moser, Josef Hoffmann, Otto Wagner, Vienna around 1900, Secession Building, Wiener Werkstätte. | Austrian fin-de-siècle reform luxury is the core frame. | generic “gold art nouveau” misses the movement’s precise Viennese institutional context. |
+### Sixteenth exhibition
 
-## Image Descriptions
+- **Work ID:** `vs-01`. Alfred Roller, *Secession. 16 Ausstellung*. V&A CIRC.275-1973.
+- **Inspected view:** `roller-sheet` · Still. [Full poster with lower date block](https://framemark.vam.ac.uk/collections/2006AU3151/full/!1400,1400/0/default.jpg), 934×1400, reopened 2026-12-29.
+- **Inspected view:** `roller-catalog` · Source text. [V&A record](https://api.vam.ac.uk/v2/museumobject/O74615), production date and summary, read 2026-12-29.
+- **Inspected view:** `roller-exhibition` · Source text. [Secession exhibition archive](https://secession.at/digital_archive_exhibition/36), XVI. Ausstellung, date range and poster credit, read 2026-12-29.
+- **Handling:** Photograph 2006AU3151 © Victoria and Albert Museum, London. Link only to image and records.
 
-No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+### Secession building
 
-## Historical / Origin Notes
+- **Work ID:** `vs-31`. Joseph Maria Olbrich, Vienna, completed in 1898.
+- **Inspected view:** `aust-front` · Still. [Entire front elevation](https://secession.at/items/uploads/images/1659948128_vyou90VL0rHL.jpg), 1000×667, reopened 2026-12-29.
+- **Inspected view:** `secession-planning` · Source text. [The Building](https://secession.at/en/building), opening caption, planning and architectural symbolism, reopened 2026-12-29.
+- **Handling:** Photograph by Jorit Aust, Secession. Reproduction permission unverified. Link to photograph and history only.
 
-The Vienna Secession formed in 1897 when Austrian artists including Gustav Klimt, Koloman Moser, Josef Hoffmann, and Otto Wagner broke from more conservative institutions, later connecting to the Wiener Werkstätte’s cross-medium design production.
+### Silver basket
 
-## Notable practitioners, artifacts, regions, or institutions
+- **Work ID:** `vs-10`. Josef Hoffmann, Wiener Werkstätte, 1904. V&A M.40-1972, also [AN07](art-nouveau.md#fruit-basket).
+- **Inspected view:** `hoffmann-bars` · Still. [Complete three-quarter view](https://framemark.vam.ac.uk/collections/2006AN9905/full/!1400,1400/0/default.jpg), 1130×1400, reopened 2026-12-29.
+- **Inspected view:** `hoffmann-marks` · Source text. [V&A record](https://api.vam.ac.uk/v2/museumobject/O87375), production date and description of marks, read 2026-12-29.
+- **Handling:** Photograph 2006AN9905 © Victoria and Albert Museum, London. Link only to photograph and record.
 
-- Gustav Klimt, Koloman Moser, Josef Hoffmann, the Secession Building, and the Wiener Werkstätte are the central anchors.
-- UI translation should preserve the movement’s Viennese around-1900 total-design context instead of treating it as generic gilded ornament.
-- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+### Exhibition association
 
-## Analysis
+- **Work ID:** `secession-history`. Vienna Secession.
+- **Inspected view:** `secession-founders` · Source text. [Künstler*innenvereinigung](https://secession.at/en/kuenstlerinnenvereinigung), opening history paragraph, read 2026-12-29.
+- **Handling:** Link only. No additional images counted.
 
-Vienna Secession merges geometry and ornament into a refined total-design language where decoration remains disciplined, architectural, and culturally elite rather than merely lush.
+### Workshop archive
 
-Non-negotiables for implementation: elegant geometric ornament; framed composition; refined metallic or decorative contrast; Viennese total-design framing.
+- **Work ID:** `mak-workshop`. MAK, Vienna. Curator Anne-Katrin Rossberg.
+- **Inspected view:** `mak-founders` · Source text. [Wiener Werkstätte Archive](https://www.mak.at/en/collection/collection/mak-sammlung_artikel?article_id=1339957553912), founding account after gallery, reopened 2026-12-29.
+- **Handling:** Link only. Illustrations excluded.
 
-Cultural sensitivity assessment: Low identity-risk but class-coded and historically specific. The movement is tied to elite exhibition culture and fin-de-siècle Vienna; avoid vague “European luxury art” flattening.
+### Claims
 
-## Connections
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `letter-frame` · Observed | On `roller-sheet` the first S curves down alone and the other two run together. Shield clusters show through the gaps. The lower text includes 1903. | High for placement and year. No gold apparent in this reproduction. |
+| `exhibition-date` · Documented | `roller-catalog` dates printing to 1902 and also assigns the event to that year in its summary. `roller-exhibition` dates the show to 17 January through 1 March 1903. | Prefer the association’s archive for the event. Retain 1902 as the museum’s print date. |
+| `framing` · Observed | In `aust-front` gold foliage spreads over the recess and crowns the white blocks. In `hoffmann-bars` narrow uprights flank the curved bowl and extend above its rim. | High for visible form. The photograph shows a restored facade. |
+| `members` · Documented | `secession-founders` dates the group’s break with the Künstlerhaus to 1897 and names Klimt as first president and Moser, Hoffmann and Olbrich among its founders. | Institutional account. This passage gives a partial list. |
+| `association` · Documented | `secession-planning` traces the association’s commission from permission in 1897 to completion in 1898. `mak-founders` dates Hoffmann, Moser and Waerndorfer’s workshop to 1903. `hoffmann-marks` identifies the workshop stamps. | Strong institutional records. The underside is outside the photograph. |
+| `open-space` · Inferred | The frame sets off a concentration of detail in `roller-sheet`, `aust-front` and `hoffmann-bars`. | Moderate across these media. Shared framing cannot establish institutional membership. |
 
-`art-nouveau` is the closest family but often more flowing and vegetal; `de-stijl` later strips away ornament toward pure abstraction; `beaux-arts` shares ceremonial composition but is more classical and monumental rather than Secessionist-geometric.
+## Direct visual research — 2026-11-12
 
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
-
-## Dictionary Promotion Notes
-
-- Promote aliases into future lookup tooling: Wiener Secession, Wiener Werkstätte, Secession Style.
-- Scope decision: `vienna-secession` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
-
-
-## Research Updates — 2026-11-12
-
-**Correction and expansion:** the July text-only synthesis remains above as history. The current audit counts 30 individually inspected still artifacts across four institutional sources, plus one inspected 1895 precursor excluded from that count. This is a corpus about Secession-associated graphic, architectural and applied-art grammar, with clearly identified Wiener Werkstätte neighbors; it does not equate the two institutions or every phase of a designer's career.
+**Correction and expansion:** the July text-only synthesis remains below as [history](#research-history). The current audit counts 30 individually inspected still artifacts across four institutional sources, plus one inspected 1895 precursor excluded from that count. This is a corpus about Secession-associated graphic, architectural and applied-art grammar, with clearly identified Wiener Werkstätte neighbors; it does not equate the two institutions or every phase of a designer's career.
 
 ### Context and boundaries
 
@@ -85,6 +84,8 @@ Cultural sensitivity assessment: Low identity-risk but class-coded and historica
 The target of 30 was met. Later objects tested whether gold, strict orthogonality and dense ornament were actually mandatory; they are not. The corpus is Moser/Hoffmann-heavy and applied-art-heavy, rather than a representative census of all Secession painters, participants or later workshop designers. Several museum production ranges span multiple years; no exact design year is inferred from a broad range. Early workshop works support adjacency, not institutional equivalence.
 
 ### Image Descriptions — directly inspected corpus
+
+See the [2026-12-29 clarification](#research-updates) for the two dates of vs-01.
 
 - **vs-01 — [Secession. 16 Ausstellung, 1903](https://collections.vam.ac.uk/item/O74615/)**, Roller, Alfred; viewed 934 × 1400. Tall narrow poster reserves most of its pale field for three long black curves and repeating orange-red shield clusters; tightly interlocking rounded display lettering forms an unusually dense bottom block. There is no gold. Handling: analytical link only.
 - **vs-02 — [Secession -  XXVII - Ausstellung - Nov-Dec](https://collections.vam.ac.uk/item/O88392/)**, Jettmar, Rudolf; viewed 1139 × 1400. Cream and deep violet poster integrates a flat elevation of the exhibition building with figurative drawing above and narrow black capitals below; small gold-toned fields accent the dome and sky rather than coating the whole composition. Handling: analytical link only.
@@ -147,3 +148,62 @@ Austria, Vienna; viewed 843 × 993. Dark green textile repeats rounded leaf-like
 ### Canonical impact
 
 Preserve slug, family and lookup compatibility. Broaden compulsory square/gold rules into integrated geometry, lettering and ornament/material logic, retain restrained variants, distinguish the association from the workshop, and replace prescribed historical motion with explicitly proposed interface behavior. Surface dates and foreign-language motto text require verification in any historical application.
+
+## Research History
+
+The 2026-07-15 text study follows. Read the [correction](#research-updates) before using its table.
+
+## Source Summary
+
+Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+
+- https://en.wikipedia.org/wiki/Vienna_Secession
+- https://en.wikipedia.org/wiki/Wiener_Werkstätte
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | cream, black, white, muted olive, burgundy, silver, and especially gold used as ornamental emphasis. | soft pastel and jewel accents appear in decorative and interior applications. | digital implementations may reduce metallic richness, but the elegant contrast should remain legible. |
+| Type | tall condensed capitals, proto-geometric lettering, decorative wordmarks, and disciplined spacing integrated with ornament. | clean serif support and exhibition labeling are common. | overly casual or purely utilitarian type misses the decorative-total-design ambition. |
+| Texture | gilded surface, polished plaster, bentwood, marble, inlay, printed ornament, and finely crafted decorative finish. | textiles, ceramics, and metalwork textures are common across the broader workshop network. | raw industrial roughness clashes with the Secession’s refined finish. |
+| Shape | squares, grids, circles, checker ornament, floral stylization, and controlled linear decoration. | framed panels, medallions, and repeating border motifs are common. | fully organic whiplash curves belong more to neighboring Art Nouveau variants than to the Secession’s geometric discipline. |
+| Motion | ceremonial reveal, pattern unfurling, and slow decorative emphasis; motion should feel composed and cultured. | shimmer or gilded highlight can support the mode in moderation. | aggressive kinetic effects break the salon/exhibition dignity. |
+| Spatial | total-design interiors, gallery-like framing, balanced decorative fields, and strong threshold/portal emphasis. | poster and page layouts often integrate image, border, and type as one unit. | digital implementations may simplify ornament but should preserve framing and proportion. |
+| Cultural markers | Gustav Klimt, Koloman Moser, Josef Hoffmann, Otto Wagner, Vienna around 1900, Secession Building, Wiener Werkstätte. | Austrian fin-de-siècle reform luxury is the core frame. | generic “gold art nouveau” misses the movement’s precise Viennese institutional context. |
+
+## Image Descriptions
+
+No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+
+## Historical / Origin Notes
+
+The Vienna Secession formed in 1897 when Austrian artists including Gustav Klimt, Koloman Moser, Josef Hoffmann, and Otto Wagner broke from more conservative institutions, later connecting to the Wiener Werkstätte’s cross-medium design production.
+
+## Notable practitioners, artifacts, regions, or institutions
+
+- Gustav Klimt, Koloman Moser, Josef Hoffmann, the Secession Building, and the Wiener Werkstätte are the central anchors.
+- UI translation should preserve the movement’s Viennese around-1900 total-design context instead of treating it as generic gilded ornament.
+- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+
+## Analysis
+
+Vienna Secession merges geometry and ornament into a refined total-design language where decoration remains disciplined, architectural, and culturally elite rather than merely lush.
+
+Non-negotiables for implementation: elegant geometric ornament; framed composition; refined metallic or decorative contrast; Viennese total-design framing.
+
+Cultural sensitivity assessment: Low identity-risk but class-coded and historically specific. The movement is tied to elite exhibition culture and fin-de-siècle Vienna; avoid vague “European luxury art” flattening.
+
+## Connections
+
+`art-nouveau` is the closest family but often more flowing and vegetal; `de-stijl` later strips away ornament toward pure abstraction; `beaux-arts` shares ceremonial composition but is more classical and monumental rather than Secessionist-geometric.
+
+## Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
+- 2026-12-29: The [July table](#dimension-synthesis) had zero inspected works and no trait counts. Withdraw its percentages. November counted 30 works without measuring those rates. Read 1903 in [vs-01](#image-descriptions--directly-inspected-corpus) as the exhibition year. The [V&A print date](#sixteenth-exhibition) is 1902. Keep the workshop distinct from the association. Leave Otto Wagner’s founding role in the [July origin notes](#historical--origin-notes) unconfirmed by the [association’s account](#exhibition-association).
+
+## Dictionary Promotion Notes
+
+- Promote aliases into future lookup tooling: Wiener Secession, Wiener Werkstätte, Secession Style.
+- Scope decision: `vienna-secession` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
