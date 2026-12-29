@@ -67,7 +67,7 @@ A system sans/monospace pairing with condensed or tightly tracked display labels
 
 ## Cultural / Ethical Notes
 
-These references belong to specific Japanese creators, studios and model-kit publishers. Link context, use original graphics and fictional product names, and avoid affiliation claims. Do not require militarism, copied faction symbols, bodies, pilot portraits or a specific fandom's protected iconography to make the style legible. [Direct-media research and limitations](../../../knowledge/aesthetics/anime-mecha-realism.md) distinguish observations from proposed UI values.
+These references belong to specific Japanese creators, studios and model-kit publishers. Link context, use original graphics and fictional product names, and avoid affiliation claims. Do not require militarism, copied faction symbols, bodies, pilot portraits or a specific fandom's protected iconography to make the style legible. [Direct-media research and limitations](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/anime-mecha-realism.md) distinguish observations from proposed UI values.
 
 ## Anti-Patterns
 

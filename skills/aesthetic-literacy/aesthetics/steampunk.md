@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Steampunk imagines industrial-era invention through legible mechanical assembly. In Eric Freitas’s *Perth*, offset dial rings identify separate readings above exposed gears and weights. The Grasmere clock groups its dial and pendulum in a riveted cabinet. Black locomotive plate and Frank John-Lorenz’s red enamel fire engine widen the palette. [Research profile](../../../knowledge/aesthetics/steampunk.md)
+Steampunk imagines industrial-era invention through legible mechanical assembly. In Eric Freitas’s *Perth*, offset dial rings identify separate readings above exposed gears and weights. The Grasmere clock groups its dial and pendulum in a riveted cabinet. Black locomotive plate and Frank John-Lorenz’s red enamel fire engine widen the palette. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/steampunk.md)
 
 ## 7-Dimension Profile
 

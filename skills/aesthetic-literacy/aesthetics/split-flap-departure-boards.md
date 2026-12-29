@@ -78,4 +78,4 @@ Identify the operator, manufacturer, exact installation and medium where known. 
 
 Avoid continuous random character changes, erased field labels, status conveyed only by color, or an entire route board moving for one character update. Avoid treating forced animation as more important than the reader's ability to find a departure.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/split-flap-departure-boards.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/split-flap-departure-boards.md)

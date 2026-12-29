@@ -30,7 +30,14 @@ def references(skill):
 
 
 def pinned(released):
-    return BLOB + released.removeprefix("../../../")
+    target = released.removeprefix("../../../")
+    # The released links named a missing heading in these two dated research profiles.
+    if target in {
+        "knowledge/aesthetics/arts-and-crafts.md#research-updates--2026-11-12",
+        "knowledge/aesthetics/vienna-secession.md#research-updates--2026-11-12",
+    }:
+        target = target.partition("#")[0] + "#direct-visual-research--2026-11-12"
+    return BLOB + target
 
 
 def expected(inventory):

@@ -77,4 +77,4 @@ Include user agency, material clarity and honest capability boundaries. Avoid cl
 - Unrequested perpetual gestures, spinning/glow or timers that drift with tab throttling.
 - Branding/prototype imitation or unverified empathy/health/privacy claims.
 
-Research: [20-project direct-media audit](../../../knowledge/aesthetics/apple-core-tech.md#direct-media-audit), including concrete access limits and unresolved motion coverage.
+Research: [20-project direct-media audit](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/apple-core-tech.md#direct-media-audit), including concrete access limits and unresolved motion coverage.

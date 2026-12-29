@@ -80,4 +80,4 @@ Different artists had different political, psychological and cultural positions;
 
 ## Research Notes
 
-[Thirty-work research profile](../../../knowledge/aesthetics/surrealism.md) documents direct observations, three institutional collections, two excluded comparisons and remaining limits. Context: [Met](https://www.metmuseum.org/essays/surrealism), [MoMA](https://www.moma.org/collection/terms/surrealism), [Thyssen](https://www.museothyssen.org/en/collection/art-movements/surrealism).
+[Thirty-work research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/surrealism.md) documents direct observations, three institutional collections, two excluded comparisons and remaining limits. Context: [Met](https://www.metmuseum.org/essays/surrealism), [MoMA](https://www.moma.org/collection/terms/surrealism), [Thyssen](https://www.museothyssen.org/en/collection/art-movements/surrealism).

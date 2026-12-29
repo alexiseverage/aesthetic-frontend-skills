@@ -86,4 +86,4 @@ The played samples are short, muted intervals, not a complete soundtrack/narrati
 - Copying a protected mascot, racial caricature or ethnic stereotype as period decoration.
 - Calling restored transfer softness/timecodes original animation technique, or claiming heard musical timing from muted samples.
 
-Research and attributed examples: [Rubber-Hose Animation](../../../knowledge/aesthetics/rubber-hose-animation.md).
+Research and attributed examples: [Rubber-Hose Animation](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/rubber-hose-animation.md).

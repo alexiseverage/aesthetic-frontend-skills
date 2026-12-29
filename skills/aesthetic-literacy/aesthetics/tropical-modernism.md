@@ -16,7 +16,7 @@ subsets: []
 
 Modernist architecture adapted to hot climates using shading, ventilation, and covered outdoor circulation. Mid-century projects in West Africa and India show how modernist grids changed through deep overhangs, perforated screens, structural bays, and adjustable or fixed louvers.
 
-The [research profile](../../../knowledge/aesthetics/tropical-modernism.md) links 12 independently identified visual references and coverage limits.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/tropical-modernism.md) links 12 independently identified visual references and coverage limits.
 
 ## 7-Dimension Profile
 

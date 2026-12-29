@@ -71,4 +71,4 @@ Do not use slick chrome, plastic gloss, candy-bright palettes, generic farmhouse
 
 ## Evidence Notes
 
-The [research profile](../../../knowledge/aesthetics/arts-and-crafts.md#research-updates--2026-11-12) records 30 directly inspected artifacts from three museum collections, with dimension support and explicit sampling limits. It supports this British print/textile/furniture translation rather than a universal international style.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/arts-and-crafts.md#direct-visual-research--2026-11-12) records 30 directly inspected artifacts from three museum collections, with dimension support and explicit sampling limits. It supports this British print/textile/furniture translation rather than a universal international style.

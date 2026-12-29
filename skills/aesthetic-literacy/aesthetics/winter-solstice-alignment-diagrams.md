@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Modern plans, sections, measured views and modeled sky profiles that explain how midwinter sunlight relates to a structure or a local horizon. Keep the physical geometry, projected path and evidence for illumination separately legible. [Research profile](../../../knowledge/aesthetics/winter-solstice-alignment-diagrams.md)
+Modern plans, sections, measured views and modeled sky profiles that explain how midwinter sunlight relates to a structure or a local horizon. Keep the physical geometry, projected path and evidence for illumination separately legible. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/winter-solstice-alignment-diagrams.md)
 
 ## 7-Dimension Profile
 

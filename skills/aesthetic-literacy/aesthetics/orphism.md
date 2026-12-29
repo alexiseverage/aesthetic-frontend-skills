@@ -93,4 +93,4 @@ Attribute artists, institutions and distinct contexts. Preserve Sonia Delaunay's
 - Inventing historical fonts, hex values, animation timing, responsive behavior or musical mappings.
 - Color-only selection, unreadable text at intersections, flashing patterns or autoplay justified only by musical analogy.
 
-Research basis: the [Orphism profile](../../../knowledge/aesthetics/orphism.md) documents 30 qualifying works, source boundaries and inspection limitations.
+Research basis: the [Orphism profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/orphism.md) documents 30 qualifying works, source boundaries and inspection limitations.

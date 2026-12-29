@@ -16,7 +16,7 @@ subsets: []
 
 Shopping-center visitor directories of the turn of the millennium, especially foldouts and floor plans. Their visual grammar joins a schematic plan to a store index. Anchor tenants occupy oversized footprints, ordinary suites share small locator codes, and open circulation space makes the plan readable.
 
-The [research profile](../../../knowledge/aesthetics/early-2000s-mall-directories.md) links 11 independently identified visual references and coverage limits.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/early-2000s-mall-directories.md) links 11 independently identified visual references and coverage limits.
 
 ## 7-Dimension Profile
 

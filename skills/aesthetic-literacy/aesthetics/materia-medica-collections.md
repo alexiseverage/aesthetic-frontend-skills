@@ -14,7 +14,7 @@ subsets: []
 
 The material and information design of teaching/reference collections of raw medicinal substances: particular materials held in containers, compartments and indexed records.
 
-Evidence basis: [the research profile](../../../knowledge/aesthetics/materia-medica-collections.md) records 23 qualifying unique artifacts, source distribution, claim support and limitations. This is a descriptive catalog category. Exact historical colors, fonts and screen timings are not inferred from appearance; proposed frontend values below are contemporary translations.
+Evidence basis: [the research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/materia-medica-collections.md) records 23 qualifying unique artifacts, source distribution, claim support and limitations. This is a descriptive catalog category. Exact historical colors, fonts and screen timings are not inferred from appearance; proposed frontend values below are contemporary translations.
 
 ## Scope
 
