@@ -25,6 +25,8 @@ Lotto Scratcher Commerce is a ticket-first vernacular commerce aesthetic built f
 
 Use it for demo scratch-card interfaces, drag-to-reveal moments, instant-win-inspired onboarding, prize-grid layouts, fictional promotion artifacts, and state-lottery ephemera studies. Avoid it for real-money gambling UX, casino interiors, sportsbook odds boards, table games, or luxury nightlife branding.
 
+The [reviewed sample](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/800565f4c85101e2fc3de12558a278ead9d4244e/knowledge/aesthetics/lotto.md#direct-media-audit) contains four stills of two Wisconsin ticket designs, each covered and revealed. The inherited count of 20 and the standard rating remain unverified.
+
 ## 7-Dimension Profile
 
 **Palette**: High-saturation retail brights: red, orange, yellow, cyan, electric blue, lime, magenta, purple, prize-led contrast, and metallic gold/silver cues for premium tickets. Muted archival paper-lottery tones are secondary.
@@ -35,7 +37,7 @@ Use it for demo scratch-card interfaces, drag-to-reveal moments, instant-win-ins
 
 **Shape**: Rectangular ticket frames, dense play grids, reveal circles/medallions, dotted separators, price badges, lottery/specimen badges, prize labels, barcode strips, void markers, validation boxes, and laddered bonus compartments.
 
-**Motion**: Drag, scrape, uncover, match, scan, and reveal. Digital versions should expose only the brush path and require substantial scratched coverage; one click must not complete the ticket.
+**Motion**: The stills show no gesture or timing. In the proposed interaction, dragging uncovers only the brush path. A single brush click leaves a small mark. Require substantial coverage for the brush to finish. Offer a separate Reveal button that works by keyboard or pointer without dragging.
 
 **Spatial**: Mini-poster at top plus mini-form below, dense compartment stacks, low whitespace, denomination/title/top-prize/instructions/winning-numbers/your-numbers/prize/bonus/legal-footer sequencing.
 
@@ -88,7 +90,7 @@ Do not create deceptive gambling flows. Mark demos and promotions as fictional o
 ## Anti-Patterns
 
 - Casino chips, felt, roulette, dealers, or sportsbook odds boards.
-- One-click reveal that ignores tactile scratch behavior.
+- A single click on the scratch field that clears the entire coating.
 - Real-money urgency or manipulative gambling copy.
 - Metallic effects behind critical instructions.
 - Coupon/flyer design without conceal/reveal ticket logic.
