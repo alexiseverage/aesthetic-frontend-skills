@@ -17,7 +17,7 @@ At `f732f77`, the five changes below account for all 262 released checkout-only 
 
 The eleven alias journeys below use only the distributed skills in a fresh project to choose a direction, read application guidance and identify an audit criterion. Opening public citations requires a connection. Separately, validation checks the pinned Git trees for all 262 migrated citations and 36 earlier file links at `c5216be`, including 12 earlier section links. It verifies file and heading existence, without testing network availability or third-party sites.
 
-The original verifier accepted a new checkout-only link in the installed index and a broken heading at the earlier revision. Both now fail. This change removes the temporary inventories and migration command without changing the skills. Revert #351 to restore the previous tooling and eight inventories before rolling back an individual migration.
+The original verifier accepted a new checkout-only link in the installed index and a broken heading at the earlier revision. Both now fail. This change removes the temporary inventories and migration command without changing the skills. Use the [scoped rollback](../rollout-367.md#decisions-and-rollback) for any batch below. The previous inventories remain available at `2019ad9^`.
 
 ## Release checks
 
@@ -51,7 +51,7 @@ In a fresh skills-only project, **Sanborn insurance atlas sheets** resolves to S
 
 **CK minimalism** resolves to 1990s Minimalism. Apply gives one object room for inspection. Audit can check whether the material and cut still carry the design. The [Direct Media Audit](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/1990s-minimalism.md#direct-media-audit) distinguishes 36 inspected records from 31 qualifying works. Both paths use the installed index and entries offline. Opening the optional provenance links requires a connection.
 
-Only those two link destinations changed in the distributed skills. To roll back, revert the pilot commit together with its inventory and validation changes. Retain the baseline fetch if other checks depend on it.
+Only those two link destinations changed in the distributed skills.
 
 ## Digital and emerging batch #348
 
@@ -59,7 +59,7 @@ The Digital / Internet-Native and Emerging / Hybrid inventories matched the pilo
 
 In a fresh skills-only project, **retrowave** led to Synthwave. Outrun retained its night-driving emphasis, Apply kept copy on stable dark surfaces and Audit could check the coherence of the nostalgic world. **clay UI** led to Claymorphism, with explicit labels and focus rings for Apply and light and dark edge modeling for Audit. Both offline paths worked before and after migration. The optional Direct Media Audit links previously left the installation for missing files. They now open the published sections when connected.
 
-A byte comparison against `68817e4` found only those 56 destination changes in the distributed skills. All 200 related-entry references resolved locally and the installed variant index retained Outrun under Synthwave. To roll back, revert the #348 commit with its two ledgers, entry edits and reader tests together.
+A byte comparison against `68817e4` found only those 56 destination changes in the distributed skills. All 200 related-entry references resolved locally and the installed variant index retained Outrun under Synthwave.
 
 ## Historical, technical and speculative batch #350
 
@@ -77,7 +77,7 @@ The verifier initially rejected two missing headings. The [Arts and Crafts](http
 
 In a skills-only project, **William Morris style** and **Wiener Secession** led to local guidance on visible construction and integrated ornament respectively. **Solari Departure Boards** led to keeping unchanged fields readable and checking the settled state. **Clockwork automatons** led to a reading inside a bezel and a check for legible mechanical assembly. All four offline lookups worked before and after migration. The optional research links left the installation before migration and now point to the published profiles. Reading those profiles still requires a connection.
 
-To roll back this batch, revert the #350 commit, including the three ledgers, two heading corrections and corresponding tests. The pilot baseline is `ae26d1d`.
+The pilot baseline is `ae26d1d`.
 
 ## Vernacular / Commercial and Contemporary Lifestyle batch #349
 
@@ -85,4 +85,4 @@ Both inventories matched the pilot by family, entry and exact destination. Verna
 
 In a fresh skills-only installation, **DRTV offer screens** led to Infomercial Offer Screens. Apply describes updating the contents and total together. Audit checks for a stable action strip. **Decorative abundance** led to Maximalism, where Apply starts with a clear user path and Audit checks how hierarchy, rhythm and story organize the layers. Both journeys worked offline before and after migration. The optional links previously left the installation and now open the published Live Home Shopping Graphics and Eclectic Fashion-House Maximalism sections when connected.
 
-A byte comparison with `68817e4` found only the 66 destination changes in the distributed skills. To roll back, revert the #349 commit with its two inventories, entry edits and reader tests together.
+A byte comparison with `68817e4` found only the 66 destination changes in the distributed skills.

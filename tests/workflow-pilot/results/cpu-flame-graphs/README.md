@@ -19,4 +19,4 @@ Start both exports at [the reviewed release](https://github.com/alexiseverage/ae
 
 Use [prepare.sh](../../prepare.sh) for each fresh listening room project. Pass the corresponding brief unchanged on stdin to `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -` from the project. The four runs on 2026-12-29 used CLI 0.166.0 and gpt-6.3-astra with reasoning effort none. Logs confirmed reads of local Apply, the output contract, Literacy index and both entries. No research reads occurred. Each installation matched its export afterward and all four working trees stayed clean. Saved answers normalize the final newline.
 
-Revert the #360 commit to withdraw the trial record. No distributed file changes with this decision.
+Record a later decision here to supersede this one. No distributed file changes with this decision.

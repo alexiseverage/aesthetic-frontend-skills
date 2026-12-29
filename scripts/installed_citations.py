@@ -8,7 +8,7 @@ from collections import defaultdict
 from pathlib import Path
 from urllib.parse import unquote
 
-from validate_links import LINK_RE, REPO_ROOT, markdown_anchors, markdown_paths, should_check, target_error
+from validate_links import REPO_ROOT, markdown_anchors, markdown_paths, markdown_targets, should_check, target_error
 from validation_common import RESEARCH_EXEMPTIONS
 
 BLOB = "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/"
@@ -56,8 +56,7 @@ def validate(root):
     single_skill = (root / "SKILL.md").is_file()
     for path in paths:
         skill = root if single_skill else root / path.relative_to(root).parts[0]
-        for match in LINK_RE.finditer(path.read_text()):
-            target = match[2]
+        for target in markdown_targets(path.read_text()):
             if target.startswith(BLOB):
                 revision, _, destination = target.removeprefix(BLOB).partition("/")
                 citations[revision].append(destination)

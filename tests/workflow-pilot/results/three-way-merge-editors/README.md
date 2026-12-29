@@ -17,10 +17,18 @@ The [first exercise](first-exercise.txt) produced the same gain on the [label](l
 
 These are prompted handoffs, one run per brief and version. We checked the proposed interaction sequences by reading them. We did not measure unaided recognition, rendered fit or actual keyboard operation. All six used stacked readings. Switching views remains an untested option. The prompts raised the two-pane control directly. None attributed the proposed keys, dimensions or fictional examples to the [inspected software](../../../../knowledge/aesthetics/three-way-merge-editors.md#image-descriptions).
 
+## Original concert program demonstration
+
+[Open the source locally](program.html) and use Tab or Shift+Tab through Draft, Venue, Director and Result. Enter on Venue accepts “Music at the quay” at line 8. The proof at line 9 updates, the ticket price stays unresolved, and focus remains on Venue. Moving past the rejected Director wording to Result leaves the choice intact. Returning to Director and pressing Enter replaces the choice without subtracting a second conflict. The venue and sequence already reflect the two independent edits. This fixture exercises just the headline, with fictional copy and no imported media.
+
+[Before acceptance](before.png) · [After inspecting the result](after.png) · [Longer headline at 200% type](large.png)
+
+With Node, `@playwright/test` 1.62.1 and its Chromium installed, run `node check.cjs` from this directory. The [check](check.cjs) regenerates the renders. The static first pass let us reach Result but left it unresolved after Enter. With the event handler, Chromium 151.0.7922.34 passed both choices and keyboard inspection at widths of 320, 340 and 380 CSS pixels with reduced motion. At 320px with 200% root type the first layout split “Headline” and “intercontinental” across lines. Adjusting type and side padding kept both words whole in the saved render. Vertical scrolling remains necessary, with no horizontal overflow. These observations concern the exercise only. We did not render the paired handoffs, test assistive technology or measure recognition with readers.
+
 ## Repeat or withdraw
 
 Start from [the reviewed release](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/7dc483829105af89edf7b8d75594d5fafbb7439c). Omit [permanent exemptions](../../../../scripts/validation_common.py) before exporting entries, remove their rows from the temporary index and manifest and update both full counts. Replace only the Three-Way Merge Editors Frontend / UI Guidance body in each candidate export. Hold research links at the release version throughout the trial.
 
 Run [prepare.sh](../../prepare.sh) separately for each brief and version with the same listening room fixture. Pass each linked brief unchanged on stdin from the new project to `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -`. All six runs on 2026-12-29 used CLI 0.166.0, gpt-6.3-astra, effort none. Logs showed reads of the local Apply skill and the named Literacy entry only. Each project stayed clean and its installed files matched its export. Saved replies normalize the final newline.
 
-Revert the #361 change to withdraw the exercise and evidence. The prior guidance matches the release. Keep the separate research citation migration intact.
+To withdraw the exercise, restore the prior installed guidance and retain these observations. Follow the [scoped rollback](../../../../docs/rollout-367.md#decisions-and-rollback) to preserve the migrated citation.

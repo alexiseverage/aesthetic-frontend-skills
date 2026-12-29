@@ -28,4 +28,4 @@ Begin both exports at [the reviewed release](https://github.com/alexiseverage/ae
 
 Use [prepare.sh](../../prepare.sh) separately for each arm and brief. Keep the listening room fixture. From each fresh project pass the linked brief on stdin to `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -`. The four sessions on 2026-12-29 used CLI 0.166.0, gpt-6.3-astra, effort none. Logs showed project-local skills, index and entries with no research reads. Installed files matched the exports afterward and all working trees stayed clean. Saved replies normalize the final newline.
 
-Revert the #343 commit to withdraw the checks and both swaps together. The release above supplies the original passages.
+To withdraw both swaps follow the [scoped rollback](../../../../docs/rollout-367.md#decisions-and-rollback). Keep the checks that detect the original inversions. The release above supplies the original passages.
