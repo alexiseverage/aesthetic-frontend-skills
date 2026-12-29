@@ -1,10 +1,15 @@
 """Read the four digital comparisons before the dated source packets (#309)."""
 
+import re
+
 from synthesis_reader import read_corrected_study
 
 
 def read_digital(slug):
-    return read_corrected_study(slug, "2026-07-15", "dimension-synthesis")
+    lead, record, updates = read_corrected_study(slug, "2026-07-15", "dimension-synthesis")
+    opening = lead.split("\n## ", 2)[1]
+    assert opening.startswith("Current Synthesis")
+    return opening.partition("\n")[2], record, updates
 
 
 def test_outrun_emphasis_keeps_the_rainy_cover_separate_from_game_playback():
@@ -31,7 +36,8 @@ def test_glitch_process_distinguishes_the_print_format_and_decoded_loop():
 def test_calculator_keys_transfer_the_layout_but_only_a_live_task_shows_response():
     lead, record, updates = read_digital("skeuomorphism")
     assert "Panther" in lead and "Workbench" in lead and "Designcember" in lead
-    assert "33" in lead and "2 + 2" in lead
+    assert re.search(r"\b33\b", lead)
+    assert "2 + 2" in lead
     assert "SK01" in record and "Ian Young" in record
     assert "SK03" in record and "Jonathan Westin" in record
     assert "SK36" in record and "· Interactive" in record
@@ -40,7 +46,8 @@ def test_calculator_keys_transfer_the_layout_but_only_a_live_task_shows_response
 
 def test_aero_calendar_and_utility_predate_the_name_and_live_revival():
     lead, record, updates = read_digital("frutiger-aero")
-    assert "Songsmith" in lead and "calendar" in lead and "33" in lead
+    assert "Songsmith" in lead and "calendar" in lead
+    assert re.search(r"\b33\b", lead)
     assert "2009" in lead and "2018" in lead and "revival" in lead
     assert "FA01" in record and "FA14" in record and "Gazze" in record
     assert "Sofi Xian" in record and "Froyo Tam" in record
