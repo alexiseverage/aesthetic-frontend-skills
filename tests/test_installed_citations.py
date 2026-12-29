@@ -1,6 +1,5 @@
 """Reader journeys through a standalone installation of the distributed skills."""
 
-import csv
 import io
 import json
 import re
@@ -64,49 +63,54 @@ def test_choose_apply_and_audit_offline_then_follow_the_optional_citation(
     assert f"]({BLOB}knowledge/aesthetics/{slug}.md{fragment})" in entry
 
 
-def check(installation, *options):
+def check(installation):
     return subprocess.run(
-        [sys.executable, ROOT / "scripts/installed_citations.py", installation / "aesthetic-literacy", *options],
-        cwd=installation, capture_output=True, text=True,
+        [sys.executable, ROOT / "scripts/installed_citations.py", installation],
+        cwd=installation.parent, capture_output=True, text=True,
     )
 
 
-def test_frozen_inventory_reproduces_the_released_checkout_only_references(installed):
+def test_every_released_checkout_only_reference_still_reaches_the_same_work(installed):
     literacy = "skills/aesthetic-literacy"
     manifest = json.loads(subprocess.check_output(
         ["git", "show", f"{REVISION}:{literacy}/references/aesthetic-manifest.json"], cwd=ROOT,
     ))
-    families = {entry["slug"]: entry["family"] for entry in manifest["entries"]
-                if entry["slug"] not in {"xlyk", "probnaya"}}
-    paths = [f"{literacy}/aesthetics/{slug}.md" for slug in families]
+    paths = [f"{literacy}/aesthetics/{entry['slug']}.md" for entry in manifest["entries"]
+             if entry["slug"] not in {"xlyk", "probnaya"}]
     archive = subprocess.check_output(["git", "archive", REVISION, "--", *paths], cwd=ROOT)
-    released = Counter()
+    expected = Counter()
+    actual = Counter()
     with tarfile.open(fileobj=io.BytesIO(archive)) as entries:
         for entry in entries:
             if not entry.isfile():
                 continue
-            slug = Path(entry.name).stem
-            text = entries.extractfile(entry).read().decode()
-            for target in re.findall(r"\]\((\.\./\.\./\.\./[^)]+)\)", text):
-                source = installed.parent / entry.name
-                assert not (source.parent / target.partition("#")[0]).resolve().exists()
-                released[families[slug], slug, target] += 1
-    assert released.total() == 262
-    assert len({slug for _, slug, _ in released}) == 259
-    files = {target.partition("#")[0].removeprefix("../../../") for _, _, target in released}
-    in_checkout = subprocess.check_output(
-        ["git", "ls-tree", "-r", "--name-only", REVISION, "--", *sorted(files)], cwd=ROOT, text=True,
-    )
-    assert set(in_checkout.splitlines()) == files
-    recorded = Counter()
-    for ledger in (ROOT / "docs/citations").glob("*.tsv"):
-        with ledger.open() as rows:
-            for row in csv.DictReader(rows, delimiter="\t"):
-                recorded[ledger.stem, row["entry"], row["released"]] += 1
-    assert recorded == released
+            released = entries.extractfile(entry).read().decode()
+            for target in re.findall(r"\]\(\.\./\.\./\.\./([^)]+)\)", released):
+                # The two dated audits had incorrect section names in the release.
+                if target in {
+                    "knowledge/aesthetics/arts-and-crafts.md#research-updates--2026-11-12",
+                    "knowledge/aesthetics/vienna-secession.md#research-updates--2026-11-12",
+                }:
+                    target = target.partition("#")[0] + "#direct-visual-research--2026-11-12"
+                expected[entry.name, BLOB + target] += 1
+            current = (installed.parent / entry.name).read_text()
+            for target in re.findall(r"\]\(([^)]+)\)", current):
+                if target.startswith(BLOB):
+                    actual[entry.name, target] += 1
+    assert expected.total() == 262
+    assert len({source for source, _ in expected}) == 259
+    assert not (expected - actual)
 
 
-def test_only_the_exact_outstanding_references_can_leave_the_package(installed):
+def test_checkout_only_links_also_fail_outside_catalog_entries(installed):
+    reference = installed / "aesthetic-literacy/references/aesthetic-index.md"
+    reference.write_text(reference.read_text() + "\n[more](../../../knowledge/aesthetics/bauhaus.md)\n")
+    result = check(installed)
+    assert result.returncode != 0
+    assert reference.name in result.stdout and "bauhaus.md" in result.stdout
+
+
+def test_new_escape_fails_even_if_the_file_exists_in_the_checkout(installed):
     result = check(installed)
     assert result.returncode == 0, result.stdout + result.stderr
 
@@ -130,32 +134,32 @@ def test_reader_must_reach_a_real_file_and_heading_at_the_revision(installed, re
     assert error in result.stdout and replacement in result.stdout
 
 
-def test_independent_batches_preserve_everything_except_the_exact_released_reference(installed):
-    inventory = shutil.copytree(ROOT / "docs/citations", installed.parent / "inventory")
-    options = ["--inventory", inventory]
-    # Replay the pilots as pending so this fixture remains meaningful after all batches land.
-    entries = installed / "aesthetic-literacy/aesthetics"
-    sanborn = entries / "sanborn-fire-insurance-maps.md"
-    minimal = entries / "1990s-minimalism.md"
-    for entry, family in [(sanborn, "material-print-craft"), (minimal, "historical-design-movements")]:
-        ledger = inventory / f"{family}.tsv"
-        ledger.write_text("".join(
-            line.replace("pinned", "pending") if line.startswith(entry.stem + "\t") else line
-            for line in ledger.read_text().splitlines(keepends=True)
-        ))
-        entry.write_bytes(subprocess.check_output(
-            ["git", "show", f"{REVISION}:skills/aesthetic-literacy/aesthetics/{entry.name}"], cwd=ROOT,
-        ))
+def test_preexisting_citations_are_verified_at_their_own_revision(installed):
+    entry = installed / "aesthetic-literacy/aesthetics/wpa-poster-style.md"
+    entry.write_text(entry.read_text().replace("#little-jessie-james", "#missing-heading"))
+    result = check(installed)
+    assert result.returncode != 0
+    assert "broken research anchor" in result.stdout and "wpa-poster-style.md#missing-heading" in result.stdout
 
-    expected = sanborn.read_bytes().replace(b"../../../knowledge/", BLOB.encode() + b"knowledge/")
-    released = minimal.read_bytes()
-    minimal.write_bytes(released.replace(b"#direct-media-audit", b"#research-history"))
-    result = check(installed, *options)
-    assert result.returncode != 0 and "1990s-minimalism.md#research-history" in result.stdout
 
-    minimal.write_bytes(released)
-    result = check(installed, *options, "--migrate", "material-print-craft")
-    assert result.returncode == 0, result.stdout + result.stderr
-    assert sanborn.read_bytes() == expected
-    assert minimal.read_bytes() == released
-    assert check(installed, *options).returncode == 0
+def test_application_cannot_depend_on_a_file_outside_its_installation(installed):
+    reference = installed / "aesthetic-application/SKILL.md"
+    reference.write_text(reference.read_text() + "\n[more](../../knowledge/aesthetics/bauhaus.md)\n")
+    # Simulate a complete checkout. The file exists but a standalone install would lose it.
+    knowledge = installed.parent / "knowledge/aesthetics"
+    knowledge.mkdir(parents=True)
+    (knowledge / "bauhaus.md").write_text("# Bauhaus")
+    result = check(installed)
+    assert result.returncode != 0 and "escapes validation root" in result.stdout
+
+
+def test_a_missing_installation_is_not_a_clean_check(tmp_path):
+    result = check(tmp_path / "skills")
+    assert result.returncode != 0 and "No markdown files" in result.stdout
+
+
+def test_heading_in_a_local_reference_must_be_available_offline(installed):
+    template = installed / "aesthetic-application/assets/token-spec-template.md"
+    template.write_text(template.read_text().replace("#typography-tokens", "#missing-tokens"))
+    result = check(installed)
+    assert result.returncode != 0 and "token-template.md#missing-tokens" in result.stdout
