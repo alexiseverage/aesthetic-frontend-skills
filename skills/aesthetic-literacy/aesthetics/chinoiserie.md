@@ -28,9 +28,9 @@ Chinese-made export objects, European imitations and later European revivals are
 
 **Shape**: Hinged panels, inset scenes, clipped corners, scroll borders and vessel silhouettes define spatial hierarchy.
 
-**Motion**: Ornament can concentrate at edges and preserve open reserves; quiet variants are legitimate.
+**Motion**: No ceremonial reveal, parallax speed or drifting branch timing was measured. Optional interface transitions are new design decisions.
 
-**Spatial**: No ceremonial reveal, parallax speed or drifting branch timing was measured. Optional interface transitions are new design decisions.
+**Spatial**: Ornament can concentrate at edges and preserve open reserves; quiet variants are legitimate.
 
 **Cultural markers**: Preserve European exoticist framing, distinguish export manufacture, and do not reproduce caricature.
 
