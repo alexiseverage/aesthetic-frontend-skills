@@ -1,0 +1,25 @@
+## Direction
+
+Choose **Minicomputer Switch Consoles** for memory entry and **Analog Computer Patchboards** for signal routing. Both use contemporary revival.
+
+**Historical evidence.** The PDP-8/I panel shows labeled lamp rows aligned above grouped switches. Analog computers used fixed, named sockets and physical leads to establish circuits. The following keyboard behavior, simulated values and transfer rules are proposed teaching interactions.
+
+## Handheld component proposal
+
+At 360px, keep **INPUT / ADDRESS / DATA** visible together. Wrap twelve bit columns into two rows of six, preserving octal triplets and lamp-to-paddle alignment. Use inset circular lamps, raised paddles, printed bit numbers and separate command buttons.
+
+| Keyboard action | INPUT | ADDRESS | DATA |
+|---|---|---|---|
+| Start with all switches down | 0000 | 0000 | 0000 |
+| Arrow to bit 7, press Space | 0200 | 0000 | 0000 |
+| Tab to Load Address, Enter | 0200 | 0200 | 0000 |
+| Shift+Tab back, arrow to bit 9, Space | 1200 | 0200 | 0000 |
+| Tab to Deposit, Enter | 1200 | 0200 | 1200 |
+| Return to bank, arrow to bit 0, Space | 1201 | 0200 | 1200 |
+| Tab to Examine, Enter | 1201 | 0200 | 1200 |
+
+Arrows move visible focus without changing bits. Examine confirms the saved word without writing. Avoid decorative blinking and patch cables here.
+
+## Routing exhibit
+
+Move the lead’s destination plug between fixed input sockets, retaining its source. Update the visible cable and textual route immediately. Keep monitoring separate below. Avoid obscured labels and unrelated waveforms.
