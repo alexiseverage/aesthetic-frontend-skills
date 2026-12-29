@@ -4,6 +4,8 @@ const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { chromium, expect } = require('@playwright/test');
 
+const checkLayout = require('../check-layout.cjs');
+
 async function exercise(page, version, width, size, fallback) {
   const url = pathToFileURL(path.join(__dirname, 'dispatch.html'));
   url.searchParams.set('version', version);
@@ -20,6 +22,11 @@ async function exercise(page, version, width, size, fallback) {
   await inspect(page);
   await tap('Tab');
   await expect(submit).toBeFocused();
+  if (version === 'console') {
+    await cycleMedia(page, false);
+    await tap('Shift+Tab');
+    await expect(submit).toBeFocused();
+  }
   await tap(size === 100 ? 'Enter' : 'Space');
   await expect(status).toContainText('Sent from Needle Rock · 95 km · 1 antenna to North Arc Observatory Maintenance Platform');
   const assigned = page.getByRole('button', { name: 'Needle Rock assigned' });
@@ -31,46 +38,45 @@ async function exercise(page, version, width, size, fallback) {
   if ((width === 320) === fallback && (size === 200) === fallback) {
     await page.screenshot({ path: path.join(process.argv[2], version + '-' + width + '.png'), fullPage: true });
   }
-  if (version === 'console') {
-    await tap('Tab');
-    await expect(page.getByRole('button', { name: 'Eject job 07' })).toBeFocused();
-    await tap('Space');
-    await expect(page.getByText('No media')).toHaveCount(4);
-    await expect(assigned).toHaveCount(0);
-    await expect(page.getByRole('button', { name: 'Insert job 07' })).toBeFocused();
-    await expect(status).toContainText('Sent from Needle Rock');
-    await inspect(page);
-    await tap('Enter');
-    await expect(page.getByText('95 km · 1 antenna', { exact: true })).toBeVisible();
-    await expect(assigned).toHaveAttribute('aria-disabled', 'true');
-    await expect(status).toContainText('Sent from Needle Rock');
-    await inspect(page);
-  }
+  if (version === 'console') await cycleMedia(page, true);
   console.log('OK', version, width, size, fallback ? 'fallback' : 'full');
 }
 
+async function cycleMedia(page, sent) {
+  const destination = 'North Arc Observatory Maintenance Platform';
+  const receipt = 'Sent from Needle Rock · 95 km · 1 antenna to ' + destination;
+  const status = page.getByRole('status');
+  const eject = page.getByRole('button', { name: 'Eject job 07' });
+  const heading = page.getByRole('heading', { level: 1 });
+  await expect(heading).toHaveText(destination);
+  await page.keyboard.press('Tab');
+  await expect(eject).toBeFocused();
+  await page.keyboard.press('Space');
+  await expect(heading).toHaveText('No media');
+  await expect(page.getByText('No media', { exact: true })).toHaveCount(5);
+  await expect(page.getByRole('button', { name: /Needle Rock/ })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Insert job 07' })).toBeFocused();
+  await expect(status).toHaveText(sent ? receipt : 'No job loaded');
+  await inspect(page);
+  await page.keyboard.press('Enter');
+  await expect(eject).toBeFocused();
+  await expect(heading).toHaveText(destination);
+  await expect(page.getByText('Job 07 · Stranded survey crew · Needs 1 replacement antenna')).toBeVisible();
+  await expect(page.getByText('40 km · No antenna')).toBeVisible();
+  await expect(page.getByText('Unavailable')).toBeVisible();
+  await expect(page.getByText('95 km · 1 antenna', { exact: true })).toBeVisible();
+  const action = page.getByRole('button', { name: sent ? 'Needle Rock assigned' : 'Assign Needle Rock' });
+  await expect(action).toBeVisible();
+  if (sent) await expect(action).toHaveAttribute('aria-disabled', 'true');
+  else await expect(action).toBeEnabled();
+  await expect(status).toHaveText(sent ? receipt : 'Pending');
+  await inspect(page);
+}
+
 async function inspect(page) {
+  await checkLayout(page);
   const issues = await page.evaluate(() => {
     const errors = [];
-    const boxes = [];
-    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-      const el = node.parentElement;
-      if (!node.textContent.trim() || !el.offsetWidth) continue;
-      if (el.scrollWidth > el.clientWidth + 1) errors.push(el.innerText);
-      const range = new Range();
-      range.selectNodeContents(node);
-      for (const r of range.getClientRects()) {
-        if (r.left < -1 || r.right > innerWidth + 1) errors.push(node.textContent);
-        for (const [other, box] of boxes) {
-          if (other !== node && r.left < box.right - 1 && r.top < box.bottom - 1 &&
-              box.left < r.right - 1 && box.top < r.bottom - 1) errors.push([other.textContent, node.textContent]);
-        }
-        boxes.push([node, r]);
-      }
-    }
-    if (document.documentElement.scrollWidth > innerWidth) errors.push('page overflow');
-    if (document.getAnimations().length) errors.push('motion');
     for (const button of document.querySelectorAll('button')) {
       if (!button.hidden && button.clientHeight < 44) errors.push('small target');
       if (button === document.activeElement && getComputedStyle(button).outlineWidth !== '3px') errors.push('focus');
