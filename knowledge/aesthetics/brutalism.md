@@ -2,7 +2,8 @@
 slug: brutalism
 label: Brutalism
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
 image_count: 28
 evidence_level: standard
@@ -12,63 +13,52 @@ aliases: []
 
 # Brutalism
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis — 2026-12-29
 
+Look up from the paired supports at the foot of [Marcel Breuer’s Weaver Building](#weaver-building) in Washington. Each pair carries the eye across several bays of recessed windows. The U.S. General Services Administration distinguishes the cast-in-place frame from the precast panels above. Across the Atlantic, [Chatham’s former police station](#former-chatham-police-station) sets two bands of windows and brick over a recessed ground floor. Both 1960s buildings let a viewer read a large mass through the smaller parts that repeat across it. The second makes that relationship visible with contrasting materials.
 
-## Source Summary
+The [28 Commons stills](#direct-media-audit) fall short of the 30-work target. They show buildings at particular dates, sometimes after changes of use. The [Brutalist Websites introduction](#later-web-use) borrows the name to challenge contemporary web tastes. That later stance gives us a reason to ask how directly an interface exposes its structure. The photographs establish neither a browser typeface nor a transition speed.
 
-Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+## Work and Claim Record (v1)
 
-- https://en.wikipedia.org/wiki/Brutalist_architecture
-- https://en.wikipedia.org/wiki/New_Brutalism
+Revisited two [November records](#image-descriptions) on 2026-12-29, opening full originals fitted to screen. The original files replace smaller renditions for this check only. Credits, licenses and texts checked the same day. Each Commons license covers the photograph under its stated terms, including attribution, license link, change notice and share-alike for distributed adaptations. Underlying building rights unassessed. Link only here, without publishing images, crops, downloads or production assets.
 
-## Earlier Dimension Synthesis (2026-07-15)
+### Weaver Building
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | concrete gray, off-white, black, weathered beige, and restrained utility colors; color should support mass and material exposure. | institutional accent colors, wayfinding red/yellow, or stained concrete appear in public-sector variants. | the later web-brutalist revival may use hyper-contrast black/white or default-link blue, but the historical base remains materially grounded. |
-| Type | blunt sans, signage-like caps, monospaced or utilitarian labeling, and hierarchy that privileges directness over polish. | raw browser defaults appear in digital revival variants. | delicate luxury typography conflicts with the movement’s weight and candor. |
-| Texture | exposed concrete, rough formwork marks, raw brick, board-marked surfaces, visible fasteners, and unfinished structural honesty. | weathering, staining, and heavy shadow are common. | glossy coatings and surface prettification weaken the premise. |
-| Shape | block massing, cantilevers, repeated modules, hard rectangles, and heavy geometric silhouette. | stair towers, deep recesses, and ribbed façades are common. | soft streamline curvature is unusual outside adjacent modernist hybrids. |
-| Motion | minimal, infrastructural state change; motion should feel weighty, direct, and anti-decorative. | abrupt reveal, snap transitions, or stark scroll thresholds work well in digital translation. | plush easing or playful character animation undercuts the mood. |
-| Spatial | monumental scale, exposed circulation, repetitive grids, deep shadow, and civic or institutional zoning. | dense information clusters and visible navigation frameworks are common in web revival adaptations. | digital implementations may compress mass while preserving stark hierarchy. |
-| Cultural markers | postwar reconstruction, British social housing, civic campuses, concrete megastructures, Alison and Peter Smithson, ethical honesty of materials. | later internet brutalism borrows the anti-polish stance but is historically distinct. | using the term only for “ugly raw websites” erases the architectural lineage. |
+- **Work ID:** `commons-155954015`. Robert C. Weaver Federal Building, Washington, DC. Marcel Breuer, 1963–68 per GSA.
+- **Inspected view:** `weaver-west` · Still. Bubgar, [west facade](https://commons.wikimedia.org/wiki/File:WeaverBuilding_Facade.jpg), caption dated 2024-10-23. [Original](https://upload.wikimedia.org/wikipedia/commons/d/df/WeaverBuilding_Facade.jpg), 1769×1180, lower floors.
+- **Inspected view:** `weaver-material` · Source text. Westlake Reed Leskosky, GSA [technical pilot report](https://www.gsa.gov/cdnstatic/PerimeterSecurity_Revised_Report_060209.pdf#page=20), HUD Headquarters introduction.
+- **Inspected view:** `weaver-refit` · Source text. [GSA Design Awards 2022](https://www.gsa.gov/system/files/2022_GSA_Design_Awards_Book_final_508.pdf#page=15), pp. 26–27, workplace citation.
+- **Handling:** Bubgar, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) per the file page. Reports cited for text only.
 
-## Earlier Image Descriptions (2026-07-15)
+### Former Chatham Police Station
 
-No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+- **Work ID:** `commons-177748951`. The Brook, Chatham, Kent. E.T. Ashley-Smith, 1964, per the English Heritage survey.
+- **Inspected view:** `chatham-front` · Still. OathOn, [main entrance](https://commons.wikimedia.org/wiki/File:The_main_entrance_and_glass_facade_of_the_brutalist_Chatham_Police_Station,_The_Brook,_Chatham,_Kent.jpg), 2025-10-27. [Original](https://upload.wikimedia.org/wikipedia/commons/0/0d/The_main_entrance_and_glass_facade_of_the_brutalist_Chatham_Police_Station%2C_The_Brook%2C_Chatham%2C_Kent.jpg), 5362×2830, night view across the street.
+- **Inspected view:** `chatham-survey` · Source text. ECUS Ltd for English Heritage, [Police Stations of England 1850–1995](https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-4637-1%2Fdissemination%2Fpdf%2Fnmr1-501958_104034.pdf#page=175), 2015, gazetteer 02443, dates and description.
+- **Handling:** OathOn, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) per the file page. Survey cited for text only.
 
-## Historical / Origin Notes
+### Later web use
 
-Brutalism emerged in the 1950s in the United Kingdom amid postwar reconstruction, emphasizing bare materials and structural elements over decorative finish; the related “New Brutalism” discourse framed this blunt honesty as an ethical stance as much as a style.
+- **Work ID:** `brutalist-websites`. Brutalist Websites, directory introduction, undated.
+- **Inspected view:** `directory-position` · Source text. [Opening statement](https://brutalistwebsites.com/) above submissions, 2026-12-29.
+- **Handling:** Link to directory text only. Listings excluded.
 
-## Notable practitioners, artifacts, regions, or institutions
+### Claims
 
-- Alison and Peter Smithson, civic housing and university complexes, and large postwar public commissions are central references.
-- When translated for UI, distinguish historical Brutalism from the later “web brutalism” revival that exaggerates raw browser defaults and anti-polish rhetoric.
-- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
-
-## Earlier Analysis (2026-07-15)
-
-Brutalism stages structure, weight, and public seriousness in full view, treating exposed material and uncompromising mass as a moral as well as visual choice.
-
-Non-negotiables for implementation: exposed structural logic; heavy geometric mass; anti-decorative directness; institutional/civic framing rather than generic edginess.
-
-Cultural sensitivity assessment: Medium context risk. Brutalism is entangled with public housing, state infrastructure, class politics, and preservation debates. Avoid using it as a lazy synonym for ugliness or nihilism.
-
-## Connections
-
-`neubrutalism` selectively revives the raw/direct stance for contemporary UI with brighter color and friendlier play; `bauhaus` shares functionalism but is lighter and more pedagogically refined; `high-tech-architecture` exposes structure too, but with technological lightness rather than concrete mass.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
-
-## Dictionary Promotion Notes
-
-- Scope decision: `brutalism` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `depth` · Observed | In `weaver-west` paired supports spread toward the underside of several deeply inset windows. Panel joints divide the upper wall into a tight grid. | High for visible repetition. The photograph alone cannot establish a load path or casting process. |
+| `layers` · Documented | In `weaver-material` the report credits Breuer and distinguishes precast cladding from the frame cast in place. In `weaver-refit` GSA describes opening up half a floor to admit daylight. | Strong for the specified construction and interior project. Neither documents every exterior alteration. |
+| `bands` · Observed | In `chatham-front` two bands of brick span the front below windows. Narrow supports and a darker setback show below them. | High for spacing. Night lighting complicates color identification. |
+| `station` · Documented | In `chatham-survey` the concrete frame contains buff panels with brown brick on the gables. The survey credits Ashley-Smith and records closure in 2014. | Strong for the survey date. Changes up to the 2025 view remain unresolved. The photographer supplies the style label. |
+| `mass` · Inferred | In `weaver-west` small repeated recesses make the upper mass legible. In `chatham-front` the brick courses mark each upper floor. | Moderate as a visual comparison. Neither view represents occupants’ experience. |
+| `borrowing` · Documented | In `directory-position` Brutalist Websites frames rugged design as one possible response to lighthearted web design. | A curatorial stance only. The date of first digital use is open. |
+| `directory` · Proposed | Borrow the change of scale in `weaver-west` for a service directory. Keep department headings visible above repeated service rows. | Remove surface textures. Check whether each service still reads as part of its department. |
 
 ## 2026-11-12 Direct-Media Correction
+
+> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
 
 Scope: Scoped material/design study, with exclusions retained.
 
@@ -93,6 +83,8 @@ Source distribution: commons.wikimedia.org: 28. Collections within Commons retai
 | Cultural markers | Postwar architectural practice and later raw-web borrowing require separate context. A civic/construction study can quote the former without claiming default HTML reproduces an architectural ethic. | Moderate within the stated corpus; no universal prevalence claim. Support: `commons-114811662`, `commons-140529891`. |
 
 ## Image Descriptions
+
+See the [Chatham brick correction](#research-updates) and [Weaver materials record](#weaver-building) alongside the 2026-11-12 observations.
 
 All linked images are analytical evidence, not application assets. Inspect the exact media link for the version reviewed; original creator and institution rights remain in force. Views were full source files or complete browser-fitted works; tiny inscriptions or occluded areas are not used for exact claims.
 
@@ -147,10 +139,68 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 
 - [RIBA architectural context](https://www.vam.ac.uk/articles/robin-hood-gardens).
 
-## Research Updates
+### Research Updates — 2026-11-12
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
 
 ### Additional context checked2026-11-12
 
 - [V&A overview and architectural/social context](https://www.vam.ac.uk/articles/a-beginners-guide-to-brutalism). Context/history only; not additional inspected media counts.
+
+## Research History
+
+The 2026-07-15 study follows. See the [correction](#research-updates) before using its frequency estimates.
+
+## Source Summary
+
+Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+
+- https://en.wikipedia.org/wiki/Brutalist_architecture
+- https://en.wikipedia.org/wiki/New_Brutalism
+
+## Earlier Dimension Synthesis (2026-07-15)
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | concrete gray, off-white, black, weathered beige, and restrained utility colors; color should support mass and material exposure. | institutional accent colors, wayfinding red/yellow, or stained concrete appear in public-sector variants. | the later web-brutalist revival may use hyper-contrast black/white or default-link blue, but the historical base remains materially grounded. |
+| Type | blunt sans, signage-like caps, monospaced or utilitarian labeling, and hierarchy that privileges directness over polish. | raw browser defaults appear in digital revival variants. | delicate luxury typography conflicts with the movement’s weight and candor. |
+| Texture | exposed concrete, rough formwork marks, raw brick, board-marked surfaces, visible fasteners, and unfinished structural honesty. | weathering, staining, and heavy shadow are common. | glossy coatings and surface prettification weaken the premise. |
+| Shape | block massing, cantilevers, repeated modules, hard rectangles, and heavy geometric silhouette. | stair towers, deep recesses, and ribbed façades are common. | soft streamline curvature is unusual outside adjacent modernist hybrids. |
+| Motion | minimal, infrastructural state change; motion should feel weighty, direct, and anti-decorative. | abrupt reveal, snap transitions, or stark scroll thresholds work well in digital translation. | plush easing or playful character animation undercuts the mood. |
+| Spatial | monumental scale, exposed circulation, repetitive grids, deep shadow, and civic or institutional zoning. | dense information clusters and visible navigation frameworks are common in web revival adaptations. | digital implementations may compress mass while preserving stark hierarchy. |
+| Cultural markers | postwar reconstruction, British social housing, civic campuses, concrete megastructures, Alison and Peter Smithson, ethical honesty of materials. | later internet brutalism borrows the anti-polish stance but is historically distinct. | using the term only for “ugly raw websites” erases the architectural lineage. |
+
+## Earlier Image Descriptions (2026-07-15)
+
+No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+
+## Historical / Origin Notes
+
+Brutalism emerged in the 1950s in the United Kingdom amid postwar reconstruction, emphasizing bare materials and structural elements over decorative finish; the related “New Brutalism” discourse framed this blunt honesty as an ethical stance as much as a style.
+
+## Notable practitioners, artifacts, regions, or institutions
+
+- Alison and Peter Smithson, civic housing and university complexes, and large postwar public commissions are central references.
+- When translated for UI, distinguish historical Brutalism from the later “web brutalism” revival that exaggerates raw browser defaults and anti-polish rhetoric.
+- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+
+## Earlier Analysis (2026-07-15)
+
+Brutalism stages structure, weight, and public seriousness in full view, treating exposed material and uncompromising mass as a moral as well as visual choice.
+
+Non-negotiables for implementation: exposed structural logic; heavy geometric mass; anti-decorative directness; institutional/civic framing rather than generic edginess.
+
+Cultural sensitivity assessment: Medium context risk. Brutalism is entangled with public housing, state infrastructure, class politics, and preservation debates. Avoid using it as a lazy synonym for ugliness or nihilism.
+
+## Connections
+
+`neubrutalism` selectively revives the raw/direct stance for contemporary UI with brighter color and friendlier play; `bauhaus` shares functionalism but is lighter and more pedagogically refined; `high-tech-architecture` exposes structure too, but with technological lightness rather than concrete mass.
+
+## Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
+- 2026-12-29: Withdraw the [earlier percentage bands](#earlier-dimension-synthesis-2026-07-15). July provided no inspected sample or trait counts. November’s 28 stills give no frequency coding for them. Correct the [Chatham description](#image-descriptions) at `commons-177748951` using the [survey](#former-chatham-police-station). The front panels are buff brick, the gables brown. Keep the [Weaver construction distinction](#weaver-building) separate from an inference about formwork grain. The [November audit](#direct-media-audit) covers architecture only. Its stray reference to a game production has no corresponding record. Counts unchanged.
+
+## Dictionary Promotion Notes
+
+- Scope decision: `brutalism` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
