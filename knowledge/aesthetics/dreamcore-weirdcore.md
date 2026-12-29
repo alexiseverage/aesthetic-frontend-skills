@@ -2,7 +2,8 @@
 slug: dreamcore-weirdcore
 label: Dreamcore / Weirdcore
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 32
 evidence_level: standard
@@ -11,6 +12,58 @@ aliases: ["dreamcore", "weirdcore", "liminal dream edit"]
 ---
 
 # Dreamcore / Weirdcore
+
+## Current Synthesis — 2026-12-29
+
+**Dreamcore.** In [YY Wang’s pool](#cool-pool), a slide and a garden fountain share the same blue tiles. In the [pink bedroom](#pink-bedroom) spotted mushrooms stand nearly as tall as the bedposts. Both places are easy to recognize. What feels displaced is the company each object keeps. Wang describes bringing memories and imagined places together. Even a [ceramic sculpture](#feels-like-yesterday) can do that work.
+
+**Weirdcore.** [Yunbomu’s bowl](#bowl-collage) also holds a miniature water spectacle. Follow the rim. A ring of dots traces its curve, then a row of flat ovals cuts straight across the opening. It becomes hard to say what sits inside the bowl and what sits on the picture. Writer Paul Moore calls the work Weirdcore. Yunbomu talks about dreams too.
+
+These readings overlap. The [32 works](#direct-media-audit) come from just three creators, including 16 designs from one shop. They leave the early history of both names open and tell us little about how viewers feel.
+
+## Work and Claim Record (v1)
+
+Reopened five complete stills on 2026-12-29. Dimensions describe the linked renditions, viewed fitted to screen. The original IDs in the [November ledger](../media-audits/dreamcore-weirdcore.json) accompany the normalized IDs below.
+
+### Cool Pool
+
+- **Work ID:** `yy-coolpool`. YY-CoolPool, YY Wang, ceramic. FAD calls the work *Cool Pool*.
+- **Inspected view:** `basin` · Still. [Oblique view from above](https://fadmagazine.com/wp-content/uploads/Cool-Pool-01-1200x1200.jpg), 1200×1200.
+- **Inspected view:** `review` · Source text. [Tabish Khan, FAD, 30 September 2025](https://fadmagazine.com/2025/09/30/yy-wang-the-psychology-of-dreamcore/), paragraph naming the fountain and slide.
+- **Handling:** Link only to FAD. Photographer and reproduction terms unconfirmed.
+
+### Pink bedroom
+
+- **Work ID:** `yy-exhibit`. YY-Exhibit, YY Wang. Retain the bedroom as the locator. FAD names the exhibition in a separate photograph.
+- **Inspected view:** `room` · Still. [Bed against striped wall](https://fadmagazine.com/wp-content/uploads/image-133-1200x797.png), 1200×797, in [Khan’s account](https://fadmagazine.com/2025/09/30/yy-wang-the-psychology-of-dreamcore/).
+- **Handling:** Link only to FAD. Photographer, individual work title and reproduction rights unresolved.
+
+### Feels Like Yesterday
+
+- **Work ID:** `yy-yesterday`. YY-Yesterday, YY Wang. Keep YY-Exhibit2 as a second view of this work.
+- **Inspected view:** `three-caps` · Still. [Gallery view with three large mushrooms](https://sixfootgallery.co.uk/wp-content/uploads/2025/10/yy1-1024x704.jpg), 1024×704.
+- **Inspected view:** `hanging-star` · Still. [YY-Exhibit2, FAD view with visitors](https://fadmagazine.com/wp-content/uploads/YY-Wang-The-Psychology-of-Dreamcore-1-1200x907.png), 1200×907.
+- **Inspected view:** `wang` · Source text. [Six Foot Gallery interview, 14 October 2025](https://sixfootgallery.co.uk/the-six-foot-gallery-interview-yy-wang/), first answer, discussion of changing practice and ceramic caption.
+- **Handling:** Link only to the gallery and FAD. Each photograph needs its own credit and clearance before reuse.
+
+### Bowl collage
+
+- **Work ID:** `yb-yunbomu-art-itsnicethat-11`. YB-yunbomu-art-itsnicethat-11, Yunbomu. YB-11 in the [claim map](#claim-to-artifact-map).
+- **Inspected view:** `dolphin` · Still. [Dolphin above bowl](https://m.itsnicethat.com/original_images/yunbomu-art-itsnicethat-11.jpg), 866×980.
+- **Inspected view:** `moore` · Source text. [Paul Moore, It’s Nice That, 27 April 2026](https://www.itsnicethat.com/articles/yunbomu-digital-art-discover-270426), artist interview, closing assessment and second gallery image description.
+- **Handling:** Gallery credits © Yunbomu 2026. Link only. No reuse permission established.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `play` · Observed | The grid in `basin` continues under a pink tiered form and up the edge beneath a curved chute. In `room` spotted caps rise beside a bed under hanging stars. | High for relationships in each frame. Perspective affects apparent heights. |
+| `assembly` · Documented | In `review` Khan reads the fountain and slide as play memories from different times. In `wang` the artist names Dreamcore as an influence and describes memories and imagined places. | High for attribution. Khan’s interpretation of the pool is distinct from Wang’s account of the wider practice. |
+| `angle` · Observed | In `three-caps` the red cap with white spots stands behind a bent blue stem. In `hanging-star` the same cap and stem reverse sides and a dangling star comes into view. | Strong match for one sculpture across views. The precise angle is unknown. |
+| `planes` · Observed | In `dolphin` a sharp white silhouette clears the dotted rim. Outlined ovals cross the grainy interior. A striped R sits below. | High for layering. Reflections alone cannot identify the material. |
+| `description` · Documented | The image description in `moore` says glass. Withdraw the earlier identification of metal. Moore describes digital layering over photographs and uses the Weirdcore label. Yunbomu describes recurring dreams. | High for wording. Leave the bowl material and the artist’s own genre label open. |
+| `space` · Inferred | In `basin` the grid joins objects from different settings. In `dolphin` the rim and the ovals suggest competing depths. | Moderate for these examples. The artists’ references to dreams overlap. |
+| `archive` · Proposed | For the same memory file, place a mushroom beside a bed as in `room`, or let a flat symbol cross the file photograph as in `dolphin`. Keep the filename outside the art. | Check whether the file remains identifiable without the image. |
 
 ## Dimension Synthesis
 
@@ -27,6 +80,8 @@ Updated 2026-11-12 from individually inspected works. These recurring traits des
 | Cultural markers | Internet image circulation, dream-memory, self-described weirdcore collage and memory-oriented Dreamcore art. | No verified single originator, fixed date or universal psychological response. | Medium for contemporary practice; low for origin chronology. |
 
 ## Image Descriptions
+
+See the [December correction](#research-updates) for YB-11 and the two photographs of *Feels Like Yesterday*.
 
 The [linked-media ledger](../media-audits/dreamcore-weirdcore.json) preserves all 38 full-media records, source URLs, observations and exclusions. The 32 qualifying unique works are listed below. Store designs were inspected as complete watermarked 630×630 flat design renditions, not physical product mockups; larger requested renditions returned 404. Details were legible at this accessible resolution.
 
@@ -98,7 +153,7 @@ Propose ordinary file/archive chrome around an original impossible landscape and
 
 `liminal-space-backrooms` centers vacant transitional architecture, which may be photographed plausibly; this entry can instead destabilize an ordinary object or memory through an edit. `glitch` emphasizes signal corruption; corruption alone does not establish dream-memory or context collapse. `vaporwave` overlaps in nostalgia but often centers consumer-media quotation and a different graphic/music history. `early-internet` describes period interface conventions without requiring surreal displacement. Ordinary cute/pastel, generic horror and any vaguely strange image are not interchangeable with this entry.
 
-## Research Updates
+## Research History
 
 ### 2026-11-12 — Direct inspection and corrections
 
@@ -106,10 +161,9 @@ Current metadata now reflects 32 deduplicated inspected works. This supersedes t
 
 ### Historical profile — 2026-07-08
 
+See the [December correction](#research-updates) before using these notes.
 
-# Dreamcore / Weirdcore
-
-## Dimension Synthesis
+### July dimension synthesis
 
 | Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
 |---|---|---|---|
@@ -121,11 +175,11 @@ Current metadata now reflects 32 deduplicated inspected works. This supersedes t
 | Spatial | Depopulated emotional space: softened dream-memory or harsher context collapse and destabilized orientation. | Secondary panes/lists that preserve scan order | More spacious marketing adaptations |
 | Cultural markers | Childhood nostalgia, anemoia, Tumblr/TikTok circulation, liminal hashtags, VHS melancholy, surreal dread, and early-internet images. | Domain vocabulary and object-specific affordances | Broader adjacent-pop-culture references |
 
-## Image Descriptions
+### July image descriptions
 
 1. [https://example.invalid/source-packet] — See local parent research packet for source evidence.
 
-## Analysis
+### July analysis
 
 Dreamcore / Weirdcore is application-ready only when its signal is distributed across all seven dimensions rather than resting on palette alone. The load-bearing pattern is: dream-memory or context-collapse affect + low-fi image texture + familiar-but-unsettling space + platform-native surreal editing. Frontend translation should begin with that pattern, then apply color, texture, shape, and motion as evidence of it.
 
@@ -142,18 +196,18 @@ Source-grounded implementation brief:
 - Boundary guardrail
   - Do not merge fully with `liminal-space-backrooms`; the emotional and formal center differs. Source: `surreal-goth-cyber-ai.md` / `dreamcore-weirdcore`.
 
-## Connections
+### July connections
 
 Related aesthetics from the dictionary and candidate set:
 - Distinct from `liminal-space-backrooms`, `glitch`, and `vaporwave`: it centers dream-memory or context collapse rather than plausible architecture, pure technical failure, or curated consumer-media nostalgia.
 
-## Research Updates
+### July research notes
 
 Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
 
 ### Parent research excerpt
 
-## `dreamcore-weirdcore` — Dreamcore / Weirdcore
+### `dreamcore-weirdcore` — Dreamcore / Weirdcore
 
 Evidence count: 4 sources ([DW1]-[DW4])
 
@@ -202,3 +256,8 @@ Assigned component: Loading Indicator.
 - If emphasizing Weirdcore, introduce awkward spacing, low-res iconography, broken alignment, or cryptic status text without turning it into explicit error-core [DW4].
 - Avoid polished gradient-SaaS beauty; the important thing is emotionally unstable nostalgia, not contemporary smoothness [DW3][DW4].
 - Optional copy: “wait here,” “you have been here before,” or similarly me
+
+## Research Updates
+
+- 2026-12-29: Confirm the November withdrawal of the [July percentages](#july-dimension-synthesis). The [placeholder](#july-image-descriptions) and four bibliography labels provide no named sample or trait counts. Use the [ledger](../media-audits/dreamcore-weirdcore.json) for the 32 works. It supplies no playback evidence for the [July motion advice](#seven-dimension-synthesis).
+- 2026-12-29: Supersede the material identification in the [November YB-11 description](#image-descriptions) and corresponding ledger observation. [Moore’s gallery](#bowl-collage) describes glass. Use “bowl” until confirmed. The [two views of Wang’s sculpture](#feels-like-yesterday) show the small hanging star most clearly in YY-Exhibit2. Keep them grouped. The photograph in [YY-Exhibit](#pink-bedroom) shows a separate scene. Its exhibition label does not establish the work’s title.
