@@ -32,9 +32,9 @@ Separate school-era work (1919–1933), work by former members outside the schoo
 
 **Shape**: Repeated frames, circles, cylinders and intersecting axes are useful parts of functional relationships.
 
-**Motion**: Asymmetric information groups, repeating fields and unusual photographic viewpoints extend beyond an orthogonal primary-color grid.
+**Motion**: Purposeful immediate state changes are a proposed interface translation. No historical assembly speed or easing is established.
 
-**Spatial**: Purposeful immediate state changes are a proposed interface translation. No historical assembly speed or easing is established.
+**Spatial**: Asymmetric information groups, repeating fields and unusual photographic viewpoints extend beyond an orthogonal primary-color grid.
 
 **Cultural markers**: Preserve textile/craft contributors and the changing educational/industrial context; distinguish later revival graphics from original school works.
 

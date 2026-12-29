@@ -1,0 +1,17 @@
+**A. Character-Cell Spreadsheets** (`character-cell-spreadsheets`)
+The rectangular cursor ties a cell address to both its displayed value and stored formula. Arrow onto $96 and the entry line reveals the roll-count × price references. Correct the price and dependent totals immediately recalculate. A monochrome financial terminal could reproduce the dense typography but lacks that essential formula relationship.
+
+**B. Logic Waveform Viewers** (`logic-waveform-viewers`)
+Every signal shares one horizontal time scale. Move the hairline to a clock edge and all labeled readouts update together while the stepped traces remain fixed. Even an unchanged wire tells you something. An analog instrument emphasizes measurement magnitude, whereas this task depends on which discrete states coincided.
+
+**C. CPU Flame Graphs** (`cpu-flame-graphs`)
+Each rectangle’s width represents inclusive sample count, and its height above the root represents call depth. Compare the two branches above export, then click the wider one to expand its descendants and locate the costly step. A chronological flame chart would imply timing information your snapshots cannot supply.
+
+**D. Three-Way Merge Editors** (`three-way-merge-editors`)
+Align the shared script, both translations and the assembled result by subtitle line. Accepting either rewrite updates the shipping text and reduces the unresolved count while preserving both alternatives for inspection. A two-way comparison highlights differences but cannot establish which edits conflict relative to their common starting point.
+
+**E. 1970s Recipe Card Libraries** (`1970s-recipe-card-libraries`)
+Course dividers and serial numbers give each printed card a permanent filing position. Choose by the plated photograph, turn the card over for ingredients and instructions, then return it using the same identifying header. Generic skeuomorphism could imitate paper and flipping but would miss the classification system that makes the collection usable.
+
+**F. Desktop Publishing / Early Mac Aesthetic** (`desktop-publishing`)
+Black-and-white bitmap controls, dithered panels, rulers and column guides surround the printable page. Dragging the picture box changes its actual publication position. The laser proof preserves that placement while dropping editing guides and rendering smooth type. An 8-bit pixel aesthetic shares the raster appearance but lacks the essential screen-to-print relationship.

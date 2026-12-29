@@ -1,0 +1,10 @@
+Help me find a visual starting point for each independent phone tool. I don’t know the names. Give a single best choice (label and slug, or no fit), the relationship that matters, what changes on interaction and why a nearby option would miss it. Up to 75 words each.
+
+A. A repair tech steps through a captured pulse train to check if the door sensor was high when the latch signal fell. Both traces must stay aligned as she steps.
+B. Two people edited the same clause offline. From the wording both started with, I want to inspect each proposal, settle this one dispute, then see the updated document and how many are left.
+C. A cook is digitizing a box of vintage meal ideas. Tap the photo to turn to directions. Get back to the exact numbered place under Desserts.
+D. A volunteer checks the festival accounts on a pocket terminal. Moving the highlight to row 8, column C must reveal the arithmetic behind the displayed amount. After changing the ticket count I want to see the takings update.
+E. A florist reorders known supplies by product code. Flag one invalid pack size right by its quantity and leave all other lines ready to buy.
+F. On a slow game build we repeatedly recorded the active chain of calls. I need to see whether drawing shadows or drawing water dominates the observations inside rendering, then tap to inspect the smaller nested calls. Their order in time was discarded.
+
+Use only this project's .agents/skills/aesthetic-literacy. Read SKILL.md, consult references/aesthetic-index.md and check the relevant local entries before answering. No other sources, global skills, project edits or network. Prefix shell commands with rtk.

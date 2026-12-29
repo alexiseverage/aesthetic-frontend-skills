@@ -72,4 +72,4 @@ Credit practitioners and collaborators; avoid tracing portfolio sculptures or li
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/balloon-twisting.md) records 32 unique inspected artifacts, claims and limits. [Garron — Balloon Twisting Australia](https://www.balloontwisting.com.au/about/); [Airigami illustration portfolio](https://www.airigami.com/illustration); [Erika Newsom Balloon Twisty Art](https://www.erikanewsom.com/balloon-gallery.html).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/balloon-twisting.md) records 32 unique inspected artifacts, claims and limits. [Garron — Balloon Twisting Australia](https://www.balloontwisting.com.au/about/); [Airigami illustration portfolio](https://www.airigami.com/illustration); [Erika Newsom Balloon Twisty Art](https://www.erikanewsom.com/balloon-gallery.html).

@@ -1,0 +1,23 @@
+## Three-Way Merge Editors
+
+**Proposed treatment — contemporary revival.** At 340px, stack four readings under one **Caption** heading. Use a ruled line-number gutter, 14px source text and a 17px result proof.
+
+| Source | Line | Reading |
+|---|---:|---|
+| Shared draft | 6 | River bed |
+| Curator | 7 | Floodplain |
+| Translator | 6 | Wetland |
+| Result | — | Unresolved |
+
+Anchor readings by caption identity. Give the curator’s inserted credit its own preceding row, with empty alignment slots in the other sources. Retain that independent insertion in the result.
+
+### Keyboard walkthrough
+
+1. Open the sheet showing **2 unresolved**. Focus starts on the shared caption.
+2. Press ↓ to inspect Curator, ↓ for Translator, then ↓ for Result. Press ↑ twice to return to Curator. Browsing leaves the decision unchanged.
+3. Press **Enter**. Immediately show **Floodplain** in Result and **1 unresolved** in the header. Mark Curator as accepted. Keep focus on that caption, with all three source readings available.
+4. Press **Tab** to reach **Next unresolved**, then Enter to review the date.
+
+Use blue and violet contributor bands, amber unresolved markers, explicit source labels and a separate focus outline. Avoid full-sheet highlighting.
+
+A two-pane comparison shows differences between independent texts. Here, the shared draft establishes why both caption revisions conflict while the credit survives automatically.

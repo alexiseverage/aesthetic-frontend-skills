@@ -116,4 +116,4 @@ Flags: the artifact uses its documented local palette inside the surrounding sit
 - Copying source media, protected marks, personal source text or identities instead of making original application assets.
 - Tiny targets, color-only state, unreadable material overlays, compulsory motion, fake loading or unannounced form errors.
 
-Research, attributed examples, audited counts and uncertainty: [Mermaidcore](../../../knowledge/aesthetics/mermaidcore.md).
+Research, attributed examples, audited counts and uncertainty: [Mermaidcore](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/mermaidcore.md).

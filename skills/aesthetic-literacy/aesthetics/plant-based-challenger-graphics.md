@@ -16,7 +16,7 @@ subsets: []
 
 A bounded contemporary food-brand cluster documented in Oatly, NotCo, La Vie and Eat Curious: emphatic product naming, conspicuous shelf/ad color, conversational category-challenging copy and appetite-led product imagery or illustration. It spans packs, outdoor campaigns and web layouts; it is not a style shared by every vegan business or every animal-rights organization.
 
-Evidence: 32 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/plant-based-challenger-graphics.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 32 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/plant-based-challenger-graphics.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

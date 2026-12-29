@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Readers have repeatedly drawn Dante’s narrated journey as a measurable place. A circle can be read around its rim in plan, or below the preceding level in section. Canto, place and route form the index. [Research profile](../../../knowledge/aesthetics/dantean-inferno-cartography.md)
+Readers have repeatedly drawn Dante’s narrated journey as a measurable place. A circle can be read around its rim in plan, or below the preceding level in section. Canto, place and route form the index. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/dantean-inferno-cartography.md)
 
 ## 7-Dimension Profile
 

@@ -101,4 +101,4 @@ Preserve meaningful color roles while adding names, labels and non-color state c
 - Exporting geometry that differs from the displayed state, inventing mesh counts, or implying that a preview is manufacturing-ready.
 - Counting software revisions, operating-system skins, view modes, crops or differently annotated copies as independent workbenches.
 
-Research and attributed examples: [Wireframe Modeling Workbench](../../../knowledge/aesthetics/wireframe-modeling-workbench.md).
+Research and attributed examples: [Wireframe Modeling Workbench](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/wireframe-modeling-workbench.md).

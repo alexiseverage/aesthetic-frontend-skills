@@ -16,7 +16,7 @@ subsets: []
 
 Public seasonal calendar graphics used by named modern Druid communities and authors. An eightfold year is commonly shown through solar-quarter and cross-quarter positions. Clockwise order, start point, hemispheric treatment and associated names vary among the examples.
 
-See the [research profile](../../../knowledge/aesthetics/modern-druid-seasonal-wheels.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/modern-druid-seasonal-wheels.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 

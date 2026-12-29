@@ -16,7 +16,7 @@ subsets: []
 
 Pichwai is a tradition of devotional hangings associated with the Hindu Pushtimarg community and Krishna as Shrinathji. Its recognizable visual system joins a devotional focal relationship with meaningful seasonal or festival motifs, framed textile fields, repeated borders/registers and deliberate scale hierarchy. Painted cotton is prominent; collection documentation also describes embroidered and other textile variants.
 
-An external icon may supply the center, so a hanging need not depict a large Krishna itself. Central icons and attendants, circular dance, repeated narrative rows, cow fields, peacock fields, palace scenes and lotus water are different grounded branches. Nathdwara, Deccan, Kishangarh and source-described Gujarat practice retain their identities. Not every Nathdwara painting or Indian floral textile is Pichwai. The [research profile](../../../knowledge/aesthetics/pichwai.md) documents thirty-one inspected works, source concentration and metadata caveats.
+An external icon may supply the center, so a hanging need not depict a large Krishna itself. Central icons and attendants, circular dance, repeated narrative rows, cow fields, peacock fields, palace scenes and lotus water are different grounded branches. Nathdwara, Deccan, Kishangarh and source-described Gujarat practice retain their identities. Not every Nathdwara painting or Indian floral textile is Pichwai. The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/pichwai.md) documents thirty-one inspected works, source concentration and metadata caveats.
 
 ## 7-Dimension Profile
 

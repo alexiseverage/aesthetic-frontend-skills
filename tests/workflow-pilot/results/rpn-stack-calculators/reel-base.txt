@@ -1,0 +1,13 @@
+## RPN Stack Calculators — Interaction note
+*Contemporary revival*
+
+On a 320 px phone, keep two persistent rows in an inset display above the keypad. Label them **Y** and **X**, with right-aligned tabular numerals and a shared “Frames” heading. Highlight active X, distinguish pending entry from stored values, and give Subtract the strongest accent.
+
+- **Enter** pushes each value. Entering 840 then 125 leaves Y = 840 and X = 125, simultaneously visible.
+- **Subtract** computes Y − X. Y becomes empty and X shows **715**.
+- **Swap**, from the original pair, immediately shows Y = 125 and X = 840. Subtract then clears Y and leaves **−715** in X.
+- **Subtract again** displays “Two values required.” Keep both rows, the result and any other stored values unchanged.
+
+Support digit keys, Enter to push, S to swap and minus to subtract. Provide visible keyboard focus independent of the active row.
+
+**Reject the history tape as a replacement.** It records past events without showing which operands remain available or their current order. Keep history optional and separate.

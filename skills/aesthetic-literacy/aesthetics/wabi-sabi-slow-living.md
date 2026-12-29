@@ -86,4 +86,4 @@ Preserve Japanese origins and the distinct identities of referenced Korean/Chine
 
 ## Evidence and boundaries
 
-The [research profile](../../../knowledge/aesthetics/wabi-sabi-slow-living.md) records a 2026-11-12 direct audit of 37 full object photographs: 30 qualifying works and seven excluded comparisons. Two museum collections dominate the corpus. Material and shape evidence is strong for the object branch; historical motion, typography and full-room evidence remain limited or unknown.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/wabi-sabi-slow-living.md) records a 2026-11-12 direct audit of 37 full object photographs: 30 qualifying works and seven excluded comparisons. Two museum collections dominate the corpus. Material and shape evidence is strong for the object branch; historical motion, typography and full-room evidence remain limited or unknown.

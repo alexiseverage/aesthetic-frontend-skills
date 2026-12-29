@@ -1,0 +1,37 @@
+Both handoffs use **contemporary revival** for a standalone museum tray. Layouts and interaction timings are proposed design decisions.
+
+## 1. Staatliches Bauhaus — `bauhaus`
+
+> **Spatial**: Asymmetric information groups, repeating fields and unusual photographic viewpoints extend beyond an orthogonal primary-color grid.
+
+> **Motion**: Purposeful immediate state changes are a proposed interface translation. No historical assembly speed or easing is established.
+
+**Desktop:** Group three equally sized material photographs and their names in a narrow left column. Align selected and pinned captions side by side in a wider comparison field. Expose construction seams and material differences.
+
+**360px:** Arrange the three choices horizontally above stacked captions, reference first. Keep each material name attached to its photograph.
+
+**Selection:** Move a blue outline and checkmark to the chosen sample. Replace only its caption, immediately (0ms). Preserve the reference and layout. History establishes no timing.
+
+**Alternative:** Place repeating samples across the top, with unequal caption columns below.
+
+**Visual specification:** Paper `#eee9dc`, ink `#20241f`, blue `#264f8f`, functional sans, 8px intervals, square corners.
+
+**Distinction:** De Stijl (`de-stijl`) prioritizes orthogonal relations and planar color. Bauhaus makes workshop experimentation, material construction and repetition visible.
+
+## 2. European chinoiserie — `chinoiserie`
+
+> **Spatial**: Ornament can concentrate at edges and preserve open reserves; quiet variants are legitimate.
+
+> **Motion**: No ceremonial reveal, parallax speed or drifting branch timing was measured. Optional interface transitions are new design decisions.
+
+**Desktop:** Frame three labeled samples as a cabinet drawer above paired, open caption reserves. Confine original botanical branches to the outer edges.
+
+**360px:** Keep three choices across one row. Stack the reference and selected caption inside a shared frame, reducing ornament to two corners.
+
+**Selection:** Transfer a cobalt checkmark and update the selected caption immediately (0ms). Keep branches and reference stationary. Historical objects establish no transition timing.
+
+**Alternative:** Use a hinged folio with the reference on one leaf and choices plus selected caption on the other.
+
+**Visual specification:** Paper `#f2eadb`, lacquer `#3e282b`, cobalt `#2f5472`, 1px gilt edges `#bca16c`, readable serif.
+
+**Distinction:** French Rococo Ornament (`french-rococo-ornament`) shapes edges through shells and unequal C- and S-curves. Chinoiserie uses framed scenic quotation. Identify European exoticism and distinguish Chinese export manufacture. Avoid caricature and pseudo-calligraphy.

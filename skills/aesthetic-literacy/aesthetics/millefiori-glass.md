@@ -72,4 +72,4 @@ Do not imply place-of-manufacture certification or copy maker signatures/brand c
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/millefiori-glass.md) records 30 unique inspected artifacts, claims and limits. [Cleveland Millefiori Bowl](https://www.clevelandart.org/art/1919.10); [Corning Millefiori Plate](https://glasscollection.cmog.org/objects/28433/plate); [Corning Chinese paperweight](https://glasscollection.cmog.org/objects/7337/paperweight).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/millefiori-glass.md) records 30 unique inspected artifacts, claims and limits. [Cleveland Millefiori Bowl](https://www.clevelandart.org/art/1919.10); [Corning Millefiori Plate](https://glasscollection.cmog.org/objects/28433/plate); [Corning Chinese paperweight](https://glasscollection.cmog.org/objects/7337/paperweight).

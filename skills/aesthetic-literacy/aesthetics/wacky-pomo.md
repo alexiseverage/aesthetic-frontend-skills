@@ -104,7 +104,7 @@ Generic rainbow cards; copying Nickelodeon marks or characters; rotating body te
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/wacky-pomo.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/wacky-pomo.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Retrospective name and archive scope; not an original movement manifesto.](https://cari.institute/aesthetics/wacky-pomo)
 - [First-person production-design oral history; supports tactile sets, playful machinery and commercial context.](https://www.theringer.com/2021/08/10/tv/nickelodeon-network-style-slime-history-double-dare)

@@ -70,4 +70,4 @@ Avoid invented characters and symbolic translations. This tea selection is a con
 
 A red gradient and gold border alone miss the relationship between relief and ground. Avoid uniform bevels without a finer recessed register.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/carved-cinnabar-lacquer.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/carved-cinnabar-lacquer.md)

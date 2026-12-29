@@ -1,0 +1,33 @@
+Both handoffs use **contemporary revival** for a standalone museum tray. Each keeps the pinned reference visible throughout selection.
+
+## 1. Staatliches Bauhaus — `bauhaus`
+
+**Spatial**: “Purposeful immediate state changes are a proposed interface translation. No historical assembly speed or easing is established.”
+
+**Motion**: “Asymmetric information groups, repeating fields and unusual photographic viewpoints extend beyond an orthogonal primary-color grid.”
+
+**Arrangement.** Treat the tray as a workshop exercise. On desktop, group three equally sized material swatches with their names in a narrow left column. Align selected and pinned captions alongside each other on the right. Use visible construction seams, geometric sans lettering, paper `#eee9dc` and ink `#20241f`. Preserve weave, glaze and grain.
+
+**At 360px**, place three choices across one row above stacked captions, reference first.
+
+**Selection.** Move a blue outline and checkmark to the chosen sample. Replace its caption immediately, keeping the reference stationary. The 0ms transition is a contemporary decision.
+
+**Alternative.** Arrange three repeated sample studies horizontally above two aligned captions.
+
+**De Stijl distinction.** De Stijl derives balance from unequal orthogonal planes and planar color. Bauhaus here teaches through material construction, repetition and variation.
+
+## 2. European chinoiserie — `chinoiserie`
+
+**Spatial**: “No ceremonial reveal, parallax speed or drifting branch timing was measured. Optional interface transitions are new design decisions.”
+
+**Motion**: “Ornament can concentrate at edges and preserve open reserves; quiet variants are legitimate.”
+
+**Arrangement.** Create a desktop folio with three labelled sample tabs above facing caption panels. Use warm paper `#f2eadb`, lacquer `#3e282b`, 1px gilt edges and original interrupted botanical branches. Keep serif captions in open centers.
+
+**At 360px**, retain the tab row and stack the reference above the selected caption. Reduce peripheral ornament.
+
+**Selection.** Transfer a cobalt checkmark and replace the selected caption immediately. Keep branches still. Timing is a design choice without historical precedent established here.
+
+**Alternative.** Use three cabinet drawers beside a shared comparison panel.
+
+**French Rococo distinction.** Rococo shapes edges through shells and unequal C- and S-curves at joints. Chinoiserie uses European fantasy imagery and material-specific framing. Identify European imitation and Chinese export manufacture separately, avoiding caricature and pseudo-calligraphy.

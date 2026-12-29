@@ -80,4 +80,4 @@ Historical advertising often exoticized Asian and Middle Eastern cultures and re
 - Treating distressed paper, devil imagery or diagonal type as individually compulsory.
 - Rasterized controls, invisible focus, flashing effects or misleading booking claims.
 
-Research and attributed visual examples: [Golden-Age Stage-Magic Lithography](../../../knowledge/aesthetics/stage-magic-lithography.md).
+Research and attributed visual examples: [Golden-Age Stage-Magic Lithography](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/stage-magic-lithography.md).

@@ -70,4 +70,4 @@ Use fictional geography and plain contemporary names in the interactive example.
 
 A compass logo, uniformly distressed paper or a fantasy map filled edge to edge will not reproduce the shore-to-water hierarchy.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/portolan-charts.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/portolan-charts.md)

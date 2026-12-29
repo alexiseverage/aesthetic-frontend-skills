@@ -70,4 +70,4 @@ Credit the workshop or collection attached to an actual specimen. Identify custo
 
 Avoid a pane of frosted glass behind unrelated content, scattering flower-shaped millefiori across every surface or repeating an unchanging lattice straight through a waisted vessel.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/venetian-filigrana.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/venetian-filigrana.md)

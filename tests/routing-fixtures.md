@@ -62,3 +62,34 @@ Copy the literacy and application skill directories into a clean project's `.age
 | Use Outrun for a radio player for night-shift listeners. Keep the station control stable when the track changes. | `synthwave`, Outrun variant | “Place a static neon road grid converging on a distant horizon behind a dark control strip. Keep the station selector mounted in a fixed grid cell and update track metadata in a separate cell.” |
 
 One read-only run on each package (Codex CLI 0.166.0, gpt-6.2-sol, low reasoning) selected all five identities and preserved the driving composition in both. At baseline (`1b037f9`), the index lacked Outrun and the application instructions also offered parent routing for Web 2.0 Gloss. The revised package makes those choices explicit in the installed lookup. The paired run demonstrates working handoffs, without establishing a change in model success rate.
+
+### Release comparison (#342)
+
+Run the following from the repository root with the validation dependencies installed.
+The script defaults to the working tree. Pass a commit for a reproducible report.
+A shallow clone needs the release commit fetched by CI.
+
+```sh
+python3 scripts/compare_catalog.py --revision ae26d1d898ad3269a5276c26483e5698365c8642
+python3 -m pytest tests/test_catalog_compatibility.py -q
+```
+
+The last release, `catalog-2026-12-29` at `7dc483829105af89edf7b8d75594d5fafbb7439c`,
+was also the reviewed starting revision. The command above compares it with the
+citation pilot. Both retained 498 eligible canonical entries and three redirects in
+order, after the two permanent exclusions. Only the installed 1990s Minimalism and
+Sanborn Fire Insurance Maps citations changed. No identity or section link broke.
+
+Each test installation contains only the distributed skills. The five requests above
+kept their owners. Juggalo selected Lot Choir, Thuggalo selected Hem Cipher and
+Persona 5 Royal retained Persona's comic-panel emphasis. Moonlit Turnip had no match.
+These tests read the index and open the selected files. Model response rates remain unmeasured. The section check covers ordinary Markdown headings in
+the README and distributed skills.
+
+A regenerated catalog alone can validate after losing a slug or moving a name.
+The comparison fails those migrations, including a changed variant emphasis,
+subset relationship or redirect target. Review any intended break separately.
+Check discovery changes and changed guidance paths against the proposed edits.
+Keep running `make check` for schema, name collisions and freshness. To undo
+the comparison, revert the #342 change. The release above is the fallback
+for catalog content.

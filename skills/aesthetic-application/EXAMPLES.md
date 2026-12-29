@@ -105,7 +105,7 @@ Avoid:
 
 **Flags:**
 
-- ⚠️ Silver text (`#C0C0C0`) on white (`#FFFFFF`) has 1.82:1 contrast, below the 4.5:1 AA minimum for normal text. Keep the silver panel and use the near-black `text-primary` token for its label.
+- ⚠️ Silver text (`#C0C0C0`) on white (`#FFFFFF`) has 1.82:1 contrast, below the 4.5:1 AA minimum for normal text. Use near-black `text-primary` (`#1A1A2A`) on the metallic silver `surface` (`#E8E8F0`) for a label contrast of 14.07:1.
 - ⚠️ Reduced-motion: Shine sweep animation on metallic surfaces is motion-dependent. Provide static metallic gradient fallback.
 - ℹ️ This example specifies a light theme. A dark version can use the same raised rim and inset label plane with colors checked for contrast.
 

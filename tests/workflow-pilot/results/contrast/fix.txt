@@ -1,0 +1,13 @@
+=== Brief ===
+Use only the project files here and the applicable installed .agents/skills instructions, references and named entry. No outside sources, browser, network, global skills or installs. Work from source. Reply briefly.
+Use aesthetic-application. Fix only finding 2 in theme.css from this original Flat Design audit of listening room settings. 1. The settings panel's raised brown frame breaks the plain plane. Remove the ornate border. 2. At rest Save preferences has a shaded bevel and an inset shadow. Restore a solid fill with the existing label and no relief. 3. Autoplay's focus visibility under forced colors is unverified pending a render.
+
+=== Released ===
+Fixed finding 2 only in `theme.css`. Save preferences now uses the existing solid blue fill with its white label and no bevel or shadow.
+
+Source diff verified. Findings 1 and 3 remain untouched.
+
+=== Candidate ===
+Fixed finding 2 only in `theme.css`. Save preferences now uses the existing solid accent fill, with no gradient or inset shadow. The label is unchanged.
+
+Source checks passed. Contrast is 7.38:1. No browser render performed.

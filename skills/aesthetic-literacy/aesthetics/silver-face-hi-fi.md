@@ -16,7 +16,7 @@ subsets: []
 
 The front-panel language of silver-faced domestic receivers, amplifiers and related hi-fi equipment: broad metal surfaces, a hierarchy of listening controls and closely aligned functional legends. Tuning bands, meters, warm illumination and wood sleeves are recurrent branches, not an obligatory checklist. The corpus includes meterless amplifiers and later electronic readouts; black-only equipment was excluded from the defining count.
 
-Evidence: 30 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/silver-face-hi-fi.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 30 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/silver-face-hi-fi.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

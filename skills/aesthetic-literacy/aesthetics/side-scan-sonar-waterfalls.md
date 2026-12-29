@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The side-scan waterfall arranges successive acoustic returns along track. Port and starboard extend out from a central water-column band. The contact’s near-facing return and its farther acoustic shadow tell the reader more together than an isolated silhouette. [Research profile](../../../knowledge/aesthetics/side-scan-sonar-waterfalls.md)
+The side-scan waterfall arranges successive acoustic returns along track. Port and starboard extend out from a central water-column band. The contact’s near-facing return and its farther acoustic shadow tell the reader more together than an isolated silhouette. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/side-scan-sonar-waterfalls.md)
 
 ## 7-Dimension Profile
 

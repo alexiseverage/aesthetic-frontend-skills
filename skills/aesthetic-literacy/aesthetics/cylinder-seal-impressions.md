@@ -70,4 +70,4 @@ Mark an original demonstration as a contemporary study. Avoid fabricated inscrip
 
 An endlessly marching frieze, a round ink stamp that produces a rectangle, and random roughness that conceals the repeated marks all obscure how the seal works.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/cylinder-seal-impressions.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cylinder-seal-impressions.md)

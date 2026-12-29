@@ -71,4 +71,4 @@ Use original objects, a fictional cabinet name and a transparent deterministic d
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/claw-machine-cabinets.md) records the audited corpus, direct observations and limits. [ELAUT cranes](https://www.elaut-group.com/); [Smart Industries](https://www.smartind.com/); [Coast to Coast equipment](https://coasttocoastcranes.com/equipment/); [Sega UFO Catcher9](https://am-show.sega.jp/jaepo15/lineup_ufo9.html); [Taito Capriccio Box flyer](https://www.taito.co.jp/Content/Media/pdf/am14_CAPRICCO_BOX_202004_A4.pdf).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/claw-machine-cabinets.md) records the audited corpus, direct observations and limits. [ELAUT cranes](https://www.elaut-group.com/); [Smart Industries](https://www.smartind.com/); [Coast to Coast equipment](https://coasttocoastcranes.com/equipment/); [Sega UFO Catcher9](https://am-show.sega.jp/jaepo15/lineup_ufo9.html); [Taito Capriccio Box flyer](https://www.taito.co.jp/Content/Media/pdf/am14_CAPRICCO_BOX_202004_A4.pdf).

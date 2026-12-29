@@ -1,0 +1,26 @@
+## Three-Way Merge Editors
+**Mode — Contemporary revival**
+
+### Proposed component · 340px sheet
+
+Stack four labeled readings under one **Caption** heading. Use a ruled line-number gutter, tabular figures, blue curator bands, violet translator bands and an amber unresolved marker. Keep the result slightly larger.
+
+| Source | Line | Caption |
+|---|---:|---|
+| Shared draft | 6 | River bed |
+| Curator | 7 | Floodplain |
+| Translator | 6 | Wetland |
+| Result | — | Unresolved |
+
+Give the inserted credit its own preceding row, with empty alignment positions in the draft and translator readings. Retain that independent insertion automatically.
+
+### Keyboard walkthrough
+
+1. Tab into **Caption · 2 unresolved**. Down Arrow moves through Shared draft → Curator → Translator → Result. Up Arrow reverses direction. Keep the caption anchored despite differing line numbers.
+2. Return to Curator and press Enter.
+3. Immediately show **Result · 7 · Floodplain**, mark Curator ✓ Accepted, and update the header to **1 unresolved · Date** in the same render.
+4. Keep focus on the curator reading with a distinct outline. Down Arrow still reveals “Wetland” without changing the decision. Tab to **Next unresolved** and press Enter to reach Date.
+
+### Why three-way
+
+The shared ancestor establishes which edits compete and which can coexist. Independent two-pane highlighting cannot establish that relationship.

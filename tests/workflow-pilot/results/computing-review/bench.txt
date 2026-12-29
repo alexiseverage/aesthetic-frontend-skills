@@ -1,0 +1,5 @@
+Use aesthetic-application for a component handoff. Read only the project-local .agents/skills Apply skill, its output contract and the two named Literacy entries. No edits, other files, external sources or implementation. The fictional addition is independent of existing pages.
+
+A lab tutor has a 310px sidebar beside a lesson. Pick Minicomputer Switch Consoles or Analog Computer Patchboards. Using a single twelve-bit input bank initially clear, a learner stores octal 4062 at octal 0015, then clears all input bits before checking what was saved there. Elsewhere a learner connects a signal source to an integrator.
+
+Give a concrete keyboard walkthrough for the storage exercise, with the visible readouts along the way at this width. Explain which direction fits each lesson, and distinguish your proposals from historical claims. Limit to 230 words, no token set.

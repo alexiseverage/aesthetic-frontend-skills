@@ -39,7 +39,7 @@ metadata:
     depends_on:
       - aesthetic-literacy
     known_limits:
-      - Does not resolve accessibility conflicts.
+      - Leaves conflicting user requirements for the user to decide.
       - Does not cover component architecture, interaction design, or layout structure.
     eval_suite: tests/trigger-evals/aesthetic-application.json
 ---
@@ -122,7 +122,8 @@ If the user has not specified, infer from context and state your inference expli
 
 Use the brief and available project evidence to establish relevant constraints:
 
-- **WCAG AA**: Note any contrast conflicts. Flag them — do NOT resolve them. The developer decides how to handle aesthetics that conflict with accessibility requirements.
+- **Contrast**: Check the actual foreground against its backing in the affected state. In a handoff, name the conflicting pair and offer an alternative with both contrast ratios and the applicable AA threshold. Keep the requested values distinct from the proposal. If the backing is uncertain, say what needs rendering to verify it.
+- **Project edits**: Preserve readable text and visible keyboard focus. If a required color would break either or conflict with the brief, keep the working treatment and ask which constraint can change before editing that pair.
 - **Dark mode**: Does the aesthetic have a natural dark mode variant? Or does dark mode fundamentally alter the aesthetic?
 - **Platform**: Web, iOS, Android, print? (Motion and font capabilities differ significantly.)
 - **Blending**: Is this a hybrid of multiple aesthetics? Name both parents. Identify the dimension that creates conflict.
@@ -189,9 +190,9 @@ Load [references/component-notes-contract.md](references/component-notes-contrac
 
 ### 4. Flags
 
-Issues that need developer attention — do not resolve, just surface:
+Flag decisions for the developer.
 
-- **WCAG conflicts**: List any color pairs from the palette that do not meet AA contrast (4.5:1 for text, 3:1 for large text)
+- **WCAG conflicts**: Report the affected roles and checked alternatives from Step 3 (4.5:1 for normal text, 3:1 for large text).
 - **Reduced-motion**: Note if the aesthetic is motion-dependent (effects that disappear under `prefers-reduced-motion`)
 - **Dark mode gaps**: If a dark mode variant was not produced, note it
 - **Aesthetic fatigue risk**: If the aesthetic is in "peak saturation" stage, note it for timing awareness

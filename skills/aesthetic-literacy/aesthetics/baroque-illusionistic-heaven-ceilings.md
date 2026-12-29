@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Quadratura can make a painted colonnade appear to continue a built cornice into open sky. The nave at Sant’Ignazio supplies a particular case in which the viewer’s position completes the architectural illusion. [Research profile](../../../knowledge/aesthetics/baroque-illusionistic-heaven-ceilings.md)
+Quadratura can make a painted colonnade appear to continue a built cornice into open sky. The nave at Sant’Ignazio supplies a particular case in which the viewer’s position completes the architectural illusion. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/baroque-illusionistic-heaven-ceilings.md)
 
 ## 7-Dimension Profile
 

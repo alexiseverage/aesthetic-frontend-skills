@@ -67,7 +67,7 @@ Choose an inscriptional or book serif for headings and a readable serif/support 
 
 ## Cultural / Ethical Notes
 
-Heraldic, religious and national emblems carry specific identities. Use original abstract tracery or properly contextualized symbols instead of borrowing a crest as neutral branding. Do not flatten industrial production, domestic use or regional histories into a universal sacred craft story. See the [research profile](../../../knowledge/aesthetics/gothic-revival.md).
+Heraldic, religious and national emblems carry specific identities. Use original abstract tracery or properly contextualized symbols instead of borrowing a crest as neutral branding. Do not flatten industrial production, domestic use or regional histories into a universal sacred craft story. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/gothic-revival.md).
 
 ## Anti-Patterns
 

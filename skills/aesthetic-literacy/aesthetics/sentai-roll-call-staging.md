@@ -16,7 +16,7 @@ subsets: []
 
 Role introductions and assembled-team beats in a selection of Super Sentai productions and adjacent Power Rangers transformations. Reused visual rules establish a team while the order, colors and poses identify individual roles. The scope is the staging grammar and its interaction translation.
 
-See the [research profile](../../../knowledge/aesthetics/sentai-roll-call-staging.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/sentai-roll-call-staging.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 

@@ -1,0 +1,34 @@
+## Three-Way Merge Editors
+**Mode — Contemporary revival**
+
+### Proposed 340px sheet
+
+Stack changes vertically by shared anchor. Use a ruled, 32px line-number gutter, tabular figures, 14px source text and an 18px result proof. Keep each source label beside its value.
+
+**Credit · Independent insertion**
+
+| Source | Line | Value |
+|---|---:|---|
+| Shared draft | — | Empty |
+| Curator | 6 | Inserted credit |
+| Translator | — | Empty |
+
+**Caption · Unresolved**
+
+| Source | Line | Value |
+|---|---:|---|
+| Shared draft | 6 | River bed |
+| Curator | 7 | Floodplain |
+| Translator | 6 | Wetland |
+
+Retain the credit automatically. Empty positions preserve alignment despite the shifted numbering.
+
+### Keyboard walkthrough
+
+1. Open the sheet with **2 unresolved**. Tab to **Use curator · Floodplain**. Show a visible focus outline independent of selection.
+2. Press **Enter**. Immediately update the result proof to show the credit followed by **7 Floodplain**. Mark the caption **Resolved · Curator** and update the counter to **1 unresolved** simultaneously.
+3. Keep focus on the chosen control and both alternatives inspectable. Tab to **Next unresolved**, then press **Enter** to focus the date dispute.
+
+Use blue curator and violet translator bands, amber unresolved markers and explicit labels. Avoid full-page highlighting.
+
+Unlike two independent comparison panes, the shared draft establishes which edits compete and which can coexist.

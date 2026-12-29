@@ -16,7 +16,7 @@ subsets: []
 
 A content-first interface in which a short clip becomes the main screen, with compact social actions, creator identity, captions and navigation layered around or over it. Portrait video and a right-side reaction rail are common, with documented horizontal-control and landscape-loop variants. Creation tools, comments and sharing sheets form supporting surfaces. This is a descriptive interface vernacular, not a single branded style or an established art movement.
 
-The [research profile](../../../knowledge/aesthetics/short-form-social-video-ui.md) documents 28 unique systems, release artifacts and demonstrations. Different posts in the same app count once. Store marketing screenshots establish published visual presentation, not verified live behavior or universal feature availability.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/short-form-social-video-ui.md) documents 28 unique systems, release artifacts and demonstrations. Different posts in the same app count once. Store marketing screenshots establish published visual presentation, not verified live behavior or universal feature availability.
 
 ## 7-Dimension Profile
 

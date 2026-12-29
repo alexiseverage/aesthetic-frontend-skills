@@ -16,7 +16,7 @@ subsets: []
 
 The expressive modernist branch of association-football matchday print: oversized constructed mastheads, limited club inks, geometric image/label relationships and disciplined issue/fixture details. It combines sporting affiliation with the finite reading structure of a small magazine. It is not a synonym for every vintage programme, football photograph or current sports website.
 
-The [research profile](../../../knowledge/aesthetics/football-programme-modernism.md) analyzes 30 unique designs with museum attribution, collector interviews and independent club archives. The corpus is concentrated in British men’s professional football, with a Barcelona and a tournament comparison. Some complete native archive scans support only coarse composition; exact fonts, ink formulas and historical interface behavior remain unknown.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/football-programme-modernism.md) analyzes 30 unique designs with museum attribution, collector interviews and independent club archives. The corpus is concentrated in British men’s professional football, with a Barcelona and a tournament comparison. Some complete native archive scans support only coarse composition; exact fonts, ink formulas and historical interface behavior remain unknown.
 
 ## 7-Dimension Profile
 

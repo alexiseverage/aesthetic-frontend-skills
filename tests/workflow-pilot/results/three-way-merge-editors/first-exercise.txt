@@ -1,0 +1,3 @@
+**Proposed exercise.** Combine the venue and running-order edits in a concert program. Two headlines compete for the same line. On a narrow screen, stack the labeled readings or switch among them under one heading. Keep the headline as the anchor as you move by keyboard from the ancestor through both alternatives to the result. Match the headlines even if different amounts of introductory text push them onto different lines.
+
+Accept one headline with Enter. Show it in the result as the unresolved count falls from two to one. Keep focus at the headline and all three sources available for review. If inspecting the rejected wording changes the decision or jumps to the next dispute, separate browsing from acceptance.

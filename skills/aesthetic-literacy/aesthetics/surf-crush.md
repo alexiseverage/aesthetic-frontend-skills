@@ -104,7 +104,7 @@ A beach portrait carrying the entire aesthetic; treating all tropical prints as 
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/surf-crush.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/surf-crush.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Primary company chronology supports 1990 swim line/1993 heart mark context, not the origin of surfing.](https://www.roxy.co.th/en/about-corporate)
 - [2022 campaign credits and contemporary revival context.](https://theimpression.com/vans-x-emma-mulholland-on-holiday-spring-2022-ad-campaign/)

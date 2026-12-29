@@ -104,7 +104,7 @@ Random arrows; fake telemetry presented as real; botanical stock swirls as the w
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/vectorheart.md) records 31 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/vectorheart.md) records 31 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Retrospective cluster and archive discovery.](https://cari.institute/aesthetics/vectorheart)
 - [Primary designer account: NB-Form, map masking, die-cut label windows, deboss and spot varnish; 2004–07 sleeve system.](https://neubauberlin.com/project/detroit-underground-records/)

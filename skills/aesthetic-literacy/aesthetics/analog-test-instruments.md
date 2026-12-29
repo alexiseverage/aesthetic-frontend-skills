@@ -16,7 +16,7 @@ subsets: []
 
 The functional front-panel language of bench oscilloscopes, signal sources, meters and counters from the analog era. The label deliberately includes period digital readouts: it describes an industrial-design era, not an all-analog circuit specification. Calibrated quantities, units and local control grouping distinguish it from consumer listening equipment and speculative retro technology.
 
-Evidence: 30 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/analog-test-instruments.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 30 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/analog-test-instruments.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

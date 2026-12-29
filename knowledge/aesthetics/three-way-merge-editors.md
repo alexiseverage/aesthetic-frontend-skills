@@ -2,7 +2,8 @@
 slug: three-way-merge-editors
 label: Three-Way Merge Editors
 first_researched: "2026-11-30"
-last_updated: "2026-11-30"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: directly inspected software, diagrams, and archival artifacts
 image_count: 15
 evidence_level: standard
@@ -11,6 +12,40 @@ aliases: ["Three-way file merge views"]
 ---
 
 # Three-Way Merge Editors
+
+## Current Synthesis — 2026-12-29
+
+The shared draft explains why two edits conflict. In [Visual Studio Code](#visual-studio-code), compare the two revisions against Base and read the result between them. In [Fork](#fork), the base is implicit. A four-pane layout is one way to show the relationship. Two independent texts alone cannot establish which lines both contributors changed.
+
+The November captures show the available choices and outstanding work. They cannot establish what happens to focus, the result or the count after a keypress. Treat the [Motion recommendation](#dimension-synthesis) and the new [concert program exercise](../../skills/aesthetic-literacy/aesthetics/three-way-merge-editors.md#frontend--ui-guidance) as design proposals.
+
+## Work and Claim Record (v1)
+
+The following two views support the interaction study. Both come from Mitch Capper’s [Merge Tool Comparison](https://github.com/mitchcapper/Merge-Tool-Comparison). The [ledger](three-way-merge-editors/media-ledger.json) retains the full sample. Software versions and capture dates are unknown.
+
+### Visual Studio Code
+
+- **Work ID:** `visual-studio-code`. Visual Studio Code merge editor. Comparative capture by Mitch Capper.
+- **Inspected view:** `visual-studio-code` · Still. Full window, 1920 × 1080. [Initial view](https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/vscode_initial.png), accessed 2026-11-30. Compare the Base pane and result header.
+- **Handling:** Link and analyze only. Reproduction rights unconfirmed.
+
+### Fork
+
+- **Work ID:** `fork`. Fork merge editor. Comparative capture by Mitch Capper.
+- **Inspected view:** `fork` · Still. Full window, 1920 × 1080. [Initial view](https://raw.githubusercontent.com/mitchcapper/Merge-Tool-Comparison/master/merge_caps/fork_initial.png), accessed 2026-11-30. Compare branch choices and the output pane.
+- **Handling:** Link and analyze only. Reproduction rights unconfirmed.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `base-and-result` · Observed | In `visual-studio-code`, Base spans remote, result and local. Accept and ignore actions appear beside conflicts. The result header reports outstanding work. | Clear in this still. No key sequence was observed. |
+| `implicit-base` · Observed | In `fork`, checkboxes mark branch choices, a fraction shows progress and a red marker identifies the conflict in the output. There is no separate base pane in this view. | Clear in this still. Other arrangements remain possible. |
+| `inspect-and-accept` · Proposed | Adapt the roles in `visual-studio-code` to one program headline. Move by keyboard among the draft, two edits and result. Accept one with Enter, then revisit the other. | The count should fall from two to one and stay there during inspection. This tests an original design. It adds no historical works. |
+
+## Research History
+
+The following account retains the November study. See [Research Updates](#research-updates) for the scope of the Motion claim.
 
 ## Scope and classification
 
@@ -69,3 +104,5 @@ Publish a concert program by combining venue and running-order edits and choosin
 ## Research Updates
 
 2026-11-30 — Initial corpus and application study. Most programs were compared using the same test input. This controls content while revealing a wide range of pane arrangements.
+
+- 2026-12-29: The [keyboard exercise](#claims) clarifies the November [Motion recommendation](#dimension-synthesis). The still shows controls and a count. Updating them together while retaining focus is a proposed response. The 15-work sample and evidence level are unchanged.

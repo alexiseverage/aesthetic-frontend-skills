@@ -14,7 +14,7 @@ subsets: []
 
 Historical microscopic neural drawing and its publication grammar: differentiated bodies/fibres, stipple and local annotation serving explanation.
 
-Evidence basis: [the research profile](../../../knowledge/aesthetics/neuroanatomical-ink-drawing.md) records 30 qualifying unique artifacts, source distribution, claim support and limitations. This is a descriptive catalog category. Exact historical colors, fonts and screen timings are not inferred from appearance; proposed frontend values below are contemporary translations.
+Evidence basis: [the research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/neuroanatomical-ink-drawing.md) records 30 qualifying unique artifacts, source distribution, claim support and limitations. This is a descriptive catalog category. Exact historical colors, fonts and screen timings are not inferred from appearance; proposed frontend values below are contemporary translations.
 
 ## Scope
 

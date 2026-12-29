@@ -16,7 +16,7 @@ subsets: []
 
 Compact printed hotel/place identities designed as bounded labels for luggage: distinctive silhouettes, concentrated lettering and a building, emblem, scene or abstract mark. The corpus includes geometric, heraldic, typographic and illustrated branches. A single label must work as an identity object; random sticker accumulation is a different system, and neither Art Deco nor a circle is compulsory.
 
-Evidence: 31 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/hotel-luggage-labels.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 31 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/hotel-luggage-labels.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

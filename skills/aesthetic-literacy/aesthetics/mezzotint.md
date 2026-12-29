@@ -70,4 +70,4 @@ Attribute a particular impression to its credited engraver. Distinguish printing
 
 A black background, white type and uniform noise flatten the range of the original medium. Reserve the highest contrast for the working choice.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/mezzotint.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/mezzotint.md)

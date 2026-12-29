@@ -16,7 +16,7 @@ subsets: []
 
 Japanese timber assembly as seen in construction specimens, measured diagrams and exploded studies. Longitudinal splices, perpendicular connections and separate locking parts produce different directional rules. The scope covers the visible grammar of load-bearing and demonstrative woodwork, with study pieces kept distinct from construction specifications.
 
-See the [research profile](../../../knowledge/aesthetics/kigumi-timber-joinery.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/kigumi-timber-joinery.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 

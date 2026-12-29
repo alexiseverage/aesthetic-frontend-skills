@@ -1,0 +1,16 @@
+## RPN Stack Calculators — proposed interaction note
+
+**Mode — contemporary revival.** Dock an inset stack above the quantity controls. Keep persistent Y and X rows with right-aligned tabular numerals. Highlight active X, distinguish pending input, and give Subtract the strongest accent. Keep keyboard focus visibly outlined.
+
+**Operator walkthrough**
+
+- Type 960, press Enter, type 85, press Enter. The stack shows Y = 960 and X = 85.
+- Press **−** to calculate Y − X. X becomes 875 and Y empties.
+- From the same starting stack, press **Swap (S)**. Y becomes 85 and X becomes 960. Press **−** to leave −875 in X.
+- Press **−** again with only one operand. Display “Subtraction needs two values.” Preserve the result. With deeper stacks, subtraction consumes the next available pair and preserves remaining operands.
+
+**Phone drawer and history**
+
+Keep both labeled operands visible together. Place tappable Enter, Swap and Subtract controls beneath them. When space is short, let the keypad and History share a switchable lower panel.
+
+Open **History → Yesterday** to review saved, timestamped calculations. Tape entries remain separate from live operands.

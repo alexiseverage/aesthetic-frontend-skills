@@ -70,4 +70,4 @@ Discuss likenesses and their historical contexts with care. All released UI surf
 
 A gold picture frame alone omits the textile edge, paired scale, hinge, and contrast between mat and plate.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/daguerreotype-cases.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/daguerreotype-cases.md)

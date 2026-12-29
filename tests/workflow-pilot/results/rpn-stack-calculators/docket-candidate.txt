@@ -1,0 +1,14 @@
+### RPN Stack Calculators — Proposed interaction note
+
+**Mode — Contemporary revival**
+
+Keep an inset stack above the quantity controls, with persistent Y and X rows, right-aligned tabular figures and a highlighted active X. Distinguish pending input from stored values. Give keyboard focus its own visible outline.
+
+**Start with an empty stack.** Type **960**, press **Enter**, type **85**, press **Enter**. Each Enter pushes a value. Both operands remain visible.
+
+- **Run minus proofs:** Y = 960, X = 85. Press **−** to leave **875** in X.
+- **Proofs minus run:** From the same starting pair, press **S** (Swap). The values trade places under fixed labels. Y = 85, X = 960. Press **−** to leave **−875** in X.
+
+Subtract computes Y − X on command, consumes both operands and preserves deeper values. Here Y becomes empty. Pressing **−** again displays “Two values required” and leaves X unchanged.
+
+**Short drawer** — Keep both stack rows pinned. Let the keypad and independently scrolling history tape share space through tabs. Press **H** for History, select Yesterday, then **Esc** to return. Tape entries never supply operands.

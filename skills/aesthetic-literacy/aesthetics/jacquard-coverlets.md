@@ -70,4 +70,4 @@ An owner, client and weaver are distinct roles. Attribute a maker only when the 
 
 Avoid adding faux stitched seams across woven fields, reversing the entire photograph to make one word legible, or calling every coverlet a quilt.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/jacquard-coverlets.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/jacquard-coverlets.md)

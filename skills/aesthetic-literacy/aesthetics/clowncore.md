@@ -69,7 +69,7 @@ Lead with a task that permits persona play: an alter-ego calling-card press, bad
 
 Use ruff-like scallops as borders, uneven exaggerated display lettering, painted star/tear stamps, bead-like choices, mismatched printed surfaces and deliberate scale conflicts. Keep names, instructions, navigation and validation on quiet solid stock with readable type. A tiny button or card should remain recognizably related to the larger composition. Avoid repetitive neutral rounded panels decorated only with clown nouns.
 
-The [research profile](../../../knowledge/aesthetics/clowncore.md) records thirty inspected unique stills, deduplication and limitations. Its historical font and motion confidence remain low/unknown; the following CSS and typography choices are authored translations, not recovered measurements.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/clowncore.md) records thirty inspected unique stills, deduplication and limitations. Its historical font and motion confidence remain low/unknown; the following CSS and typography choices are authored translations, not recovered measurements.
 
 ## CSS Translation
 

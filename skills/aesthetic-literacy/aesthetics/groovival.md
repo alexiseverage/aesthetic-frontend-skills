@@ -104,7 +104,7 @@ Calling an original 1967 poster a 1990s revival; mandatory distressed paper; dai
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/groovival.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/groovival.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Retrospective scope and naming credit to Jack Grimes.](https://cari.institute/aesthetics/groovival)
 - [Designer first-person account of World Clique direction; do not replace uncertain lettering attribution with a guess.](https://thestrangebrew.co.uk/nick-egan-album-covers-1988-2015/)

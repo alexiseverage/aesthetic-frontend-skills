@@ -70,4 +70,4 @@ The works document political organizing and conflicts during the Cold War. Descr
 
 A distressed propaganda filter obscures distinct print methods and makes labels harder to read. Pseudo-Arabic or a tiny ornamental translation erases the informational role of multilingual printing. A grid of unrelated cards weakens the one-message hierarchy and makes the artifact harder to read alongside its evidence.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/ospaaal-poster-design.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/ospaaal-poster-design.md)

@@ -16,7 +16,7 @@ subsets: []
 
 A command-and-party interface grammar documented across Japanese role-playing games: named actions branch into inventories, abilities, equipment and character status while resource information stays organized. This descriptive catalog label spans blue console windows, parchment handheld menus and modern graphic interfaces. It does not claim that every Japanese game has one national visual style. Preserve navigable command hierarchy and explicit party state; raster pixels, blue gradients and portraits are branches rather than universal requirements.
 
-Evidence: 30 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/jrpg-command-menus.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 30 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/jrpg-command-menus.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

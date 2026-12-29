@@ -16,7 +16,7 @@ subsets: []
 
 A descriptive interface vernacular centered on customizable creator channels: a personal or campaign-specific page skin surrounds a landscape player, profile, upload browser and social modules. This entry is grounded specifically in preserved YouTube pages associated with roughly 2007–2010, including the later player-and-sidebar template. It does not claim every video-sharing platform used the same system or that all accounts had identical customization privileges.
 
-The [research profile](../../../knowledge/aesthetics/early-video-sharing-channels.md) documents 30 independently published channel designs and two chronological boundaries. Shared platform modules are expected; merely changing the video inside an unchanged skin would not be a new design. Archived page labels and loaded campaign assets can disagree, so treat exact dates cautiously.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/early-video-sharing-channels.md) documents 30 independently published channel designs and two chronological boundaries. Shared platform modules are expected; merely changing the video inside an unchanged skin would not be a new design. Archived page labels and loaded campaign assets can disagree, so treat exact dates cautiously.
 
 ## 7-Dimension Profile
 

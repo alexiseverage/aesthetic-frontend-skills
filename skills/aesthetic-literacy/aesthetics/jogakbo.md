@@ -16,7 +16,7 @@ subsets: []
 
 Jogakbo is a Korean form of bojagi made by piecing material into a wrapping cloth. Join geometry, the continuous field, and the material at those joins give the work its structure. Improvised rectangles are one documented branch alongside checks, pinwheel triangles, and curved piecing.
 
-The [research profile](../../../knowledge/aesthetics/jogakbo.md) links 15 independently identified visual references and coverage limits.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/jogakbo.md) links 15 independently identified visual references and coverage limits.
 
 ## 7-Dimension Profile
 

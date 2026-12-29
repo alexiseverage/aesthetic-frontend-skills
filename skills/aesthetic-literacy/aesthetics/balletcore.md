@@ -51,7 +51,7 @@ Balletcore reads as a source-backed contemporary characterization whose cues sho
 
 Build around a poised axis, programme-like hierarchy and a working rehearsal/planning task. Translate wrap overlap, knit ribs, fine support rules, sheer layers and dark leotard contrast into the controls and note panels themselves. A dancer photograph is optional source material, not the design system. Keep selected classes, saved states and navigation readable on solid surfaces.
 
-The [research profile](../../../knowledge/aesthetics/balletcore.md) records 31 inspected garment designs, two adjacent exclusions and the limits of a rehearsal-material corpus. Product photographs support construction and texture, not universal fashion prevalence, historical fonts or UI animation timing.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/balletcore.md) records 31 inspected garment designs, two adjacent exclusions and the limits of a rehearsal-material corpus. Product photographs support construction and texture, not universal fashion prevalence, historical fonts or UI animation timing.
 
 ## CSS Translation
 

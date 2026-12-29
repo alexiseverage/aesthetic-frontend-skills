@@ -104,7 +104,7 @@ A botanical flourish duplicated from Vectorbloom; mandatory Frutiger font; copyi
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/vectordelia.md) records 33 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/vectordelia.md) records 33 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Retrospective visual collection; generic collection attribution does not identify each original creator.](https://frutigeraeroarchive.org/resources/metro)
 - [Primary creator account of a related 2005 type-led campaign; kept separate from other artists’ maximal Coca-Cola posters.](https://jensgehlhaar.com/Coca-Cola-The-Coke-Side-of-Life-US-television-campaign)

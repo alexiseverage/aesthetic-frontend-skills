@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Diagrams made to carry or explain a message intended for a recipient who may share no human language. The artifacts range from engraved plaques and playback instructions to on/off bitmaps, numerical primers and simulated reception exercises. Keep physical carrier, encoded states and proposed interpretation visibly distinct. [Research profile](../../../knowledge/aesthetics/interstellar-message-diagrams.md)
+Diagrams made to carry or explain a message intended for a recipient who may share no human language. The artifacts range from engraved plaques and playback instructions to on/off bitmaps, numerical primers and simulated reception exercises. Keep physical carrier, encoded states and proposed interpretation visibly distinct. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/interstellar-message-diagrams.md)
 
 ## 7-Dimension Profile
 

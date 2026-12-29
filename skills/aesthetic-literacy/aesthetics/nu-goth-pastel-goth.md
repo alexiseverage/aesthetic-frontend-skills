@@ -16,7 +16,7 @@ Related contemporary dark-fashion branches with an essential distinction: Nu Got
 
 ## Scope
 
-Use for contemporary alternative-fashion, accessory, editorial or print projects. Declare the branch or a deliberate blend. The [research profile](../../../knowledge/aesthetics/nu-goth-pastel-goth.md) records 30 qualifying artifacts and strong commercial/accessory bias; related accessories are not independent scene definitions.
+Use for contemporary alternative-fashion, accessory, editorial or print projects. Declare the branch or a deliberate blend. The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/nu-goth-pastel-goth.md) records 30 qualifying artifacts and strong commercial/accessory bias; related accessories are not independent scene definitions.
 
 ## 7-Dimension Profile
 

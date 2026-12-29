@@ -1,0 +1,33 @@
+**Scope** — Source-only review of `index.html`, `theme.css` and `settings.js`, using the project’s installed Literacy index and canonical entries. No viewport, rendered appearance or interaction was tested. No edits made.
+
+## Bauhaus (`bauhaus`)
+
+> **Spatial**: Asymmetric information groups, repeating fields and unusual photographic viewpoints extend beyond an orthogonal primary-color grid.
+
+> **Motion**: Purposeful immediate state changes are a proposed interface translation. No historical assembly speed or easing is established.
+
+**What works** — The functional sans, repeated spacing and rectangular controls support reduction. The immediate “Preferences saved.” update and reserved output height suit purposeful feedback.
+
+**Drift and proposed repairs**
+
+1. **Panel construction.** The centered, uniformly spaced stack communicates little experimental organization. Introduce unequal label/control columns, visible construction seams and deliberate spacing intervals.
+2. **Visual hierarchy.** The blue palette lacks differentiation between functional groups. Introduce a contrasting material-inspired accent tied to control state. Primary colors are optional.
+
+**Switch to De Stijl / Neo-Plasticism (`de-stijl`)?** Yes. Prioritize unequal orthogonal planes, off-center crossings and structural color blocks over workshop material variation. Keep confirmation aligned to a fixed grid cell. Its entry explicitly allows stillness.
+
+## Chinoiserie (`chinoiserie`)
+
+> **Spatial**: Ornament can concentrate at edges and preserve open reserves; quiet variants are legitimate.
+
+> **Motion**: No ceremonial reveal, parallax speed or drifting branch timing was measured. Optional interface transitions are new design decisions.
+
+**What works** — The pale panel, fine border and uncluttered controls provide a suitable open reserve. Immediate confirmation preserves that restraint.
+
+**Drift and proposed repairs**
+
+3. **Panel perimeter.** The plain one-pixel border lacks distinctive ornamental framing. Introduce an original, interrupted botanical branch along one corner and a narrow gilt inset.
+4. **Material expression.** The similar cool surfaces weakly distinguish frame from reserve. Pair a cobalt or lacquer-like perimeter with warm paper. Keep labels and confirmation undecorated.
+
+**Switch to French Rococo Ornament (`french-rococo-ornament`)?** Yes. Replace botanical quotation with unequal rocaille curls, shell forms and shallow relief concentrated at structural joints. Preserve the working center and stable confirmation.
+
+**Historical boundary** — These repairs are contemporary UI proposals. Neither direction establishes historical animation timings. Chinoiserie specifically requires acknowledging European exoticist invention, avoiding caricature and claims of authentic Chinese design.

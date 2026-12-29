@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-In a strand of late-2010s graphic design, several compositions compete on one surface. The reader must change direction, scale or typographic register to assemble a name. The term circulated through criticism and curation and its makers differ about it. [Research profile](../../../knowledge/aesthetics/contemporary-acid-graphics.md)
+In a strand of late-2010s graphic design, several compositions compete on one surface. The reader must change direction, scale or typographic register to assemble a name. The term circulated through criticism and curation and its makers differ about it. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/contemporary-acid-graphics.md)
 
 ## 7-Dimension Profile
 

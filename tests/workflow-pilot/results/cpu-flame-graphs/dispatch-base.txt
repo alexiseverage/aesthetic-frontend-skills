@@ -1,0 +1,52 @@
+## Dispatch phone panel · 320px
+
+**CPU Flame Graphs** — contemporary revival. Choose this direction for comparing inclusive CPU sample counts.
+
+### Token specification
+
+| Role | Value |
+|---|---|
+| Background / frames / ink | `#FFF` / `#DDD` / `#111` |
+| Match / selection / focus | `#BBB` / `#111` / `#000` |
+| Labels and readout | `ui-monospace, monospace`, 400, 12/16px, 0 tracking, original case, tabular figures |
+| Geometry | Square corners, flat fills, 4px spacing unit |
+| Motion | Instant, 0ms |
+
+### Cultural markers
+
+Include abutting frames, upward stack depth and inclusive counts. Avoid time ticks and decorative gradients.
+
+### Component notes
+
+Header reads **Fictional capture · 600 stack samples**.
+
+```text
+            ┌────┐
+            │send…│
+┌───────────┬─────────────────┐
+│poll 240   │send 360         │
+└───────────┴─────────────────┘
+```
+
+Width represents sample share. **send is widest (60%)**. Leftmost poll (40%) reveals nothing about execution order.
+
+Search `send` underlines both matching frames. Display **2 frames · 360/600 samples · 60%**. Nested samples count once.
+
+Tab to search or graph, arrows navigate frames, Enter zooms, Escape resets. Use a 2px focus outline and inverted selection.
+
+Zoom send to full width. Inspect its quarter-width child using the persistent readout:
+
+```text
+send_packet
+90 stack samples
+25% of send (90/360)
+15% of capture (90/600)
+```
+
+Reset to verify both proportions against the original widths.
+
+### Flags
+
+Light mode only. No motion dependency.
+
+**Logic Waveform Viewers** could answer whether poll became active before send using timestamped activity signals and a shared cursor.
