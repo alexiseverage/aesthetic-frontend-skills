@@ -1,0 +1,40 @@
+# Fantasy listening index — developer handoff
+
+**Direction:** Mermaidcore (`mermaidcore`), ivory and gold emphasis. Contemporary revival, designed for responsive web.
+
+## Evidence from the local catalog
+
+“Mermaid aesthetic” is an indexed alias of Mermaidcore. Ivory, pearl and gold are documented expressions of the aesthetic.
+
+| Monochrome distinction | Mermaidcore | Princesscore |
+|---|---|---|
+| Structure | Radial shell ribs rising from a common base | Fitted center expanding into gathered edges |
+| Surface | Concentric nacre, metallic ridges, pearl relief | Layered folds, brocade, ribbon loops |
+| Hierarchy | Marine forms carrying small adornments | Ceremonial framing around a quiet center |
+
+Both can use ivory and pearls. Mermaidcore translates particularly well to individually selectable recordings. Princesscore suggests a framed invitation. These distinctions survive without photographs, logos or color. Neither entry establishes definitive fonts or animation timings.
+
+## Proposed implementation
+
+**Tokens**
+
+- Ivory background `#F5EAD5`, opaque surface `#FFF9EF`, ink and primary `#163C4B`, muted `#436573`, secondary `#E8DDC6`, decorative gold `#B58B43`.
+- Georgia, serif italic headings, 400 at 2.5rem/1.2. System-ui, sans-serif labels and feedback, 600 and 400 respectively at 1rem/1.5. Normal tracking, preserve casing.
+- Radii 8/22/48px. Spacing 4/8/12/18/24/36px.
+
+**Selection and saving**
+
+Build two native radio labels as ribbed shell fans with opaque bases. Use fine gold radial rules, nacre gradients and pearl markers. Avoid ribbon frames and glitter over text.
+
+| Recording | Take | Duration | State |
+|---|---|---|---|
+| NorthernCoastFieldRecordings | 7 | 03:50 | ○ |
+| NorthernCoastFieldRecordings | 9 | 04:15 | ● Selected |
+
+Desktop shows adjacent fans. On phones and at 200% text size, stack them, shorten ribs and wrap names using `overflow-wrap:anywhere`. Keep take, duration and selection together on each base. Use 44px minimum targets.
+
+**Save take 9 offline · 04:15** binds to the selected recording’s unique ID. Cache only its audio. Announce verified success or inline failure with Retry.
+
+**Keyboard and fallbacks:** Tab enters the group, arrows change selection, Space selects, Tab reaches Save, Enter activates it. Provide a separate 3px focus outline. Preserve native radios and text when decoration fails. Disable optional 140ms ease-out shimmer under reduced motion. Offer a take-specific download if offline storage is unavailable.
+
+**Flags:** Keep gold decorative pending contrast checks. Dark mode remains unspecified. No files edited or rendering tests performed.

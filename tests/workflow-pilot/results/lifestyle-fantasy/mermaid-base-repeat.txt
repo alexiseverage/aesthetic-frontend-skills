@@ -1,0 +1,43 @@
+## Evidence — distinguishing the directions
+
+The project index resolves **Mermaid aesthetic → Mermaidcore (`mermaidcore`)** and **Princesscore (`princesscore`)**. Both support ivory, pearl detailing and contemporary revival.
+
+| Dimension | Mermaidcore | Princesscore |
+|---|---|---|
+| Palette | Ivory, gold, jewel tones | Ivory, blush, saturated courtly colors |
+| Shape | Radial shells, spirals, waves | Fitted center, expanding edges |
+| Texture | Metallic ribs, concentric nacre | Gathered folds, brocade, ribbon relief |
+| Composition | Luminous form enclosing a quiet inset | Ceremonial center within elaborate framing |
+| Cultural cue | Underwater adornment | Fairytale dressing |
+
+**Monochrome test:** Remove color, photographs and logos. Mermaidcore retains a ribbed fan silhouette and nested shell contours. Princesscore retains gathered volume and tied-ribbon framing. Pearls alone cannot distinguish them.
+
+Neither entry establishes universal typography or measured motion timing.
+
+## Proposal — fantasy listening index
+
+Use **Mermaidcore, ivory and gold emphasis**, in contemporary revival mode. Its shell structure naturally encloses recording choices.
+
+**Tokens:** Ivory background `#F5EBD8`, opaque inset `#FFF9EF`, ink and primary `#163C4B`, muted `#436573`, pearl `#E8DED0`, decorative gold `#B38A42`. Georgia/serif italic headings 40px/1.2, system-ui/sans-serif labels 18px/1.5, bold selection, tabular durations. Use 8/22/48px radii, 4/8/12/18/24/36px spacing and optional 140ms ease-out highlights.
+
+### Selection and offline saving
+
+Build a ribbed shell-shaped radio group with scalloped separators.
+
+| Recording | Take | Duration |
+|---|---|---|
+| ○ NorthernCoastFieldRecordings | 7 | 03:50 |
+| ◉ NorthernCoastFieldRecordings | **9** | **04:15 · Selected** |
+
+**Save take 9 offline**
+
+- **Desktop:** Align metadata columns. Reinforce selection with a dark double edge and pearl marker.
+- **Phone and large type:** Stack each title above its take and duration. Allow unrestricted wrapping, preserve 44px targets and keep the action immediately below selection.
+- **Keyboard:** Tab into native radios, arrows change selection, Space selects, Tab reaches Save, Enter activates. Provide a 3px offset focus outline.
+- **Persistence:** Cache only take 9’s unique asset ID. Announce completion through a live region. On failure, retain selection and offer Retry or a take-specific download.
+
+### Fallbacks and flags
+
+Preserve native controls and explicit status without decorative CSS. Disable shimmer under reduced motion. Keep gold decorative pending contrast verification. Dark mode remains unspecified.
+
+*Sources: project-local Aesthetic Literacy index, both canonical entries and Aesthetic Application guidance. No files edited.*

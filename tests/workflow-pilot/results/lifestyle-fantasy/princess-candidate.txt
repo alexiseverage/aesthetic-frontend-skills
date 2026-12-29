@@ -1,0 +1,34 @@
+## Evidence — choosing the direction
+
+The local index maps **Fairytale princess aesthetic** to **Princesscore** (`princesscore`). Saturated red is a documented emphasis within that entry. Both directions support contemporary revival.
+
+| Dimension | Princesscore | Mermaidcore (`mermaidcore`) |
+|---|---|---|
+| Palette | Ivory, blush, saturated red | Pearl, gold, aquatic jewel tones |
+| Type | Invitation serif, proposed | Jewelry serif, proposed |
+| Texture | Gathered folds, pearl relief | Ribbed shells, nacre |
+| Shape | Fitted center, flared edges | Radial fans, spirals |
+| Motion | Suggested unfolding | Suggested flowing highlights |
+| Space | Ceremonial central hierarchy | Nested marine forms |
+| Markers | Tied ribbons, courtly volume | Shells, marine adornment |
+
+**Monochrome test:** Remove photographs, logos and color. Princesscore remains recognizable through gathered sides surrounding a narrow center and a ribbon waist. Mermaidcore retains radiating shell ribs around a curved inset. Neither entry establishes historical animation timings.
+
+## Proposal — saturated-red Princesscore listening index
+
+**Tokens.** Use `#F7E6E9` background, `#FFF8ED` reading surface, `#512F42` text, `#77596A` metadata, `#B50922` primary ribbons/actions, `#EBC7CE` folds and `#9C7739` decorative pearls.
+
+Use Georgia, serif italic 400 at 2.75rem/1.15 for headings. Use system-ui, sans-serif at 1rem/1.5, weight 400 for metadata and 700 for controls. Preserve case and normal tracking. Use 8/22/48px radii and 4/8/12/18/26/40px spacing.
+
+**Selection and saving.** Present a native radio group on one opaque invitation panel.
+
+- ○ NorthernCoastFieldRecordings — Take 7 · 03:50
+- ◉ NorthernCoastFieldRecordings — **Take 9 · 04:15 · Selected**
+
+Give the selected row a double border and pearl marker. Label the red button **Save take 9 offline**. Cache only its unique recording ID and audio URL. Announce “Take 9 saved offline” after successful storage. Preserve selection on failure and offer Retry or an individual download.
+
+**Responsive and keyboard behavior.** Desktop uses broad gathered sides. On phones, move the gathers below the choices. Wrap names anywhere, stack metadata and status, retain 44px targets and avoid clipping at 200% text size. Tab enters the group, arrows select, Space confirms, and Enter activates Save. Provide a 3px offset focus outline.
+
+**Flags.** White on red calculates to 6.94:1. Keep gold decorative. Disable optional 140ms ease-out fades under reduced motion. Retain native controls without ornament or custom fonts. Dark mode remains unspecified.
+
+No files edited.

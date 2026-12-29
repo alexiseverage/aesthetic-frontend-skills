@@ -1,0 +1,34 @@
+## Evidence — distinguishing the two directions
+
+**Palm Beach Prep** (`palm-beach-prep`) is the indexed match for print-led resort prep. Suzie Zuzek’s textile lineage establishes dense pictorial repeats, irregular ink contours, fine gap-filling detail and contrasting pale trim. PB25 supports the requested **club sports print emphasis**, including hand-drawn golf numerals.
+
+**Ivy League Prep** (`ivy-league-prep`) derives its structure from collegiate tailoring, disciplined repp stripes, tactile knits, varsity lettering and concentrated sporting ornament.
+
+**Monochrome test:** Remove color, photographs and logos. Palm Beach retains tumbling illustrations at multiple scales around a quiet writing surface. Ivy retains parallel bands, tailored edges and orderly publication columns. Both support still compositions. Neither establishes historical interface typography or animation timings.
+
+## Proposal — Palm Beach Prep listening index
+
+**Connotation:** Contemporary revival.
+
+### Tokens and cultural markers
+
+- **Color:** Pink surround `#F27CAF`, cream paper `#FFF8E9`, green ink `#175444`, muted ink `#4B6654`, raspberry action `#B92768`, turquoise `#3DAEA8` and lime `#B7CB58` ornament.
+- **Type:** Georgia, serif italic 40px/1.15 masthead. Arial, sans-serif 18px/1.5 body, bold take labels, tabular durations. Natural case and normal tracking.
+- **Construction:** Original repeating golf clubs, balls, hand-drawn numerals and fine hatching around scalloped cream stationery. Avoid copied prints and collegiate stripe framing. Use 8px controls, 18px panels, 4/8/12/18/24/36px spacing and immediate state changes.
+
+### Selection and offline behavior
+
+Use one native radio group with two fully labelled rows.
+
+| Recording | Take | Duration | State |
+|---|---|---|---|
+| NorthernCoastFieldRecordings | 7 | 03:50 | ○ |
+| NorthernCoastFieldRecordings | **9** | **04:15** | **● Selected** |
+
+Desktop aligns columns. On phones and at 200% text size, stack each row, wrap the full title with `overflow-wrap:anywhere`, and retain take, duration and selection together. Give selected rows a double border and 44px minimum targets.
+
+Tab enters the group, arrows change takes, Space selects. Tab to **Save take 9 offline** and activate with Enter or Space. Use a distinct 3px focus outline.
+
+Cache only take 9’s unique asset ID. Announce progress and confirmed success through a live region. On failure, preserve selection and offer Retry. If offline storage is unavailable, provide an underlined take-specific download link.
+
+**Flags:** Keep pattern decorative. Verify focus and state contrast in forced colors. No motion dependency or dark variant proposed. No files edited.
