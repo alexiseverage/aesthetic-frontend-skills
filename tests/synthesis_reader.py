@@ -27,8 +27,13 @@ def read_lifestyle(slug, source_date, correction_target="dimension-synthesis"):
     return lead, record
 
 
-def read_july_brief(slug, correction_target="research-history"):
-    lead, record, updates = read_corrected_study(slug, "2026-07-07", correction_target)
+def read_current_synthesis(slug, source_date="2026-07-15", correction_target="dimension-synthesis"):
+    lead, record, updates = read_corrected_study(slug, source_date, correction_target)
     opening = lead.split("\n## ", 2)[1]
     assert opening.startswith("Current Synthesis")
+    return opening.partition("\n")[2], record, updates
+
+
+def read_july_brief(slug, correction_target="research-history"):
+    opening, record, updates = read_current_synthesis(slug, "2026-07-07", correction_target)
     return opening.lower(), record, updates
