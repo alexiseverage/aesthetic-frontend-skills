@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>River flints</title>
+<style>
+  * { box-sizing: border-box; min-width: 0 }
+  body { margin: 0 auto; max-width: 1050px; padding: 12px; background: #201811;
+    color: #efdfb8; font: 1rem/1.5 Georgia, serif; overflow-wrap: anywhere }
+  h1, h2, h3, p { margin: 0 }
+  header { padding: 12px 0; display: flex; justify-content: space-between;
+    align-items: baseline; flex-wrap: wrap; gap: 4px 16px }
+  h1 { font-weight: normal; font-size: 1.7rem }
+  main, section, .drawers { display: grid; gap: 14px }
+  main { grid-template-columns: 1fr 3fr; border: 7px ridge #916139; padding: 14px;
+    box-shadow: inset 0 0 0 3px #291810, inset 0 0 0 5px #795231;
+    background: repeating-linear-gradient(2deg, #3b2b23, #483023 4px, #372419 7px) }
+  button, section { background: #e9dfc5; color: #272b27; border: 5px double #725532;
+    box-shadow: 0 2px 0 3px #23160d, 0 0 0 5px #a07640 }
+  button { padding: 8px; min-height: 44px; font: inherit; cursor: pointer }
+  button[aria-pressed=true] { background: #fff3d8; border: 5px solid #275045 }
+  button:focus-visible { outline: 3px solid white; outline-offset: 4px }
+  button img { max-width: 100%; height: auto }
+  span, strong, small { display: block }
+  span { font: bold 1rem/1.5 monospace }
+  strong { font-weight: normal; margin: 6px auto }
+  small { width: fit-content; margin: auto; padding: 2px 8px; font-size: .875rem }
+  button[aria-pressed=true] small { background: #275045; color: white }
+  section { grid-template-columns: 1.7fr 1fr; align-items: center; padding: 16px }
+  .plate { text-align: center }
+  #art img { display: block; width: 100% }
+  h2 { font-size: 1.2rem; border-top: 4px double; padding-top: 8px }
+  .slip { padding: 12px; background: #fff5dd; border: 1px solid #765338 }
+  h3 { font-size: 1rem; border-bottom: 1px solid; margin-bottom: 8px }
+  @media (max-width: 55em) {
+    main, section { grid-template-columns: 1fr }
+    body { padding: 6px }
+    main { padding: 12px }
+    section, .slip { padding: 6px }
+  }
+</style>
+<header>
+  <h1>River flints</h1>
+  <p>Fictional handling collection</p>
+</header>
+<main>
+  <div class="drawers">
+    <button data-id="R-17" data-history="North workshop">
+      <img alt="" width="128" height="72" onerror="this.hidden = true">
+      <span>R-17</span>
+      <strong>River flint in a single brass collar</strong>
+      <small aria-hidden="true"></small>
+    </button>
+    <button data-id="R-71" data-history="South workshop, earlier owner unknown">
+      <img alt="" width="128" height="72" onerror="this.hidden = true">
+      <span>R-71</span>
+      <strong>River flint in a double brass collar</strong>
+      <small aria-hidden="true"></small>
+    </button>
+  </div>
+  <section aria-label="Inspection recess">
+    <div class="plate">
+      <div id="art"></div>
+      <h2></h2>
+    </div>
+    <div class="slip">
+      <h3>Provenance</h3>
+      <p role="status"></p>
+    </div>
+  </section>
+</main>
+<script>
+  const drawers = document.querySelectorAll('button');
+  function select(drawer) {
+    for (const item of drawers) {
+      item.setAttribute('aria-pressed', item === drawer);
+      item.querySelector('small').textContent = item === drawer ? 'Selected' : 'Inspect';
+    }
+    const {id, history} = drawer.dataset;
+    const title = id + ' · ' + drawer.querySelector('strong').textContent;
+    const art = document.getElementById('art');
+    const image = new Image();
+    image.alt = drawer.querySelector('strong').textContent;
+    image.onerror = () => image.replaceWith('Drawing unavailable');
+    image.src = id + '.svg';
+    art.replaceChildren(image);
+    document.querySelector('h2').textContent = title;
+    document.querySelector('[role="status"]').textContent = title + ' · ' + history;
+  }
+  for (const drawer of drawers) {
+    drawer.querySelector('img').src = drawer.dataset.id + '.svg';
+    drawer.onclick = () => select(drawer);
+  }
+  select(drawers[0]);
+</script>

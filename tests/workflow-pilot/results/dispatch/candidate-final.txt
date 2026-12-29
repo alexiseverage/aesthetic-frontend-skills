@@ -1,0 +1,38 @@
+**Choose Space Western.** The stranded crew depends on a distant depot with the right spare. That relationship gives the frontier its meaning. Cassette Futurism makes the dispatch equipment itself the stronger subject.
+
+## Observed evidence
+
+The project’s Aesthetic Literacy index maps *frontier sci-fi* to Space Western and *analog futurism* to Cassette Futurism. Neither entry lists a stormbound variant, so stormbound is a requested emphasis.
+
+The Space Western entry describes a workshop, terminal and parked ship in *Rebel Galaxy Outlaw*, and a settlement approach visible through a blue storm in *The Mandalorian* concept art. The Cassette Futurism entry identifies removable media, bounded control banks and distinct printed legends and screen readings. Neither establishes animation timing.
+
+## Proposed handoffs
+
+Both use **Contemporary revival** for responsive web. Use ink `#20282b` for text and recesses, cream `#f6eed8` for reading surfaces, tan `#d7b98b` for structures and rust `#873921` for actions with cream lettering. Use Arial, sans-serif at 16/24px, weight 400, for body copy. No dust or illustrated ships.
+
+### 1. Space Western · `space-western` · Stormbound
+
+**Desktop.** A square-edged shelter sign names North Arc Observatory Maintenance Platform above the stranded survey crew’s antenna request. Use bold Georgia, serif, 24/28px. Leave a broad, ink-dark stretch between the platform and two tan depot signs. Slanted shelter edges suggest exposure to the storm.
+
+| Courier launch | Distance | Antenna stock |
+|---|---:|---:|
+| Low Pass | 40 km | 0 — unavailable |
+| Needle Rock | 95 km | 1 — assign |
+
+**Phone.** Stack complete stops with 16px gaps. Wrap the platform name fully. Keep distance, stock and action together. Select **Assign Needle Rock** and verify the persistent dispatch receipt naming the launch, destination and one replacement antenna.
+
+**Without decoration.** The journey, obstacle and helping depot remain legible. An optional 180ms ease-out docking cue marks assignment.
+
+**Visual failure.** Oversized storm scenery makes the depot comparison feel incidental.
+
+### 2. Cassette Futurism · `cassette-futurism`
+
+**Desktop.** Load the crew’s request cartridge into a tan molded console. Two recessed displays show the same comparison above dedicated assignment keys. Use 6px beveled housings, 8px spacing, uppercase Arial legends at 12/16px bold and Courier New, monospace readings at 16/20px.
+
+**Phone.** Stack whole display-and-key modules. Disable Low Pass with its stock explanation. Press the Needle Rock key. A 120ms stepped relay change reveals a retained manifest repeating the launch, full destination and antenna quantity.
+
+**Without decoration.** The loaded job determines the readings, fixed legends identify changing data, and each control belongs to its display.
+
+**Visual failure.** Identical typography across casing and readings turns the console into generic cards.
+
+**Shared flags.** Remove motion under reduced-motion preferences. Rust on tan measures 4.25:1, below AA for normal text. Cream on tan and rust on ink also fail. No separate dark mode specified.

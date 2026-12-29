@@ -1,0 +1,33 @@
+## Direction and evidence
+
+Choose **Wunderkammer / Cabinets of Curiosities** (`wunderkammer`), with a furniture-scale emphasis and **contemporary revival** treatment. Kunst- und Wunderkammer is its indexed alias. Furniture scale is an emphasis within the entry.
+
+The project catalog documents unequal compartments, nested frames, prominent recesses, natural objects in crafted mounts, and legible classification. Dark Academia (`dark-academia`) organizes its world around scholarship, libraries and literary melancholy. Both accommodate dark wood and warm paper. The cabinet makes comparison and provenance central to the visitor’s task.
+
+## Original artwork commission
+
+Commission two original, separately delivered specimen illustrations in finely engraved linework, with transparent backgrounds, matching viewpoints, scale and lighting.
+
+- **R-17 — River flint in a single brass collar.** Show one continuous metal band against irregular stone.
+- **R-71 — River flint in a double brass collar.** Show two distinct bands separated by clearly visible stone.
+
+Request editable masters, optimized SVGs and enlarged mount details. Keep lettering outside the artwork. Avoid copied museum imagery, invented historical inscriptions and decorative skulls.
+
+## Proposed implementation
+
+Build two small working drawers around a larger framed inspection recess. Use structural wood bands `#3B2B23`, ivory slips `#E9DFC5`, ink `#272B27` and decorative brass `#AE905A`. Set Georgia/serif headings at 36px, body at 16px/1.5, and monospace IDs at 13px. Use 4px spacing increments, square controls and immediate disclosure.
+
+Keep both choices in semantic HTML. Repeat the selected ID and full title on its plate and provenance slip. Record **North workshop** for R-17 and **South workshop, earlier owner unknown** for R-71. Identify the collection as fictional.
+
+## Acceptance gate
+
+Accept only if:
+
+- At actual desktop and phone display sizes, reviewers can count the collars without captions or color cues.
+- Keyboard and touch selection update the illustration, plate and history together, with visible focus and selected text.
+- On phones, the slip sits directly below the specimen within its frame. Labels wrap, targets reach 44px and nothing overflows.
+- With images blocked, both mounts and their respective histories remain distinguishable and accessible.
+
+Reject ambiguous bands, mismatched records, fabricated ownership or image-dependent controls.
+
+These are proposed delivery tests. No artwork or implementation was inspected or edited.

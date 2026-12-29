@@ -2,7 +2,8 @@
 slug: cassette-futurism
 label: Cassette Futurism
 first_researched: "2026-07-07"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
 image_count: 25
 evidence_level: standard
@@ -12,41 +13,41 @@ aliases: ["cassette futurism", "analog futurism", "used-future interfaces"]
 
 # Cassette Futurism
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis — 2026-12-29
 
+Look for what an operator can take out and what stays bolted down. In Ron Cobb’s [Data Stick](#crew-data-stick) for *Alien*, a loose cartridge echoes the piece projecting beside the display. Small readings sit around a crosshair, while a large 5 marks the casing. In his [lifeboat](#lifeboat-interior), the same distinction between a screen and its physical controls extends to a whole cabin.
 
-## Earlier Dimension Synthesis (2026-07-07)
+The [25 stills](#direct-media-audit) pair 14 designs by Cobb for *Alien* with 11 hardware references from Commons. A [real terminal](#terminal-photograph) helps explain the grouping of keys and screen. The speculative step is to put that familiar equipment into service aboard an imagined ship. The monochrome prop drawing makes the relationship legible without green phosphor. These sources establish neither the date of the name nor the speed of an eject cycle.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | nicotine beige, ABS off-white, olive, CRT green, warning amber. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Type | monospace, engraved labels, stencils, all-caps panel legends. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Texture | molded plastic, ribbed buttons, brushed metal, CRT bloom. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Shape | chunky boxes, bezels, toggles, rectangular modules, fasteners. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Motion | blink, scan sweep, coarse cursor steps, relay state changes. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Spatial | cockpit/control-panel density with bounded physical controls. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Cultural markers | Alien/Nostromo, repairability, used future, physical media. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+## Work and Claim Record (v1)
 
-## Earlier Image Descriptions (2026-07-07)
+Reopened three complete stills from the [2026-11-12 records](#image-descriptions) on 2026-12-29. Each retains its November ID. The view keys identify the linked files, with no additions to the sample.
 
-1. [https://andrewsuniverse.com/post/ui-inspiration-cassette-futurism](https://andrewsuniverse.com/post/ui-inspiration-cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
-2. [https://martin-fieber.de/blog/cassette-futurism](https://martin-fieber.de/blog/cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
-3. [https://twistedwonderland.substack.com/p/a-love-letter-to-cassette-futurism](https://twistedwonderland.substack.com/p/a-love-letter-to-cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
-4. [https://www.artstation.com/marketplace/p/zRwVq/retro-futurism-ui-decal-pack-vol-1-cassette-futurism](https://www.artstation.com/marketplace/p/zRwVq/retro-futurism-ui-decal-pack-vol-1-cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
+### Crew Data Stick
 
-## Earlier Analysis (2026-07-07)
+- **Work ID:** `cassette-futurism-cobb-38`. Ron Cobb, *Alien*, prop drawing.
+- **Inspected view:** `ra-164` · Still. [Complete drawing](https://roncobb.net/img/filmography/05-Alien/RA-164-on-Crew_Data_Stick-alien.jpg), 1000×816, including the loose piece below the handle.
+- **Handling:** [Cobb archive](https://www.roncobb.net/01-Alien.html), RA-164. Link only, reuse unverified.
 
-Cassette Futurism is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+### Lifeboat interior
 
-For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+- **Work ID:** `cassette-futurism-cobb-22`. Ron Cobb, *Alien*, early lifeboat design.
+- **Inspected view:** `l-155f` · Still. [Complete interior](https://roncobb.net/img/filmography/05-Alien/L-155f-on-Early_Nostromo_Life_Boat_Interior-alien.jpg), view down the aisle toward the chair.
+- **Handling:** [Cobb archive](https://www.roncobb.net/01-Alien.html), L-155f. Link only, reuse unverified.
 
-## Connections
+### Terminal photograph
 
-Adjacent to atomic-age but less optimistic; adjacent to cyberpunk but less urban/body-mod centered; distinct from high-performance HMI because it is diegetic retrofiction.
+- **Work ID:** `commons-137557621`. Ethan at Terminals Wiki, DEC terminal photograph.
+- **Inspected view:** `vt640-1` · Still. [Full photograph](https://upload.wikimedia.org/wikipedia/commons/2/2f/VT640-1.jpg), 837×746, display and keyboard together.
+- **Handling:** [Commons record](https://commons.wikimedia.org/wiki/File:VT640-1.jpg), CC BY-SA 3.0 per November record. Linked only.
 
-## Research Updates
+### Claims
 
-Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `housing` · Observed | In `ra-164` a rectangular piece projects from the side of the display housing. Another lies below it. Small dark number fields flank the central square. | High for placement. The outlined shape beside the 5 could be a separate inset. |
+| `console` · Observed | In `l-155f` screens rise above sloping control banks on either side of the chair. In `vt640-1` a gap separates the number pad from the main keys below a recessed display. | High for grouping. No evidence the terminal inspired this drawing. |
+| `exchange` · Inferred | The matching shapes in `ra-164` suggest removable media. The surrounding shell can carry permanent labels while the readings change. | Moderate. Neither the recording medium nor a loading sequence is visible. |
 
 ## 2026-11-12 Direct-Media Correction
 
@@ -118,10 +119,52 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 
 - [Ron Cobb original production designs](https://www.roncobb.net/01-Alien.html).
 
-## Research Updates
+### Research Updates — 2026-11-12
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
 
 ### Additional context checked2026-11-12
 
 - [DEC1978 chronology preserved by the Computer History Museum](https://archive.computerhistory.org/resources/text/DEC/dec.digital_%28DEC%29_timeline_1957-1997.102630354/1978.htm). Context/history only; not additional inspected media counts.
+
+## Research History
+
+**2026-07-07 · Superseded.** See the [dated correction](#research-updates) before using the table or reference count.
+
+> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+
+
+## Earlier Dimension Synthesis (2026-07-07)
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | nicotine beige, ABS off-white, olive, CRT green, warning amber. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Type | monospace, engraved labels, stencils, all-caps panel legends. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Texture | molded plastic, ribbed buttons, brushed metal, CRT bloom. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Shape | chunky boxes, bezels, toggles, rectangular modules, fasteners. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Motion | blink, scan sweep, coarse cursor steps, relay state changes. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Spatial | cockpit/control-panel density with bounded physical controls. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Cultural markers | Alien/Nostromo, repairability, used future, physical media. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+
+## Earlier Image Descriptions (2026-07-07)
+
+1. [https://andrewsuniverse.com/post/ui-inspiration-cassette-futurism](https://andrewsuniverse.com/post/ui-inspiration-cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
+2. [https://martin-fieber.de/blog/cassette-futurism](https://martin-fieber.de/blog/cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
+3. [https://twistedwonderland.substack.com/p/a-love-letter-to-cassette-futurism](https://twistedwonderland.substack.com/p/a-love-letter-to-cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
+4. [https://www.artstation.com/marketplace/p/zRwVq/retro-futurism-ui-decal-pack-vol-1-cassette-futurism](https://www.artstation.com/marketplace/p/zRwVq/retro-futurism-ui-decal-pack-vol-1-cassette-futurism) — Source evidence retained from the robotics expansion research corpus for Cassette Futurism.
+
+## Earlier Analysis (2026-07-07)
+
+Cassette Futurism is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+
+For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+
+## Connections
+
+Adjacent to atomic-age but less optimistic; adjacent to cyberpunk but less urban/body-mod centered; distinct from high-performance HMI because it is diegetic retrofiction.
+
+## Research Updates
+
+Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+
+- 2026-12-29: Withdraw all [July bands](#earlier-dimension-synthesis-2026-07-07). The four links provide no work list for the claimed ten or trait numerators. The [November audit](#direct-media-audit) supersedes that count without coding frequency. In its Cobb 38 caption, treat “05” as uncertain. The drawing clearly supports a 5 and an adjacent rectangular outline.

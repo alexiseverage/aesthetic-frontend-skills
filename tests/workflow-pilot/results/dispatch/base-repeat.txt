@@ -1,0 +1,31 @@
+**Choose frontier sci-fi.** Space Western makes the distance between settlements and the obligation to help another crew central to the experience. Analog futurism gives greater prominence to the equipment that coordinates the rescue.
+
+### 1. Space Western (`space-western`) — stormbound
+
+**Observed evidence.** The local entry identifies frontier travel, isolated outposts, hard-used metal, patched equipment and utilitarian signage as defining cues. Stormbound is a proposed emphasis, with no indexed variant.
+
+**Design proposal · Contemporary revival**
+
+- **Desktop.** Build a dockside dispatch board. An exposed, dark header carries the survey crew’s distress request and the full destination, **North Arc Observatory Maintenance Platform**. Beneath it, two sheltered departure bays share aligned distance and inventory columns. Low Pass shows 40 km, 0 antennas, unavailable. Needle Rock shows 95 km, 1 antenna, **Assign launch**.
+- **Phone.** Stack both departures beneath the wrapping destination. Keep stock beside distance and the assignment action directly beneath Needle Rock. After assignment, dock a persistent dispatch slip beneath the request showing origin, destination and one replacement antenna.
+- **Construction.** Use 700 24/28px Roboto Slab, serif for station names, clipped metal corners, 2px patched borders and generous 24px gaps between settlements. A 160ms ease-out slide seats the dispatch slip. Restrict weathering to exposed edges.
+- **Without decoration.** The isolated request, separated settlements and explicit crew-to-crew handoff still convey frontier dependence.
+- **Visual failure.** Excessive storm graphics could obscure stock or imply both launches are grounded.
+
+### 2. Cassette Futurism (`cassette-futurism`)
+
+**Observed evidence.** The entry describes repairable equipment, removable media, bounded control banks and distinct printed legends versus screen data. Relay timing is a design proposal.
+
+**Design proposal · Contemporary revival**
+
+- **Desktop.** Mount a request display beside a two-channel launch selector. Repeat the same distances and stock counts in aligned readouts. Disable Low Pass with an explicit **No stock** legend. Select Needle Rock, then press **Assign launch**. A labeled manifest cartridge records the origin, full destination and quantity for verification.
+- **Phone.** Stack intact request, selector and manifest modules. Keep both channels visible together and show the recorded manifest immediately after assignment.
+- **Construction.** Use 700 12/16px Arial, sans-serif uppercase legends with .08em tracking, 16/22px Courier New, monospace data, 8px rounded housings, 4px inset bezels and 12px gaps. Switch states in 100ms steps.
+- **Without decoration.** Equipment boundaries, selector logic and the removable dispatch record survive.
+- **Visual failure.** Repeated bevels could make readouts look actionable.
+
+### Shared implementation constraints
+
+Use ink `#20282b` for text and frames, cream `#f6eed8` for working surfaces, tan `#d7b98b` for housings and rust `#873921` for actions with cream text. Use 16/24px Arial body copy. Avoid rust-on-tan small text (4.25:1). Preserve visible keyboard focus and instant reduced-motion states. No dust or illustrated ships.
+
+Both handoffs are proposals based on the installed entries. No files were edited.

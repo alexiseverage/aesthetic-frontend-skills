@@ -29,6 +29,13 @@ Each v1 key is followed by the original `artifact_id` or `record_id` from the [l
 - **Inspected view:** `wu01` · Still. Ledger `WU01`. [Inlaid walls](https://collectionapi.metmuseum.org/api/collection/v1/iiif/198556/471562/main-image), 1200×961.
 - **Handling:** The Met, image 471562. Photographer and reuse terms unverified. Link only.
 
+### Cup with cover
+
+- **Work ID:** `met-193595`. Ledger `met:193595`. Hans van Amsterdam, *Cup with cover*, 1533/34. The Met.
+- **Inspected view:** `wu03` · Still. Ledger `WU03`. [Full cup and mount](https://collectionapi.metmuseum.org/api/collection/v1/iiif/193595/2200561/main-image), 1005×1200 in the ledger. Reopened the lead view on 2026-12-29.
+- **Inspected view:** `met-193595-catalog` · Source text. [The Met, object record](https://www.metmuseum.org/art/collection/search/193595), medium field, reopened 2026-12-29.
+- **Handling:** The Met, image 2200561. The object page marks the lead image public domain. Photographer unlisted there. Link only in this study. No display, crop or redistribution of the photograph here.
+
 ### Augsburg cabinet
 
 - **Work ID:** `met-195335`. Ledger `met:195335`. Augsburg, southern Germany, [The Met](https://www.metmuseum.org/essays/collecting-for-the-kunstkammer).
@@ -41,6 +48,9 @@ Each v1 key is followed by the original `artifact_id` or `record_id` from the [l
 |---|---|---|
 | `inlay` · Observed | Nested frames surround depicted lattice doors and shelves in `wu01`. | The doors form part of the illusion. No operation established. |
 | `compartments` · Observed | Unequal drawers flank larger doors in `wu12`. | Clear frontal arrangement. No inventory system visible. |
+| `mount` · Observed | Narrow bright supports stand out against a dark carved body in `wu03`. | Clear material boundary in this view. Surface wear and fabrication sequence undetermined. |
+| `shell` · Documented | The Met identifies coconut shell and gilded silver in `met-193595-catalog`. | Specific to the cup. No general requirement for gilding. |
+| `plate` · Proposed | Isolate the contrast of `wu03` in an original specimen plate. End the hatching at the fitting and leave its edge light. | Check whether the joint reads at drawer size with the caption covered. The technique belongs to the commission. |
 | `ownership-slip` · Proposed | Adapt the frames of `wu01` and `wu12` to contain an object and its provenance. Repeat its title and inventory code on the slip. | Compare two similar objects with images hidden. Check the slip identifies the selection even after wrapping. |
 
 ## Source / Evidence Links
@@ -300,3 +310,5 @@ Kunstkammer, studiolo and later curiosity-room revivals vary historically. They 
 2026-11-12 — Initial deep profile. Thirty qualifying artifacts across five institutional collections, plus two explicit exclusions. Multiple room views and object color/angle versions are grouped conservatively. No reference-media downloads or generated evidence. Crafted objects dominate; raw naturalia, universal typography and actual mechanical timing remain qualified. Implementing-agent self-review checked source support, uniqueness, boundaries and application inference; no independent reviewer is claimed.
 
 - 2026-12-29: Connected the proposed ownership slip to two earlier framing observations. Retained the original sample and historical cautions. No new museum inspection or claim of historical inventory practice.
+
+- 2026-12-29: Rechecked WU03 against The Met’s first view and catalog credit. Added the mount observation, material source and a proposed illustration test. The original view still counts once. The commission contributes no research works.

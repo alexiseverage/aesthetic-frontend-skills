@@ -1,0 +1,31 @@
+**Choose frontier sci-fi.** Space Western makes distance, scarcity and mutual reliance part of the setting. Analog futurism makes the dispatch equipment itself memorable. The former better expresses why this particular crew needs help.
+
+## 1. Frontier sci-fi — stormbound
+
+**Space Western** (`space-western`) · Contemporary revival
+
+**Observed evidence.** The local entry identifies frontier staging, travel culture, hard-used materials, utilitarian signage and outpost terminals as defining cues. Stormbound is a proposed emphasis, with no canonical variant listed.
+
+**Design proposal.** Build a sheltered dispatch counter overlooking an exposed route network. Use chipped metal edges, patched mounting plates and a prominent weather notice. Keep the stranded crew’s request above the machinery.
+
+- **Desktop.** A wide route board connects North Arc Observatory Maintenance Platform to two depot notices. Align distance and antenna stock for immediate comparison. Low Pass shows 40 km, zero available, assignment disabled. Needle Rock shows 95 km, one available. Select **Assign Needle Rock**, then verify the posted dispatch slip showing origin, destination and one replacement antenna.
+- **Phone.** Stack the request, both compact depot rows and assignment button. Replace the route drawing with written connections. Keep the resulting slip visible beneath the request.
+- **Visual rules.** Georgia Bold 24/28px signage, Arial 16/24px working text, clipped square corners, 8px spacing units and a 160ms ease-out docking transition.
+- **Without decoration.** The relationship between isolated settlements, the crew’s need and the supplying depot remains legible.
+- **Failure risk.** Excessive distressing turns an operational outpost into a themed saloon.
+
+## 2. Analog futurism
+
+**Cassette Futurism** (`cassette-futurism`) · Contemporary revival
+
+**Observed evidence.** The entry emphasizes repairable equipment, removable media, bounded control banks and distinct printed legends versus screen data. Relay timing is an application proposal.
+
+**Design proposal.** Build a molded dispatch console with recessed displays, ribbed keys and a removable mission-record cartridge.
+
+- **Desktop.** Mount the same two launches in adjacent inventory bays. Keep Low Pass visibly unavailable. Selecting Needle Rock loads its details into the assignment module. Press **Assign launch**, then inspect the recorded manifest for the same origin, destination and cargo.
+- **Phone.** Stack complete modules, preserving both inventory readings before the assignment key and the recorded manifest afterward.
+- **Visual rules.** Arial Bold uppercase 13/16px legends, Courier New 16/22px data, 6px beveled housings, 4px spacing units and a 100ms stepped state change.
+- **Without decoration.** Separate inventory, command and recorded-output modules retain the equipment logic.
+- **Failure risk.** Identical bezels around everything obscure the distinction between readings and controls.
+
+**Shared implementation constraints.** Ink `#20282b` for text and recesses, cream `#f6eed8` for readable surfaces, tan `#d7b98b` for framing, rust `#873921` for actions with cream lettering. Avoid rust-on-tan small text (4.25:1). Disable decorative motion under reduced motion. No dust or illustrated ships. Both are light-mode proposals. No files changed.

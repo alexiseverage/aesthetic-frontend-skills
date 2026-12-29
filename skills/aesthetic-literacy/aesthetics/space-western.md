@@ -12,17 +12,15 @@ subsets: []
 
 # Space Western
 
-Space Western is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+Space Western puts a traveler on a speculative frontier. At a waystation, ask who can get them moving again. In *Rebel Galaxy Outlaw* a green terminal sits between a workshop marked with crossed wrenches and a parked ship. Another still reports a docking charge and refueling.
 
 ## Scope
 
-Use when the product, interface, or visual artifact benefits from this exact machine/body/worldbuilding language. Avoid when a neighboring aesthetic would communicate the intent with fewer cultural or accessibility risks.
-
-Preserve the whole system across interface scale: the aesthetic should survive in a hero, a card, an icon set, and a form state without relying on one decorative cue. If the product only needs a lighter reference, borrow one or two tokens while naming the result as an influence rather than the full aesthetic.
+Use this reading for trips, encounters and repairs. A camp can carry a Western story without a shop. For a lighter reference, borrow a sign or a worn finish and call it an influence.
 
 ## 7-Dimension Profile
 
-**Palette**: desert tan, faded red, cream, gunmetal, dusty blue, display amber.
+**Palette**: desert tan, faded red, cream, gunmetal, dusty blue, display amber. The approach between buildings in *The Mandalorian* chapter 1 concept art survives a blue storm.
 
 **Type**: frontier signage, utilitarian sans, bounty-dossier labels.
 
@@ -30,7 +28,7 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 **Shape**: service droids, patched ships, holsters, cantina terminals.
 
-**Motion**: draw, drift, hover, dock, ambush, quick burst action.
+**Motion**: propose a brief drift or docking cue. Stills establish no timing.
 
 **Spatial**: cantinas, docks, dusty outposts, ship interiors, frontier towns.
 
@@ -40,18 +38,13 @@ You can simplify cues for readability. When adapting these cues for a neighborin
 
 ## Non-Negotiables
 
-**Non-negotiables**:
-
-- desert tan, faded red, cream, gunmetal, dusty blue, display amber.
-- worn leather, chipped paint, dust, cockpit clutter, hard-use metal.
-- service droids, patched ships, holsters, cantina terminals.
-- cantinas, docks, dusty outposts, ship interiors, frontier towns.
+**Non-negotiables**: frontier travel in an imagined world and an encounter or obstacle that gives the journey stakes. At a service stop, show what links the traveler, the place and the next leg.
 
 ## Connotation
 
-Space Western carries a specific robotics/speculative-technology connotation; use the source-backed cues above as a system rather than as isolated moodboard decoration.
+Space Western borrows the frontier journey from Westerns and sets it in science fiction. A single bounty notice can read as homage to genre fans. Repeating it on every task can wear thin and slip into parody.
 
-Because the entry is intended for practical frontend use, connotation should be calibrated to the audience and product domain rather than applied as costume. Favor legible homage, contemporary revival, or clearly bounded genre quotation over accidental parody.
+A remote stop can suggest mutual dependence. Show the work people do there. Remoteness alone says nothing about danger or who lives on the land.
 
 ## Related / Subsets
 
@@ -62,14 +55,17 @@ No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with cantinas, docks, dusty outposts, ship interiors or frontier towns. Add service droids, patched ships, holsters and cantina terminals. Layer desert tan, faded red, cream, gunmetal, dusty blue and display amber. Pair frontier signage, utilitarian sans and bounty-dossier labels with worn leather, chipped paint, dust, cockpit clutter and hard-use metal. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Proposed repair booking: set a yard sign above the mechanic’s stock and the distance to the next workshop. Can this crew fix the drive before the crossing? Keep the place, distance, service and booking action together as labels wrap. Repeat the destination and job in the confirmation. Keep navigation, forms, prices, errors and body copy on solid readable surfaces.
+
+Try the same colors in Cassette Futurism. Ron Cobb’s *Crew Data Stick* drawing shows matching loose and projecting pieces, suggesting removable media. A proposed job cartridge could change the readings under fixed casing legends beside a bank of keys. Hide the weathering. If the booking works just as well without knowing which yard can help, the frontier stop has become scenery.
 
 ## CSS Translation
 
 - Color roles: translate desert tan, faded red, cream, gunmetal, dusty blue and display amber into named background, surface, accent, and text tokens. Reserve palette variants for depth or emphasis.
 - Surface effects: use worn leather, chipped paint, dust, cockpit clutter, hard-use metal with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
-- Shape language: build cards, badges, dividers, icons, and frames from service droids, patched ships, holsters, cantina terminals rather than neutral rectangles alone.
-- Layout: organize pages around cantinas, docks, dusty outposts, ship interiors, frontier towns with enough whitespace and hierarchy for product tasks.
+- Shape language: use the angled edge of a loading ramp to join a departure to a destination.
+- Layout: leave an open stretch between places. Stack whole stops on phones and spell out distances even when the route line disappears.
+
 - Motion: use draw, drift, hover, dock, ambush, quick burst action as optional enhancement with `prefers-reduced-motion` fallbacks.
 
 ## Typography / Fonts
