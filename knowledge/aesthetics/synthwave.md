@@ -2,7 +2,8 @@
 slug: synthwave
 label: Synthwave / Retrowave
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: direct creator/album-art inspection and sampled actual promotional-trailer playback; earlier synthesis retained
 image_count: 30
 evidence_level: standard
@@ -12,47 +13,47 @@ aliases: ["retrowave"]
 
 # Synthwave / Retrowave
 
-## Source / Evidence Links
+## Current Synthesis — 2026-12-29
 
-- https://en.wikipedia.org/wiki/Synthwave
-- https://synthwavetv.com/what-is-synthwave/
-- https://shapes.inc/fandom/synthwave/visual-style
+Synthwave revisits 1980s arcade and film imagery. Its driving scenes set a sharply drawn car against a distant field of light. In the **Outrun** racing variant, follow the grid under the car on [Turbulence](#turbulence). The artist’s name ends in 1984. The release dates to 2012. On [Nocturnal](#nocturnal) (2017), David Legnon puts us inside the car. Through rain on the glass, city lights dissolve into colored discs. The grid disappears and the distance remains.
 
-The initial table is retained as research history. The dated audit below supersedes its universal dark-only, no-grain and required-grid prescriptions.
+The [November study](#direct-media-audit) also includes compact logos and daylight scenes. Signalnoise supplies 19 of 30 works. Only the three trailers provide playback evidence, all from driving games. [Neon Drive](#neon-drive) keeps the car in the foreground as lane lines spread toward the viewer in the November playback log. Neither cover tells us how fast to travel.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | hot pink, neon cyan, purple, midnight blue, black, and sunset orange over dark backgrounds. | chrome highlights and outrun-sun gradients. | pastel mall-softness that belongs more to vaporwave. |
-| Type | angular or condensed retro-futurist display faces, chrome titles, and cinematic all-caps treatments. | digital monospace support text and arcade-inflected labels. | soft rounded kawaii forms or documentary editorial type. |
-| Texture | glow, chrome, scanlines, lens flare, and glossy poster atmosphere. | grid haze and VHS-light degradation in moderation. | paper craft, gritty photocopy, or natural material textures. |
-| Shape | wireframe mountains, low suns, sports cars, grids, horizon roads, and sharp-edged geometric silhouettes. | robot/cyborg hero figures and sleek devices. | classical sculpture or abandoned-mall objects from vaporwave. |
-| Motion | driving momentum, horizon scroll, neon pulse, and trailer-like reveal cadence. | glide and zoom transitions. | still archival drift or slapdash collage motion. |
-| Spatial | poster-deep horizons, cinematic hero framing, and dark foreground-to-sunset depth. | layered HUD or title-card overlays. | sunlit resort layouts or dense event-flyer cram. |
-| Cultural markers | 1980s film/game nostalgia, outrun, retrowave music, sports-car fantasy, retrofuturist sunset iconography, and earnest cool. | arcade and anime sidecurrents. | ironic consumer-capital critique associated with vaporwave. |
+Reopened both full covers and the publisher texts on 2026-12-29. Dimensions follow the [original records](#individually-inspected-media-descriptions). The trailer observation comes from the November playback log. No new playback or soundtrack analysis.
 
-## Image Descriptions
+### Turbulence
 
-No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
+- **Work ID:** `sy-34`. Miami Nights 1984, *Turbulence*. Cover artist unconfirmed.
+- **Inspected view:** `turbulence-sleeve` · Still. [Full cover](https://f4.bcbits.com/img/a2758942870_10.jpg), 1024×1024.
+- **Inspected view:** `turbulence-release` · Source text. [Bandcamp credits, license and tags](https://miaminights1984.bandcamp.com/album/turbulence).
+- **Handling:** Release marked all rights reserved. Link only. No separate cover, crop or recording permission established.
 
-## Analysis
+### Nocturnal
 
-Synthwave is a revival aesthetic built from 1980s sonic and cinematic memory rather than a direct historical 1980s design movement. The accessible sources consistently frame it around retrofuturist nostalgia, outrun iconography, and a sincere rather than ironic attachment to neon action-poster cool.
+- **Work ID:** `sy-32`. The Midnight, *Nocturnal*. Artwork by David Legnon.
+- **Inspected view:** `nocturnal-sleeve` · Still. [Full cover](https://f4.bcbits.com/img/a3444055909_10.jpg), 1200×1200.
+- **Inspected view:** `nocturnal-release` · Source text. [Bandcamp credits and license](https://themidnight.bandcamp.com/album/nocturnal).
+- **Handling:** Release marked all rights reserved. Link only. No separate cover, crop or recording permission established.
 
-Representative visual evidence is horizon-driven: low sun, grid road, angular chrome type, and night-driving motion. The style depends on cinematic dark-mode energy; without depth, speed, and high-contrast neon, the result drifts into generic retro color grading.
+### Neon Drive
 
-Ethical and usage note: synthwave can be overgeneralized as 'all 80s neon.' Keep its revival status and its adjacency to music, game, and poster culture visible instead of treating it as a catch-all for any magenta/cyan palette.
+- **Work ID:** `sy-38`. Fraoula, *Neon Drive*. November credits also list Spiky Crumb.
+- **Inspected view:** `neon-description` · Source text. [Fraoula press kit](https://neondrivegame.com/presskit/), factsheet and features.
+- **Inspected view:** `neon-trailer` · Playable. [Steam trailer](https://store.steampowered.com/app/433910/), sy-38 in the [November log](#individually-inspected-media-descriptions). Browser playback at 1280×720 on 2026-11-12, 00:04–00:06, 00:14–00:16, 00:18–00:20 and 00:24–00:26.
+- **Handling:** Cite the developer and link only. No permission assumed for footage, extracted frames or soundtrack.
 
-## Connections
+### Claims
 
-- `vaporwave` — both are retro-digital, but synthwave is earnest, active, and cinematic where vaporwave is ironic, static, and consumer-archaeological.
-- `city-pop` — city-pop shares 1980s nostalgia but stays daylight, leisurely, and Japanese-leisure-specific.
-- `cyberpunk` — both can be neon, but cyberpunk adds grime, surveillance, and social coercion instead of sleek retro romance.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `releases` · Documented | `turbulence-release` dates the album to 8 March 2012 and lists outrun and synthwave tags. `nocturnal-release` credits Legnon and dates the release to 13 October 2017. | High for releases. Neither date establishes when a tag first appeared. |
+| `outside` · Observed | In `turbulence-sleeve` the road grid is visible through the car body. Pale scuffs interrupt the striped border. | High for the image. The cause of the wear is unknown. |
+| `inside` · Observed | In `nocturnal-sleeve` the steering wheel overlaps a bright cyan patch. Fine droplets remain distinct across the blurred lights. | High for layering. The image leaves production technique open. |
+| `travel` · Observed · Timed | In the November samples of `neon-trailer`, lane marks spread toward the viewer with the car in the foreground. | Moderate for the logged intervals. Edited footage leaves player input unknown. |
+| `game` · Documented | Fraoula lists the 2015 iOS and 2016 Steam releases and describes synchronizing obstacles to music in `neon-description`. | High for the developer’s account. No beat intervals measured. |
+| `depth` · Inferred | The grid in `turbulence-sleeve` and the change of focus in `nocturnal-sleeve` both place the eye on a journey. | Moderate for the driving strand. Compact lettering can work without a road. |
 
 ## Direct Media Audit
 
@@ -132,3 +133,51 @@ Keep the music/arcade/cinematic revival identity and affectionate reconstructed 
 Motion was sampled in the driving-game strand only. It supports directional travel, environmental parallax and a stable foreground, but does not establish musical beat timing, exact interface easing, or a requirement for constant motion. Original restrained, optional animation is a proposed translation. Further research could broaden non-English communities and softer/darker musical strands; the current target stops because successive sleeves and clips confirm the main system while documented variants resolve the initial absolutes.
 
 - 2026-11-12: Appended 40 individually inspected media versions, audited 30 unique artifacts (27 stills/3 videos), corrected late-era and universal motif/material claims, and retained the initial synthesis as history.
+
+## Research History
+
+The 2026-07-15 account follows. See the [dated correction](#research-updates) before using the frequency table.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Synthwave
+- https://synthwavetv.com/what-is-synthwave/
+- https://shapes.inc/fandom/synthwave/visual-style
+
+The initial table is retained as research history. The [November audit](#direct-media-audit) supersedes its universal dark-only, no-grain and required-grid prescriptions.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | hot pink, neon cyan, purple, midnight blue, black, and sunset orange over dark backgrounds. | chrome highlights and outrun-sun gradients. | pastel mall-softness that belongs more to vaporwave. |
+| Type | angular or condensed retro-futurist display faces, chrome titles, and cinematic all-caps treatments. | digital monospace support text and arcade-inflected labels. | soft rounded kawaii forms or documentary editorial type. |
+| Texture | glow, chrome, scanlines, lens flare, and glossy poster atmosphere. | grid haze and VHS-light degradation in moderation. | paper craft, gritty photocopy, or natural material textures. |
+| Shape | wireframe mountains, low suns, sports cars, grids, horizon roads, and sharp-edged geometric silhouettes. | robot/cyborg hero figures and sleek devices. | classical sculpture or abandoned-mall objects from vaporwave. |
+| Motion | driving momentum, horizon scroll, neon pulse, and trailer-like reveal cadence. | glide and zoom transitions. | still archival drift or slapdash collage motion. |
+| Spatial | poster-deep horizons, cinematic hero framing, and dark foreground-to-sunset depth. | layered HUD or title-card overlays. | sunlit resort layouts or dense event-flyer cram. |
+| Cultural markers | 1980s film/game nostalgia, outrun, retrowave music, sports-car fantasy, retrofuturist sunset iconography, and earnest cool. | arcade and anime sidecurrents. | ironic consumer-capital critique associated with vaporwave. |
+
+## Image Descriptions
+
+No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
+
+## Analysis
+
+Synthwave is a revival aesthetic built from 1980s sonic and cinematic memory rather than a direct historical 1980s design movement. The accessible sources consistently frame it around retrofuturist nostalgia, outrun iconography, and a sincere rather than ironic attachment to neon action-poster cool.
+
+Representative visual evidence is horizon-driven: low sun, grid road, angular chrome type, and night-driving motion. The style depends on cinematic dark-mode energy; without depth, speed, and high-contrast neon, the result drifts into generic retro color grading.
+
+Ethical and usage note: synthwave can be overgeneralized as 'all 80s neon.' Keep its revival status and its adjacency to music, game, and poster culture visible instead of treating it as a catch-all for any magenta/cyan palette.
+
+## Connections
+
+- `vaporwave` — both are retro-digital, but synthwave is earnest, active, and cinematic where vaporwave is ironic, static, and consumer-archaeological.
+- `city-pop` — city-pop shares 1980s nostalgia but stays daylight, leisurely, and Japanese-leisure-specific.
+- `cyberpunk` — both can be neon, but cyberpunk adds grime, surveillance, and social coercion instead of sleek retro romance.
+
+## Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). [July counted zero images](#image-descriptions), and the [November study](#direct-media-audit) supplies 27 still works and three sampled trailers without trait tallies. Keep the [revival reading](#analysis) but retire its dark-only recipe and the implication of a required grid. The [two sleeves](#turbulence) separate depicted depth from [sampled motion](#neon-drive).

@@ -2,7 +2,8 @@
 slug: frutiger-aero
 label: Frutiger Aero
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "2026-11-12 direct media audit; 33 qualifying unique artifacts; see audit below"
 image_count: 33
 evidence_level: standard
@@ -12,54 +13,53 @@ aliases: []
 
 # Frutiger Aero
 
-> Origin: A mid-2000s to early-2010s soft-tech style that combines glossy UI surfaces, nature imagery, luminous gradients, and optimistic “technology in harmony with nature” messaging. Provenance is unusually clear for a nostalgia-era internet label because the cited overview identifies both the period and the later naming/revival context.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+Light separates a crisp working surface from its surroundings. In the [World Environment Day calendar](#world-environment-day), yellow light pools behind paper and spills into the leaves. In [Songsmith](#songsmith), a green rim singles out one box on a blue-grey field. The second example gets the effect without a landscape. Both carry 2009 dates in the archive.
 
-- https://en.wikipedia.org/wiki/Frutiger_Aero
-- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
-- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+[CARI](#naming-the-period) places the design period around 2005–2013. Its history credits Sofi Xian and Froyo Tam with the later name and dates their public group to 2018. The [33 qualifying stills](#direct-media-audit--2026-11-12) come through that one archive. The [community site](#community-revival) shows how a revival can adapt the glossy panel to larger text. Its behavior cannot date a transition in period software.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | sky blue, aqua, leaf green, white glow, clean water/glass tones | citrus accents, rainbow light flares, chrome-white blends | flat grayscale severity with no atmosphere |
-| Type | clean humanist sans, light glossy labels, airy headers | rounded system sans, soft futurist UI text | gritty editorial serif systems as the main voice |
-| Texture | glossy surfaces, glass bubbles, dew/water motifs, shine bands, smooth gradients | translucent swooshes, lens flare, bokeh-like polish | rough distress, matte paper, anti-polish textures |
-| Shape | rounded tabs, orb icons, curved swooshes, leaf/wave motifs, soft-corner panels | bubbles, capsules, floating badges | sharp brutalist outlines or square-only systems |
-| Motion | gentle glow, float, sweep, water-like reveal, polished transitions | ambient movement, orb hover states | aggressive erratic motion contradicting the serene optimism |
-| Spatial | airy UI over bright environmental imagery, layered hero fields, product surfaces that feel clean and buoyant | dashboard cards over luminous backgrounds | dense dark enterprise compression with no wonder signal |
-| Cultural markers | nature-meets-technology optimism, Vista-era polish, eco-futurist stock imagery, glossy desktop/UI nostalgia | green-tech branding, air-and-water metaphors | any 2000s gloss lacking the nature harmony frame |
+On 2026-12-29, inspected three full image renditions of two designs, the community page and the following texts. The lowercase work IDs correspond to the [November labels](#full-media-observations). CARI’s dates identify indexed works. Exact capture dates remain unknown.
 
-## Image Descriptions
+### World Environment Day
 
-No dedicated image corpus was collected during this pass. The profile is grounded in a direct style overview plus accessibility references instead:
+- **Work ID:** `fa14`. FA14, Vanesa Gazze for Smashing Magazine per the November CARI credit, 2009.
+- **Inspected view:** `june-calendar` · Still. [Calendar wallpaper in CARI’s Are.na collection](https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiIzMjgwNTgxMC9vcmlnaW5hbF8yMmQ2YjNkMzMxODY3Yzc3NGE3YmJiZTI0MzNlNmNkNC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjE4MDAsImhlaWdodCI6MTgwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==), 1800×1125.
+- **Handling:** Link only. The picture bears Smashing Magazine and Aktua marks. Separate photography credits and permissions unconfirmed.
 
-1. [https://en.wikipedia.org/wiki/Frutiger_Aero] — strongest source in this pass; explicitly identifies the period, notes the later naming/revival context, and describes the style’s optimistic technology-in-harmony-with-nature imagery and skeuomorphic elements.
-2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline for copy over luminous gradients, nature imagery, and glow-heavy UI surfaces.
-3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — accessibility baseline for atmospheric sweep and float effects.
+### Songsmith
 
-## Analysis
+- **Work ID:** `fa01`. FA01, Microsoft Research, *Songsmith*, indexed 2009. Interface designer unknown.
+- **Inspected view:** `archive-song` · Still. [CARI’s main window](https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiIzMjk1MzE1Mi9vcmlnaW5hbF80YzI3NjhjZTI0MDAxNTA5YTNiYWU3N2I2NjgzMWQwOS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjE4MDAsImhlaWdodCI6MTgwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==), 1030×551.
+- **Inspected view:** `publisher-song` · Still. [Microsoft’s main window](https://www.microsoft.com/en-us/research/wp-content/uploads/2021/10/02.screenshot_mainui-1024x548.png), 1024×548. Same song and state.
+- **Inspected view:** `song-tools` · Source text. [Microsoft Research](https://www.microsoft.com/en-us/research/project/songsmith-2/), description beneath the main interface.
+- **Handling:** Credit Microsoft and link to both renditions only. Individual capture credits and reuse rights unknown.
 
-The Frutiger Aero summary is unusually useful because it already compresses both provenance and semantic content: mid-2000s/early-2010s prevalence, UI origins, later internet-aesthetic naming, and the core nature-plus-technology optimism. That makes frontend translation clearer than with many nostalgia labels. The style is not just “glossy”; it is glossy in a bright, ecological, reassuring register.
+### Naming the period
 
-Representative interface patterns are rounded desktop-era controls, watery hero backgrounds, orb-like icon containers, bright environmental stock-photo compositions, and polished surfaces that feel clean rather than metallic. The aesthetic is strongest in landing pages, splash screens, operating-system nostalgia, and optimistic tech-brand framing rather than in dense operational software.
+- **Work ID:** `cari-aero`. Consumer Aesthetics Research Institute (CARI).
+- **Inspected view:** `aero-entry` · Source text. [Description, timeline, attribution and rights notice](https://cari.institute/aesthetics/frutiger-aero).
+- **Inspected view:** `aero-history` · Source text. [Project history, 18 January 2018](https://cari.institute/history).
+- **Handling:** Cite the accounts. The archive requests original creator credit and discourages unauthorized redistribution. No rights to display, crop or reuse gallery images assumed.
 
-Accessibility constraints are obvious but manageable. Glow, water, and sky imagery can wash out text unless copy sits on stabilized surfaces or stronger contrast bands. Motion such as floating bubbles or sweeping light should remain atmospheric rather than communicative, and should defer to `prefers-reduced-motion`.
+### Community revival
 
-Anti-patterns for implementation: mistaking any glossy 2000s UI for Frutiger Aero, removing the nature-harmony frame and leaving only generic shine, or putting essential text directly over high-luminance photography. The cited source supports a narrower and more coherent reading than simple “Vista nostalgia.”
+- **Work ID:** `fa36`. FA36, Consumer Aesthetics Network. Contemporary comparison outside the period count.
+- **Inspected view:** `text-size` · Interactive. [Community home](https://frutigeraero.org/), fresh Chromium session at 1280×900. Compared initial M with L after clicking the text size control. Media requests blocked.
+- **Handling:** Link only. No permission assumed for interface, illustrations or audio.
 
-## Connections
+### Claims
 
-- `web-2-gloss` — shares rounded gloss, but Web 2.0 Gloss is badge/startup friendly while Frutiger Aero is softer, more environmental, and more eco-futurist.
-- `glassmorphism` — both can use transparency and atmosphere, but Glassmorphism is a contemporary card pattern while Frutiger Aero is a broader image-world with skeuomorphic optimism.
-- `organic-digital` — overlaps in humane-tech softness, though Organic Digital is more biomorphic and abstract where Frutiger Aero remains glossier and more environmental.
-
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from a direct style overview and accessibility references.
-
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `date` · Observed | In `june-calendar` the circled 5 and green arrow point from a tilted paper grid to a handwritten date. Light shows through holes down the paper’s left edge. | High for the arrangement. A depicted date supplies no evidence of a selectable control. |
+| `selection` · Observed | In `archive-song` and `publisher-song` a green halo encloses the first of six pale boxes. Color fills the sliders below, while the red traces repeat across the boxes. | High for placement. One repeated state cannot establish the effect of a click. |
+| `controls` · Documented | Microsoft describes the Happy and Jazzy sliders as adjustable in `song-tools`. | High for intended function. Response untested. |
+| `light` · Inferred | The light around the paper in `june-calendar` and around the first box in `archive-song` draws attention to a readable surface without filling it with scenery. | Moderate across these two media. Green alone cannot identify the style. |
+| `attribution` · Documented | `aero-entry` gives an approximate 2005–2013 period. Its summary credits one person. Its attribution and `aero-history` credit two, with Sofi Xian proposing *Frutiger Colorful* and Froyo Tam contributing *Aero* before the group opened. | Prefer the detailed project account. The public launch date leaves the exact date of their conversation open. |
+| `reflow` · Observed | In `text-size` the green highlight moves from M to L. The welcome paragraph takes five lines instead of four inside the dark translucent panel. | High for these settled states at one viewport. No historical motion measured. |
 
 ## Direct media audit — 2026-11-12
 
@@ -82,6 +82,8 @@ Collection stopped after 33 qualifying works, spanning utility UI, icons, produc
 
 
 ### Full-media observations
+
+See the [FA01 clarification](#research-updates) on the placement of color.
 
 **FA01 — Microsoft Songsmith Main UI (2009)**
 
@@ -234,3 +236,57 @@ Vista Aero project; creator unspecified on welcome panel. [Provenance](https://w
 **FA38 — Contemporary interactive parallax** — boundary comparison, excluded from count
 
 Creator unspecified on inspected page. [Provenance](https://frutigeraero.pages.dev/); [inspected media](https://frutigeraero.pages.dev/). Accessed 2026-11-12; 1280 × 900. Directly observed: At initial scroll position, sky and white clouds fill the scene. Scrolling 1800 pixels reveals a crisp reflective city and saturated grass while layers shift at different rates. Browser reports randomized cloud drift around 54–70 seconds and butterfly flutter around 5–10 seconds on this visit; these are declared contemporary CSS durations, not timed historical footage. Rights/handling: Copyright retained by respective creators; no source images shipped..
+
+## Research History
+
+The 2026-07-15 account follows. See the [dated correction](#research-updates) before using the frequency table.
+
+> Origin: A mid-2000s to early-2010s soft-tech style that combines glossy UI surfaces, nature imagery, luminous gradients, and optimistic “technology in harmony with nature” messaging. Provenance is unusually clear for a nostalgia-era internet label because the cited overview identifies both the period and the later naming/revival context.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Frutiger_Aero
+- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | sky blue, aqua, leaf green, white glow, clean water/glass tones | citrus accents, rainbow light flares, chrome-white blends | flat grayscale severity with no atmosphere |
+| Type | clean humanist sans, light glossy labels, airy headers | rounded system sans, soft futurist UI text | gritty editorial serif systems as the main voice |
+| Texture | glossy surfaces, glass bubbles, dew/water motifs, shine bands, smooth gradients | translucent swooshes, lens flare, bokeh-like polish | rough distress, matte paper, anti-polish textures |
+| Shape | rounded tabs, orb icons, curved swooshes, leaf/wave motifs, soft-corner panels | bubbles, capsules, floating badges | sharp brutalist outlines or square-only systems |
+| Motion | gentle glow, float, sweep, water-like reveal, polished transitions | ambient movement, orb hover states | aggressive erratic motion contradicting the serene optimism |
+| Spatial | airy UI over bright environmental imagery, layered hero fields, product surfaces that feel clean and buoyant | dashboard cards over luminous backgrounds | dense dark enterprise compression with no wonder signal |
+| Cultural markers | nature-meets-technology optimism, Vista-era polish, eco-futurist stock imagery, glossy desktop/UI nostalgia | green-tech branding, air-and-water metaphors | any 2000s gloss lacking the nature harmony frame |
+
+## Image Descriptions
+
+No dedicated image corpus was collected during this pass. The profile is grounded in a direct style overview plus accessibility references instead:
+
+1. [https://en.wikipedia.org/wiki/Frutiger_Aero] — strongest source in this pass; explicitly identifies the period, notes the later naming/revival context, and describes the style’s optimistic technology-in-harmony-with-nature imagery and skeuomorphic elements.
+2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline for copy over luminous gradients, nature imagery, and glow-heavy UI surfaces.
+3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — accessibility baseline for atmospheric sweep and float effects.
+
+## Analysis
+
+The Frutiger Aero summary is unusually useful because it already compresses both provenance and semantic content: mid-2000s/early-2010s prevalence, UI origins, later internet-aesthetic naming, and the core nature-plus-technology optimism. That makes frontend translation clearer than with many nostalgia labels. The style is not just “glossy”; it is glossy in a bright, ecological, reassuring register.
+
+Representative interface patterns are rounded desktop-era controls, watery hero backgrounds, orb-like icon containers, bright environmental stock-photo compositions, and polished surfaces that feel clean rather than metallic. The aesthetic is strongest in landing pages, splash screens, operating-system nostalgia, and optimistic tech-brand framing rather than in dense operational software.
+
+Accessibility constraints are obvious but manageable. Glow, water, and sky imagery can wash out text unless copy sits on stabilized surfaces or stronger contrast bands. Motion such as floating bubbles or sweeping light should remain atmospheric rather than communicative, and should defer to `prefers-reduced-motion`.
+
+Anti-patterns for implementation: mistaking any glossy 2000s UI for Frutiger Aero, removing the nature-harmony frame and leaving only generic shine, or putting essential text directly over high-luminance photography. The cited source supports a narrower and more coherent reading than simple “Vista nostalgia.”
+
+## Connections
+
+- `web-2-gloss` — shares rounded gloss, but Web 2.0 Gloss is badge/startup friendly while Frutiger Aero is softer, more environmental, and more eco-futurist.
+- `glassmorphism` — both can use transparency and atmosphere, but Glassmorphism is a contemporary card pattern while Frutiger Aero is a broader image-world with skeuomorphic optimism.
+- `organic-digital` — overlaps in humane-tech softness, though Organic Digital is more biomorphic and abstract where Frutiger Aero remains glossier and more environmental.
+
+## Research Updates
+
+- 2026-07-15 — Initial limited research profile created from a direct style overview and accessibility references.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). The [original account](#image-descriptions) gives no inspected denominator and the [November audit](#direct-media-audit--2026-11-12) supplies no trait tallies. Qualify [July’s nature requirement](#analysis) and the [FA01 timeline description](#full-media-observations). [Songsmith](#songsmith) puts much of its color in the sliders beneath the pale song boxes. Its archive and publisher views count once. Keep the suggested sphere drift in [November’s motion notes](#synthesis-and-confidence) separate from the [revival states](#community-revival).

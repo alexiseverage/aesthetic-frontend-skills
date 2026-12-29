@@ -2,7 +2,8 @@
 slug: glitch
 label: Glitch / Datamosh
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: direct creator media, artist statements and museum context; prior text synthesis retained
 image_count: 30
 evidence_level: standard
@@ -12,55 +13,54 @@ aliases: []
 
 # Glitch / Datamosh
 
-> Origin: A digital-error aesthetic that treats signal corruption, compression artifacts, channel misalignment, and broken transmission as expressive material. Provenance is strongest for glitch art as a media-art practice; web/UI translation should therefore stay careful about when “error” is atmosphere and when it becomes real usability harm.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+Glitch makes a medium visible by interrupting the image it carries. In [Daniel Temkin’s pale pink print](#glitchometry-20), straight paths trail into fine colored streaks. He processed image channels as sound. In [Rosa Menkman’s format study](#a-vernacular-of-file-formats), the face resolves at a distance. Up close the eye meets rows of black and white marks. Neither work needs a failing display.
 
-- https://en.wikipedia.org/wiki/Glitch_art
-- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
-- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+The Whitney describes [Nam June Paik’s altered television](#magnet-tv) in 1965, an electronic precedent that leaves the later name open. The [November sample](#direct-media-audit) covers only three artists. Temkin supplies 16 of 30 works and Phillip Stearns supplies all three GIFs. In his [Superfluidity](#superfluidity), water and patterned grey exchange places. A still hides that reversal. The GIF also leaves open whether any corruption depends on adjacent compressed video frames, the narrower question for datamoshing. Chrome, a generative animation, remains outside the count because movement alone cannot establish corruption.
 
-The initial text-only table is retained as history. Its percentage headings were not measured corpus statistics; the dated direct-media correction supersedes universal black/neon/terminal/digital-only prescriptions.
+## Work and Claim Record (v1)
 
-## Dimension Synthesis
+Reopened two complete stills, one native GIF and the following sources on 2026-12-29. IDs follow the [November records](#individually-inspected-descriptions). The GIF was decoded frame by frame, without testing browser rendering. The museum record adds context only.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | RGB channel splits, black base fields, neon cyan/magenta/red interference, scanline whites | acid green, terminal amber, compression rainbow blocks | calm corporate neutrals with no error signal |
-| Type | monospace, offset duplicate text, broken headline treatments, OCR-like techno labels | condensed cyber grotesks, status overlays, debug numerals | soft friendly humanist copy as the main voice |
-| Texture | scanlines, pixel breakup, JPEG blockiness, static noise, tearing, corrupted stripes | VHS residue, CRT flicker, buffer fragments | clean vector polish with only nominal “glitch” naming |
-| Shape | fractured bars, misregistered layers, sharp panels, broken masks | diagonal slices, scan overlays, warped boxes | plush rounded surfaces with no signal-distortion logic |
-| Motion | jitter, flicker, frame skips, channel offsets, abrupt cut/reset cycles | loading interference, scan sweeps, sync-loss loops | continuous seizure-risk flashing or mission-critical instability |
-| Spatial | overlays, interruption bands, fragmented hero zones, “transmission” framing | error cards, media-player corruption layers | dense core workflows where decorative corruption obscures action |
-| Cultural markers | digital failure aesthetic, corrupted media, datamosh/video error culture, anti-clean techno anxiety | cyber-noir overlays, ARG/transmission motifs | any cyber UI that never visually breaks |
+### Glitchometry 20
 
-## Image Descriptions
+- **Work ID:** `gl-01`. Daniel Temkin, *Glitchometry #20*, digital C-print on Duratrans, 2012.
+- **Inspected view:** `pink-paths` · Still. [Full composition](https://danieltemkin.com/Content/Glitchometry/glitchometry_20.jpg), 2000×1460.
+- **Inspected view:** `channel-method` · Source text. [Temkin, project introduction and first caption](https://danieltemkin.com/Glitchometry/).
+- **Handling:** Link to Temkin only. Separate photographic credit and reproduction terms unconfirmed.
 
-No dedicated image corpus was collected during this pass. The profile is grounded in a direct movement summary and accessibility references instead:
+### A Vernacular of File Formats
 
-1. [https://en.wikipedia.org/wiki/Glitch_art] — strongest source in this pass; explicitly defines glitch art as an aesthetic practice based on digital or analog errors and corrupted data/electronics.
-2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline because glitch overlays and noisy contrast fields can obscure readability.
-3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — accessibility baseline because flicker, jitter, and interruption loops are native to the style.
+- **Work ID:** `gl-32`. Rosa Menkman, project begun in 2010.
+- **Inspected view:** `bascii` · Still. [Full monochrome image](https://freight.cargo.site/t/original/i/bec3a3d0dbeea8e6f874ca6053eff2dedc31903ed645053bc6838ce1fe412f9f/Bascii.png), 2560×1440.
+- **Inspected view:** `format-method` · Source text. [Menkman’s account of repeating an error](https://beyondresolution.info/A-Vernacular-of-File-Formats).
+- **Handling:** Cite Menkman and link only. Reproduction terms for this particular image remain unknown.
 
-## Analysis
+### Superfluidity
 
-The key grounded claim here is straightforward: glitch is not just “cyber.” Wikipedia frames glitch art around the aesthetic use of digital or analog errors, especially corruption and malfunction. That supports a frontend translation built from signal failure motifs — channel offset, breakup, tearing, scan interference, and abrupt sync loss — rather than from generic neon futurism.
+- **Work ID:** `gl-30`. Phillip Stearns, *Year of the Glitch*, 359 of 366, 24 December 2012.
+- **Inspected view:** `superfluidity-cycle` · Playable. [Native GIF](https://64.media.tumblr.com/1bc08f01d02f4c8d4d7fe64ba30fa1b4/tumblr_mfc97xB6Lm1r9uwqao1_500.gif), 500×280. FFmpeg decoded all six frames in sequence from 0 to 180 ms. ffprobe reported timestamps and frame durations.
+- **Inspected view:** `day-359` · Source text. [Stearns’s project byline, caption and post date](https://yearoftheglitch.tumblr.com/post/38712577055).
+- **Handling:** Link to Stearns only. No permission established to republish the animation or individual frames.
 
-Representative interface patterns are title-card distortion, media-player corruption overlays, transmission-themed hero sections, short interruption animations, and error-state styling for art/entertainment contexts. The style is strongest when deployed locally and intentionally, framing a mood of instability or mediated transmission rather than contaminating the entire product surface.
+### Magnet TV
 
-Accessibility constraints are severe. Readability drops quickly once text is duplicated, split, or masked by static. Motion constraints matter even more: flicker and jitter can become actively harmful if used at high frequency. Decorative glitch motion should be minimal, optional, and never used as the sole carrier of state.
+- **Work ID:** `whitney-6139`. Nam June Paik, *Magnet TV*.
+- **Inspected view:** `magnet-account` · Source text. [Whitney Museum of American Art, object description](https://whitney.org/collection/works/6139).
+- **Handling:** Cite the museum only. No image reuse assumed.
 
-Anti-patterns for implementation: placing essential copy under scan noise, using constant flicker, calling any RGB shadow a glitch aesthetic, and confusing “broken” mood with permission to break user tasks. The cited evidence supports an art practice of error aesthetics, not a license for unusable UI.
+### Claims
 
-## Connections
-
-- `8-bit-pixel` — both are digital-native, but 8-Bit Pixel values clarity within limitation while Glitch foregrounds corruption and failure.
-- `techno-noir` — can overlap in mood and signal anxiety, though Techno-Noir is cinematic and world-building oriented where Glitch is medium-failure oriented.
-- `myspace-chaos` — both may look unruly online, but MySpace Chaos is folk customization clutter while Glitch is deliberate error aesthetics.
-
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from a direct movement summary and accessibility references.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `interference` · Documented | The Whitney describes a magnet distorting a television picture in `magnet-account`, dated 1965. | High for the object date. No claim of direct influence. |
+| `processes` · Documented | In `channel-method` Temkin describes treating color channels in an audio editor. Menkman compares related errors across encodings in `format-method`. Stearns identifies a databent DV source in `day-359`. | High for artist accounts. These descriptions alone cannot reconstruct exact transformations. |
+| `print` · Observed | In `pink-paths` the orange line bends at right angles above cyan and magenta streaks. The pale ground shows through them. | High for alignment. Ink and light output unmeasured. |
+| `portrait` · Observed | The black eyes in `bascii` interrupt the regular pattern of short marks. The cheeks have a stepped outline. | High for the pattern. The PNG alone cannot identify the underlying character encoding. |
+| `exchange` · Observed · Timed | In `superfluidity-cycle` the first frame fills with blue ripples. Pale strips on grey in frame two become grey strips over ripples in frame three. The sixth is grey throughout. | High for the decoded order of this one work. |
+| `duration` · Measured · Timed | Six consecutive 30 ms frame durations in `superfluidity-cycle` sum to 180 ms. | High for file timing. Browser cadence and usable interaction timing remain separate questions. |
+| `reading` · Inferred | The disruptions in `pink-paths`, `bascii` and `superfluidity-cycle` expose different ways of handling a signal while leaving enough order to recognize what changed. | Moderate for this comparison. A color offset alone cannot identify a codec or establish datamoshing. |
 
 ## Direct Media Audit
 
@@ -80,6 +80,8 @@ All 35 records were individually viewed at useful original resolution or actual 
 - [Whitney's Magnet TV record](https://whitney.org/collection/works/6139) documents Paik's 1965 altered electronic television. It is contextual precursor evidence, not an additional inspected artifact and not proof that the later glitch-art community used today's term in 1965. The old 2008 start date was too narrow for this lineage.
 
 ### Current synthesis / claim map
+
+Read the motion row and gl-30 with the [full-cycle correction](#research-updates).
 
 | Dimension | Observed support and exceptions | Confidence / limits |
 |---|---|---|
@@ -136,3 +138,59 @@ Keep the relationship between an ordered source and its interruption. Allow ligh
 A useful contemporary translation can let a visitor compare a clear original study with controlled procedural slices or cells, step through variations and preserve an exact edition. Such effects must be labeled as a visual process when they do not actually corrupt a file or manipulate codec motion vectors. Do not claim CSS/SVG displacement is genuine datamoshing. Proposed timing should be slower and optional for a usable workshop; observed sub-second GIF loops are historical evidence, not production timing targets. Keep semantic instructions, focus, selection and downloads stable outside the image effect.
 
 - 2026-11-12: Added 35 direct-media records, audited 30 unique qualifying artifacts, retained four excluded versions and one generative boundary, corrected black/neon/terminal and digital-only absolutes, broadened electronic precursor context and separated actual file timings from proposed interaction values.
+
+## Research History
+
+The 2026-07-15 account follows. See the [dated correction](#research-updates) before using the frequency table.
+
+> Origin: A digital-error aesthetic that treats signal corruption, compression artifacts, channel misalignment, and broken transmission as expressive material. Provenance is strongest for glitch art as a media-art practice; web/UI translation should therefore stay careful about when “error” is atmosphere and when it becomes real usability harm.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Glitch_art
+- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+
+The initial text-only table is retained as history. Its percentage headings were not measured corpus statistics; the dated direct-media correction supersedes universal black/neon/terminal/digital-only prescriptions.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | RGB channel splits, black base fields, neon cyan/magenta/red interference, scanline whites | acid green, terminal amber, compression rainbow blocks | calm corporate neutrals with no error signal |
+| Type | monospace, offset duplicate text, broken headline treatments, OCR-like techno labels | condensed cyber grotesks, status overlays, debug numerals | soft friendly humanist copy as the main voice |
+| Texture | scanlines, pixel breakup, JPEG blockiness, static noise, tearing, corrupted stripes | VHS residue, CRT flicker, buffer fragments | clean vector polish with only nominal “glitch” naming |
+| Shape | fractured bars, misregistered layers, sharp panels, broken masks | diagonal slices, scan overlays, warped boxes | plush rounded surfaces with no signal-distortion logic |
+| Motion | jitter, flicker, frame skips, channel offsets, abrupt cut/reset cycles | loading interference, scan sweeps, sync-loss loops | continuous seizure-risk flashing or mission-critical instability |
+| Spatial | overlays, interruption bands, fragmented hero zones, “transmission” framing | error cards, media-player corruption layers | dense core workflows where decorative corruption obscures action |
+| Cultural markers | digital failure aesthetic, corrupted media, datamosh/video error culture, anti-clean techno anxiety | cyber-noir overlays, ARG/transmission motifs | any cyber UI that never visually breaks |
+
+## Image Descriptions
+
+No dedicated image corpus was collected during this pass. The profile is grounded in a direct movement summary and accessibility references instead:
+
+1. [https://en.wikipedia.org/wiki/Glitch_art] — strongest source in this pass; explicitly defines glitch art as an aesthetic practice based on digital or analog errors and corrupted data/electronics.
+2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline because glitch overlays and noisy contrast fields can obscure readability.
+3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — accessibility baseline because flicker, jitter, and interruption loops are native to the style.
+
+## Analysis
+
+The key grounded claim here is straightforward: glitch is not just “cyber.” Wikipedia frames glitch art around the aesthetic use of digital or analog errors, especially corruption and malfunction. That supports a frontend translation built from signal failure motifs — channel offset, breakup, tearing, scan interference, and abrupt sync loss — rather than from generic neon futurism.
+
+Representative interface patterns are title-card distortion, media-player corruption overlays, transmission-themed hero sections, short interruption animations, and error-state styling for art/entertainment contexts. The style is strongest when deployed locally and intentionally, framing a mood of instability or mediated transmission rather than contaminating the entire product surface.
+
+Accessibility constraints are severe. Readability drops quickly once text is duplicated, split, or masked by static. Motion constraints matter even more: flicker and jitter can become actively harmful if used at high frequency. Decorative glitch motion should be minimal, optional, and never used as the sole carrier of state.
+
+Anti-patterns for implementation: placing essential copy under scan noise, using constant flicker, calling any RGB shadow a glitch aesthetic, and confusing “broken” mood with permission to break user tasks. The cited evidence supports an art practice of error aesthetics, not a license for unusable UI.
+
+## Connections
+
+- `8-bit-pixel` — both are digital-native, but 8-Bit Pixel values clarity within limitation while Glitch foregrounds corruption and failure.
+- `techno-noir` — can overlap in mood and signal anxiety, though Techno-Noir is cinematic and world-building oriented where Glitch is medium-failure oriented.
+- `myspace-chaos` — both may look unruly online, but MySpace Chaos is folk customization clutter while Glitch is deliberate error aesthetics.
+
+## Research Updates
+
+- 2026-07-15 — Initial limited research profile created from a direct movement summary and accessibility references.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). [July](#image-descriptions) had no inspected sample and the [November audit](#direct-media-audit) counted 27 still works and three animations without trait tallies. Retain the electronic precursor and the distinction between [databending and datamoshing](#dated-analysis--application-handoff). Amend [gl-30](#individually-inspected-descriptions) and the [motion row](#current-synthesis--claim-map). Sparse fragments describe only part of [Superfluidity](#superfluidity). Blue ripples fill almost the whole frame twice.
