@@ -25,7 +25,7 @@ Run this from your project and select all three skills for your agent. Apply and
 
 <table>
   <tr>
-    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=prescription-label-clarity"><img src="screenshots/readme/prescription-label-clarity.webp" alt="A bold drug name and dosage block beside an amber bottle" width="480" height="210" /><br /><strong>Prescription Label Clarity</strong></a></td>
+    <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=prescription-label-clarity"><img src="screenshots/readme/prescription-label-clarity.webp" alt="A white Paperleaf training label on amber shows the recipient, instructions and yellow warning beside dose and refill controls." width="480" height="210" /><br /><strong>Prescription Label Clarity</strong></a></td>
     <td width="50%"><a href="https://aesthetic-design.art/showcase?aesthetic=polish-poster-school"><img src="screenshots/readme/polish-poster-school.webp" alt="An eye-shaped flower on an ochre theatre poster with irregular black lettering" width="480" height="210" /><br /><strong>Polish Poster School</strong></a></td>
   </tr>
   <tr>
