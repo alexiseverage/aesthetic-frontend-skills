@@ -1,0 +1,32 @@
+## Minicomputer Switch Consoles
+
+**Mode — Contemporary revival.** The storage lesson teaches discrete transfers between input, address and memory. A switch console makes each transfer observable.
+
+### Component handoff
+
+Within 310px, stack **Address**, **Memory data** and **Switch input**. Give each row a permanent label and four-digit octal readout above twelve aligned bit positions, numbered 11–0. Use four triplets of 22px columns with 6px gaps between groups, occupying 282px.
+
+Include recessed circular lamps, raised rectangular paddles, alternating triplet colors and printed bit legends. Avoid decorative blinking and patch cables. Place commands beneath the single input bank.
+
+### Keyboard walkthrough
+
+Tab into the bank. Arrow keys move focus, Space toggles a bit. Tab to commands and press Enter. Shift+Tab returns toward the bank.
+
+| Action | Input | Address | Memory data |
+|---|---|---|---|
+| Start | 0000 | — | — |
+| Toggle bits 3, 2, 0 | 0015 | — | — |
+| Load Address | 0015 | 0015 | — |
+| Clear Input | 0000 | 0015 | — |
+| Toggle bits 11, 5, 4, 1 | 4062 | 0015 | — |
+| Deposit | 4062 | 0015 | — |
+| Clear Input | 0000 | 0015 | — |
+| Examine | 0000 | 0015 | 4062 |
+
+Keep focus visibly distinct from bit state. Announce completed transfers without animation.
+
+### Signal lesson
+
+**Analog Computer Patchboards** fit editable signal routing. Connect fixed Source OUT and Integrator IN sockets with a traceable cord. Show routing text and a separate monitor below.
+
+Both layouts, keyboard mappings, retained address and examine-only readback are proposed teaching conventions, not historical hardware claims.

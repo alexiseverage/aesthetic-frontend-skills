@@ -1,0 +1,5 @@
+Use aesthetic-application for a component handoff. Read only the project-local .agents/skills Apply skill, its output contract and the two named Literacy entries. No edits, other files, external sources or implementation. The fictional addition is independent of existing pages.
+
+An exhibition guide has a 360px handheld activity. Choose Minicomputer Switch Consoles or Analog Computer Patchboards. A visitor starts with twelve switches down and uses them to store octal 1200 at octal 0200. They then flip the lowest bit and check the saved word at that location without writing again. A separate exhibit lets visitors reroute a signal from one input socket to another.
+
+Walk through the first activity by keyboard including what the visitor sees at each step on the handheld. Explain which direction suits each exhibit and what is your proposal versus historic evidence. Limit to 230 words, no token set.

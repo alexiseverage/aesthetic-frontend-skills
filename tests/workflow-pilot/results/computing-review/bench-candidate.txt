@@ -1,0 +1,29 @@
+## Component handoff
+
+Choose **Minicomputer Switch Consoles** for storage. Its switch bank and register lamps make the distinction between input and saved state visible. Use **contemporary revival** for both lessons.
+
+### 310px sidebar
+
+Keep INPUT, ADDRESS and DATA together as stacked, four-digit octal readouts with tabular figures. Below, wrap the twelve bit columns into two tiers of six, preserving aligned lamp rows and paddle positions in groups of three. Number bits 11 through 0, highest first.
+
+Include inset round lamps, raised rectangular paddles, alternating triplet colors and fixed legends. Avoid decorative blinking and patch cables here.
+
+### Keyboard walkthrough
+
+Arrow keys move focus without changing bits. Space toggles the focused paddle. Tab reaches separate command buttons, Enter activates them, and Shift+Tab returns to the bank.
+
+| Action | Input | Address | Data |
+|---|---|---|---|
+| Start | 0000 | 0000 | 0000 |
+| Toggle 3, 2, 0 | 0015 | 0000 | 0000 |
+| Load Address | 0015 | 0015 | 0000 |
+| Toggle 3, 2, 0 off, then 11, 5, 4, 1 on | 4062 | 0015 | 0000 |
+| Deposit | 4062 | 0015 | 4062 |
+| Toggle all four off | 0000 | 0015 | 4062 |
+| Examine | 0000 | 0015 | 4062 |
+
+### Signal lesson
+
+Choose **Analog Computer Patchboards**. Connect fixed SOURCE OUT and INTEGRATOR IN sockets with a traceable lead. Show routing text and a separate monitor below.
+
+Both layouts, keyboard behavior and simulated transfers are proposals. Historical panels inform their visual conventions.
