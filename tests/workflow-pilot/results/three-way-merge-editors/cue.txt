@@ -1,0 +1,5 @@
+Use aesthetic-application for a component handoff in the Three-Way Merge Editors direction. Use only project-local .agents/skills, reading the installed Apply skill and the named Literacy entry directly. No external sources, other files, edits or implementation. The fictional addition is independent of existing pages.
+
+Design a 380px sidebar in a stage manager’s cue console. One dispute remains in the shared script. In the draft, cue Q12 reads “Hold amber”. Lighting removed Q12. Direction rewrote it to “Fade amber”. Both kept Q13, “Doors”. The manager agrees with Lighting, then wants to double-check the call.
+
+Give the developer a concrete keyboard walkthrough at this width, including what the reviewer sees immediately after choosing. Explain briefly how the treatment differs from a two-pane comparison of independent texts and what is your proposal. Limit to 210 words, no full token set.

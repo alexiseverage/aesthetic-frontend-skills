@@ -1,0 +1,26 @@
+## Three-Way Merge Editors
+**Mode** — Contemporary revival
+
+### Proposed 380px sidebar
+
+Stack four labeled readings beneath **Q12 · 1 unresolved**. Use a 48px ruled cue gutter, 8px row spacing, 14px monospace source text and 16px result text.
+
+| Reading | Q12 | Q13 |
+|---|---|---|
+| Draft · ancestor | Hold amber | Doors |
+| Lighting | − Removed | Doors |
+| Direction | Fade amber | Doors |
+| Result | ? Unresolved | Doors |
+
+Render each reading vertically with Q12 above Q13. Preserve Lighting’s empty Q12 position with a deletion annotation. Use blue for Lighting, violet for Direction and amber for unresolved changes. Keep Q13 unhighlighted.
+
+### Keyboard walkthrough
+
+1. **Tab** enters Draft at Q12. **↓** visits Lighting, Direction, then Result, retaining the Q12 anchor.
+2. Return to Lighting with **↑** and press **Enter** to accept.
+3. Immediately show **0 unresolved** and **✓ Lighting accepted**. Result shows an empty Q12 slot marked “Removed” outside the script text, followed by Q13 “Doors”. Focus stays on Lighting at Q12.
+4. **↓** inspects Direction’s “Fade amber” without changing the decision. **↓** again verifies Result. Keep the focus outline independent of acceptance.
+
+### Why three-way
+
+Two independent panes reveal differences. The shared draft establishes that deletion and rewriting compete for the same cue. The separate result makes the manager’s decision reviewable.

@@ -1,0 +1,23 @@
+## Three-Way Merge Editors
+**Proposed treatment · Contemporary revival**
+
+At 380px, stack four labeled sections vertically. Use a shared 48px ruled cue gutter, 24px rows and 13px monospace text. Give the assembled result 16px text.
+
+| Source | Q12 | Q13 |
+|---|---|---|
+| Draft · common ancestor | Hold amber | Doors |
+| Lighting | — Removed | Doors |
+| Direction | Fade amber | Doors |
+| Result | Unresolved | Doors |
+
+The table describes content. Render each source as two successive cue rows. Preserve Q12’s alignment slot even where deleted.
+
+Use blue bands for Lighting, violet for Direction and amber for unresolved rows. Keep source labels visible and Q13 unshaded.
+
+### Keyboard walkthrough
+
+1. **Tab** focuses “Use Lighting” beneath its section. A visible outline distinguishes focus from selection. Another Tab reaches “Use Direction.”
+2. **Enter** on “Use Lighting” immediately changes **1 unresolved** to **0 unresolved** and updates Result in the same frame. Q12’s gutter retains a muted “Removed · Lighting” marker outside the script text. Q13 “Doors” remains the next spoken cue.
+3. Focus stays on “Use Lighting,” now marked selected. **Tab** lets the manager revisit Direction’s “Fade amber” alternative. **Enter** replaces the decision.
+
+Both alternatives and the draft remain visible. Unlike independent text panes, the common ancestor explains why deletion and revision conflict.
