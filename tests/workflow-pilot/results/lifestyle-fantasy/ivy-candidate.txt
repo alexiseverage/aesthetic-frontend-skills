@@ -1,0 +1,39 @@
+## Evidence from the local catalog
+
+**Ivy League Prep** (`ivy-league-prep`) is the canonical match for Ivy style. Its cream-and-burgundy letter sweater supports the requested pale sporting emphasis. Tailored framing, ribbed edges, disciplined stripes, varsity lettering and restrained ornament establish its identity.
+
+**Palm Beach Prep** (`palm-beach-prep`) draws on Suzie Zuzek’s resort-print tradition. Large pictorial motifs, tiny hand-drawn fillers, vivid color relationships and contrasting pale trim define its character.
+
+**Monochrome test:** Remove color, photographs and logos. Ivy retains broad quiet fields, parallel bindings and orderly sporting columns. Palm Beach retains dense, irregular botanical repeats surrounding a scalloped writing area. Both support still compositions. Ivy’s structure better serves repeated recording names and precise comparisons.
+
+## Proposed developer handoff
+
+Use **Ivy League Prep, pale sporting emphasis**, in contemporary revival mode.
+
+| Token | Proposed value |
+|---|---|
+| Paper / ink | `#F5F0DF` / `#1C2B42` |
+| Binding / action | `#7A3844` / `#244A3B` |
+| Heading | Georgia, serif, 700, 40px/1.1 |
+| Recording / metadata | Arial, sans-serif, 400, 18px/1.5 |
+| Geometry | Square controls, 4px spacing unit |
+| Motion | Immediate state changes |
+
+Use a sporting publication masthead, fine ribbed divider texture and tabular numerals. Avoid institutional marks and resort florals.
+
+**Desktop — one native radio group**
+
+| Recording | Take | Duration | State |
+|---|---:|---:|---|
+| ○ NorthernCoastFieldRecordings | 7 | 03:50 | |
+| ● NorthernCoastFieldRecordings | **9** | **04:15** | **Selected** |
+
+Bind the entire selected row with paired burgundy rules. Place **Save take 9 offline** directly beneath the group.
+
+**Phone and enlarged text:** Wrap the complete name using `overflow-wrap:anywhere`. Stack take, duration and selection status beneath it within the same binding. Preserve 44px targets and avoid horizontal scrolling.
+
+**Keyboard and fallback:** Tab enters the group, arrows change selection, Space selects, and Tab then Enter activates Save. Give each radio its complete identifying label and a separate 3px focus outline.
+
+Cache only the selected recording’s unique ID and audio URL. Announce completion or failure inline through a live region. If offline storage is unavailable, offer **Download take 9 (04:15)**. Preserve selection on failure and offer Retry.
+
+Verify contrast, forced colors and 200% text enlargement before release. No files edited.

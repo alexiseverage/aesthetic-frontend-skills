@@ -1,0 +1,41 @@
+## Evidence from the local catalog
+
+**Ivy style** resolves to **Ivy League Prep** (`ivy-league-prep`). Its cream-and-burgundy letter sweater supports the requested pale sporting emphasis. Tailored framing, disciplined stripes, tactile knit surfaces and concentrated collegiate lettering are defining relationships.
+
+**Palm Beach Prep** (`palm-beach-prep`) draws on resort textiles. Vivid color, irregular hand-drawn motifs, fine hatchwork and dense pictorial repeats surround quietly trimmed surfaces. Looping lettering occasionally enters the pattern. Both traditions support still compositions.
+
+**Monochrome test:** Remove color, photographs and logos. Ivy retains broad quiet fields, parallel bands, aligned columns and sparse block lettering. Palm Beach retains tumbling botanical shapes, intricate gap-fill and contrasting trim. Ivy’s orderly hierarchy better supports comparing nearly identical recordings.
+
+## Proposed developer handoff
+
+Use **Ivy League Prep, pale sporting emphasis**, in contemporary revival mode for the web listening index.
+
+| Token | Proposed value |
+|---|---|
+| Ground / surface | `#EFE9D8` / `#F5F0DF` |
+| Ink / muted | `#1C2B42` / `#4E5960` |
+| Action / stripe / accent | `#244A3B` / `#7A3844` / `#B29354` |
+| Masthead | Georgia, serif · 700 · 40px/1.15 |
+| Labels and controls | Arial, sans-serif · 400–700 · 16px/1.5 |
+| Spacing / radii | 4/8/12/18/26/36px · 0/3/8px |
+
+Use natural casing, normal tracking, tabular durations, ribbed masthead edges and double repp-stripe dividers. Keep reading surfaces flat and opaque. Avoid resort prints and institutional insignia.
+
+### Selection and offline saving
+
+Render one native radio group with fully clickable rows.
+
+```text
+○ NorthernCoastFieldRecordings   Take 7  03:50
+◉ NorthernCoastFieldRecordings   Take 9  04:15  Selected
+
+[ Save take 9 offline ]
+```
+
+Give the selected row a double border and explicit status. On phones or at 200% text size, wrap the complete title using `overflow-wrap:anywhere`, keeping take, duration and selection together beneath it. Maintain 44px targets.
+
+Tab enters the group, arrows change selection, Space selects, and Enter or Space activates the save button. Provide a separate 3px focus outline.
+
+Save by immutable take ID. Confirm **Take 9 saved offline** only after successful storage. Leave take 7 untouched. Announce failures inline, preserve selection and offer Retry or a direct take-9 download when offline storage is unavailable.
+
+**Flags:** Use immediate state changes, including reduced motion. Verify focus and contrast in monochrome. Dark mode remains unspecified. No files edited or runtime checks performed.

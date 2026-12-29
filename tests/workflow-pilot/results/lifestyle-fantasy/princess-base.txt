@@ -1,0 +1,43 @@
+## Evidence from the installed catalog
+
+**Fairytale princess aesthetic** resolves to **Princesscore** (`princesscore`). Saturated red is documented in the entry’s garment examples, alongside ivory, blush and blue. Its defining construction combines ceremonial hierarchy, a fitted center, expanded gathered edges and ribbon or jewel relief.
+
+**Mermaidcore** (`mermaidcore`) draws on marine adornment, radial shell ribs, spirals, nacre and clustered beadwork. Its palette extends beyond aqua.
+
+**Monochrome test:** Remove color, photographs and logos. Princesscore should resemble a tied invitation with generous gathered borders. Mermaidcore should resemble a ribbed shell enclosing a luminous inset. Pearls alone cannot distinguish them. Neither entry establishes historical fonts or animation timings.
+
+## Proposed developer handoff
+
+Use **Princesscore with saturated red emphasis**, in contemporary revival mode, for the fantasy listening index.
+
+| Token | Proposed value |
+|---|---|
+| Background / reading surface | `#F7E6E9` / `#FFF8ED` |
+| Text / muted | `#512F42` / `#77596A` |
+| Primary / secondary / accent | `#BF1230` / `#EBC7CE` / `#9C7739` |
+| Heading | Georgia, serif, italic 400, 2.75rem/1.15 |
+| Labels / controls | system-ui, sans-serif, 600, 1rem/1.5 |
+| Radii / spacing | 8/22/48px · 4/8/12/18/26/40px |
+
+Use natural casing and normal tracking. Frame an opaque central list with red folded ribbons, embossed gathers and scalloped dividers. Avoid shell ribs and decorative script controls.
+
+### Selection and offline behavior
+
+Render a native radio group with persistent, complete labels.
+
+- ○ NorthernCoastFieldRecordings — Take 7 · 03:50
+- ◉ **NorthernCoastFieldRecordings — Take 9 · 04:15 — Selected**
+
+**Save take 9 offline**
+
+Desktop aligns durations in a separate column. On phones and at 200% text size, wrap names anywhere and stack metadata beneath each name. Preserve the checked radio, double border, selection text and 44px targets.
+
+Tab enters the group, arrows change selection, Space selects, and Enter activates the focused save button. Use a distinct 3px focus outline.
+
+Cache only the selected recording’s unique ID and audio URL. Announce verified success inline. On failure, retain selection and offer retry or a direct take-specific download.
+
+### Flags
+
+White on red achieves 6.28:1. Gold on cream reaches 3.89:1, below AA for ordinary text. Disable optional 140ms ease-out fades under reduced motion. Preserve native controls without decoration. Dark mode remains unspecified.
+
+No files edited.

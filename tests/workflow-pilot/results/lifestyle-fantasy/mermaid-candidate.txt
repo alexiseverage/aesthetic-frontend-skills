@@ -1,0 +1,39 @@
+# Fantasy listening index — developer handoff
+
+**Direction:** Mermaidcore (`mermaidcore`), ivory and gold emphasis. Contemporary revival, inferred from the fantasy listening brief.
+
+## Evidence from the local catalog
+
+The project index resolves “Mermaid aesthetic” to Mermaidcore. Both directions support ivory, pearls and elaborate surfaces. Their construction distinguishes them even in monochrome, without photographs or logos.
+
+| Mermaidcore | Princesscore |
+|---|---|
+| Radial shell ribs rise from a common base. | Gathered edges expand around a fitted center. |
+| Concentric nacre, spirals and metallic relief suggest underwater adornment. | Satin folds, tied ribbons and layered borders suggest courtly ceremony. |
+| Ornament shapes the object itself. | Ornament frames a central presentation. |
+
+Neither entry establishes universal typography or measured animation timing.
+
+## Proposed implementation
+
+**Visual system.** Use ivory `#FFF9EF` reading surfaces, warm gold `#B58A42` ribs, deep ink `#163C4B` text and actions, and white action labels. Use Georgia, serif italic 40px/1.15 headings and system-ui, sans-serif 18px/1.5 controls. Space elements on a 4px grid.
+
+**Recording selector.** Give each native radio option a ribbed fan silhouette above an opaque, flat label base. Arrange both options side by side on desktop.
+
+```text
+○ NorthernCoastFieldRecordings
+  Take 7 · 03:50
+
+◉ NorthernCoastFieldRecordings
+  Take 9 · 04:15 · Selected
+
+[ Save take 9 offline ]
+```
+
+Repeat the selected take and duration in a curved nacre tray. Use a double ink outline and filled pearl alongside “Selected.” Avoid ribbon framing and glitter over labels.
+
+**Phone and large type.** Stack options, shorten ribs and wrap the full title using `overflow-wrap:anywhere`. Keep take, duration and selection together beneath it. Preserve 44px minimum targets at 200% text enlargement.
+
+**Keyboard and fallback.** Tab into the radio group, use arrows to select, then Tab and Enter or Space to save. Show a distinct 3px focus outline. Cache only take 9’s unique asset ID. Announce confirmed success or inline failure with Retry. If offline storage is unavailable, offer a take-specific download.
+
+**Flags.** Gold is decorative. Preserve native controls without styling, remove optional 140ms highlights under reduced motion, and verify contrast and reflow before release. Dark mode remains unspecified.
