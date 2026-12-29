@@ -2,18 +2,11 @@
 
 import re
 
-from synthesis_reader import read_corrected_study
-
-
-def read_digital(slug):
-    lead, record, updates = read_corrected_study(slug, "2026-07-15", "dimension-synthesis")
-    opening = lead.split("\n## ", 2)[1]
-    assert opening.startswith("Current Synthesis")
-    return opening.partition("\n")[2], record, updates
+from synthesis_reader import read_current_synthesis
 
 
 def test_outrun_emphasis_keeps_the_rainy_cover_separate_from_game_playback():
-    lead, record, updates = read_digital("synthwave")
+    lead, record, updates = read_current_synthesis("synthwave")
     assert "Outrun" in lead and "2012" in lead and "2017" in lead
     assert "rain" in lead and "grid" in lead and "three trailers" in lead
     assert "sy-34" in record and "a2758942870" in record
@@ -23,7 +16,7 @@ def test_outrun_emphasis_keeps_the_rainy_cover_separate_from_game_playback():
 
 
 def test_glitch_process_distinguishes_the_print_format_and_decoded_loop():
-    lead, record, updates = read_digital("glitch")
+    lead, record, updates = read_current_synthesis("glitch")
     assert "Temkin" in lead and "Menkman" in lead and "Stearns" in lead
     assert "1965" in lead and "three GIFs" in lead and "Chrome" in lead
     assert "gl-01" in record and "glitchometry_20.jpg" in record
@@ -34,7 +27,7 @@ def test_glitch_process_distinguishes_the_print_format_and_decoded_loop():
 
 
 def test_calculator_keys_transfer_the_layout_but_only_a_live_task_shows_response():
-    lead, record, updates = read_digital("skeuomorphism")
+    lead, record, updates = read_current_synthesis("skeuomorphism")
     assert "Panther" in lead and "Workbench" in lead and "Designcember" in lead
     assert re.search(r"\b33\b", lead)
     assert "2 + 2" in lead
@@ -45,7 +38,7 @@ def test_calculator_keys_transfer_the_layout_but_only_a_live_task_shows_response
 
 
 def test_aero_calendar_and_utility_predate_the_name_and_live_revival():
-    lead, record, updates = read_digital("frutiger-aero")
+    lead, record, updates = read_current_synthesis("frutiger-aero")
     assert "Songsmith" in lead and "calendar" in lead
     assert re.search(r"\b33\b", lead)
     assert "2009" in lead and "2018" in lead and "revival" in lead

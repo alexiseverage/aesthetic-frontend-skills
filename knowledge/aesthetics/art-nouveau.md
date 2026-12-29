@@ -2,7 +2,8 @@
 slug: art-nouveau
 label: Art Nouveau
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: V&A, Art Institute of Chicago and Cleveland Museum of Art; 30 directly inspected still artifacts
 image_count: 30
 evidence_level: standard
@@ -12,50 +13,46 @@ aliases: ["Jugendstil", "Stile Liberty", "Modernisme", "Modern Style"]
 
 # Art Nouveau
 
-> Origin: An international decorative-arts movement popular from roughly 1890 to 1910 that drew heavily on natural forms, sinuous line, asymmetry, and total-design ambition across architecture, interiors, graphics, furniture, jewelry, and applied arts. This pass is grounded in text sources only, so the UI translation below should be read as conservative synthesis rather than as a full corpus-backed style map.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+On [Toulouse-Lautrec’s poster](#cabaret-poster), Bruant’s black cloak supplies the background for his name. In [Majorelle’s cabinet](#cabinet), the sweeping frame around a boat scene narrows to meet the shelf. In each case the ornamental line also makes room for something. [Hoffmann’s silver basket](#fruit-basket) does it with a rectangle, leaving air around a curved bowl.
 
-- https://en.wikipedia.org/wiki/Art_Nouveau
-- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+The V&A traces the term to Belgian writing in the 1880s and describes its wider circulation through Paris. Its collection supplies 20 of the [30 works](#full-image-observations), with four from Chicago and six from Cleveland. These objects leave Iberian *Modernisme*, Italian *Stile Liberty* and complete interiors poorly represented.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | leaf green, cream, warm neutrals, peacock blue, floral pinks, bronze, and stained-glass jewel tones | moss, amber, lilac, muted gold, and celadon accents | monochrome corporate neutrality or stark chrome luxury without organic warmth |
-| Type | flowing decorative display lettering, integrated ornamental titling, and calligraphic or sinuous line logic | readable serif or humanist sans support text beneath expressive headings | rigid geometric display type with no organic rhythm |
-| Texture | stained glass, enamel, carved wood, hammered metal, ceramics, floral linework, and print-ornament tactility | illustrated vines, relief patterns, and softly aged paper or plaster cues | hard industrial polish or grunge distress as the dominant material signal |
-| Shape | whiplash curves, vines, tendrils, lilies, peacock forms, arches, and asymmetrical botanical silhouettes | oval frames, fluid borders, and total-design motifs spanning components | stepped zigzags, strict grids, or hard-edged monumental symmetry |
-| Motion | curling reveal, vine-like sweep, drifting bloom, and gentle unfolding transitions | flowing line animation, stained-glass light changes, and asymmetrical wipes | snap-heavy mechanical motion or frenetic decorative loops |
-| Spatial | immersive total-design environments, layered ornamental framing, asymmetrical balance, and continuous decorative flow across surfaces | poster or panel compositions where ornament links sections together | dry modular grids with no organic connective tissue |
-| Cultural markers | Belle Époque design culture, plant and flower inspiration, Paris Métro entrances, poster art, jewelry, and Gesamtkunstwerk ambition | regional variants such as Jugendstil and Secession-era adaptations | generic “vintage floral” styling with no line-based structural logic |
+### Cabaret poster
 
-## Image Descriptions
+- **Work ID:** `an01`. AN01, Henri de Toulouse-Lautrec, *Aristide Bruant dans son Cabaret*, France, 1893. V&A E.226-1921.
+- **Inspected view:** `bruant-name` · Still. [Complete poster](https://vanda-production-assets.s3.amazonaws.com/2017/07/10/11/15/27/b5f01dca-a958-45a0-b6a5-dcbc14c396c7/E226-1921-touolouse-lautrec.jpg), 1280×1776 fitted to screen, reopened 2026-12-29.
+- **Handling:** Poster image © Victoria and Albert Museum, London. Study link only.
 
-No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+### Cabinet
 
-1. [https://en.wikipedia.org/wiki/Art_Nouveau] — identifies the movement's 1890–1910 range, natural inspiration, whiplash lines, asymmetry, modern materials, and ambition to unify fine and applied arts.
-2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for ornamental line or bloom motion so decorative effects remain optional.
+- **Work ID:** `an02`. AN02, Louis Majorelle, France, about 1900. V&A 1999:1 to 4-1900.
+- **Inspected view:** `majorelle-shelf` · Still. [Whole cabinet and two details](https://vanda-production-assets.s3.amazonaws.com/2017/09/13/09/42/38/e06316fa-0e83-4ca2-b95e-05d1c4a36132/1999-1-to-4-1900.jpg), 1280×600 composite, reopened 2026-12-29. One work.
+- **Handling:** Composite © Victoria and Albert Museum, London. Study link only.
 
-## Analysis
+### Fruit basket
 
-Wikipedia's overview supports the central distinction this repository needs to preserve: Art Nouveau is not just floral decoration but a total-design approach built from natural forms, dynamic asymmetry, and sinuous line. The source explicitly ties the style to plant and flower inspiration, whiplash curves, movement, and the breakdown of boundaries between architecture, interiors, graphics, furniture, jewelry, and other applied arts. Those features justify a frontend translation where line and ornament connect the whole composition rather than acting as isolated stickers on an otherwise generic interface.
+- **Work ID:** `an07`. AN07, Josef Hoffmann, made by Wiener Werkstätte, Austria, 1904. V&A M.40-1972. The same basket appears as [vs-10](vienna-secession.md#silver-basket).
+- **Inspected view:** `basket-frame` · Still. [Full three-quarter view](https://vanda-production-assets.s3.amazonaws.com/2017/07/10/11/43/55/659e8ce2-62a7-440e-a21b-f706ad3af077/M40-1972-Fruit-bowl.jpg), 1280×1873 fitted to screen, reopened 2026-12-29.
+- **Handling:** Basket photograph © Victoria and Albert Museum, London. Study link only.
 
-In interface work, the style is strongest when used as a connective ornamental system: curved dividers, botanical border logic, stained-glass-like color accents, integrated heading frames, and section transitions that feel fluid rather than gridded. It can support editorial, cultural, hospitality, cosmetics, event, and storytelling surfaces where atmosphere matters. It usually breaks down when dense workflow tools or data-heavy screens force everything into rigid neutral modules.
+### Names and attributions
 
-Because the evidence here is text-only, the profile should remain cautious about regional subvariants or about overcommitting to any one palette. The cited source clearly supports organic line, asymmetry, and modern-material ornamental ambition; it does not justify flattening the movement into generic floral wallpaper. Motion, if used at all, should feel graceful and optional rather than mechanically repetitive.
+- **Work ID:** `vam-international`. V&A, 2025.
+- **Inspected view:** `regional-captions` · Source text. [Art Nouveau – an international style](https://www.vam.ac.uk/articles/art-nouveau-an-international-style), France, Belgium and Germany and Austria-Hungary sections, reopened 2026-12-29.
+- **Handling:** Link only. The three captioned illustrations above stay with their November records.
 
-## Connections
+### Claims
 
-- `art-deco` — a direct contrast case: both are decorative modern movements, but Art Nouveau is curvilinear, botanical, and asymmetrical where Art Deco is geometric, stepped, and axially polished.
-- `vienna-secession` — shares reformist decorative ambition and links to fin-de-siècle modernism, but usually reads flatter, more geometric, and more proto-modern than Art Nouveau's flowing naturalism.
-- `beaux-arts` — may overlap in ornamental richness, yet Beaux-Arts is classical and academic where Art Nouveau pushes organic line and integrated applied-art modernity.
-
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so downstream implementation should preserve caution around palette and regional specificity while keeping botanical line, asymmetry, and total-design logic as the core signals.
-
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `lettering` · Observed | In `bruant-name` the pale surname widens under the first name. Its last letter touches the edge of the cloak. | High for placement. The image cannot date the folds in the sheet. |
+| `openings` · Observed | The dark wood frame in `majorelle-shelf` forks above the open shelf. In `basket-frame` a tall rectangular handle encloses two shorter loops above the rim. | High for contours. The photographs leave assembly methods open. |
+| `regional-use` · Documented | `regional-captions` identifies the Belgian journal *L’Art Moderne*, associates the name’s French popularity with Bing’s gallery and describes the 1900 Paris exposition. The museum includes Hoffmann’s silverwork under Austrian Art Nouveau. | Strong for the museum’s interpretation. This leaves local names and institutional differences intact. |
+| `contour` · Inferred | Compare how `bruant-name`, `majorelle-shelf` and `basket-frame` use the outline of a figure or object as a frame. | Moderate across print, wood and silver. A rule requiring floral curls would lose the basket. |
 
 ## Direct media audit — 2026-11-12
 
@@ -223,3 +220,52 @@ René Lalique (French, 1860–1945). [Provenance](https://clevelandart.org/art/2
 **AN30 — Silk with Art Nouveau Design (1900)**
 
 Georges de Feure (French, 1868–1943). [Provenance](https://clevelandart.org/art/1946.409); [inspected media](https://openaccess-cdn.clevelandart.org/1946.409/1946.409_web.jpg). Accessed 2026-11-12; 1263 × 605. Directly observed: The silk uses restrained cream-on-taupe mirrored blossoms and flowing stems, with alternating vertical motifs. Quiet low-contrast material and repetition are valid variants beside vivid glass or poster color. Rights/handling: CC0; analytical reference only.
+
+## Research History
+
+The 2026-07-15 text study follows. Read the [correction](#research-updates) before using its table.
+
+> Origin: An international decorative-arts movement popular from roughly 1890 to 1910 that drew heavily on natural forms, sinuous line, asymmetry, and total-design ambition across architecture, interiors, graphics, furniture, jewelry, and applied arts. This pass is grounded in text sources only, so the UI translation below should be read as conservative synthesis rather than as a full corpus-backed style map.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Art_Nouveau
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | leaf green, cream, warm neutrals, peacock blue, floral pinks, bronze, and stained-glass jewel tones | moss, amber, lilac, muted gold, and celadon accents | monochrome corporate neutrality or stark chrome luxury without organic warmth |
+| Type | flowing decorative display lettering, integrated ornamental titling, and calligraphic or sinuous line logic | readable serif or humanist sans support text beneath expressive headings | rigid geometric display type with no organic rhythm |
+| Texture | stained glass, enamel, carved wood, hammered metal, ceramics, floral linework, and print-ornament tactility | illustrated vines, relief patterns, and softly aged paper or plaster cues | hard industrial polish or grunge distress as the dominant material signal |
+| Shape | whiplash curves, vines, tendrils, lilies, peacock forms, arches, and asymmetrical botanical silhouettes | oval frames, fluid borders, and total-design motifs spanning components | stepped zigzags, strict grids, or hard-edged monumental symmetry |
+| Motion | curling reveal, vine-like sweep, drifting bloom, and gentle unfolding transitions | flowing line animation, stained-glass light changes, and asymmetrical wipes | snap-heavy mechanical motion or frenetic decorative loops |
+| Spatial | immersive total-design environments, layered ornamental framing, asymmetrical balance, and continuous decorative flow across surfaces | poster or panel compositions where ornament links sections together | dry modular grids with no organic connective tissue |
+| Cultural markers | Belle Époque design culture, plant and flower inspiration, Paris Métro entrances, poster art, jewelry, and Gesamtkunstwerk ambition | regional variants such as Jugendstil and Secession-era adaptations | generic “vintage floral” styling with no line-based structural logic |
+
+## Image Descriptions
+
+No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+
+1. [https://en.wikipedia.org/wiki/Art_Nouveau] — identifies the movement's 1890–1910 range, natural inspiration, whiplash lines, asymmetry, modern materials, and ambition to unify fine and applied arts.
+2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for ornamental line or bloom motion so decorative effects remain optional.
+
+## Analysis
+
+Wikipedia's overview supports the central distinction this repository needs to preserve: Art Nouveau is not just floral decoration but a total-design approach built from natural forms, dynamic asymmetry, and sinuous line. The source explicitly ties the style to plant and flower inspiration, whiplash curves, movement, and the breakdown of boundaries between architecture, interiors, graphics, furniture, jewelry, and other applied arts. Those features justify a frontend translation where line and ornament connect the whole composition rather than acting as isolated stickers on an otherwise generic interface.
+
+In interface work, the style is strongest when used as a connective ornamental system: curved dividers, botanical border logic, stained-glass-like color accents, integrated heading frames, and section transitions that feel fluid rather than gridded. It can support editorial, cultural, hospitality, cosmetics, event, and storytelling surfaces where atmosphere matters. It usually breaks down when dense workflow tools or data-heavy screens force everything into rigid neutral modules.
+
+Because the evidence here is text-only, the profile should remain cautious about regional subvariants or about overcommitting to any one palette. The cited source clearly supports organic line, asymmetry, and modern-material ornamental ambition; it does not justify flattening the movement into generic floral wallpaper. Motion, if used at all, should feel graceful and optional rather than mechanically repetitive.
+
+## Connections
+
+- `art-deco` — a direct contrast case: both are decorative modern movements, but Art Nouveau is curvilinear, botanical, and asymmetrical where Art Deco is geometric, stepped, and axially polished.
+- `vienna-secession` — shares reformist decorative ambition and links to fin-de-siècle modernism, but usually reads flatter, more geometric, and more proto-modern than Art Nouveau's flowing naturalism.
+- `beaux-arts` — may overlap in ornamental richness, yet Beaux-Arts is classical and academic where Art Nouveau pushes organic line and integrated applied-art modernity.
+
+## Research Updates
+
+- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so downstream implementation should preserve caution around palette and regional specificity while keeping botanical line, asymmetry, and total-design logic as the core signals.
+- 2026-12-29: The [July table](#dimension-synthesis) had zero inspected works and no trait counts. Withdraw the percentages. The [November study](#full-image-observations) grouped 30 works without measuring those rates. Rechecked AN01, AN02 and AN07 for the relationship between contour and frame.

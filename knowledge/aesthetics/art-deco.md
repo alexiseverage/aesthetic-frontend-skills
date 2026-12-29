@@ -2,7 +2,8 @@
 slug: art-deco
 label: Art Deco
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "2026-11-12 direct media audit; 30 qualifying unique artifacts; see audit below"
 image_count: 30
 evidence_level: standard
@@ -12,50 +13,41 @@ aliases: ["le style moderne", "Jazz Moderne", "Style Moderne"]
 
 # Art Deco
 
-> Origin: A historical design movement that emerged in Paris before World War I, took public form around the 1925 Exposition internationale des arts décoratifs et industriels modernes, and spread internationally through architecture, interiors, graphics, transport, fashion, and product design. This pass is grounded in text sources only, so the frontend translation below should be treated as conservative synthesis rather than a corpus-backed visual canon.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+Follow the V formed by two leaves on [Atelier Martine’s dress fabric](#dress-fabric). It sets the flowers in diagonal rows even as the ground changes from blue to pink. In [Paul Frankl’s Skyscraper Cabinet](#skyscraper-cabinet), the pale outline of each shelf repeats at a different height. The geometry that orders the surface of a dress can also give a piece of furniture its silhouette.
 
-- https://en.wikipedia.org/wiki/Art_Deco
-- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+Both works predate the name. The V&A places *Style Moderne* at the Paris exhibition of 1925 and dates *Art Deco* as a label to the 1960s. The [30-work study](#full-media-observations) draws on three museums in Britain and the US. Their European and American holdings give a stronger comparison of materials than of regional traditions or whole buildings.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | black, ivory, chrome, gold, lacquer-dark neutrals, and jewel-tone accents | silver, jade, emerald, sapphire, ruby, coral, and marble-like contrast surfaces | muddy rustic palettes or washed-out neutral minimalism |
-| Type | geometric display capitals, condensed headings, stepped or inline lettering, and strong vertical rhythm | disciplined support sans or serif text beneath decorative display moments | casual handwritten styles or generic corporate sans with no period signal |
-| Texture | polished metal, lacquer, glass, marble, enamel, mirror, and premium print-finish cues | stone, inlay, bevel, foil glint, and controlled grain | distressed craft texture, raw paper roughness, or shabby domestic tactility |
-| Shape | chevrons, sunbursts, zigzags, stepped pyramids, fan forms, sharp frames, and axial symmetry | stylized machine-age curves, stacked panels, decorative border bands | loose botanical curves or soft blob geometry as the primary signal |
-| Motion | stately reveal, light sweep, marquee rhythm, and ceremonial sequencing | spotlight ascent, fan-open transitions, and controlled geometric wipes | bouncy cartoon motion or chaotic ornamental animation |
-| Spatial | monumental symmetry, vertical hierarchy, centered framing, and poster-like composition | card stacks, lobby-scale hero compositions, and disciplined decorative scaffolds | flat utilitarian layouts with no sense of glamour, axis, or spectacle |
-| Cultural markers | 1925 Paris exposition lineage, Jazz Age glamour, skyscraper ornament, luxury travel, cinema, and machine-age optimism | ocean liners, cocktail culture, stylized Egyptian references, and civic-commercial polish | generic “vintage luxury” moodboards with no clear Deco geometry |
+### Dress fabric
 
-## Image Descriptions
+- **Work ID:** `ad01`. AD01, Atelier Martine, France, 1919. V&A T.539-1919.
+- **Inspected view:** `martine-swatches` · Still. [All three colorways](https://vanda-production-assets.s3.amazonaws.com/2017/02/17/13/40/37/9453a7dd-b238-4706-a0cb-56e6a086e3db/2006AL1420-ART-DECO-fabric.jpg), 1280×1938 fitted to screen, reopened 2026-12-29. One design.
+- **Handling:** Image 2006AL1420 © Victoria and Albert Museum, London. Link only for study.
 
-No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+### Skyscraper Cabinet
 
-1. [https://en.wikipedia.org/wiki/Art_Deco] — identifies the movement's Paris origin, 1920s–early-1930s flowering, geometric basis, luxury/glamour associations, expensive and modern materials, and later Streamline Moderne relation.
-2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for ceremonial lighting, sweep, and reveal effects so decorative motion remains optional.
+- **Work ID:** `ad22`. AD22, Paul Theodore Frankl, New York, about 1927. Art Institute of Chicago 1998.567.
+- **Inspected view:** `frankl-shelves` · Still. [Full cabinet from the front right](https://www.artic.edu/iiif/2/7faa3158-22a5-58f0-facb-8ed2b23f28fa/full/1686,/0/default.jpg), 843×1125, reopened 2026-12-29.
+- **Inspected view:** `frankl-history` · Source text. [Museum record](https://api.artic.edu/api/v1/artworks/151371), medium and description, read 2026-12-29.
+- **Handling:** Art Institute of Chicago, image flagged outside the public domain. Link only to image and record.
 
-## Analysis
+### Naming and textile attribution
 
-Wikipedia's overview is enough to anchor the movement's core claims conservatively: Art Deco is geometric, polished, luxurious, and tied to machine-age confidence rather than to handmade nostalgia or purely functional modernism. The article explicitly links the movement to bold geometric forms, glamour, exoticized ornament sources, and premium as well as modern materials such as chrome plating, stainless steel, and plastic. Those details support a frontend interpretation built around symmetry, hard ornament, metallic or lacquered surfaces, and ceremonial hierarchy rather than around generic black-and-gold branding.
+- **Work ID:** `vam-deco`. V&A, 2024.
+- **Inspected view:** `deco-introduction` · Source text. [An introduction to Art Deco](https://www.vam.ac.uk/articles/an-introduction-to-art-deco), opening, dress caption and Paris exhibition, reopened 2026-12-29.
+- **Handling:** Link only. The dress illustration is AD01.
 
-For web and app work, the clearest translation is to keep a modern functional core while using Deco as a presentation scaffold: sunburst or stepped hero framing, high-contrast panels, geometric dividers, premium material accents, and carefully rationed display typography. The movement reads strongest when one clear axis or ornamental frame organizes the page. Sprinkling unrelated zigzags or gold lines across otherwise generic UI produces pastiche rather than Deco structure.
+### Claims
 
-Because this pass did not gather a visual corpus, regional specificity and sub-style claims should stay conservative. The cited source is enough to justify geometry, polish, symmetry, and glamour as load-bearing traits; it is not enough to treat every luxury-modern surface as canonically Art Deco. Motion should remain slow and optional, especially when using light sweeps, reveal sequences, or marquee effects.
-
-## Connections
-
-- `streamline-moderne` — a later sleeker descendant that keeps machine-age optimism but smooths Deco's stepped angularity into aerodynamic curves.
-- `art-nouveau` — a useful contrast case: Art Nouveau centers whiplash curves and botanical flow, while Art Deco hardens ornament into geometry, polish, and axial glamour.
-- `swiss-international` — the opposite pole in many interface contexts: Swiss style reduces ornament in favor of clarity, while Deco treats hierarchy and ceremony as part of the message.
-
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so frontend implementation should treat this as a conservative provenance backfill rather than a fully corpus-backed canonical model.
-
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `leaves` · Observed | In `martine-swatches` the big yellow flowers turn blue in the middle strip. The paired leaves and diagonal runs of short strokes keep their places. | High for the repeat. Colors are visual estimates. |
+| `steps` · Observed | In `frankl-shelves` a tall middle stack rises above unequal side stacks. Light edges separate dark openings. | High for the visible face. The outline works without bilateral symmetry. |
+| `materials` · Documented | `frankl-history` gives wood and paint and relates the design to Frankl’s book storage experiments. `deco-introduction` connects the flowers to Art Nouveau and distinguishes exhibition and naming dates. | Strong for these museum accounts. The 1925 experiment predates this cabinet. |
+| `order` · Inferred | In `martine-swatches` and `frankl-shelves` a small repeated shape sets the direction of the larger composition. | Moderate across these two uses. Neither requires a metallic palette. |
 
 ## Direct media audit — 2026-11-12
 
@@ -254,3 +246,52 @@ Ionia, Michigan. [Provenance](https://www.artic.edu/artworks/157925); [inspected
 Designed by Jacques-Émile Ruhlmann
 French, 1879-1933
 Paris, France. [Provenance](https://www.artic.edu/artworks/148412); [inspected media](https://www.artic.edu/iiif/2/17f91711-3142-998c-d11d-b33ba9b05e03/full/1686,/0/default.jpg). Accessed 2026-11-12; 843 × 1075. Directly observed: Ruhlmann's corner cabinet places a high-contrast stylized flower-vase inlay within figured wood, framed by dotted edging and a fluted top band. An axial botanical motif can be Deco rather than Nouveau whiplash. Rights/handling: Rights retained by original creator/institution; link-only analytical viewing, no reuse grant asserted.
+
+## Research History
+
+The 2026-07-15 text study follows. Read the [correction](#research-updates) before using its table.
+
+> Origin: A historical design movement that emerged in Paris before World War I, took public form around the 1925 Exposition internationale des arts décoratifs et industriels modernes, and spread internationally through architecture, interiors, graphics, transport, fashion, and product design. This pass is grounded in text sources only, so the frontend translation below should be treated as conservative synthesis rather than a corpus-backed visual canon.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Art_Deco
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | black, ivory, chrome, gold, lacquer-dark neutrals, and jewel-tone accents | silver, jade, emerald, sapphire, ruby, coral, and marble-like contrast surfaces | muddy rustic palettes or washed-out neutral minimalism |
+| Type | geometric display capitals, condensed headings, stepped or inline lettering, and strong vertical rhythm | disciplined support sans or serif text beneath decorative display moments | casual handwritten styles or generic corporate sans with no period signal |
+| Texture | polished metal, lacquer, glass, marble, enamel, mirror, and premium print-finish cues | stone, inlay, bevel, foil glint, and controlled grain | distressed craft texture, raw paper roughness, or shabby domestic tactility |
+| Shape | chevrons, sunbursts, zigzags, stepped pyramids, fan forms, sharp frames, and axial symmetry | stylized machine-age curves, stacked panels, decorative border bands | loose botanical curves or soft blob geometry as the primary signal |
+| Motion | stately reveal, light sweep, marquee rhythm, and ceremonial sequencing | spotlight ascent, fan-open transitions, and controlled geometric wipes | bouncy cartoon motion or chaotic ornamental animation |
+| Spatial | monumental symmetry, vertical hierarchy, centered framing, and poster-like composition | card stacks, lobby-scale hero compositions, and disciplined decorative scaffolds | flat utilitarian layouts with no sense of glamour, axis, or spectacle |
+| Cultural markers | 1925 Paris exposition lineage, Jazz Age glamour, skyscraper ornament, luxury travel, cinema, and machine-age optimism | ocean liners, cocktail culture, stylized Egyptian references, and civic-commercial polish | generic “vintage luxury” moodboards with no clear Deco geometry |
+
+## Image Descriptions
+
+No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+
+1. [https://en.wikipedia.org/wiki/Art_Deco] — identifies the movement's Paris origin, 1920s–early-1930s flowering, geometric basis, luxury/glamour associations, expensive and modern materials, and later Streamline Moderne relation.
+2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for ceremonial lighting, sweep, and reveal effects so decorative motion remains optional.
+
+## Analysis
+
+Wikipedia's overview is enough to anchor the movement's core claims conservatively: Art Deco is geometric, polished, luxurious, and tied to machine-age confidence rather than to handmade nostalgia or purely functional modernism. The article explicitly links the movement to bold geometric forms, glamour, exoticized ornament sources, and premium as well as modern materials such as chrome plating, stainless steel, and plastic. Those details support a frontend interpretation built around symmetry, hard ornament, metallic or lacquered surfaces, and ceremonial hierarchy rather than around generic black-and-gold branding.
+
+For web and app work, the clearest translation is to keep a modern functional core while using Deco as a presentation scaffold: sunburst or stepped hero framing, high-contrast panels, geometric dividers, premium material accents, and carefully rationed display typography. The movement reads strongest when one clear axis or ornamental frame organizes the page. Sprinkling unrelated zigzags or gold lines across otherwise generic UI produces pastiche rather than Deco structure.
+
+Because this pass did not gather a visual corpus, regional specificity and sub-style claims should stay conservative. The cited source is enough to justify geometry, polish, symmetry, and glamour as load-bearing traits; it is not enough to treat every luxury-modern surface as canonically Art Deco. Motion should remain slow and optional, especially when using light sweeps, reveal sequences, or marquee effects.
+
+## Connections
+
+- `streamline-moderne` — a later sleeker descendant that keeps machine-age optimism but smooths Deco's stepped angularity into aerodynamic curves.
+- `art-nouveau` — a useful contrast case: Art Nouveau centers whiplash curves and botanical flow, while Art Deco hardens ornament into geometry, polish, and axial glamour.
+- `swiss-international` — the opposite pole in many interface contexts: Swiss style reduces ornament in favor of clarity, while Deco treats hierarchy and ceremony as part of the message.
+
+## Research Updates
+
+- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so frontend implementation should treat this as a conservative provenance backfill rather than a fully corpus-backed canonical model.
+- 2026-12-29: The [July table](#dimension-synthesis) had zero inspected works and no trait counts. Withdraw its percentage bands. The [November study](#full-media-observations) counts 30 works without coding those frequencies. Rechecked AD01 and AD22 for color and symmetry exceptions.
