@@ -4,7 +4,7 @@
 
 Skill-local lookup index for installed users. Use this file to find the canonical slug, then load `../aesthetics/<slug>.md` for the complete dictionary entry. Keep root `knowledge/aesthetics/` research profiles out of normal app-design workflows unless provenance, maintenance, or research detail is explicitly requested.
 
-- Full entries: 490
+- Full entries: 500
 - Redirect entries: 3
 - Families: 8
 
@@ -169,11 +169,13 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `art-deco` | Art Deco | le style moderne, Jazz Moderne, Style Moderne |
 | `art-nouveau` | Art Nouveau | Jugendstil, Stile Liberty, Modernisme, Modern Style |
 | `arts-and-crafts` | Arts and Crafts Movement | Arts & Crafts, William Morris style |
+| `ashcan-school` | Ashcan School | Ashcan realism, Ash Can School, Ashcan School urban realism |
 | `atomic-age` | Atomic Age / Space Age | Googie, Space Age, Populuxe, Atomic Era, Doo-Wop |
 | `barbizon-school` | Barbizon School | École de Barbizon, School of Barbizon, Barbizon landscape painting |
 | `baroque-illusionistic-heaven-ceilings` | Baroque Illusionistic Heaven Ceilings | Baroque quadratura ceilings |
 | `bauhaus` | Bauhaus | Staatliches Bauhaus |
 | `beaux-arts` | Beaux-Arts | Beaux-Arts architecture, École des Beaux-Arts style, Academic classicism |
+| `belle-epoque-posters` | Belle Époque Posters | French Belle Époque posters, Affiches de la Belle Époque, Parisian Belle Époque posters |
 | `biedermeier` | Biedermeier | Biedermeier style, Biedermeier furniture, Biedermeier interiors |
 | `blue-note-jazz-modernism` | Blue Note Jazz Modernism | Blue Note style, jazz sleeve modernism, Reid Miles style |
 | `brazilian-neo-concretism` | Brazilian Neo-Concretism | Brazilian Neoconcretism, Neoconcretismo |
@@ -231,9 +233,11 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `psychedelic` | Psychedelic | Psychedelia, Acid Aesthetic, Fillmore Poster Style, Trippy |
 | `punk-zine` | Punk Zine / DIY Aesthetic | Punk Design, Zine Aesthetic, Ransom Note Typography, DIY Design, Jamie Reid Style |
 | `rave-flyer` | Rave Flyer Aesthetic | rave aesthetic, rave poster, candy rave, 90s rave flyer |
+| `rinpa` | Rinpa | Rimpa, 琳派, Rinpa School |
 | `rubber-hose-animation` | Rubber-Hose Animation | rubber hose cartoon style, rubberhose animation, rubber-limb cartoon graphics |
 | `scandinavian-modern` | Scandinavian Modern | Nordic Modern, Danish Modern, Swedish Modern, Scandi Minimalism |
 | `shaker-design` | Shaker Design | Shaker furniture, Shaker style, United Society of Believers design |
+| `shan-shui` | Shan Shui | Shanshui, 山水画, Shan shui hua, Mountain and water painting |
 | `shin-hanga` | Shin-hanga | Shin Hanga, Japanese New Prints |
 | `streamline-moderne` | Streamline Moderne | Art Moderne, Streamline, Style Paquebot, Ocean Liner Style |
 | `superflat` | Superflat | Super Flat, スーパーフラット |
@@ -244,6 +248,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `taisho-roman` | Taishō Roman | Taisho Roman, Taishō Romanticism, Taisho Romanticism |
 | `thrash-metal` | Thrash / Crossover Metal | Thrash Metal Graphics, Crossover Thrash Graphics |
 | `tropical-modernism` | Tropical Modernism | Tropical Modernist architecture, Tropical Modernist design |
+| `ukiyo-e` | Ukiyo-e | 浮世絵, Pictures of the floating world, Ukiyo-e woodblock prints |
 | `ulm-school` | Ulm School / HfG Ulm | HfG Ulm, Ulm School of Design, Hochschule für Gestaltung Ulm |
 | `upa-graphic-modernism` | UPA Graphic Modernism | UPA modern cartoon graphics, United Productions of America graphic style |
 | `veduta` | Veduta | Vedute, Vedutismo, Italian view painting, Venetian veduta |
@@ -278,6 +283,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `cigarette-pack-modernism` | Cigarette Pack Modernism | Reduced cigarette-pack graphics, Geometric tobacco-pack graphics |
 | `cloisonne-enamel` | Cloisonné Enamel | Cloisonné enamelwork |
 | `color-infrared-landscape` | Color-Infrared Landscape | Colour-infrared landscape, False-color infrared landscape, Aerochrome landscape photography |
+| `coptic-textiles` | Coptic Textiles | Coptic tapestry textiles, Coptic tunic ornament, Late antique Egyptian textiles |
 | `crepe-paper-pinata-fringe` | Crepe-Paper Piñata Fringe | Layered piñata fringe |
 | `cut-rock-candy-lettering` | Cut-Rock Candy Lettering | Seaside rock lettering, Cut-rock candy design |
 | `cyanotype` | Cyanotype | cyanotype print, sun print, cyanotype photogram |
@@ -292,6 +298,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `ebru` | Ebru | Turkish paper marbling, Turkish marbling, ebru art |
 | `edo-yokai-woodblock` | Edo Yōkai Woodblock | Edo supernatural woodblock, Edo yōkai prints |
 | `egyptian-broad-collars` | Egyptian Broad Collars | Wesekh collar, Usekh collar, Ancient Egyptian broad collar |
+| `egyptian-scarabs` | Egyptian Scarabs | Egyptian scarab amulets, Egyptian scarab seals, Scarab amulets of Egypt |
 | `embroidered-marking-samplers` | Embroidered Marking Samplers | Alphabet samplers, Needlework marking samplers |
 | `emo` | Emo | Emo Record Graphics, Emo Sleeve Design |
 | `english-bestiary-illumination` | English Bestiary Illumination | English illuminated bestiary, English book-of-beasts illumination |
@@ -312,6 +319,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `harm-reduction-zine` | Harm Reduction Zine | mutual aid health zine, safer use zine, community care handout |
 | `historic-dinosaur-paleoart` | Historic Dinosaur Paleoart | vintage dinosaur illustration, historical dinosaur reconstruction, classic dinosaur paleoart |
 | `inro` | Inrō | Inro cases, Japanese lacquer medicine cases, 印籠 |
+| `italian-maiolica` | Italian Renaissance Maiolica | Italian maiolica, Renaissance maiolica, Italian majolica |
 | `iznik-ceramics` | İznik Ceramics | Iznik pottery, İznik çini, Iznik ware |
 | `jacquard-coverlets` | Figured American Coverlets | American figured and fancy coverlets |
 | `japanese-surimono` | Surimono Poetry Prints | Surimono, Privately printed poetry sheets |
@@ -319,6 +327,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `jardin-d-or` | Jardin d’Or | Emeralds, emerald jewelry, emerald jardin |
 | `jogakbo` | Jogakbo | jogak bo, 조각보, Korean patchwork wrapping cloth |
 | `kacho-e` | Kachō-e | Kachō-e prints, Kacho-e, 花鳥絵, Japanese bird and flower prints |
+| `kashmir-shawls` | Kashmir Shawls | Kashmiri shawls, Kashmir shawl design, Kashmir shawl weaving |
 | `katagami` | Katagami | 型紙, Japanese textile stencils, Ise katagami, 伊勢型紙 |
 | `kigumi-timber-joinery` | Kigumi Timber Joinery | Japanese interlocking timber joinery, Kigumi construction studies |
 | `klecksography-inkblot` | Klecksography / Inkblot Graphics | Klecksography, Folded inkblot graphics, Kleksographie, Klecksographie, Inkblot graphics |
@@ -328,6 +337,7 @@ Skill-local lookup index for installed users. Use this file to find the canonica
 | `melodic-punk-label-sampler-packaging` | Melodic Punk Label-Sampler Packaging | Melodic punk label samplers |
 | `mezzotint` | Mezzotint | Manière noire, Schabkunst |
 | `millefiori-glass` | Millefiori Glass | Millefiori |
+| `mughal-album-pages` | Mughal Album Pages | Mughal muraqqa, Mughal albums, Mughal album leaves |
 | `nastaliq-calligraphy` | Nastaʿlīq Calligraphy | Nastaliq, Nasta’liq, Nastaleeq, نستعلیق |
 | `ndebele-mural-art` | Ndebele Mural Art | Ndebele house painting, Southern Ndebele mural painting |
 | `new-year-greeting-postcards` | New Year Greeting Postcards | Antique New Year postcards, Illustrated New Year greetings |

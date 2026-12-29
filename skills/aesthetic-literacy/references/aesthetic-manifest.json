@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fullEntryCount": 490,
+  "fullEntryCount": 500,
   "redirectCount": 3,
   "familyCount": 8,
   "entries": [
@@ -382,6 +382,17 @@
       ]
     },
     {
+      "slug": "ashcan-school",
+      "label": "Ashcan School",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Ashcan realism",
+        "Ash Can School",
+        "Ashcan School urban realism"
+      ]
+    },
+    {
       "slug": "atomic-age",
       "label": "Atomic Age / Space Age",
       "family": "historical-design-movements",
@@ -517,6 +528,17 @@
         "Beaux-Arts architecture",
         "École des Beaux-Arts style",
         "Academic classicism"
+      ]
+    },
+    {
+      "slug": "belle-epoque-posters",
+      "label": "Belle Époque Posters",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "French Belle Époque posters",
+        "Affiches de la Belle Époque",
+        "Parisian Belle Époque posters"
       ]
     },
     {
@@ -1053,6 +1075,17 @@
         "c-store backoffice",
         "convenience store operations dashboard",
         "fuel retail backoffice"
+      ]
+    },
+    {
+      "slug": "coptic-textiles",
+      "label": "Coptic Textiles",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Coptic tapestry textiles",
+        "Coptic tunic ornament",
+        "Late antique Egyptian textiles"
       ]
     },
     {
@@ -1611,6 +1644,17 @@
         "Wesekh collar",
         "Usekh collar",
         "Ancient Egyptian broad collar"
+      ]
+    },
+    {
+      "slug": "egyptian-scarabs",
+      "label": "Egyptian Scarabs",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Egyptian scarab amulets",
+        "Egyptian scarab seals",
+        "Scarab amulets of Egypt"
       ]
     },
     {
@@ -2418,6 +2462,17 @@
       ]
     },
     {
+      "slug": "italian-maiolica",
+      "label": "Italian Renaissance Maiolica",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Italian maiolica",
+        "Renaissance maiolica",
+        "Italian majolica"
+      ]
+    },
+    {
       "slug": "italian-radical-design",
       "label": "Italian Radical Design",
       "family": "historical-design-movements",
@@ -2574,6 +2629,17 @@
         "Kacho-e",
         "花鳥絵",
         "Japanese bird and flower prints"
+      ]
+    },
+    {
+      "slug": "kashmir-shawls",
+      "label": "Kashmir Shawls",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Kashmiri shawls",
+        "Kashmir shawl design",
+        "Kashmir shawl weaving"
       ]
     },
     {
@@ -3045,6 +3111,17 @@
       "status": "canonical",
       "aliases": [
         "TI graphing calculator games"
+      ]
+    },
+    {
+      "slug": "mughal-album-pages",
+      "label": "Mughal Album Pages",
+      "family": "material-print-craft",
+      "status": "canonical",
+      "aliases": [
+        "Mughal muraqqa",
+        "Mughal albums",
+        "Mughal album leaves"
       ]
     },
     {
@@ -3974,6 +4051,17 @@
       ]
     },
     {
+      "slug": "rinpa",
+      "label": "Rinpa",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Rimpa",
+        "琳派",
+        "Rinpa School"
+      ]
+    },
+    {
       "slug": "risograph",
       "label": "Risograph",
       "family": "material-print-craft",
@@ -4128,6 +4216,18 @@
         "Shaker furniture",
         "Shaker style",
         "United Society of Believers design"
+      ]
+    },
+    {
+      "slug": "shan-shui",
+      "label": "Shan Shui",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "Shanshui",
+        "山水画",
+        "Shan shui hua",
+        "Mountain and water painting"
       ]
     },
     {
@@ -4764,6 +4864,17 @@
       "aliases": [
         "UFO association newsletter",
         "Flying saucer investigation bulletin"
+      ]
+    },
+    {
+      "slug": "ukiyo-e",
+      "label": "Ukiyo-e",
+      "family": "historical-design-movements",
+      "status": "canonical",
+      "aliases": [
+        "浮世絵",
+        "Pictures of the floating world",
+        "Ukiyo-e woodblock prints"
       ]
     },
     {
