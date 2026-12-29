@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <style>
+    .scene { --field: #f42d85; --ink: #ff910b }
+    #muted:target ~ .scene { --field: #acb993; --ink: #ce9195 }
+    .bed, #garden:target ~ .scene .cloth { display: none }
+    #garden:target ~ .scene .bed { display: inline }
+  </style>
+  <defs>
+    <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 1H4M1 2V4" stroke="#fff4da" opacity=".2"/>
+      <path d="M3 1V3" stroke="#65292a" opacity=".16"/>
+    </pattern>
+    <path id="petal" d="M-4 -10 Q-36 -38 -15 -52 Q-4 -58 2 -51 Q20 -62 22 -44 Q22 -26 5 -10Z"/>
+    <g id="ring">
+      <use href="#petal"/>
+      <use href="#petal" transform="rotate(72) scale(.96)"/>
+      <use href="#petal" transform="rotate(144)"/>
+      <use href="#petal" transform="rotate(216) scale(.96)"/>
+      <use href="#petal" transform="rotate(288)"/>
+    </g>
+    <g id="whole">
+      <use href="#ring"/>
+      <use href="#ring" transform="rotate(36) scale(.96)"/>
+      <use href="#ring" transform="rotate(13) scale(.67)"/>
+      <use href="#ring" transform="rotate(49) scale(.6)"/>
+      <circle r="15" fill="#fff1ca"/>
+      <path d="M-7 -3L-5 2M1 -9L3 -5M7 0L8 4M-2 5L0 10" stroke-width="3"/>
+    </g>
+    <g id="pair">
+      <use href="#whole" transform="translate(112 87) rotate(-8)"/>
+      <use href="#ring" transform="translate(278 92) rotate(14)"/>
+    </g>
+  </defs>
+  <g id="muted"/>
+  <g id="garden"/>
+  <g class="scene" stroke="#6f3432" stroke-width="2" fill="var(--ink)">
+    <g class="cloth">
+      <path d="M12 8L388 12L385 309L72 312L10 256Z" fill="var(--field)"/>
+      <path d="M21 17L378 21L376 299L78 303L19 249Z" stroke="#fff6e0" stroke-dasharray="6 4" fill="none"/>
+      <use href="#pair"/>
+      <use href="#pair" transform="translate(12 140)"/>
+      <path d="M38 17V280M359 21V299" stroke="#fff6e0" stroke-width="6"/>
+      <path d="M10 256L80 243L72 312Z" fill="#ffefd9"/>
+      <path d="M20 260L70 254L65 300" fill="none" stroke-dasharray="4 3"/>
+      <path d="M12 8L388 12L385 309L72 312L10 256Z" stroke="none" fill="url(#weave)"/>
+    </g>
+    <g class="bed">
+      <rect x="10" y="10" width="380" height="300" rx="32" fill="#dbe1ae" stroke="#445639"/>
+      <path d="M14 220Q40 86 155 168T386 135V274Q308 190 146 243T14 220Z" fill="var(--field)"/>
+      <path d="M112 87Q74 154 124 310M278 92Q342 157 301 310" stroke="#445639" stroke-width="7" fill="none"/>
+      <path d="M96 176Q98 120 178 118Q177 166 96 176M106 263Q40 261 42 174Q92 206 106 263M316 214Q324 156 370 142Q383 191 316 214M313 264Q233 254 233 179Q304 193 313 264" fill="#587446" stroke="#445639"/>
+      <use href="#pair"/>
+    </g>
+  </g>
+</svg>

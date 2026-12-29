@@ -22,7 +22,7 @@ Keep the look cozy and accessible rather than frictionless rural fantasy. Cottag
 
 ## 7-Dimension Profile
 
-**Palette**: Warm cream, sage, dusty rose, terracotta, aged linen, herb green, butter yellow, berry red, and other low-saturation pastoral colors. Use candlelit or sun-dappled warmth; avoid synthetic neon contrast, glossy tech gradients, or cold corporate neutrals as the main signal.
+**Palette**: Try warm cream, sage and dusty rose in soft, nostalgic light, with terracotta, herb green, butter yellow or berry red for accents. Bright color can fill the work surface too. Magic_Cauldron shows lime diamonds on vivid pink beside a matching template. A turned corner of sewnbysarahtonin’s muted olive daisy quilt reveals the backing print. Both makers tag their work Cottagecore. Keep synthetic neon contrast, glossy tech gradients and cold corporate neutrals secondary.
 
 **Type**: Soft serifs, handwritten notes, botanical script accents, recipe-card labels, seed-packet typography, and diary-like annotations. Decorative script belongs in small focal moments; body copy, forms, and navigation should stay readable and calm.
 
@@ -40,9 +40,8 @@ Keep the look cozy and accessible rather than frictionless rural fantasy. Cottag
 
 **Non-negotiables**:
 
-- Pastoral domestic comfort tied to cottages, gardens, food, craft, or household care.
+- Pastoral domestic warmth and comfort tied to cottages, gardens, food, craft, or household care.
 - Handmade/natural texture through textiles, paper, botanicals, ceramics, wood, or craft processes.
-- Warm low-saturation organic palette with soft, nostalgic light.
 - Gentle slow-living tone rather than urban speed, luxury gloss, or high-tech precision.
 
 ## Connotation
@@ -60,6 +59,8 @@ Cottagecore reads as anti-hustle escapism, comfort, self-reliance aspiration, an
 No canonical subsets are defined yet.
 
 ## Frontend / UI Guidance
+
+On a quilting exchange, pair a flower block with the maker’s note on cutting the petals. Switch palettes and check that a neighbor can still tell which template fits. A border of blooms alone could advertise a garden in either palette.
 
 Use Cottagecore on surfaces that can benefit from care, slowness, and domestic warmth: recipe libraries, gardening tools, craft commerce, community journals, cozy editorial pages, lifestyle onboarding, and soft product storytelling. Build the primary task flow with clear modern accessibility, then layer the aesthetic through botanical dividers, recipe-card modules, seed-packet labels, soft paper panels, illustrated empty states, and garden-table composition.
 
