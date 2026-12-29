@@ -4,14 +4,28 @@
 from __future__ import annotations
 
 import re
+import string
 import sys
 from collections.abc import Iterator
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-LINK_RE = re.compile(r"(!?)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
-REFERENCE_RE = re.compile(r"^ {0,3}\[[^\]\n]+\]:[ \t]*(?:\n[ \t]*)?(?:<([^>\n]+)>|(\S+))", re.M)
+
+# Inline links and reference definitions capture either an angle-delimited
+# destination or a bare one. Keep escapes intact until we know its boundaries.
+SPACE = r"[ \t]*(?:\n[ \t]*)?"
+ESCAPE_RE = re.compile(rf"\\([{re.escape(string.punctuation)}])")
+LABEL = r"\[(?:\\.|[^\]\\])*\]"
+ANGLE = r"<((?:\\.|[^<>\\\n])+)>"
+# A bare inline path may include a parenthesized filename like guide(v1).md.
+BARE = r"((?:\\.|[^()\\\s]|\((?:\\.|[^()\\\s])*\))+)"
+TITLE = r"""(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\((?:\\.|[^)\\])*\))"""
+# An odd number of backslashes before the opening bracket makes it literal.
+LINK_RE = re.compile(
+    rf"(?<!\\)(?:\\\\)*{LABEL}\({SPACE}(?:{ANGLE}|{BARE})(?:\s+{TITLE})?{SPACE}\)"
+)
+REFERENCE_RE = re.compile(r"^ {0,3}" + rf"{LABEL}:{SPACE}(?:{ANGLE}|(\S+))", re.M)
 FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 SKIP_DIRS = {".git", ".pytest_cache", "__pycache__", ".ruff_cache", ".worktrees"}
 
@@ -34,11 +48,11 @@ def outside_fences(text: str) -> str:
 
 
 def markdown_targets(text: str) -> Iterator[str]:
+    """Yield each inline destination and reference definition outside fenced examples."""
     prose = outside_fences(text)
-    for link in LINK_RE.finditer(prose):
-        yield link[2]
-    for reference in REFERENCE_RE.finditer(prose):
-        yield reference[1] or reference[2]
+    for pattern in (LINK_RE, REFERENCE_RE):
+        for match in pattern.finditer(prose):
+            yield ESCAPE_RE.sub(r"\1", match[1] or match[2])
 
 
 def markdown_anchors(text: str) -> set[str]:
