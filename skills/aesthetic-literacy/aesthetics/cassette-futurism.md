@@ -50,18 +50,16 @@ Because the entry is intended for practical frontend use, connotation should be 
 
 Adjacent to atomic-age but less optimistic; adjacent to cyberpunk but less urban/body-mod centered; distinct from high-performance HMI because it is diegetic retrofiction.
 
-Adjacent to atomic-age but less optimistic; adjacent to cyberpunk but less urban/body-mod centered; distinct from high-performance HMI because it is diegetic retrofiction.
-
 Metadata related slugs: `cyberpunk`, `techno-noir`, `high-performance-hmi`.
 No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with cockpit/control-panel density with bounded physical controls and chunky boxes, bezels, toggles, rectangular modules, fasteners, then layer nicotine beige, ABS off-white, olive, CRT green, warning amber., monospace, engraved labels, stencils, all-caps panel legends, and molded plastic, ribbed buttons, brushed metal, CRT bloom. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start with the density of a cockpit control panel. Group physical controls within clear bounds using chunky boxes, bezels, toggles, rectangular modules and fasteners. Layer nicotine beige, ABS off-white, olive, CRT green and warning amber. Pair monospace type, engraved labels, stencils and all-caps panel legends with molded plastic, ribbed buttons, brushed metal and CRT bloom. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
 
 ## CSS Translation
 
-- Color roles: translate nicotine beige, ABS off-white, olive, CRT green, warning amber into named background, surface, accent, and text tokens; reserve common variants (Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact.) for depth or emphasis.
+- Color roles: translate nicotine beige, ABS off-white, olive, CRT green and warning amber into named background, surface, accent, and text tokens. Reserve palette variants for depth or emphasis.
 - Surface effects: use molded plastic, ribbed buttons, brushed metal, CRT bloom with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
 - Shape language: build cards, badges, dividers, icons, and frames from chunky boxes, bezels, toggles, rectangular modules, fasteners rather than neutral rectangles alone.
 - Layout: organize pages around cockpit/control-panel density with bounded physical controls with enough whitespace and hierarchy for product tasks.

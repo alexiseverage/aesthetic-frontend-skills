@@ -1,0 +1,38 @@
+# Practice-room directory · Developer handoff
+
+## Evidence and direction
+
+The local index resolves **Enchanted woodland aesthetic** to **Fairycore** (`fairycore`). Its defining features are translucent layers, branching veins, tapered petal shapes and delicate luminous details surrounding a grounded center.
+
+**Cottagecore** (`cottagecore`) expresses retreat through domestic comfort, handmade textures, warm muted colors and pastoral craft. Both offer calm, but Fairycore better conveys the requested enchantment.
+
+Proceed with **dark Fairycore**, in contemporary revival mode. The entry supports dark and monochrome examples. A complete dark interface is a design proposal, rather than a documented canonical variant.
+
+## Proposed visitor experience
+
+**Desktop.** A graceful *Practice rooms* heading sits above a spacious directory. Room names form asymmetric petal-shaped accordion buttons. Opening one reveals an opaque reading panel with **Hours** and **Access instructions** side by side. A branching divider connects the two sections.
+
+**Phone.** Use a single column with 16px gutters. Allow **North annex rehearsal room with adjustable piano bench** to wrap naturally beside a fixed disclosure chevron. Stack hours above access instructions. Preserve 44px minimum touch targets and expand details inline.
+
+## Proposed implementation tokens
+
+| Role | Value |
+|---|---|
+| Background / surface | `#10201C` / `#192E29` |
+| Text / muted | `#F3F3E8` / `#BECFC5` |
+| Primary / secondary / accent | `#BDE6CD` / `#A9BACB` / `#F5D998` |
+| Heading | Georgia, serif, italic 400, 40/48px |
+| Room names | Georgia, serif, 400, 20/28px |
+| Details / labels | system-ui, sans-serif, 400/600, 16/24px |
+| Radii / spacing | 8/24/70px · 4/8/12/16/24/36px |
+| Motion | 100ms hover, 160ms disclosure, ease-out |
+
+Use sentence case and normal tracking throughout.
+
+## Identity and checks
+
+Without color or illustrations, overlapping translucent edges, forked 1px rules, tapered controls and dew-like selection dots retain the woodland character. Keep generous open intervals. Avoid stitched cards, floral wallpaper and fairy portraits.
+
+Use semantic disclosure buttons, `aria-expanded`, visible 3px focus outlines and immediate reduced-motion transitions. Primary and muted text calculate to **12.84:1** and **8.82:1** against the solid surface. Verify composited edges and interactive states separately.
+
+No project files edited or rendered.

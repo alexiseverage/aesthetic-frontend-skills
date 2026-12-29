@@ -13,8 +13,10 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Fetch the research inventory baseline
-        run: git fetch --no-tags --depth=1 origin 5be22c30c3ad4587174b5c0bd388a52b2a5424da
+      - name: Fetch the research and editorial inventory baselines
+        run: |
+          git fetch --no-tags --depth=1 origin 5be22c30c3ad4587174b5c0bd388a52b2a5424da
+          git fetch --no-tags --depth=1 origin 1d0000a89db8485698b84c9e6506c3d5fd7572b4
 
       - name: Set up Python
         uses: actions/setup-python@v5

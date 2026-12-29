@@ -18,6 +18,23 @@ Xlyk remains a canonical, discoverable entry with guidance available to Apply an
 
 [PROBNAYA](../skills/aesthetic-literacy/aesthetics/probnaya.md) has the same permanent exemption and eligibility. Its profile counts the laboratory website once across all inspected views. The original audit totals below describe their pinned revision.
 
+## Editorial review for [#289](https://github.com/alexiseverage/aesthetic-frontend-skills/issues/289)
+
+Use `--editorial` for this initiative. It excludes permanent exceptions before reading profiles, ledgers or installed copy and before computing any totals. The original command and historical triage remain unchanged. In a shallow clone, also fetch the reviewed revision with `git fetch --no-tags --depth=1 origin 1d0000a89db8485698b84c9e6506c3d5fd7572b4`.
+
+```sh
+python3 scripts/research_inventory.py --editorial --revision 1d0000a89db8485698b84c9e6506c3d5fd7572b4 > reviewed.json
+python3 scripts/research_inventory.py --editorial --revision HEAD > working.json
+```
+
+The first working checkout for [#290](https://github.com/alexiseverage/aesthetic-frontend-skills/issues/290) was the reviewed commit itself. Both reports were identical. Of 498 eligible canonical entries, the fixed cohorts cover 73 distinct entries. The seven copy repairs overlap six of the 12 research cases and one of the 46 synthesis reviews. The other 15 entries share nine passages totaling 362 words.
+
+- `editorial.cohorts` lists the reviewed slugs present at the selected revision. Use `editorial.counts` for cohort sizes, their distinct union and the current finding counts. Compare `queue` and each entry’s `review` separately to see live dispositions.
+- `editorial.findings` locates installed passages by slug, section and excerpt. The reviewed revision has 42 malformed dimension paragraphs, seven exact adjacent duplicate comparisons, seven stray CSS passages and seven `.,` joins. Either broken join in a dimension flags that paragraph once. Use the entry’s `sources.canonical` link to inspect the context.
+- `editorial.shared_passages` groups identical non-code prose lines of at least 15 whitespace-separated words across entries, including list items. Compare each group’s `slugs` with `editorial.cohorts.shared_prose` to isolate the nine passages. Shared accessibility safeguards can be intentional. In the research profiles, 44 synthesis cases carry the `legacy-percentage-heading` signal under `editorial_signals`. Check dated corrections before drawing conclusions.
+
+These are advisory observations. They trigger no edits, publication decisions or failure thresholds. Tests reproduce the reviewed numbers at the pinned commit only. For later comparisons, record both revisions and explain changes in the affected passages or reviews.
+
 ## Record a reviewed disposition
 
 Save the review as `knowledge/aesthetics/<slug>/research-disposition.json`. Commit it with the supporting profile or research notes and run the inventory at the resulting commit. The current revision’s review takes precedence over the approved baseline. Rerunning the same revision returns the same results regardless of working-tree edits.

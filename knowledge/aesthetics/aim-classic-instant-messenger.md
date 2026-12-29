@@ -2,7 +2,8 @@
 slug: aim-classic-instant-messenger
 label: AIM / Classic Instant Messenger
 first_researched: "2026-11-12"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Period software reviews, preserved client screenshots and tutorials, firsthand profile/logging accounts and original-size expressive icon artifacts"
 image_count: 30
 evidence_level: standard
@@ -11,6 +12,37 @@ aliases: ["Classic AIM", "AOL Instant Messenger aesthetic"]
 ---
 
 # AIM / Classic Instant Messenger
+
+## Current Synthesis — 2026-12-29
+
+Start with a person. [William Lovett’s Macintosh view](#macintosh-buddy-list) makes the groups stand out above individual names. In [Masaaki Shinjo’s Windows view](#windows-conversation), the narrow list sits beside a separate conversation with its own reading and writing areas. The Macintosh stripes belong to one platform. The distinction between choosing someone and writing to them can survive a change of platform or a missing buddy icon.
+
+These are two releases of AOL Instant Messenger from 1999. The [November study](#direct-media-audit) includes only seven larger client or ecosystem records. The other 23 works concern icon art. The proposed museum drill combines the two views and adapts them to a phone. Neither still documents a phone layout or keyboard behavior.
+
+## Work and Claim Record (v1)
+
+These records use the November [ledger](../media-audits/aim-classic-instant-messenger.json) observations. The v1 keys below normalize case and replace colons with hyphens. Original IDs follow each key. No new inspection or additional works.
+
+### Macintosh buddy list
+
+- **Work ID:** `aol-aim2-mac`. Ledger `aol:aim2-mac`. AOL, AIM 2.01.664 for Macintosh, reviewed May 1999.
+- **Inspected view:** `am02` · Still. AM02, full buddy list, 351×414, accessed 2026-11-12. [Review](https://atpm.com/5.05/roundup.shtml) · [Screenshot](https://atpm.com/5.05/images/aimWindow.gif)
+- **Handling:** William Lovett, ATPM, screenshot of AOL software. Link only. Display, cropping, download and reuse permissions unverified.
+
+### Windows conversation
+
+- **Work ID:** `aol-aim3-windows`. Ledger `aol:aim3-windows`. AOL, AIM 3.0.1415 for Windows, reviewed 25 August 1999.
+- **Inspected view:** `am01` · Still. AM01, complete messaging, presence and ticker view, 557×438, accessed 2026-11-12. [Review](https://forest.watch.impress.co.jp/article/1999/08/25/aim30.html) · [Screenshot](https://forest.watch.impress.co.jp/article/1999/08/25/aim30.gif)
+- **Handling:** Masaaki Shinjo, Impress Watch, screenshot of AOL software. Link only. Display, cropping, download and reuse permissions unverified.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `group-labels` · Observed | In `am02`, bold group names and triangles sit below a striped title bar. A small green dot marks presence. | Clear in this Macintosh version. The dot alone gives little space to explain availability. |
+| `separate-exchange` · Observed | In `am01`, the grouped list occupies its own window. A formatting strip separates transcript from composer in the message window. | Clear in this Windows view. The screenshot does not establish how selection changed focus. |
+| `person-first` · Inferred | Reading `am02` beside `am01` suggests organizing a task around people and their availability. | Plausible across these two releases. The integrated AOL client in AM03 supplies a separate product context. |
+| `museum-teams` · Proposed | Indent each name and written status together under its team. Mark the selected row with text and an edge. Repeat the recipient above the exchange. | Hide icons and wrap a long name on a phone. A status that aligns with the team heading or an unidentified draft loses the connection. |
 
 ## Source / Evidence Links
 
@@ -321,3 +353,5 @@ DeadAIM, SubProfile, AOL integrated IM, contemporary restorations and third-part
 ## Research Updates
 
 2026-11-12 — Initial deep profile. Approved whole-app name and scope retained. Thirty qualifying artifacts: seven larger app/ecosystem records, twenty-two original-size icon works and one grouped official promotional suite; two boundaries excluded. Selected actual animated state changes were inspected without fabricated timing. Exact classic chatroom geometry, alert audio and many icon dates/artists remain explicit limits. Implementing-agent self-review checked source support, uniqueness, boundaries and application inference; no independent reviewer is claimed.
+
+- 2026-12-29: Traced the [museum handoff](../../tests/workflow-pilot/results/shared-prose/README.md#aim) to AM02 and AM01. The proposed wrapping and selection rules extend the November translation. The original count and rights review stand.

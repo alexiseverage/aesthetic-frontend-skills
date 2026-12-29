@@ -1,0 +1,41 @@
+# Museum drill — developer handoff
+
+**Direction:** AIM / Classic Instant Messenger (`aim-classic-instant-messenger`), Macintosh emphasis.
+**Connotation:** Nostalgic quotation. Preserve the intimacy of dial-up messaging with contemporary usability.
+
+## Evidence and comparison
+
+| Direction | Documented characteristics |
+|---|---|
+| Classic AIM | Compact native windows, grouped availability, personal away messages, bold speaker names and separate transcript and composer. |
+| AOL Channel Desktop (`aol-channel-desktop`) | Persistent subscriber shell, keyword navigation, distinct channel destinations and separate mail/connection status. |
+
+Classic AIM fits the technician’s person-to-person task. AOL organizes a broader service around destinations.
+
+The Macintosh AIM example (AM02) specifically supports striped title bars, bold group labels and disclosure triangles. The side-by-side roster and conversation arrangement is documented in the Windows example (AM01).
+
+## Proposed interface
+
+**Desktop.** Two compact, raised windows sit on a muted teal desktop. The narrow Buddy List contains expandable **Lighting** and **Conservation** teams. Indent each screen name and written availability together. Give the selected colleague a distinct edge and label.
+
+The conversation repeats **NorthGalleryLightingCoordinator** and *Away — checking the north gallery* above the last exchange. Bold blue and red speaker names distinguish participants. A narrow formatting strip separates the white transcript from a labelled reply field. A raised **Save draft** button confirms local storage inline. Nothing is transmitted.
+
+**Phone.** Show the roster first, then open the conversation with an underlined **Back to teams** link. Retain recipient and availability above the exchange. Wrap long names within their row using `overflow-wrap:anywhere`, preserving indentation. Use 44px touch targets and 16px input text.
+
+## Proposed tokens
+
+| Role | Value |
+|---|---|
+| Desktop / chrome / fields | `#477B79` / `#C3C3C3` / `#FFFFFF` |
+| Ink / muted / primary / accent | `#111111` / `#4A4A4A` / `#000080` / `#B02020` |
+| Type | Arial, system-ui, sans-serif. Regular 14/18px controls, bold headings, 16/22px messages. Normal tracking, mixed case. |
+| Construction | 0/2/4px radii, 1–2px bevels, inset fields, striped captions |
+| Spacing / motion | 4/8/12/16/24/32px. Immediate state changes, 0ms linear. |
+
+## Recognition and flags
+
+Without logos or artwork, striped captions, disclosure triangles, expressive away text and speaker-prefixed exchanges carry the identity. Avoid channel tiles, simulated sign-in and decorative loading sequences.
+
+Keep keyboard focus distinct with a 3px outline. Use inline feedback instead of overlays. Verify state contrast. Preserve all information under reduced motion. Light mode only is proposed.
+
+*All numeric values, responsive behavior and drill interactions are proposals. No files edited.*

@@ -2,7 +2,8 @@
 slug: vaporwave
 label: Vaporwave
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "2026-11-12 direct media audit; 35 qualifying unique artifacts; see audit below"
 image_count: 35
 evidence_level: standard
@@ -12,48 +13,48 @@ aliases: ["vapor"]
 
 # Vaporwave
 
-## Source / Evidence Links
+## Current Synthesis — 2026-12-29
 
-- https://en.wikipedia.org/wiki/Vaporwave
-- https://lettertype.org/blog/vaporwave-aesthetic-deep-dive
-- https://cinemedia.media/vaporwave/
+Across [32 covers and three videos](#direct-media-audit--2026-11-12), Vaporwave makes familiar consumer images feel displaced. On 식료품groceries’ [인터넷 쇼핑 (Ascension)](#ascension), oranges repeat and buckle into a block. [New Dreams Ltd.](#initiation-tape) gets a quieter effect by framing an empty, warmly lit suite as release art. The room works without visible glitches or a neon palette.
 
-## Dimension Synthesis
+Only the videos show motion. In [Blank Banshee’s Infinite Login](#infinite-login) the viewpoint passes through a laptop screen into a colonnade at 00:20–00:30. All three videos come from one artist’s *Paradise Disc* series. Neither this brief passage nor the distorted fruit on a still cover establishes a typical loop or pace.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | pastel seafoam, lavender, peach, pale pink, and/or cyan-magenta neon depending on submode, always with nostalgic artificiality. | white void grounds and late-80s/90s consumer gradients. | earthy realism or sincere natural palettes. |
-| Type | pixel or terminal fonts, spaced sans caps, Japanese text fragments, and ironic classical serif contrast. | outlined neon display headings and Windows-era UI labels. | warm humanist body-led typography with no simulation signal. |
-| Texture | VHS degradation, CRT scanlines, low-poly gloss, digital compression, and synthetic smoothness interrupted by media decay. | marble, plastic, and chrome juxtapositions. | handmade craft or raw photocopy materiality. |
-| Shape | classical busts, checkerboards, palm trees, low-poly objects, software windows, and perspectival grids. | mall atrium motifs and consumer-object shrine forms. | high-speed synthwave road logic as the dominant signal. |
-| Motion | slow drift, glitch, loop, and suspended ambient animation that feels emotionally detached. | cursor movement and UI-window reveal. | action-trailer momentum or cheerful bounce. |
-| Spatial | voids, stage-like object placement, software-window layering, and surreal retail/atrium memory spaces. | hero compositions with floating motifs and fragmented UI overlays. | fully functional productivity-density layouts. |
-| Cultural markers | internet-native nostalgia, chopped-and-screwed consumer media memory, statues, Japanese text as decor, malls, obsolete software, and critique-through-simulation. | Tumblr/Bandcamp circulation and subgenre offshoots. | plain retro cool with no ironic melancholy. |
+## Work and Claim Record (v1)
 
-## Image Descriptions
+IDs retain the November [work numbers](#full-media-observations) in lowercase. Bandcamp credits distinguish the release from the image. Dates on these pages cannot establish when an individual photograph first appeared.
 
-No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
+### Ascension
 
-## Analysis
+- **Work ID:** `vw23`. 식료품groceries, 인터넷 쇼핑 (Ascension). Geometric Lullaby edition GEO – SP22.
+- **Inspected view:** `groceries-cover` · Still. [Complete square cover](https://f4.bcbits.com/img/a1366588684_10.jpg), 1200×1200, reopened 2026-12-29. Compare the central oranges and lower grapes.
+- **Inspected view:** `groceries-credits` · Source text. [Release and layout credits](https://geometriclullaby.bandcamp.com/album/ascension), reopened 2026-12-29.
+- **Handling:** Geometric Lullaby credits itself for layout. Produce photography unverified. All rights reserved, link only.
 
-Vaporwave’s provenance is firmly internet-native and built from manipulated memory of late-capitalist media, software, malls, and aspirational consumer imagery. The source set supports its core distinction from synthwave: it is not just neon retro, but a slower and more melancholy system of critique-through-celebration.
+### Initiation Tape
 
-Representative visual evidence includes classical busts, degraded UI windows, pastel-neon gradients, Japanese text fragments, empty atrium space, and low-resolution media artifacts. The style weakens when those cues become merely decorative and lose the sense of detached consumer-memory archaeology.
+- **Work ID:** `vw04`. New Dreams Ltd., *Initiation Tape: Isle of Avalon Edition*, Vektroid catalog.
+- **Inspected view:** `suite-cover` · Still. [Full room view](https://f4.bcbits.com/img/a2732943328_10.jpg), 800×800, reopened 2026-12-29.
+- **Inspected view:** `suite-credits` · Source text. [Release history](https://vektroid.bandcamp.com/album/initiation-tape-isle-of-avalon-edition), reopened 2026-12-29.
+- **Handling:** Photographer unverified. All rights reserved, link only.
 
-Ethical and usage note: vaporwave often borrows heavily from Japanese text and commercial imagery as quotation devices. Reuse should avoid treating non-Latin scripts as empty exotic garnish and should preserve the movement’s critical relationship to circulation, simulation, and nostalgia.
+### Infinite Login
 
-## Connections
+- **Work ID:** `vw33`. Blank Banshee, [Paradise Disc](https://www.blankbanshee.com/paradise-disc) video. Individual production credits unverified.
+- **Inspected view:** `login-laptop` · Playable. [Artist video at 00:20](https://www.youtube.com/watch?v=DYM0kEJM8mU&t=20s). The [2026-11-12 playback record](#playback-routes-and-limits) samples 00:20, 00:25 and 00:30 during advancing playback at 1280×720. On 2026-12-29 only the artist page and [title and channel metadata](https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDYM0kEJM8mU&format=json) were rechecked. No new playback.
+- **Handling:** Artist-channel link only. No clearance for video, composite elements or audio.
 
-- `synthwave` — synthwave is active and sincere; vaporwave is static, ironic, and consumer-archaeological.
-- `y2k` — Y2K is forward-looking millennial futurism; vaporwave is the faded memory and critique of adjacent consumer promises.
-- `hauntology` — both use nostalgia and media residue, but hauntology is analog-public-memory melancholia rather than glossy consumer-simulacrum.
+### Claims
 
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.
-
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `edition` · Documented | `suite-credits` dates the original release to 2011, revision to 2013 and this edition to 2014. `groceries-credits` gives 2017 and 2021 for original and label release. | Strong for these releases. The dates do not settle when the scene acquired its name. |
+| `framing` · Observed | Horizontal ripples stretch repeated fruit in `groceries-cover`. An unoccupied room, dark TV and bright skyline fill `suite-cover`. | High for the visible details. The production method is unknown. |
+| `mediation` · Inferred | The shift from sales imagery to release art connects `groceries-cover` and `suite-cover` even where distortion drops out. | Moderate within these two catalogs. Neither image fixes the artist’s attitude toward consumption. |
+| `screen-crossing` · Observed · Timed | The November observer recorded an approach to a laptop, passage through its screen and an advance between columns in `login-laptop` at 00:20–00:30. | Moderate for this sequence. The samples cannot establish unbroken camera travel, easing or a repeat interval. |
 
 ## Direct media audit — 2026-11-12
+
+See the [2026-12-29 correction](#research-updates) to the next paragraph. The 35 works comprise 32 release covers on Bandcamp and three artist videos viewed on YouTube. The original account follows.
 
 This audit supersedes earlier generic dimension claims and limited source counts; earlier notes are retained as research history.
 32 complete release covers and three independently composed official music videos were inspected through artist or issuing-label Bandcamp pages. All are distinct underlying albums; different repress colors, sleeve crops, track-page images and remastered versions of the same album were not counted separately. The current corpus therefore contains 35 qualifying unique works: 32 stills and three videos. No downloaded source image or generated application asset enters this count. The Business Casual host for One Hundred Mornings redirected indefinitely; the artist-hosted original page and its full image were recovered. The creator field names the release artist; it does not silently attribute sampled photography or all cover artwork to that musician. Rights for samples and source images remain unresolved for reuse, so viewing was linked analytical streaming only.
@@ -218,3 +219,48 @@ Blank Banshee; official artist-channel video linked from Paradise Disc. [Provena
 **VW35 — Blank Banshee — Eco Zones**
 
 Blank Banshee; official artist-channel video linked from Paradise Disc. [Provenance](https://www.blankbanshee.com/paradise-disc); [inspected media](https://www.youtube.com/watch?v=7sGT3tmZJ5s). Accessed 2026-11-12; 1280 × 720. Directly observed: At 00:20–00:30 a rock-ringed tropical title view gives way to a faceted cyan ocean, then moves below its surface over a pale seabed and small fish. The shifting viewpoint and visibly tiled water evoke an inexpensive digital world. Korean captions and a pseudocorporate ecology framing are observed, with no translation claim. Rights/handling: Artist and source-material rights retained; streamed analysis only, no download or production reuse..
+
+## Research History
+
+**2026-07-15 · Superseded.** See the [dated correction](#research-updates) before using the table below.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Vaporwave
+- https://lettertype.org/blog/vaporwave-aesthetic-deep-dive
+- https://cinemedia.media/vaporwave/
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | pastel seafoam, lavender, peach, pale pink, and/or cyan-magenta neon depending on submode, always with nostalgic artificiality. | white void grounds and late-80s/90s consumer gradients. | earthy realism or sincere natural palettes. |
+| Type | pixel or terminal fonts, spaced sans caps, Japanese text fragments, and ironic classical serif contrast. | outlined neon display headings and Windows-era UI labels. | warm humanist body-led typography with no simulation signal. |
+| Texture | VHS degradation, CRT scanlines, low-poly gloss, digital compression, and synthetic smoothness interrupted by media decay. | marble, plastic, and chrome juxtapositions. | handmade craft or raw photocopy materiality. |
+| Shape | classical busts, checkerboards, palm trees, low-poly objects, software windows, and perspectival grids. | mall atrium motifs and consumer-object shrine forms. | high-speed synthwave road logic as the dominant signal. |
+| Motion | slow drift, glitch, loop, and suspended ambient animation that feels emotionally detached. | cursor movement and UI-window reveal. | action-trailer momentum or cheerful bounce. |
+| Spatial | voids, stage-like object placement, software-window layering, and surreal retail/atrium memory spaces. | hero compositions with floating motifs and fragmented UI overlays. | fully functional productivity-density layouts. |
+| Cultural markers | internet-native nostalgia, chopped-and-screwed consumer media memory, statues, Japanese text as decor, malls, obsolete software, and critique-through-simulation. | Tumblr/Bandcamp circulation and subgenre offshoots. | plain retro cool with no ironic melancholy. |
+
+## Image Descriptions
+
+No image corpus was collected for this limited-evidence pass (`image_count: 0`). The links above were used to ground provenance, representative visual evidence, cultural context, and misuse cautions, but they should not be treated as a downloaded image set.
+
+## Analysis
+
+Vaporwave’s provenance is firmly internet-native and built from manipulated memory of late-capitalist media, software, malls, and aspirational consumer imagery. The source set supports its core distinction from synthwave: it is not just neon retro, but a slower and more melancholy system of critique-through-celebration.
+
+Representative visual evidence includes classical busts, degraded UI windows, pastel-neon gradients, Japanese text fragments, empty atrium space, and low-resolution media artifacts. The style weakens when those cues become merely decorative and lose the sense of detached consumer-memory archaeology.
+
+Ethical and usage note: vaporwave often borrows heavily from Japanese text and commercial imagery as quotation devices. Reuse should avoid treating non-Latin scripts as empty exotic garnish and should preserve the movement’s critical relationship to circulation, simulation, and nostalgia.
+
+## Connections
+
+- `synthwave` — synthwave is active and sincere; vaporwave is static, ironic, and consumer-archaeological.
+- `y2k` — Y2K is forward-looking millennial futurism; vaporwave is the faded memory and critique of adjacent consumer promises.
+- `hauntology` — both use nostalgia and media residue, but hauntology is analog-public-memory melancholia rather than glossy consumer-simulacrum.
+
+## Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for canonical-migration backfill. Follow-up image collection could raise `evidence_level` to `standard` by adding a 10–25 image corpus.
+- 2026-12-29: Withdraw the [July frequency bands](#dimension-synthesis) and the [static-only comparison](#connections). July had zero inspected works and no counts per trait. The [November audit](#direct-media-audit--2026-11-12) counts 32 Bandcamp covers and three distinct YouTube videos. Its opening reference to 35 distinct albums was incorrect. Only the sampled videos inform the motion claim. Reopened two complete covers and checked the Infinite Login attribution.

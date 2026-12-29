@@ -22,19 +22,21 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 ## 7-Dimension Profile
 
-**Palette**: skin tones over white/gray/silver, milky silicone, lab neutrals. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Palette**: skin tones over white/gray/silver, milky silicone, lab neutrals.
 
-**Type**: clinical sans, biometric captions, sparse specimen labels. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Type**: clinical sans, biometric captions, sparse specimen labels.
 
-**Texture**: silicone skin, acrylic eyes, fine hair, translucent mesh, exposed endoskeleton. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Texture**: silicone skin, acrylic eyes, fine hair, translucent mesh, exposed endoskeleton.
 
-**Shape**: near-human silhouette with selective mechanical revelation. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Shape**: near-human silhouette with selective mechanical revelation.
 
-**Motion**: gaze lock, micro-tilts, too-smooth articulation, humanlike pauses. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Motion**: gaze lock, micro-tilts, too-smooth articulation, humanlike pauses.
 
-**Spatial**: labs, glass enclosures, interview rooms, demo stages. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Spatial**: labs, glass enclosures, interview rooms, demo stages.
 
-**Cultural markers**: uncanny valley, Ex Machina, Westworld, synthetic companions. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Cultural markers**: uncanny valley, Ex Machina, Westworld, synthetic companions.
+
+You can simplify cues for readability. When adapting these cues for a neighboring aesthetic, preserve its defining features and keep borrowed details secondary.
 
 ## Non-Negotiables
 
@@ -55,18 +57,16 @@ Because the entry is intended for practical frontend use, connotation should be 
 
 Related to cyberpunk through artificial bodies but centered on presence; distinct from companion-bot, which stylizes away from uncanny realism.
 
-Related to cyberpunk through artificial bodies but centered on presence; distinct from companion-bot, which stylizes away from uncanny realism.
-
 Metadata related slugs: `apple-core-tech`, `companion-bot`, `techno-noir`.
 No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with labs, glass enclosures, interview rooms, demo stages and near-human silhouette with selective mechanical revelation, then layer skin tones over white/gray/silver, milky silicone, lab neutrals., clinical sans, biometric captions, sparse specimen labels, and silicone skin, acrylic eyes, fine hair, translucent mesh, exposed endoskeleton. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start with labs, glass enclosures, interview rooms or demo stages. Reveal selected mechanical details within a near-human silhouette. Layer skin tones over white, gray or silver. Add milky silicone and lab neutrals. Pair clinical sans, biometric captions and sparse specimen labels with silicone skin, acrylic eyes, fine hair, translucent mesh and an exposed endoskeleton. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
 
 ## CSS Translation
 
-- Color roles: translate skin tones over white/gray/silver, milky silicone, lab neutrals into named background, surface, accent, and text tokens; reserve common variants (Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact.) for depth or emphasis.
+- Color roles: translate skin tones over white, gray or silver, milky silicone and lab neutrals into named background, surface, accent, and text tokens. Reserve palette variants for depth or emphasis.
 - Surface effects: use silicone skin, acrylic eyes, fine hair, translucent mesh, exposed endoskeleton with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
 - Shape language: build cards, badges, dividers, icons, and frames from near-human silhouette with selective mechanical revelation rather than neutral rectangles alone.
 - Layout: organize pages around labs, glass enclosures, interview rooms, demo stages with enough whitespace and hierarchy for product tasks.

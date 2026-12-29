@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice rooms</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 16px; background: #0d1c19; color: #f5f1e5; font: 1rem/1.5 system-ui, sans-serif; overflow-wrap: anywhere }
+  main { max-width: 760px; margin: auto }
+  h1 { font: italic clamp(2.125rem, 4vw, 2.75rem)/1.2 Georgia, serif }
+  details { margin-bottom: 36px; background: #192e29; border-radius: 24px 4px 24px 8px }
+  summary { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 16px 24px; border: 1px solid #97acab; border-radius: 70px 4px; background: #c2ebcb14; position: relative; cursor: pointer }
+  summary::-webkit-details-marker { display: none }
+  summary::before { content: ""; position: absolute; inset: -7px 0 5px 15%; border: 1px solid #c2ebcb50; border-radius: 100% 0; background: #c2ebcb0a; z-index: -1 }
+  summary span { flex: 1; font: 1.375rem/1.36 Georgia, serif }
+  summary span::after { display: block; margin-top: 4px; font: 600 .875rem/1.4 system-ui, sans-serif; color: #c2ebcb; content: "Show details" }
+  details[open] summary span::after { content: "Hide details" }
+  summary i { font-style: normal; color: #c2ebcb }
+  summary i::after { content: "⌄" }
+  details[open] summary i::after { content: "⌃" }
+  details[open] summary { border-color: #f2d697 }
+  summary:focus-visible { outline: 3px solid #f5f1e5; outline-offset: 4px }
+  section { margin-inline: 28px 16px; padding-block: 16px; border-left: 1px solid #c2ebcb }
+  p { position: relative; margin: 0 0 12px; padding-left: 24px }
+  p::before { content: ""; position: absolute; width: 16px; height: 9px; left: 0; top: .5em; border-bottom: 1px solid #c2ebcb; border-radius: 0 0 100% }
+  b { display: block; color: #f2d697 }
+  @media (max-width: 560px) {
+    summary { border-radius: 28px 4px; padding: 12px }
+    summary::before { left: 50% }
+    section { margin-left: 12px }
+  }
+</style>
+<main>
+  <h1>Practice rooms</h1>
+  <details>
+    <summary><span>North annex rehearsal room with adjustable piano bench</span><i aria-hidden="true"></i></summary>
+    <section>
+      <p><b>Hours</b>8 am – 6 pm</p>
+      <p><b>Access instructions</b>Collect the key at reception.</p>
+    </section>
+  </details>
+  <details>
+    <summary><span>West studio</span><i aria-hidden="true"></i></summary>
+    <section>
+      <p><b>Hours</b>9 am – 4 pm</p>
+      <p><b>Access instructions</b>Use the west lift to level two.</p>
+    </section>
+  </details>
+</main>
+</html>
