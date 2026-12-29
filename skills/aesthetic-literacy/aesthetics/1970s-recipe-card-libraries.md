@@ -5,6 +5,7 @@ family: material-print-craft
 era: 1970s commercial boxed recipe-card collections, with earlier precedents and later continuations
 aliases: ["seventies recipe-card libraries", "1970s boxed recipe cards", "1970s cooking-card libraries"]
 status: canonical
+interface_tasks: ["Organize a collection"]
 evidence_level: standard
 related: ["skeuomorphism", "cottagecore", "harvest-market-chalkboard"]
 subsets: []

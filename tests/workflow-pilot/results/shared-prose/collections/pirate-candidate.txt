@@ -1,0 +1,34 @@
+## Evidence — aesthetic comparison
+
+The project’s Aesthetic Literacy index resolves **swashbuckler aesthetic** to **Piratecore** (`piratecore`). New Romantic is a documented emphasis within that entry.
+
+| Dimension | Piratecore | Vampire Goth |
+|---|---|---|
+| Palette | Crimson, gold, cream, vivid contrasts | Black, burgundy, ivory, silver |
+| Texture | Gathered cloth, leather, damask | Velvet, tonal brocade, lace |
+| Shape and space | Expansive folds, diagonal straps, cinched centers, repeated hardware | Elongated symmetry, fitted centers, concentrated jewels |
+| Cultural meaning | Maritime adventure and theatrical rebellion | Nocturnal aristocratic romance |
+
+Both entries draw from dress. Neither establishes historical interface typography or animation timing.
+
+**Direction — Piratecore, colorful New Romantic, contemporary revival.** The documented combination of red damask, yellow-and-black sash and pale blue stocking provides a particularly strong precedent for conspicuous high-seas finery.
+
+## Proposal — festival crew selector
+
+**Desktop.** A folded crimson masthead announces *Choose Your Privateer Crew*. Below, a broad sailcloth manifest aligns Crew, Shift, Duty and Choose columns. Each row gathers into a narrow riveted strap with a radio clasp. Selecting a crew folds a striped sash around its clasp and displays **Selected**. A side panel summarizes the choice and offers **Join this crew**.
+
+**Phone.** Stack crews vertically, retaining their order, visible field labels and aligned clasps. Let “Quartermaster for the Northern Archipelago” wrap completely. Place confirmation below the roster. Maintain 44px targets and 16px control text.
+
+**Implementation tokens**
+
+| Role | Proposed value |
+|---|---|
+| Surround / cloth / ink | `#242722` / `#EFE5CD` / `#242722` |
+| Muted / action / secondary / brass | `#573E30` / `#8E3336` / `#355F70` / `#B49A61` |
+| Typography | Georgia, serif, sentence case, normal tracking, headings 700 40/46px, body and controls 400 16/24px |
+| Radii / spacing | 2/8/16px, spacing 4/8/12/18/24/36px |
+| Motion | Immediate selection, optional 120ms ease-out hover, disabled for reduced motion |
+
+**Artwork failure.** Semantic HTML preserves every comparison, radio choice, confirmation and inline status. CSS borders, folded bands, laced dividers and rivets preserve the silhouette. Keep text on opaque cloth, links underlined and focus outlined at 3px.
+
+Avoid sepia-only styling, weapon controls and claims of historical authenticity. Verify accent contrast separately. No automatic dark variant is specified. No files were edited.

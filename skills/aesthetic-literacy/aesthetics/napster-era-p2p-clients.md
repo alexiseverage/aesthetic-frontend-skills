@@ -5,6 +5,7 @@ family: digital-internet-native
 era: Late 1990s to mid-2000s file-sharing interfaces, with dated continuations
 aliases: ["early peer-to-peer client UI", "Napster-era file-sharing interfaces"]
 status: canonical
+source_forms: ["Software interface"]
 evidence_level: standard
 related: ["early-internet", "web-2-gloss", "skeuomorphism"]
 subsets: []

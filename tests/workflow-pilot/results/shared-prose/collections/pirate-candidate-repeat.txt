@@ -1,0 +1,32 @@
+## Evidence from the project catalog
+
+The local index resolves *swashbuckler aesthetic* to **Piratecore** (`piratecore`). Its New Romantic interpretation is a documented emphasis within that entry.
+
+| Direction | Defining characteristics |
+|---|---|
+| Piratecore | Generous gathered cloth, tightly fastened centers, diagonal straps, repeated metalwork and trailing folds. The New Romantic interpretation combines red damask, yellow-and-black sashes and pale blue. |
+| Vampire Goth (`vampire-goth`) | Dark brocade, elongated silhouettes, mirrored ornament and concentrated jeweled clasps convey nocturnal aristocratic romance. |
+
+Both support theatrical finery. Piratecore’s maritime fantasy and repeated fastenings suit crew comparison particularly well. Neither entry establishes historical interface typography or animation timing.
+
+## Proposed developer handoff
+
+**Direction:** Piratecore, colorful New Romantic emphasis, contemporary revival. Frame the expedition explicitly as festival fiction.
+
+### Visual tokens
+
+| Role | Proposed value |
+|---|---|
+| Surround / sailcloth / ink | `#242722` / `#EFE5CD` / `#242722` |
+| Damask / sash / stocking / brass | `#8E3336` / `#F2CB42` / `#AED6E8` / `#B49A61` |
+| Headings | Georgia, serif, 700, 44px/1.1, normal tracking |
+| Labels and body | Georgia, serif, 400, 16px/1.5, sentence case |
+| Geometry | 4px spacing unit, 2px controls, 8px panels |
+
+**Desktop.** Present a broad sailcloth muster roll with aligned Crew, Shift, Duty and Choose columns. Gather each row into a narrow sash ending in a brass radio clasp. Lace the section boundaries. Fold the selected sash around its clasp and display “Selected.” Keep the confirmation button beneath the roster.
+
+**Phone.** Stack crews vertically, repeating shift and duty labels within each cloth panel. Preserve the clasp edge and sash silhouette. Allow “Quartermaster for the Northern Archipelago” to wrap completely. Use 44px minimum touch targets and a 3px focus outline.
+
+**Artwork failure.** Semantic HTML retains every name, shift, duty, radio selection and confirmation. CSS borders, solid colors, folded bands and repeated rivets preserve the visual identity independently of imagery.
+
+**Flags.** Keep updates immediate, including under reduced motion. Check decorative colors for contrast. No separate dark mode proposed. Avoid sepia-only styling, weapon controls and claims of historical authenticity.

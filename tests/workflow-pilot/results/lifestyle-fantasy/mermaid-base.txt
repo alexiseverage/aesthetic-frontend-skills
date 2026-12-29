@@ -1,0 +1,41 @@
+# Fantasy listening index — developer handoff
+
+**Direction:** Mermaidcore (`mermaidcore`), ivory and gold emphasis. Contemporary revival, inferred for the web interface.
+
+## Evidence from the installed catalog
+
+“Mermaid aesthetic” resolves to Mermaidcore. Both directions support ivory, pearls and elaborate ornament. Their construction distinguishes them even in monochrome, without photographs or logos.
+
+| Mermaidcore | Princesscore |
+|---|---|
+| Radial shell ribs, spirals and curved marine silhouettes | Fitted center expanding into gathered, ceremonial edges |
+| Concentric nacre relief around quiet insets | Layered fabric folds, tied ribbons and jeweled framing |
+
+Mermaidcore suits the coastal recordings because shell geometry can organize listening and selection. Princesscore would frame the experience as a courtly invitation. Neither entry establishes historical fonts or animation timings.
+
+## Proposed implementation
+
+**Tokens and structure**
+
+- Ivory background `#F7F0DF`, opaque inset `#FFF9EF`, ink and primary `#163C4B`, muted `#436573`, decorative gold `#B18B45`, white action text.
+- Georgia, serif italic 400, 40px/1.2 headings. System-ui, sans-serif 400, 18px/1.5 labels, 700 selected. Normal tracking, sentence case, tabular durations.
+- Ribbed fan-shaped recording selectors, 22px curved tray, 8px buttons, 4px spacing unit. Restrained radial gradients outside text. Avoid ribbon framing and glitter over labels.
+
+**Desktop selection**
+
+Present two native radio choices beside a listening tray.
+
+○ NorthernCoastFieldRecordings · Take 7 · 03:50
+● NorthernCoastFieldRecordings · **Take 9 · 04:15 · Selected**
+
+Repeat the complete selected identity above **Save take 9 offline**. Bind playback and saving to the unique take ID. Cache only take 9. Announce “Take 9 saved offline” after successful storage.
+
+**Phone and large type**
+
+Stack choices above the tray. Wrap long titles anywhere, preserve take numbers and durations on separate lines, and retain a double selected edge, checked radio and explicit text. Use 44px minimum targets.
+
+**Keyboard and fallbacks**
+
+Tab enters the group, arrows change selection, Space selects, and Enter or Space activates Save. Provide a distinct 3px focus outline. Disable optional 140ms ease-out highlights under reduced motion. Preserve native controls without decoration. On storage failure, retain selection and announce Retry or offer a take-specific download.
+
+**Flags:** Verify gold contrast and enlarged-text reflow. Dark mode remains unspecified. No files edited or interface tested.

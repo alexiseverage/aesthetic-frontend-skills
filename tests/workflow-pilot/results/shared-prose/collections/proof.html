@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edition, screening and loan directory studies</title>
+<style>
+  * { box-sizing: border-box; min-width: 0 }
+  body { margin: auto; max-width: 65rem; background: #191a17; color: #191a17;
+    font: 1rem/1.4 Georgia, serif; overflow-wrap: anywhere; padding: 12px }
+  section { margin-block: 12px 24px }
+  button { font: inherit; cursor: pointer; min-height: 44px; padding: 8px 12px;
+    border: 1px solid; background: transparent; color: inherit }
+  button:focus-visible { outline: 3px solid currentColor; outline-offset: 3px }
+  h1, h2, p { margin: 0 }
+  h1 { font-size: 1.6rem }
+  .library { background: #dfdcc8; padding: 12px; border: 5px double }
+  article { display: grid; grid-template-columns: 23% auto 1fr; margin-block: 10px; border: 1px solid }
+  header { text-align: center; padding: 8px; align-content: center }
+  .art { height: 85px; background: radial-gradient(circle at 62% 45%, #fffdb4 0 12%, transparent 13%),
+    linear-gradient(#473258,#ed7892,#ffb760); margin-top: 4px }
+  .art::after { display: block; content: ""; height: 100%;
+    background: repeating-linear-gradient(115deg,#33283f 0 2px,#433152 2px 4px);
+    clip-path: polygon(0 70%,22% 20%,26% 34%,29% 30%,50% 82%,80% 54%,100% 78%,100% 100%,0 100%) }
+  h2 { writing-mode: vertical-rl; padding: 8px; font: bold 1.1rem monospace;
+    border-inline: none; border-block: 4px double; text-align: center; letter-spacing: .08em }
+  .notes { padding: 14px; align-content: center }
+  .track { display: grid; gap: 8px; grid-template-columns: 3ch 1fr; margin: 8px 0 14px }
+  .notes button { background: #191a17; color: white }
+  .notes button:focus-visible { outline-color: #191a17 }
+  output { display: block }
+  .dome { font-family: system-ui, sans-serif; background: #10294c; color: #edf9f6; border-radius: 24px }
+  .sky { border-radius: 24px 24px 50% 50% / 24px 24px 22px 22px; border-bottom: 4px solid #56c6df;
+    background: #071735 radial-gradient(ellipse at bottom, #63d2ed, #4856a0 44%, #071735 80%) }
+  svg { width: 100%; display: block; height: 165px }
+  .film { display: flex; align-items: center; gap: 14px; justify-content: space-between; padding: 18px }
+  .film button { border: none; border-radius: 16px; text-align: left; font-weight: bold;
+    color: #071735; background: #99e7f6 }
+  .film button:focus-visible { outline-color: white }
+  .cabinet { display: grid; grid-template-columns: 2fr 3fr; gap: 10px;
+    background: #3b2b23; padding: 10px; border: 6px ridge #ae905a }
+  .drawers { display: grid; gap: 10px }
+  .drawers button { background: #e9dfc5; border: 5px double #664733; color: #272b27 }
+  .drawers button:focus-visible { outline-color: white }
+  [aria-pressed=true]::before { content: 'Selected'; display: block; font-weight: bold }
+  #slip { background: #e9dfc5; padding: 14px; border: 8px ridge #956d42 }
+  #slip p { padding-block: 8px; border-top: 1px solid }
+  @media (max-width: 42rem) {
+    .track { grid-template-columns: max-content 1fr; margin-inline: -9px }
+    article, .cabinet { grid-template-columns: 1fr }
+    h2 { writing-mode: horizontal-tb }
+    .film { flex-direction: column; align-items: start }
+  }
+</style>
+<main>
+  <section class="library" aria-label="Reissues">
+    <h1>North Fell Tapes</h1>
+    <article>
+      <header>Frost Spire<div class="art"></div></header>
+      <h2>NF-12</h2>
+      <div class="notes">2012 edition · Requested track absent</div>
+    </article>
+    <article>
+      <header>Frost Spire<div class="art"></div></header>
+      <h2>NF-28</h2>
+      <div class="notes">
+        2024 edition
+        <div class="track"><b>B3</b><span>Under the Northern Observatory at First Snow</span></div>
+        <button id="request">Request B3</button>
+      </div>
+    </article>
+    <output id="receipt"></output>
+  </section>
+  <section class="dome" aria-label="Screening">
+    <div class="sky">
+      <svg viewBox="0 0 280 165" role="img" aria-label="Orca crossing the moon">
+        <defs>
+          <radialGradient id="moon" cx=".35" cy=".25" r=".8">
+            <stop stop-color="white"/><stop offset="1" stop-color="#bae4f7"/>
+          </radialGradient>
+        </defs>
+        <circle cx="142" cy="83" r="70" fill="url(#moon)"/>
+        <g fill="#091332" stroke="#96defa">
+          <path d="M40 128 Q57 123 62 108 Q72 116 66 124 Q90 110 116 78 Q119 55 109 37 Q133 46 142 64 C185 43 216 58 222 76 Q199 103 149 99 Q131 124 108 120 L117 106 Q90 116 68 132 Q58 149 42 142 L55 132 Z"/>
+          <path fill="#edf9f6" d="M218 78 Q193 101 149 95 L152 87 Q196 88 218 78 M181 71 Q187 62 200 67 Q191 78 181 71"/>
+        </g>
+        <g fill="none" stroke="#d6fafa">
+          <circle cx="226" cy="55" r="5"/><circle cx="219" cy="37" r="3"/><circle cx="233" cy="23" r="2"/>
+        </g>
+      </svg>
+    </div>
+    <div class="film">
+      <button aria-expanded="false" aria-controls="show">Orca and the Impossible Midnight Rainbow</button>
+      <p id="show" hidden>11 am · Ages 6+ · North dome</p>
+    </div>
+  </section>
+  <section class="cabinet" aria-label="Loan collection">
+    <div class="drawers">
+      <button aria-pressed="false" data-inventory="C-31">C-31 · Nautilus cup with gilt stem</button>
+      <button aria-pressed="false" data-inventory="C-37">C-37 · North coast engraved nautilus drinking cup</button>
+      <button aria-pressed="false" data-inventory="C-48">C-48 · Nautilus cup with coral foot</button>
+    </div>
+    <section id="slip" aria-label="Provenance" aria-live="polite">
+      <strong>Choose a cup</strong>
+      <p>Ownership record</p>
+    </section>
+  </section>
+</main>
+<script>
+  document.querySelector('#request').onclick = () => {
+    const edition = document.querySelector('article:last-of-type')
+    const fields = [...edition.querySelectorAll('h2, b, span')].map(el => el.textContent)
+    document.querySelector('#receipt').textContent = 'Requested ' + fields.join(' · ')
+  }
+  document.querySelector('.film button').onclick = event => {
+    const details = document.querySelector('#show')
+    details.hidden = !details.hidden
+    event.target.setAttribute('aria-expanded', !details.hidden)
+  }
+  const histories = {
+    'C-31': '1992 · Pier collection',
+    'C-37': '1904 · Coast collection. Ownership unknown until 1998 · Harbour museum.',
+    'C-48': '2014 · City collection'
+  }
+  const compact = matchMedia('(max-width: 42rem)')
+  function placeSlip() {
+    const active = document.querySelector('[aria-pressed=true]')
+    const slip = document.querySelector('#slip')
+    if (compact.matches && active) active.after(slip)
+    else document.querySelector('.cabinet').append(slip)
+  }
+  compact.addEventListener('change', placeSlip)
+  const cups = document.querySelectorAll('.drawers button')
+  cups.forEach(cup => {
+    cup.onclick = () => {
+      cups.forEach(item => item.setAttribute('aria-pressed', item === cup))
+      const slip = document.querySelector('#slip')
+      slip.querySelector('strong').textContent = cup.textContent
+      slip.querySelector('p').textContent = histories[cup.dataset.inventory]
+      placeSlip()
+    }
+  })
+</script>
+</html>

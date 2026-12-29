@@ -2,7 +2,8 @@
 slug: dungeon-synth
 label: Dungeon Synth Sleeve Culture
 first_researched: "2026-11-12"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Direct full-cover/J-card inspection on artist and label Bandcamp records, primary label interview and community design/history guides"
 image_count: 30
 evidence_level: standard
@@ -11,6 +12,36 @@ aliases: ["dungeon synth sleeve aesthetic"]
 ---
 
 # Dungeon Synth Sleeve Culture
+
+## Current Synthesis — 2026-12-29
+
+An unfolded cassette insert puts a fantasy world and its edition details on the same sheet. Secret Stairways gives the illustration room beside a narrow spine and a small track panel. In Gothmog’s fiery remaster artwork, a handwritten number identifies an individual copy. Even the lettering can fall away. Chaucerian Myth’s manuscript scene (DS20) has no visible added title.
+
+This account concerns sleeve design. The [audit](#direct-media-audit) favors the later revival and includes only two unfolded J-cards. KAP’s [community history](https://dungeon-synth.neocities.org/history) distinguishes 1990s tape exchange from later naming and the 2010s revival.
+
+## Work and Claim Record (v1)
+
+Each v1 key is followed by the original `artifact_id` or `record_id` from the [ledger](../media-audits/dungeon-synth.json). Both observations come from the 2026-11-12 inspection of full publications fitted to a 1280×720 viewport.
+
+### Enchantment of the Ring
+
+- **Work ID:** `secret-stairways-enchantment`. Ledger `https://secretstairways.bandcamp.com/album/enchantment-of-the-ring`. Secret Stairways, [release](https://secretstairways.bandcamp.com/album/enchantment-of-the-ring).
+- **Inspected view:** `ds31` · Still. Ledger `DS31`. [Unfolded J-card](https://f4.bcbits.com/img/a0216647154_10.jpg), full panel layout.
+- **Handling:** Secret Stairways publication. Artwork credit and permissions unverified. Link only.
+
+### Medieval Journeys
+
+- **Work ID:** `gothmog-medieval-journeys`. Ledger `https://a-spell-enraged.bandcamp.com/album/medieval-journeys-remastered`. Gothmog, [remaster published by A Spell Enraged](https://a-spell-enraged.bandcamp.com/album/medieval-journeys-remastered).
+- **Inspected view:** `ds33` · Still. Ledger `DS33`. [Unfolded J-card](https://f4.bcbits.com/img/a1462983899_10.jpg), front, spine and numbering field.
+- **Handling:** A Spell Enraged publication. Artwork credit and permissions unverified. Link only.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `folds` · Observed | A narrow vertical spine separates a large illustrated front and a rotated notes panel in `ds31`. | Panel sizes are clear. Small print is hard to resolve. |
+| `numbering` · Observed | A blue handwritten 1 occupies a copy field beside a red and orange cover in `ds33`. | Identifies a copy. An edition code serves a separate purpose. |
+| `edition-heading` · Proposed | Use the spine in `ds31` as an edition heading above its tracks on phones. | Check that a wrapped title still belongs to the right edition with the cover hidden. |
 
 ## Source / Evidence Links
 
@@ -274,3 +305,5 @@ Cite exact artwork credits when known and mark missing artist attribution as unr
 ## Research Updates
 
 2026-11-12 — Initial deep profile. Thirty-four complete independent-release records, thirty qualifying and four boundaries. Alternate formats grouped; source credits and future release date distinguished. No audio listening or motion timing claimed. Implementing-agent self-review checked source support, uniqueness, boundaries and application inference; no independent reviewer is claimed.
+
+- 2026-12-29: Linked the phone layout proposal to the existing J-card observations. Preserved the release records, sample and historical limits. No new inspection or audio claim.

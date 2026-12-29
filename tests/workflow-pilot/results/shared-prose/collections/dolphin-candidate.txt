@@ -1,0 +1,40 @@
+## Evidence from the project catalog
+
+**New Age Dolphin Fantasy** (`new-age-dolphin-fantasy`) is the canonical entry for cosmic dolphin fantasy. Orcas are a documented variation. Its defining features are smoothly modeled cetaceans, luminous open depth framed by dark edges, and impossible relationships between ocean, light and sky.
+
+**Frutiger Aero** (`frutiger-aero`) shares watery luminosity but expresses mid-2000s technological optimism through reflective glass, rounded controls, layered surfaces and humanist typography.
+
+The fantasy direction better serves the planetarium’s marine dream. Its artwork establishes the world visitors enter. The historical references establish neither interface typography nor animation timing.
+
+## Proposed developer handoff
+
+**Direction:** New Age Dolphin Fantasy, orca emphasis, contemporary revival.
+
+### Desktop
+
+Two sweeping orcas rise through cobalt water toward an oversized moon and midnight rainbow. Dark coral frames the edges. White caustic patterns lead toward the luminous centre.
+
+A curved waterline becomes the upper edge of an opaque programme panel. Each screening occupies one row with aligned **Title · Start time · Ages · Room** columns. “Orca and the Impossible Midnight Rainbow” remains fully visible alongside its three corresponding values. Use actual programme data.
+
+### Phone
+
+Crop peripheral reef detail first, preserving the orcas and moon. Stack screenings vertically. Let the complete title wrap, followed immediately by labelled start time, age range and room. Keep all three visible without expansion or horizontal scrolling.
+
+### Implementation tokens
+
+| Role | Proposed value |
+|---|---|
+| Background / panel | `#071735` / `#10294C` |
+| Text / secondary text | `#EDF9F6` / `#A8D8E7` |
+| Primary / secondary / accent | `#56C6DF` / `#7060C6` / `#E9BB78` |
+| Heading | Trebuchet MS, sans-serif, 700, 34/40px |
+| Programme text | system-ui, sans-serif, 400, 16/24px |
+| Geometry | 12px controls, 36px panel, 4px spacing unit |
+
+Use tabular times, fine wave dividers, underlined links and 44px touch targets. Avoid glossy software chrome and generic wildlife photography.
+
+### Artwork failure and accessibility
+
+Retain an inline SVG orca against a moon, CSS gradients, curved waterline and every screening detail in semantic HTML. Keep the scene still under reduced motion. The proposed text/panel pair achieves 13.50:1 contrast. Verify interactive states separately.
+
+No project files edited.

@@ -1,0 +1,31 @@
+# Museum loan directory — developer handoff
+
+## Evidence and direction
+
+**Wunderkammer / Cabinets of Curiosities** (`wunderkammer`) is the canonical match for Cabinet of curiosities. Its historical scope includes entire rooms and connected spaces. Unequal compartments, diverse objects, nested framing and legible inventory and provenance are essential.
+
+**Dark Academia** (`dark-academia`) organizes experience around scholarship. Warm, muted colors, aged paper, editorial serifs, symmetrical shelves and quiet reading surfaces evoke institutional study. It suits extended research, but the cabinet better supports discovering and comparing objects within a private collection.
+
+Proceed with **Wunderkammer, room-scale emphasis**, in contemporary revival mode. Room-scale is a documented interpretation of the parent entry.
+
+## Proposed visitor experience
+
+**Desktop.** Enter a collector’s room through a continuous wall of differently proportioned display bays. Smaller framed compartments surround a generous central recess. Keep neighboring objects visible during inspection.
+
+A labelled search field filters the collection. Show all three cups with complete titles, inventory numbers and distinguishing catalog metadata. Selecting **North coast engraved nautilus drinking cup** opens the central recess. Repeat its title and inventory number on the adjacent provenance slip.
+
+Present ownership chronologically, with linked sources. Insert a clearly bounded **Ownership unknown** entry between documented owners. Show dates only where supported. Preserve uncertainty about acquisition and transfer.
+
+**Phone.** Reflow compartments into a vertical sequence. Place the provenance slip immediately beneath the selected cup inside its frame. Wrap titles and fields, retain comparison navigation and provide 44px touch targets.
+
+**Artwork unavailable.** Preserve CSS-built framing, compartment proportions, inventory plates, descriptive text, search, selection and provenance. Display an inline “Image unavailable” notice. All essential content remains semantic HTML.
+
+## Proposed implementation
+
+- **Materials:** `#3B2B23` wood surround, `#E9DFC5` slips, `#272B27` ink, `#AE905A` decorative brass. Use inset bands and 1px engraved rules.
+- **Type:** Georgia, serif, 40px headings, 16px/1.5 body, 13px monospace inventory IDs.
+- **Controls:** Square buttons, 3px focus outlines, underlined links, explicit selected labels, 4px spacing unit. Optional 160ms ease-out disclosure becomes immediate with reduced motion.
+
+Avoid fabricated provenance, skull collages and ornamental script. Verify accent contrast separately. No automatic dark variant assumed.
+
+*Evidence comes from the two installed entries. Interface behavior and numeric values are proposals. No files edited.*

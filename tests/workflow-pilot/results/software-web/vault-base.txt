@@ -1,0 +1,40 @@
+## Evidence
+
+The installed Aesthetic Literacy index resolves **psychonaut archive web** to **Psychonaut Vault Web** (`psychonaut-vault-web`).
+
+Its defining features are a navigable taxonomy, attributed documents, practical reading surfaces and an authored exploratory frame. Pale cream indexes, ordinary document typography, underlined links, ruled rectangles and dense directories are documented characteristics. Stillness is appropriate.
+
+**Psychedelic** (`psychedelic`) derives from counterculture poster design. Distorted lettering, organic contours, layered inks and optical tension create immersion. Its expressive composition would compete with identifying similarly titled records.
+
+## Proposed developer handoff
+
+Use **Psychonaut Vault Web, pale index emphasis**, in nostalgic quotation mode. Treat the emphasis as a design choice within the canonical direction.
+
+### Visual specification
+
+| Role | Proposed value |
+|---|---|
+| Background / reading surface | `#FFF8DC` / `#FFFFFF` |
+| Ink / secondary text | `#211C2B` / `#51465F` |
+| Links / visited / accent | `#183D89` / `#653575` / `#653575` |
+| Body | Georgia, serif, 16px/1.55 |
+| Headings | Georgia, serif, bold 24px/1.25 |
+| Index / metadata | Arial, sans-serif, 16px / monospace, 14px |
+| Geometry | 1px rules, square controls, 3px panels |
+| Spacing / motion | 4/8/12/16/24/36px, immediate transitions |
+
+Keep natural casing and normal tracking. Frame the masthead with nested CSS borders and typographic stars. Include a volunteer-maintained credit and genuine update date. Avoid neon swirls and image-dependent navigation.
+
+### Finding and reading the record
+
+**Desktop:** Place a compact section directory beside a 65ch reading column. Follow **Field journals → Sky → 2018**. Show both matching titles as separate underlined links, each accompanied by its author, year and unique record ID. Include those identifiers in each link’s accessible name.
+
+Open **Northern Lights After Midnight — Noor — 2018**. Repeat its attribution above the entry. Expand **Field notes** inline using native disclosure. Keep the breadcrumb, bordered current-section label and return link visible.
+
+**Phone:** Stack the breadcrumb, section selector, wrapping record rows and reading column. Move secondary directories below the content. Preserve the decorative text frame, 44px targets and 3px focus outlines.
+
+### Verification flags
+
+Test offline with images disabled, keyboard navigation and duplicate records. Blue links on cream calculate to 9.53:1 contrast. Verify remaining states separately. No motion dependency or automatic dark theme is proposed.
+
+The journal content was outside the permitted evidence, so this describes the intended reading flow. Noor’s notes remain unverified.

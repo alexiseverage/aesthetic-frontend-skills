@@ -1,0 +1,35 @@
+## Evidence from the project dictionary
+
+**Palm Beach Prep** (`palm-beach-prep`) is the canonical match for print-led resort prep. Club sports print is an emphasis within this direction. PB25 documents sporting imagery and hand-drawn golf numerals. The wider entry establishes expressive contours, large pictorial repeats, tiny fillers, vivid color relationships and pale trim around quiet surfaces.
+
+**Ivy League Prep** (`ivy-league-prep`) draws on collegiate tailoring, tactile fabrics, disciplined repp stripes, checks, varsity lettering and concentrated ornament. Both directions support still compositions.
+
+**Monochrome test:** Remove photographs, logos and color. Palm Beach remains recognizable through irregular, interlocking pictures at multiple scales surrounding a scalloped writing plane. Ivy retains orderly parallel bands, tailored edges, restrained lettering and broad uninterrupted fields. Sporting subject matter alone cannot distinguish them.
+
+## Proposed developer handoff
+
+Use **Palm Beach Prep with a club sports print emphasis**, interpreted as a contemporary revival.
+
+**Visual system** — Draw an original seamless repeat of oversized golf clubs, numbered pennants, tiny balls and uneven hatching. Frame one cream listening index with scalloped trim. Avoid crests, regimental stripes and copied signatures.
+
+| Token | Proposed value |
+|---|---|
+| Surround / surface / ink | `#F27CAF` / `#FFF8E9` / `#175444` |
+| Action / label | `#B92768` / `#FFFFFF` |
+| Heading | Georgia, serif, italic 40px/1.15 |
+| Controls and metadata | Arial, sans-serif, 16px/1.5 |
+| Spacing / control radius | 4px increments / 8px |
+| Motion | Immediate state changes |
+
+**Desktop** — Use a native radio group with full accessible labels and tabular durations.
+
+- ○ NorthernCoastFieldRecordings · Take 7 · 03:50
+- ◉ **NorthernCoastFieldRecordings · Take 9 · 04:15 · Selected**
+
+Give the checked row a double edge and place **Save take 9 offline** beneath it. Bind selection and storage to the unique recording ID.
+
+**Phone and large type** — Crop the repeat to a headband retaining both motif scales. Stack each wrapping title above its take, duration and status. Use `overflow-wrap:anywhere`, auto-height rows and 44px minimum targets.
+
+**Keyboard and fallback** — Tab enters the group, arrows change selection, Space selects, and Enter or Space activates Save. Provide a distinct 3px focus outline. Announce saving, success or retry inline. Verify storage before reporting success. If offline storage is unavailable, offer a direct take-9 download. Preserve readable controls without artwork or custom fonts.
+
+**Flags** — Check focus contrast and 200% text resizing. Dark mode remains unspecified. No edits or runtime tests performed.

@@ -1,0 +1,40 @@
+## Evidence · Direction
+
+The project index maps **Flash animation portal aesthetic** to **Flash Portal Vernacular** (`flash-portal-vernacular`).
+
+| Direction | Defining relationship |
+|---|---|
+| Flash Portal Vernacular | Community rankings, creator credits and judging surround a bounded, playable stage. Dense navigation, dimensional controls and explicit playback states invite participation. |
+| Early Video-Sharing Channels (`early-video-sharing-channels`) | An individually customized skin surrounds a landscape player, creator profile, upload library and social modules. Personal authorship organizes discovery. |
+
+Choose **Flash Portal Vernacular**, with the documented friendly blue, rounded Miniclip emphasis. This is an observed treatment within the entry, not a separate indexed variant. The festival’s shared judging experience makes the portal the stronger fit.
+
+## Proposal · Developer handoff
+
+**Intent:** Nostalgic quotation. Make participation recognizable through the interface itself.
+
+| Token | Proposed value |
+|---|---|
+| Background / surface | `#123B68` / `#F4FAFF` |
+| Text / muted | `#102D49` / `#405B73` |
+| Primary / secondary / accent | `#075DA8` / `#A9D9FA` / `#FFD451` |
+| Headings | Impact, Arial Narrow, sans-serif, 700, 36/40px |
+| Body / controls | Arial, sans-serif, 400/700, 16/24px |
+| Geometry | 6/12/18px radii, 2px borders, inset highlights |
+| Spacing / motion | 4/8/12/16/24/32px, 120–200ms ease-out |
+
+Use normal tracking, uppercase section headings and natural-case titles.
+
+**Discovery and orientation**
+
+- Build a raised blue festival masthead with compact category tabs. Mark **Animation** with a pressed edge and `aria-current`.
+- Provide a labelled title/creator search with visible focus. Ranked rows use underlined links reading **North Wind Over The Salt Flats — Iris** and **North Wind Over The Salt Flats — Leo**. Give each submission a distinct stable ID.
+- Repeat the selected title and creator above the inset stage. Mark its row **Now previewing**. Provide raised Play, Pause and Restart controls, actual progress and an inline vote group.
+- Persist votes by submission ID. Announce **Your vote for Iris is saved on this device**. Never imply public totals.
+
+**Desktop:** Rankings beside the stage.
+**Phone:** Wrap title and credit together above the stage, followed by controls, voting and rankings. Preserve selection and 44px targets.
+
+**Flags:** Keep identity, navigation and status in HTML. Test with images disabled. Verify contrast and focus states, suppress optional motion under reduced motion, and avoid fake loaders, autoplay and decorative social controls. No separate dark theme proposed.
+
+No files edited.

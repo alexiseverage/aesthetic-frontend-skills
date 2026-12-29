@@ -1,0 +1,38 @@
+## Evidence and direction
+
+The project’s aesthetic index resolves **Vamp goth** to **Vampire Goth** (`vampire-goth`). Gothic Revival (`gothic-revival`) is a separate canonical direction.
+
+| Dimension | Vampire Goth | Gothic Revival |
+|---|---|---|
+| Palette | Black, burgundy, occasional gold and ivory | Wood, plaster, gilt and polychrome |
+| Typography | No established universal face | Inscriptional lettering and occasional blackletter |
+| Texture | Brocade, velvet, lace, polished metal | Carved wood, iron, glass, tile |
+| Shape | Fitted silhouettes, pointed collars, clasps | Lancets, arches, tracery |
+| Motion | Weight and drape implied | Static architectural ornament |
+| Space | Mirrored framing around a dark center | Ornament arranged in structural bays |
+| Cultural cues | Aristocratic dress and vampire fiction | Medievalist architectural revival |
+
+**Proceed with Vampire Goth, emphasizing gold brocade.** Its formal dress vocabulary suits an evening costume exhibition and nocturnal romance. Patterned framing is strongly documented. Gold is a documented exception, and its prominence here is a creative choice.
+
+## Proposed developer handoff
+
+**Connotation — Contemporary revival.** Preserve dark material depth, elongated proportions, concentrated silver fastenings and romantic restraint. Avoid cathedral tracery, novelty fangs and blood effects.
+
+**Desktop.** Mirrored gold brocade panels frame a narrow, uninterrupted dark reading surface. A pointed collar-like heading crowns “Choose an audio tour.” Each selectable row aligns a silver clasp radio, complete tour title and language in consistent columns. Thin rules separate choices. Selection closes the clasp and adds “Selected.”
+
+**Phone.** Narrow the brocade margins first. Stack language beneath each title, keeping the clasp beside the complete group. “The Countess and the House of Winter Roses” wraps naturally without truncation. Make the entire row tappable, with a minimum 44px target.
+
+**Implementation tokens**
+
+| Role | Proposed value |
+|---|---|
+| Background / surface | `#171019` / `#251A28` |
+| Text / muted | `#F1E8DA` / `#CCC1CE` |
+| Action / brocade / clasp | `#F1E8DA` / `#C5A05B` / `#BEB7C5` |
+| Heading / title | Georgia, serif, 48px / 20px |
+| Language / controls | System sans-serif, 16px/1.5 |
+| Spacing / control radius | 4px base / 2px |
+
+**Artwork failure and accessibility.** Retain opaque surfaces, CSS pointed borders, live HTML titles and languages, native radio semantics, explicit selection text and a 3px focus outline. Use immediate state changes without compulsory animation. Verify focus and selected-state contrast separately. The ivory-on-dark reading pair is documented at 13.76:1.
+
+No files edited.

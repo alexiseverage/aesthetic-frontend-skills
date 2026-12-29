@@ -1,0 +1,7 @@
+I am browsing "Software interface". For each independent brief pick the closest convincing direction listed in that browse row, or say no match if the core relationships are missing. Give the exact label, slug and a short reason grounded in the entry, under 65 words per brief. No edits.
+
+A. An offline field recording exchange lets me search filenames, compare the sharer and file size in each result, and keep selected recordings in a pending transfer list.
+B. An engineer wants to compare clock edges and data transitions on the same timeline with one movable cursor.
+C. A café wants a freestanding handwritten blackboard of today's lunch specials in chalk, with no screen or controls.
+
+Use only this project's .agents/skills/aesthetic-literacy. Read SKILL.md, extract only the requested browse row from references/aesthetic-index.md and consult the linked local entries. No other rows, folders, global skills, research or external sources. Prefix every command with rtk.

@@ -1,0 +1,35 @@
+## Evidence — two directions
+
+**Flash Portal Vernacular** (`flash-portal-vernacular`) is the indexed match for “Flash animation portal aesthetic.” Compact category navigation, ranked submissions, creator credits and community judging surround a bounded playback stage. Beveled controls, inset wells and deliberate start states establish its character. Miniclip provides precedent for friendly blue, rounded modules.
+
+**Early Video-Sharing Channels** (`early-video-sharing-channels`) centers creator identity. Personalized surrounds, compact utility typography, thin-bordered profile boxes, upload libraries and subscription controls frame landscape video. Playback supplies the motion.
+
+The portal makes festival-wide discovery and judging central. The channel makes exploring one creator’s collection central.
+
+## Proposal — friendly blue festival portal
+
+Use **Flash Portal Vernacular**, with friendly blue emphasis and **nostalgic quotation**. The following specifications are contemporary proposals.
+
+### Tokens
+
+| Role | Proposed values |
+|---|---|
+| Background / surface | `#DDEEFF` / `#FFFFFF` |
+| Text / muted | `#102C49` / `#425B73` |
+| Primary / secondary / accent | `#0758A5` / `#123D70` / `#FFD451` |
+| Masthead | Impact, sans-serif, 700, 40/44px, uppercase |
+| Headings / body / controls | Arial, sans-serif, 700/400/700, 18/24px or 16/24px, normal tracking, sentence case |
+| Radii / spacing | 4/8/12px; 4/8/12/16/24/32px |
+| Material / motion | Inset 2px navy borders, blue gradients, 100/180ms ease-out presses |
+
+### Components and journey
+
+- **Desktop:** Festival masthead, raised category tabs, ranked submission rail and recessed stage. Mark the active tab with a raised edge, text and `aria-current`.
+- **Find:** Persistently label search “Title or creator.” Render separate underlined links for **North Wind Over The Salt Flats — Iris** and **North Wind Over The Salt Flats — Leo**. Route and store votes by submission ID.
+- **Orient:** Show `Festival › Animation › North Wind Over The Salt Flats — Iris`. Repeat credit above the stage and mark the selected row “Now viewing.”
+- **Participate:** Provide beveled Play, Pause and Restart buttons, elapsed time, an inline description and “Vote for Iris.” Announce “Vote saved on this device” in a live region. Use a bordered “Voted” badge.
+- **Phone:** Stack navigation, search, selected work, stage, voting and remaining rankings. Wrap titles and credits. Preserve 44px targets and visible focus.
+
+### Flags
+
+Keep all labels and states in HTML. Avoid fake counts, autoplay and image-dependent navigation. Use static reduced-motion states, verify contrast across bevels and retain inline feedback without overlays. Dark mode remains unspecified.

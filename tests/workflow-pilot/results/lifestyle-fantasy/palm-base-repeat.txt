@@ -1,0 +1,35 @@
+## Evidence — distinguishing the directions
+
+The project index resolves **print-led resort prep** to **Palm Beach Prep** (`palm-beach-prep`). Club sports print is a documented emphasis within that entry. PB25 supports sporting imagery and hand-drawn golf numerals.
+
+| Dimension | Palm Beach Prep | Ivy League Prep (`ivy-league-prep`) |
+|---|---|---|
+| Palette | Vivid pink, green, turquoise | Navy, cream, burgundy |
+| Type | Looping lettering, drawn numerals | Varsity capitals, restrained serif |
+| Texture | Uneven ink, hatch, dots | Ribbing, wool, repp |
+| Shape | Loose pictorial repeats | Tailored edges, parallel bands |
+| Motion | Still, implied movement | Still, orderly composition |
+| Space | Dense print surrounding quiet trim | Broad quiet fields with disciplined borders |
+| Culture | Resort sportswear | Collegiate sporting dress |
+
+**Monochrome test:** Remove color, photographs and logos. Palm Beach remains recognizable through interlocking illustrations, tiny gap-fill and pale trim. Ivy retains measured stripes, tactile borders and restrained focal ornament.
+
+## Proposal — listening index
+
+Use **Palm Beach Prep, club sports print, contemporary revival**. Draw an original seamless repeat of golf clubs, balls, numbered flags and fine hatching around scalloped cream stationery. Avoid copied signatures and collegiate crests.
+
+**Tokens.** Pink surround `#F27CAF`, cream surface `#FFF8E9`, green ink `#175444`, berry actions `#B92768` with white text. Georgia/serif italic 40px headings, Arial/sans-serif 16px/1.5 controls, bold take labels, tabular durations. Use 4px spacing increments, 8px controls, 18px panels and immediate transitions.
+
+**Desktop selection**
+
+```text
+○ NorthernCoastFieldRecordings   Take 7   03:50
+● NorthernCoastFieldRecordings   Take 9   04:15   Selected
+                                  [Save take 9 offline]
+```
+
+Give the selected row a double border. On phones and at 200% text size, wrap the complete title, stack take and duration beneath it, and retain the selected label and full-width action. Keep 44px targets.
+
+**Keyboard and fallback.** Tab into native radios, use arrows to select, then Tab and Enter/Space to save. Provide a separate 3px focus outline. Cache only the selected recording’s unique ID. Announce “Take 9 saved offline” after verified storage. On failure retain selection and offer Retry. If storage is unavailable, offer a take-specific download. Missing artwork leaves the trimmed index usable.
+
+**Flags.** Verify focus contrast and enlarged-text reflow. No dark variant proposed. No files edited or runtime checks performed.

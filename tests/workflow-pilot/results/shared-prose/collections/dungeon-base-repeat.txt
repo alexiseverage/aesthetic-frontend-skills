@@ -1,0 +1,28 @@
+## Evidence — local aesthetic entries
+
+**Dungeon Synth Sleeve Culture** (`dungeon-synth`) combines an authored fantasy world with the physical hierarchy of cover, spine, track listing and small-label edition details. Full-color painted washes, including vivid blues, lavender, greens and golds, are documented variations. Monochrome is optional. Sleeves are static.
+
+**8-Bit / Pixel Aesthetic** (`8-bit-pixel`) uses a functional raster, repeated tiles, stepped silhouettes, constrained colors and compact bitmap labels. It suits spatial navigation and state tracking. The sleeve hierarchy better supports distinguishing visually identical reissues and locating tracks.
+
+## Proposal — offline library
+
+Proceed with **Dungeon Synth Sleeve Culture, full-color painted emphasis**, in contemporary revival mode. The following specifications are proposed implementation choices.
+
+### Visual tokens
+
+- **Color** — surround `#191A17`, paper `#DFDCC8`, ink/primary `#191A17`, muted `#515746`, secondary `#656D49`, accent `#BCA46A`.
+- **Type** — Georgia, serif, bold 36/40px headings, regular 16/24px body. Monospace 14/20px edition details. Normal tracking, mixed case.
+- **Geometry** — 0px controls, 3px panels, 1px double-rule divisions. Spacing 4/8/12/16/24/32px. Immediate transitions.
+- **Material** — original painted landscapes, narrow spines, paper grain and catalog strips. Avoid invented runes and generic castle decoration.
+
+### Volunteer workflow
+
+**Desktop:** A compact shelf opens into two adjacent unfolded sleeves. Each displays its reissue year, label, catalog number and format above an ordered track list. A labeled local search for “Under the Northern Observatory at First Snow” highlights the matching row and explicitly identifies the other edition’s absence. **Add to request** records the edition, complete title and printed side/track position.
+
+**Phone:** Stack edition summaries beneath search. Show both match statuses, expand the matching track list inline and keep its position beside the wrapping title. Use 44px targets and 16px inputs.
+
+**Missing artwork:** Preserve the framed sleeve, typographic spine, edition identifiers, searchable track lists and request action using local data and live text. Show “Artwork unavailable.”
+
+### Verification flags
+
+Keep reading surfaces opaque, provide visible keyboard focus and text-based selection, and test enlarged text offline. Actual edition and track positions require catalog data. No files edited.

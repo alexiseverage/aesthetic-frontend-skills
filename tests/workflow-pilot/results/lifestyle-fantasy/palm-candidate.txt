@@ -1,0 +1,46 @@
+## Evidence — choosing the direction
+
+The project index resolves **print-led resort prep** to **Palm Beach Prep** (`palm-beach-prep`). Club sports print is a documented emphasis within that entry (PB25, hand-drawn golf numerals), without a separate canonical slug.
+
+| Direction | Monochrome recognition, without photos or logos |
+|---|---|
+| **Palm Beach Prep** | Uneven ink contours, oversized pictorial motifs, tiny dotted and hatched fillers, dense repeats meeting pale trim. |
+| **Ivy League Prep** (`ivy-league-prep`) | Disciplined repp stripes, checks, ribbed edges, tailored symmetry, restrained lettering and broad quiet fields. |
+
+Both accommodate sporting references. Palm Beach makes sport part of the drawing. Ivy organizes it through collegiate tailoring. Neither entry establishes historical interface behavior.
+
+## Proposal — listening index
+
+**Use Palm Beach Prep, club sports print emphasis, in contemporary revival mode.**
+
+### Visual specification
+
+- Draw an original seamless repeat of tumbling golf clubs, numbered flags, balls and fine hatch. Frame one cream listening sheet with scalloped trim. Avoid copied signatures and varsity crests.
+- Use pink `#F27CAF`, turquoise `#3DAEA8` and lime `#B7CB58` for print. Use cream `#FFF8E9`, ink `#175444`, muted `#4B6654` and white-on-raspberry `#B92768` for actions.
+- Set headings in Georgia, serif, italic 40px/1.1. Use Arial, sans-serif, 16px/1.5, regular or bold, normal tracking and sentence case. Use tabular durations.
+- Use 4px spacing increments, 8px controls, 18px panels and immediate state changes.
+
+### Selection and offline behavior
+
+Render a native radio group with two fully labelled rows.
+
+```text
+○ NorthernCoastFieldRecordings
+  Take 7 · 03:50
+
+● NorthernCoastFieldRecordings
+  Take 9 · 04:15 · Selected
+  [Save take 9 offline]
+```
+
+Desktop aligns metadata in columns. Phone crops the repeat to a headband and stacks metadata beneath each title. At 200% text size, allow arbitrary title wrapping without truncation. Keep the checked radio, bold take number, selection text and double border together.
+
+Tab enters the group. Arrow keys change selection, Space selects, and Enter or Space activates Save. Provide 44px targets and a distinct 3px focus outline.
+
+Cache only the selected recording’s stable ID and audio URL. Announce **Take 9 saved offline** after storage succeeds. On failure, retain selection and offer Retry. If caching is unavailable, provide a take-specific download link.
+
+### Flags
+
+Keep controls usable without artwork, custom fonts or motion. Verify focus contrast, enlarged-text reflow and offline playback. Dark mode remains unspecified.
+
+*Sources: project-local Aesthetic Literacy index, both canonical entries and Aesthetic Application guidance. No files edited.*
