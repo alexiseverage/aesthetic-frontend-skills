@@ -2,7 +2,8 @@
 slug: maximalism
 label: Maximalism
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed text sources; bounded 2026 direct-media fashion/decor lens appended"
 image_count: 30
 evidence_level: standard
@@ -12,56 +13,51 @@ aliases: ["more is more", "decorative abundance", "Eclectic Fashion-House Maxima
 
 # Maximalism
 
-> Origin: A broad aesthetic position defined by excess, abundance, and reaction against minimalism. The exact label spans multiple art and design contexts, so this profile treats the repository entry conservatively as a frontend-relevant style of layered color, ornament, pattern, and object-rich visual abundance rather than as a narrowly bounded historical movement.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+In Alessandro Michele’s Gucci collections, a repeated edge holds unlike things together. [Look 23](#map-skirt) puts two immense pink bows over a finely drawn map. Follow the stripe from the cuffs to the jacket band and down to the skirt hem. [A gold dress](#gold-dress) achieves a similar richness with a much narrower palette. Gathered tiers echo one another at collar and hem. The change in density gives the eye a way through the accumulation.
 
-- https://en.wikipedia.org/wiki/Maximalism
-- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+Look for the change of scale in the 2021 décor collection too. On [a cushion and chair](#chair-and-cushion), find the cord separating small flowers from a much larger floral pattern. These are examples of fashion-house Maximalism. Of [30 works](#direct-media-audit), 22 come from one 2017 Gucci runway collection. The study leaves the wider history of the term and its use by other designers and collectors open.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | saturated contrast, jewel tones, rich darks, bright complements, and deliberately busy multi-hue systems | pastels mixed with brights, gold accents, patterned neutrals, and layered color blocking | flat monochrome restraint or pseudo-minimal neutrals dominating the screen |
-| Type | expressive display moments, stacked hierarchy, bold serif/sans mixing, and decorative emphasis with preserved legibility | outlined type, shadowed titling, eccentric scale shifts, and ornamental labels | one-weight neutral systems that erase the sense of exuberance |
-| Texture | pattern, print, collage, velvet or lacquer implication, dense illustration, decorative grain, and object-rich surfaces | wallpaper cues, mixed materials, frames, trims, and layered embellishment | sterile glass-flat surfaces with no tactile or ornamental density |
-| Shape | layered frames, mixed motifs, repeated ornaments, scallops, curves, hard edges, and composition built from accumulation | sticker-like overlays, gallery walls, mixed containers, and dramatic silhouettes | a single clean geometric system with no visual abundance |
-| Motion | reveal cascades, layered transitions, theatrical sequencing, and decorative but readable rhythm | shimmer, scroll reveals, collage assembly, and rich hover states | flat utilitarian state changes that deny the aesthetic, or nonstop chaos that harms use |
-| Spatial | dense but intentional layering, gallery-style accumulation, nested cards, ornamental framing, and visual abundance with maintained scan paths | mixed modules, collage sections, and richly furnished hero scenes | barren whitespace-as-identity or clutter with no hierarchy |
-| Cultural markers | “more is more,” anti-minimalist stance, collecting, pattern mixing, decorative confidence, and self-aware abundance | salon hangs, eclectic interiors, layered editorial graphics, and theatrical display | random clutter with no compositional control or conceptual anti-minimalism |
+Reopened three complete publisher views and their accompanying pages on 2026-12-29. IDs match the [November ledger](#image-descriptions). Reproduction permissions remain unconfirmed for each view.
 
-## Image Descriptions
+### Map skirt
 
-No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+- **Work ID:** `gucci-vogue-ss2016`. Alessandro Michele for Gucci, Spring/Summer 2016, look 23.
+- **Inspected view:** `look-23` · Still. [Full ensemble, British Vogue frame 1 of 18](https://media.vogue.co.uk/photos/5d548ab3f64c3c000831d4e7/master/w_1024,c_limit/original), 1024×1536.
+- **Inspected view:** `look-notes` · Source text. Lauren Milligan, [The Anatomy of a Gucci Look](https://www.vogue.co.uk/gallery/gucci-look-alessandro-michele-creative-process), captions 1, 5, 9 and 14–18.
+- **Handling:** Link only. British Vogue credits Indigital on related runway details. Credit for frame 1 remains unverified.
 
-1. [https://en.wikipedia.org/wiki/Maximalism] — identifies maximalism as an aesthetic characterized by excess and abundance and explicitly frames it as a reaction against minimalism.
-2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for keeping layered decorative motion optional and readable.
+### Gold dress
 
-## Analysis
+- **Work ID:** `gucci-fw17-look-65`. Alessandro Michele for Gucci, Fall/Winter 2017. [ELLE runway coverage](https://www.elle.com/runway/g29542/gucci-runway-show-milan-fashion-week-fall-2017/), 22 February 2017.
+- **Inspected view:** `gold-front` · Still. [Imaxtree file 065, full length](https://hips.hearstapps.com/elle/assets/17/08/elle-mfw-fw17-collections-gucci-065-imaxtree_1.jpg), 980×1472.
+- **Handling:** Imaxtree photograph via ELLE. Link only.
 
-The available source evidence for this entry is thinner and broader than for the more historically bounded movements in the same batch. Wikipedia gives the key anchor: maximalism is defined by excess and abundance and is often understood in opposition to minimalist restraint. That is enough to justify a conservative frontend reading built around intentional layering, pattern, ornament, saturated contrast, and object-rich composition, but not enough to pretend that there is one single canonical maximalist palette or era.
+### Chair and cushion
 
-For interface work, the strongest interpretation is controlled abundance. Rich pattern, multiple accent colors, dense decorative framing, mixed typographic emphasis, and collectible or gallery-like accumulation can all work if hierarchy remains legible. The style fails when designers confuse “more” with undifferentiated noise. Maximalism still needs composition; users should be able to tell what is primary, secondary, and decorative even when the screen is visually full.
+- **Work ID:** `gucci-decor-0`. Gucci Décor, 2021, Alessandro Michele.
+- **Inspected view:** `chair-seat` · Still. [Full opening composition](https://media.gucci.com/content/DiaryHeroArticle_Standard_1600x812/1623250805/DiaryHeroArticle_Decor_001_Default.jpg), 1600×812 rendition of the November view.
+- **Inspected view:** `collection-note` · Source text. [Gucci, New Romantics](https://www.gucci.com/gr/en_gb/st/stories/article/gucci-decor-2021-collection), introduction to the collection.
+- **Handling:** Gucci image, individual photographer unconfirmed. Link only.
 
-Because the label is broad, this pass should carry explicit caution. Not every colorful or busy interface is maximalist, and not every minimalist opposite is useful as product design. Downstream use should preserve the anti-minimalist abundance signal while staying honest about the evidence level and while keeping motion optional under reduced-motion preferences.
+### Claims
 
-## Connections
-
-- `cottagecore` — both can express abundance, but Cottagecore abundance is pastoral and handmade, while Maximalism is broader, more theatrical, and less tied to rural domesticity.
-- `dark-academia` — both may layer objects and atmosphere, but Dark Academia is archive-like and muted where Maximalism embraces visible excess and decorative confidence.
-- `art-deco` — can overlap in ornament and luxury, but Deco is disciplined and geometric whereas Maximalism privileges accumulation, variety, and “more is more” composition.
-
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from text sources only. Evidence for the exact repository interpretation remains broad rather than movement-specific, so future work should add a visual corpus and narrower source set before treating sub-modes of maximalist UI as fully canonical.
-
-
----
-
-Research update, 2026-11-12: the earlier broad-parent assessment above is preserved as a historical baseline. The following 30-artifact lens strengthens one bounded application, without establishing every Maximalism claim and supports the standard evidence classification through this bounded lens. Claims about the broader parent remain conservative. No reference media is redistributed.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `stripe` · Observed | In `look-23` red and dark bands recur at the wrists, jacket waist and skirt edge. The two bows span much of the torso above a field of fine lines broken by pleats. | High for relative scale and repetition. The print source requires separate documentation. |
+| `references` · Documented | In `look-notes` Milligan connects the bows to a portrait of Madame de Pompadour and the skirt print to the Carta Marina. | High for the published account. No direct inspection of the source painting or map claimed. |
+| `tiers` · Observed | In `gold-front` rows of pale beads sit above gathered gold tiers. A dark ribbon drops across a smoother central panel. More tiers gather at the hem. | High for placement. Actual metal, gems and fabric composition remain unknown. |
+| `scales` · Observed | In `chair-seat` a twisted cord runs along the bottom of the cushion. Small flowers above give way to large blooms below. Black tassels hang over the chair edge. | High for arrangement. This angle cannot establish the fabric on the reverse. |
+| `house` · Documented | Gucci credits Michele with the collection in `collection-note` and describes reusing house prints on wallpaper. | High for the collection. The text gives no individual maker for this cushion. |
+| `edge` · Inferred | The trim in `look-23`, `gold-front` and `chair-seat` lets the eye follow a boundary through changes in ornament, scale or finish. | Moderate within these collections. The study cannot establish a general rule for interiors. |
+| `comparison` · Proposed | Carry the edge in `chair-seat` into a fabric comparison. Repeat a narrow cord around each patterned sample, leaving its name and price on a plain strip below. | Check that each price stays with its own swatch when names wrap. No motion required. |
 
 ## Bounded application: Eclectic Fashion-House Maximalism
+
+The November 2026 study follows. See the [December correction](#research-updates) on the cushion reverse and the credit for look 23.
 
 Classification: **bounded application/subset of `maximalism`**. This profile does not propose a separate canonical owner or imply that the parent’s entire evidence is replaced. A researched application lens within Maximalism, grounded in selected Alessandro Michele-era Gucci fashion and décor. Naturalistic florals and fauna, contrasting pattern scales, historic references, sporty tailoring, tassels, piping, metallics and collected objects form bounded compositions. Gucci is a source lens, not one timeless aesthetic or a catalog alias for the whole house.
 
@@ -220,10 +216,65 @@ Related catalog owners: `maximalism`, `wunderkammer`, `tweed-trim-quilted-coutur
 
 This research does not establish a separately named movement beyond Maximalism. Keep it as a bounded parent application lens. Wunderkammer emphasizes collection/classification and object display; the fashion-house lens adds tailored material collisions and decorated edges. Tweed/Trim/Quilting has a separately useful construction-centered grammar.
 
+## 2026-11-12 Application Clarification
+
+The existing thirty-work fashion/decor lens is retained without adding new reference counts. A proposed room configuration may combine repeated patterned wall fields, a contrasting rug and distinct ceramic/textile/metal objects. Maintain one focal hierarchy and an actual keep/restore arrangement state. These are frontend application choices; the still corpus does not establish parallax or a mandatory transition cadence. A room made only of loud type and flat color would omit the material layering supported by the existing evidence.
+
+## Research History
+
+The July 2026 text study and November preface follow. The preface originally introduced the [Gucci study](#direct-media-audit) now above. Read the [correction](#research-updates) before using the broad estimates.
+
+> Origin: A broad aesthetic position defined by excess, abundance, and reaction against minimalism. The exact label spans multiple art and design contexts, so this profile treats the repository entry conservatively as a frontend-relevant style of layered color, ornament, pattern, and object-rich visual abundance rather than as a narrowly bounded historical movement.
+
+## Earlier Source / Evidence Links (2026-07-15)
+
+- https://en.wikipedia.org/wiki/Maximalism
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+
+## Earlier Dimension Synthesis (2026-07-15)
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | saturated contrast, jewel tones, rich darks, bright complements, and deliberately busy multi-hue systems | pastels mixed with brights, gold accents, patterned neutrals, and layered color blocking | flat monochrome restraint or pseudo-minimal neutrals dominating the screen |
+| Type | expressive display moments, stacked hierarchy, bold serif/sans mixing, and decorative emphasis with preserved legibility | outlined type, shadowed titling, eccentric scale shifts, and ornamental labels | one-weight neutral systems that erase the sense of exuberance |
+| Texture | pattern, print, collage, velvet or lacquer implication, dense illustration, decorative grain, and object-rich surfaces | wallpaper cues, mixed materials, frames, trims, and layered embellishment | sterile glass-flat surfaces with no tactile or ornamental density |
+| Shape | layered frames, mixed motifs, repeated ornaments, scallops, curves, hard edges, and composition built from accumulation | sticker-like overlays, gallery walls, mixed containers, and dramatic silhouettes | a single clean geometric system with no visual abundance |
+| Motion | reveal cascades, layered transitions, theatrical sequencing, and decorative but readable rhythm | shimmer, scroll reveals, collage assembly, and rich hover states | flat utilitarian state changes that deny the aesthetic, or nonstop chaos that harms use |
+| Spatial | dense but intentional layering, gallery-style accumulation, nested cards, ornamental framing, and visual abundance with maintained scan paths | mixed modules, collage sections, and richly furnished hero scenes | barren whitespace-as-identity or clutter with no hierarchy |
+| Cultural markers | “more is more,” anti-minimalist stance, collecting, pattern mixing, decorative confidence, and self-aware abundance | salon hangs, eclectic interiors, layered editorial graphics, and theatrical display | random clutter with no compositional control or conceptual anti-minimalism |
+
+## Earlier Image Descriptions (2026-07-15)
+
+No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+
+1. [https://en.wikipedia.org/wiki/Maximalism] — identifies maximalism as an aesthetic characterized by excess and abundance and explicitly frames it as a reaction against minimalism.
+2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for keeping layered decorative motion optional and readable.
+
+## Earlier Analysis (2026-07-15)
+
+The available source evidence for this entry is thinner and broader than for the more historically bounded movements in the same batch. Wikipedia gives the key anchor: maximalism is defined by excess and abundance and is often understood in opposition to minimalist restraint. That is enough to justify a conservative frontend reading built around intentional layering, pattern, ornament, saturated contrast, and object-rich composition, but not enough to pretend that there is one single canonical maximalist palette or era.
+
+For interface work, the strongest interpretation is controlled abundance. Rich pattern, multiple accent colors, dense decorative framing, mixed typographic emphasis, and collectible or gallery-like accumulation can all work if hierarchy remains legible. The style fails when designers confuse “more” with undifferentiated noise. Maximalism still needs composition; users should be able to tell what is primary, secondary, and decorative even when the screen is visually full.
+
+Because the label is broad, this pass should carry explicit caution. Not every colorful or busy interface is maximalist, and not every minimalist opposite is useful as product design. Downstream use should preserve the anti-minimalist abundance signal while staying honest about the evidence level and while keeping motion optional under reduced-motion preferences.
+
+## Earlier Connections (2026-07-15)
+
+- `cottagecore` — both can express abundance, but Cottagecore abundance is pastoral and handmade, while Maximalism is broader, more theatrical, and less tied to rural domesticity.
+- `dark-academia` — both may layer objects and atmosphere, but Dark Academia is archive-like and muted where Maximalism embraces visible excess and decorative confidence.
+- `art-deco` — can overlap in ornament and luxury, but Deco is disciplined and geometric whereas Maximalism privileges accumulation, variety, and “more is more” composition.
+
+### Earlier Research Updates
+
+- 2026-07-15 — Initial limited research profile created from text sources only. Evidence for the exact repository interpretation remains broad rather than movement-specific, so future work should add a visual corpus and narrower source set before treating sub-modes of maximalist UI as fully canonical.
+
+
+---
+
+Research update, 2026-11-12: the earlier broad-parent assessment above is preserved as a historical baseline. The following 30-artifact lens strengthens one bounded application, without establishing every Maximalism claim and supports the standard evidence classification through this bounded lens. Claims about the broader parent remain conservative. No reference media is redistributed.
+
 ## Research Updates
 
 *2026-11-12 — Initial direct-media research, duplicate/boundary review and source-supported synthesis. 30 unique qualifying works audited against floor 10 / working target 30. Link-only handling; no original media committed. A source description is distinguished from direct pixels, inference and unknown behavior. Current-web colors, type and timing are proposals. Self-review completed against corpus, current schemas and nearest entries; no independent reviewer is claimed.*
 
-## 2026-11-12 Application Clarification
-
-The existing thirty-work fashion/decor lens is retained without adding new reference counts. A proposed room configuration may combine repeated patterned wall fields, a contrasting rug and distinct ceramic/textile/metal objects. Maintain one focal hierarchy and an actual keep/restore arrangement state. These are frontend application choices; the still corpus does not establish parallax or a mandatory transition cadence. A room made only of loud type and flat color would omit the material layering supported by the existing evidence.
+- 2026-12-29: Withdraw the [July percentages](#earlier-dimension-synthesis-2026-07-15). The [two text references](#earlier-image-descriptions-2026-07-15) supplied no sample of inspected works or trait counts. The [30-work study](#direct-media-audit) concerns Gucci alone and measures no such rates. Qualify two [November captions](#image-descriptions). In `gucci-decor-0` the visible plaid does not establish a cushion reverse. In `gucci-vogue-ss2016` the Indigital credit remains unconfirmed for [frame 1](#map-skirt).
