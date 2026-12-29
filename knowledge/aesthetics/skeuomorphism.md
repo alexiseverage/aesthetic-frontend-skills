@@ -2,7 +2,8 @@
 slug: skeuomorphism
 label: Skeuomorphism
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "2026-11-12 direct media audit; 33 qualifying unique artifacts; see audit below"
 image_count: 33
 evidence_level: standard
@@ -12,54 +13,51 @@ aliases: ["realistic UI", "material mimicry"]
 
 # Skeuomorphism
 
-> Origin: A design strategy that preserves ornamental cues from older physical objects to make new tools feel familiar, especially in software interfaces that imitate paper, leather, switches, or desk objects. Provenance is strong at the conceptual level, and digital-interface translation is one of the clearest modern applications of the concept.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+A familiar object can tell us where to look and what to press. On both the [IRIX](#irix-calculator) and [Panther](#panther-calculator) calculators, read the display at the top, find digits in a block below and look to the right for arithmetic. The silver finish disappears on IRIX. Even the flat pixels of the [Workbench clock](#workbench-clock) preserve the way we read hands against a dial.
 
-- https://en.wikipedia.org/wiki/Skeuomorph
-- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
-- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+The archive shows those arrangements at rest. In the later [Designcember](#designcember-calculator) web calculator, clicking through 2 + 2 and equals left both the expression and its result visible. That response belongs to this recreation. Of [33 works](#direct-media-audit--2026-11-12), only three are running web tools. Fourteen instrument and effect panels come from just two publishers. How easily someone learns the borrowed arrangement remains open.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | material-derived colors: leather browns, paper creams, metallic silvers, felt greens, wood tones | glass highlights, stitched neutrals, realistic app-specific palettes | flat anti-material minimalism with no object reference |
-| Type | labels that mimic product categories: notebook headers, dial numerals, switch captions | engraved or embossed effects, serif or humanist pairings tied to material mood | generic flat system type with no object cueing |
-| Texture | leather grain, paper fibers, chrome, felt, stitched seams, beveled controls | shadows, embossing, glossy buttons, drop shadows, lined paper | texture-free surfaces where only the name remains |
-| Shape | knobs, switches, tabs, notebooks, shelves, reels, calculators, page curls | segmented toggles, card stacks, deck-like containers | abstract invisible controls with no physical analogy |
-| Motion | flips, presses, toggles, page turns, reel spins, inertia-inspired feedback | slot-machine, knob-turn, shutter-like transitions | hyper-minimal motion detached from physical metaphor |
-| Spatial | object-on-desk framing, layered panels, physically suggestive depth, clear foreground controls | shelves, stacks, analog tool arrangements | same-surface ambiguity that erases tactile metaphors |
-| Cultural markers | early smartphone/desktop app realism, “familiarity through imitation,” leather-and-wood software excess, tactile metaphors for new media | notebook apps, bookshelf UIs, analog-tool simulacra | any 3D UI regardless of material reference |
+On 2026-12-29, inspected the complete PNGs at source size in Marcin Wichary’s GUIdebook, the working calculator and Steiner’s account. Lowercase IDs retain the [November labels](#full-media-observations) alongside them. Capture dates and individual interface designers for the archive examples remain unknown.
 
-## Image Descriptions
+### IRIX calculator
 
-No dedicated image corpus was collected during this pass. The profile is grounded in the core conceptual source and accessibility references instead:
+- **Work ID:** `sk01`. SK01, Calculator in IRIX 5.3.
+- **Inspected view:** `irix-keys` · Still. [Calculator, not IVcalc](https://guidebookgallery.org/pics/gui/applications/office/calculator/irix53-1-1.png), 204×271 according to the PNG header.
+- **Inspected view:** `irix-credit` · Source text. [GUIdebook, IRIX 5.3, first example](https://guidebookgallery.org/screenshots/calculator/).
+- **Handling:** GUIdebook thanks Ian Young and labels this a reproduction. Link only. Capture and software reuse rights unconfirmed.
 
-1. [https://en.wikipedia.org/wiki/Skeuomorph] — strongest source in this pass; defines skeuomorphs as derivative objects retaining ornamental cues from earlier necessary structures, and explicitly notes their role in making new systems feel familiar and easier to use.
-2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline for readable labels and controls when material textures compete with text.
-3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — baseline for keeping physically metaphorical motion supportive rather than excessive.
+### Panther calculator
 
-## Analysis
+- **Work ID:** `sk03`. SK03, Apple, Calculator in Mac OS X Panther.
+- **Inspected view:** `panther-keys` · Still. [First view, 123 in display](https://guidebookgallery.org/pics/gui/applications/office/calculator/macosx103-1-1.png), 256×308.
+- **Handling:** [GUIdebook’s Panther caption](https://guidebookgallery.org/screenshots/calculator/) thanks Jonathan Westin. Link only. No separate permission established.
 
-The key evidence here is conceptual and directly transferable to UI work. Wikipedia’s skeuomorph definition explains why the style matters: new tools borrow cues from older objects so users can infer function through familiarity. In software, that has historically produced leather notebooks, page curls, dials, calculator buttons, wood shelves, and glassy controls that imitate real-world tools.
+### Workbench clock
 
-Representative interface patterns are notebook apps, bookshelf metaphors, analog control panels, dial-driven widgets, and photoreal utility apps. The style is strongest when the borrowed material cue genuinely helps the user infer interaction or domain — for example, a page-like note surface or a mixer-like audio control — rather than when realism becomes gratuitous decoration.
+- **Work ID:** `sk04`. SK04, [Workbench 1.0, Clock 1.9](https://guidebookgallery.org/screenshots/clock/).
+- **Inspected view:** `clock-face` · Still. [First view, analog](https://guidebookgallery.org/pics/gui/applications/office/clock/amigaos10-1-1.png), 170×180.
+- **Handling:** GUIdebook gives no individual contributor in this caption. Link only. Capture rights unknown.
 
-Accessibility constraints are mixed. Real-world metaphors can clarify affordances, but heavy texture, low-contrast embossing, and decorative chrome can also obscure text and clutter the interface. Motion should reinforce the object metaphor without becoming theatrical, and texture should never carry the only contrast distinction between states.
+### Designcember calculator
 
-Anti-patterns for implementation: photorealism for its own sake, faux materials that lower readability, mixing too many object metaphors in one surface, and treating skeuomorphism as synonymous with “3D.” The cited source supports a functional familiarity principle first, with ornament as a byproduct rather than the whole point.
+- **Work ID:** `sk36`. SK36, Thomas Steiner after Sassja Ceballos.
+- **Inspected view:** `calculator-account` · Source text. [Steiner, The challenge](https://web.dev/articles/designcember-calculator), updated 26 December 2021.
+- **Inspected view:** `calculator-sum` · Interactive. [Solar Calculator](https://googlechrome.github.io/samples/designcember-calculator/), fresh Chromium session at 1280×900, initial zero and settled result after clicking 2, +, 2, =.
+- **Handling:** Link only. The article’s default CC BY 4.0 text and Apache 2.0 code terms leave separate artwork and screenshot permissions unresolved.
 
-## Connections
+### Claims
 
-- `flat-design` — Flat Design rejects the material mimicry Skeuomorphism depends on.
-- `neumorphism` — soft-UI descendant that keeps tactile depth cues while stripping away most explicit material realism.
-- `frutiger-aero` — can share glossy/skewed physicality, but Frutiger Aero is atmospheric and eco-futurist rather than object-imitation driven.
-
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from the conceptual source and accessibility references.
-
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `credit` · Documented | `irix-credit` identifies the IRIX screenshot as a reproduction. `calculator-account` describes recreating a school calculator from Ceballos’s CodePen. | High for stated origins. Neither establishes an original machine response. |
+| `arrangement` · Observed | In `irix-keys` black operators flank white numerals. In `panther-keys` the same side carries a tall equals key, with a wide zero at lower left. | High for layout. Neither still shows a press. |
+| `flat-dial` · Observed | In `clock-face` short black ticks surround two black hands and a thin orange hand on white. | High for placement. No ticking interval observed. |
+| `sum` · Observed | In `calculator-sum` the wide equals key sits below plus. After activation the green panel shows 2+2 above 4 at the right. | High for this calculation. No sensor response, key travel or timing tested. |
+| `transfer` · Inferred | In `irix-keys`, `panther-keys` and `calculator-sum` the digit block and adjacent operations carry the calculator metaphor across changes in finish and key size. | Moderate for this task. Familiarity and accessibility require separate testing. |
 
 ## Direct media audit — 2026-11-12
 
@@ -84,6 +82,8 @@ Collection stopped after the working target was exceeded and repeated instrument
 
 
 ### Full-media observations
+
+See the [SK01 size correction](#research-updates) for the reproduction below.
 
 **SK01 — Calculator in IRIX 5.3 (Calculator)**
 
@@ -232,3 +232,57 @@ Thomas Steiner, based on a calculator design by Sassja Ceballos. [Provenance](ht
 **SK37 — Skeuomorphic Clock**
 
 Rishabh Rai, credited in the author’s Webflow listing. [Provenance](https://clock-b4dac8.webflow.io/); [inspected media](https://clock-b4dac8.webflow.io/). Accessed 2026-11-12; 1280 × 900. Directly observed: Nested dark concentric wheels carry year, date and time as physical rotating scales, aligned under a bright radial reading strip. Opening the language button reveals a circular flag selector in a dark inset popup while the clock blurs behind. The clock updates in real time; no full wheel cycle or exact transition duration was measured. This contemporary art clock is distinct from the archival clocks. Rights/handling: Creator copyright retained. No interface assets reused..
+
+## Research History
+
+The 2026-07-15 account follows. See the [dated correction](#research-updates) before using the frequency table.
+
+> Origin: A design strategy that preserves ornamental cues from older physical objects to make new tools feel familiar, especially in software interfaces that imitate paper, leather, switches, or desk objects. Provenance is strong at the conceptual level, and digital-interface translation is one of the clearest modern applications of the concept.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Skeuomorph
+- https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | material-derived colors: leather browns, paper creams, metallic silvers, felt greens, wood tones | glass highlights, stitched neutrals, realistic app-specific palettes | flat anti-material minimalism with no object reference |
+| Type | labels that mimic product categories: notebook headers, dial numerals, switch captions | engraved or embossed effects, serif or humanist pairings tied to material mood | generic flat system type with no object cueing |
+| Texture | leather grain, paper fibers, chrome, felt, stitched seams, beveled controls | shadows, embossing, glossy buttons, drop shadows, lined paper | texture-free surfaces where only the name remains |
+| Shape | knobs, switches, tabs, notebooks, shelves, reels, calculators, page curls | segmented toggles, card stacks, deck-like containers | abstract invisible controls with no physical analogy |
+| Motion | flips, presses, toggles, page turns, reel spins, inertia-inspired feedback | slot-machine, knob-turn, shutter-like transitions | hyper-minimal motion detached from physical metaphor |
+| Spatial | object-on-desk framing, layered panels, physically suggestive depth, clear foreground controls | shelves, stacks, analog tool arrangements | same-surface ambiguity that erases tactile metaphors |
+| Cultural markers | early smartphone/desktop app realism, “familiarity through imitation,” leather-and-wood software excess, tactile metaphors for new media | notebook apps, bookshelf UIs, analog-tool simulacra | any 3D UI regardless of material reference |
+
+## Image Descriptions
+
+No dedicated image corpus was collected during this pass. The profile is grounded in the core conceptual source and accessibility references instead:
+
+1. [https://en.wikipedia.org/wiki/Skeuomorph] — strongest source in this pass; defines skeuomorphs as derivative objects retaining ornamental cues from earlier necessary structures, and explicitly notes their role in making new systems feel familiar and easier to use.
+2. [https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html] — accessibility baseline for readable labels and controls when material textures compete with text.
+3. [https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion] — baseline for keeping physically metaphorical motion supportive rather than excessive.
+
+## Analysis
+
+The key evidence here is conceptual and directly transferable to UI work. Wikipedia’s skeuomorph definition explains why the style matters: new tools borrow cues from older objects so users can infer function through familiarity. In software, that has historically produced leather notebooks, page curls, dials, calculator buttons, wood shelves, and glassy controls that imitate real-world tools.
+
+Representative interface patterns are notebook apps, bookshelf metaphors, analog control panels, dial-driven widgets, and photoreal utility apps. The style is strongest when the borrowed material cue genuinely helps the user infer interaction or domain — for example, a page-like note surface or a mixer-like audio control — rather than when realism becomes gratuitous decoration.
+
+Accessibility constraints are mixed. Real-world metaphors can clarify affordances, but heavy texture, low-contrast embossing, and decorative chrome can also obscure text and clutter the interface. Motion should reinforce the object metaphor without becoming theatrical, and texture should never carry the only contrast distinction between states.
+
+Anti-patterns for implementation: photorealism for its own sake, faux materials that lower readability, mixing too many object metaphors in one surface, and treating skeuomorphism as synonymous with “3D.” The cited source supports a functional familiarity principle first, with ornament as a byproduct rather than the whole point.
+
+## Connections
+
+- `flat-design` — Flat Design rejects the material mimicry Skeuomorphism depends on.
+- `neumorphism` — soft-UI descendant that keeps tactile depth cues while stripping away most explicit material realism.
+- `frutiger-aero` — can share glossy/skewed physicality, but Frutiger Aero is atmospheric and eco-futurist rather than object-imitation driven.
+
+## Research Updates
+
+- 2026-07-15 — Initial limited research profile created from the conceptual source and accessibility references.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). The [initial sources](#image-descriptions) supply no inspected work denominator. The [November sample](#direct-media-audit--2026-11-12) counts 30 stills and three web applications without trait tallies. Correct the conflicting sizes in [SK01](#full-media-observations). The [reproduction](#irix-calculator) is 204×271, superseding 203 × 270 in the observation. Keep [Designcember’s result](#designcember-calculator) separate from historical control response.
