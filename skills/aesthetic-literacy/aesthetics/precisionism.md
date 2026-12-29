@@ -94,4 +94,4 @@ Retain artists, institutions and exact-work context. Do not treat all American m
 - Inventing historical font names, hex colors, CSS timing or industrial-control semantics.
 - Tiny labels over patterned images, color-only selected states, unbounded decorative motion or unsupported claims of persistence.
 
-Research basis: the [Precisionism profile](../../../knowledge/aesthetics/precisionism.md) documents thirty qualifying complete works, explicit exclusions and confidence limits.
+Research basis: the [Precisionism profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/precisionism.md) documents thirty qualifying complete works, explicit exclusions and confidence limits.

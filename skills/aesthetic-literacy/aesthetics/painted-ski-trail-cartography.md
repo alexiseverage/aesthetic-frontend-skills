@@ -16,7 +16,7 @@ subsets: []
 
 An oblique, pictorial view of a winter mountain made readable as a connected resort: painted snow and shaded landforms, forest corridors and base settlements, with a subordinate cartographic layer of routes, lifts, names, elevations and keys. Bare commissioned painting plates reveal the terrain grammar; the fully annotated trail map is the strongest interface reference. This is a descriptive cartographic tradition, not a claim of a single movement, artist or universal map standard.
 
-The [research profile](../../../knowledge/aesthetics/painted-ski-trail-cartography.md) compares 30 unique works attributed to James Niehues, Heinrich C. Berann, Pierre Novat and Winfried Kettler. Summer hiking panoramas are boundary references. Ordinary winter photography, top-down street maps and a decorative snowy hero without an information system do not establish this aesthetic.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/painted-ski-trail-cartography.md) compares 30 unique works attributed to James Niehues, Heinrich C. Berann, Pierre Novat and Winfried Kettler. Summer hiking panoramas are boundary references. Ordinary winter photography, top-down street maps and a decorative snowy hero without an information system do not establish this aesthetic.
 
 ## 7-Dimension Profile
 

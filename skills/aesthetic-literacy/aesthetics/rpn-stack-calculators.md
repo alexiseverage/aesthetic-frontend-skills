@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A visible ordered stack exposes operands before an operation. Enter pushes a value, swap changes operand order, and subtraction replaces two inputs with one result. [Research profile](../../../knowledge/aesthetics/rpn-stack-calculators.md)
+A visible ordered stack exposes operands before an operation. Enter pushes a value, swap changes operand order, and subtraction replaces two inputs with one result. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/rpn-stack-calculators.md)
 
 ## 7-Dimension Profile
 

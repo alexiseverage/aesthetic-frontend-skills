@@ -20,7 +20,7 @@ Use Art Nouveau for cultural pages, boutique commerce, floral or botanical brand
 
 Avoid applying it wholesale to dense operational software. Modern navigation, forms, and body copy should stay readable while Nouveau linework, frames, initials, and botanical panels carry the atmospheric layer.
 
-Choose a regional and material emphasis rather than combining every recognizable motif. French/Belgian whiplash work, Glasgow's controlled geometry and Austrian/German linear abstraction share an ambition to integrate form and ornament, but do not have identical silhouettes. The [direct visual profile](../../../knowledge/aesthetics/art-nouveau.md) records thirty inspected museum artifacts, regional exceptions and remaining gaps.
+Choose a regional and material emphasis rather than combining every recognizable motif. French/Belgian whiplash work, Glasgow's controlled geometry and Austrian/German linear abstraction share an ambition to integrate form and ornament, but do not have identical silhouettes. The [direct visual profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/art-nouveau.md) records thirty inspected museum artifacts, regional exceptions and remaining gaps.
 
 ## 7-Dimension Profile
 

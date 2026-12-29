@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A switch register accepts a binary word. Distinct commands transfer its value to an address or a memory location, and indicator lamps report machine state. [Research profile](../../../knowledge/aesthetics/minicomputer-switch-consoles.md)
+A switch register accepts a binary word. Distinct commands transfer its value to an address or a memory location, and indicator lamps report machine state. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/minicomputer-switch-consoles.md)
 
 ## 7-Dimension Profile
 

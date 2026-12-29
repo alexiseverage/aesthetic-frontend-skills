@@ -36,4 +36,20 @@ python3 -m pytest tests/test_installed_citations.py -q
 
 For a reviewed batch, run `python3 scripts/installed_citations.py --migrate material-print-craft` from the checkout, substituting one or more family TSV stems. Each batch has its own ledger. The command checks the installed references against the frozen rows, checks the proposed destinations before writing, prints the affected references, and rechecks the result. Inspect the diff, exercise a representative alias and local guidance in each family, and run `make check`. Keep the family files and corresponding entry edits together for rollback.
 
-A missing heading requires an explicit review of the cited section. In particular, the Arts and Crafts and Vienna Secession entries point at `#research-updates--2026-11-12`. Both profiles use “Direct visual research — 2026-11-12” at this revision. Preserve the original references in the inventory when recording any approved correction in the historical batch.
+## Historical, technical and speculative batch #350
+
+The pilot inventory matched the installed references by family, entry and destination. This batch moved 75 links in 74 entries from pending to pinned. The exact references are in the following inventories.
+
+| Inventory | Links moved | Entries changed |
+| --- | ---: | ---: |
+| [Historical Design Movements](historical-design-movements.tsv) | 38 | 37 |
+| [Technical / Institutional](technical-institutional.tsv) | 30 | 30 |
+| [Speculative / Robotics](speculative-robotics.tsv) | 7 | 7 |
+
+Atomic Age has two distinct section links. The 1990s Minimalism pilot stayed pinned. Compared with the pilot alone, this leaves 185 pending links in 183 entries, all in other families. A byte comparison against the pilot found only the 75 destination changes in the distributed skills.
+
+The verifier initially rejected two missing headings. The [Arts and Crafts](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/arts-and-crafts.md#direct-visual-research--2026-11-12) and [Vienna Secession](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/vienna-secession.md#direct-visual-research--2026-11-12) profiles each describe the cited 30 works under “Direct visual research — 2026-11-12”. Only those two destinations use the corrected heading. The historical inventory retains the original `#research-updates--2026-11-12` fragments. All files and headings passed verification against the released Git tree.
+
+In a skills-only project, **William Morris style** and **Wiener Secession** led to local guidance on visible construction and integrated ornament respectively. **Solari Departure Boards** led to keeping unchanged fields readable and checking the settled state. **Clockwork automatons** led to a reading inside a bezel and a check for legible mechanical assembly. All four offline lookups worked before and after migration. The optional research links left the installation before migration and now point to the published profiles. Reading those profiles still requires a connection.
+
+To roll back this batch, revert the #350 commit, including the three ledgers, two heading corrections and corresponding tests. The pilot baseline is `ae26d1d`.

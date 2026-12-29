@@ -28,6 +28,14 @@ def installed(tmp_path):
      "original building tint", "keyed building footprints", ""),
     ("CK minimalism", "1990s-minimalism",
      "Lead with one excellent image", "room to inspect a focal object", "#direct-media-audit"),
+    ("William Morris style", "arts-and-crafts",
+     "visible construction", "Material-aware construction", "#direct-visual-research--2026-11-12"),
+    ("Wiener Secession", "vienna-secession",
+     "ornament as integrated structure", "Integrated lettering", "#direct-visual-research--2026-11-12"),
+    ("Solari Departure Boards", "split-flap-departure-boards",
+     "leave unchanged information readable", "a definite settled state", ""),
+    ("clockwork automatons", "steampunk",
+     "Seat the reading within a bezel", "legible mechanical assembly", ""),
 ])
 def test_choose_apply_and_audit_offline_then_follow_the_optional_citation(
     installed, alias, slug, apply, audit, fragment

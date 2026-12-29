@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A common ancestor and two revised versions explain the origin of each change. Independent changes can be retained together while divergent edits need a decision. [Research profile](../../../knowledge/aesthetics/three-way-merge-editors.md)
+A common ancestor and two revised versions explain the origin of each change. Independent changes can be retained together while divergent edits need a decision. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/three-way-merge-editors.md)
 
 ## 7-Dimension Profile
 

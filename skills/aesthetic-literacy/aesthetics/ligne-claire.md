@@ -72,4 +72,4 @@ Original scenes and fictional people only. Do not trace copyrighted characters, 
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/ligne-claire.md) records 30 unique inspected artifacts, claims and limits. [Cité: Thierry Groensteen on ligne claire](https://www.citebd.org/neuvieme-art/ligne-claire); [Cartoonmuseum Basel exhibition](https://cartoonmuseum.ch/en/ausstellungen/die-abenteuer-der-ligne-claire-der-fall-herr-g-co); [Centre de la Gravure: Joost Swarte](https://www.centredelagravure.be/exhibition/joost-swarte/).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/ligne-claire.md) records 30 unique inspected artifacts, claims and limits. [Cité: Thierry Groensteen on ligne claire](https://www.citebd.org/neuvieme-art/ligne-claire); [Cartoonmuseum Basel exhibition](https://cartoonmuseum.ch/en/ausstellungen/die-abenteuer-der-ligne-claire-der-fall-herr-g-co); [Centre de la Gravure: Joost Swarte](https://www.centredelagravure.be/exhibition/joost-swarte/).

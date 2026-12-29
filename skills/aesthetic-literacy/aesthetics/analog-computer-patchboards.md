@@ -16,7 +16,7 @@ subsets: []
 
 The front-panel grammar of electronic analog computers programmed by making physical signal connections. A patch field keeps a machine's available functions and socket roles in fixed places. Plugs and cords make the chosen circuit visible on top of that backplane. The bay may be permanent, removable, vertical, or worked from above.
 
-The [research profile](../../../knowledge/aesthetics/analog-computer-patchboards.md) documents consoles, removable fields, educational systems and boundary examples.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/analog-computer-patchboards.md) documents consoles, removable fields, educational systems and boundary examples.
 
 ## 7-Dimension Profile
 

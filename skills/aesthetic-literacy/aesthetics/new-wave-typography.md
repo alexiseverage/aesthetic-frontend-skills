@@ -79,4 +79,4 @@ Irregular spacing, angled text, and overlap can undermine readability quickly. K
 
 ## Evidence Notes
 
-The [2026-11-12 direct-media audit](../../../knowledge/aesthetics/new-wave-typography.md#direct-media-audit) documents 31 individually inspected still artifacts across five institutions, including predecessor and quiet-practice counterexamples. It corrects universal sans-only, restrained-color and animated-type rules. Historical motion timing and responsive behavior are unknown; the central era does not exclude later hybrid work or earlier antecedents.
+The [2026-11-12 direct-media audit](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/new-wave-typography.md#direct-media-audit) documents 31 individually inspected still artifacts across five institutions, including predecessor and quiet-practice counterexamples. It corrects universal sans-only, restrained-color and animated-type rules. Historical motion timing and responsive behavior are unknown; the central era does not exclude later hybrid work or earlier antecedents.

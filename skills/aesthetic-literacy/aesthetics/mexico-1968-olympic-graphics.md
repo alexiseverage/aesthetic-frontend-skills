@@ -16,7 +16,7 @@ subsets: []
 
 The coordinated visual system designed for the 1968 Mexico City Olympics, including printed programs, tickets, stamps, public signs and environmental graphics. Its multi-line identity, compact pictogram sets, and role-specific color worked across many different reading sizes.
 
-The [research profile](../../../knowledge/aesthetics/mexico-1968-olympic-graphics.md) links 11 independently identified visual references and coverage limits.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/mexico-1968-olympic-graphics.md) links 11 independently identified visual references and coverage limits.
 
 ## 7-Dimension Profile
 

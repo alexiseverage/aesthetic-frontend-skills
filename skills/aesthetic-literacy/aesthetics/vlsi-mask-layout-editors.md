@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Mask design represents the shapes used to manufacture a circuit. Layers share one coordinate system and an instance can repeat an entire cell. [Research profile](../../../knowledge/aesthetics/vlsi-mask-layout-editors.md)
+Mask design represents the shapes used to manufacture a circuit. Layers share one coordinate system and an instance can repeat an entire cell. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/vlsi-mask-layout-editors.md)
 
 ## 7-Dimension Profile
 

@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A small-animal chart assigns visible observations to a species-specific drawing, a named view and a written record. A blank flank, ear or limb is writable space. The form can support a telehealth conversation by helping an owner and clinician refer to the same place. [Research profile](../../../knowledge/aesthetics/small-animal-examination-charts.md)
+A small-animal chart assigns visible observations to a species-specific drawing, a named view and a written record. A blank flank, ear or limb is writable space. The form can support a telehealth conversation by helping an owner and clinician refer to the same place. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/small-animal-examination-charts.md)
 
 ## 7-Dimension Profile
 

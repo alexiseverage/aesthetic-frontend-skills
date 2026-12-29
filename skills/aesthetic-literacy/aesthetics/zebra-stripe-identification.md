@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The visual language of individual zebra identification from coat markings. A new encounter is placed beside comparable flank views and checked with annotations, patterned features and recorded metadata. The pattern belongs to an individual animal and provides visual evidence for a review decision. [Research profile](../../../knowledge/aesthetics/zebra-stripe-identification.md)
+The visual language of individual zebra identification from coat markings. A new encounter is placed beside comparable flank views and checked with annotations, patterned features and recorded metadata. The pattern belongs to an individual animal and provides visual evidence for a review decision. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/zebra-stripe-identification.md)
 
 ## 7-Dimension Profile
 

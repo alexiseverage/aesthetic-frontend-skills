@@ -76,4 +76,4 @@ Avoid organic whiplash overload, friendly rounded SaaS components, rustic roughn
 
 ## Evidence Notes
 
-The [research profile](../../../knowledge/aesthetics/vienna-secession.md#research-updates--2026-11-12) records 30 qualifying directly inspected works, four institutional collections and boundary/confidence notes. It distinguishes source-supported history, observed material grammar and proposed contemporary UI behavior.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/vienna-secession.md#direct-visual-research--2026-11-12) records 30 qualifying directly inspected works, four institutional collections and boundary/confidence notes. It distinguishes source-supported history, observed material grammar and proposed contemporary UI behavior.

@@ -16,7 +16,7 @@ subsets: []
 
 Mingei connects beauty with use, material, process and repeated craft practice through the twentieth-century movement associated with Yanagi Sōetsu, Kawai Kanjirō and Hamada Shōji. Its visual vocabulary includes functional ceramics, constructed textiles, wood/lacquer, metal tools and graphic/applied works. Useful silhouettes, process-made rhythms and decoration following a surface or panel matter more than a compulsory neutral palette.
 
-Distinguish historical objects collected as models from works made by named movement practitioners. Pre-movement Korean, Ryukyuan and Japanese objects retain their own identities; documented British studio-pottery relationships retain their geography. Mingei is not an alias for all handmade or Japanese craft. The [research profile](../../../knowledge/aesthetics/mingei.md) contains thirty complete inspected examples, source attribution, variants and unresolved details.
+Distinguish historical objects collected as models from works made by named movement practitioners. Pre-movement Korean, Ryukyuan and Japanese objects retain their own identities; documented British studio-pottery relationships retain their geography. Mingei is not an alias for all handmade or Japanese craft. The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/mingei.md) contains thirty complete inspected examples, source attribution, variants and unresolved details.
 
 ## 7-Dimension Profile
 
