@@ -1,18 +1,10 @@
 """Find a practice, its exception and the scope of the evidence before early estimates (#305)."""
 
-from synthesis_reader import read_sections
-
-
-def read_practice(slug):
-    lead, record, history = read_sections(slug)
-    assert "2026-07" in history and "≥70%" in history
-    updates = history.split("## Research Updates")[-1]
-    assert "2026-12-29" in updates and "](#" in updates
-    return lead, record.split("\n## ", 1)[0]
+from synthesis_reader import read_lifestyle
 
 
 def test_commonplace_book_predates_online_study_and_the_named_exterior():
-    lead, record = read_practice("dark-academia")
+    lead, record = read_lifestyle("dark-academia", "2026-07-15", "earlier-dimension-synthesis-2026-07-15")
     assert "Tumblr" in lead and "2014" in lead and "13" in lead
     assert "commonplace" in lead and "Elisa Theresa" in lead and "blue" in lead
     assert "commons-11825444" in record and "Osborn b205" in record
@@ -21,7 +13,7 @@ def test_commonplace_book_predates_online_study_and_the_named_exterior():
 
 
 def test_gear_features_survive_a_plain_shell_and_wearers_differ_on_use():
-    lead, record = read_practice("gorpcore")
+    lead, record = read_lifestyle("gorpcore", "2026-07-08")
     assert "Losdos" in lead and "Beta" in lead and "navy" in lead
     assert "32" in lead and "Chen" in lead and "Jones" in lead
     assert "cotopaxi-7958380544061" in record and "AzureandAster" in record
@@ -30,7 +22,7 @@ def test_gear_features_survive_a_plain_shell_and_wearers_differ_on_use():
 
 
 def test_repeating_edges_link_the_map_skirt_to_a_narrower_gold_palette():
-    lead, record = read_practice("maximalism")
+    lead, record = read_lifestyle("maximalism", "2026-07-15", "earlier-dimension-synthesis-2026-07-15")
     assert "map" in lead and "gold" in lead and "cushion" in lead
     assert "Gucci" in lead and "22" in lead and "30" in lead
     assert "gucci-vogue-ss2016" in record and "Milligan" in record
