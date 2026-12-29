@@ -1,0 +1,16 @@
+### Proposed component notes
+
+**Review pane** — Contemporary revival. Label both captures fictional. Use flat grayscale surfaces, square corners, 1px dividers, 4px spacing and 12px monospace labels with tabular figures. At 300px, move detailed readouts below each plot.
+
+**CPU Flame Graphs — build profiling**
+
+- Stack abutting frames upward from the root. Keep children within their parents. Width represents inclusive stack samples.
+- Arrow between siblings. Compare `link` (320/800, 40%) with `compile` (480/800, 60%). **Compile is widest.** Left-to-right placement cannot establish whether link happened first.
+- Press `/`, type `emit`. Hatch `emit` (80), `emit_ir` (240) and `emit_tag` (40). Report **320/800 samples (40%)**. The 40 nested samples already belong to `emit_ir`.
+- Focus `compile`, press Enter to expand, then move up to `emit_ir`. Show its full name and both denominators together: **240/480 branch samples (50%) · 240/800 capture samples (30%)**. Escape restores the overview.
+
+**Logic Waveform Viewers — timing review**
+
+- Align square-edged `ready` (high 3–8 ms) and `write` (high 6–10 ms) under one millisecond ruler. Pin names and values outside the shared scrolling viewport.
+- From 3 ms, activate **Next transition**. The dashed cross-lane cursor advances to 6 ms. `write` changes Low → High. `ready` stays High, confirming overlap. Recorded traces remain fixed.
+- Use a double focus outline, solid selection border and hatched search matches independently.

@@ -1,0 +1,33 @@
+## Component handoff — CPU Flame Graphs
+**Contemporary revival** · Proposed 320px dispatch phone panel
+
+### Token specification
+- Canvas `#FFFFFF`, frames `#DDDDDD`, text/borders `#111111`, selection `#333333` with white text.
+- `ui-monospace, monospace`, 400, 12px/16px, normal tracking, original case, tabular figures. Headings 700.
+- Flat rectangles, 0px radius, 1px borders, 4px spacing unit, 8px padding, instant zoom (0ms).
+
+### Cultural markers
+Include abutting frames, upward call depth, inclusive sample widths and explicit denominators. Avoid time rulers, decorative flames and color-dependent ranking.
+
+### Component notes
+**Header:** Fictional CPU capture · 600 stack samples.
+
+Read upward from the root. Left `poll` occupies 40% (240), right **`send` occupies 60% (360)**. Nest `send_packet` above `send`. Horizontal order cannot establish whether `poll` ran first.
+
+**Search `send`:** Hatch both matching frames. Announce **2 frames · 360/600 samples (60%)**. The nested 90 already belong to the 360.
+
+Tab to search and Reset. Arrow keys navigate frames, Enter zooms, Escape restores. Use a 2px dashed focus outline independent of hatching and selection.
+
+Zoom into `send`, then focus its child. Keep this readout below the plot:
+
+```text
+send_packet
+90 CPU stack samples
+Branch send   90/360  25%
+Full capture  90/600  15%
+```
+
+### Flags
+Check that the child spans one-quarter after zoom and 15% after reset. No motion dependency. Dark mode unspecified.
+
+**Logic Waveform Viewers** could establish which signal activated first using timestamped transitions on a shared time axis.

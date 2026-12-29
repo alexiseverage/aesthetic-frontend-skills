@@ -1,0 +1,16 @@
+## RPN Stack Calculators — interaction proposal
+
+**Mode:** Contemporary revival for a projectionist’s 320 px phone tool.
+
+Keep two persistent rows, Y above X, in an inset display above the keypad. Show both simultaneously, with right-aligned tabular numerals, a frames label and a highlighted active X row. Distinguish uncommitted input from stored values.
+
+- **Enter 840, then 125.** Each Enter pushes a value. Y shows 840 and X shows 125.
+- **Subtract (Y − X).** Clear Y and replace X with 715.
+- **Swap from the original start.** Keep labels stationary as Y becomes 125 and X becomes 840. Subtract clears Y and leaves −715 in X.
+- **Subtract again.** Show “Two values required.” Keep Y empty and X unchanged in either case.
+
+Recompute only on command and preserve deeper operands.
+
+**Keyboard:** Digits enter frames, Enter pushes, S swaps and minus subtracts. Provide visible keyboard focus independent of the active row.
+
+**Reject the tape-only proposal.** History records past actions and cannot establish which operands remain available or their order. Optional history scrolls separately, leaving both stack rows visible.

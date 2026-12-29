@@ -1,0 +1,7 @@
+Proposed workshop exercise with invented lengths. Push 840 and then 125. Keep both labeled rows in view even on a phone. A keypad display or a terminal pane can do this. Give optional history its own scroll area so reviewing old cuts cannot displace the values the next command will use.
+
+- With Y = 840 and X = 125, Subtract leaves 715 in X.
+- From the same start, Swap leaves Y = 125 and X = 840. Keep the labels in place as the values trade rows. Subtract now leaves −715 in X.
+- In either case, Y is empty. Another Subtract explains that two values are needed and leaves X intact. An old tape entry cannot supply the missing operand.
+
+Provide a keyboard path for each command. Recompute only on command and preserve any deeper operands.
