@@ -1,0 +1,47 @@
+**Choose Space Western.** The stronger story is that the nearest depot cannot help, while a crew farther away can. Cassette Futurism makes the dispatch equipment the more memorable part of that exchange.
+
+### Observed evidence
+
+The installed index maps *frontier sci-fi* to **Space Western** (`space-western`) and *analog futurism* to **Cassette Futurism** (`cassette-futurism`).
+
+The Space Western entry describes a workshop beside a terminal and a storm-obscured approach between buildings. Its defining relationship connects travelers, obstacles and onward journeys. The Cassette Futurism entry describes removable media, bounded control banks and printed casing legends distinct from changing display data. Neither entry establishes animation timing. Stormbound is a requested emphasis, not an indexed variant.
+
+### Shared design proposal
+
+Both handoffs use **contemporary revival** and the same four tokens.
+
+| Token | Value | Role |
+|---|---|---|
+| Ink | `#20282b` | Text, recesses |
+| Cream | `#f6eed8` | Reading surfaces |
+| Tan | `#d7b98b` | Structure, casing |
+| Rust | `#873921` | Actions, warnings |
+
+Use Arial, sans-serif 16/24px for body copy, an 8px spacing grid and cream text on rust buttons. Avoid rust text on tan (4.25:1). Disable decorative motion under reduced motion. No dust or illustrated ships.
+
+### 1. Space Western — stormbound
+
+**Desktop.** Place a bold 28px Georgia, serif station sign above the stranded survey crew’s request. Across an open stretch of ink, two angled approach lines connect the platform to cream depot boards. Sparse diagonal storm streaks cross only the intervening space.
+
+- **Low Pass · 40 km** — 0 antennas. Assignment disabled.
+- **Needle Rock · 95 km** — 1 antenna. **Assign courier**.
+
+Use square corners, 16px board padding and a 180ms ease-out docking cue.
+
+**Phone.** Stack complete depot boards beneath the wrapping destination. Remove approach lines, retain explicit distances and stock. Confirm inline, then verify the dispatch record below.
+
+**Without decoration.** The distance, shortage and farther crew’s ability to help still establish frontier dependence.
+
+**Visual failure.** Oversized storm graphics could bury the relationship between the two stops.
+
+### 2. Cassette Futurism — dispatch console
+
+**Desktop.** Mount both launch readings in one tan, beveled console with 6px corners. Use 12px bold uppercase Arial casing legends and 16px monospace data. Load the survey request as a removable job cartridge. Keep both depot readings visible. Only Needle Rock’s recessed assignment key operates. A 120ms stepped relay change updates the sent register.
+
+**Phone.** Stack the cartridge, comparison bank and assignment controls as intact modules. Keep the register immediately below the key.
+
+**Without decoration.** Loading a job changes readings beneath fixed legends. Assignment writes a persistent record.
+
+**Visual failure.** Identical styling for printed legends and live values would flatten the console into a generic dashboard.
+
+**Verification in both directions** must explicitly show “Sent · Needle Rock courier · 1 replacement antenna · North Arc Observatory Maintenance Platform.”

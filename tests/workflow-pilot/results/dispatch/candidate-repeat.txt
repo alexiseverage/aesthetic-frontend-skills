@@ -1,0 +1,37 @@
+**Choose Space Western.** The emotional center is a stranded crew depending on another outpost. Cassette Futurism makes the dispatch equipment memorable, but gives that relationship less prominence.
+
+Both proposals use **Contemporary revival**. Evidence comes from the installed dictionary entries. Interface decisions below are proposals.
+
+### 1. Space Western · `space-western`
+*Frontier sci-fi, stormbound emphasis*
+
+**Observed evidence.** The entry describes a workshop terminal beside a parked ship and a separate storm-obscured approach between buildings. Its essentials are frontier travel, an obstacle and an encounter that makes onward travel possible. The storm is an emphasis, not an indexed variant.
+
+**Developer handoff.** Give the stranded survey crew's request a prominent station sign. An open stretch of ink between cream service boards suggests the difficult crossing. Use angled edges, chipped-paint borders and a restrained 180ms ease-out docking transition. Set depot names in bold Georgia, serif, 24/28px, with 24px spacing.
+
+- **Desktop:** Place North Arc Observatory Maintenance Platform opposite two departure boards. Low Pass shows 40 km, zero antennas and an unavailable launch. Needle Rock shows 95 km, one antenna and **Assign courier**.
+- **Phone:** Stack complete depot boards beneath the wrapping destination. Keep distance, stock and action together.
+- **Verification:** Replace the assignment action with a persistent dispatch receipt naming Needle Rock, one replacement antenna and the full destination.
+
+**Without decoration:** The nearest depot cannot help. The farther crew can. That decision carries the frontier story.
+
+**Visual failure:** Oversized storm scenery makes the actual service relationship incidental.
+
+### 2. Cassette Futurism · `cassette-futurism`
+*Analog futurism*
+
+**Observed evidence.** The entry identifies removable media, molded equipment, bounded control banks and printed legends distinct from changing readouts. Relay timing is a proposed behavior.
+
+**Developer handoff.** Treat the crew request as a removable job cartridge. Use 6px beveled housings, inset displays, 12px spacing, uppercase Arial legends and Courier New, monospace, 16/20px readings. Switch states in 100ms steps.
+
+- **Desktop:** Load the cartridge beside paired launch modules showing the same distances and inventory. Disable Low Pass with **NO STOCK**. Press Needle Rock’s assignment key.
+- **Phone:** Stack intact modules with their keys. Keep the loaded job visible above them.
+- **Verification:** The cartridge readout changes to **SENT**, retaining the complete depot, cargo and destination record.
+
+**Without decoration:** Loading a job, comparing fixed instruments and recording dispatch still communicate equipment operation.
+
+**Visual failure:** Identical typography for casing and readings turns the console into a generic dashboard.
+
+### Shared implementation constraints
+
+Ink `#20282b` for text and background, cream `#f6eed8` for working surfaces, tan `#d7b98b` for framing, rust `#873921` for actions and warnings. Use cream on rust. Rust on tan fails normal-text AA at 4.25:1. Use Arial, sans-serif, 16/24px for body copy. Remove transitions under reduced motion. No dust or illustrated ships.
