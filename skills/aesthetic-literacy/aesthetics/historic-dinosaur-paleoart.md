@@ -81,4 +81,4 @@ Identify artist, source collection and historical status. Separate attribution f
 - Presenting a picturesque habitat, historical scale estimate or extinction tableau as current scientific consensus.
 - Counting a mural photograph, its crop and its reversed magazine reproduction as independent underlying artworks.
 
-Research and attributed visual examples: [Historic Dinosaur Paleoart](../../../knowledge/aesthetics/historic-dinosaur-paleoart.md).
+Research and attributed visual examples: [Historic Dinosaur Paleoart](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/historic-dinosaur-paleoart.md).

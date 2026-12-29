@@ -70,4 +70,4 @@ Cloisonné is a technique with regional histories. Choose new non-devotional sha
 
 A botanical wallpaper behind generic pills loses the material relationship at the point of interaction. Avoid separating every color with a thick black gap.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/cloisonne-enamel.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cloisonne-enamel.md)

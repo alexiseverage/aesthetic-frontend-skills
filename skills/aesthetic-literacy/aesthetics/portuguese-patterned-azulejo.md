@@ -70,4 +70,4 @@ Patterned tiles sit alongside distinct figurative and imported traditions. Check
 
 Avoid treating a flat blue-and-white texture as evidence of tile assembly. Endless pattern behind labels, missing joints, and a decorative rule with no sense of how it turns at corners weaken the connection to architecture.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/portuguese-patterned-azulejo.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/portuguese-patterned-azulejo.md)

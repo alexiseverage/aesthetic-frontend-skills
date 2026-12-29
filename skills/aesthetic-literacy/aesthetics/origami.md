@@ -72,4 +72,4 @@ Model authorship and folding/photo authorship may differ. Source photographs and
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/origami.md) records 30 unique inspected artifacts, claims and limits. [OrigamiUSA Art Gallery](https://origamiusa.org/art-gallery); [Robert J. Lang artworks](https://langorigami.com/artworks/animals/); [Michał Kosmulski model archive](https://origami.kosmulski.org/models-by-date).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/origami.md) records 30 unique inspected artifacts, claims and limits. [OrigamiUSA Art Gallery](https://origamiusa.org/art-gallery); [Robert J. Lang artworks](https://langorigami.com/artworks/animals/); [Michał Kosmulski model archive](https://origami.kosmulski.org/models-by-date).

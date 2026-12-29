@@ -26,6 +26,8 @@ def installed(tmp_path):
 @pytest.mark.parametrize("alias, slug, apply, audit, fragment", [
     ("Sanborn insurance atlas sheets", "sanborn-fire-insurance-maps",
      "original building tint", "keyed building footprints", ""),
+    ("Anatomical fugitive sheets", "anatomical-flap-atlases",
+     "show which layer is open", "stable surrounding context", ""),
     ("CK minimalism", "1990s-minimalism",
      "Lead with one excellent image", "room to inspect a focal object", "#direct-media-audit"),
 ])

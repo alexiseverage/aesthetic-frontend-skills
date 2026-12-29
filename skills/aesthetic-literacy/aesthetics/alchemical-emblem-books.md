@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A printed reading system that pairs visual allegories with short mottoes, stage labels, and explanatory text. It suits annotated editions, exhibition readers, research essays, and interfaces that disclose the relationship between image and annotation. The source sample covers early modern European printed examples. [Research profile](../../../knowledge/aesthetics/alchemical-emblem-books.md)
+A printed reading system that pairs visual allegories with short mottoes, stage labels, and explanatory text. It suits annotated editions, exhibition readers, research essays, and interfaces that disclose the relationship between image and annotation. The source sample covers early modern European printed examples. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/alchemical-emblem-books.md)
 
 ## 7-Dimension Profile
 

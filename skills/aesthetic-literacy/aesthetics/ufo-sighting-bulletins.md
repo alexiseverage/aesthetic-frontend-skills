@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Independent investigation associations assembled reports of unidentified aerial sightings in dated, recurring print bulletins. This entry covers the publication format, from the monochrome association circular and typewritten wrapper to the later newsletter with an editorial or contents rail. [Research profile](../../../knowledge/aesthetics/ufo-sighting-bulletins.md)
+Independent investigation associations assembled reports of unidentified aerial sightings in dated, recurring print bulletins. This entry covers the publication format, from the monochrome association circular and typewritten wrapper to the later newsletter with an editorial or contents rail. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/ufo-sighting-bulletins.md)
 
 ## 7-Dimension Profile
 

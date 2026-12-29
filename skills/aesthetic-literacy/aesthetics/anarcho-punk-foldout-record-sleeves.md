@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The sleeve is a publication with two reading distances. Folded, a release can be identified in the hand. Opened, the same sheet carries song texts, an editorial argument or an image intended to hang on a wall. [Research profile](../../../knowledge/aesthetics/anarcho-punk-foldout-record-sleeves.md)
+The sleeve is a publication with two reading distances. Folded, a release can be identified in the hand. Opened, the same sheet carries song texts, an editorial argument or an image intended to hang on a wall. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/anarcho-punk-foldout-record-sleeves.md)
 
 ## 7-Dimension Profile
 

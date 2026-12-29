@@ -104,7 +104,7 @@ One CSS polka-dot tile called dotwork; copying religious tattoo compositions; do
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/dotwork-tattoo.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/dotwork-tattoo.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Primary Maddy Dwyer portfolio: individually inspected figurative/botanical dot tone and color variants.](https://www.epochtattoo.com/maddy)
 - [Primary practitioner portfolio; religious imagery kept culturally specific and compressed photos excluded.](https://www.jondix.com/)

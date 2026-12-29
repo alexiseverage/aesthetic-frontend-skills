@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-North American department-store Christmas catalogs tie seasonal cover storytelling to densely keyed product pages. This entry focuses on the mid-1960s through the late 1970s. Use its techniques for wish lists, seasonal catalog readers, object studies and small collections that need clear item lookup. [Research profile](../../../knowledge/aesthetics/christmas-wish-book-catalogs.md)
+North American department-store Christmas catalogs tie seasonal cover storytelling to densely keyed product pages. This entry focuses on the mid-1960s through the late 1970s. Use its techniques for wish lists, seasonal catalog readers, object studies and small collections that need clear item lookup. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/christmas-wish-book-catalogs.md)
 
 ## 7-Dimension Profile
 

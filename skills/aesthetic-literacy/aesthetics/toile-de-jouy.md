@@ -72,4 +72,4 @@ Do not copy colonial caricatures, imply all motifs are culturally neutral, or cl
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/toile-de-jouy.md) records 31 unique inspected artifacts, claims and limits. [Fitzwilliam controlled vocabulary: Toile de Jouy](https://data.fitzmuseum.cam.ac.uk/id/terminology/term-40239); [Musée: history of the Oberkampf manufacture](https://www.museedelatoiledejouy.fr/histoire/lhistoire-de-la-manufacture-oberkampf/); [The Met: Les monuments d’Égypte](https://www.metmuseum.org/art/collection/search/208809).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/toile-de-jouy.md) records 31 unique inspected artifacts, claims and limits. [Fitzwilliam controlled vocabulary: Toile de Jouy](https://data.fitzmuseum.cam.ac.uk/id/terminology/term-40239); [Musée: history of the Oberkampf manufacture](https://www.museedelatoiledejouy.fr/histoire/lhistoire-de-la-manufacture-oberkampf/); [The Met: Les monuments d’Égypte](https://www.metmuseum.org/art/collection/search/208809).

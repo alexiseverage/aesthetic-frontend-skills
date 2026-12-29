@@ -71,4 +71,4 @@ Invent productions, venue names and border art. Do not copy discriminatory admis
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/theatre-playbill-typography.md) records the audited corpus, direct observations and limits. [Chaplin Archive](https://www.charliechaplinarchive.org/search/content_type:programma-di-sala); [MCNY theatrical broadsides](https://www.mcny.org/story/theatrical-broadsides); [Harvard format guide](https://guides.library.harvard.edu/c.php?g=1294023&p=9505704).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/theatre-playbill-typography.md) records the audited corpus, direct observations and limits. [Chaplin Archive](https://www.charliechaplinarchive.org/search/content_type:programma-di-sala); [MCNY theatrical broadsides](https://www.mcny.org/story/theatrical-broadsides); [Harvard format guide](https://guides.library.harvard.edu/c.php?g=1294023&p=9505704).

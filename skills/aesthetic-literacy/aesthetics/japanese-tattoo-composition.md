@@ -79,4 +79,4 @@ Commission original work and credit practitioners when using their designs. Do n
 - Red/black styling, random kanji and a rising-sun emblem treated as sufficient identity.
 - Pattern behind body copy, invisible focus, or motion that delays reading.
 
-Research and attributed visual examples: [Japanese Tattoo Composition](../../../knowledge/aesthetics/japanese-tattoo-composition.md).
+Research and attributed visual examples: [Japanese Tattoo Composition](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/japanese-tattoo-composition.md).

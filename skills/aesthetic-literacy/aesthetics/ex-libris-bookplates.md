@@ -70,4 +70,4 @@ A historical owner's coat of arms is identifying information. Draw original orna
 
 Avoid a generic antique background, fabricated collection stamps, and an emblem so large that the actual identifying text disappears.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/ex-libris-bookplates.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/ex-libris-bookplates.md)

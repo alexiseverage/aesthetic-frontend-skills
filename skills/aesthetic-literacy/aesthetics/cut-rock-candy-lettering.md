@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A lettering and pictogram system built inside cylindrical hard candy. A short phrase, monogram or silhouette repeats through each cut. Solid and striped sidewalls define the perimeter without competing with the central mark. Useful for specimen browsers, badge systems, confectionery packaging and interfaces that explain how an object is assembled. [Research profile](../../../knowledge/aesthetics/cut-rock-candy-lettering.md)
+A lettering and pictogram system built inside cylindrical hard candy. A short phrase, monogram or silhouette repeats through each cut. Solid and striped sidewalls define the perimeter without competing with the central mark. Useful for specimen browsers, badge systems, confectionery packaging and interfaces that explain how an object is assembled. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cut-rock-candy-lettering.md)
 
 ## 7-Dimension Profile
 

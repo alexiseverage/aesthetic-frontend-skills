@@ -16,7 +16,7 @@ subsets: []
 
 The visual grammar of rubbing paper over relief with a wax drawing stick. Veins, teeth, raised letters or repeated threads become variable deposits on a relatively flat sheet. The same paper shows substrate geometry, direction of the stroke and uneven pigment coverage.
 
-See the [research profile](../../../knowledge/aesthetics/wax-crayon-frottage.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/wax-crayon-frottage.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 
