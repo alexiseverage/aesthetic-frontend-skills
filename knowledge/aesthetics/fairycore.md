@@ -2,7 +2,8 @@
 slug: fairycore
 label: Fairycore
 first_researched: "2026-11-12"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Mixed: contemporary design journalism and original designer-published costume, textile and accessory photographs"
 image_count: 30
 evidence_level: standard
@@ -11,6 +12,30 @@ aliases: ["Fairy core", "Enchanted woodland aesthetic"]
 ---
 
 # Fairycore
+
+## Current Synthesis — 2026-12-29
+
+In [Angela Jarman’s Ariana Sage Lavender Copper](#ariana-sage-lavender-copper), copper veins divide a transparent surface. Gaps between the panels make it easy to follow each pointed or scalloped edge. That combination of connection and open space suggests how a room heading could gather its own details. The neighboring Elora design (FA12) keeps the branching structure in black and blue-violet. Pale green is optional.
+
+[Dhani Mau’s 2022 glossary](#source--evidence-links) documents contemporary use of the name Fairycore for a nature and mythology aesthetic. Its origin date remains open. The [November sample](#direct-media-audit) covers 30 wearable designs from four collections. These photographs give little basis for choosing website typography or timing a reveal.
+
+## Work and Claim Record (v1)
+
+The [November ledger](../media-audits/fairycore.json) supplies this observation. The v1 keys normalize case and replace the colon with a hyphen. Original IDs follow each key. No new inspection or additional works.
+
+### Ariana Sage Lavender Copper
+
+- **Work ID:** `fancy-ariana`. Ledger `fancy:ariana`. Wing design by Angela Jarman, Fancy Fairy Wings & Things. Date unknown.
+- **Inspected view:** `fa11` · Still. FA11, complete published photograph, 1400×1228, accessed 2026-11-12. [Source](https://www.fancyfairy.com/news) · [Photograph](https://images.squarespace-cdn.com/content/v1/577090f2579fb3131649c2eb/15cec3d3-7842-4042-a763-408c9e6ca42d/ArianaSageLavCpr_2210.png)
+- **Handling:** Jarman’s design, photograph published by Fancy Fairy Wings & Things. Photographer unconfirmed. Link only. Display, cropping, download and reuse permissions unverified.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `ariana-panels` · Observed | In `fa11`, copper veins branch across pale green transparent panels. Open intervals separate the panels. The upper wings taper and the lower edges form scallops. | Clear in the published still. It shows neither movement nor a control. |
+| `branch-and-gap` · Inferred | In `fa11` the branches draw attention into a panel while the gaps help distinguish adjacent shapes. | A reading of this design. The dark veins of FA12 offer a different color treatment. |
+| `room-details` · Proposed | Give each room a short stem from its heading to its hours and access instructions. End it before the next heading and leave a gap. Keep text on an opaque panel. | Open two rooms without artwork. If the stem straddles both, or a long name touches the chevron, shorten the tips and reserve space for the control. |
 
 ## Source / Evidence Links
 
@@ -266,3 +291,5 @@ No independent subset slugs are proposed. Light/dark Fairycore and elven or brid
 ## Research Updates
 
 2026-11-12 — Initial deep profile. Individually inspected 33 original stills; deduplicated selection retains 30 qualifying designs and three boundaries. No downloaded or generated reference media. Counts and claim support received implementing-agent self-review; no independent reviewer is claimed. A wearable-object concentration, uncertain origin date, unsupported universal typography and unmeasured motion remain explicit limits. The target and representative material/shape coverage are sufficient for a scoped canonical addition; frontend tokens and behavior remain design inferences.
+
+- 2026-12-29: Linked the [practice-room handoff](../../tests/workflow-pilot/results/shared-prose/README.md#fairycore) to FA11. The stem, spacing and phone treatment extend the November proposal. The original count and rights review stand.
