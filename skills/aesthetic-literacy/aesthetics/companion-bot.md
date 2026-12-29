@@ -65,7 +65,9 @@ No canonical subsets are defined yet.
 
 Use named states, care routines, conversational prompts, simple consent boundaries, charging/docking status, and gentle feedback loops. Keep critical settings explicit; never let mascot warmth hide privacy, safety, or autonomy controls.
 
-Try a bedtime switch. On “Lights out”, show “Night light off” as soon as the change succeeds. Then let one ear dip toward the switch and return to rest over a suggested 400 ms. Keep the body, controls and status still. Switch back mid-dip. Cancel the old gesture and show the latest result immediately. Keep both choices and the result available by keyboard. For reduced motion skip the dip.
+A blinking bunny on a bedtime switch reads as Cute-Tech. Give it a nightly ritual. When “Lights out” succeeds, immediately show “Moss · Night light off. Goodnight.” Keep the text and selected toggle button visible together. Use `aria-pressed="true"` on the selected button and `aria-pressed="false"` on the other.
+
+Then dip one ear toward the switch and return it to rest over a suggested 400 ms. Keep body, controls and status still. Switch back mid-dip to cancel the gesture and update both selection and text immediately. Keep both choices keyboard accessible. Skip the dip for reduced motion.
 
 ## CSS Translation
 

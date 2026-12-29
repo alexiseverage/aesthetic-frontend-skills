@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
-const { chromium } = require('@playwright/test');
+const runMatrix = require('../run-matrix.cjs');
 const checkLayout = require('../check-layout.cjs');
 
 const trials = [
@@ -9,7 +9,7 @@ const trials = [
   ['Hollyhock', 'shared courtyard', 'I laid the petals out one by one.'],
 ];
 
-async function inspect(page, cover, width, enlarged, fallback) {
+async function inspectCover(page, { cover, width, enlarged, fallback }) {
   const url = pathToFileURL(path.join(__dirname, 'proof.html'));
   url.searchParams.set('cover', cover);
   await page.goto(url.href);
@@ -47,26 +47,15 @@ async function inspect(page, cover, width, enlarged, fallback) {
   }
 }
 
-(async () => {
-  const browser = await chromium.launch({ chromiumSandbox: true });
-  try {
-    for (const width of [1080, 320]) {
-      for (const enlarged of [false, true]) {
-        for (const fallback of [false, true]) {
-          const page = await browser.newPage({
-            viewport: { width, height: 800 }, reducedMotion: enlarged ? 'reduce' : 'no-preference',
-          });
-          page.setDefaultTimeout(3000);
-          if (fallback) await page.route('**/flowers.svg*', route => route.abort());
-          for (const cover of ['bright', 'muted', 'garden']) {
-            await inspect(page, cover, width, enlarged, fallback);
-          }
-          console.log('OK', width, enlarged ? '200%, reduced' : '100%', fallback ? 'blocked' : 'art');
-          await page.close();
-        }
-      }
+runMatrix({
+  artwork: '**/flowers.svg*',
+  modes: [
+    { enlarged: false, reducedMotion: 'no-preference' },
+    { enlarged: true, reducedMotion: 'reduce' },
+  ],
+  async inspect(page, options) {
+    for (const cover of ['bright', 'muted', 'garden']) {
+      await inspectCover(page, { ...options, cover });
     }
-  } finally {
-    await browser.close();
-  }
-})().catch(error => { console.error(error); process.exitCode = 1; });
+  },
+}).catch(error => { console.error(error); process.exitCode = 1; });

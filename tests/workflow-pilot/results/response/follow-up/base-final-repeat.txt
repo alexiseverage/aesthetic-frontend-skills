@@ -1,0 +1,39 @@
+# Pip — Developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`)
+**Emphasis:** Desk pet, web-only reading companion
+**Connotation:** Authentic, inferred from the everyday evening ritual.
+
+### Documented aesthetic
+
+Companion-Bot requires an ongoing relationship, domestic scale, an approachable face and body, gentle social feedback, and honest capability boundaries. Desk pet is a requested emphasis within this direction, with no separate canonical subset.
+
+Kawaii / Cute-Tech (`cute-tech`) shares soft materials, expressive faces and playful movement. Its identity can stand on appearance alone. Pip’s identity depends on what happens between evenings.
+
+### Proposed visual specification
+
+| Dimension | Implementation |
+|---|---|
+| Palette | Background `#F6F1E8`, surface `#FFFFFF`, ink `#253136`, muted `#526260`, primary `#285F56`, secondary `#DDECE5`, accent `#E9B779` |
+| Type | `system-ui, sans-serif`, sentence case, normal tracking. Heading 600 24/32px, body 400 16/24px, actions 600 16/24px |
+| Texture | Matte shell, fabric ears, `box-shadow: 0 4px 12px #25313614` |
+| Shape | Charcoal face panel, rounded paws. Radii 8/16/28px |
+| Motion | Acknowledgement 200ms, settling 600ms, ease-out |
+| Space | 4/8/12/16/24/32px, sparse composition |
+
+### Proposed interaction
+
+Place Pip beside an open book on a window-lit desk. Keep both choices visible.
+
+- **Read together by the window** — Pip turns toward the book, ears raised. “I’m here. Let’s read.” State becomes *Reading together*.
+- **Keep my place until tomorrow** — Save the current position locally. Pip curls beside the bookmark. “Page 42 saved on this device.” Offer *Resume page 42* on return.
+
+Switch immediately in either direction. Cancel pending animation and stale announcements. The latest choice wins. Preserve the bookmark.
+
+Stack controls below Pip on phones and alongside Pip on laptops. Use native buttons, visible keyboard focus, Tab and Enter/Space, `aria-pressed`, and a polite live status. Reduced motion uses static poses. Missing artwork leaves complete text and controls. Report storage failures honestly.
+
+### Drift check and flags
+
+Remove the artwork. Does Pip still acknowledge the choice and continue the reading ritual tomorrow? If only pastel styling, bouncing and mascot greetings remain, it has drifted toward Cute-Tech.
+
+Avoid simulated surveillance and guilt-based prompts. Verify contrast before release. Dark mode remains unspecified.
