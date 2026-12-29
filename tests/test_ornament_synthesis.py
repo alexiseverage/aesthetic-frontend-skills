@@ -2,14 +2,11 @@
 
 import re
 
-from synthesis_reader import read_corrected_study
+from synthesis_reader import read_current_synthesis
 
 
 def read_ornament(slug):
-    lead, record, updates = read_corrected_study(slug, "2026-07-15", "dimension-synthesis")
-    opening = lead.split("\n## ", 2)[1]
-    assert opening.startswith("Current Synthesis")
-    summary = opening.partition("\n")[2]
+    summary, record, updates = read_current_synthesis(slug)
     assert re.search(r"\b30\b", summary)
     return summary, record, updates
 
