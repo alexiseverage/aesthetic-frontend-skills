@@ -107,4 +107,6 @@ npx skills add . -l --full-depth
 
 `make check` validates the catalog, checks generated files and runs the test suite. The final command lists the three public skills.
 
+Run `python3 scripts/compare_catalog.py` for a release comparison. The [saved request checks](tests/routing-fixtures.md#release-comparison-342) explain what requires separate migration review.
+
 [MIT license](LICENSE)
