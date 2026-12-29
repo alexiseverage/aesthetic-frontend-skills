@@ -2,7 +2,8 @@
 slug: swiss-international
 label: Swiss / International Typographic Style
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Direct artifact and live-site inspection; source links and original analysis only"
 image_count: 34
 evidence_level: standard
@@ -12,49 +13,50 @@ aliases: ["Swiss Style", "International Typographic Style", "Schweizer Typografi
 
 # Swiss / International Typographic Style
 
-> Origin: A modernist graphic-design approach developed in the mid-20th century that formalized clarity, readability, objectivity, asymmetric layout, grid systems, sans-serif typography, and photography-led communication. This pass is grounded in text sources only, so the frontend translation below is a conservative synthesis of the movement's widely cited hallmarks rather than a corpus-backed analysis of artifacts.
+## Current Synthesis — 2026-12-29
 
-## Source / Evidence Links
+Read the small type on Josef Müller-Brockmann’s two 1955 Tonhalle posters. In [Beethoven](#beethoven), look below the composer’s name. Short labels end where a second column of details begins. The arcs leave just enough room for that exchange. In [Strawinsky, Berg, Fortner](#strawinsky-berg-fortner), even the ticket information follows the tilt of the bars. The shape changes with the programme. Scale and alignment still connect what catches the eye with what a visitor needs next.
 
-- https://en.wikipedia.org/wiki/International_Typographic_Style
-- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+[Armin Hofmann’s Giselle](#giselle) (1959) makes that contrast with a cropped photograph and a vertical title. [Poster House](#the-swiss-grid) looks back on these graphic conventions in a 2020 exhibition. Neither the label’s first use nor the speed of reading follows from these posters. The [34 stills](#direct-media-audit) cover just two designers, with 28 Müller-Brockmann works from NeuGraphic. Reflowing the programme for a phone is a design proposal.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | restrained monochrome, black/white, neutral gray, and tightly rationed accent color | one- or two-color systems, signal red or blue accents, cool institutional tones | decorative rainbow excess or nostalgic material palettes overwhelming clarity |
-| Type | sans-serif systems, flush-left ragged-right setting, clear hierarchy, and typographic objectivity | grotesk or neo-grotesk families, strong scale discipline, tabular alignment | centered ornamental titling, decorative scripts, or overly expressive display distortions |
-| Texture | minimal surface treatment, clean paper/poster logic, and reproduction-friendly flatness | subtle print grain or photo halftone kept subordinate to layout clarity | heavy skeuomorphic materials, craft distress, or luxury polish effects |
-| Shape | strict grids, rectangular fields, rules, cropped photography boxes, and asymmetric alignment | modular cards, poster blocks, and quiet geometric anchors | soft blobs, theatrical ornaments, or illustrative silhouettes as primary structure |
-| Motion | restrained fade, slide, and sequencing that preserve hierarchy | subtle progressive disclosure, measured transforms, and layout-stable transitions | showy spectacle, bouncy motion, or decorative animation competing with content |
-| Spatial | grid-led composition, negative space, asymmetric balance, and high scan efficiency | poster logic, modular systems, photo-text interplay, and strongly bounded content zones | ornamental clutter, faux depth, or center-heavy page ceremony |
-| Cultural markers | modernist objectivity, Swiss poster design, grid systems, Helvetica/Akzidenz-Grotesk lineage, and photography over illustration | institutional design, transit wayfinding, editorial systems, and corporate identity programs | generic “minimal” branding with no typographic or grid discipline |
+Reopened complete reproductions on 2026-12-29, fitted to screen. Dimensions refer to the linked files. Each ID retains its place in the [November list](#complete-artifact-observations). For all three, separate reproduction credits and permissions for display, cropping, download or production use remain unverified at review.
 
-## Image Descriptions
+### Beethoven
 
-No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+- **Work ID:** `ng-1955a`. Josef Müller-Brockmann, Tonhalle Grosser Saal, 1955.
+- **Inspected view:** `beethoven-columns` · Still. [NeuGraphic gallery](https://neugraphic.com/muller-brockmann/gallery.html#1955a) · [Full poster](https://neugraphic.com/muller-brockmann/images/1955a.jpg), 1782×2560. Lower left, Leitung and Solist.
+- **Handling:** NeuGraphic reproduction of Müller-Brockmann’s poster. Link only.
 
-1. [https://en.wikipedia.org/wiki/International_Typographic_Style] — identifies the style's emphasis on simplicity, clarity, readability, objectivity, asymmetric layouts, grids, sans-serif type, flush-left ragged-right text, and preference for photography over illustration.
-2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for keeping motion subordinate to hierarchy and readability.
+### Strawinsky, Berg, Fortner
 
-## Analysis
+- **Work ID:** `ng-1955b`. Josef Müller-Brockmann, Tonhalle Grosser Saal, 1955.
+- **Inspected view:** `strawinsky-bars` · Still. [NeuGraphic gallery](https://neugraphic.com/muller-brockmann/gallery.html#1955b) · [Full poster](https://neugraphic.com/muller-brockmann/images/1955b.jpg), 1056×1500. Lower right, date and ticket blocks.
+- **Handling:** NeuGraphic reproduction of Müller-Brockmann’s poster. Link only.
 
-Wikipedia's overview provides a strong minimal provenance frame for this repository entry: Swiss / International Typographic Style is a system, not merely a clean look. The page explicitly anchors the movement in simplicity, clarity, readability, and objectivity, and names its best-known formal traits: asymmetric layouts, grid use, sans-serif typography, flush-left ragged-right text, and a preference for photography over illustration. Those are enough to justify a frontend reading centered on structured layout discipline and typographic hierarchy rather than on ornament or personality.
+### Giselle
 
-For product and editorial interfaces, the strongest translation is to let the grid do the aesthetic work. Spacing, alignment, scale contrast, photography cropping, and typographic rhythm should carry most of the signal. Accent color should be precise and functional rather than atmospheric. If a screen still reads as “Swiss” after decorative treatments are removed, the core is probably sound; if the identity disappears once the red line or Helvetica heading is removed, the implementation is probably superficial.
+- **Work ID:** `agi-giselle`. Armin Hofmann, 1959.
+- **Inspected view:** `giselle-title` · Still. [AGI record](https://a-g-i.org/design/giselle) · [Full poster](https://a-g-i.s3.eu-west-3.amazonaws.com/arminhofmann/Armin_Hofmann_Giselle_1959.jpg), 422×600. Left margin and cropped figure.
+- **Handling:** Alliance Graphique Internationale reproduction of Hofmann’s poster. Link only. Photographer unknown.
 
-This limited-evidence pass should remain cautious about treating every sparse modern interface as Swiss Style. The cited source supports a narrower set of load-bearing traits: grid, asymmetry, sans-serif discipline, readability, and photographic objectivity. Decorative motion should be sparse and easily disabled, since the style's authority comes from order and legibility, not from spectacle.
+### The Swiss Grid
 
-## Connections
+- **Work ID:** `poster-house-grid`. Poster House, exhibition curated by Angelina Lippert, 2020–21.
+- **Inspected view:** `grid-introduction` · Source text. [Exhibition dates and introduction](https://posterhouse.org/exhibition/the-swiss-grid/), 2026-12-29.
+- **Handling:** Link to exhibition text only. No images used.
 
-- `art-deco` — a near-opposite in UI tone: Deco uses ornament and ceremony, while Swiss style treats hierarchy, grid, and restraint as the message.
-- `new-wave-typography` — often defined in tension with Swiss discipline; New Wave keeps typographic modernism but bends or disrupts the grid.
-- `prescription-label-clarity` — adjacent through utilitarian legibility and information hierarchy, though Swiss style carries stronger poster/editorial identity and less regulatory specificity.
+### Claims
 
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so future work could strengthen this profile by adding poster and identity-system examples, but the present evidence is sufficient to ground grid, typography, and objectivity as the core signals.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `labels` · Observed | In `beethoven-columns`, Leitung and Solist end on a common edge. The names to their right start together inside the arcs. | High for alignment. A particular typeface or underlying drafting method remains uncertain. |
+| `tilt` · Observed | In `strawinsky-bars` the date and ticket lines descend to the right like the composer names and one set of pale bars on blue. | Clear across the full sheet. No estimate of viewing distance. |
+| `crop` · Observed | In `giselle-title` a small stack of type sits above the large vertical title beside a blurred skirt cut by the right edge. | Clear at this size. Neither the smallest wording nor dance timing is recoverable here. |
+| `retrospective` · Documented | Poster House connects geometric grids with International Typographic Style and credits earlier New Typography in `grid-introduction`. | Strong for this curatorial account. It cannot establish a universal formula. |
+| `reading-order` · Inferred | In `beethoven-columns` and `strawinsky-bars` the alignment guides a reader from the name to the event details. In `giselle-title` the margin groups title and small text. | Moderate across these examples. No eye tracking or usability study. |
+| `listings` · Proposed | Try keeping roles and performers together as a programme narrows, taking the pairings from `beethoven-columns`. | Check whether a long name can wrap without appearing to belong to the next role. |
 
 ## 2026-11-12 — Direct visual research update
 
@@ -147,3 +149,52 @@ The target has been reached after material, palette, layout and boundary variati
 ### Research Updates — 2026-11-12
 
 Added a 34-work deduplicated audit and corrected the canonical seven-dimension guidance. Slug, label, family, aliases and related identities remain intact.
+
+## Research History
+
+The 2026-07-15 study follows. See the [correction](#research-updates) before using its frequency estimates.
+
+> Origin: A modernist graphic-design approach developed in the mid-20th century that formalized clarity, readability, objectivity, asymmetric layout, grid systems, sans-serif typography, and photography-led communication. This pass is grounded in text sources only, so the frontend translation below is a conservative synthesis of the movement's widely cited hallmarks rather than a corpus-backed analysis of artifacts.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/International_Typographic_Style
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | restrained monochrome, black/white, neutral gray, and tightly rationed accent color | one- or two-color systems, signal red or blue accents, cool institutional tones | decorative rainbow excess or nostalgic material palettes overwhelming clarity |
+| Type | sans-serif systems, flush-left ragged-right setting, clear hierarchy, and typographic objectivity | grotesk or neo-grotesk families, strong scale discipline, tabular alignment | centered ornamental titling, decorative scripts, or overly expressive display distortions |
+| Texture | minimal surface treatment, clean paper/poster logic, and reproduction-friendly flatness | subtle print grain or photo halftone kept subordinate to layout clarity | heavy skeuomorphic materials, craft distress, or luxury polish effects |
+| Shape | strict grids, rectangular fields, rules, cropped photography boxes, and asymmetric alignment | modular cards, poster blocks, and quiet geometric anchors | soft blobs, theatrical ornaments, or illustrative silhouettes as primary structure |
+| Motion | restrained fade, slide, and sequencing that preserve hierarchy | subtle progressive disclosure, measured transforms, and layout-stable transitions | showy spectacle, bouncy motion, or decorative animation competing with content |
+| Spatial | grid-led composition, negative space, asymmetric balance, and high scan efficiency | poster logic, modular systems, photo-text interplay, and strongly bounded content zones | ornamental clutter, faux depth, or center-heavy page ceremony |
+| Cultural markers | modernist objectivity, Swiss poster design, grid systems, Helvetica/Akzidenz-Grotesk lineage, and photography over illustration | institutional design, transit wayfinding, editorial systems, and corporate identity programs | generic “minimal” branding with no typographic or grid discipline |
+
+## Image Descriptions
+
+No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+
+1. [https://en.wikipedia.org/wiki/International_Typographic_Style] — identifies the style's emphasis on simplicity, clarity, readability, objectivity, asymmetric layouts, grids, sans-serif type, flush-left ragged-right text, and preference for photography over illustration.
+2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for keeping motion subordinate to hierarchy and readability.
+
+## Analysis
+
+Wikipedia's overview provides a strong minimal provenance frame for this repository entry: Swiss / International Typographic Style is a system, not merely a clean look. The page explicitly anchors the movement in simplicity, clarity, readability, and objectivity, and names its best-known formal traits: asymmetric layouts, grid use, sans-serif typography, flush-left ragged-right text, and a preference for photography over illustration. Those are enough to justify a frontend reading centered on structured layout discipline and typographic hierarchy rather than on ornament or personality.
+
+For product and editorial interfaces, the strongest translation is to let the grid do the aesthetic work. Spacing, alignment, scale contrast, photography cropping, and typographic rhythm should carry most of the signal. Accent color should be precise and functional rather than atmospheric. If a screen still reads as “Swiss” after decorative treatments are removed, the core is probably sound; if the identity disappears once the red line or Helvetica heading is removed, the implementation is probably superficial.
+
+This limited-evidence pass should remain cautious about treating every sparse modern interface as Swiss Style. The cited source supports a narrower set of load-bearing traits: grid, asymmetry, sans-serif discipline, readability, and photographic objectivity. Decorative motion should be sparse and easily disabled, since the style's authority comes from order and legibility, not from spectacle.
+
+## Connections
+
+- `art-deco` — a near-opposite in UI tone: Deco uses ornament and ceremony, while Swiss style treats hierarchy, grid, and restraint as the message.
+- `new-wave-typography` — often defined in tension with Swiss discipline; New Wave keeps typographic modernism but bends or disrupts the grid.
+- `prescription-label-clarity` — adjacent through utilitarian legibility and information hierarchy, though Swiss style carries stronger poster/editorial identity and less regulatory specificity.
+
+## Research Updates
+
+- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so future work could strengthen this profile by adding poster and identity-system examples, but the present evidence is sufficient to ground grid, typography, and objectivity as the core signals.
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). The text study had no inspected sample or trait counts. The November list of 34 stills supplies no such tallies. The [Beethoven programme](#beethoven) refines the earlier ragged-right description by identifying the right-aligned labels. No works added.

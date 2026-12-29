@@ -2,7 +2,8 @@
 slug: streamline-moderne
 label: Streamline Moderne
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Direct artifact and live-site inspection; source links and original analysis only"
 image_count: 31
 evidence_level: standard
@@ -12,59 +13,55 @@ aliases: ['Art Moderne', 'Streamline', 'Style Paquebot', 'Ocean Liner Style']
 
 # Streamline Moderne
 
-## Source Summary
+## Current Synthesis — 2026-12-29
 
-Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+On the [Silver Jubilee menu](#silver-jubilee-menu), the train’s long flank fills a blue band. The wheels still show beneath the casing. Follow a similar edge around the drawers and shelves of [Paul Frankl’s desk](#frankl-desk) or from floor to arm on [Kem Weber’s Airline Chair](#airline-chair). A long run of line turns a corner and picks out how the object fits together. Wood can do this as clearly as chrome. The V&A identifies the chair upholstery as vinyl.
 
-- https://en.wikipedia.org/wiki/Streamline_Moderne
-- https://en.wikipedia.org/wiki/Paquebot_style
+The [Hollywood blender](#hollywood-blender) takes that suggestion of travel into a kitchen. Even with a tall upright jar, the two colors sweep toward the projecting front. These 1930s and early 1940s examples help separate the graphic image of speed from actual performance. The [31 stills](#direct-media-audit) include 12 V&A records and 12 Commons photographs, some taken long after construction. They cannot establish a building’s original finish or how quickly a digital control should respond.
 
-## Dimension Synthesis
+## Work and Claim Record (v1)
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | cream, silver, black, navy, turquoise, mint, and restrained red accents; colors should suggest speed, cleanliness, and modern transport. | pastel appliance tones and nautical whites are common. | darker luxury palettes can appear, but should still preserve sleek aerodynamic clarity. |
-| Type | geometric sans, chrome-era signage, rounded yet efficient display lettering, and horizontal titling. | maritime or transport labeling systems are common. | ornate decorative type works against the streamlined promise. |
-| Texture | polished metal, enamel, lacquer, glass block, smooth plaster, and glossy painted surfaces. | ribbed metal and subtle chrome trim are common. | heavy rustic craft texture conflicts with the mode’s machine polish. |
-| Shape | rounded corners, teardrops, speed lines, portholes, horizontal banding, and aerodynamic shells. | stepped curves and transport-body contouring are common. | hard brutalist mass or dense ornament breaks the streamline logic. |
-| Motion | gliding, sweeping, and route-like movement that implies acceleration without chaos. | dial, track, and horizon-line transitions are common. | abrupt jagged motion feels too harsh unless deliberately hybridized. |
-| Spatial | long horizontal composition, corner rounding, layered decks, and layouts that feel like vehicles, terminals, or liners. | storefront and appliance-display staging are common. | digital implementations may reduce curvature density for usability while keeping the aerodynamic silhouette. |
-| Cultural markers | 1930s transport modernity, ocean liners, locomotives, bus terminals, appliances, Depression-era optimism, Art Deco late phase. | U.S. and European industrial-design contexts are common. | using it as generic “retro chrome” loses the transport and aerodynamic premise. |
+Reopened four [November views](#complete-artifact-observations) and their records on 2026-12-29. Full images fitted to screen, source dimensions below. The named collections supply the reproductions. Individual photographer credits and display, crop, download and production permissions remain unverified for all four.
 
-## Image Descriptions
+### Silver Jubilee menu
 
-No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+- **Work ID:** `vam-o1438187`. November `vam-O1438187`, London and North Eastern Railway attribution, 1930s. Designer unknown.
+- **Inspected view:** `jubilee-front` · Still. [Menu cover](https://framemark.vam.ac.uk/collections/2018KT8992/full/!1400,1400/0/default.jpg), 1050×1400, locomotive and lower LNER band.
+- **Inspected view:** `jubilee-record` · Source text. V&A [brief description and production dates](https://api.vam.ac.uk/v2/museumobject/O1438187).
+- **Handling:** V&A 2018KT8992 and catalogue. Link only.
 
-## Historical / Origin Notes
+### Frankl desk
 
-Streamline Moderne emerged in the 1930s as a late Art Deco style inspired by aerodynamic design, emphasizing curving forms, long horizontal lines, and nautical or transport references across architecture and industrial design.
+- **Work ID:** `ch-the-horizontal-line-in-american-design`. Paul Frankl, 1930s, Cooper Hewitt.
+- **Inspected view:** `desk-shelves` · Still. [Three-quarter view](https://www.cooperhewitt.org/wp-content/uploads/2015/10/2006-24-1.jpg), 1024×840, front and left side.
+- **Inspected view:** `sutton-desk` · Source text. Audrey Sutton, [The Horizontal Line in American Design](https://www.cooperhewitt.org/2015/11/03/the-horizontal-line-in-american-design/), 2015, paragraphs on parallel lines and color.
+- **Handling:** Cooper Hewitt 2006-24-1 and Sutton’s text. Link only.
 
-## Notable practitioners, artifacts, regions, or institutions
+### Airline Chair
 
-- Ocean liner imagery, rail and bus design, domestic appliances, and commercial architecture are the core references.
-- UI translation should preserve the aerodynamic/transport framing instead of treating streamline cues as generic retro decoration.
-- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+- **Work ID:** `vam-o58656`. November `vam-O58656`, Kem Weber, Los Angeles, designed 1934–35.
+- **Inspected view:** `airline-back` · Still. [Rear three-quarter view](https://framemark.vam.ac.uk/collections/2006AU4432/full/!1400,1400/0/default.jpg), 1400×1103, runners and back rail.
+- **Inspected view:** `airline-record` · Source text. V&A [brief description, materials and production dates](https://api.vam.ac.uk/v2/museumobject/O58656).
+- **Handling:** V&A 2006AU4432 and catalogue. Link only.
 
-## Analysis
+### Hollywood blender
 
-Streamline Moderne turns modernity into smooth motion: curving shells, horizontal speed cues, and polished machine optimism make function look aerodynamic and approachable.
+- **Work ID:** `ch-appliances-sailing-into-the-american-home`. Jackson D. Comstock and Donald E. Grove, Cooper Hewitt.
+- **Inspected view:** `blender-base` · Still. [Blender with lid](https://www.cooperhewitt.org/wp-content/uploads/2017/02/1993-150-2.jpg), 821×1024, jar to projecting foot.
+- **Inspected view:** `teichman-blender` · Source text. Susan Teichman, [Appliances Sailing into the American Home](https://www.cooperhewitt.org/2017/02/19/appliances-sailing-into-the-american-home/), 2017, design credit and ocean liner analogy.
+- **Handling:** Cooper Hewitt 1993-150-2 and Teichman’s text. Link only.
 
-Non-negotiables for implementation: aerodynamic contour; horizontal speed lines; polished machine surfaces; transport-era optimism.
+### Claims
 
-Cultural sensitivity assessment: Low identity-risk but historically specific. The style belongs to 1930s industrial optimism and consumer modernization, not timeless luxury futurism.
-
-## Connections
-
-`art-deco` is the parent family but often more ornamental and vertical; `atomic-age` inherits streamline transport optimism and pushes it into neon consumer futurism; `high-tech-architecture` later exposes technology more literally rather than wrapping it in sleek shells.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
-
-## Dictionary Promotion Notes
-
-- Promote aliases into future lookup tooling: Art Moderne, Streamline, Style Paquebot, Ocean Liner Style.
-- Scope decision: `streamline-moderne` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `speed-in-print` · Observed | In `jubilee-front` a pale streak above the engine runs toward the nose. The spaced title and lower band sit level below it. | Clear in print. The engine’s mechanical efficiency is unknown. |
+| `turns` · Observed | Paired lines in `desk-shelves` turn around the drawer stack and two short shelves. In `airline-back` the runner turns up at the front and back toward the seat at arm height. | High for contour. Joinery and finish cannot be established from these angles. |
+| `upright` · Observed | In `blender-base` the blue and white boundary rises and dips below long vertical flutes. | High for the contrasting directions. The exact casing material is uncertain. |
+| `object-dates` · Documented | The V&A suggests 1936 with a question mark in `jubilee-record`. In `airline-record` the museum lists birch, ash and vinyl and distinguishes design in 1934–35 from probable manufacture in 1939. | Prefer the catalogue over surface guesses. Both object dates carry uncertainty. |
+| `interpretations` · Documented | In `sutton-desk`, Sutton describes blue with yellow and red details and chrome uprights. Teichman dates the patent to 1942 and sees a ship’s prow in `teichman-blender`. | Strong for these accounts. The ship comparison is an interpretation of the form. |
+| `continuous-edge` · Inferred | The extended contour in `jubilee-front` suggests travel. In `desk-shelves` and `blender-base` it also articulates a stationary object’s parts. | Moderate across these examples. A direct line of influence remains open. |
+| `departure` · Proposed | Let one continuous rule connect a departure’s time, route and platform, turning at the platform end as in `desk-shelves`. | At a narrow width check that the line stays with one service and that the labels still work without it. |
 
 ## 2026-11-12 — Direct visual research update
 
@@ -110,6 +107,8 @@ Proposed values: enamel #eee9d6, navy #234b56, sage-metal #8b9e9b, oxide #a44a36
 Pair geometric/system sans titling, spaced small service labels and tabular departure numerals. Condensed or sloped display treatment may signal movement, but preserve readable locations and times.
 
 ### Complete artifact observations
+
+See the [chair and desk corrections](#research-updates) alongside the 2026-11-12 descriptions.
 
 Source titles, makers and dates are metadata; visual statements are direct observations. Context interpretation is supported by the sources above. CSS values and interaction timing proposals are not historical measurements.
 
@@ -161,3 +160,62 @@ The target has been reached after material, palette, layout and boundary variati
 ### Research Updates — 2026-11-12
 
 Added a 31-work deduplicated audit and corrected the canonical seven-dimension guidance. Slug, label, family, aliases and related identities remain intact.
+
+## Research History
+
+The 2026-07-15 study follows. See the [correction](#research-updates) before using its frequency estimates.
+
+## Source Summary
+
+Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+
+- https://en.wikipedia.org/wiki/Streamline_Moderne
+- https://en.wikipedia.org/wiki/Paquebot_style
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | cream, silver, black, navy, turquoise, mint, and restrained red accents; colors should suggest speed, cleanliness, and modern transport. | pastel appliance tones and nautical whites are common. | darker luxury palettes can appear, but should still preserve sleek aerodynamic clarity. |
+| Type | geometric sans, chrome-era signage, rounded yet efficient display lettering, and horizontal titling. | maritime or transport labeling systems are common. | ornate decorative type works against the streamlined promise. |
+| Texture | polished metal, enamel, lacquer, glass block, smooth plaster, and glossy painted surfaces. | ribbed metal and subtle chrome trim are common. | heavy rustic craft texture conflicts with the mode’s machine polish. |
+| Shape | rounded corners, teardrops, speed lines, portholes, horizontal banding, and aerodynamic shells. | stepped curves and transport-body contouring are common. | hard brutalist mass or dense ornament breaks the streamline logic. |
+| Motion | gliding, sweeping, and route-like movement that implies acceleration without chaos. | dial, track, and horizon-line transitions are common. | abrupt jagged motion feels too harsh unless deliberately hybridized. |
+| Spatial | long horizontal composition, corner rounding, layered decks, and layouts that feel like vehicles, terminals, or liners. | storefront and appliance-display staging are common. | digital implementations may reduce curvature density for usability while keeping the aerodynamic silhouette. |
+| Cultural markers | 1930s transport modernity, ocean liners, locomotives, bus terminals, appliances, Depression-era optimism, Art Deco late phase. | U.S. and European industrial-design contexts are common. | using it as generic “retro chrome” loses the transport and aerodynamic premise. |
+
+## Image Descriptions
+
+No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+
+## Historical / Origin Notes
+
+Streamline Moderne emerged in the 1930s as a late Art Deco style inspired by aerodynamic design, emphasizing curving forms, long horizontal lines, and nautical or transport references across architecture and industrial design.
+
+## Notable practitioners, artifacts, regions, or institutions
+
+- Ocean liner imagery, rail and bus design, domestic appliances, and commercial architecture are the core references.
+- UI translation should preserve the aerodynamic/transport framing instead of treating streamline cues as generic retro decoration.
+- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+
+## Analysis
+
+Streamline Moderne turns modernity into smooth motion: curving shells, horizontal speed cues, and polished machine optimism make function look aerodynamic and approachable.
+
+Non-negotiables for implementation: aerodynamic contour; horizontal speed lines; polished machine surfaces; transport-era optimism.
+
+Cultural sensitivity assessment: Low identity-risk but historically specific. The style belongs to 1930s industrial optimism and consumer modernization, not timeless luxury futurism.
+
+## Connections
+
+`art-deco` is the parent family but often more ornamental and vertical; `atomic-age` inherits streamline transport optimism and pushes it into neon consumer futurism; `high-tech-architecture` later exposes technology more literally rather than wrapping it in sleek shells.
+
+## Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
+- 2026-12-29: Withdraw the [July percentages](#dimension-synthesis). No inspected denominator or trait tallies accompanied them. November counted 31 works without coding those rates. Correct the [Airline Chair row](#complete-artifact-observations) for `vam-O58656` using the [museum record](#airline-chair). Replace leather with vinyl and leave lamination open. Read the same list’s cream and rust description of the desk as appearance in the reproduction, alongside [Sutton’s yellow and red](#frankl-desk). The [July list](#analysis) overstates the need for horizontal stripes on every object. The chair carries the line in its frame. Counts unchanged.
+
+## Dictionary Promotion Notes
+
+- Promote aliases into future lookup tooling: Art Moderne, Streamline, Style Paquebot, Ocean Liner Style.
+- Scope decision: `streamline-moderne` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.

@@ -2,7 +2,8 @@
 slug: atomic-age
 label: Atomic Age / Space Age
 first_researched: "2026-07-15"
-last_updated: "2026-11-25"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Direct inspection of museum, architectural, and collector records in the 2026-11-12 and 2026-11-25 studies"
 image_count: 62
 evidence_level: standard
@@ -12,61 +13,55 @@ aliases: ['Googie', 'Space Age', 'Populuxe', 'Atomic Era', 'Doo-Wop']
 
 # Atomic Age / Space Age
 
-## Source Summary
+## Current Synthesis — 2026-12-29
 
-Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+Erik Nitsche gives a defense company’s promise of peaceful technology a visible destination. On his [General Dynamics poster](#atoms-for-peace), strips of color converge on a small atom. In the same [30-work study](#direct-media-audit), [RCA’s 1956 television](#personal-television) makes new technology look at home. A thin cradle lifts a pale box and frames the screen as the attraction. The television needs no orbit emblem or bright palette. The relationship here is between a technological promise and the way a designer stages it.
 
-- https://en.wikipedia.org/wiki/Atomic_Age
-- https://en.wikipedia.org/wiki/Googie_architecture
+Keep the [32 holiday displays and objects](#2026-11-25--aluminum-christmas-tree-lighting) separate. The Wisconsin Historical Society supplies 27. Its mid-1960s examples turn colored light into a domestic spectacle. Compare the separate [Evergleam wheel](#floor-wheel) with the [Tri-Lite stand](#tri-lite-stand), where the tree sits among the light openings. Museum descriptions explain operation. These stills give no speed or evidence of how households used the equipment. The two studies favor museum holdings and particular product lines.
 
-The initial text-only account below is retained as research history. Its categorical color, material and animation prescriptions are superseded by the dated direct-media corrections later in this profile.
+## Work and Claim Record (v1)
 
-## Dimension Synthesis
+Reopened four complete stills and the accompanying texts on 2026-12-29. Images fitted to screen, source dimensions given below. IDs match the two November lists. The named sources provide these reproductions. Separate photographer credits and permissions for display, cropping, download and production reuse remain unverified for each.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | turquoise, lemon yellow, cherry red, hot pink, chrome silver, white, and deep navy; colors should signal energy, appliance optimism, and atomic/space spectacle. | mint, aqua, coral, and pastel neutrals appear in domestic mid-century variants. | darker sci-fi palettes are possible, but a pure dystopian treatment loses the period’s consumer optimism. |
-| Type | geometric or techno-display sans, angled signage, boomerang-era script accents, and bold roadside lettering sized for speed and visibility. | rounded appliance labeling, diner signage, and exhibition titling are common supporting forms. | digital implementations may use contemporary display sans substitutes when retro novelty fonts hurt readability. |
-| Texture | chrome, Formica, enamel, terrazzo, polished plastic, neon glow, starburst sparkle, and smooth painted sheet metal. | printed halftone, appliance gloss, and fiberglass surfaces are common. | heavily distressed craft texture conflicts with the movement’s future-facing polish. |
-| Shape | starbursts, boomerangs, amoebas, ellipses, fins, parabolic roofs, orbit rings, and asymmetrical rocket-like diagonals. | spoked clocks, kidney shapes, and signage arrows appear often. | pure orthogonal modernist grids read too sober unless balanced with atomic motifs. |
-| Motion | orbiting, streaking, launch-like reveals, marquee flicker, or dashboard sweep; motion should feel optimistic and kinetic. | subtle neon pulse or dial rotation can support the mode. | slow stately motion weakens the sensation of velocity and technological promise. |
-| Spatial | roadside signage hierarchy, dramatic canopies, object-in-space staging, and open plans that foreground gadgets, travel, or spectacle. | diner counters, fair pavilions, and showroom layouts are common. | digital implementations may simplify depth while preserving directional thrust. |
-| Cultural markers | post-1945 nuclear/space optimism, Googie architecture, car culture, jets, suburban consumer appliances, world’s fairs, and science-media spectacle. | U.S.-centric commercial modernity is the dominant frame. | generic “retro future” without Cold War context becomes historically blurry. |
+### Atoms for Peace
 
-## Image Descriptions
+- **Work ID:** `aa-30`. Erik Nitsche for General Dynamics. English poster from the campaign begun in 1955, distinct from Kamekura’s `aa-14`.
+- **Inspected view:** `flags-sheet` · Still. [Full poster](https://images.collection.cooperhewitt.org/89004_febb0abf4b2b879c_b.jpg), 751×1024, English header image above the byline.
+- **Inspected view:** `condell-account` · Source text. Caitlin Condell, [Looking Ahead in the Atomic Age](https://www.cooperhewitt.org/2018/08/13/looking-ahead-in-the-atomic-age-repost/), 2014, reposted 2018. Geneva exhibition and defense contracts.
+- **Handling:** Cooper Hewitt image 89004 and Condell’s essay. Link only. The Italian poster further down the page is a separate design.
 
-No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+### Personal television
 
-## Historical / Origin Notes
+- **Work ID:** `aa-19`. RCA Victor Television Division, Model 8-PT-7034 Personal, 1956, Camden, New Jersey.
+- **Inspected view:** `personal-stand` · Still. [Three-quarter view](https://www.sfomuseum.org/sites/default/files/06_The_Modern_Consumer_1950s_Products_and_Style.jpg), 1100×810, right side and feet.
+- **Inspected view:** `personal-label` · Source text. SFO Museum, [The Modern Consumer](https://www.sfomuseum.org/exhibitions/modern-consumer-1950s-products-and-style/gallery), L2018.2510.002.
+- **Handling:** SFO Museum reproduction, object courtesy of John Eckland. Link only.
 
-The broader Atomic Age begins after the 1945 Trinity test and the bombings of Hiroshima and Nagasaki, while its design language became especially visible in postwar American commercial architecture, appliances, signage, and space-race media from the late 1940s through the 1960s.
+### Floor wheel
 
-## Notable practitioners, artifacts, regions, or institutions
+- **Work ID:** `evergleam-color-wheel`. Evergleam motorized color wheel, mid-1960s, private collection. Individual designer unknown.
+- **Inspected view:** `wheel-face` · Still. [Face and tilted support](https://cdn.wisconsinhistory.org/wp-content/uploads/sites/15/2022/02/PrivateColl_ColorWheel.jpg), 1000×1000.
+- **Inspected view:** `wheel-caption` · Source text. Wisconsin Historical Society [Ever Gleaming](https://historicalmuseum.wisconsinhistory.org/explore/ever-gleaming/), mid-1960s private collection wheel caption.
+- **Handling:** Wisconsin Historical Society, private collection image PrivateColl_ColorWheel. Link only.
 
-- Southern California Googie roadside architecture, diner and motel signage, appliance styling, and exhibition graphics are the core reference environment.
-- UI translation should frame this as a Cold War consumer-futurist mode, not as an abstract “spacey” pattern kit.
-- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+### Tri-Lite stand
 
-## Analysis
+- **Work ID:** `whs-trilite`. Evergleam revolving Tri-Lite Christmas tree stand, mid-1960s. Individual designer unknown.
+- **Inspected view:** `trilite-socket` · Still. [Stand without tree](https://cdn.wisconsinhistory.org/wp-content/uploads/sites/15/2022/02/2005.165.1.1A-C_TriLite.jpg), 2000×2000, top and side.
+- **Inspected view:** `trilite-caption` · Source text. Wisconsin Historical Society [Ever Gleaming](https://historicalmuseum.wisconsinhistory.org/explore/ever-gleaming/), Tri-Lite caption, museum 2005.165.1.1A-C.
+- **Handling:** Wisconsin Historical Society, 2005.165.1.1A-C. Link only.
 
-Atomic Age design packages nuclear-era technological upheaval into a cheerful consumer language of jets, atoms, chrome, and acceleration, often balancing scientific awe with commercial spectacle.
+### Claims
 
-Non-negotiables for implementation: orbit/boomerang geometry; bright optimistic palette with chrome or neon cues; speed-signaling composition; clear postwar futurist framing.
-
-Cultural sensitivity assessment: Medium historical-risk. The look is inseparable from Cold War militarization, nuclear anxiety, and U.S. consumer propaganda. Avoid treating atomic iconography as politically neutral novelty.
-
-## Connections
-
-`streamline-moderne` is an immediate predecessor with smoother Depression-era aerodynamics; `futurism` shares velocity rhetoric but is earlier, harsher, and avant-garde rather than consumer-commercial; `cassette-futurism` later channels techno-optimist product fantasy through electronics rather than atom-era roadside architecture.
-
-## Research Updates
-
-- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
-
-## Dictionary Promotion Notes
-
-- Promote aliases into future lookup tooling: Googie, Space Age, Populuxe, Atomic Era, Doo-Wop.
-- Scope decision: `atomic-age` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `point` · Observed | In `flags-sheet` a broad field of colored fragments behind the company name narrows to a point below the atom. | Clear across the sheet. No identification of individual flags. |
+| `support` · Observed | In `personal-stand` thin feet splay out beneath a cream case. A gold-colored strip turns beneath the set and a narrow rim surrounds the screen. | High for shape. The image alone cannot establish brass or enamel. |
+| `commission` · Documented | Condell describes a defense manufacturer’s 1955 Geneva exhibition and the need to communicate without showing secret products in `condell-account`. In `personal-label` SFO Museum places RCA’s set in the growth of portable television. | Strong for campaign and product context. No evidence that RCA shared the campaign brief. |
+| `lighting` · Observed | In `wheel-face` four textured wedges meet at a fastener. In `trilite-socket` four circular openings surround a raised socket. | High for visible arrangement only. |
+| `lamps` · Documented | The museum describes a motor turning the wheel in `wheel-caption`. In `trilite-caption` three bulbs serve four color plates and a motor turns the tree. | Specific to these devices. No playback or measured cycle. |
+| `focus` · Inferred | Convergence in `flags-sheet` and the lift of the case in `personal-stand` direct attention to a symbol or product feature. | Moderate across these two media. Lighting apparatus in `trilite-socket` serves a particular seasonal display. |
+| `preview` · Proposed | For a lighting preview inspired by `wheel-face`, let a labeled choice change the reflected color on an original object while its frame stays fixed. | Verify that the selected name remains readable with color and motion disabled. |
 
 ## Direct Media Audit
 
@@ -98,6 +93,8 @@ Images remain analytical references only. Copyright and lender credits remain wi
 | Cultural markers | Atom/space rhetoric is explicit in toys, reactor playset and two scientific posters (01–14, 23, 30); a Japanese satellite-patterned haori (11) complicates an exclusively US account. | High for postwar consumer-futurist framing; medium for broad international coverage. Nuclear optimism and anxiety coexist. |
 
 ### Individually inspected image descriptions
+
+See the [material caveat for aa-19](#research-updates) alongside these 2026-11-12 descriptions.
 
 - **aa-01 — Space Station Man Made Earth of Space Age** — Horikawa. [Institution record](https://collections.vam.ac.uk/item/O171793/); [inspected media](https://framemark.vam.ac.uk/collections/2023NJ0125/full/!1400,1400/0/default.jpg), 1400 × 1048, accessed 2026-11-12. Broad elliptical station has metallic blue shell, red equatorial band, yellow cutaway windows and central tower. The toy stages machinery as a miniature public interior; visible printed people are analytical reference only.
 - **aa-02 — Space Explorer Ship X-8** — Masudaya. [Institution record](https://collections.vam.ac.uk/item/O175930/); [inspected media](https://framemark.vam.ac.uk/collections/2007BP5519/full/!1400,1400/0/default.jpg), 1400 × 1050, accessed 2026-11-12. Turquoise saucer uses concentric rims, colored transparent radial cones, silver dots and broad red block lettering. Clear cockpit is a small dome on a larger disc; manufactured gloss, not a generic neon gradient.
@@ -192,3 +189,64 @@ The source concentration is useful for comparing branch variants and accessories
 | `oak-open-foil` | Long diagonal branches are separated by large red background voids. White and silver reflections remain distinct from the surrounding painted wall. [Five-foot silver aluminum tree](https://www.oaktreevintage.com/elementsdecor/Web%20Photos/Aluminum_Trees/5_Foot_Aluminum_Christmas_Tree_web.jpg) |
 | `ford-thf135515` | Three large textured outer lens pieces surround a smaller gold disk. Warm metallic housing angles the circle up from an asymmetric foot. [Colortone color wheel for aluminum Christmas tree, 1960–65](https://collections-media.thehenryford.org/CollectionImages/_detail/photos/thf135515.jpg) |
 | `ford-thf805053` | Silver-and-black flared metal can aims upward from a silver disk foot. Four overlapping colored lobes are visible at the lens, with joint and central fastener left exposed. [Color wheel used by the Jackson family in Selma, Alabama](https://collections-media.thehenryford.org/CollectionImages/_detail/photos/thf805053.jpg) |
+
+## Research History
+
+The 2026-07-15 study follows. See the [correction](#research-updates) before using its frequency estimates.
+
+## Source Summary
+
+Evidence is limited because this Kanban pass synthesized authoritative text sources without downloading a 10+ image corpus. Source links retained for follow-up visual research:
+
+- https://en.wikipedia.org/wiki/Atomic_Age
+- https://en.wikipedia.org/wiki/Googie_architecture
+
+The initial text-only account below is retained as research history. Its categorical color, material and animation prescriptions are superseded by the dated direct-media corrections later in this profile.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | turquoise, lemon yellow, cherry red, hot pink, chrome silver, white, and deep navy; colors should signal energy, appliance optimism, and atomic/space spectacle. | mint, aqua, coral, and pastel neutrals appear in domestic mid-century variants. | darker sci-fi palettes are possible, but a pure dystopian treatment loses the period’s consumer optimism. |
+| Type | geometric or techno-display sans, angled signage, boomerang-era script accents, and bold roadside lettering sized for speed and visibility. | rounded appliance labeling, diner signage, and exhibition titling are common supporting forms. | digital implementations may use contemporary display sans substitutes when retro novelty fonts hurt readability. |
+| Texture | chrome, Formica, enamel, terrazzo, polished plastic, neon glow, starburst sparkle, and smooth painted sheet metal. | printed halftone, appliance gloss, and fiberglass surfaces are common. | heavily distressed craft texture conflicts with the movement’s future-facing polish. |
+| Shape | starbursts, boomerangs, amoebas, ellipses, fins, parabolic roofs, orbit rings, and asymmetrical rocket-like diagonals. | spoked clocks, kidney shapes, and signage arrows appear often. | pure orthogonal modernist grids read too sober unless balanced with atomic motifs. |
+| Motion | orbiting, streaking, launch-like reveals, marquee flicker, or dashboard sweep; motion should feel optimistic and kinetic. | subtle neon pulse or dial rotation can support the mode. | slow stately motion weakens the sensation of velocity and technological promise. |
+| Spatial | roadside signage hierarchy, dramatic canopies, object-in-space staging, and open plans that foreground gadgets, travel, or spectacle. | diner counters, fair pavilions, and showroom layouts are common. | digital implementations may simplify depth while preserving directional thrust. |
+| Cultural markers | post-1945 nuclear/space optimism, Googie architecture, car culture, jets, suburban consumer appliances, world’s fairs, and science-media spectacle. | U.S.-centric commercial modernity is the dominant frame. | generic “retro future” without Cold War context becomes historically blurry. |
+
+## Image Descriptions
+
+No image corpus was collected for this limited-evidence pass. The source links in `## Source Summary` were used for contextual research only and should not be treated as image descriptions or visual corpus entries.
+
+## Historical / Origin Notes
+
+The broader Atomic Age begins after the 1945 Trinity test and the bombings of Hiroshima and Nagasaki, while its design language became especially visible in postwar American commercial architecture, appliances, signage, and space-race media from the late 1940s through the 1960s.
+
+## Notable practitioners, artifacts, regions, or institutions
+
+- Southern California Googie roadside architecture, diner and motel signage, appliance styling, and exhibition graphics are the core reference environment.
+- UI translation should frame this as a Cold War consumer-futurist mode, not as an abstract “spacey” pattern kit.
+- Candidate slug accepted after duplicate search found no exact slug, alias, or heavy conceptual overlap in existing flat dictionary/profile files.
+
+## Analysis
+
+Atomic Age design packages nuclear-era technological upheaval into a cheerful consumer language of jets, atoms, chrome, and acceleration, often balancing scientific awe with commercial spectacle.
+
+Non-negotiables for implementation: orbit/boomerang geometry; bright optimistic palette with chrome or neon cues; speed-signaling composition; clear postwar futurist framing.
+
+Cultural sensitivity assessment: Medium historical-risk. The look is inseparable from Cold War militarization, nuclear anxiety, and U.S. consumer propaganda. Avoid treating atomic iconography as politically neutral novelty.
+
+## Connections
+
+`streamline-moderne` is an immediate predecessor with smoother Depression-era aerodynamics; `futurism` shares velocity rhetoric but is earlier, harsher, and avant-garde rather than consumer-commercial; `cassette-futurism` later channels techno-optimist product fantasy through electronics rather than atom-era roadside architecture.
+
+## Research Updates
+
+- 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). The text study supplied no inspected sample or trait counts. The 62 later records combine 30 general examples and 32 holiday objects or installations, with no corresponding frequency coding. Treat the brass and enamel identification in [aa-19](#individually-inspected-image-descriptions) as unverified against the [museum label](#personal-television). The [November correction](#dated-analysis-and-authoring-corrections) still supersedes the [July requirements](#analysis) for bright color and orbit geometry. No count change.
+
+## Dictionary Promotion Notes
+
+- Promote aliases into future lookup tooling: Googie, Space Age, Populuxe, Atomic Era, Doo-Wop.
+- Scope decision: `atomic-age` is treated as a production dictionary entry rather than a subset of an existing aesthetic because duplicate checks found no existing exact or heavy-overlap entry.
