@@ -1,0 +1,45 @@
+# Offline museum drill — developer handoff
+
+**Direction:** AIM / Classic Instant Messenger (`aim-classic-instant-messenger`), emphasizing the Macintosh variant.
+**Mode:** Nostalgic quotation, preserving dial-up-era intimacy with contemporary usability.
+
+## Evidence and comparison
+
+Classic AIM organizes activity around people, availability and personal exchanges. Its Macintosh examples document striped title bars, bold group labels and disclosure triangles. Separate conversation and presence windows, inset writing fields, formatting controls and colored speaker names characterize the broader application.
+
+AOL Channel Desktop (`aol-channel-desktop`) organizes activity around a subscriber service, with persistent utilities, keyword navigation and individually styled destinations. Classic AIM better suits a technician whose starting point is a colleague.
+
+## Proposed implementation
+
+### Visual tokens
+
+| Role | Value |
+|---|---|
+| Desktop / chrome / fields | `#477B79` / `#C3C3C3` / `#FFFFFF` |
+| Text / secondary text | `#111111` / `#4A4A4A` |
+| Selection / speaker accent | `#000080` / `#B02020` |
+| Controls / headings | Arial, system-ui, sans-serif, 14/18px, 400/700 |
+| Transcript / composer | Same stack, 16/22px, 400 |
+| Geometry | 0px controls, 2px windows, 1–2px bevels |
+| Spacing | 4, 8, 12, 16, 24, 32px |
+| State changes | Immediate, 0ms |
+
+Use normal tracking and natural casing throughout.
+
+### Desktop
+
+Place a narrow **Buddy List** beside a separate conversation window. Give both striped Macintosh title bars. Two expandable teams, **Lighting** and **Conservation**, contain indented screen names with written availability.
+
+Select **NorthGalleryLightingCoordinator**. Mark the row with an edge and selection text. Repeat the name and “Away — checking Gallery 3” above the last exchange. Use bold red and blue speaker names, a thin formatting strip, an inset reply field and a raised **Save Draft** button with a pressed edge.
+
+### Phone
+
+Show the team list first. Selecting someone opens the conversation with a **Back to teams** control. Wrap the complete screen name and availability together, preserving indentation. Keep the recipient visible above the transcript, retain drafts when navigating, and provide 44px touch targets.
+
+### Recognition and safeguards
+
+Without logos or artwork, striped chrome, disclosure triangles, personal away messages and separate reading and writing areas carry the identity. Avoid channel tiles, simulated sign-in and dial-up theatrics.
+
+Label the drill **Offline simulation**. Use fictional local data, announce draft saves inline, distinguish keyboard focus from selection, and transmit nothing. Verify state contrast. No dark variant or motion dependency is proposed.
+
+All numeric values and responsive behaviors are proposals, not historical measurements. No files edited.
