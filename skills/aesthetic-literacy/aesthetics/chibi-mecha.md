@@ -22,19 +22,21 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 ## 7-Dimension Profile
 
-**Palette**: bright franchise colors, toy-like contrast, metallic highlights. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Palette**: bright franchise colors, toy-like contrast, metallic highlights.
 
-**Type**: playful bold sans, logo packaging, decals, faction marks. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Type**: playful bold sans, logo packaging, decals, faction marks.
 
-**Texture**: clean toy plastic, panel lines, miniature armor, stickers, clear parts. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Texture**: clean toy plastic, panel lines, miniature armor, stickers, clear parts.
 
-**Shape**: oversized heads, compressed bodies, short limbs, giant eyes/cameras. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Shape**: oversized heads, compressed bodies, short limbs, giant eyes/cameras.
 
-**Motion**: bouncy posing, toy articulation, snap-to-pose, small recoil. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Motion**: bouncy posing, toy articulation, snap-to-pose, small recoil.
 
-**Spatial**: display cases, toy shelves, kit photography, miniature battlefields. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Spatial**: display cases, toy shelves, kit photography, miniature battlefields.
 
-**Cultural markers**: SD Gundam, super-deformed anime, capsule toys, mascotized war machines. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Cultural markers**: SD Gundam, super-deformed anime, capsule toys, mascotized war machines.
+
+You can simplify cues for readability. When adapting these cues for a neighboring aesthetic, preserve its defining features and keep borrowed details secondary.
 
 ## Non-Negotiables
 
@@ -55,18 +57,16 @@ Because the entry is intended for practical frontend use, connotation should be 
 
 Related to cute-tech through emotional readability and to anime-mecha-realism through mechanical detail; distinct as mecha proportion transform.
 
-Related to cute-tech through emotional readability and to anime-mecha-realism through mechanical detail; distinct as mecha proportion transform.
-
 Metadata related slugs: `cute-tech`, `mecha-kaiju`, `anime-mecha-realism`.
 No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with display cases, toy shelves, kit photography, miniature battlefields and oversized heads, compressed bodies, short limbs, giant eyes/cameras, then layer bright franchise colors, toy-like contrast, metallic highlights., playful bold sans, logo packaging, decals, faction marks, and clean toy plastic, panel lines, miniature armor, stickers, clear parts. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start with display cases, toy shelves, kit photography or miniature battlefields. Give the machines oversized heads, compressed bodies, short limbs and giant eyes or cameras. Layer bright franchise colors, toy-like contrast and metallic highlights. Pair playful bold sans, logo packaging, decals and faction marks with clean toy plastic, panel lines, miniature armor, stickers and clear parts. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
 
 ## CSS Translation
 
-- Color roles: translate bright franchise colors, toy-like contrast, metallic highlights into named background, surface, accent, and text tokens; reserve common variants (Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact.) for depth or emphasis.
+- Color roles: translate bright franchise colors, toy-like contrast and metallic highlights into named background, surface, accent, and text tokens. Reserve palette variants for depth or emphasis.
 - Surface effects: use clean toy plastic, panel lines, miniature armor, stickers, clear parts with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
 - Shape language: build cards, badges, dividers, icons, and frames from oversized heads, compressed bodies, short limbs, giant eyes/cameras rather than neutral rectangles alone.
 - Layout: organize pages around display cases, toy shelves, kit photography, miniature battlefields with enough whitespace and hierarchy for product tasks.
