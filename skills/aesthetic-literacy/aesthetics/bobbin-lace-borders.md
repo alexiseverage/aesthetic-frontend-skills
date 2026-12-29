@@ -70,4 +70,4 @@ Mixed-technique textiles require precise attribution. Cleveland identifies the b
 
 Avoid solid white scallops over an opaque floral print, mesh behind instructions, and detached doily medallions that communicate no edge or length. Keep worn, faded areas and dark museum backings out of claims about original thread color.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/bobbin-lace-borders.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/bobbin-lace-borders.md)

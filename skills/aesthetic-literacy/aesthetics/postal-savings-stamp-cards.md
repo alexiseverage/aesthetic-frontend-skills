@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Printed savings cards and booklets made recurring small deposits visible through rows of affixed stamps. This entry includes postal savings cards and related Treasury thrift and war savings albums offered through post offices and other distributors. [Research profile](../../../knowledge/aesthetics/postal-savings-stamp-cards.md)
+Printed savings cards and booklets made recurring small deposits visible through rows of affixed stamps. This entry includes postal savings cards and related Treasury thrift and war savings albums offered through post offices and other distributors. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/postal-savings-stamp-cards.md)
 
 ## 7-Dimension Profile
 

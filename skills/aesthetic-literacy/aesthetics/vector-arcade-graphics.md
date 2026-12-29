@@ -16,7 +16,7 @@ subsets: []
 
 The spare line-based image grammar of vector-display arcade games: luminous geometric objects, strokes, counters and unusually open dark playfields. The corpus includes monochrome and color games, flat and perspective scenes, and physical illustrated backdrops. This is a display/game graphic system, not a claim that a browser SVG reproduces vector CRT electronics. Preserve line construction and spatial economy instead of adding a neon skyline.
 
-Evidence: 30 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/vector-arcade-graphics.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 30 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/vector-arcade-graphics.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

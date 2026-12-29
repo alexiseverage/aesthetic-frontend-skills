@@ -16,7 +16,7 @@ subsets: []
 
 A document-first visual and interaction grammar for linked, maintained knowledge: article title and lead, section hierarchy, inline crosslinks, reference or category structures, and visible page-administration tools. Encyclopedia articles, dictionary entries, source-text editions, travel guides, technical references and community knowledge portals adapt that grammar through their own templates and skins. This is a descriptive interface vernacular, not an art movement or a claim that every wiki resembles Wikipedia.
 
-The [research profile](../../../knowledge/aesthetics/wiki-encyclopedia-vernacular.md) documents 19 distinct skin systems and 11 live authored site/template systems. Repeated articles, viewport states and light/dark comparisons count together; shared engine chrome is acknowledged. A normal blog with blue links, a bare wordmark copy or an image gallery alone is insufficient.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/wiki-encyclopedia-vernacular.md) documents 19 distinct skin systems and 11 live authored site/template systems. Repeated articles, viewport states and light/dark comparisons count together; shared engine chrome is acknowledged. A normal blog with blue links, a bare wordmark copy or an image gallery alone is insufficient.
 
 ## 7-Dimension Profile
 

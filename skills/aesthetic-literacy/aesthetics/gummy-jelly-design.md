@@ -104,7 +104,7 @@ Calling every transparent pane jelly; mandatory bounce on all content; low-contr
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/gummy-jelly-design.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/gummy-jelly-design.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Designer identifies 2014 PMMA tableware and jelly-mould inspiration; a rigid physical reference.](https://patriciaurquiola.com/product/jellies-tableware)
 - [Designer interview about the 2024 jelly/food-inspired identity; one project across its applications.](https://www.itsnicethat.com/articles/meat-studio-pangmei-shitang-graphic-design-project-280324)

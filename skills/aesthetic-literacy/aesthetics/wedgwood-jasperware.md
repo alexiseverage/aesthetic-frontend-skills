@@ -70,4 +70,4 @@ Jasperware is a particular ceramic material. Avoid assigning all white-on-blue d
 
 An icy gradient, a uniformly blue dashboard or a raised pale button on its own loses the specific relation of sprig, molding and ground.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/wedgwood-jasperware.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/wedgwood-jasperware.md)

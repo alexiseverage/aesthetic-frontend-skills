@@ -80,4 +80,4 @@ Attribute artists, process and institutional sources accurately. An aspiration t
 
 ## Research Notes
 
-[Thirty-work profile](../../../knowledge/aesthetics/grosvenor-school-linocut.md) documents seven artists, three collections, monochrome variants, three excluded comparisons and chronology/rights limits. Context: [NGA](https://nga.gov.au/exhibitions/claude-flight-and-his-followers/), [NGV](https://www.ngv.vic.gov.au/explore/collection/work/29146/), [AGO](https://ago.ca/exhibitions/grosvenor-school-linocuts).
+[Thirty-work profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/grosvenor-school-linocut.md) documents seven artists, three collections, monochrome variants, three excluded comparisons and chronology/rights limits. Context: [NGA](https://nga.gov.au/exhibitions/claude-flight-and-his-followers/), [NGV](https://www.ngv.vic.gov.au/explore/collection/work/29146/), [AGO](https://ago.ca/exhibitions/grosvenor-school-linocuts).

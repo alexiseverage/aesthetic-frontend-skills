@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A hand-operated projection system, with painted glass, opaque masks and movable parts inside wood or metal carriers. Slipping slides change which painted areas the audience sees. Levers pivot a part of the scene. Rackwork can turn layered glass discs to change the geometry inside a fixed aperture. This entry covers those mechanical relationships and their use in contemporary exhibition readers. [Research profile](../../../knowledge/aesthetics/mechanical-magic-lantern-slides.md)
+A hand-operated projection system, with painted glass, opaque masks and movable parts inside wood or metal carriers. Slipping slides change which painted areas the audience sees. Levers pivot a part of the scene. Rackwork can turn layered glass discs to change the geometry inside a fixed aperture. This entry covers those mechanical relationships and their use in contemporary exhibition readers. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/mechanical-magic-lantern-slides.md)
 
 ## 7-Dimension Profile
 

@@ -70,4 +70,4 @@ Credit the setting of poetic exchange and the Japanese printmakers. A new Englis
 
 Avoid interchangeable blossoms, faux script, mandatory vertical English, all-over parchment stains or a polished embossed effect on every edge.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/japanese-surimono.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/japanese-surimono.md)

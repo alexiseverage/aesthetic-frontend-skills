@@ -77,4 +77,4 @@ Vaporwave often uses Japanese text and consumer-brand fragments as aesthetic mat
 - Confusing Vaporwave's ironic melancholy with Frutiger Aero sincerity or Synthwave heroics.
 - Turning a functional app into a surreal void where users cannot locate tasks.
 
-Research trace: [32 full release-art inspections](../../../knowledge/aesthetics/vaporwave.md#direct-media-audit--2026-11-12).
+Research trace: [32 full release-art inspections](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/vaporwave.md#direct-media-audit--2026-11-12).

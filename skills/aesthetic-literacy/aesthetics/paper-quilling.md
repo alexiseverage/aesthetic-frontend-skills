@@ -72,4 +72,4 @@ Source artworks, brand marks, portraits and book designs remain linked evidence 
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/paper-quilling.md) records 32 unique inspected artifacts, claims and limits. [Yulia Brodskaya portfolio](https://www.artyulia.co.uk/papergraphic); [Sena Runa projects](https://www.senaruna.com/projects-collaborations); [Wadsworth botanical artwork](https://www.thewadsworth.org/botanical-artwork/).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/paper-quilling.md) records 32 unique inspected artifacts, claims and limits. [Yulia Brodskaya portfolio](https://www.artyulia.co.uk/papergraphic); [Sena Runa projects](https://www.senaruna.com/projects-collaborations); [Wadsworth botanical artwork](https://www.thewadsworth.org/botanical-artwork/).

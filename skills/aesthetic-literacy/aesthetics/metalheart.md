@@ -104,7 +104,7 @@ One chrome sphere; compulsory black background; unreadable pseudo-code; copied a
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/metalheart.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/metalheart.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Retrospective scope, book namesake and archive context.](https://cari.institute/aesthetics/metalheart)
 - [Institutional bibliography identifies Lindholm/Rönnblom, Laurence King, 2001, ISBN 1856692523.](https://library.tcdc.or.th/record/view/b00000768)

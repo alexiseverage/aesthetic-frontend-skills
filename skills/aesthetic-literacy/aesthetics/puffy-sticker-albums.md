@@ -72,4 +72,4 @@ Use original motifs and names. Do not reproduce licensed characters, manufacture
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/puffy-sticker-albums.md) records 32 unique inspected artifacts, claims and limits. [Pipsticks puffy sheets](https://www.pipsticks.com/collections/puffy-stickers); [Melissa & Doug Pet Place](https://www.melissaanddoug.com/products/puffy-sticker-activity-book-pet-place); [Gordy Puffy Stickers and Album Set](https://thundercats.org/toys/gordy-puffy-stickers/).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/puffy-sticker-albums.md) records 32 unique inspected artifacts, claims and limits. [Pipsticks puffy sheets](https://www.pipsticks.com/collections/puffy-stickers); [Melissa & Doug Pet Place](https://www.melissaanddoug.com/products/puffy-sticker-activity-book-pet-place); [Gordy Puffy Stickers and Album Set](https://thundercats.org/toys/gordy-puffy-stickers/).

@@ -30,6 +30,8 @@ def installed(tmp_path):
      "Start with a clear user path", "hierarchy, rhythm, and story", "#bounded-application-eclectic-fashion-house-maximalism"),
     ("Sanborn insurance atlas sheets", "sanborn-fire-insurance-maps",
      "original building tint", "keyed building footprints", ""),
+    ("Anatomical fugitive sheets", "anatomical-flap-atlases",
+     "show which layer is open", "stable surrounding context", ""),
     ("CK minimalism", "1990s-minimalism",
      "Lead with one excellent image", "room to inspect a focal object", "#direct-media-audit"),
     ("William Morris style", "arts-and-crafts",
@@ -40,6 +42,10 @@ def installed(tmp_path):
      "leave unchanged information readable", "a definite settled state", ""),
     ("clockwork automatons", "steampunk",
      "Seat the reading within a bezel", "legible mechanical assembly", ""),
+    ("retrowave", "synthwave",
+     "copy on stable dark surfaces", "a coherent nostalgic world", "#direct-media-audit"),
+    ("clay UI", "claymorphism",
+     "explicit labels, focus rings", "light/dark edge modeling", "#direct-media-audit"),
 ])
 def test_choose_apply_and_audit_offline_then_follow_the_optional_citation(
     installed, alias, slug, apply, audit, fragment

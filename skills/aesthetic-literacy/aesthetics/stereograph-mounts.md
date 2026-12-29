@@ -70,4 +70,4 @@ Identify maker, collection and publication context. Historic expedition and sale
 
 Avoid mirrored copies of one photograph, successive movie frames, two unrelated images or a mobile layout that stacks one eye below the other. Keep any target marks small enough for readers to see the actual photographic evidence.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/stereograph-mounts.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/stereograph-mounts.md)

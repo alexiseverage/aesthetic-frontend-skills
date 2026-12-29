@@ -70,4 +70,4 @@ Credit the creators and the edition used. Korean webtoon can refer to more forma
 
 Avoid fitting an entire long episode into a single image that shrinks its lettering. Continuous parallax, compulsory scroll snaps, constant gaps, inaccessible embedded text, or handing control to an autoplay sequence weaken this style's pacing and readability.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/korean-vertical-scroll-comics.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/korean-vertical-scroll-comics.md)

@@ -104,7 +104,7 @@ All black-and-white luxury called Chanel; random noise instead of weave; copied 
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/tweed-trim-quilted-couture.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/tweed-trim-quilted-couture.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Institutional construction context, edging and practical garment vocabulary.](https://www.vam.ac.uk/articles/what-makes-chanel-so-iconic)
 - [Institutional history of textile collaborations; not proof of use for each current Linton sample.](https://www.vam.ac.uk/articles/chanel-in-britain)

@@ -16,7 +16,7 @@ subsets: []
 
 A soft-colored, predominantly text-led educational card system: an expressive cover leads into definitions, examples, actions and resources, with small author/source lines that travel with the information. Its strongest documented cluster here is the 2020 Instagram guide. Square and portrait carousels dominate; related single-panel explainers are explicitly variants.
 
-The [research profile](../../../knowledge/aesthetics/pastel-slideshow-activism.md) analyzes 20 unique works and discloses the ten-work gap from its 30-work target, source concentration and access limits. This is a descriptive subset of digital advocacy graphics. Dark, photographic, monochrome and saturated systems also served the same movements. A pastel palette alone does not identify activism, political allegiance, accuracy or effectiveness.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/pastel-slideshow-activism.md) analyzes 20 unique works and discloses the ten-work gap from its 30-work target, source concentration and access limits. This is a descriptive subset of digital advocacy graphics. Dark, photographic, monochrome and saturated systems also served the same movements. A pastel palette alone does not identify activism, political allegiance, accuracy or effectiveness.
 
 ## 7-Dimension Profile
 

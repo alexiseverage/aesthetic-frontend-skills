@@ -104,7 +104,7 @@ Claiming all fine line is single-needle; microscopic labels; copying a personal 
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/fine-line-tattoo.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/fine-line-tattoo.md) records 30 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Primary Lisa Hille portfolio, individually inspected complete tattoos.](https://www.hammersmithtattoo.co.uk/tattoo-artists/lisa)
 - [Practitioner style framing; does not establish a sole historical origin.](https://www.hammersmithtattoo.co.uk/tattoo-styles/fine-line-tattoos)

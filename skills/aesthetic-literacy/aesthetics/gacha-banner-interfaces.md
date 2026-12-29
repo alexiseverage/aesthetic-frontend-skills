@@ -71,4 +71,4 @@ Use original campaign names, objects and interface art. Disclose exact contents 
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/gacha-banner-interfaces.md) records 30 audited unique artifacts and claim limits. [Game UI Database](https://www.gameuidatabase.com/); [HoYoLAB Genshin source](https://www.hoyolab.com/article/269694); [Epic Seven community announcement](https://page.onstove.com/epicseven/global/view/11532347); [Neural Cloud source](https://www.bluestacks.com/blog/game-guides/neural-cloud/nc-rerolling-guide-en.html).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/gacha-banner-interfaces.md) records 30 audited unique artifacts and claim limits. [Game UI Database](https://www.gameuidatabase.com/); [HoYoLAB Genshin source](https://www.hoyolab.com/article/269694); [Epic Seven community announcement](https://page.onstove.com/epicseven/global/view/11532347); [Neural Cloud source](https://www.bluestacks.com/blog/game-guides/neural-cloud/nc-rerolling-guide-en.html).

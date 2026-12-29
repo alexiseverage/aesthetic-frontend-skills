@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-Jewish ceremonial lamps made for Hanukkah organize eight festival lights and a distinguishable auxiliary light within a made object. Compare oil troughs, candle sockets, individual cups, pierced backplates, freestanding branches and modern horizontal forms. This object-led visual language suits an exhibition, collection guide, or educational comparison. [Research profile](../../../knowledge/aesthetics/hanukkah-lamp-metalwork.md)
+Jewish ceremonial lamps made for Hanukkah organize eight festival lights and a distinguishable auxiliary light within a made object. Compare oil troughs, candle sockets, individual cups, pierced backplates, freestanding branches and modern horizontal forms. This object-led visual language suits an exhibition, collection guide, or educational comparison. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/hanukkah-lamp-metalwork.md)
 
 ## 7-Dimension Profile
 
