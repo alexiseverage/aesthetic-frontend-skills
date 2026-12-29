@@ -1,0 +1,30 @@
+## Evidence — comparing the two directions
+
+**Dungeon Synth Sleeve Culture** (`dungeon-synth`) organizes an authored fantasy world around a physical release. Painted washes, distinctive lettering, framed artwork, narrow spines and compact track listings connect the music to its edition. Full-color painting is a documented variation, including blues, lavender, greens and warm yellows. The original packaging is static.
+
+**8-Bit / Pixel Aesthetic** (`8-bit-pixel`) uses repeated raster units, stepped silhouettes, constrained colors, bitmap labels and adjacent status displays. Still or stepped updates communicate state. Its defining grid would need to serve a functional purpose, such as marking track availability.
+
+**Decision:** Proceed with Dungeon Synth Sleeve Culture, emphasizing full-color painting in a **contemporary revival**. Its edition hierarchy directly supports distinguishing identical covers.
+
+## Proposed developer handoff
+
+**Visual tokens**
+
+| Role | Specification |
+|---|---|
+| Surround / paper / ink | `#191A17` / `#DFDCC8` / `#191A17` |
+| Muted / secondary / accent | `#515746` / `#656D49` / `#BCA46A` |
+| Headings | Georgia, serif, 700, 36/40px |
+| Tracks and controls | Georgia, serif, 400, 16/24px |
+| Edition metadata | ui-monospace, monospace, 400, 14/20px |
+| Construction | 4px spacing unit, square controls, 3px panels, double rules, instantaneous changes |
+
+Preserve natural casing and normal tracking. Use original painted landscapes, paper grain, printed spines and catalog strips. Avoid invented runes and generic castle decoration.
+
+**Desktop.** Show a compact shelf beside two unfolded edition panels. Each repeats the artist, release title, reissue year, label and catalog number. A labeled local search highlights “Under the Northern Observatory at First Snow” beneath its matching edition. Show the other edition’s absence explicitly. Keep the side and track number beside the complete title. **Add to request** records the edition identifier and position together.
+
+**Phone.** Stack edition summaries above expandable track lists. Keep identifiers visible, wrap the complete track title and provide 44px touch targets. Confirm additions inline.
+
+**Artwork failure.** Retain the framed paper field, spine, live headings, edition identifiers, numbered tracks, search and request controls. All essential data stays local.
+
+**Verification flags.** Check keyboard focus, contrast and enlarged text. Keep selection visible without color or animation. Actual edition matches and track positions require library data. No files were edited.

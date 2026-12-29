@@ -1,0 +1,39 @@
+# Planetarium family programme — developer handoff
+
+## Evidence
+
+The local index resolves **cosmic dolphin fantasy** to **New Age Dolphin Fantasy** (`new-age-dolphin-fantasy`). Its documented orca emphasis belongs to the broader cetacean tradition.
+
+| Dimension | New Age Dolphin Fantasy | Frutiger Aero |
+|---|---|---|
+| Palette | Cobalt, violet, luminous cyan | Sky blue, aqua, lime |
+| Typography | No established UI tradition | Humanist sans-serif |
+| Texture | Modeled bodies, underwater light | Gloss, glass, reflections |
+| Shape | Swimming arcs, planetary spheres | Orbs, rounded controls |
+| Motion | Implied swimming and ascent | Layered atmospheric movement |
+| Space | Bright opening, dark detailed edges | Illuminated foreground utility panels |
+| Meaning | Visionary marine wonder | Optimistic consumer technology |
+
+Fantasy better expresses the programme’s luminous marine dream. Both entries distinguish visual evidence from proposed animation timings.
+
+## Proposal — contemporary revival
+
+**Desktop.** An original pair of orcas rises through a luminous underwater opening toward an impossibly large moon and midnight rainbow. Dark reef edges frame the scene. A curved, opaque programme panel follows their swimming arc. Several screenings share aligned columns for **Start, Film, Ages and Room**. Give “Orca and the Impossible Midnight Rainbow” its full title and a distinctive wave-shaped leading edge.
+
+**Phone.** Crop the scene to retain an orca silhouette and rainbow. Stack screenings chronologically, with the wrapping title followed immediately by labelled start time, age range and room. Keep every screening’s details visible without expansion.
+
+### Implementation tokens
+
+| Role | Proposed value |
+|---|---|
+| Background / surface | `#071735` / `#10294C` |
+| Text / muted | `#EDF9F6` / `#A8D8E7` |
+| Primary / secondary / accent | `#56C6DF` / `#7060C6` / `#E9BB78` |
+| Heading | Trebuchet MS, system-ui, sans-serif, 700, 36/42px, 0.06em |
+| Details | system-ui, sans-serif, 400, 16/24px, normal tracking, tabular times |
+| Geometry | 12/36/80px radii, 4/8/12/18/28/40px spacing |
+| Motion | 150–250ms ease-out fades, reduced motion off |
+
+**Artwork failure.** Preserve the complete semantic HTML schedule, solid reading surface, CSS wave dividers and visible focus indicators. Avoid photographic placeholders and glossy software controls. The proposed text/surface pair has documented 13.50:1 contrast. Verify remaining states separately.
+
+Actual screening values were not supplied. No files were edited.
