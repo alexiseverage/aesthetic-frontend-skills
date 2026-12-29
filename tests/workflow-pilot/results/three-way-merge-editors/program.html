@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headline review · Concert program</title>
+<style>
+  body {
+    margin: 1.25rem auto;
+    max-width: 25rem;
+    padding: 0 10px;
+    font: 1rem/1.4 system-ui, sans-serif;
+    background: #faf9f5;
+    color: #172c37;
+    overflow-wrap: anywhere;
+  }
+  header, .reading { border-top: 2px solid }
+  header, small, span, output { font: .875rem/1.45 ui-monospace, monospace }
+  header { padding-top: .5rem }
+  h1 { margin: .75rem 0 .25rem; font: bold 1.625rem Georgia, serif }
+  output { display: block; margin-bottom: 1.25rem; color: #833d06 }
+  .reading {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    background: white;
+    border: 0;
+    border-left: 5px solid #78848a;
+    padding: 10px;
+    margin: .625rem 0;
+  }
+  strong { display: block; font: bold 1rem/1.4 Georgia, serif }
+  button.reading { cursor: pointer; background: #e0edf9; border-color: #255b90 }
+  button.reading + button { background: #f4e7f0; border-color: #8e4067 }
+  button[aria-pressed="true"] span::after { content: " · Accepted" }
+  :focus-visible { outline: 3px solid #122836; outline-offset: 2px }
+  #result { border-color: #096354; border-top: 1px solid; background: #e4f2ed }
+  small { display: block; margin-top: 1.25rem }
+</style>
+<main>
+  <header>Concert program / Sample edit</header>
+  <h1>Headline</h1>
+  <output>2 unresolved · Headline and ticket price</output>
+  <div class="reading" tabindex="0">
+    <span>Draft · Line&nbsp;6</span>
+    <strong>Summer concert</strong>
+  </div>
+  <button class="reading" aria-pressed="false">
+    <span>Venue · Line&nbsp;8</span>
+    <strong>Music at the quay</strong>
+  </button>
+  <button class="reading" aria-pressed="false">
+    <span>Director · Line&nbsp;7</span>
+    <strong>Strings after sunset</strong>
+  </button>
+  <div id="result" class="reading" tabindex="0">
+    <span>Result · Line&nbsp;9</span>
+    <strong>Unresolved</strong>
+  </div>
+  <p>Tab through the readings. Press Enter on Venue or Director to accept that headline.</p>
+  <small>Merged venue · Quay Hall<br>Merged order · Trio, then quartet</small>
+</main>
+<script>
+  const sources = document.querySelectorAll('button')
+  for (const source of sources) {
+    source.addEventListener('click', () => {
+      for (const option of sources) option.setAttribute('aria-pressed', String(option === source))
+      const headline = source.querySelector('strong').textContent
+      document.querySelector('#result strong').textContent = headline
+      document.querySelector('output').textContent = '1 unresolved · Ticket price. Accepted “' + headline + '”.'
+    })
+  }
+</script>
+</html>
