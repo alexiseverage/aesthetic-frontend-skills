@@ -14,7 +14,7 @@ The later records supply no retrospective frequency coding.
 | Profile | Evidence and decision | Reopen when |
 |---|---|---|
 | [Anime Mecha-Realism](../knowledge/aesthetics/anime-mecha-realism.md) | ME30 places a pilot inside the machine. ME21 places a machine behind a larger shield. ME39 page 3 documents model assembly. ME01 and ME11 show different armor colors, correcting the olive grouping. | Compare more productions and inspect continuous footage before inferring movement from joints. |
-| [Apple-core Tech](../knowledge/aesthetics/apple-core-tech.md) | Compare casing and inserts in AP10, AP14 and AP04. Correct AP10’s docked view to a side view. AP08 covers the ElliQ app. The public list lacks a separate locator for the AP16 product finish. | Locate the exact AP16 view. Seek independent product studies toward 30 projects and playback for behavior. |
+| [Apple-core Tech](../knowledge/aesthetics/apple-core-tech.md) | Compare casing and inserts in AP10, AP14 and AP04. Correct AP10’s “front/rear” description to front three-quarter and docked side views. AP08 covers the ElliQ app. The public list lacks a separate locator for the AP16 product finish. | Locate the exact AP16 view. Seek independent product studies toward 30 projects and playback for behavior. |
 | [Biomechanical](../knowledge/aesthetics/biomechanical.md) | Compare the repeated segments in BI39 with the wheel and curved linkage in BI46. BI31 keeps enclosure while weakening the machine reading. Restrict the conclusions to this branch. | Compare other practitioners and self-identified biopunk work before extending the boundary. |
 
 ## Evidence and checks

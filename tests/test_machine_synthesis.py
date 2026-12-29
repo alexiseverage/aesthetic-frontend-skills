@@ -1,18 +1,12 @@
 """Source paths for scale, enclosure and anatomy in the #316 reviews."""
 
-from pathlib import Path
-
-
-PROFILES = Path(__file__).resolve().parents[1] / "knowledge/aesthetics"
+from synthesis_reader import read_sections
 
 
 def read_study(slug):
-    text = (PROFILES / f"{slug}.md").read_text(encoding="utf-8")
-    current, separator, history = text.partition("## Research History")
-    assert separator and "2026-07-07" in history and "#research-updates" in history
-    assert "≥70%" not in current and "≥70%" in history
-    lead, record = current.split("## Work and Claim Record (v1)")
+    lead, record, history = read_sections(slug)
     claims, audit = record.split("## Direct Media Audit")
+    assert "2026-07-07" in history and "≥70%" in history
     assert "2026-11-" in claims and "· Observed" in claims and "· Inferred" in claims
     assert "· Timed" not in claims
     return lead, claims, audit

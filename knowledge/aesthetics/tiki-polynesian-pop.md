@@ -74,14 +74,14 @@ This pass inspected **21 full-media records**, yielding **15 qualifying unique v
 
 The broader discovery pool contains 30 leads. A discovery lead is not an inspection. Ledger records: 21; discovery-only unresolved records: 0; downloaded analytical reference files: 16; generated reference artifacts: 0. Qualifying modalities: {'still': 15}. Film frames and repeated views do not add independent works.
 
-Source distribution: commons.wikimedia.org: 13, americanhistory.si.edu: 1, maikai.com: 1. Collections within Commons retain their individual creators/institutions. Single-creator commissions and a single game production remain concentrated evidence; domain count alone is not diversity.
+Source distribution: commons.wikimedia.org: 13, americanhistory.si.edu: 1, maikai.com: 1. Collections within Commons retain their individual creators/institutions. Single-creator commissions and a single game production remain concentrated evidence; domain count alone is not diversity. **[December correction](#research-updates) — This sample includes no game production.**
 
 ## Dimension Synthesis
 
 | Dimension | Current observation / interpretation | Confidence and support |
 | --- | --- | --- |
 | Palette | Warm amber/red lighting over dark timber and woven materials is well supported; glossy mugs add cream, mustard, blue and orange variants. Turquoise is optional. | Moderate within the stated corpus; no universal prevalence claim. Support: `commons-20218922`, `commons-172014429`, `commons-147876663`, `commons-6960705`. |
-| Type | Mid-century hospitality/menu lettering and irregular commercial display accents are suitable categories; the mug-heavy corpus does not establish a canonical font. | Moderate within the stated corpus; no universal prevalence claim. Support: `commons-40623933`, `commons-121369553`. |
+| Type | White letters mark where to order at [Smuggler’s Cove](#san-francisco-bar). Raised letters name the venue on the [Kahiki mug](#kahiki-fireplace-mug). | [December correction](#research-updates) — These two views support sign and vessel lettering only. The November photographs of cocktails and souvenirs do not establish menu lettering. |
 | Texture | Rattan, bamboo-like joinery, rope/netted lamps, woven ceiling, glazed ceramics and condensation create differentiated surfaces. Sacred textiles are not generic patterns. | Moderate within the stated corpus; no universal prevalence claim. Support: `commons-6960705`, `commons-97327958`, `commons-97327952`, `commons-121369336`. |
 | Shape | Crossed gables, clustered lamps, straight service rails, cylindrical vessels and garnish silhouettes supply a nonfigurative object vocabulary. | Moderate within the stated corpus; no universal prevalence claim. Support: `commons-20218922`, `commons-172014429`, `commons-147876663`, `commons-6960705`. |
 | Motion | Still venue/object sources establish no sway, torch or storm cadence. A local service notice may appear immediately; decorative animation is optional, not defining. | Low for historical timing; proposed interaction only. Support: no qualifying direct evidence for measured behavior. |
@@ -245,4 +245,10 @@ Cultural markers
 
 ## Research Updates
 
-- 2026-12-29: Withdraw the [July bands](#earlier-dimension-synthesis-2026-07-08). Four contextual sources and four themes identify no coded sample or trait counts. The [November audit](#direct-media-audit) covers stills, with no game production despite its generic source note. Keep claims about sign lettering local to [the photographed bar](#san-francisco-bar) and [vessel](#kahiki-fireplace-mug).
+- 2026-12-29: Withdraw the [July bands](#earlier-dimension-synthesis-2026-07-08). Four contextual sources and four themes identify no coded sample or trait counts. The [November audit](#direct-media-audit) covers stills, with no game production despite its generic source note. Limit lettering claims to [the photographed bar sign](#san-francisco-bar) and [vessel](#kahiki-fireplace-mug). Withdraw the November menu lettering assessment below.
+
+> **Superseded type assessment from 2026-11-12**
+>
+> Mid-century hospitality/menu lettering and irregular commercial display accents are suitable categories; the mug-heavy corpus does not establish a canonical font.
+>
+> Moderate within the stated corpus; no universal prevalence claim. Support: `commons-40623933`, `commons-121369553`.

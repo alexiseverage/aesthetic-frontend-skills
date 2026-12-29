@@ -53,7 +53,7 @@ Reopened the complete issuer images and source texts on 2026-12-29. The keys bel
 | `word-fields` · Observed | Two rows of cherries in `cherry-covered` become letters in `cherry-open`. The upper prize banner gives way to a barcode area while the side keys remain. | High for these fronts. Small codes have no verified interpretation here. |
 | `roles` · Documented | The player matches revealed letters to words in `cherry-rules`. The issuer requires ticket validation in `dollars-rules`. | High for these roles. The text does not identify each printed mark. |
 | `mask` · Documented | `coating-description` describes metallic latex among several possible masking materials. | High for that process. The ticket graphics alone cannot establish latex or debris. |
-| `demo` · Proposed | In a fictional, non-redeemable demonstration, keep the key readable during a partial reveal. Provide a keyboard button that exposes the same result immediately. | Test legibility and equivalent access. No measured drag distance or coverage threshold. |
+| `demo` · Proposed | Both `cherry-covered` and `cherry-open` show the keys beside their grids. For a fictional, non-redeemable demo, keep each key readable during a partial reveal and offer a keyboard button to reveal the same result immediately. | Test legibility and equivalent access. No measured drag distance or coverage threshold. |
 
 ## Direct Media Audit
 

@@ -1,20 +1,14 @@
 """Read the commercial graphics comparisons before their source histories (#319)."""
 
-from pathlib import Path
-
-
-PROFILES = Path(__file__).resolve().parents[1] / "knowledge/aesthetics"
+from synthesis_reader import read_sections
 
 
 def read_comparison(slug, date):
-    text = (PROFILES / f"{slug}.md").read_text(encoding="utf-8")
-    current, history = text.split("## Research History")
-    assert date in history and "#research-updates" in history
-    assert "≥70%" not in current
+    lead, claims, history = read_sections(slug)
+    assert date in history
     if slug != "harvest-market-chalkboard":
         assert "≥70%" in history
-    lead, record = current.split("## Work and Claim Record (v1)")
-    return lead, record.split("\n## ", 1)[0]
+    return lead, claims.split("\n## ", 1)[0]
 
 
 def test_wisconsin_ticket_states_are_distinct_from_web_behavior():
@@ -23,7 +17,10 @@ def test_wisconsin_ticket_states_are_distinct_from_web_behavior():
     assert "Wisconsin" in lead and "unverified" in lead
     assert " 20 " in lead
     assert "2776" in evidence and "2758" in evidence
-    assert "US5925440A" in evidence and "· Proposed" in evidence
+    assert "US5925440A" in evidence
+    demo = next(line for line in evidence.splitlines() if "`demo`" in line)
+    assert "`cherry-covered`" in demo and "`cherry-open`" in demo
+    assert "· Proposed" in demo and "keyboard" in demo
 
 
 def test_market_units_have_a_place_beside_the_goods_unlike_a_cafe_list():
@@ -48,3 +45,19 @@ def test_themed_service_is_read_alongside_the_appropriation_critique():
     assert "Pasifika" in lead and "Burke" in lead and "Kahiki" in lead
     assert "History7.png" in evidence and "commons-172014429" in evidence
     assert "abolish-the-tiki-bar" in evidence and "· Documented" in evidence
+
+
+def test_november_source_summaries_link_to_the_game_production_correction():
+    for slug in ("harvest-market-chalkboard", "tiki-polynesian-pop"):
+        _, record, history = read_sections(slug)
+        summary = next(line for line in record.splitlines() if "game production" in line)
+        assert "(#research-updates)" in summary
+        updates = history.split("## Research Updates")[1]
+        assert "2026-12-29" in updates and "game production" in updates
+
+
+def test_tiki_type_row_scopes_lettering_to_the_sign_and_vessel():
+    _, record, _ = read_sections("tiki-polynesian-pop")
+    row = next(line for line in record.splitlines() if line.startswith("| Type |"))
+    assert "(#research-updates)" in row
+    assert "(#san-francisco-bar)" in row and "(#kahiki-fireplace-mug)" in row

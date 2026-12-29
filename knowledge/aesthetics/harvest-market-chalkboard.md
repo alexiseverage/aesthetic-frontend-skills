@@ -62,7 +62,7 @@ This pass inspected **34 full-media records**, yielding **17 qualifying unique v
 
 The broader discovery pool contains 74 leads. A discovery lead is not an inspection. Ledger records: 34; discovery-only unresolved records: 0; downloaded analytical reference files: 16; generated reference artifacts: 0. Qualifying modalities: {'still': 17}. Film frames and repeated views do not add independent works.
 
-Source distribution: commons.wikimedia.org: 8, www.nancypochisbank.com: 9. Collections within Commons retain their individual creators/institutions. Single-creator commissions and a single game production remain concentrated evidence; domain count alone is not diversity.
+Source distribution: commons.wikimedia.org: 8, www.nancypochisbank.com: 9. Collections within Commons retain their individual creators/institutions. Single-creator commissions and a single game production remain concentrated evidence; domain count alone is not diversity. **[December correction](#research-updates) — This sample includes no game production.**
 
 ## Dimension Synthesis
 
