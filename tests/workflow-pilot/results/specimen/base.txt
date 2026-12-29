@@ -1,0 +1,33 @@
+## Direction and evidence
+
+Choose **Wunderkammer / Cabinets of Curiosities** (`wunderkammer`), indexed under Kunst- und Wunderkammer, with a furniture-scale emphasis. Use **contemporary revival** for this fictional handling collection.
+
+The installed entry documents unequal compartments, nested framing, natural specimens in crafted mounts, and legible classification. Dark Academia (`dark-academia`) shares warm wood, brass and serif lettering, but organizes the experience around scholarship and reading. The cabinet better supports comparing objects and tracing their histories.
+
+## Original artwork commission
+
+Commission two original engraved-style specimen illustrations at matching scale and orientation, each with a detailed mount view.
+
+- **R-17** — River flint in a single brass collar. Show one continuous band.
+- **R-71** — River flint in a double brass collar. Show two distinct bands separated by visible stone.
+
+Give each flint an individual silhouette and fracture pattern. Contrast irregular stone with precisely worked brass. Supply scalable artwork with separate specimen and decorative furniture layers. Keep lettering outside the illustrations. Avoid borrowed museum imagery, invented ownership stories and scholarly desk props.
+
+## Proposed implementation
+
+Build two small drawer selectors around a larger recessed display. Use wood surrounds `#3B2B23`, ivory slips `#E9DFC5`, ink `#272B27` and decorative brass `#AE905A`. Use Georgia, serif at 16px/1.5, monospace inventory numbers, square controls, 4px spacing increments and immediate disclosure.
+
+Keep both choices in live HTML. Repeat the selected ID and full title on its plate and provenance slip. Show **North workshop** for R-17 and **South workshop · Earlier owner unknown** for R-71. On phones, stack the slip directly beneath the specimen within its frame.
+
+## Acceptance criteria
+
+Accept only if:
+
+- At actual desktop and phone sizes, an observer can count the bands without reading captions.
+- Switching repeatedly preserves the correct illustration, inventory number and history.
+- With all artwork blocked, both mounts remain distinguishable and their histories accessible.
+- Keyboard and touch selection work, focus and selection remain visibly distinct, targets reach 44px, and labels wrap without horizontal overflow.
+
+Reject ambiguous mounts, mismatched records, concealed uncertainty or image-dependent controls.
+
+These are proposed production criteria. No artwork or implementation has been inspected or edited.
