@@ -20,3 +20,16 @@ def test_cottagecore_allows_both_palettes_while_preserving_the_household_craft()
     assert "sewnbysarahtonin" in palette and "muted" in palette
     guidance = section(entry, "Frontend / UI Guidance")
     assert "template" in guidance and "maker" in guidance and "garden" in guidance
+
+
+def test_bedtime_choice_survives_an_interrupted_or_missing_gesture():
+    entry = (ENTRIES / "companion-bot.md").read_text(encoding="utf-8")
+    motion = section(entry, "7-Dimension Profile").split("**motion**")[1].split("**")[0]
+    assert "qoobo" in motion and "idle" in motion and "stroke" in motion
+    assert "aibo" in motion and "stop" in motion
+    guidance = section(entry, "Frontend / UI Guidance")
+    assert "cute-tech" in guidance and "bedtime" in guidance and "nightly" in guidance
+    assert 'aria-pressed="true"' in guidance and 'aria-pressed="false"' in guidance
+    assert "immediat" in guidance and "text" in guidance
+    assert "cancel" in guidance and "rest" in guidance and "suggest" in guidance
+    assert "keyboard" in guidance and "reduced motion" in guidance
