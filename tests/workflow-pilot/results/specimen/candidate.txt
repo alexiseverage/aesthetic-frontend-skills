@@ -1,0 +1,38 @@
+## Direction and evidence
+
+Choose **Wunderkammer / Cabinets of Curiosities** (`wunderkammer`), with a furniture-scale emphasis and a contemporary revival treatment. Kunst- und Wunderkammer is its indexed alias.
+
+The installed entry documents unequal compartments, nested frames, prominent recesses and natural objects held in crafted mounts. Dark Academia (`dark-academia`) shares warm woods, brass and serif lettering, but organizes experience around scholarship and reading. The cabinet better serves physical comparison and provenance.
+
+Historical collecting involved extraction and unequal access. Identify this collection as fictional and preserve uncertainty.
+
+## Original artwork commission
+
+Commission two original engraved-style specimen plates, delivered as separate scalable SVGs. Draw each complete flint in profile at the same scale and orientation.
+
+- **R-17** — One continuous brass collar gripping irregular stone.
+- **R-71** — Two distinct brass collars separated by clearly visible exposed stone.
+
+Stop curved stone hatching at each fitting. Reserve clean highlights along brass edges. Avoid artificial scratches, stains and decorative clutter. Keep lettering outside the artwork.
+
+## Proposed implementation
+
+Frame two small selectable drawers around a larger inspection recess. Use layered walnut bands `#3B2B23`, opaque ivory slips `#E9DFC5`, ink `#272B27` and decorative brass `#AE905A`. Use Georgia/serif at 16px/1.5, tabular monospace IDs, 4px spacing increments and square controls.
+
+Keep drawer labels, selection and provenance in live HTML. Repeat the selected ID and full title on both plate and history slip.
+
+| Inventory | History |
+|---|---|
+| R-17 · River flint in a single brass collar | North workshop |
+| R-71 · River flint in a double brass collar | South workshop, earlier owner unknown |
+
+Place history beside the specimen on desktop and immediately beneath it within the same frame on phones.
+
+## Acceptance criteria
+
+- Hide captions at drawer size. Reject if reviewers cannot count collars and identify where each grips the stone.
+- Disable artwork. Both selections, mount descriptions and matching histories must remain usable.
+- Switch repeatedly by keyboard and touch. Require visible focus, explicit selected text, 44px targets, wrapping without horizontal overflow and immediate reduced-motion disclosure.
+- Reject invented ownership, mismatched records or reliance on color alone.
+
+These are proposed production checks and design values. No artwork or implementation was tested, and no files were edited.

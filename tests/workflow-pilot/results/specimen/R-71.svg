@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="none" stroke="#252b29" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <title>River flint in a double brass collar</title>
+  <defs>
+    <pattern id="shade" width="5" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M1 0V6" stroke-width="1.4"/>
+    </pattern>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#7f4c17"/><stop offset=".28" stop-color="#f8db83"/>
+      <stop offset=".56" stop-color="#bf8732"/><stop offset=".95" stop-color="#684322"/>
+    </linearGradient>
+    <g id="collar">
+      <path fill="url(#metal)" d="M0 34Q-13 89 6 147Q17 151 33 147Q16 88 29 34Q17 30 0 34Z"/>
+      <path d="M5 34Q-7 88 11 146M23 34Q11 89 28 146" stroke="#fff0b4" stroke-width="3"/>
+      <path d="M11 35Q-1 89 17 146" stroke-width="1"/>
+      <circle cx="11" cy="88" r="6" fill="#d7a74b"/><circle cx="10" cy="86" r="2" fill="#fff5bf" stroke="none"/>
+    </g>
+  </defs>
+  <path d="M45 147Q144 153 284 146M66 151Q154 157 266 150M103 156H233" stroke-width="1"/>
+  <path fill="#747d74" d="M30 83L47 61L88 51L116 37L143 32L183 34L227 45L258 66L275 87L292 95L282 115L248 131L211 143L129 146L68 129L37 110Z"/>
+  <path fill="#bdbca9" d="M32 82L49 63L90 53L118 39L144 34L181 36L226 47L253 65L203 53L151 55L122 69L87 64L65 81Z"/>
+  <path fill="#444e4b" d="M30 83L72 96L91 114L129 99L156 105L185 93L224 108L273 88L292 95L282 115L248 131L211 143L129 146L68 129L37 110Z"/>
+  <path fill="url(#shade)" d="M39 87L80 90L116 69L164 87L209 68L263 78L283 102L250 130L202 142L130 145L59 123Z"/>
+  <path d="M42 83Q52 81 57 66M48 84Q58 80 65 64M55 86Q67 82 72 63M65 88Q76 81 80 61
+    M72 88Q84 79 91 61M79 90Q91 82 98 59M85 92Q99 81 103 58M91 94Q106 82 109 55
+    M120 75Q143 73 162 58M120 81Q144 80 168 58M126 86Q152 85 175 58M130 91Q152 92 181 58
+    M135 96Q155 99 187 57M141 101Q161 102 191 63M152 104Q166 105 191 74
+    M206 66Q234 68 249 70M207 71Q241 75 253 73M208 76Q243 81 259 78M211 82Q245 87 263 82M212 89Q244 94 267 85" stroke-width="1.3"/>
+  <path d="M42 97L75 108L88 122L128 109L155 114L187 104L224 115L276 96M144 132L172 124L198 131L233 125L275 108" stroke="#dfd5b7" stroke-width="1.4"/>
+  <use href="#collar" x="103"/><use href="#collar" x="184" transform="translate(0 7) scale(1 .95)"/>
+</svg>
