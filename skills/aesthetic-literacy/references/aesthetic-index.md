@@ -565,14 +565,14 @@ These optional pilot assignments cover reviewed entries. For the full catalog, b
 | Personal homepage | [Early Internet / Web 1.0](../aesthetics/early-internet.md) |
 | Print process | [Risograph](../aesthetics/risograph.md) |
 | Printed publication | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
-| Software interface | [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Matrix Digital Rain](../aesthetics/matrix-digital-rain.md), [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
+| Software interface | [Desktop Publishing / Early Mac Aesthetic](../aesthetics/desktop-publishing.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Matrix Digital Rain](../aesthetics/matrix-digital-rain.md), [Napster-Era P2P Clients](../aesthetics/napster-era-p2p-clients.md), [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
 
 | Interface task | Reviewed entries |
 | --- | --- |
 | Compare values | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Financial Newspaper Editorial](../aesthetics/financial-newspaper-editorial.md), [Isotype](../aesthetics/isotype.md), [Logic Waveform Viewers](../aesthetics/logic-waveform-viewers.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
 | Find a service | [Airline Timetable Modernism](../aesthetics/airline-timetable-modernism.md), [Studded Brick Building Guides](../aesthetics/studded-brick-building-guides.md) |
 | Invite sign-up | [Web 2.0 Gloss](../aesthetics/web-2-gloss.md) |
-| Organize a collection | [Early Internet / Web 1.0](../aesthetics/early-internet.md), [Entomological Specimen Drawers](../aesthetics/entomological-specimen-drawers.md) |
+| Organize a collection | [1970s Recipe Card Libraries](../aesthetics/1970s-recipe-card-libraries.md), [Early Internet / Web 1.0](../aesthetics/early-internet.md), [Entomological Specimen Drawers](../aesthetics/entomological-specimen-drawers.md), [Wunderkammer / Cabinets of Curiosities](../aesthetics/wunderkammer.md) |
 
 ## Named Variants
 

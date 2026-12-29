@@ -1,0 +1,11 @@
+**A. 1970s Recipe Card Libraries** — `1970s-recipe-card-libraries`
+Category dividers and serial numbers make dishes retrievable. Each card pairs a staged food photograph on the front with ingredients and preparation instructions on the reverse.
+
+**B. Wunderkammer / Cabinets of Curiosities** — `wunderkammer`
+Smaller compartments frame a focal recess, bringing natural and crafted objects together. Inventory numbers connect each object to its provenance record, with acquisition gaps explicitly acknowledged.
+
+**C. Early Internet / Web 1.0** — `early-internet`
+A named keeper welcomes visitors and organizes personally selected links into an annotated directory, explaining why each destination deserves a visit.
+
+**D. No match**
+None of the four entries supports a standalone typographic concert poster. Each depends on relationships among collected items, their identification, or their curator’s commentary.

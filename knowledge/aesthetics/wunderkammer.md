@@ -2,7 +2,8 @@
 slug: wunderkammer
 label: Wunderkammer / Cabinets of Curiosities
 first_researched: "2026-11-12"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "Institutional: museum essays, collection records, historical objects, display furniture and collection-room photographs"
 image_count: 30
 evidence_level: standard
@@ -11,6 +12,36 @@ aliases: ["Cabinet of curiosities", "Kunst- und Wunderkammer"]
 ---
 
 # Wunderkammer / Cabinets of Curiosities
+
+## Current Synthesis — 2026-12-29
+
+At room scale the Gubbio studiolo uses inlaid frames to organize an entire wall. On a much smaller scale the Augsburg cabinet fits drawers around larger doors. The change in scale preserves a useful distinction between a compartment and what belongs inside it.
+
+The [audit](#direct-media-audit) concentrates on crafted objects, with 23 of 30 qualifying records from The Met. Even plain silver appears in the collection (WU21, excluded as a model for ornament). The Royal Collection Trust [distinguishes](https://www.rct.uk/collection/stories/wunderkammer) sixteenth-century princely ideals from later collecting. A modern loan directory should keep histories of acquisition and gaps in ownership visible.
+
+## Work and Claim Record (v1)
+
+Each v1 key is followed by the original `artifact_id` or `record_id` from the [ledger](../media-audits/wunderkammer.json). The existing 2026-11-12 observations cover complete museum photographs.
+
+### Gubbio studiolo
+
+- **Work ID:** `met-198556`. Ledger `met:198556`. Francesco di Giorgio Martini and other makers, [The Met](https://www.metmuseum.org/essays/collecting-for-the-kunstkammer).
+- **Inspected view:** `wu01` · Still. Ledger `WU01`. [Inlaid walls](https://collectionapi.metmuseum.org/api/collection/v1/iiif/198556/471562/main-image), 1200×961.
+- **Handling:** The Met, image 471562. Photographer and reuse terms unverified. Link only.
+
+### Augsburg cabinet
+
+- **Work ID:** `met-195335`. Ledger `met:195335`. Augsburg, southern Germany, [The Met](https://www.metmuseum.org/essays/collecting-for-the-kunstkammer).
+- **Inspected view:** `wu12` · Still. Ledger `WU12`. [Cabinet front](https://collectionapi.metmuseum.org/api/collection/v1/iiif/195335/2533576/main-image), 1200×816.
+- **Handling:** The Met, image 2533576. Photographer and reuse terms unverified. Link only.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `inlay` · Observed | Nested frames surround depicted lattice doors and shelves in `wu01`. | The doors form part of the illusion. No operation established. |
+| `compartments` · Observed | Unequal drawers flank larger doors in `wu12`. | Clear frontal arrangement. No inventory system visible. |
+| `ownership-slip` · Proposed | Adapt the frames of `wu01` and `wu12` to contain an object and its provenance. Repeat its title and inventory code on the slip. | Compare two similar objects with images hidden. Check the slip identifies the selection even after wrapping. |
 
 ## Source / Evidence Links
 
@@ -267,3 +298,5 @@ Kunstkammer, studiolo and later curiosity-room revivals vary historically. They 
 ## Research Updates
 
 2026-11-12 — Initial deep profile. Thirty qualifying artifacts across five institutional collections, plus two explicit exclusions. Multiple room views and object color/angle versions are grouped conservatively. No reference-media downloads or generated evidence. Crafted objects dominate; raw naturalia, universal typography and actual mechanical timing remain qualified. Implementing-agent self-review checked source support, uniqueness, boundaries and application inference; no independent reviewer is claimed.
+
+- 2026-12-29: Connected the proposed ownership slip to two earlier framing observations. Retained the original sample and historical cautions. No new museum inspection or claim of historical inventory practice.

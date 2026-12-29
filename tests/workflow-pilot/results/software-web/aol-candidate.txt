@@ -1,0 +1,37 @@
+## Evidence
+
+**AOL Channel Desktop** (`aol-channel-desktop`) describes a subscriber service with persistent utilities, keyword navigation, distinctively designed channels and separate mail/connection status. The UK Mac example documents orange and yellow chrome. Compact system lettering, raised buttons, inset fields and rectangular windows establish the service’s identity.
+
+**Early Internet / Web 1.0** (`early-internet`) centres on a named homepage keeper, annotated links, personal recommendations and routes back to their collection. Its defining relationship is authorship. AOL’s is membership in a shared service.
+
+Choose AOL Channel Desktop with UK Mac emphasis in **nostalgic quotation** mode. Exact colours, fonts, transition timings and phone layouts below are contemporary proposals.
+
+## Proposed developer handoff
+
+**Visual tokens**
+
+| Role | Specification |
+|---|---|
+| Surround / toolbar / highlight | `#FFF1CB` / `#F6A632` / `#FFDC63` |
+| Reading surface / ink / muted | `#FFFFFF` / `#111111` / `#494949` |
+| Links and actions | `#163C9F` |
+| Body, fields and controls | Arial, sans-serif, 400 16/22px |
+| Title bars / channel headings | Same stack, 700 16/20px and 24/28px |
+| Geometry | 0px controls, 2px panels, 1px bevels |
+| Spacing | 4/8/12/16/24/32px |
+
+Use normal tracking and natural case. Raise labelled toolbar buttons, reverse their bevel when pressed, inset Keyword and underline links.
+
+**Navigation and recognition**
+
+- Keep **Festival Home · Sailings · Workshops · Keyword · Local Mail** available throughout. Display connection status separately.
+- Give Sailings a blue departure timetable and Workshops a warm, ruled programme grouped by activity. Use live HTML headings and original decorative pixel icons.
+- Keyword lookup opens matching channels or lists qualified records. Show **Sailings — Friday Social** and **Workshops — Friday Social** as separate links with distinct record IDs.
+- Carry **Festival Home › Workshops › Lantern Boatbuilding for Beginners** into detail views. Link ancestors and mark the current channel with text and a pressed edge.
+- Open local messages inline, announce unread counts and preserve the current destination.
+
+**Responsive checks**
+
+Desktop places the directory beside content. Phones wrap utilities above the channel heading, retain full labels and provide 44px targets. Test with images disabled, keyboard navigation and direct record links.
+
+Use immediate state changes, visible focus and inline errors. Verify contrast across coloured surfaces. Dark mode remains unspecified. Avoid copied branding, simulated sign-in and artificial connection delays.

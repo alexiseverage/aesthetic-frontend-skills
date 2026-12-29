@@ -1,0 +1,8 @@
+**A. Napster-Era P2P Clients** — `napster-era-p2p-clients`
+Search leads to selectable filename rows with peer and file-size columns, plus a persistent transfer queue. The entry explicitly accommodates offline catalogs.
+
+**B. Logic Waveform Viewers** — `logic-waveform-viewers`
+Stacked signals share a horizontal time scale, with edges marking transitions and one movable cursor revealing every signal’s value at the same instant.
+
+**C. No match**
+None of the five entries captures the physical chalkboard, handwritten lettering and freestanding menu presentation. Even Desktop Publishing / Early Mac Aesthetic requires digital authoring or publication conventions absent here.

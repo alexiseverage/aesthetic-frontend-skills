@@ -1,0 +1,40 @@
+## Evidence
+
+The project’s Aesthetic Literacy index resolves *psychonaut archive web* to **Psychonaut Vault Web** (`psychonaut-vault-web`). Pale indexes are documented within this direction, without a separate variant slug.
+
+| Dimension | Psychonaut Vault Web | Psychedelic (`psychedelic`) |
+|---|---|---|
+| Palette | Cream indexes, blue links, celestial surrounds | Optically charged color pairings |
+| Type | Ordinary document faces, attributed links | Sculptural, distorted lettering |
+| Texture | Quiet pages, decorated margins | Layered inks, stipple, drawn bands |
+| Shape | Ruled rectangles, nested contours | Swollen letters, organic curves |
+| Motion | Primarily still | Stillness or optical tension |
+| Space | Dense taxonomy, bounded reading columns | Immersive poster composition |
+| Culture | Volunteer-maintained reference networks | Counterculture and concert posters |
+
+The archive’s defining requirements are navigable subjects, explicit provenance, readable documents and an authored exploratory frame. Psychedelic prioritizes perceptual immersion.
+
+The permitted files contain no matching journal or notes. The following specifies the intended journey using the supplied record details.
+
+## Proposed developer handoff
+
+**Direction:** Psychonaut Vault Web, pale index emphasis, nostalgic quotation.
+
+### Tokens and cultural markers
+
+Use cream `#FFF8DC`, paper `#FFFEF5`, ink `#211C2B`, metadata `#51445C`, links `#193C91`, rules `#796580`, accent `#603583`.
+
+Set Georgia/serif body at 400 16px/1.55, headings at 700 24px/1.2, Arial/sans-serif links at 16px/1.4. Preserve natural casing and normal tracking. Use 4/8/12/16/24/36px spacing, square controls, 1px rules and immediate transitions.
+
+Frame the collective’s text masthead with nested CSS borders and typographic stars. Include dated updates, underlined directories and contributor credits. Avoid neon swirls and distorted reading text.
+
+### Navigation and record behavior
+
+- **Desktop:** Place the subject directory beside a 65ch reading column. Follow **Field journals → Sky → 2018**.
+- Give each duplicate its own stable local URL and fully attributed link. Select **Northern Lights After Midnight — Noor — 2018**.
+- Repeat the title, author, year and subject above the journal. Expand **Field notes** inline using a native disclosure.
+- **Phone:** Stack the directory and document, wrap complete bylines, retain breadcrumbs and provide **Back to Sky**. Use 44px touch targets.
+
+### Verification flags
+
+Mark current destinations with text, borders and `aria-current`. Provide 3px focus outlines. Test offline with images disabled, keyboard navigation, narrow screens and contrast checks. No animation or dark theme is required. No files were edited.
