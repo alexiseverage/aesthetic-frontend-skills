@@ -2,7 +2,8 @@
 slug: fairground-carnival-poster-art
 label: Fairground / Carnival Poster Art
 first_researched: "2026-07-08"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 31
 evidence_level: standard
@@ -12,9 +13,66 @@ aliases: ["circus broadside", "showman poster", "vintage carnival poster"]
 
 # Fairground / Carnival Poster Art
 
+## Current Synthesis — 2026-12-29
+
+Read the large letters first, then check what the small lines sell. On [Diavolo](#diavolo), the show name spans the sheet and the cyclist’s name climbs beside the loop. The yellow footer boasts about the feat. On the [Wells poster](#wells-carnival), the angled promise of a fun fair gives way to level lines telling visitors where and when to come. A strip can serve either purpose. [Thurston’s announcement](#thurstons-amusements) gives PAULOS almost the width of the page in type alone.
+
+The [31 stills](#direct-media-audit) favor US circus work by Strobridge. The four British examples help distinguish the attraction from the local notice. The [printing records](#claims) support reserving space for local details. They leave the cause of worn-looking letters open.
+
+## Work and Claim Record (v1)
+
+Reopened on 2026-12-29. Each uppercase key below gives both `artifact_id` and `record_id` in the [November ledger](../media-audits/fairground-carnival-poster-art.json). The new view names distinguish images from catalogue text. No works added.
+
+### Diavolo
+
+- **Work ID:** `chpl-87`. CHPL-87, Strobridge & Co. Lith., 1902, Cincinnati & Hamilton County Public Library.
+- **Inspected view:** `loop-sheet` · Still. [Entire sheet](https://digital.cincinnatilibrary.org/iiif/2/p16998coll31:87/full/1600,/0/default.jpg), 1600×1207, from the red masthead to the yellow footer.
+- **Inspected view:** `loop-record` · Source text. [SC-0087](https://cdm16998.contentdm.oclc.org/iiif/2/p16998coll31:87/manifest.json), original publisher, date and additional poster text.
+- **Handling:** The library marks the work No Copyright US and lists a reproduction contact. Link only.
+
+### Wells Carnival
+
+- **Work ID:** `nfca-56586`. NFCA-56586, Charles Heal & Sons, Willsons of Leicester, circa 1930.
+- **Inspected view:** `wells-sheet` · Still. [Complete Sheffield image](https://cdm15847.contentdm.oclc.org/digital/iiif/p15847coll3/56586/full/full/0/default.jpg), 404×600. Alternate IIIF route to the November item.
+- **Inspected view:** `wells-record` · Source text. [178R1.107](https://cdm15847.contentdm.oclc.org/iiif/2/p15847coll3:56586/manifest.json), creator, description and rights.
+- **Handling:** University of Sheffield, NFA Collection. Private study and limited educational uses listed. Link only.
+
+### Thurston’s Amusements
+
+- **Work ID:** `nfca-57073`. NFCA-57073, maker unknown, Biggleswade, August 1912 or 1913.
+- **Inspected view:** `paulos-print` · Still. [Complete photograph](https://cdm15847.contentdm.oclc.org/digital/iiif/p15847coll3/57073/full/full/0/default.jpg), 873×1513, including the bottom date annotation.
+- **Inspected view:** `paulos-record` · Source text. [178C24.83(xx)](https://cdm15847.contentdm.oclc.org/iiif/2/p15847coll3:57073/manifest.json), description and original format.
+- **Handling:** University of Sheffield, RA Taylor Collection. Private study and limited educational uses listed. Link only.
+
+### Chipperfield’s Circus
+
+- **Work ID:** `nfca-45481`. NFCA-45481, photograph by Lionel Bathe, circa 1950.
+- **Inspected view:** `stroud-photo` · Still. [Full street photograph](https://cdm15847.contentdm.oclc.org/digital/iiif/p15847coll3/45481/full/full/0/default.jpg), 1026×1500, poster partly cropped at top.
+- **Inspected view:** `stroud-record` · Source text. [178C67.1712](https://cdm15847.contentdm.oclc.org/iiif/2/p15847coll3:45481/manifest.json), title, description and place.
+- **Handling:** University of Sheffield, Lionel Bathe Collection. Private study and limited educational uses listed. Link only.
+
+### John Robinson’s Circus
+
+- **Work ID:** `thf-111390`. THF-111390, Strobridge & Co. Lith., circa 1925, The Henry Ford.
+- **Inspected view:** `nelson-sheet` · Still. [Complete museum view](https://collections-media.thehenryford.org/CollectionImages/_detail/photos/thf111390.jpg), 1190×800, including the museum mark.
+- **Inspected view:** `nelson-record` · Source text. [00.1451.16](https://www.thehenryford.org/collections/explore/artifact/134668), Artifact Overview, Technique and Inscriptions.
+- **Handling:** Link only. Reuse of the museum image unverified.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `act` · Observed | The red italic name in `loop-sheet` rises above a diagonal ramp. The two lines on yellow repeat Diavolo’s name in a boast. In `nelson-sheet` the central panel below the acrobats names the Nelson family. | High for the wording and hierarchy. Neither caption gives a local date. A sequence of poses gives no timing. |
+| `local` · Observed | In `wells-sheet` the red and pale outlined letters angle across blue. Below the rides, Wells Carnival and November 11th and 12th run horizontally on a light field. In `stroud-photo` a light rectangle marked STROUD interrupts the picture above the tiger. | High for placement. The small text beneath STROUD cannot support a date transcription. |
+| `type` · Observed | In `paulos-print` narrow AMUSEMENTS fills a frame. The venue sits between it and wide PAULOS. Light flecks interrupt several dark capitals. | High for type contrast. The flecks could reflect printing, wear or reproduction. |
+| `records` · Documented | `loop-record` credits Strobridge in 1902. `paulos-record` describes a photographic print and allows two years. `stroud-record` names Stroud in the title and Nailsworth in the place field. | Keep the date and location uncertainties. The photograph cannot establish the original ink colors. |
+| `production` · Documented | `wells-record` describes space for overprinting. `nelson-record` identifies lithography on paper and describes local printers sometimes supplying letterpress date strips for pasting along a poster’s lower edge. | Strong for the two practices. The Wells image already contains dates. Neither record establishes how a particular label in the street photograph was attached. |
+| `hierarchy` · Inferred | Compare `loop-sheet` and `wells-sheet` with `paulos-print`. Changes in letter width, scale and direction give the attraction prominence even where the local information moves or the picture disappears. | Moderate across the sampled branches. The same printer supplied both US examples here. |
+| `booking` · Proposed | Keep the attraction name fixed while visitors change the town and date together. Check that both remain readable without texture. | A booking interface proposal. The stills give no interaction evidence. |
+
 ## Dimension Synthesis
 
-Updated 2026-11-12. Recurrence and variation are descriptive, not measured population frequencies.
+Recorded 2026-11-12. See the [corrections](#research-updates) on photographic prints, wear and local notices before using these notes. Recurrence and variation are descriptive, not measured population frequencies.
 
 | Dimension | Observed grammar | Limits / variants | Confidence |
 |---|---|---|---|
@@ -103,10 +161,14 @@ Propose a fictional travelling fair broadside with a large outlined name, tightl
 
 Current metadata reflects 31 inspected unique artifacts. This supersedes the earlier placeholder evidence, unsupported percentages, compulsory archival wear and any implication that printed action established actual interface motion. Wide layouts, sparse single-act pictures, type-only handbills and monochrome variants prevent an overly narrow dense vertical striped template. Earlier material is retained as dated history.
 
-### Historical profile — 2026-07-08
+### Recheck of poster and photographic records
 
+- 2026-12-29: Withdraw the [July bands](#research-history). The five references identify no inspected sample or trait numerators. The [November audit](#direct-media-audit) counts 31 works without frequency coding. Neither study supports those percentages or compulsory distressing.
+- 2026-12-29: Qualify the November texture row, image descriptions and local paste claim using the [reopened records](#claims). Thurston’s monochrome view is a photograph. Its broken letter edges cannot establish intentional roughness or fading. The Stroud notice establishes place lettering alone. Wells has local dates, and its record documents provision for overprinting. Keep the museum’s account of pasted strips separate from either British example. The museum JPEG now measures 1190×800 from its header. November recorded 1200×800 for the same URL.
 
-# Fairground / Carnival Poster Art
+## Research History
+
+**2026-07-08 · Superseded.** Read the [dated corrections](#research-updates) before using the original table and brief. The preserved parent excerpt ends mid-sentence.
 
 ## Dimension Synthesis
 
@@ -150,7 +212,7 @@ Source-grounded implementation brief:
 Related aesthetics from the dictionary and candidate set:
 - Distinct from `wpa-poster-style` and generic vintage circus: it is louder, denser, sensational broadside hierarchy with print wear and overprint logic.
 
-## Research Updates
+### Historical research updates
 
 Initial profile created on 2026-07-08 from the 20-aesthetic expansion synthesis brief and parent research packets. Evidence level is marked limited because this implementation pass preserved source links and source-backed synthesis but did not download a 10+ image corpus for each entry.
 
