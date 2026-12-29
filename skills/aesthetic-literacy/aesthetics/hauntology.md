@@ -16,7 +16,7 @@ A visual practice of unstable cultural memory: familiar media forms, institution
 
 ## Scope
 
-Use for considered music/editorial archives, imagined educational programmes, public-history essays and memory-centered storytelling. State when material is fictional; retain provenance for real archives. The current [research profile](../../../knowledge/aesthetics/hauntology.md) inspects 32 unique sleeves across three principal practices, with a British record-art bias.
+Use for considered music/editorial archives, imagined educational programmes, public-history essays and memory-centered storytelling. State when material is fictional; retain provenance for real archives. The current [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/hauntology.md) inspects 32 unique sleeves across three principal practices, with a British record-art bias.
 
 ## 7-Dimension Profile
 

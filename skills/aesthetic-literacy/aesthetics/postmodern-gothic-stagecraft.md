@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The stage is built out of competing scenic languages. A raked domestic doorway and thornlike silhouette can stand against stripes, hard geometric inlays and acidic theatrical color. Visible construction, a framed opening and an unobstructed playing space give the clash a purpose. [Research profile](../../../knowledge/aesthetics/postmodern-gothic-stagecraft.md)
+The stage is built out of competing scenic languages. A raked domestic doorway and thornlike silhouette can stand against stripes, hard geometric inlays and acidic theatrical color. Visible construction, a framed opening and an unobstructed playing space give the clash a purpose. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/postmodern-gothic-stagecraft.md)
 
 ## 7-Dimension Profile
 

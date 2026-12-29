@@ -73,4 +73,4 @@ Create original characters, marks, scenery and copy. Do not reproduce Irem, HAL,
 - Making a booking or purchase require completing a puzzle.
 - Placing tiny text or focus indicators on noisy tile patterns.
 
-Evidence and boundaries: [research profile](../../../knowledge/aesthetics/cute-arcade-puzzle-boards.md).
+Evidence and boundaries: [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cute-arcade-puzzle-boards.md).

@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The cursor addresses one cell at an intersection of named axes. A command or entry line reveals its contents while the sheet displays its calculated value. [Research profile](../../../knowledge/aesthetics/character-cell-spreadsheets.md)
+The cursor addresses one cell at an intersection of named axes. A command or entry line reveals its contents while the sheet displays its calculated value. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/character-cell-spreadsheets.md)
 
 ## 7-Dimension Profile
 

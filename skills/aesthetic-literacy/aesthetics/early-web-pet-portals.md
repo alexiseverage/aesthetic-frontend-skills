@@ -91,4 +91,4 @@ Public pet profiles may contain personal experiences, fictional violence or heal
 - Treating modern landing pages as dated early screenshots, or all pet communities as one age group and one visual skin.
 - Tiny unreadable body copy, essential text over busy wallpaper, hidden mobile navigation or compulsory auto-slides.
 
-Research and attributed examples: [Early Web Pet Portals](../../../knowledge/aesthetics/early-web-pet-portals.md).
+Research and attributed examples: [Early Web Pet Portals](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/early-web-pet-portals.md).

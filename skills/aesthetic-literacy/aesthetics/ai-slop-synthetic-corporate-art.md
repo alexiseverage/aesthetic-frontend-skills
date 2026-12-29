@@ -77,4 +77,4 @@ Include honest fictional framing, source/context distinction and room for carefu
 - Generic gradient cards with no critique, authorship framing or task.
 - Claiming an automated detector, copied endorsement or real moderation outcome.
 
-Research: [18-project direct-media audit](../../../knowledge/aesthetics/ai-slop-synthetic-corporate-art.md#direct-media-audit); the corporate branch remains provisional rather than being inflated with unverified stock imagery.
+Research: [18-project direct-media audit](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/ai-slop-synthetic-corporate-art.md#direct-media-audit); the corporate branch remains provisional rather than being inflated with unverified stock imagery.

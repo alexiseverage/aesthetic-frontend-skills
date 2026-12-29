@@ -89,4 +89,4 @@ Describe dependency mechanics honestly. Do not punish inactivity, imply emotiona
 - Fake notifications, fabricated elapsed care, punitive neglect mechanics or historical refresh claims from still photos/GIF metadata.
 - Copying protected mascots, logos, proprietary screen icons or a particular product's casing.
 
-Research and attributed examples: [LCD Virtual Pet Toys](../../../knowledge/aesthetics/lcd-virtual-pet-toys.md).
+Research and attributed examples: [LCD Virtual Pet Toys](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/lcd-virtual-pet-toys.md).

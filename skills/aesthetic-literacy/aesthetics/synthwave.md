@@ -82,4 +82,4 @@ Treat Synthwave as nostalgic quotation of media memory, not a factual recreation
 
 ## Evidence Notes
 
-The [2026-11-12 direct-media audit](../../../knowledge/aesthetics/synthwave.md#direct-media-audit) consolidates 40 versions into 30 unique references (27 still works and three sampled moving trailers). It corrects the 2015 start date and dark/grid/no-corruption absolutes. Most artwork comes from a concentrated music-poster lineage; motion evidence concerns the driving strand, and exact fonts/easing are unverified.
+The [2026-11-12 direct-media audit](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/synthwave.md#direct-media-audit) consolidates 40 versions into 30 unique references (27 still works and three sampled moving trailers). It corrects the 2015 start date and dark/grid/no-corruption absolutes. Most artwork comes from a concentrated music-poster lineage; motion evidence concerns the driving strand, and exact fonts/easing are unverified.

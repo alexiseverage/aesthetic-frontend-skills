@@ -104,7 +104,7 @@ A blue tint applied to generic cards; obligatory all-caps microtype; empty luxur
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/gen-x-soft-club.md) records 32 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/gen-x-soft-club.md) records 32 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Retrospective naming and cluster context.](https://cari.institute/aesthetics/gen-x-soft-club)
 - [Primary architecture record, completed 2001; material/light/spatial description and credited photography.](https://www.messanaororke.com/work/skincarelab)

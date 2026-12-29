@@ -36,6 +36,14 @@ python3 -m pytest tests/test_installed_citations.py -q
 
 For a reviewed batch, run `python3 scripts/installed_citations.py --migrate material-print-craft` from the checkout, substituting one or more family TSV stems. Each batch has its own ledger. The command checks the installed references against the frozen rows, checks the proposed destinations before writing, prints the affected references, and rechecks the result. Inspect the diff, exercise a representative alias and local guidance in each family, and run `make check`. Keep the family files and corresponding entry edits together for rollback.
 
+## Digital and emerging batch #348
+
+The [Digital / Internet-Native](digital-internet-native.tsv) and [Emerging / Hybrid](emerging-hybrid.tsv) inventories matched the pilot by entry and exact destination. Each of the 50 digital and six emerging entries had one checkout-dependent citation. All 56 files and six section fragments verified against the released Git tree. This removes exactly 56 exceptions. At the batch starting point `68817e4`, that takes the pending count from 185 to 129.
+
+In a fresh skills-only project, **retrowave** led to Synthwave. Outrun retained its night-driving emphasis, Apply kept copy on stable dark surfaces and Audit could check the coherence of the nostalgic world. **clay UI** led to Claymorphism, with explicit labels and focus rings for Apply and light and dark edge modeling for Audit. Both offline paths worked before and after migration. The optional Direct Media Audit links previously left the installation for missing files. They now open the published sections when connected.
+
+A byte comparison against `68817e4` found only those 56 destination changes in the distributed skills. All 200 related-entry references resolved locally and the installed variant index retained Outrun under Synthwave. To roll back, revert the #348 commit with its two ledgers, entry edits and reader tests together.
+
 ## Historical, technical and speculative batch #350
 
 The pilot inventory matched the installed references by family, entry and destination. This batch moved 75 links in 74 entries from pending to pinned. The exact references are in the following inventories.

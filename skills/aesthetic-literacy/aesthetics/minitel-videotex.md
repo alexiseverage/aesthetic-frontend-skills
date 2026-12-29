@@ -70,4 +70,4 @@ The infrastructure combined public service and paid private kiosks. Study who ma
 
 Glowing green text alone reads as a generic terminal. Fake scanlines across labels weaken the cell boundaries. A decorative form or a button that ignores the typed choice misses the two-way interaction. Avoid false wait states and needless flashing.
 
-[Research profile and inspected works](../../../knowledge/aesthetics/minitel-videotex.md)
+[Research profile and inspected works](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/minitel-videotex.md)

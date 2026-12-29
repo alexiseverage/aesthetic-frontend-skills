@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-A Gopher directory is an ordered list of typed entries. A row can retrieve a text file, open a remote menu or ask a server a search question. [Research profile](../../../knowledge/aesthetics/gopher-directory-menus.md)
+A Gopher directory is an ordered list of typed entries. A row can retrieve a text file, open a remote menu or ask a server a search question. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/gopher-directory-menus.md)
 
 ## 7-Dimension Profile
 

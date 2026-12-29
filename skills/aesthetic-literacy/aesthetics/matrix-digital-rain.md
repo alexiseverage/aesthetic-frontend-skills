@@ -15,7 +15,7 @@ subsets: []
 
 ## Scope
 
-The machine sees a room as a field of symbols. In *The Matrix* (1999), its title field and code-vision corridor give two useful scales of the idea. Up close, each mark occupies a cell. Viewed from farther back, changes in density and brightness can describe a surface or reveal a message. [Research profile](../../../knowledge/aesthetics/matrix-digital-rain.md)
+The machine sees a room as a field of symbols. In *The Matrix* (1999), its title field and code-vision corridor give two useful scales of the idea. Up close, each mark occupies a cell. Viewed from farther back, changes in density and brightness can describe a surface or reveal a message. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/matrix-digital-rain.md)
 
 ## 7-Dimension Profile
 

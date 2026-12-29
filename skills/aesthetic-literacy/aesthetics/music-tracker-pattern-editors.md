@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-An order list refers to reusable patterns. Inside each pattern, time advances down numbered rows while channels sound together across the page. [Research profile](../../../knowledge/aesthetics/music-tracker-pattern-editors.md)
+An order list refers to reusable patterns. Inside each pattern, time advances down numbered rows while channels sound together across the page. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/music-tracker-pattern-editors.md)
 
 ## 7-Dimension Profile
 

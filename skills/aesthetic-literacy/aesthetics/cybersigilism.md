@@ -68,7 +68,7 @@ Typography is minimal or absent in the current direct-media corpus. Choose an ac
 
 ## Cultural / Ethical Notes
 
-Practitioner interviews and criticism connect this work to contested “tribal” revival and appropriation. Attribute specific influences accurately; distinguish original abstract ornament from culturally meaningful tattoo systems, bindrunes and sacred signs. Do not copy a tattoo from a person's body into a decorative asset. See the [research profile](../../../knowledge/aesthetics/cybersigilism.md) for direct-media support and limitations.
+Practitioner interviews and criticism connect this work to contested “tribal” revival and appropriation. Attribute specific influences accurately; distinguish original abstract ornament from culturally meaningful tattoo systems, bindrunes and sacred signs. Do not copy a tattoo from a person's body into a decorative asset. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cybersigilism.md) for direct-media support and limitations.
 
 ## Anti-Patterns
 
