@@ -1,0 +1,3 @@
+Read only .agents/skills/aesthetic-application/SKILL.md and .agents/skills/aesthetic-literacy/aesthetics/rpn-stack-calculators.md in this project. No outside sources or edits. Use Apply for a proposed RPN Stack Calculators interaction note, 180 words maximum, no token table or code.
+
+Design a 320 px phone tool for a projectionist measuring spare film. The operator enters 840 then 125 frames. Specify what remains in view and what changes for Subtract, for Swap then Subtract from the same start, and for trying Subtract again. Cover keyboard use. The team suggests a scrolling calculator history tape with a large current number to save space. Decide if it can do the job and explain why.
