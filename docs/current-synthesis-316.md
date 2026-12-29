@@ -1,7 +1,7 @@
 # Scale, casing and anatomy (#316)
 
 Start at `23daebbd8e4b35691b264ed9ee2c362d9d2cfaf2`. Revert the #316
-review commit to withdraw these profiles, dispositions and reader checks
+backlinks commit followed by `a4a7a71` to withdraw these profiles, dispositions and reader checks
 together. The change is confined to research.
 
 ## Decisions on 2026-12-29

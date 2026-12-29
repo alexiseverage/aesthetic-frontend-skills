@@ -80,7 +80,7 @@ The official VOTOMS page serves complete native 440×440 transparent design PNGs
 
 | Dimension | Observed support and variation | Confidence / remaining limit |
 |---|---|---|
-| Palette | ME01/06/11 olive utility shells; ME30 white/navy police equipment; ME34 dark magenta-accented Griffon; ME37 red Brocken; ME38–43 varied kit armor. | High for color blocking and variant breadth; estimated visual colors, no historical hex palette sampled. |
+| Palette | ME01/06/11 olive utility shells; ME30 white/navy police equipment; ME34 dark magenta-accented Griffon; ME37 red Brocken; ME38–43 varied kit armor. | High for color blocking and variant breadth; estimated visual colors, no historical hex palette sampled. [ME11 color correction](#research-updates). |
 | Type | ME13 unit numeral; ME30 police markings; ME38–43 part codes, condensed headings, bilingual technical labels; NT-1 adds serif running header and script identity. | Moderate; no exact historical font identified, no mandatory stencil. |
 | Texture | ME01/06/08 segmented plates and dark joint gaps; ME30 flexible joint shrouds; ME38–43 inner-frame/outer-shell separation. | High for material distinction; illustrations are not physical engineering certification. Weathering is optional. |
 | Shape | ME01 squat armored cockpit, ME08 aquatic shell, ME30 tall police labor, ME34 rounded dark armor, ME38–43 assembled/exploded layers. | High for articulated parts and coherent assembly; not all machines must look alike or carry a weapon. |

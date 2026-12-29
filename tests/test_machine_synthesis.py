@@ -47,3 +47,14 @@ def test_reader_can_check_the_berserga_exception_to_the_olive_palette():
     _, record, audit = read_study("anime-mecha-realism")
     assert "ME11" in record and "about_01_mecha11.png" in record
     assert "purple" in record and "olive" in record and "ベルゼルガ" in audit
+
+
+def test_reader_reaching_a_disputed_november_record_can_follow_its_correction():
+    for slug, keys in (
+        ("anime-mecha-realism", ("ME01/06/11",)),
+        ("apple-core-tech", ("AP16", "**AP10 —")),
+    ):
+        _, _, audit = read_study(slug)
+        for key in keys:
+            affected = [line for line in audit.splitlines() if key in line]
+            assert affected and all("#research-updates" in line for line in affected)

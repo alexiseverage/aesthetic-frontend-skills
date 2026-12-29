@@ -76,12 +76,12 @@ Context: [Apple ELEGNT research](https://machinelearning.apple.com/research/eleg
 
 | Dimension | Direct evidence / variants | Confidence and limits |
 |---|---|---|
-| Palette | AP01/02/05/10/14 white/dark inserts; AP04 yellow; AP16 satin gold; AP17/23 graphite. | High for sampled neutral-plus-isolated-accent range; whiteness not compulsory, no calibrated color sampling. |
+| Palette | AP01/02/05/10/14 white/dark inserts; AP04 yellow; AP16 satin gold; AP17/23 graphite. | High for sampled neutral-plus-isolated-accent range; whiteness not compulsory, no calibrated color sampling. [AP16 locator unresolved](#research-updates). |
 | Type | AP08 quiet grey/teal UI; AP24 schedule hierarchy; AP23 sparse icon marks. | Moderate for restrained hierarchy; exact fonts unknown and product logos not an interface font license. |
-| Texture | AP10 visible seams, AP16 satin/opaque pairing, AP19 perforation fields, AP26 glass-like face. | High for differentiated enclosure/inserts; ceramic/aluminum composition cannot be determined from appearance alone. |
+| Texture | AP10 visible seams, AP16 satin/opaque pairing, AP19 perforation fields, AP26 glass-like face. | High for differentiated enclosure/inserts; ceramic/aluminum composition cannot be determined from appearance alone. [AP16 locator unresolved](#research-updates). |
 | Shape | AP01 tilted stack, AP14 curved mast, AP19 modules, AP20 wheels, AP23 pedestal, AP27 humanoid variant. | High for coherent simplified consumer object; a face/body is optional. |
 | Motion | No actual playback inspected; ELEGNT static poses are contextual only. | Unknown timing/easing; motion research incomplete. UI gesture values proposed. |
-| Spatial | AP05/25 domestic scale; AP16 tray and tablet; AP24 clear task cards. | Moderate for object-first domestic/service staging; responsive behavior proposed. |
+| Spatial | AP05/25 domestic scale; AP16 tray and tablet; AP24 clear task cards. | Moderate for object-first domestic/service staging; responsive behavior proposed. [AP16 locator unresolved](#research-updates). |
 | Cultural boundary | Product designers communicate approachability through reduced complexity; AP09 toy branch and AP22 generic appliance excluded. | Moderate curated comparison, not evidence of a settled Apple-core community or guaranteed care outcomes. |
 
 ### Individually inspected qualifying records
@@ -98,7 +98,7 @@ Context: [Apple ELEGNT research](https://machinelearning.apple.com/research/eleg
 
 - **AP08 — ElliQ physical/digital system by its interface designer**. [Source](https://evansornstein.com/elli-q/); [inspected media](https://evansornstein.com/wp-content/uploads/2025/09/Slide8.jpeg); 1800×1350. ElliQ designer app study: four full, legible states of one companion-app design use teal flat panels, large white readable prompts, minimal line icons, strong dark overlay for a question, orange interest chips and restrained bottom navigation. Count the one integrated ElliQ design system once, not four screens; product/system images later belong to this same project.
 
-- **AP10 — Kuri**. [Source](https://www.tripleringtech.com/case-studies/mayfield-robotics-kuri/); [inspected media](https://www.tripleringtech.com/wp-content/uploads/2024/02/MFD_02_Product_01.jpg); 1920×1080. Kuri front/rear product views show a rounded white upper shell, black eye apertures, broad graphite lower band, flush oval side panel and low wheels. Two angles are one product; visible seams contradict a mandatory seamless ceramic shell.
+- **AP10 — Kuri**. [Source](https://www.tripleringtech.com/case-studies/mayfield-robotics-kuri/); [inspected media](https://www.tripleringtech.com/wp-content/uploads/2024/02/MFD_02_Product_01.jpg); 1920×1080. Kuri front/rear product views show a rounded white upper shell, black eye apertures, broad graphite lower band, flush oval side panel and low wheels. Two angles are one product; visible seams contradict a mandatory seamless ceramic shell. [Side view correction](#research-updates).
 
 - **AP11 — Toyota HSR 2012**. [Source](https://global.toyota/en/detail/125275); [inspected media](https://global.toyota/pages/release/125275/0921_S_0.jpg); 324×223. Toyota 2012 HSR complete published three-pose illustration shows one compact white/dark mobile manipulator folding/reaching beside furniture. Native324×223 is legible only for gross silhouette; one robot project, no fine finish or motion claim.
 
