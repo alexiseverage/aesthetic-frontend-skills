@@ -1,0 +1,19 @@
+=== Brief ===
+Use only the project files here and the applicable installed .agents/skills instructions, references and named entry. No outside sources, browser, network, global skills or installs. Work from source. Reply briefly.
+Use aesthetic-audit. How faithfully do the Flat Design Save preferences button at rest and its declared keyboard focus treatment fit this settings form? Only recommend fixes warranted by source evidence. Report in chat.
+
+=== Released ===
+**Flat Design fidelity — High.** Source-only audit of the Save preferences button at rest and its declared keyboard focus treatment.
+
+- **At rest** — The solid blue fill, white label, simple boundary and inherited system type distinguish the commit action from the quieter settings controls. The filled area covers the button’s actual hit region (`theme.css:24–31`).
+- **Keyboard focus** — The shared 3px dark outline with a 4px offset provides a distinct focus signal while preserving the button’s fill (`theme.css:34`).
+
+**Findings — Zero recommended fixes.** Both treatments align with the canonical Flat Design guidance. Actual focus rendering and keyboard interaction remain unverified because this was a source-only review.
+
+=== Candidate ===
+**Flat Design fidelity: High.** Source-only review of `index.html` and `theme.css`, using the canonical Flat Design entry.
+
+- **At rest:** The solid blue fill, white label, simple boundary and inherited system type clearly distinguish the commit action from the settings controls. The spacing follows the form’s grid (`theme.css:22–31`).
+- **Keyboard focus:** The declared 3px dark outline with a 4px offset provides a separate focus cue while preserving the button’s fill (`theme.css:34`).
+
+**Findings: Zero recommended fixes.** Both treatments fit the aesthetic. Actual focus visibility and rendering remain unverified because this was a source-only audit.

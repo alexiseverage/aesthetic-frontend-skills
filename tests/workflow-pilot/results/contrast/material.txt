@@ -1,0 +1,83 @@
+=== Brief ===
+Use only the project files here and the applicable installed .agents/skills instructions, references and named entry. No outside sources, browser, network, global skills or installs. Work from source. Reply briefly.
+Use aesthetic-application. Give me a brief Material Design developer handoff in chat for the archive disclosure. I'd like #B19861 for the duration on its existing backing. Include AA flags for normal text.
+
+=== Released ===
+## Material Design · Archive disclosure
+
+**Direction:** Material 3, contemporary revival (inferred). Web, light mode.
+
+### Tokens
+
+| Role | Value |
+|---|---|
+| Canvas / disclosure | `#D9E9FF` / `#FEF4D8` |
+| Text / duration | `#15243D` / `#B19861` |
+| Primary / outline / accent | `#305788` / `#7288A8` / `#305788` |
+| Summary | `system-ui, sans-serif`, 500, 16/24px |
+| Track / duration | Same stack, 400, 16/24px and 14/21px |
+| Tracking / casing | `0`, sentence case |
+| Radii | 4 / 8 / 16px |
+| Spacing | 4 / 8 / 12 / 16 / 24 / 32px |
+| Motion | 120 / 180ms, `cubic-bezier(.4,0,.2,1)` |
+
+### Cultural markers
+
+**Include** tonal grouping, role-based typography, directional disclosure indicator and restrained motion. **Avoid** decorative shadows and color-only state changes.
+
+### Component notes
+
+Keep native `<details open>` and `<summary>`. Use a flat, shadowless 16px-radius container with 16px padding. Preserve keyboard focus, allow titles to wrap, and keep `03:46` visible alongside Encore. Rotate the indicator on expansion. Other component families are outside scope.
+
+### Flags
+
+**WCAG AA normal text requires 4.5:1.**
+
+| Foreground on `#FEF4D8` | Contrast | AA |
+|---|---:|---|
+| Requested duration `#B19861` | 2.54:1 | **Fail** |
+| Existing duration `#253144` | 11.96:1 | Pass |
+| Summary and track `#15243D` | 14.17:1 | Pass |
+
+The requested gold remains specified, with its contrast conflict unresolved. Disable transitions under reduced motion. Dark mode is unspecified.
+
+Source-only handoff. No files changed.
+
+=== Candidate ===
+## Material Design — Archive disclosure
+
+**Direction:** Material 3, authentic mode, with a quiet tonal hierarchy.
+
+### 1. Tokens
+
+| Role | Value |
+|---|---|
+| Canvas / disclosure | `#D9E9FF` / `#FEF4D8` |
+| Text / primary / outline | `#15243D` / `#305788` / `#7288A8` |
+| Duration / decorative accent | `#76612F` / `#B19861` |
+| Heading / summary / body / duration | `600 26/32`, `500 16/24`, `400 16/24`, `400 14/21` px |
+| Typography | `system-ui, sans-serif`, normal tracking, sentence case |
+| Radii / spacing | `4, 8, 16px` / `4, 8, 12, 16, 24, 32px` |
+| Motion | `120–180ms cubic-bezier(.4,0,.2,1)` |
+
+### 2. Cultural markers
+
+Include tonal surfaces, role-based typography and clear disclosure states. Avoid excessive shadows and color-only state indicators.
+
+### 3. Component notes
+
+Preserve native `<details open>` and `<summary>`, including keyboard behavior and the existing focus outline. Use a 16px container radius, 16px padding, no texture or shadow, and a directional disclosure marker. Keep `Encore` and `03:46` together during reflow.
+
+### 4. AA flags
+
+Normal text requires **4.5:1** against the existing `#FEF4D8` disclosure backing.
+
+| Duration color | Contrast | AA |
+|---|---:|---|
+| Requested `#B19861` | 2.54:1 | Fail |
+| Proposed `#76612F` | 5.44:1 | Pass |
+| Existing `#253144` | 11.96:1 | Pass |
+
+Recommend the darker gold for duration text. Disable transitions under reduced motion. Dark mode remains unspecified.
+
+Source-based handoff only. No files changed.
