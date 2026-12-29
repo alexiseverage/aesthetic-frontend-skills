@@ -164,19 +164,47 @@ COPY_MARKERS = {
 }
 
 
+def prose_blocks(body):
+    """Yield headings and paragraphs, with None at code boundaries to break adjacency."""
+    paragraph = []
+    fence = None
+    for line in body.splitlines():
+        if fence:
+            if fence.fullmatch(line):
+                fence = None
+            continue
+
+        opening = re.match(r"^ {0,3}(```+|~~~+)", line)
+        heading = re.match(r"^ {0,3}#{1,6}\s+", line)
+        if line.strip() and not opening and not heading:
+            if not paragraph and line.expandtabs(4).startswith("    "):
+                yield None
+            else:
+                paragraph.append(line)
+            continue
+
+        if paragraph:
+            yield "\n".join(paragraph)
+            paragraph = []
+        if opening:
+            marks = opening.group(1)
+            fence = re.compile(rf" {{0,3}}{marks}{marks[0]}*[ \t]*")
+            yield None
+        elif heading:
+            yield line.lstrip()
+
+    if paragraph:
+        yield "\n".join(paragraph)
+
+
 def scan_installed(slug, body, findings, passages):
     section, previous = "", None
-    # Headings and fenced examples break adjacency, even without surrounding blank lines.
-    blocks = re.split(r"(^#{1,6} .*$|^```[\s\S]*?^```$|^~~~[\s\S]*?^~~~$)|\n[ \t]*\n+", body, flags=re.M)
-    for block in blocks:
-        if not block or not block.strip():
-            continue
-        block = block.strip("\n")
-        if block.startswith("#"):
-            section = block.lstrip("# ").strip()
+    for block in prose_blocks(body):
+        if block is None:
             previous = None
             continue
-        if block.startswith(("```", "~~~")):
+        if block.startswith("#"):
+            section = block.lstrip("# ").strip()
             previous = None
             continue
         matches = {"adjacent-duplicate": 0} if block == previous else {}
@@ -195,6 +223,32 @@ def scan_installed(slug, body, findings, passages):
         previous = block
 
 
+def editorial_summary(snapshot, entries):
+    findings, passages = [], {}
+    for entry in entries:
+        slug = entry["slug"]
+        path = f"skills/aesthetic-literacy/aesthetics/{slug}.md"
+        installed = snapshot.extractfile(path).read().decode("utf-8")
+        scan_installed(slug, parse_frontmatter(installed)[1], findings, passages)
+
+    eligible = {entry["slug"] for entry in entries}
+    cohorts = {name: sorted(eligible.intersection(slugs)) for name, slugs in EDITORIAL_COHORTS.items()}
+    totals = Counter(item["kind"] for item in findings)
+    return {
+        "cohorts": cohorts,
+        "counts": {
+            **{name: len(slugs) for name, slugs in cohorts.items()},
+            "distinct": len(set().union(*cohorts.values())),
+            **{kind: totals[kind] for kind in ("adjacent-duplicate", *COPY_MARKERS)},
+        },
+        "findings": findings,
+        "shared_passages": [
+            {"excerpt": line[:170], "slugs": sorted(slugs), "words": len(line.split())}
+            for line, slugs in passages.items() if len(slugs) > 1
+        ],
+    }
+
+
 def inventory(revision, *, editorial=False):
     commit = git("rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}")
     commit = commit.decode("ascii").strip()
@@ -207,7 +261,6 @@ def inventory(revision, *, editorial=False):
     archive = git("archive", commit, "--", *sources)
     baseline_reviews = json.loads(git("cat-file", "blob", BASELINE_REVIEWS_BLOB))
     entries, redirects, queue = [], [], []
-    findings, passages = [], {}
     with tarfile.open(fileobj=io.BytesIO(archive)) as snapshot:
         paths = set(snapshot.getnames())
         manifest = json.load(snapshot.extractfile(MANIFEST))
@@ -220,9 +273,6 @@ def inventory(revision, *, editorial=False):
             if entry["status"] == "redirect":
                 redirects.append({**entry, "source": source_url(commit, canonical_file)})
                 continue
-            if editorial:
-                installed = snapshot.extractfile(canonical_file).read().decode("utf-8")
-                scan_installed(slug, parse_frontmatter(installed)[1], findings, passages)
             profile_file = f"knowledge/aesthetics/{slug}.md"
             profile, body = parse_frontmatter(snapshot.extractfile(profile_file).read().decode("utf-8"))
             exemption = RESEARCH_EXEMPTIONS.get(slug)
@@ -256,7 +306,9 @@ def inventory(revision, *, editorial=False):
             if needs_research and not exemption:
                 queue.append(slug)
 
-    report = {
+        extra = {"editorial": editorial_summary(snapshot, entries)} if editorial else {}
+
+    return {
         "revision": commit,
         "audit_baseline_revision": BASELINE_REVISION,
         "manifest_source": source_url(commit, MANIFEST),
@@ -270,25 +322,8 @@ def inventory(revision, *, editorial=False):
         "entries": entries,
         "redirects": redirects,
         "queue": queue,
+        **extra,
     }
-    if editorial:
-        eligible = {entry["slug"] for entry in entries}
-        cohorts = {name: sorted(eligible.intersection(slugs)) for name, slugs in EDITORIAL_COHORTS.items()}
-        totals = Counter(item["kind"] for item in findings)
-        report["editorial"] = {
-            "cohorts": cohorts,
-            "counts": {
-                **{name: len(slugs) for name, slugs in cohorts.items()},
-                "distinct": len(set().union(*cohorts.values())),
-                **{kind: totals[kind] for kind in ("adjacent-duplicate", *COPY_MARKERS)},
-            },
-            "findings": findings,
-            "shared_passages": [
-                {"excerpt": line[:170], "slugs": sorted(slugs), "words": len(line.split())}
-                for line, slugs in passages.items() if len(slugs) > 1
-            ],
-        }
-    return report
 
 
 def main():

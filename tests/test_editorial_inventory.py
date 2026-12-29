@@ -135,3 +135,28 @@ Pair dark green., large labels and inset controls.
     catalog(tmp_path, {"sample": (body, "")})
     findings = editorial(tmp_path)["editorial"]["findings"]
     assert [item["kind"] for item in findings] == ["malformed-dimension"]
+
+
+def test_indented_code_breaks_adjacency_and_stays_out_of_shared_prose(tmp_path):
+    code = "This example repeats across both entries but its punctuation belongs to the code being shown here today.,"
+    body = f"## Scope\n\nStart here.\n\n    {code}\n\nStart here."
+    catalog(tmp_path, {"first": (body, ""), "second": (body, "")})
+    summary = editorial(tmp_path)["editorial"]
+    assert summary["findings"] == []
+    assert summary["shared_passages"] == []
+
+
+def test_fences_allow_padding_and_close_only_with_enough_matching_marks(tmp_path):
+    body = (
+        "## Guidance\n\n```css\n/* ., */\n```  \n\n"
+        "Keep these together.\n\nKeep these together.\n\n"
+        "```css\n/* ., */\n```\n\n"
+        "   ~~~~text\n~~~\n\nAn example.,\n\n  ~~~~~\t\n"
+        "Check this join.,\n"
+    )
+    catalog(tmp_path, {"sample": (body, "")})
+    findings = editorial(tmp_path)["editorial"]["findings"]
+    assert [(item["kind"], item["excerpt"]) for item in findings] == [
+        ("adjacent-duplicate", "Keep these together."),
+        ("stray-punctuation", "Check this join.,"),
+    ]
