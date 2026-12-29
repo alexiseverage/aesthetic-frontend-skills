@@ -1,5 +1,7 @@
 # Did Pip save my page? (#325)
 
+The [follow-up comparison](follow-up/README.md) tests the final guidance, including both toggle states and a separate named variant control. The original trial follows.
+
 Keep the [Companion-Bot / Pet-Bot revision](../../../../skills/aesthetic-literacy/aesthetics/companion-bot.md#frontend--ui-guidance) in `7f10f25`. In two pairs the candidate explained why a movement alone cannot confirm a request and separated documented device behavior from proposed browser timing. Both baselines already handled a quick reversal. The complete Markdown entry grew from 609 to 707 whitespace-delimited words (+98). The seven dimensions and lookup metadata stay intact.
 
 ## Where a gesture falls short
@@ -46,4 +48,4 @@ Run [prepare.sh](../../prepare.sh) on each package into an independent new proje
 
 All four distinct sessions on 2026-12-29 reported CLI 0.166.0, `gpt-6.3-astra`, effort `none`. The command logs show project Literacy, Application, relevant index searches and both entries, without global skill or research reads. Each installed file matched its eligible package, only the target entry differed between arms and every project stayed clean. Strict dictionary, explicit v1 profile, research reader and generated artifact checks passed. Full repository checks and skills discovery belong to the integration batch.
 
-To withdraw the guidance revert only `7f10f25`. Retain the independent [#295 evidence](../../../../docs/companion-bot-research-295.md) and this trial record. Reopen if readers delay confirmation for the gesture, lose selection without movement, or treat the proposed interruption policy as a device guarantee.
+To withdraw the full guidance change, revert `ec2037d` first and then `7f10f25`. Retain the independent [#295 evidence](../../../../docs/companion-bot-research-295.md) and this trial record. Reopen if readers delay confirmation for the gesture, lose selection without movement, or treat the proposed interruption policy as a device guarantee.

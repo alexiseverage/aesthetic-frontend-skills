@@ -1,0 +1,42 @@
+# Pip — developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis. Web only. **Connotation:** Authentic, inferred from the evening companionship brief. Desk-pet is an emphasis within the parent aesthetic.
+
+## Documented behavior
+
+The Companion-Bot entry describes a tail wave following a stroke, an idle wag, and a command that interrupts a trick. Neither movement alone nor idle behavior confirms a choice. These examples establish no browser timing.
+
+The defining qualities are an ongoing relationship, domestic scale, an approachable face, tactile materials or social gestures, and honest boundaries.
+
+## Proposed tokens
+
+| Role | Value |
+|---|---|
+| Background / surface | `#F5EFE5` / `#FFFFFF` |
+| Text / muted / face | `#242B30` / `#536169` / `#283238` |
+| Selected / accent | `#285D50` / `#EDB77C` |
+| Typography | `Nunito, system-ui, sans-serif`, sentence case, normal tracking |
+| Heading / body / buttons | 700 24/32px · 400 16/24px · 600 16/24px |
+| Radii / spacing | 8, 16, 24px / 4, 8, 12, 16, 24, 32px |
+
+## Proposed interaction
+
+Place a palm-sized, matte cream Pip beside an open book, with charcoal eyes and soft ears. Use one white card with 24px padding and a subtle seam.
+
+| Choice | Immediate visible reply | Optional gesture |
+|---|---|---|
+| Read together by the window | “Pip · Let’s read by the window.” | Turns toward the book |
+| Keep my place until tomorrow | “Pip · Page 42 saved. Goodnight.” | Dips one ear toward the bookmark |
+
+Use the actual page and confirm only successful local saves. Explain browser-only storage and announce failures.
+
+- Keep both native buttons visible. Apply `aria-pressed` exclusively to the active choice, with a checkmark, dark green fill and white text.
+- Support Tab, Enter, Space and visible focus. Announce replies through `role="status"`.
+- Cancel unfinished gestures on reversal. Latest choice wins immediately. Animate only Pip for 360ms ease-out.
+- Stack controls on phones, align horizontally when space permits. Preserve labels and status without artwork. Skip gestures under reduced motion.
+
+## Drift check and flags
+
+**Kawaii / Cute-Tech** (`cute-tech`) emphasizes pastel plastic, oversized faces, tiny limbs and playful loops. If Pip merely bounces beside a bookmark button and tomorrow’s return feels anonymous, the relationship has disappeared.
+
+Keep the nightly greeting, remembered page and responsive gestures. Avoid guilt prompts and simulated surveillance. Reserve amber for decoration. Dark mode remains unspecified.

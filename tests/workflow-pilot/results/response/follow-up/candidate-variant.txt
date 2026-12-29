@@ -1,0 +1,20 @@
+## Midnight Driving Club — developer handoff
+
+**Lookup**
+Outrun is an indexed named variant of Synthwave / Retrowave (`synthwave`). Use its racing and night-driving emphasis in a web poster. The intended tone is nostalgic quotation.
+
+**Visual tokens**
+Use midnight `#09051F`, panel `#17102E`, grid magenta `#FF398C`, selected cyan `#50F5FF` and white `#FFFFFF`. Set the uppercase masthead in italic Impact, sans-serif, 40px/44px. Use 600 16px/24px system-ui for controls. Keep corners square and spacing on an 8px grid.
+
+**Composition and selection**
+Converge the neon grid road toward a striped sunset. Frame it with a chrome sports-car silhouette. Avoid cyberpunk grime and glitch effects.
+
+Anchor two stacked, full-width radio labels in the stationary foreground.
+
+- Pier at 11
+- Station at midnight
+
+Extend a cyan lane line toward the selected departure. Add a solid 3px border and checked radio. Keep both labels readable at 320px width, with 48px minimum touch targets.
+
+**Accessibility**
+Use native grouped radios, Tab entry, arrow-key selection and a separate white focus outline. Under reduced motion, freeze road travel and preserve every selection cue.
