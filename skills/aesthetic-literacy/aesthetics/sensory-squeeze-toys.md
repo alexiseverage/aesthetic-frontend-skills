@@ -14,7 +14,7 @@ subsets: []
 
 ## Scope
 
-The design language of palm-sized objects built to be pressed, squeezed and released. A single colored skin yields in one place and swells in another. The outline at rest gives the user a point of comparison. Schylling’s NeeDoh and Speks’ Gump are documented examples. This is a descriptive design family, with considerable variation in material, audience and packaging. [Research profile](../../../knowledge/aesthetics/sensory-squeeze-toys.md)
+The design language of palm-sized objects built to be pressed, squeezed and released. A single colored skin yields in one place and swells in another. The outline at rest gives the user a point of comparison. Schylling’s NeeDoh and Speks’ Gump are documented examples. This is a descriptive design family, with considerable variation in material, audience and packaging. [Research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/sensory-squeeze-toys.md)
 
 ## 7-Dimension Profile
 

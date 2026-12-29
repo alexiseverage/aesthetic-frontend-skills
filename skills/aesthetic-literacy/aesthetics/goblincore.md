@@ -16,7 +16,7 @@ Goblincore is an internet community aesthetic that finds value in overlooked sma
 
 ## Scope
 
-Useful for small collections, community craft, nature observation, zines and personal cabinets. Identity comes from the relationship to small things, not a compulsory forest background or a mushroom sticker. The current [research profile](../../../knowledge/aesthetics/goblincore.md) documents 30 qualifying artifacts from 42 full-media inspections, with maker-commerce and English-language community bias.
+Useful for small collections, community craft, nature observation, zines and personal cabinets. Identity comes from the relationship to small things, not a compulsory forest background or a mushroom sticker. The current [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/goblincore.md) documents 30 qualifying artifacts from 42 full-media inspections, with maker-commerce and English-language community bias.
 
 ## 7-Dimension Profile
 

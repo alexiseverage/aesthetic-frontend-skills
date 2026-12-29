@@ -93,4 +93,4 @@ Do not claim environmental benefit, electrical safety, repairability, monitoring
 - Counting colorways, alternate angles, cropped photographs and closely repeated chassis families as independent evidence.
 - Inventing a single origin, a mandatory font, unseen circuitry or safety/sustainability claims from appearance.
 
-Research and attributed examples: [Transparent / Translucent Electronics](../../../knowledge/aesthetics/transparent-translucent-electronics.md).
+Research and attributed examples: [Transparent / Translucent Electronics](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/transparent-translucent-electronics.md).

@@ -83,4 +83,4 @@ Use the person's published professional identity and preserve image/agency prove
 - Borrowed agency logos, magazine mastheads, model photographs or personal contact details presented as original content.
 - Attractiveness ratings, inferred personal measurements, fabricated credits or fake booking confirmations.
 
-Research and attributed visual examples: [Model Comp Cards](../../../knowledge/aesthetics/model-comp-cards.md).
+Research and attributed visual examples: [Model Comp Cards](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/model-comp-cards.md).

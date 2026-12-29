@@ -16,7 +16,7 @@ subsets: []
 
 Painted neighborhood environments and everyday interiors in late-20th-century American television animation and continuing background work near the transition to digital ink and paint. The scope is the visible treatment of rooms, paths, shop fronts and surrounding architecture.
 
-See the [research profile](../../../knowledge/aesthetics/cel-era-neighborhood-backgrounds.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/cel-era-neighborhood-backgrounds.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 

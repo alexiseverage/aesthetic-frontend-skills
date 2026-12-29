@@ -77,4 +77,4 @@ Include playful authorship, material craft and accessible choice. Avoid equating
 - Protected logo/film-prop imitation or implied official affiliation.
 - Treating all historic Barbie designs, all pink or all femininity as one aesthetic.
 
-Research: [35-work direct-media audit](../../../knowledge/aesthetics/barbiecore.md#direct-media-audit); source images inform geometry/material translation rather than being reproduced.
+Research: [35-work direct-media audit](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/barbiecore.md#direct-media-audit); source images inform geometry/material translation rather than being reproduced.

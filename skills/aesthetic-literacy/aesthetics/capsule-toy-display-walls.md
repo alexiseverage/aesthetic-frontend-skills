@@ -71,4 +71,4 @@ Create original collectible objects and series names. Licensed characters, maker
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/capsule-toy-display-walls.md) records the audited corpus, direct observations and limits. [Takara Tomy A.R.T.S.](https://www.takaratomy-arts.co.jp/items/gacha/); [Kitan Club](https://kitan.jp/products/); [Bandai Namco maker context](https://www.bandainamco.co.jp/en/ir/library/feature05_01_2024.html).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/capsule-toy-display-walls.md) records the audited corpus, direct observations and limits. [Takara Tomy A.R.T.S.](https://www.takaratomy-arts.co.jp/items/gacha/); [Kitan Club](https://kitan.jp/products/); [Bandai Namco maker context](https://www.bandainamco.co.jp/en/ir/library/feature05_01_2024.html).

@@ -72,4 +72,4 @@ Create original landmarks. Avoid copying licensed mascots, exoticized cultural s
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/roadside-mini-golf.md) records 33 unique inspected artifacts, claims and limits. [John Margolies Roadside America collection](https://www.loc.gov/pictures/search/?q=miniature%20golf%20margolies); [Castle Golf project portfolio](https://castlegolf.com/gallery/); [Florida Historic Mini Golf Trail scorecard](https://floridahistoricgolftrail.com/media/2252/mini-golf-scorecard.pdf).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/roadside-mini-golf.md) records 33 unique inspected artifacts, claims and limits. [John Margolies Roadside America collection](https://www.loc.gov/pictures/search/?q=miniature%20golf%20margolies); [Castle Golf project portfolio](https://castlegolf.com/gallery/); [Florida Historic Mini Golf Trail scorecard](https://floridahistoricgolftrail.com/media/2252/mini-golf-scorecard.pdf).

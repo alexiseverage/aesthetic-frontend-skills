@@ -17,7 +17,7 @@ subsets: []
 
 The edited reading-and-data grammar of financial/business newspapers: publication/date/section identity, differentiated reporting and analysis, ordered article fields and financial/economic figures. This label avoids claiming that every inspected publication has the physical broadsheet format. Salmon paper, serif headlines and dense columns are strong branches, with white-paper, sans and image-led weekend exceptions retained.
 
-Evidence: 29 qualifying unique inspected artifacts. See the [research profile](../../../knowledge/aesthetics/financial-newspaper-editorial.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
+Evidence: 29 qualifying unique inspected artifacts. See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/financial-newspaper-editorial.md) for claim support, direct-media audit, exceptions and source concentration. This descriptive classification was screened against current names, aliases and subsets; related systems are boundaries, not duplicate identities.
 
 ## 7-Dimension Profile
 

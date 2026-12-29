@@ -79,4 +79,4 @@ Use original brands, illustration and seals; reference availability does not gra
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/fruit-crate-label-graphics.md) records 30 unique inspected still artifacts, source-specific limits, duplicate handling and claim support. [YVL history](https://yvl.omeka.net/exhibits/show/labels/history), [BPL collection](https://www.digitalcommonwealth.org/collections/commonwealth:b2774332r) and [APU collection](https://www.apu.edu/special-collections/history/citruscrate/) ground the commercial scope.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/fruit-crate-label-graphics.md) records 30 unique inspected still artifacts, source-specific limits, duplicate handling and claim support. [YVL history](https://yvl.omeka.net/exhibits/show/labels/history), [BPL collection](https://www.digitalcommonwealth.org/collections/commonwealth:b2774332r) and [APU collection](https://www.apu.edu/special-collections/history/citruscrate/) ground the commercial scope.

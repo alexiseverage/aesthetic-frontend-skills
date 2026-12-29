@@ -16,7 +16,7 @@ subsets: []
 
 The editorial design of early science-fiction magazine culture: oversized commercial mastheads integrated with painted speculative scenes, compressed cover plugs and price/date signals, followed by ink-on-paper contents, story openers, bylines, drop caps and compact reading columns. The system must survive in the lettering, structure and navigation, beyond containing a retro alien image.
 
-The [research profile](../../../knowledge/aesthetics/pulp-science-fiction-editorial.md) documents 30 distinct magazine issues and 12 extra inspected interior pages grouped with their issues. Early Amazing Stories/Air Wonder/Science Wonder examples establish a visual lineage; they are not all strict pulp format. The Encyclopedia of Science Fiction distinguishes early letter-size Amazing from the specialist pulp format that expanded in 1930. This descriptive entry is print editorial, not a catchall for every retro space scene.
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/pulp-science-fiction-editorial.md) documents 30 distinct magazine issues and 12 extra inspected interior pages grouped with their issues. Early Amazing Stories/Air Wonder/Science Wonder examples establish a visual lineage; they are not all strict pulp format. The Encyclopedia of Science Fiction distinguishes early letter-size Amazing from the specialist pulp format that expanded in 1930. This descriptive entry is print editorial, not a catchall for every retro space scene.
 
 ## 7-Dimension Profile
 

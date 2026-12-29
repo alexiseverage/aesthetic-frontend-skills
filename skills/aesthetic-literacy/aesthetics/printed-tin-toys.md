@@ -72,4 +72,4 @@ Use original badge designs and fictional names. Source photographs remain linked
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/printed-tin-toys.md) records 30 unique inspected artifacts, claims and limits. [V&A tinplate toy collection](https://api.vam.ac.uk/v2/objects/search?q=tinplate%20toy&page_size=40); [Powerhouse tinplate train sets](https://collection.powerhouse.com.au/object/45253); [Science Museum German railway toy](https://collection.sciencemuseumgroup.org.uk/objects/co224438/tinplate-german-train-set).
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/printed-tin-toys.md) records 30 unique inspected artifacts, claims and limits. [V&A tinplate toy collection](https://api.vam.ac.uk/v2/objects/search?q=tinplate%20toy&page_size=40); [Powerhouse tinplate train sets](https://collection.powerhouse.com.au/object/45253); [Science Museum German railway toy](https://collection.sciencemuseumgroup.org.uk/objects/co224438/tinplate-german-train-set).

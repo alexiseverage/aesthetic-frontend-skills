@@ -16,7 +16,7 @@ subsets: []
 
 Practical miniature stages from Japanese tokusatsu production and documented exhibit reconstructions. A camera reads successively smaller built elements, an open action zone and a separate backing as a continuous space. Focus on scenic layout, lighting and depth cues.
 
-See the [research profile](../../../knowledge/aesthetics/tokusatsu-miniature-set-design.md) for original evidence, relevant variants and limitations.
+See the [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/tokusatsu-miniature-set-design.md) for original evidence, relevant variants and limitations.
 
 ## 7-Dimension Profile
 

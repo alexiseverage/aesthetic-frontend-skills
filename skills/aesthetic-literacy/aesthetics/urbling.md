@@ -104,7 +104,7 @@ Crime stereotypes; scraped musician portraits; distressed body text; every corne
 
 ## Source Notes
 
-The [research profile](../../../knowledge/aesthetics/urbling.md) records 31 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
+The [research profile](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/7dc483829105af89edf7b8d75594d5fafbb7439c/knowledge/aesthetics/urbling.md) records 31 qualifying unique inspected artifacts, source distribution, grouped views, exclusions and confidence limits. Exact colors and UI behavior above are authored application proposals. Context:
 
 - [Retrospective cluster discovery and archived objects.](https://www.are.na/consumer-aesthetics-research-institute/urbling-mitca3lrqj8)
 - [Primary studio account of skate, music packaging, apparel and advertising context; not proof of every individual cover attribution.](https://www.morningbreathinc.com/about)
