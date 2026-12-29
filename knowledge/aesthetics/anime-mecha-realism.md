@@ -2,7 +2,8 @@
 slug: anime-mecha-realism
 label: Anime Mecha-Realism
 first_researched: "2026-07-07"
-last_updated: "2026-11-11"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 30
 evidence_level: standard
@@ -12,43 +13,62 @@ aliases: ["real robot mecha", "Gundam realism", "mechanical-design anime"]
 
 # Anime Mecha-Realism
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | off-white, navy, charcoal, safety red, desaturated unit accents. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Type | technical sans, unit numerics, subsystem labels, faction insignia. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Texture | panel lines, internal frames, weathering, verniers, sensor glass. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Shape | plausible joints, backpack mass, weapons, vents, pistons. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Motion | articulated posing, recoil, thrust-vector shifts, deployable gear. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Spatial | hangars, launch catapults, maintenance bays, battlefield logistics. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Cultural markers | Gundam real-robot lineage, Evangelion tension, model-kit realism. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+Look for what fits inside what. The pilot’s helmet just clears the chest plate of Patlabor’s [Ingram](#ingram-unit-1). The machine gains scale through the person inside it. On the [VOTOMS gunboat](#votoms-gunboat), the armored trooper itself fits behind a larger shield. Even a police machine or a supporting vehicle can make a fictional fleet feel built for use.
 
-## Image Descriptions
+Move closer and ask where the shell ends. [Scopedog](#scopedog) exposes a round elbow between plates. [Bandai’s Zeta kit](#zeta-gundam) shows how pieces actually fit around a leg frame in a model. The drawing leaves the elbow’s travel open. The instructions document a different machine at model scale. The [November sample](#direct-media-audit) covers 24 stills from two series and six kit manuals, with no playback. The VOTOMS broadcast dates of 1983–84 locate one example. The genre label’s origins remain open.
 
-1. [https://en.wikipedia.org/wiki/Gundam](https://en.wikipedia.org/wiki/Gundam) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
-2. [https://en.wikipedia.org/wiki/Kunio_Okawara](https://en.wikipedia.org/wiki/Kunio_Okawara) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
-3. [https://wiki.evageeks.org/Ikuto_Yamashita](https://wiki.evageeks.org/Ikuto_Yamashita) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
-4. [https://en.gundam.info/content/mgsd/001](https://en.gundam.info/content/mgsd/001) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
+## Work and Claim Record (v1)
 
-## Analysis
+Reopened these November records on 2026-12-29. Uppercase codes identify the original records. Each source page belongs to the same work as its image. The PNGs were viewed whole at the listed source dimensions.
 
-Anime Mecha-Realism is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+### Ingram Unit 1
 
-For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+- **Work ID:** `me30`. ME30, Patlabor official archive, 98式AV イングラム1号機.
+- **Inspected view:** `ingram-chest` · Still. [Cockpit and shield](https://patlabor.tokyo/wp/wp-content/uploads/2020/12/01-1-1024x771.png), 1024×771.
+- **Inspected view:** `ingram-spec` · Source text. [スペック and 解説](https://patlabor.tokyo/mechanic/242/).
+- **Handling:** Link only. Individual still credit and reuse rights unverified.
 
-## Connections
+### VOTOMS gunboat
 
-Related to mecha-kaiju but more engineering/logistics oriented; adjacent to HMI for telemetry, but covers the whole machine worldview.
+- **Work ID:** `me21`. ME21, AT用自走砲艇. VOTOMS credits Kunio Okawara for series mechanical design.
+- **Inspected view:** `boat-shield` · Still. [Low-angle view](https://www.votoms.net/assets/img/about_01_mechanical03.png), 440×440.
+- **Inspected view:** `series-credits` · Source text. [TV overview, mechanical list and staff](https://www.votoms.net/about/01.php).
+- **Handling:** Link only. Illustrator and permission to reproduce this sheet unverified.
 
-## Research Updates
+### Scopedog
 
-Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+- **Work ID:** `me01`. ME01, VOTOMS, スコープドッグ.
+- **Inspected view:** `scopedog-arm` · Still. [Standing figure](https://www.votoms.net/assets/img/about_01_mecha01.png), 440×440.
+- **Handling:** [Series archive](https://www.votoms.net/about/01.php), link only. Individual drawing rights unverified.
 
+### Berserga WP
 
-### 2026-11-11 — direct primary-media correction and expansion
+- **Work ID:** `me11`. ME11, VOTOMS, ベルゼルガ（WP）.
+- **Inspected view:** `berserga-shield` · Still. [Shield and armor](https://www.votoms.net/assets/img/about_01_mecha11.png), 440×440.
+- **Handling:** [Series archive](https://www.votoms.net/about/01.php), link only. Individual drawing rights unverified.
 
-The original four general links and inherited claim of ten references did not document ten individually inspected media artifacts. They remain above as research history, but contribute zero additional unique works to this corrected count. The earlier percentage headings are an inherited template, not measured corpus frequencies. The current count is **30 independently identified artifacts: 24 still designs/scenes and six instruction documents**. No gallery thumbnail, generated showcase graphic or photograph of the new UI is counted.
+### Zeta Gundam
+
+- **Work ID:** `me39`. ME39, Bandai, RG Zeta Gundam instructions.
+- **Inspected view:** `zeta-leg` · Still. [PDF page 3](https://manual.bandai-hobby.net/pdf/846.pdf#page=3), full spread in the PDF viewer, lower left.
+- **Handling:** Link only. Diagram reproduction rights unverified.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `opening` · Observed | In `ingram-chest` a helmet appears below the visor between two red lights. In `boat-shield` two barrels extend in front of a small armored figure. | High for position. Perspective limits size comparisons. |
+| `setting` · Documented | `ingram-spec` assigns the patrol machine a height of 8.02 m. `series-credits` lists the gunboat and the 1983–84 broadcast. | High for fictional specification and series chronology. |
+| `armor` · Observed | The shoulder and shin plates look olive in `scopedog-arm` and purple in `berserga-shield`, where gold trim follows the shield edge. | High for the difference. Colors estimated from the illustrations. |
+| `joint` · Observed | In `scopedog-arm` the light upper arm ends at a green disc above the darker forearm plate. | High for the visible junction. The pivot axis remains uncertain. |
+| `kit` · Documented | `zeta-leg` uses magenta arrows to place pale pieces around a dark leg assembly. | High for the order shown in the kit. Full-scale construction remains fictional. |
+| `fit` · Inferred | `ingram-chest` and `boat-shield` give the occupant a place within the larger structure. `zeta-leg` makes that fit legible at part scale. | Moderate across these formats. None establishes recoil or joint speed. |
+
+## 2026-11-11 — direct primary-media correction and expansion
+
+The original four general links and inherited claim of ten references did not document ten individually inspected media artifacts. They remain below as research history, but contribute zero additional unique works to this corrected count. The earlier percentage headings are an inherited template, not measured corpus frequencies. The current count is **30 independently identified artifacts: 24 still designs/scenes and six instruction documents**. No gallery thumbnail, generated showcase graphic or photograph of the new UI is counted.
 
 ## Direct Media Audit
 
@@ -60,7 +80,7 @@ The official VOTOMS page serves complete native 440×440 transparent design PNGs
 
 | Dimension | Observed support and variation | Confidence / remaining limit |
 |---|---|---|
-| Palette | ME01/06/11 olive utility shells; ME30 white/navy police equipment; ME34 dark magenta-accented Griffon; ME37 red Brocken; ME38–43 varied kit armor. | High for color blocking and variant breadth; estimated visual colors, no historical hex palette sampled. |
+| Palette | ME01/06/11 olive utility shells; ME30 white/navy police equipment; ME34 dark magenta-accented Griffon; ME37 red Brocken; ME38–43 varied kit armor. | High for color blocking and variant breadth; estimated visual colors, no historical hex palette sampled. [ME11 color correction](#research-updates). |
 | Type | ME13 unit numeral; ME30 police markings; ME38–43 part codes, condensed headings, bilingual technical labels; NT-1 adds serif running header and script identity. | Moderate; no exact historical font identified, no mandatory stencil. |
 | Texture | ME01/06/08 segmented plates and dark joint gaps; ME30 flexible joint shrouds; ME38–43 inner-frame/outer-shell separation. | High for material distinction; illustrations are not physical engineering certification. Weathering is optional. |
 | Shape | ME01 squat armored cockpit, ME08 aquatic shell, ME30 tall police labor, ME34 rounded dark armor, ME38–43 assembled/exploded layers. | High for articulated parts and coherent assembly; not all machines must look alike or carry a weapon. |
@@ -106,3 +126,42 @@ Real-robot realism means a fiction's consistent machine, supply and operational 
 ### Application decision
 
 Retain the existing canonical identity, era, family and relationships. Replace boilerplate universal colors/weapons with the observed coherent-machine, part-code, layered-shell and servicing grammar. Proposed people-free UI: an original service dossier with one leg-drive assembly, matching highlighted parts, an optional exploded state, explicit inspection checklist and release state. Its dimensions, part specifications, font stack, transition timing and device values are invented application data, not recovered franchise specifications. No pilot portrait or franchise robot illustration is needed. Keep the task readable in reduced motion and on narrow screens. This is a contemporary fictional quotation; no claim of affiliation with the cited franchises is made.
+
+## Research History
+
+**2026-07-07 · Superseded.** See the [dated correction](#research-updates) before using the table or reference count.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | off-white, navy, charcoal, safety red, desaturated unit accents. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Type | technical sans, unit numerics, subsystem labels, faction insignia. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Texture | panel lines, internal frames, weathering, verniers, sensor glass. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Shape | plausible joints, backpack mass, weapons, vents, pistons. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Motion | articulated posing, recoil, thrust-vector shifts, deployable gear. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Spatial | hangars, launch catapults, maintenance bays, battlefield logistics. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Cultural markers | Gundam real-robot lineage, Evangelion tension, model-kit realism. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+
+## Image Descriptions
+
+1. [https://en.wikipedia.org/wiki/Gundam](https://en.wikipedia.org/wiki/Gundam) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
+2. [https://en.wikipedia.org/wiki/Kunio_Okawara](https://en.wikipedia.org/wiki/Kunio_Okawara) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
+3. [https://wiki.evageeks.org/Ikuto_Yamashita](https://wiki.evageeks.org/Ikuto_Yamashita) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
+4. [https://en.gundam.info/content/mgsd/001](https://en.gundam.info/content/mgsd/001) — Source evidence retained from the robotics expansion research corpus for Anime Mecha-Realism.
+
+## Analysis
+
+Anime Mecha-Realism is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+
+For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+
+## Connections
+
+Related to mecha-kaiju but more engineering/logistics oriented; adjacent to HMI for telemetry, but covers the whole machine worldview.
+
+## Research Updates
+
+Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). The four links provide no identifiable ten-work sample or trait numerators. The [November audit](#direct-media-audit) counts 30 works without frequency coding. Separate the fictional height from the visible scale cue and the model assembly. Correct the [November palette row](#current-claim-to-artifact-synthesis). [ME11](#berserga-wp) has purple armor with gold trim. Its individual caption remains accurate.

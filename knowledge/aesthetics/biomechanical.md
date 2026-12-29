@@ -2,7 +2,8 @@
 slug: biomechanical
 label: Biomechanical / Biopunk
 first_researched: "2026-07-07"
-last_updated: "2026-11-11"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: mixed
 image_count: 30
 evidence_level: standard
@@ -12,41 +13,48 @@ aliases: ["bio-mechanical", "biopunk", "flesh-machine"]
 
 # Biomechanical / Biopunk
 
-## Dimension Synthesis
+## Current Synthesis — 2026-12-29
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | black, bone, gunmetal, bruise-purple, toxic green, dried-blood red. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Type | narrow technical sans, sterile labels, specimen numerics. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Texture | flesh-metal fusion, tendons, tubing, ribbed exoskeletons, wet gloss. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Shape | spines, rib cages, vertebral arcs, pods, incubators, asymmetry. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Motion | twitch, pulse, respiration, servo-spasm, tendon-like extension. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Spatial | labs, vats, operating rooms, biotech corridors, body assembly. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Cultural markers | H. R. Giger, Alien, Ghost in the Shell, body horror. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+Follow one rib across H. R. Giger’s [Museum Bar](#museum-bar). Small repeating segments make an arch over the windows. A similar rhythm runs up the chairs. The room reads as a rib cage because the apparent anatomy shapes the enclosure at two scales. In Guy Aitchison’s [gearhead tattoo](#gearhead-tattoo), the effect runs in reverse. A toothed wheel appears to grow a tendon that follows the forearm.
 
-## Image Descriptions
+Aitchison’s [oil panel](#oil-panel) keeps the hollow chambers and replaces the legible wheels with yellow recesses. The mechanical reading is weaker there. The [30-work sample](#direct-media-audit) covers these two artists and leans heavily on tattoo progress views. It supports the biomechanical branch of the catalog label. The visual range of biopunk beyond that branch remains open. The bar opened in 2003, a date for one work. The sources here leave the date of naming unsettled.
 
-1. [https://en.wikipedia.org/wiki/H._R._Giger](https://en.wikipedia.org/wiki/H._R._Giger) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
-2. [https://www.hrgigermuseum.com](https://www.hrgigermuseum.com) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
-3. [https://vfxvoice.com/ghost-in-the-shell-anime-revival-features-new-look-in-3d-cg/](https://vfxvoice.com/ghost-in-the-shell-anime-revival-features-new-look-in-3d-cg/) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
-4. [https://www.theguardian.com/technology/2014/may/13/hr-giger-died-artist-game-design-biomechanical-surrealist](https://www.theguardian.com/technology/2014/may/13/hr-giger-died-artist-game-design-biomechanical-surrealist) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
+## Work and Claim Record (v1)
 
-## Analysis
+Reopened the complete images at the dimensions below and checked the publishers’ text on 2026-12-29. Uppercase codes trace each view to the November study. Additional angles and later sessions stay with their original projects.
 
-Biomechanical / Biopunk is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+### Museum Bar
 
-For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+- **Work ID:** `bi39`. BI39, H. R. Giger, Museum HR Giger Bar, Gruyères.
+- **Inspected view:** `bar-033` · Still. [Window wall, chairs and ceiling](https://www.hrgiger.com/images/gigerbar_gruyeres_033.jpg), 900×354.
+- **Inspected view:** `bar-credit` · Source text. [Opening, design and photography credits](https://www.hrgiger.com/barmuseum.htm).
+- **Handling:** Photograph © Andy Davies/Museum HR Giger. Link only. The page invites publication inquiries. Display, cropping and reuse rights remain unverified.
 
-## Connections
+### Gearhead tattoo
 
-Adjacent to organic-digital but darker/anatomical/invasive; adjacent to cyberpunk through cyborg bodies but foregrounds flesh-machine fusion.
+- **Work ID:** `bi46`. BI46, Guy Aitchison, Nick’s gearhead project.
+- **Inspected view:** `gearhead-arm` · Still. [Forearm detail](https://images.tattoonow.com/tenants/guy-aitchison/images/2026/06/bd2e9675-975c-4f67-af59-a4b39381b00e.jpg), 1080×1920.
+- **Inspected view:** `gearhead-caption` · Source text. [Artist’s session caption](https://guyaitchison.com/gallery/tattoos/keyword/biomechanical~634378a2-c6dd-480b-8ff1-d4c2825d5912/great-first-session-on-nicks-gearhead-mech~fe81b80e-8f4e-4f16-bb1e-3cfb2992e866).
+- **Handling:** Link only. Photographer credit and permission to reproduce the tattoo or body photograph unverified.
 
-## Research Updates
+### Oil panel
 
-Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+- **Work ID:** `bi31`. BI31, Guy Aitchison, third panel in the artist’s post.
+- **Inspected view:** `panel-yellow` · Still. [Circular composition](https://images.tattoonow.com/tenants/guy-aitchison/images/2026/05/ea9929e0-6fff-4877-9b3d-e9983e2e3b98.jpg), 1080×1080.
+- **Inspected view:** `panel-caption` · Source text. [Artist’s medium note](https://guyaitchison.com/gallery/art/keyword/biomechanical~634378a2-c6dd-480b-8ff1-d4c2825d5912/i-think-its-a-wrap-with-this-third-one-it-took-way-longer~ade3519b-f958-4d4c-ba8e-82982da10584).
+- **Handling:** Link only. Reproduction credit and permission for artwork or photograph unverified.
 
+### Claims
 
-### 2026-11-11 — primary-media audit and application correction
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `room` · Documented | `bar-credit` dates the opening to 2003 and credits Giger with modeling the room surfaces, fittings and furniture. | High for attribution. The account leaves the structural loads unknown. |
+| `practice` · Documented | `gearhead-caption` identifies a first session. `panel-caption` specifies oil on panel. | High for the artist’s account. The tattoo’s healed appearance remains open. |
+| `repeat` · Observed | In `bar-033` pale segments outline dark ceiling bays. Smaller horizontal ridges climb the chair backs. | High for the repeated contours. Appearance alone cannot establish bone as a material. |
+| `continuity` · Observed | In `gearhead-arm` a narrow curve leaves the upper wheel’s hub and follows a smaller wheel below. In `panel-yellow` hooked edges turn into openings around yellow pools. | High for visible paths. Neither view shows movement. |
+| `boundary` · Inferred | The arch in `bar-033` and the linkage in `gearhead-arm` give construction an anatomical contour. In `panel-yellow` the openings could also read as purely organic. | Moderate across the room and tattoo. Low for identifying a mechanism in the painting alone. |
+
+## 2026-11-11 — primary-media audit and application correction
 
 The original inherited ten-reference count was not supported by ten individually described media artifacts in this profile. The old links remain as history, but are not added to the corrected count. The earlier percentage headings are a template rather than measured frequencies. The current count is **30 unique still-led works**, inspected through primary artist/museum resources: sculptural objects, one architectural project, paintings, a full tattoo concept and individually identified tattoo projects. References are linked analysis, never a license to reproduce artwork or photographs of bodies in the showcase.
 
@@ -108,3 +116,42 @@ The existing combined catalog label is retained for compatibility. This run grou
 ### Application decision
 
 Keep the canonical slug, label, era, aliases, family and relationships. Replace mandatory black palette/lab/body imagery with the stronger observed boundary: organic and manufactured structures share an enclosure, with ribbed continuity, recessed cavities and differentiated materials. Proposed UI mode is contemporary fictional quotation. An original signal instrument can use molded irregular housing, tendon-like control geometry and a membrane trace; pathway/gain/cycle controls change real demonstration state. Values, signal curves, specimen labels, font stack and 3.6-second cycle are invented application choices, not medical measurements or historical timing. No photograph of a person, tattooed body, copied Giger figure, Alien creature or franchise symbol is needed. Research photographs remain private analytical references.
+
+## Research History
+
+**2026-07-07 · Superseded.** See the [dated correction](#research-updates) before using the table or reference count.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | black, bone, gunmetal, bruise-purple, toxic green, dried-blood red. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Type | narrow technical sans, sterile labels, specimen numerics. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Texture | flesh-metal fusion, tendons, tubing, ribbed exoskeletons, wet gloss. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Shape | spines, rib cages, vertebral arcs, pods, incubators, asymmetry. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Motion | twitch, pulse, respiration, servo-spasm, tendon-like extension. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Spatial | labs, vats, operating rooms, biotech corridors, body assembly. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Cultural markers | H. R. Giger, Alien, Ghost in the Shell, body horror. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+
+## Image Descriptions
+
+1. [https://en.wikipedia.org/wiki/H._R._Giger](https://en.wikipedia.org/wiki/H._R._Giger) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
+2. [https://www.hrgigermuseum.com](https://www.hrgigermuseum.com) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
+3. [https://vfxvoice.com/ghost-in-the-shell-anime-revival-features-new-look-in-3d-cg/](https://vfxvoice.com/ghost-in-the-shell-anime-revival-features-new-look-in-3d-cg/) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
+4. [https://www.theguardian.com/technology/2014/may/13/hr-giger-died-artist-game-design-biomechanical-surrealist](https://www.theguardian.com/technology/2014/may/13/hr-giger-died-artist-game-design-biomechanical-surrealist) — Source evidence retained from the robotics expansion research corpus for Biomechanical / Biopunk.
+
+## Analysis
+
+Biomechanical / Biopunk is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+
+For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+
+## Connections
+
+Adjacent to organic-digital but darker/anatomical/invasive; adjacent to cyberpunk through cyborg bodies but foregrounds flesh-machine fusion.
+
+## Research Updates
+
+Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). Four context links provide neither an identified ten-work denominator nor trait counts. The [November study](#direct-media-audit) counts 30 works without frequency coding. Limit the comparison to the biomechanical strand. Its stills leave the proposed pulse and twitch unverified.
