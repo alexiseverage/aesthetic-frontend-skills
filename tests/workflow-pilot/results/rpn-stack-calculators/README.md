@@ -26,4 +26,4 @@ Start both exports from [the reviewed release](https://github.com/alexiseverage/
 
 On 2026-12-29, each project received its linked brief on stdin via `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -` (CLI 0.166.0, gpt-6.3-astra, effort none). Each log showed only the installed Apply skill and RPN entry being read. All installed trees still matched their exports and all four Git working trees stayed clean. Saved replies normalize the final newline.
 
-No package change to roll back. Revert the #359 evidence commit to withdraw this record. Keep the independent research citation migration intact.
+No package change to roll back. Record a later decision here to supersede this one. Keep the independent research citation migration intact.

@@ -90,4 +90,4 @@ installed data and a local reader applying all selected conditions together.
 | Clear all conditions | All 498 eligible canonical entries returned, including untagged Bauhaus. |
 
 Discard the temporary candidate. This review ships no assignment, generated
-file or entry change. To withdraw the review, revert its documentation commit.
+file or entry change. Mark a later decision here if it supersedes this review.
