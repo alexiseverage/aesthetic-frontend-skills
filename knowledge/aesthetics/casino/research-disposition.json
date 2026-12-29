@@ -1,5 +1,5 @@
 {
-  "disposition": "research",
-  "rationale": "Neon Museum records support themed signage and sense of venue, while ChipGuide references support chips as discrete objects. The 20-reference Markdown mixes these with discovery references and gives little work-level support for mandatory reward-oriented motion.",
-  "remaining_work": "Identify and deduplicate complete signs, table layouts and chip examples from their source records. Narrow the guidance to observed spatial and material traits and treat animation as a design choice unless timed source evidence is found."
+  "disposition": "documented-limitation",
+  "rationale": "The 2026-12-29 audit replaces the untraceable 20-reference count with 12 exterior signs, 13 table layouts and 9 chip or plaque studies. A venue name above a meal offer, an empty blackjack table and a named rectangular plaque each preserve different information at rest. The three venue recordings do not establish a reward response.",
+  "remaining_work": "Can unfamiliar viewers distinguish a casino from hospitality or home play with the name hidden? Reopen with matched quiet and active views, independent operator-issued sets and a blinded comparison. Require continuous independent recordings before inferring reward timing. Review the installed motion requirement separately."
 }
