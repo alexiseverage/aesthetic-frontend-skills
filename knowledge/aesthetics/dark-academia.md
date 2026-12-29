@@ -2,7 +2,8 @@
 slug: dark-academia
 label: Dark Academia
 first_researched: "2026-07-15"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
 image_count: 13
 evidence_level: standard
@@ -12,54 +13,51 @@ aliases: ["academic gothic", "scholastic gothic"]
 
 # Dark Academia
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis — 2026-12-29
 
+Dark Academia makes a ritual of keeping and sharing what you read. Look at [the Beinecke commonplace book](#poetry-commonplace-book). Handwriting turns sideways to fit another passage beneath the lines on the right. [Robbert-Jan Adriaansen](#online-curation) describes a later pairing on Tumblr around 2014, where readers posted photographs of old books alongside recommendations. The seventeenth-century manuscript shows how a compiler fitted poems together. The later posts invite other readers to build a list of their own.
 
-> Origin: A literary internet aesthetic and subculture that emerged on Tumblr in the mid-2010s and centers idealized higher education, literature, writing, classic art, and old institutional space. This pass is grounded in text sources only, so the frontend translation below should be treated as conservative synthesis rather than a fully corpus-backed survey of the aesthetic's image culture.
+[Elisa Theresa’s photograph](#dark-academia-ästhetik) looks up past pinnacles into blue sky. It carries the name without a book in sight. Of the [13 works on Commons](#direct-media-audit), only this one explicitly illustrates Dark Academia by name. The others help explain the appeal of old rooms, books and notes. They cannot tell us how different communities picture themselves.
 
-## Source / Evidence Links
+## Work and Claim Record (v1)
 
-- https://en.wikipedia.org/wiki/Dark_academia
-- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+Reopened both Commons originals, their file records and the article on 2026-12-29. The IDs follow the [November records](#image-descriptions). The article supplies context only.
 
-## Earlier Dimension Synthesis (2026-07-15)
+### Poetry commonplace book
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
-|---|---|---|---|
-| Palette | sepia, oxblood, espresso, charcoal, parchment, forest green, navy, and candlelit gold | warm grays, tweed browns, bronze, burgundy, and stormy neutral tones | candy brights, glossy chrome, or airy pastel optimism as the main signal |
-| Type | bookish serifs, archival labels, classic editorial hierarchy, and restrained handwritten marginalia | small-caps headings, annotation styles, and academic footnote cues | novelty gothic blackletter everywhere or ultra-neutral product sans systems |
-| Texture | paper, leather, tweed, worn wood, library stacks, stone, ink, and subdued patina | brass hardware, notebook edges, and museum-card tactility | glossy plastic, overtly futuristic materials, or random grunge with no scholastic context |
-| Shape | arches, columns, book spines, desk lamps, manuscript blocks, and disciplined old-institution geometry | portrait frames, note cards, and cabinet or shelf references | playful blobs, high-tech capsules, or aggressively casual retail shapes |
-| Motion | page turn, candlelit fade, slow drawer reveal, and restrained study-room rhythm | dust-light drift, underline traces, and quiet annotation transitions | kinetic spectacle, gamified bounce, or horror-jump theatrics |
-| Spatial | libraries, studies, reading rooms, lecture halls, dorm-like intimacy, and editorial layering with controlled melancholy | gallery walls, notebook spreads, and archive-table layouts | open bright lifestyle minimalism with no institutional or literary gravity |
-| Cultural markers | classics, poetry, writing, elite-school fantasy, Collegiate Gothic and classical architecture, libraries, and study rituals | blazers, pleats, turtlenecks, fountain pens, candles, and museum-like stillness | generic “vintage” styling with no educational or literary frame |
+- **Work ID:** `commons-11825444`. Anonymous, mid-seventeenth century. James Marshall and Marie-Louise Osborn Collection, Beinecke Rare Book and Manuscript Library, Yale University, Osborn b205.
+- **Inspected view:** `poems-open` · Still. [Facing pages 2v–3r](https://upload.wikimedia.org/wikipedia/commons/5/50/Commonplace_book_mid_17th_century.jpg), 1024×896.
+- **Inspected view:** `poems-caption` · Source text. [File summary and upload description](https://commons.wikimedia.org/wiki/File:Commonplace_book_mid_17th_century.jpg).
+- **Handling:** Beinecke Flickr Laboratory photograph, CC BY 2.0 per Commons. Link only here.
 
-## Earlier Image Descriptions (2026-07-15)
+### Dark Academia Ästhetik
 
-No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+- **Work ID:** `commons-94264929`. Elisa Theresa, 30 December 2019.
+- **Inspected view:** `pinnacles` · Still. [Full exterior photograph](https://upload.wikimedia.org/wikipedia/commons/c/c8/Dark_Academia_%C3%84sthetik_30_Dez._2019.jpg), 4032×3024.
+- **Inspected view:** `upload` · Source text. [German description, file history and camera date](https://commons.wikimedia.org/wiki/File:Dark_Academia_%C3%84sthetik_30_Dez._2019.jpg).
+- **Handling:** Elisa Theresa photograph, CC BY-SA 4.0 per Commons. Link only here.
 
-1. [https://en.wikipedia.org/wiki/Dark_academia] — identifies Dark Academia as a literary internet aesthetic focused on higher education, arts, literature, writing, traditional educational clothing, interior design, classic literature, and classical Greek and Collegiate Gothic architecture.
-2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for keeping atmosphere-building motion subtle and optional.
+### Online curation
 
-## Earlier Analysis (2026-07-15)
+- **Work ID:** `adriaansen-2022`. Robbert-Jan Adriaansen, International Public History 5(2), 2022.
+- **Inspected view:** `tumblr-history` · Source text. [Dark Academia, section 2](https://www.degruyterbrill.com/de/document/doi/10.1515/iph-2022-2047/html), opening paragraphs and Figure 1 caption.
+- **Handling:** Cite the article. No figure reused.
 
-Wikipedia's summary grounds Dark Academia as a specific internet-era cultural package rather than a generic dark vintage look. The page explicitly ties the aesthetic to higher education, literature, the arts, writing, traditional educational clothing, and classical or Collegiate Gothic architecture. Those claims support a frontend translation built around libraries, manuscripts, archival paper, candlelit interiors, and old-school study rituals rather than around random black-and-brown moodiness.
+### Claims
 
-For interface work, the style works best on reading, journaling, editorial, education, cultural-programming, and membership experiences where scholarship, introspection, or institutional romance are relevant. The design should keep a strong editorial core and use the aesthetic in framing, materials, and atmosphere: margin notes, folio cards, shelf-like modules, museum-label typography, and old-library palette control. If the product has no literary or institutional story, Dark Academia can become costume quickly.
-
-This limited-evidence pass should also preserve a cultural caution: the source describes an idealized vision of higher education, which means implementations should avoid presenting exclusionary elite institutions as universally accessible or politically neutral. The aesthetic often carries class, Eurocentric, and gatekeeping critiques. Decorative motion should remain slow and optional so mood never obscures readability.
-
-## Connections
-
-- `cottagecore` — adjacent through internet-era nostalgia and slower pace, but Cottagecore is pastoral and domestic where Dark Academia is scholastic, institutional, and melancholic.
-- `gothic-revival` — can overlap architecturally through pointed arches and old-institution settings, but Dark Academia is a contemporary internet subculture organized around study rituals and literary identity, not a historical building movement.
-- `maximalism` — may overlap through layered objects and abundance, but Dark Academia's accumulation is archive-like and restrained rather than exuberantly saturated.
-
-## Research Updates
-
-- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so future work should broaden the evidence with image references before treating narrower fashion or campus sub-variants as fully canonical.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `space` · Observed | In `poems-open` two tall blocks face across a stitched fold. On the right, shorter lines turn across the lower corner. | High for layout. Writing sequence and individual hands remain uncertain. |
+| `collection` · Documented | The description in `poems-caption` identifies poems by multiple authors in several hands. | High for catalogue attribution. No individual passage transcribed. |
+| `exterior` · Observed | The stone points in `pinnacles` rise diagonally across blue sky. Orange light catches parts of the facade. | High for placement and visible contrast. The image supplies no type or annotation evidence. |
+| `label` · Documented | In `upload` the German caption calls this an example of the aesthetic. The 2019 photograph reached Commons in September 2020. | High for both dates. When the photographer first used the name remains open. |
+| `circulation` · Documented | Adriaansen places book lists alongside photographs on Tumblr around 2014 and describes wider TikTok uptake in 2020 in `tumblr-history`. | Moderate for chronology. The plotted Tumblr series starts in 2019 and cannot date the first use. |
+| `ritual` · Inferred | Reading `poems-open` alongside `tumblr-history` suggests that arranging excerpts and recommendations can evoke study even without the architecture in `pinnacles`. | Moderate for a literary interpretation. Direct influence from this particular book is unknown. |
+| `journal` · Proposed | Give each excerpt a dated reader’s note in the margin, borrowing the spare space in `poems-open`. Keep the note upright and move it directly below its passage on narrow screens. | Check that a reader can still pair each note and passage at enlarged type. |
 
 ## 2026-11-12 Direct-Media Correction
+
+See the [December correction](#research-updates) for the scope of the exterior photograph and the stray game reference.
 
 Scope: Scholastic/material vocabulary plus one explicitly named contemporary example; not a representative community-image census.
 
@@ -122,6 +120,59 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 - [University of Lodz repository study](https://dspace.uni.lodz.pl/handle/11089/57503?locale-attribute=en&show=full).
 - [Strathclyde research record: nostalgia](https://pureportal.strath.ac.uk/en/publications/nostalgia-in-dark-academia/).
 
+## Research History
+
+The November preface and July 2026 packet follow. See the [correction](#research-updates) before using the bands or interpreting the exterior as evidence of book design.
+
+> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+
+
+> Origin: A literary internet aesthetic and subculture that emerged on Tumblr in the mid-2010s and centers idealized higher education, literature, writing, classic art, and old institutional space. This pass is grounded in text sources only, so the frontend translation below should be treated as conservative synthesis rather than a fully corpus-backed survey of the aesthetic's image culture.
+
+## Source / Evidence Links
+
+- https://en.wikipedia.org/wiki/Dark_academia
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+
+## Earlier Dimension Synthesis (2026-07-15)
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant / Avoid |
+|---|---|---|---|
+| Palette | sepia, oxblood, espresso, charcoal, parchment, forest green, navy, and candlelit gold | warm grays, tweed browns, bronze, burgundy, and stormy neutral tones | candy brights, glossy chrome, or airy pastel optimism as the main signal |
+| Type | bookish serifs, archival labels, classic editorial hierarchy, and restrained handwritten marginalia | small-caps headings, annotation styles, and academic footnote cues | novelty gothic blackletter everywhere or ultra-neutral product sans systems |
+| Texture | paper, leather, tweed, worn wood, library stacks, stone, ink, and subdued patina | brass hardware, notebook edges, and museum-card tactility | glossy plastic, overtly futuristic materials, or random grunge with no scholastic context |
+| Shape | arches, columns, book spines, desk lamps, manuscript blocks, and disciplined old-institution geometry | portrait frames, note cards, and cabinet or shelf references | playful blobs, high-tech capsules, or aggressively casual retail shapes |
+| Motion | page turn, candlelit fade, slow drawer reveal, and restrained study-room rhythm | dust-light drift, underline traces, and quiet annotation transitions | kinetic spectacle, gamified bounce, or horror-jump theatrics |
+| Spatial | libraries, studies, reading rooms, lecture halls, dorm-like intimacy, and editorial layering with controlled melancholy | gallery walls, notebook spreads, and archive-table layouts | open bright lifestyle minimalism with no institutional or literary gravity |
+| Cultural markers | classics, poetry, writing, elite-school fantasy, Collegiate Gothic and classical architecture, libraries, and study rituals | blazers, pleats, turtlenecks, fountain pens, candles, and museum-like stillness | generic “vintage” styling with no educational or literary frame |
+
+## Earlier Image Descriptions (2026-07-15)
+
+No dedicated image corpus was collected during this pass. The profile is grounded in direct text references instead:
+
+1. [https://en.wikipedia.org/wiki/Dark_academia] — identifies Dark Academia as a literary internet aesthetic focused on higher education, arts, literature, writing, traditional educational clothing, interior design, classic literature, and classical Greek and Collegiate Gothic architecture.
+2. [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion] — implementation baseline for keeping atmosphere-building motion subtle and optional.
+
+## Earlier Analysis (2026-07-15)
+
+Wikipedia's summary grounds Dark Academia as a specific internet-era cultural package rather than a generic dark vintage look. The page explicitly ties the aesthetic to higher education, literature, the arts, writing, traditional educational clothing, and classical or Collegiate Gothic architecture. Those claims support a frontend translation built around libraries, manuscripts, archival paper, candlelit interiors, and old-school study rituals rather than around random black-and-brown moodiness.
+
+For interface work, the style works best on reading, journaling, editorial, education, cultural-programming, and membership experiences where scholarship, introspection, or institutional romance are relevant. The design should keep a strong editorial core and use the aesthetic in framing, materials, and atmosphere: margin notes, folio cards, shelf-like modules, museum-label typography, and old-library palette control. If the product has no literary or institutional story, Dark Academia can become costume quickly.
+
+This limited-evidence pass should also preserve a cultural caution: the source describes an idealized vision of higher education, which means implementations should avoid presenting exclusionary elite institutions as universally accessible or politically neutral. The aesthetic often carries class, Eurocentric, and gatekeeping critiques. Decorative motion should remain slow and optional so mood never obscures readability.
+
+## Connections
+
+- `cottagecore` — adjacent through internet-era nostalgia and slower pace, but Cottagecore is pastoral and domestic where Dark Academia is scholastic, institutional, and melancholic.
+- `gothic-revival` — can overlap architecturally through pointed arches and old-institution settings, but Dark Academia is a contemporary internet subculture organized around study rituals and literary identity, not a historical building movement.
+- `maximalism` — may overlap through layered objects and abundance, but Dark Academia's accumulation is archive-like and restrained rather than exuberantly saturated.
+
+### Earlier Research Updates
+
+- 2026-07-15 — Initial limited research profile created from text sources only. No dedicated image corpus was collected, so future work should broaden the evidence with image references before treating narrower fashion or campus sub-variants as fully canonical.
+
 ## Research Updates
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
+
+- 2026-12-29: Withdraw the [July percentages](#earlier-dimension-synthesis-2026-07-15). The [text-only packet](#earlier-image-descriptions-2026-07-15) has no inspected sample or trait counts. The [November study](#direct-media-audit) supplies 13 works, short of 30, without measuring those rates. Remove `commons-94264929` as support for type, bindings and notes in the [November table](#dimension-synthesis). The [exterior](#dark-academia-ästhetik) shows stone and sky. Use [Osborn b205](#poetry-commonplace-book) for the page layout. The November reference to a game production has no identified work in this study.
