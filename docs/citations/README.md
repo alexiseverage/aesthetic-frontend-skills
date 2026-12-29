@@ -21,6 +21,8 @@ The original verifier accepted a new checkout-only link in the installed index a
 
 ## Release checks
 
+Install the [validation dependencies](../../requirements.txt) with `python3 -m pip install -r requirements.txt`. The validators use `markdown-it-py` to read CommonMark links and tables. Each link a reader can follow counts once, even when several links share a reference definition. Code examples, image sources and unused definitions contribute no citations. Paths in images and reference definitions still have to stay within the installation.
+
 `make check` validates repository links, checks Markdown links within each distributed skill and verifies pinned public file links. It also runs the standalone installation tests. In a shallow checkout, fetch the cited revisions once. The verifier uses the committed files even if local research has changed.
 
 ```sh
