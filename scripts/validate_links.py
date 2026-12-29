@@ -13,6 +13,20 @@ LINK_RE = re.compile(r"(!?)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 SKIP_DIRS = {".git", ".pytest_cache", "__pycache__", ".ruff_cache", ".worktrees"}
 
 
+def markdown_anchors(text: str) -> set[str]:
+    """GitHub section IDs for the plain ATX headings used in the research profiles."""
+    anchors = set()
+    for heading in re.findall(r"^#{1,6}[ \t]+(.+)$", text, re.MULTILINE):
+        base = re.sub(r"[^\w -]", "", heading.strip().lower()).replace(" ", "-")
+        anchor = base
+        number = 0
+        while anchor in anchors:
+            number += 1
+            anchor = f"{base}-{number}"
+        anchors.add(anchor)
+    return anchors
+
+
 def markdown_paths(root: Path) -> list[Path]:
     if root.is_file():
         return [root]
