@@ -1,0 +1,17 @@
+**A. Logic Waveform Viewers** — `logic-waveform-viewers`
+Stack square-edged signal traces on a shared time ruler. Stepping moves one vertical cursor across both fixed traces, updating the timestamp and both state readouts together. The technician can see whether the sensor was high at the latch’s falling edge. Analog-Era Test Instruments emphasize measurement magnitude and would miss the simultaneous digital states.
+
+**B. Three-Way Merge Editors** — `three-way-merge-editors`
+Align the original clause, both proposals and the assembled result using consistent source labels and colored change bands. Accepting a proposal updates the document and unresolved count together while preserving both alternatives for inspection. A two-way diff would omit the common ancestor that explains the conflict.
+
+**C. 1970s Recipe Card Libraries** — `1970s-recipe-card-libraries`
+Use cream printed cards with category tabs, prominent serial numbers and a photographic front. Tapping reveals the recipe reverse while preserving the card’s identity. Returning restores the exact numbered position under Desserts. Generic skeuomorphism could reproduce the paper and flipping effect while losing the filing system.
+
+**D. Character-Cell Spreadsheets** — `character-cell-spreadsheets`
+Use a monospaced grid with lettered columns, numbered rows and an inverse-highlighted cell. Selecting C8 reveals its stored formula in a separate entry line while the grid retains the calculated amount. Editing ticket count recalculates dependent takings. A quick-order grid supports editable quantities but lacks address-based formula inspection.
+
+**E. B2B Quick-Order Grid** — `b2b-quick-order-grid`
+Keep each SKU, quantity and pack rule together in a compact row. Outline the invalid quantity, retain its entered value and explain the permitted pack multiple beside it. Correction updates that line while other valid lines remain ready to buy. A Convenience-Store Back-Office Grid centers on reconciling inventory discrepancies instead of assembling a purchase.
+
+**F. CPU Flame Graphs** — `cpu-flame-graphs`
+Stack labeled rectangles above their calling functions. Width represents inclusive sample count, so the wider of shadows and water dominates rendering observations. Tap either frame to expand its subtree and inspect narrower calls. A chronological flame chart would imply an execution sequence that the aggregated samples no longer preserve.

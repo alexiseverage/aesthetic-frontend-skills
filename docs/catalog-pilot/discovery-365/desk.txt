@@ -1,0 +1,10 @@
+Which design direction would you choose for each of these independent desktop projects? I don’t know the style names. Give one best fit (label and slug, or no fit) and explain the decisive relationship, including what happens when I act and how it differs from a plausible alternative. Up to 75 words per case.
+
+A. At our print shop I arrow around a dense budget on an old text display. I see $96 for wrapping. When I land there I need to see how that amount comes from the roll count and price. A correction to the price should immediately reach the total.
+B. A bench technician wants to move a hairline to a clock tick and read what the data and ready wires were doing at that instant.
+C. Our video exporter keeps bogging down. I have snapshots of which routines called which. Let me spot which of two paths under export accounts for more of those snapshots and open it up to find the costly step. I have no timestamps.
+D. Two translators independently rewrote the same subtitle from a shared starting script. I need to pick the better line, see what will actually ship and still know how many disagreements need attention.
+E. Help me file a set of boxed supper suggestions by course and number. I want to pick by the plated photo, turn it over to cook and put it back in the right slot.
+F. For a school paper I want an early bitmap workstation feel. Drag the picture box to a column guide on the page and check the clean laser proof.
+
+Use only this project's .agents/skills/aesthetic-literacy. Read SKILL.md, consult references/aesthetic-index.md and check the relevant local entries before answering. No other sources, global skills, project edits or network. Prefix shell commands with rtk.
