@@ -1,11 +1,10 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
-const { chromium } = require('@playwright/test');
+const runMatrix = require('../run-matrix.cjs');
 const checkLayout = require('../check-layout.cjs');
 
-async function inspect(page, width, enlarged, fallback, reducedMotion) {
-  if (fallback) await page.route('**/*.svg', route => route.abort());
+async function inspect(page, { width, enlarged, fallback, reducedMotion }) {
   await page.goto(pathToFileURL(path.join(__dirname, 'proof.html')).href);
   if (enlarged) await page.addStyleTag({ content: 'html { font-size: 200% }' });
   const read = page.getByRole('button', { name: 'Read together by the window' });
@@ -13,6 +12,7 @@ async function inspect(page, width, enlarged, fallback, reducedMotion) {
   const reply = page.getByRole('status');
   async function selected(button, text) {
     assert.equal(await page.getByRole('button', { pressed: true }).count(), 1);
+    assert.equal(await page.locator('button[aria-pressed="false"]').count(), 1);
     assert.equal(await button.getAttribute('aria-pressed'), 'true');
     assert.equal(await reply.innerText(), text);
     assert(await reply.evaluate(el => el.getBoundingClientRect().bottom <= innerHeight));
@@ -116,27 +116,18 @@ async function inspect(page, width, enlarged, fallback, reducedMotion) {
     await keep.click();
     assert.equal(await reply.innerText(), 'Pip · Couldn’t save page 42. Try again.');
     assert.equal(await page.getByRole('button', { pressed: true }).count(), 0);
+    assert.equal(await page.locator('button[aria-pressed="false"]').count(), 2);
     await checkRest();
   }
 }
 
-(async () => {
-  const browser = await chromium.launch({ chromiumSandbox: true });
-  try {
-    for (const width of [1080, 320]) {
-      for (const enlarged of [false, true]) {
-        for (const fallback of [false, true]) {
-          for (const reducedMotion of ['no-preference', 'reduce']) {
-            const page = await browser.newPage({ viewport: { width, height: 800 }, reducedMotion });
-            page.setDefaultTimeout(3000);
-            await inspect(page, width, enlarged, fallback, reducedMotion);
-            await page.close();
-            console.log('OK', width, enlarged, fallback, reducedMotion);
-          }
-        }
-      }
-    }
-  } finally {
-    await browser.close();
-  }
-})().catch(error => { console.error(error); process.exitCode = 1; });
+runMatrix({
+  artwork: '**/*.svg',
+  modes: [
+    { enlarged: false, reducedMotion: 'no-preference' },
+    { enlarged: false, reducedMotion: 'reduce' },
+    { enlarged: true, reducedMotion: 'no-preference' },
+    { enlarged: true, reducedMotion: 'reduce' },
+  ],
+  inspect,
+}).catch(error => { console.error(error); process.exitCode = 1; });

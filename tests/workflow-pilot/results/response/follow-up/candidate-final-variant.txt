@@ -1,0 +1,11 @@
+## Midnight Driving Club — developer handoff
+
+**Lookup** — Outrun → Synthwave / Retrowave (`synthwave`), named racing and night-driving variant. Use nostalgic quotation for an interactive web poster.
+
+**Visual tokens** — Midnight background `#09051D`, panel `#17102F`, cyan grid `#30EDFF`, magenta accents `#FF3898`, white text `#FFFFFF`. Set the uppercase club title in italic Impact, sans-serif, 48px/1, 700, 0.04em tracking. Use sentence-case Arial, sans-serif, 16px/1.5, 600 for controls. Square corners, 8px spacing grid.
+
+**Composition** — Converge luminous road lines toward a distant striped sunset. Frame a chrome sports-car silhouette beneath the title. Keep foreground controls stationary. Avoid cyberpunk grime and ironic collage.
+
+**Departure selection** — Stack native radio options “Pier at 11” and “Station at midnight” in full-width, 48px-minimum rows. Extend a cyan road stripe into the selected row, reinforced by a filled radio and bold label.
+
+**Accessibility** — Support Tab, arrow keys and Space. Give focus a distinct 3px white outline. Keep labels glow-free. Disable optional 1200ms linear road drift under `prefers-reduced-motion`, preserving perspective and selection.

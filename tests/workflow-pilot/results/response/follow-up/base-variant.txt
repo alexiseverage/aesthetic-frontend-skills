@@ -1,0 +1,20 @@
+## Midnight Driving Club — Developer handoff
+
+**Lookup**
+Outrun → Synthwave / Retrowave (`synthwave`), named variant emphasizing racing, converging grid roads and a stable foreground. Use **nostalgic quotation** for the interactive poster.
+
+**Composition and tokens**
+Set a midnight-purple sky `#100823` behind a striped orange sun `#FF854D`. Converge magenta `#FF37AC` road lines toward the horizon. Anchor a chrome sports-car silhouette above the departure controls. Keep atmospheric glow behind content. Avoid cyberpunk grime and vaporwave collage.
+
+Set the uppercase title in italic Orbitron, sans-serif, 800, 36/40px, 0.04em tracking. Use white Inter, sans-serif, 600, 16/24px for labels.
+
+**Departure selection**
+Stack two native radio options on solid `#180F30` panels with square corners, 48px minimum height, 12px gaps and 16px gutters.
+
+- Pier at 11
+- Station at midnight
+
+Mark selection with twin cyan `#42F5FF` lane lines, a checked radio and “Selected” text.
+
+**Accessibility flags**
+Support Tab, arrow keys and Space. Give focus a separate 3px white outline. Verify contrast at 320px. Disable optional road drift under `prefers-reduced-motion`, preserving every selection cue.

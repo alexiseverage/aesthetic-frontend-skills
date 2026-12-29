@@ -1,0 +1,44 @@
+# Pip — Developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis. Web only. Inferred connotation mode is **Authentic**, expressing sincere domestic companionship.
+
+## Documented behavior
+
+The Companion-Bot entry requires an ongoing relationship, approachable domestic scale, tactile materials or recognizable social gestures, and honest capability boundaries.
+
+It documents a tail responding to touch, idle wagging and interruptible tricks. Movement alone cannot confirm a choice. The entry recommends immediate textual confirmation, explicit selection and interruptible browser gestures. Its suggested 400 ms duration is a design example, not a documented hardware timing.
+
+## Proposed implementation
+
+### Tokens
+
+| Role | Value |
+|---|---|
+| Background / card | `#F6F1E8` / `#FFFFFF` |
+| Text / secondary text | `#252B30` / `#526068` |
+| Selected / seam / accent | `#245C50` / `#788681` / `#E9B875` |
+| Typography | `system-ui, sans-serif`, sentence case, normal tracking |
+| Heading / buttons / status | 22/28px 600, 16/24px 600, 16/24px 400 |
+| Radii / spacing | 8, 16, 28px / 4, 8, 12, 16, 24, 32px |
+| Motion | 0ms feedback, 400ms gesture, ease-out |
+
+### Appearance and interaction
+
+Give Pip a matte cream shell, charcoal face, fabric ears and rubber feet. Place Pip beside a book on a softly shadowed desktop card.
+
+| Choice | Immediate confirmation | Optional gesture |
+|---|---|---|
+| Read together by the window | “Pip · Let’s read by the window.” | One ear turns toward the book. |
+| Keep my place until tomorrow | “Pip · Page 42 saved. Goodnight.” | Head dips toward the bookmark. |
+
+Use the actual page number and confirm only successful saves. Explain browser-local storage. On failure, show “Pip · I couldn’t save your place. Try again.”
+
+Keep both native buttons visible. Use mutually exclusive `aria-pressed` states, white text on selected green, visible focus and Enter/Space activation. Switching cancels the previous gesture immediately. Latest choice wins.
+
+Stack controls on phones and arrange side by side when space permits. Allow wrapping. Keep status in a persistent `role="status"` region. Reduced motion skips gestures. Missing artwork leaves the complete interaction intact.
+
+### Flags and drift test
+
+Reserve amber for decoration. White on amber fails AA. Dark mode remains unspecified.
+
+Hide Pip’s artwork. Does a named companion still acknowledge your decision and resume your reading ritual tomorrow? If all that remains is a generic switch decorated with pastel bean-shaped characters, blinking eyes and playful loops, the design has drifted toward **Kawaii / Cute-Tech** (`cute-tech`).

@@ -1,0 +1,45 @@
+# Pip — developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis. Web only. Inferred connotation mode is **Authentic**, with sincere, everyday companionship.
+
+## Documented direction
+
+The project catalog distinguishes Companion-Bot through a persistent relationship, domestic scale, approachable anatomy, gentle social feedback and clear boundaries. Kawaii / Cute-Tech (`cute-tech`) emphasizes pastel machines, oversized faces, tiny limbs and playful movement. Both can feel friendly. Pip’s defining quality is a recurring reading ritual.
+
+Desk-pet is a requested emphasis, with no separately documented subset.
+
+## Proposed design tokens
+
+| Role | Value |
+|---|---|
+| Background / surface | `#F5F0E7` / `#FFFFFF` |
+| Text / muted | `#252A30` / `#535D62` |
+| Primary / secondary / accent | `#315D52` / `#DCE9DF` / `#E9B875` |
+| Type | `system-ui, sans-serif`, sentence case, normal tracking |
+| Heading / body / buttons | 600 24/32px, 400 16/24px, 600 16/24px |
+| Radii / spacing | 8/16/28px, 4/8/12/16/24/32px |
+| Motion | 160/420ms, ease-out |
+| Texture | `box-shadow: 0 4px 12px #252A3014` |
+
+## Proposed interaction
+
+Place a palm-sized, cream, fabric-bodied Pip with charcoal faceplate and rubber feet beside a book on a window ledge.
+
+| Choice | Pip’s response |
+|---|---|
+| **Read together by the window** | Turns toward the book, settles upright. “Let’s read together.” |
+| **Keep my place until tomorrow** | Nods, curls beside the bookmark. “Your place is saved.” |
+
+Confirm saving only after successful browser storage. On return, offer the saved page. Explain local storage and provide a clear-bookmark action.
+
+Keep both buttons available. Latest choice wins immediately. Cancel pending transitions and suppress stale confirmations.
+
+Stack artwork above controls on phones, alongside them on laptops. Use wrapping native buttons, visible keyboard focus, `aria-pressed` and a persistent `role="status"` message. Reduced motion swaps static poses. Failed artwork leaves all controls, state and feedback intact.
+
+## Flags and drift test
+
+Reserve amber for decoration. Verify AA contrast. Dark mode remains unspecified.
+
+Avoid guilt, simulated surveillance and repetitive bouncing. Remove the artwork mentally. If Pip still acknowledges choices and remembers the reading ritual, companionship survives. If only pastel styling and charming reactions remain, it has drifted toward Cute-Tech.
+
+*Source basis: both project-local catalog entries. All implementation values and interaction details are proposals. No files edited.*

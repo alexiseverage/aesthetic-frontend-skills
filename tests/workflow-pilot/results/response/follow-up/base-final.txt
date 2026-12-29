@@ -1,0 +1,44 @@
+# Pip — Developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), desk-pet emphasis, web only.
+**Connotation:** Authentic, inferred from the everyday companionship brief. Desk-pet is a project emphasis within the parent aesthetic.
+
+## Documented foundation
+
+Companion-Bot requires a persistent relationship role, approachable domestic-scale anatomy, reassuring material or motion cues, and honest capability boundaries.
+
+Kawaii / Cute-Tech (`cute-tech`) shares soft materials, expressive faces and domestic scale. Its defining vocabulary includes pastels, oversized faces, tiny limbs and playful movement. An ongoing relationship is optional there.
+
+The following specifications are **design proposals for Pip**.
+
+## Token specification
+
+| Dimension | Proposed values |
+|---|---|
+| Palette | Background `#F5F1E8`, surface `#FFFFFF`, text/face `#263238`, muted `#50615D`, primary `#285B50`, secondary `#DCEBE4`, accent `#E8B879` |
+| Type | `system-ui, sans-serif`, sentence case, normal tracking. Heading 600 24/30px, feedback 400 16/24px, buttons 600 16/24px |
+| Texture | Matte shell, `box-shadow: 0 4px 12px #26323814` |
+| Shape | 8/16/28px radii, rounded body, inset face |
+| Motion | 160ms feedback, 400ms head tilt, ease-out |
+| Space | 4/8/12/16/24/32px, sparse |
+
+## Cultural markers and component behavior
+
+Place Pip beside an open book on a small desktop dock. Keep the named companion, evening ritual and bookmark visible. Avoid decorative bouncing, excessive mascot badges and guilt-inducing dialogue.
+
+| Your choice | Pip’s response |
+|---|---|
+| Read together by the window | Turns toward the book. “Let’s read together by the window.” |
+| Keep my place until tomorrow | Settles onto the dock. “Your place is saved on this device.” |
+
+Use one softly shadowed card, two persistent native buttons and a polite live status. Stack controls on phones, arrange alongside Pip on laptops. Show selection through text, fill and `aria-pressed`. Support Tab, Enter, Space and visible focus.
+
+Latest choice wins immediately. Cancel previous motion and pending feedback. Confirm bookmarking only after storage succeeds. Offer clear removal.
+
+## Flags and drift test
+
+Reduced motion uses static poses. Missing artwork retains Pip’s name, status and controls. Disclose local storage and fictional capabilities. Verify AA contrast, especially amber on white. Dark mode remains unspecified.
+
+**Drift test:** If either choice produces the same charming blink and tomorrow brings no meaningful continuity, Pip has drifted toward Cute-Tech.
+
+No files edited.

@@ -1,0 +1,42 @@
+# Pip — Developer handoff
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis. Web only.
+**Connotation:** Authentic — quiet, earnest evening companionship.
+
+### Documented aesthetic
+
+Companion-Bot requires a persistent relationship, domestic scale, approachable anatomy, soft materials or gentle social gestures, and honest capability boundaries.
+
+Kawaii / Cute-Tech (`cute-tech`) shares friendly faces, soft finishes and playful movements. Its defining appeal comes from the machine’s appearance. Pip’s defining appeal comes from sharing a recurring reading ritual.
+
+The following specifications and behaviors are **design proposals** for Pip.
+
+### Visual tokens
+
+| Dimension | Specification |
+|---|---|
+| Palette | Background `#F5F1E9`, surface `#FFFFFF`, text/face `#283334`, muted `#526361`, primary `#286458`, secondary `#DCEBE3`, accent `#ECA86C` |
+| Type | `system-ui, sans-serif`, sentence case, normal tracking. Heading 600 24/30px, body 400 16/24px, controls 600 16/24px |
+| Texture | Matte fabric shell, inset charcoal display, `box-shadow: 0 4px 12px #28333414` |
+| Shape | 8px seams, 16px buttons, 28px card |
+| Motion | 160ms feedback, 600ms gestures, ease-out |
+| Spacing | 4/8/12/16/24/32px, sparse composition |
+
+### Component behavior
+
+Place a palm-sized Pip beside an open book on a windowsill. Give Pip expressive eyes, soft ears and a resting dock. Open with “Shall we read?”
+
+| Choice | Pip’s response |
+|---|---|
+| Read together by the window | Turns toward the book, ears lift. “I’m here. Let’s read.” |
+| Keep my place until tomorrow | Nuzzles the bookmark, settles into the dock. “Saved page 42 for tomorrow.” |
+
+Keep both choices available. The latest selection wins immediately. Cancel unfinished gestures and stale replies. Confirm saving only after successful local storage. Explain that bookmarks stay in this browser.
+
+Stack controls on phones, arrange beside Pip on laptops. Use native buttons, visible focus, Enter/Space activation and polite live status. Preserve focus when switching. Reduced motion uses distinct static poses. Missing artwork leaves Pip’s name, response, bookmark and controls intact.
+
+### Flags and drift check
+
+Reserve amber for decoration. Dark mode remains unspecified. Avoid attention-seeking loops, guilt and implied surveillance.
+
+**Remove the artwork.** If Pip still acknowledges your choice and remembers your reading place tomorrow, the companionship survives. If only pastel colors, oversized eyes and bouncing remain memorable, the design has drifted toward Cute-Tech.

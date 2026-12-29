@@ -1,0 +1,38 @@
+# Pip — Web reading companion
+
+**Direction:** Companion-Bot / Pet-Bot (`companion-bot`), with a desk-pet emphasis. **Connotation:** Authentic, inferred from the everyday evening ritual. Desk-pet is a design emphasis, not a separate catalog entry.
+
+## Documented behavior
+
+The Companion-Bot entry describes an ongoing relationship expressed through domestic scale, approachable anatomy, tactile materials and recognizable social gestures. It documents a tail wave following a stroke and an interruptible robot trick. Neither establishes browser animation timing. Its frontend guidance calls for immediate textual confirmation, explicit selection and interruptible acknowledgment.
+
+Kawaii / Cute-Tech (`cute-tech`) shares the friendly appearance but can communicate its identity through pastel colors, oversized faces, tiny limbs and playful movement alone.
+
+## Proposed design tokens
+
+| Role | Value |
+|---|---|
+| Background / surface | `#F6F2EA` / `#FFFFFF` |
+| Text / muted / face | `#252B30` / `#53616A` / `#30363D` |
+| Selected / accent | `#265D50` / `#E8B875` |
+| Typography | `system-ui, sans-serif`, sentence case, normal tracking |
+| Heading / controls / feedback | 600 24/32px, 600 16/24px, 400 16/24px |
+| Radii / spacing | 8, 16, 24px / 4, 8, 12, 16, 24, 32px |
+| Motion | 120ms control feedback, 400ms gesture, ease-out |
+
+## Proposed component behavior
+
+Place a palm-sized Pip beside a book and window, with a matte cream shell, fabric ears and charcoal face. Use a white card, 24px padding and a subtle inset seam. Stack controls on phones. Place them beside Pip on laptops.
+
+| Choice | Immediate visible response | Optional gesture |
+|---|---|---|
+| Read together by the window | “Pip · Let’s read by the window.” | Tilt toward the book |
+| Keep my place until tomorrow | “Pip · Your place is saved. Goodnight.” | Dip one ear toward the bookmark |
+
+Use native buttons with visible focus, Enter/Space activation and mutually exclusive `aria-pressed` states. Keep both available. Cancel unfinished gestures on reversal and immediately reflect the latest choice. Announce feedback through `role="status"`.
+
+## Flags and drift test
+
+Confirm saving only after successful browser storage. Explain its device limits. Skip gestures for reduced motion. Preserve labels, selection and feedback if artwork fails. Reserve amber for decoration. Dark mode remains unspecified.
+
+**Drift test:** Remove the artwork and animation. Does Pip still acknowledge your choice and remember your reading ritual tomorrow? If only a charming mascot remains, the design has drifted toward Cute-Tech.
