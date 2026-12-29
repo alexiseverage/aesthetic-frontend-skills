@@ -30,7 +30,16 @@ Keep [Logic Waveform Viewers](../../../../skills/aesthetic-literacy/aesthetics/l
 
 My walkthrough found the same answers with either wording. The grayscale report needs inclusive widths and printed names and counts. Investigate encode first, with 310 + 240 = 550 of 1000 stacks against 400 for write. Pack lies inside encode. Neither horizontal placement nor depth gives event order. In the live panel, horizontal distance measures elapsed milliseconds. Ready and busy overlap from 5 up to 9 ms, a span of 4 ms. Pin inspection at 6 ms with both on when the 13 ms reading arrives. Keeping a pinned inspection separate from the latest reading is a proposed adaptation.
 
-Retain the installed passage absent a better reading on these tasks. The [previous trial](../cpu-flame-graphs/README.md) tested a different change to UI guidance. Keep discovery assignments fixed. The [unaided discovery comparison](../../../../docs/catalog-pilot/discovery-365/README.md) already tied on two surfaces, and a wording comparison cannot isolate a tag effect.
+**Retain the installed passage. Both readings scored 9/9.** Two fresh agents each saw one local Literacy installation and received identical prompts, with the report first. Neither was told which passage changed or which choices to make. I knew the assignments when scoring. Each correct decision below earns one point.
+
+| Brief and scoring criteria | [Released reply](released.md) | [Candidate reply](candidate.md) |
+| --- | --- | --- |
+| Report · direction, width unit, leading branch with inclusive count, limits on inferring order | 4/4 | 4/4 |
+| Status · direction, time axis, overlap, retained inspection time, retained signal values on arrival | 5/5 | 5/5 |
+
+Both distinguished encode’s 550 inclusive samples from write’s 400 self samples. Both preserved the 6 ms inspection and correctly described stepping to 9 ms. One response per installation gives no evidence of a gain here and cannot establish how people read a rendered chart.
+
+The [previous trial](../cpu-flame-graphs/README.md) tested a different change to UI guidance. Keep discovery assignments fixed. The [unaided discovery comparison](../../../../docs/catalog-pilot/discovery-365/README.md) already tied on two surfaces, and a wording comparison cannot isolate a tag effect.
 
 ## Repetition review
 
