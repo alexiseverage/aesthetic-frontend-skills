@@ -15,7 +15,7 @@ aliases: ['Art Moderne', 'Streamline', 'Style Paquebot', 'Ocean Liner Style']
 
 ## Current Synthesis — 2026-12-29
 
-On the [Silver Jubilee menu](#silver-jubilee-menu), the train’s long flank fills a blue band. The wheels still show beneath the casing. Follow a similar edge around the drawers and shelves of [Paul Frankl’s desk](#frankl-desk) or from floor to arm on [Kem Weber’s Airline Chair](#airline-chair). A long run of line turns a corner and picks out how the object fits together. Wood can do this as clearly as chrome. The V&A identifies the chair upholstery as vinyl.
+On the [Silver Jubilee menu](#silver-jubilee-menu), the train’s long flank fills a blue band. The wheels still show beneath the casing. Follow a similar edge around the drawers and shelves of [Paul Frankl’s desk](#frankl-desk) or from floor to arm on [Kem Weber’s Airline Chair](#airline-chair). Three joined pieces of wood give each side of the chair the appearance of one continuous curve. Wood can do this as clearly as chrome. The V&A identifies the chair upholstery as vinyl.
 
 The [Hollywood blender](#hollywood-blender) takes that suggestion of travel into a kitchen. Even with a tall upright jar, the two colors sweep toward the projecting front. These 1930s and early 1940s examples help separate the graphic image of speed from actual performance. The [31 stills](#direct-media-audit) include 12 V&A records and 12 Commons photographs, some taken long after construction. They cannot establish a building’s original finish or how quickly a digital control should respond.
 
@@ -41,7 +41,7 @@ Reopened four [November views](#complete-artifact-observations) and their record
 
 - **Work ID:** `vam-o58656`. November `vam-O58656`, Kem Weber, Los Angeles, designed 1934–35.
 - **Inspected view:** `airline-back` · Still. [Rear three-quarter view](https://framemark.vam.ac.uk/collections/2006AU4432/full/!1400,1400/0/default.jpg), 1400×1103, runners and back rail.
-- **Inspected view:** `airline-record` · Source text. V&A [brief description, materials and production dates](https://api.vam.ac.uk/v2/museumobject/O58656).
+- **Inspected view:** `airline-record` · Source text. V&A W.4-1991, [physical description, historical context, materials and production dates](https://api.vam.ac.uk/v2/museumobject/O58656).
 - **Handling:** V&A 2006AU4432 and catalogue. Link only.
 
 ### Hollywood blender
@@ -56,7 +56,8 @@ Reopened four [November views](#complete-artifact-observations) and their record
 | ID and basis | Claim, source and scope | Confidence and limit |
 |---|---|---|
 | `speed-in-print` · Observed | In `jubilee-front` a pale streak above the engine runs toward the nose. The spaced title and lower band sit level below it. | Clear in print. The engine’s mechanical efficiency is unknown. |
-| `turns` · Observed | Paired lines in `desk-shelves` turn around the drawer stack and two short shelves. In `airline-back` the runner turns up at the front and back toward the seat at arm height. | High for contour. Joinery and finish cannot be established from these angles. |
+| `turns` · Observed | Paired lines in `desk-shelves` turn around the drawer stack and two short shelves. In `airline-back` the outline runs along the floor, up the front and back toward the seat at arm height. | High for contour. Joinery and finish cannot be established from these angles. |
+| `chair-construction` · Documented | In `airline-record` the V&A describes a moulded plywood seat with vinyl upholstery. Mortise-and-tenon joints connect the floor support, upright and armrest on each side. | High for this chair. The record leaves open whether the side pieces were laminated. |
 | `upright` · Observed | In `blender-base` the blue and white boundary rises and dips below long vertical flutes. | High for the contrasting directions. The exact casing material is uncertain. |
 | `object-dates` · Documented | The V&A suggests 1936 with a question mark in `jubilee-record`. In `airline-record` the museum lists birch, ash and vinyl and distinguishes design in 1934–35 from probable manufacture in 1939. | Prefer the catalogue over surface guesses. Both object dates carry uncertainty. |
 | `interpretations` · Documented | In `sutton-desk`, Sutton describes blue with yellow and red details and chrome uprights. Teichman dates the patent to 1942 and sees a ship’s prow in `teichman-blender`. | Strong for these accounts. The ship comparison is an interpretation of the form. |
@@ -213,7 +214,7 @@ Cultural sensitivity assessment: Low identity-risk but historically specific. Th
 ## Research Updates
 
 - 2026-07-15: Initial limited-evidence profile created for repository review. Follow-up image research could raise `evidence_level` to `standard` by collecting 10–25 source images.
-- 2026-12-29: Withdraw the [July percentages](#dimension-synthesis). No inspected denominator or trait tallies accompanied them. November counted 31 works without coding those rates. Correct the [Airline Chair row](#complete-artifact-observations) for `vam-O58656` using the [museum record](#airline-chair). Replace leather with vinyl and leave lamination open. Read the same list’s cream and rust description of the desk as appearance in the reproduction, alongside [Sutton’s yellow and red](#frankl-desk). The [July list](#analysis) overstates the need for horizontal stripes on every object. The chair carries the line in its frame. Counts unchanged.
+- 2026-12-29: Withdraw the [July percentages](#dimension-synthesis). No inspected denominator or trait tallies accompanied them. November counted 31 works without coding those rates. Correct the [Airline Chair row](#complete-artifact-observations) for `vam-O58656` using the [museum record](#airline-chair). Replace leather with vinyl. The V&A specifies moulded plywood for the seat. Lamination of the three joined pieces on each side remains unverified. Read the same list’s cream and rust description of the desk as appearance in the reproduction, alongside [Sutton’s yellow and red](#frankl-desk). The [July list](#analysis) overstates the need for horizontal stripes on every object. The chair carries the line in its frame. Counts unchanged.
 
 ## Dictionary Promotion Notes
 
