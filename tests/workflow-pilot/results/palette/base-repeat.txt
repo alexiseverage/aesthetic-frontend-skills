@@ -1,0 +1,38 @@
+**First question:** “What should neighbors come away with — a skill they can try, an appreciation for little natural finds, or the pleasure of seeing what’s growing?”
+
+### Direction and evidence
+
+The installed index maps **farmcore to Cottagecore (`cottagecore`)** and mushroomcore to Goblincore (`goblincore`). Skill sharing is the group’s chosen emphasis. I’d use **authentic** connotation for Jo’s neighborhood notebook, keeping the work and the maker visible.
+
+**Accept only dusty rose on sage.** Its muted warmth supports Cottagecore’s required pastoral palette. Dominant intense orange on hot pink breaks that requirement, even with identical craft imagery. Neither palette alone establishes the direction.
+
+Mushroomcore would foreground affection for irregular finds and personally meaningful collections. A simple garden display would foreground the flowers themselves. Jo’s household textile, garden source and transferable technique distinguish this post from both.
+
+### Proposed tokens
+
+| Role | Value |
+|---|---|
+| Background / paper | `#FAF5E9` / `#FFFDF7` |
+| Text / muted | `#382F28` / `#62584C` |
+| Action / sage / rose | `#36553C` / `#B6C4A5` / `#C68F91` |
+| Heading | Georgia, serif · 700 · 28/34px |
+| Body / controls | Arial, sans-serif · 400/600 · 16/24px |
+| Radii / spacing | 6/12/20px · 4/8/12/16/24/32px |
+| Motion | 120/200ms ease-out, opacity |
+
+Use sentence case and normal tracking throughout.
+
+### Proposed components and markers
+
+Lead with Jo’s title and linen towel print. Group two native radio choices under “Choose a trial.” Show the selected source and matching tip inline.
+
+- **Marigold · kitchen window box** — “I folded the towel around the whole bloom.”
+- **Hollyhock · shared courtyard** — “I laid the petals out one by one.”
+
+Use gently rounded paper cards, 16px padding and stitched dividers. Keep links underlined and focus conspicuous. Avoid decorative flower clutter and polished retail staging.
+
+### Acceptance checks and flags
+
+Test stacked phone and side-by-side desktop layouts. Tab into the group, use arrows and Space, and verify both tips, announced selection and retained focus. Disable artwork and confirm names, sources and instructions remain usable. Check reduced motion and zoom.
+
+Proposed rose against sage measures **1.48:1**, unsuitable for essential text or controls. Dark mode remains unspecified. These are design proposals and test criteria, with no edits or rendered checks performed.

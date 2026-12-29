@@ -1,0 +1,39 @@
+**First question:** “Should neighbors come away wanting to try a household craft, examine little natural treasures, or simply enjoy the flowers?”
+
+### Direction and evidence
+
+The installed index maps **farmcore to Cottagecore (`cottagecore`)** and mushroomcore to Goblincore (`goblincore`). Skill-sharing is the group’s chosen emphasis. I infer **Authentic** intent for Jo’s online notebook post.
+
+Accept **dusty rose on sage only**, subject to artwork review. Cottagecore requires pastoral domestic comfort, handmade texture, warm muted color and a gentle pace. Dominant intense orange on hot pink breaks the palette requirement despite identical subject matter.
+
+Mushroomcore would foreground affection for irregular little finds and meaningful collecting, even in a neatly arranged display. A simple garden display foregrounds flowers themselves. Jo’s transferable household technique distinguishes this post from both.
+
+### Proposed tokens
+
+| Role | Value |
+|---|---|
+| Background / paper | `#F6EEDC` / `#FFF9EC` |
+| Text / secondary text | `#382E26` / `#625447` |
+| Action / sage / rose | `#36533C` / `#C5D2B5` / `#C88F91` |
+| Heading | Georgia, serif, 700, 32/40px |
+| Body / controls | Arial, sans-serif, 400/600, 16/24px |
+| Tracking / case | 0 / sentence case |
+| Radii / spacing | 6/12/20px and 4/8/12/16/24/32px |
+| Motion | 120/200ms ease-out opacity |
+
+### Proposed component behavior
+
+Anchor the header with the printed towel. Group linen texture, a stitched divider, flower provenance and Jo’s handwritten-style attribution around a flat paper card with 16px padding. Avoid ornamental flower clutter and idealized rural imagery.
+
+Use native radio buttons labeled **Choose a trial**. Selecting one reveals its matching tip inline.
+
+- **Marigold — kitchen window box:** “I folded the towel around the whole bloom.”
+- **Hollyhock — shared courtyard:** “I laid the petals out one by one.”
+
+### Acceptance checks
+
+Test stacked phone and side-by-side desktop layouts. Verify Tab, arrow keys, Space, visible focus, announced selection and correct tip replacement. Remove artwork and confirm descriptive fallback text and both trials remain usable. Disable transitions under reduced motion.
+
+Rose on sage measures approximately 1.7:1, unsuitable for text. Dark mode remains unspecified.
+
+These are proposals based on the installed entries and supplied descriptions. No artwork was inspected, files edited or browser tests run.

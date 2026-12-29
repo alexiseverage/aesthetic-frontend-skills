@@ -1,0 +1,36 @@
+**First question:** “What should neighbors come away wanting to do — try a household craft, keep an interesting little find, or simply enjoy the flowers?”
+
+## Direction and cover decision
+
+**Cottagecore (`cottagecore`), indexed as farmcore**, with a skill-sharing emphasis. I’d use nostalgic quotation for the online notebook, inferred from the brief.
+
+**Accept both covers.** The installed Cottagecore entry documents vivid pink and lime craftwork alongside muted olive quilting. Intense orange on hot pink can occupy most of the towel cover. Dusty rose on sage works equally well. Preserve domestic warmth, handmade texture and an unhurried tone in both. The decisive evidence is what Jo made and how a neighbor can repeat it.
+
+Mushroomcore maps to **Goblincore (`goblincore`)**, where affection for irregular little finds and meaningful collecting drives the composition. A simple garden display celebrates the blooms themselves. Neither requires Jo’s practical technique.
+
+## Proposed developer handoff
+
+**Tokens**
+
+| Role | Proposed value |
+|---|---|
+| Background / paper | `#F8F2E5` / `#FFFCF5` |
+| Ink / muted ink | `#392D26` / `#625346` |
+| Action / sage / rose | `#36563C` / `#C3D1B9` / `#DCA5AB` |
+| Heading / body and controls | Georgia, serif 700 28/34px / Arial, sans-serif 400 16/24px |
+| Case / tracking | Sentence case, 0 |
+| Radii / spacing | 4/12/20px / 4/8/12/16/24/32px |
+| Motion | 120/200ms ease-out opacity, reduced motion 0ms |
+
+**Components and cultural markers.** Anchor the heading with the printed towel. Use flat paper cards, 16px padding, dashed stitched dividers and visible linen weave in the artwork. Avoid decorative flower clutter and glossy retail styling.
+
+Use native radio controls labeled with flower and location. Show the selected trial’s print and Jo’s attributed tip together.
+
+- **Marigold · kitchen window box** — “I folded the towel around the whole bloom.”
+- **Hollyhock · shared courtyard** — “I laid the petals out one by one.”
+
+## Acceptance checks
+
+At 375px stacked and 1280px side by side, switch trials in both palettes. Verify each pairing, visible focus, Tab entry, arrow-key selection and announced tip updates. Disable artwork and confirm descriptive alternatives, locations and tips remain usable.
+
+Keep rose and sage decorative; their mutual contrast is only 1.31:1. Dark mode remains unspecified. These are proposed checks and values. No edits or browser tests performed.
