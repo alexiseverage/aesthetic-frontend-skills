@@ -2,7 +2,8 @@
 slug: cyberpunk
 label: Cyberpunk
 first_researched: "2026-07-07"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: "mixed; dated direct-media vocabulary audit appended 2026-11-12"
 image_count: 21
 evidence_level: standard
@@ -12,41 +13,43 @@ aliases: ["cyberpunk robotics", "high-tech low-life", "megacity cybernetics"]
 
 # Cyberpunk
 
-> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+## Current Synthesis — 2026-12-29
 
+In the *Cyberpunk 2077* concepts, the equipment at the edges tells us what the open space is for. Michael Rigley’s [display concept](#heads-up-display) puts mission text and ammunition along the edge, leaving room around a central marker. Compare the hanging cables and raised workstations around Alicja Uzarowska’s [garage floor](#garage). In her [daylit lobby](#lobby), polished surfaces and giant advertisements take the place of exposed service equipment. The contrast raises a question about access. Who sees the public face of this technology and who works among the cables?
 
-## Earlier Dimension Synthesis (2026-07-07)
+The [21 qualifying stills](#image-descriptions) all relate to one game. Seven are by Uzarowska, seven by Ben Andrews, four by Josan Gonzalez and three by Rigley. The menu, inventory and heads-up display come from Rigley’s 2017 collaboration with CD Projekt Red. This is evidence for a particular approach to staging information, with little basis for generalizing about other games, literature, anime or the history of the name.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | black/asphalt/bruise-purple with toxic cyan, sodium orange, surgical green. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Type | narrow techno sans, segmented displays, multilingual overlays. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Texture | rain, fog, grease, scratched plastic, chrome, HUD ghosts. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Shape | megacity slabs, prosthetics, cables, exoskeletons, visor slits. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Motion | flicker, glitch, surveillance sweeps, parallax signage. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Spatial | compressed layered infrastructure; claustrophobic despite scale. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Cultural markers | augmentation, corporate sovereignty, black-market repair, Ghost in the Shell / Blade Runner lineage. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+## Work and Claim Record (v1)
 
-## Earlier Image Descriptions (2026-07-07)
+Reopened three stills from the 2026-11-12 study on 2026-12-29, fitting each full frame within 1280×720. The original IDs refer to the November descriptions. View keys distinguish the individual files and the studio’s account. No new works counted.
 
-1. [https://www.creativeuncut.com/art_cyberpunk-2077_a.html](https://www.creativeuncut.com/art_cyberpunk-2077_a.html) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
-2. [https://pixso.net/tips/cyberpunk-ui](https://pixso.net/tips/cyberpunk-ui) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
-3. [https://www.nickkellerart.com/projects/d0dkgJ](https://www.nickkellerart.com/projects/d0dkgJ) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
-4. [https://interfaceingame.com/articles/cyberpunk-2077-ux-ui-critique](https://interfaceingame.com/articles/cyberpunk-2077-ux-ui-critique) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
+### Heads-up display
 
-## Earlier Analysis (2026-07-07)
+- **Work ID:** `cyberpunk-rigley-0025`. Michael Rigley, MFR Creative Studio with CD Projekt Red, *Cyberpunk 2077*.
+- **Inspected view:** `mfr-0025` · Still. [Full HUD concept](https://www.michaelrigley.com/assets/projects/cyberpunk-2077/images/mfr-cyberpunk-2077-0025.jpg), 3840×2160 source.
+- **Inspected view:** `mfr-credit` · Source text. [Project credit and introduction](https://www.michaelrigley.com/work/cyberpunk-2077/), read 2026-12-29.
+- **Handling:** Rigley portfolio, links only. Image reuse unverified.
 
-Cyberpunk is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+### Garage
 
-For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+- **Work ID:** `cyberpunk-uzarowska-3`. Alicja Uzarowska, *Cyberpunk 2077* environment concept.
+- **Inspected view:** `portfolio-10` · Still. [Floor and service platforms](https://cdnb.artstation.com/p/assets/images/images/033/039/337/large/alicja-uzarowska-alicjauzarowska-cyberpunk2077-personal-portfolio-10.jpg?1608211975), including the artist credit at the foot.
+- **Handling:** [Uzarowska portfolio](https://www.artstation.com/artwork/R3eJar), sheet 10. Link only, reuse unverified.
 
-## Connections
+### Lobby
 
-Related to synthwave/vaporwave through neon, but dirtier, denser, and more socially coercive. Related to techno-noir; distinct from cassette-futurism's tactile analog machinery.
+- **Work ID:** `cyberpunk-uzarowska-7`. Alicja Uzarowska, *Cyberpunk 2077* environment concept.
+- **Inspected view:** `portfolio-2` · Still. [Walkway between displays and trees](https://cdnb.artstation.com/p/assets/images/images/033/039/315/large/alicja-uzarowska-alicjauzarowska-cyberpunk2077-personal-portfolio-2.jpg?1608211902), including artist credit.
+- **Handling:** [Uzarowska portfolio](https://www.artstation.com/artwork/R3eJar), sheet 2. Link only, reuse unverified.
 
-## Research Updates
+### Claims
 
-Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `commission` · Documented | In `mfr-credit` Rigley dates the collaborative screen concepts to 2017. | High for the project. A concept does not establish shipped behavior. |
+| `margin` · Observed | In `mfr-0025` a green mission heading sits at left above smaller lines. A bright marker and a faint grid remain near the center. | High for placement. The still gives no scan rate. |
+| `access` · Observed | In `portfolio-10` cables drop to a reflective floor between stepped platforms. In `portfolio-2` advertisements line one side of a bright passage beside gold columns and trees. | High for composition. These paintings leave circulation rules unknown. |
+| `service` · Inferred | Compare the exposed services in `portfolio-10` with the public displays in `portfolio-2`. Their contrast can suggest unequal access. In `mfr-0025` the edge carries information while the center remains usable. | Moderate within this production. The pictures alone establish neither ownership nor who can enter. |
 
 ## 2026-11-12 Direct-Media Correction
 
@@ -132,6 +135,48 @@ Qualifying artifacts cover the stated vocabulary scope. Counterexamples and inac
 - [Ben Andrews original concepts](https://benandrewsart.artstation.com/projects).
 - [Michael Rigley original interface explorations](https://www.michaelrigley.com/work/cyberpunk-2077/).
 
-## Research Updates
+### Research Updates — 2026-11-12
 
 2026-11-12 — Appended direct-media observations, conservative exclusions, source handling and dimension confidence. Replaced the current count with this auditable corpus rather than adding earlier unverified/generic claimed counts. No slug, alias, family or subset identity changed. The target shortfall and historical motion/community gaps remain explicit.
+
+## Research History
+
+**2026-07-07 · Superseded.** See the [dated correction](#research-updates) before using the table or reference count.
+
+> Evidence note (2026-11-12): current metadata refers to the deduplicated audit below. Earlier research remains dated history and its claimed counts are not added without identity verification. `standard` is the schema floor, not a claim that the 30-work target or every historical/community dimension is complete.
+
+
+## Earlier Dimension Synthesis (2026-07-07)
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | black/asphalt/bruise-purple with toxic cyan, sodium orange, surgical green. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Type | narrow techno sans, segmented displays, multilingual overlays. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Texture | rain, fog, grease, scratched plastic, chrome, HUD ghosts. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Shape | megacity slabs, prosthetics, cables, exoskeletons, visor slits. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Motion | flicker, glitch, surveillance sweeps, parallax signage. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Spatial | compressed layered infrastructure; claustrophobic despite scale. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Cultural markers | augmentation, corporate sovereignty, black-market repair, Ghost in the Shell / Blade Runner lineage. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+
+## Earlier Image Descriptions (2026-07-07)
+
+1. [https://www.creativeuncut.com/art_cyberpunk-2077_a.html](https://www.creativeuncut.com/art_cyberpunk-2077_a.html) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
+2. [https://pixso.net/tips/cyberpunk-ui](https://pixso.net/tips/cyberpunk-ui) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
+3. [https://www.nickkellerart.com/projects/d0dkgJ](https://www.nickkellerart.com/projects/d0dkgJ) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
+4. [https://interfaceingame.com/articles/cyberpunk-2077-ux-ui-critique](https://interfaceingame.com/articles/cyberpunk-2077-ux-ui-critique) — Source evidence retained from the robotics expansion research corpus for Cyberpunk.
+
+## Earlier Analysis (2026-07-07)
+
+Cyberpunk is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+
+For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+
+## Connections
+
+Related to synthwave/vaporwave through neon, but dirtier, denser, and more socially coercive. Related to techno-noir; distinct from cassette-futurism's tactile analog machinery.
+
+## Research Updates
+
+Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+
+- 2026-12-29: Withdraw the [July percentages](#earlier-dimension-synthesis-2026-07-07). Four source links cannot identify the claimed ten works or supply trait counts. The [November sample](#direct-media-audit) replaces that claim without measuring prevalence. Read “empty” in Rigley 0025 as relatively open. The marker and grid are visible.

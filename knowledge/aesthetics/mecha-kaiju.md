@@ -2,7 +2,8 @@
 slug: mecha-kaiju
 label: Mecha / Kaiju
 first_researched: "2026-07-07"
-last_updated: "2026-11-12"
+last_updated: "2026-12-29"
+authoring_format: 1
 source: direct official film, series and game media; historical synthesis retained
 image_count: 30
 evidence_level: standard
@@ -12,42 +13,50 @@ aliases: ["mecha kaiju", "mechanized kaiju", "giant robot monster"]
 
 # Mecha / Kaiju
 
-The original synthesis below is retained as historical context. Its percentage headings were not measured frequencies. The original ten-reference claim was not artifact-traceable and is superseded, not added to, by the 30 qualifying direct-media artifacts in the dated audit.
+## Current Synthesis — 2026-12-29
 
-## Dimension Synthesis
+Compare what gives the subject scale. In TOHO’s [*The Return of Godzilla* poster](#the-return-of-godzilla), aircraft flank a rough head above a strip of towers. In [*Mobile Suit Gundam 00*](#mobile-suit-gundam-00), a standing figure gives the blue shoulder plates their span. The creature looms over a city. The machine reads as an assembly of broad plates around dark joints. Neither composition supplies a reliable height.
 
-| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
-|---|---|---|---|
-| Palette | gunmetal, steel gray, warning red, hazard yellow, deep navy. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Type | industrial sans, military labels, serials, cockpit numerics. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Texture | armor plating, seams, rivets, vents, soot, battle damage. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Shape | bulky silhouettes, dorsal fins, missile pods, segmented tails. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Motion | stomp, recoil, beam discharge, city collision, launch/boost. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Spatial | city destruction, skyline comparison, hangars, launch pads. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
-| Cultural markers | Godzilla/Mechagodzilla, tokusatsu, anti-monster weapons. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+Remove the familiar yardstick and [*Shin Godzilla*](#shin-godzilla) still fills the sheet. The low viewpoint and cropped torso convey bulk, but the pale field leaves the creature’s size harder to judge. The [30-work November study](#individually-inspected-artifacts) concentrates on 17 film posters and ten series visuals across two franchises. Three game trailers add examples of staged movement. In the [*Armored Core VI* story trailer](#armored-core-vi-story-trailer), a close view of a weapon at 01:32 and a wider view at 01:44 change how much of the world we see around the machine.
 
-## Image Descriptions
+## Work and Claim Record (v1)
 
-1. [https://www.nypl.org/blog/2019/04/04/beginners-guide-mecha-manga-anime](https://www.nypl.org/blog/2019/04/04/beginners-guide-mecha-manga-anime) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
-2. [https://en.wikipedia.org/wiki/Mecha_anime_and_manga](https://en.wikipedia.org/wiki/Mecha_anime_and_manga) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
-3. [https://wikizilla.org/wiki/Mechagodzilla_(Showa)](https://wikizilla.org/wiki/Mechagodzilla_(Showa)) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
-4. [https://wikizilla.org/wiki/Mechagodzilla_(Heisei)](https://wikizilla.org/wiki/Mechagodzilla_(Heisei)) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
+Reopened the three complete stills on 2026-12-29, fitting each within 1280×1400. The work keys retain the 2026-11-12 IDs. Dates on film records refer to releases. The image editions and individual promotional artists remain unverified.
 
-## Analysis
+### The Return of Godzilla
 
-Mecha / Kaiju is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+- **Work ID:** `mk-07`. TOHO, 1984 film poster.
+- **Inspected view:** `return-poster` · Still. [Complete sheet](https://godzilla.com/cdn/shop/articles/16-TheReturnOfGodzilla-_1984.jpg?v=1748989248), 1213×1724 source.
+- **Handling:** [TOHO catalog](https://godzilla.com/blogs/movies), link only. Poster reuse unverified.
 
-For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+### Mobile Suit Gundam 00
 
-## Connections
+- **Work ID:** `mk-22`. SUNRISE / Bandai Namco Filmworks, series key visual.
+- **Inspected view:** `gundam-00` · Still. [Complete key visual](https://gundam-official.com/media/00_00_1002_0abd1be6d8/00_00_1002_0abd1be6d8.png), 900×1298, including the feet below the title.
+- **Handling:** [Official series record](https://en.gundam-official.com/series/00), link only. Artwork reuse unverified.
 
-Related to anime-mecha-realism, but monster-scale and spectacle-first; related to brutalism through mass but requires kaiju/mecha semantics.
+### Shin Godzilla
 
-## Research Updates
+- **Work ID:** `mk-14`. TOHO, 2016 film poster.
+- **Inspected view:** `shin-poster` · Still. [Complete sheet](https://godzilla.com/cdn/shop/articles/29-ShinGodzilla.jpg?v=1748989312), 1651×2335 source.
+- **Handling:** [TOHO catalog](https://godzilla.com/blogs/movies), link only. Poster reuse unverified.
 
-Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+### Armored Core VI story trailer
 
-### 2026-11-12 — Direct-media correction and application study
+- **Work ID:** `mk-29`. FromSoftware / Bandai Namco Entertainment, *Fires of Rubicon* story trailer.
+- **Inspected view:** `story-601222` · Playable. [Steam trailer](https://video.akamai.steamstatic.com/store_trailers/1888160/601222/3676f0a33eab9d520ebd3e4d61ba0c7bf62a8062/1750739939/hls_264_master.m3u8?t=1693376574), 1920×1080. November playback samples below. On 2026-12-29 inspected individual frames at 01:04, 01:16, 01:32 and 01:43–01:45 at one-second steps, using the 30 fps video rendition at 960×540 display size.
+- **Handling:** [Steam listing](https://store.steampowered.com/app/1888160/), link only. Frame reuse unverified. Audio excluded.
+
+### Claims
+
+| ID and basis | Claim, source and scope | Confidence and limit |
+|---|---|---|
+| `scale` · Observed | In `return-poster` jets are smaller than the creature’s open mouth. In `gundam-00` the shoulders run off both sides behind the standing figure, whose head reaches above the sheet’s midpoint. | High for relative placement. Perspective and montage rule out a physical ratio. |
+| `isolation` · Observed | In `shin-poster` the head rises above red vertical text. The rough flank and tail break the right edge. No skyline accompanies them. | High for framing. |
+| `yardstick` · Inferred | A recognizable smaller object helps situate the subject in `return-poster` and `gundam-00`. In `shin-poster` cropping and the view from below can imply mass on their own. | Moderate for these works. A precise height comparison would require a shared scale. |
+| `shot-size` · Observed · Timed | In `story-601222` a dark machine fills the frame at 01:04. The 01:16 frame is black. Barrels project toward the viewer at 01:32. At 01:44 a smaller form appears amid debris near the ground. | High for these frames only. The edits prevent inferring speed from the change in apparent size. |
+
+## 2026-11-12 — Direct-media correction and application study
 
 Inspected 33 distinct artifacts: 30 qualifying (27 stills and three played trailers), with three exclusions. Official TOHO film publicity supplies 17 qualifying posters, official SUNRISE/Bandai Namco series publicity supplies ten key visuals, and three separately developed games supply motion evidence. This is a deliberately concentrated Japanese franchise/publicity sample, not a statistically representative survey of all mecha, kaiju, countries, independent creators or production eras. Poster reproduction dates are often unspecified: film release dates identify the associated film, not a proven date of the current printed/reproduced sheet. No protected characters, logos or source media enter the proposed interface.
 
@@ -140,3 +149,44 @@ TITAN / Scale Division is a contemporary genre quotation: an original nonhumanoi
 A height slider, building comparator, floor-height selector, unit conversion, cutaway and dimension controls change the actual diagram/readouts. A matching SVG scale-sheet export preserves the selected values. Intentional stillness is appropriate to a scale drawing and stable instrument labels; no simulated emergency, weapon authorization or continuous shaking is needed. The result is an illustration/calculator with hypothetical dimensions, not a structural engineering service. This interaction is a new application, not a recovered historical dashboard.
 
 Rights: references remain temporary analytical media outside the repositories; protected characters, franchise marks, screenshots and borrowed soundtrack/video are not shipped. No people or humanoid-character imagery carries the delivered design. High confidence: relative scale, armor/organic contrast and branch diversity. Moderate: editorial type and material translation. Unknown: exact typefaces, poster print dates, generalized motion timings and measured visual prevalence.
+
+## Research History
+
+**2026-07-07 · Superseded.** See the [dated correction](#research-updates) before using the table or reference count.
+
+The original synthesis below is retained as historical context. Its percentage headings were not measured frequencies. The original ten-reference claim was not artifact-traceable and is superseded, not added to, by the 30 qualifying direct-media artifacts in the dated audit.
+
+## Dimension Synthesis
+
+| Dimension | Canonical (≥70%) | Common (30–70%) | Variant (<30%) |
+|---|---|---|---|
+| Palette | gunmetal, steel gray, warning red, hazard yellow, deep navy. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Type | industrial sans, military labels, serials, cockpit numerics. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Texture | armor plating, seams, rivets, vents, soot, battle damage. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Shape | bulky silhouettes, dorsal fins, missile pods, segmented tails. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Motion | stomp, recoil, beam discharge, city collision, launch/boost. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Spatial | city destruction, skyline comparison, hangars, launch pads. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+| Cultural markers | Godzilla/Mechagodzilla, tokusatsu, anti-monster weapons. | Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. | Mainstream adaptations may simplify this cue for readability. |
+
+## Image Descriptions
+
+1. [https://www.nypl.org/blog/2019/04/04/beginners-guide-mecha-manga-anime](https://www.nypl.org/blog/2019/04/04/beginners-guide-mecha-manga-anime) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
+2. [https://en.wikipedia.org/wiki/Mecha_anime_and_manga](https://en.wikipedia.org/wiki/Mecha_anime_and_manga) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
+3. [https://wikizilla.org/wiki/Mechagodzilla_(Showa)](https://wikizilla.org/wiki/Mechagodzilla_(Showa)) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
+4. [https://wikizilla.org/wiki/Mechagodzilla_(Heisei)](https://wikizilla.org/wiki/Mechagodzilla_(Heisei)) — Source evidence retained from the robotics expansion research corpus for Mecha / Kaiju.
+
+## Analysis
+
+Mecha / Kaiju is application-ready because its signal is distributed across the seven-dimension framework rather than resting on palette alone. The most important implementation guardrail is to preserve the combined palette, material, shape, motion, spatial, and cultural-marker system; if only one cue is present, the result will read as generic speculative technology.
+
+For frontend translation, begin with the spatial and shape grammar, then layer palette, typography, texture, and motion. Keep critical content on solid readable surfaces when glow, grain, scanlines, particle fields, or dense machine texture would reduce accessibility.
+
+## Connections
+
+Related to anime-mecha-realism, but monster-scale and spectacle-first; related to brutalism through mass but requires kaiju/mecha semantics.
+
+## Research Updates
+
+Initial profile created on 2026-07-07 from the robotics aesthetic expansion synthesis brief and linked source evidence. Evidence level is standard because upstream research logged at least ten useful references or a source-backed equivalent for the accepted top-level aesthetic.
+
+- 2026-12-29: Withdraw the [July bands](#dimension-synthesis). Four background links supply neither a ten-work denominator nor trait counts. The [November audit](#individually-inspected-artifacts) records 30 qualifying works without frequency coding. Correct two captions there. The figure in mk-22 reaches from below the title to above the sheet’s midpoint. The 01:44 frame of mk-29 supports relative scale but leaves flight uncertain.
