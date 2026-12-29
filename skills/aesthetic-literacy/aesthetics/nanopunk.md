@@ -22,19 +22,21 @@ Preserve the whole system across interface scale: the aesthetic should survive i
 
 ## 7-Dimension Profile
 
-**Palette**: surgical white, carbon black, oil-slick iridescence, electric cyan, bio-lime. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Palette**: surgical white, carbon black, oil-slick iridescence, electric cyan, bio-lime.
 
-**Type**: ultra-light molecular/lab labels and tiny numerics. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Type**: ultra-light molecular/lab labels and tiny numerics.
 
-**Texture**: particles, mesh, mist, programmable surfaces, cellular translucency. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Texture**: particles, mesh, mist, programmable surfaces, cellular translucency.
 
-**Shape**: swarms, tessellated skins, liquid-metal beads, filament webs. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Shape**: swarms, tessellated skins, liquid-metal beads, filament webs.
 
-**Motion**: flocking, accretion, disintegration, repair, replication. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Motion**: flocking, accretion, disintegration, repair, replication.
 
-**Spatial**: fields, clouds, chambers, body interiors; scale ambiguity. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Spatial**: fields, clouds, chambers, body interiors; scale ambiguity.
 
-**Cultural markers**: nanites, programmable matter, grey-goo dread, Diamond Age lineage. Common extensions include Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact. Variant treatments include Mainstream adaptations may simplify this cue for readability; keep them secondary to the canonical signal.
+**Cultural markers**: nanites, programmable matter, grey-goo dread, Diamond Age lineage.
+
+You can simplify cues for readability. When adapting these cues for a neighboring aesthetic, preserve its defining features and keep borrowed details secondary.
 
 ## Non-Negotiables
 
@@ -56,21 +58,19 @@ Because the entry is intended for practical frontend use, connotation should be 
 
 Adjacent to cyberpunk and organic-digital, but defined by swarm/programmed-matter behavior and microscopic scale rather than city grime or soft blobs.
 
-Adjacent to cyberpunk and organic-digital, but defined by swarm/programmed-matter behavior and microscopic scale rather than city grime or soft blobs.
-
 Metadata related slugs: `cyberpunk`, `biomechanical`, `organic-digital`.
 No canonical subsets are currently defined for this entry.
 
 ## Frontend / UI Guidance
 
-Start with fields, clouds, chambers, body interiors; scale ambiguity and swarms, tessellated skins, liquid-metal beads, filament webs, then layer surgical white, carbon black, oil-slick iridescence, electric cyan, bio-lime., ultra-light molecular/lab labels and tiny numerics, and particles, mesh, mist, programmable surfaces, cellular translucency. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
+Start with fields, clouds, chambers or body interiors. Keep the scale ambiguous. Add swarms, tessellated skins, liquid-metal beads and filament webs. Layer surgical white, carbon black, oil-slick iridescence, electric cyan and bio-lime. Pair ultra-light molecular or lab labels and tiny numerics with particles, mesh, mist, programmable surfaces and cellular translucency. Use the aesthetic for heroes, feature cards, empty states, branded dashboards, campaign pages, illustration frames, and high-value CTAs where its cultural markers are relevant. Keep primary navigation, forms, prices, error states, and body copy on stable accessible surfaces.
 
 ## CSS Translation
 
-- Color roles: translate surgical white, carbon black, oil-slick iridescence, electric cyan, bio-lime into named background, surface, accent, and text tokens; reserve common variants (Adjacent aesthetics can borrow this dimension only if the core non-negotiables remain intact.) for depth or emphasis.
+- Color roles: translate surgical white, carbon black, oil-slick iridescence, electric cyan and bio-lime into named background, surface, accent, and text tokens. Reserve palette variants for depth or emphasis.
 - Surface effects: use particles, mesh, mist, programmable surfaces, cellular translucency with CSS gradients, borders, masks, shadows, noise, or SVG filters; keep texture behind solid readable panels.
 - Shape language: build cards, badges, dividers, icons, and frames from swarms, tessellated skins, liquid-metal beads, filament webs rather than neutral rectangles alone.
-- Layout: organize pages around fields, clouds, chambers, body interiors; scale ambiguity with enough whitespace and hierarchy for product tasks.
+- Layout: organize pages around fields, clouds, chambers or body interiors. Keep the scale ambiguous while leaving enough whitespace and hierarchy for product tasks.
 - Motion: use flocking, accretion, disintegration, repair, replication as optional enhancement with `prefers-reduced-motion` fallbacks.
 
 ## Typography / Fonts
