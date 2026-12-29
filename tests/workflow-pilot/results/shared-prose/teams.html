@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Museum drill · Offline simulation</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 16px; color: #111; background: #477b79; font: .875rem/1.35 Arial, sans-serif; overflow-wrap: anywhere }
+  main { max-width: 840px; margin: auto; display: grid; gap: 16px; align-items: start }
+  @media (min-width: 800px) { main { grid-template-columns: 36% minmax(0, 1fr) } }
+  h1 { grid-column: 1 / -1; font-size: 1rem; color: white; margin: 0 }
+  section, button { padding: 8px; border: 2px outset #eee; background: #c3c3c3 }
+  section { min-width: 0; box-shadow: 2px 2px #111; border-radius: 2px }
+  h2 { margin: 0 0 8px; text-align: center; font-size: inherit; background: repeating-linear-gradient(#eee 0 2px, #555 2px 3px) }
+  h2 span { display: inline-block; padding-inline: 6px; background: #eee }
+  summary, button { min-height: 44px; padding: 10px 6px; cursor: pointer; font: inherit; font-weight: bold }
+  button:active { border-style: inset }
+  :focus-visible, h2:focus { outline: 3px solid #111; outline-offset: 2px }
+  article, textarea, .list { background: white; border: 2px inset #eee; padding: 8px; font-size: 1rem }
+  .list { font-size: inherit }
+  details button { display: block; margin-left: 18px; width: calc(100% - 18px); text-align: left; background: white; border: 0; border-left: 4px solid transparent }
+  details span, output { display: block; font-weight: normal }
+  [aria-pressed=true] { border-color: #000080; background: #e0e6ff }
+  article b { color: #000080 }
+  article > b:first-child { color: #a12020 }
+  label { display: block; font-weight: bold; margin-block: 8px }
+  textarea { display: block; width: 100%; resize: vertical; margin-top: 4px }
+  output { padding: 6px 0 }
+</style>
+<main>
+  <h1>Museum drill · Offline simulation</h1>
+  <section>
+    <h2><span>Buddy List</span></h2>
+    <div class="list">
+      <details open>
+        <summary>Lighting</summary>
+        <button data-message="Can you test the spots?">
+          <b>North<wbr>Gallery<wbr>Lighting<wbr>Coordinator</b>
+          <span>Away — checking Gallery 3</span>
+        </button>
+      </details>
+      <details open>
+        <summary>Conservation</summary>
+        <button data-message="The display case is ready.">
+          <b>PaperLab</b>
+          <span>Available — at the bench</span>
+        </button>
+      </details>
+    </div>
+  </section>
+  <section id="exchange" hidden>
+    <h2 tabindex="-1"><span></span></h2>
+    <article><b>Me</b> Are we ready?<br><span id="speaker"></span> <span id="message"></span></article>
+    <label>Local reply<textarea rows="3"></textarea></label>
+    <button id="save">Save draft</button>
+    <output></output>
+    <button id="back">Back to teams</button>
+  </section>
+</main>
+<script>
+  const members = document.querySelectorAll('details button');
+  const exchange = document.querySelector('#exchange');
+  const recipient = exchange.querySelector('h2');
+  const reply = document.querySelector('textarea');
+  const statusLine = document.querySelector('output');
+  const drafts = new Map();
+  let selected;
+  for (const person of members) {
+    person.onclick = () => {
+      selected = person;
+      for (const row of members) {
+        row.setAttribute('aria-pressed', row === person);
+        row.querySelector('strong')?.remove();
+      }
+      const name = person.querySelector('b');
+      recipient.querySelector('span').replaceChildren(
+        name.cloneNode(true), ' · ' + person.querySelector('span').textContent
+      );
+      person.appendChild(document.createElement('strong')).textContent = 'Selected';
+      document.querySelector('#speaker').replaceChildren(name.cloneNode(true));
+      document.querySelector('#message').textContent = person.dataset.message;
+      reply.value = drafts.get(person) || '';
+      statusLine.textContent = '';
+      exchange.hidden = false;
+      recipient.focus();
+    };
+  }
+  reply.oninput = () => { statusLine.textContent = ''; };
+  document.querySelector('#save').onclick = () => {
+    drafts.set(selected, reply.value);
+    statusLine.textContent = 'Saved locally for this session.';
+  };
+  document.querySelector('#back').onclick = () => { selected.focus(); };
+</script>
+</html>

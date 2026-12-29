@@ -37,12 +37,32 @@ At [b901257](https://github.com/alexiseverage/aesthetic-frontend-skills/tree/b90
 | Source copying | Keep personal messages and protected marks out. | Keep the instruction to make original assets. |
 | Inaccessible states | Keep the explicit cautions about targets, color, motion and errors. | Keep those cautions for translucent ornament and reveals. |
 
-Both entries retain local font fallbacks, readable text, persistent field labels, visible focus, inline errors, named controls, Escape and focus return for dialogs, touch sizing and reduced motion. No research profile, disposition, metadata, action or timing changed.
+Both entries retain local font fallbacks, readable text, persistent field labels, visible focus, inline errors, named controls, Escape and focus return for dialogs, touch sizing and reduced motion. The installed metadata, actions and timing stayed fixed. A subsequent dated v1 update to each profile records the November observations and the proposed grouping rules. Neither research disposition changed.
 
 ## Repeat or roll back
 
-On 2026-12-29 each trial started from the revision above. For a candidate, substitute only the corresponding installed entry from this change. Use [prepare.sh](../../prepare.sh) separately for each run, remove the three listening-room files and commit that clean handoff fixture. Only the installed skills remain. From there run `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -` with the linked brief on stdin. CLI 0.166.0 reported `gpt-6.3-astra` and reasoning effort `none` throughout. The logs showed project Literacy, Apply, index and both requested entry reads, with no outside research or example inputs. The paired skill trees differed only in the intended file. All six projects stayed clean. Saved replies normalize trailing whitespace.
+On 2026-12-29 each trial started from the revision above. For a candidate, substitute only the corresponding installed entry from this change. Use [prepare.sh](../../prepare.sh) separately for each run, remove the three listening-room files and commit that clean handoff fixture. Only the installed skills remain. From there run `codex exec --ignore-user-config --ephemeral --sandbox read-only -o OUTSIDE_REPLY -` with the linked brief on stdin. CLI 0.166.0 reported `gpt-6.3-astra` and reasoning effort `none` throughout. The logs showed project Literacy, Apply, index and both requested entry reads, with no outside research or example inputs. All six projects stayed clean. Saved replies normalize trailing whitespace.
 
-These are judgments about specifications. The changes concern composition only. We did not change interactions or render an edit for an audit. Physical fit, keyboard operation and announcements remain unverified. No general improvement rate follows from these runs.
+The paired evidence concerns specifications. On review, we repeated the [eligible installed comparison](../../../../docs/current-synthesis-301.md#checks) on fresh exports of `b901257` and `205df09`. We also applied the same path and row filters to each of the three saved pairs **before** reading entry files or comparing anything. All 498 canonical entries and three redirects had matching manifest records and index rows. The fresh exports differed in just the two intended entries. Each saved baseline matched the eligible baseline export. Each saved candidate changed just its own entry to the corresponding bytes from `205df09`. The later v1 profile updates left these outputs unchanged (`963f402` to `fb7d491`).
 
-Word counts split the complete installed Markdown on whitespace. For independent rollback, restore just the affected entry from b901257, retaining the trial record. Repository checks were separate from editorial decisions. `make check` passed, including strict validation, generated artifact freshness and 218 tests. `skills add . -l --full-depth` found all three public skills.
+## Supplementary render and audit
+
+These original, hand-authored examples test the candidate composition in isolation. They add no independent agent trials, paired render evidence or estimate of improvement. They use fictional data, local font stacks, no external artwork and immediate state changes. Run `node check.cjs OUTPUT_DIRECTORY` here with `@playwright/test` and its matching Chromium installed. The [check](check.cjs) uses a temporary profile with browser sandboxing enabled.
+
+| Example | Desktop at 1100 px | Narrow at 320 px, doubled text |
+| --- | --- | --- |
+| [Macintosh emphasis](teams.html) | [Saved reply](reply-1100-100.png) | [Saved reply](reply-320-200.png) |
+| [Dark Fairycore](rooms.html) | [Both rooms open](rooms-1100-100.png) | [Both rooms open](rooms-320-200.png) |
+
+Chromium passed at both widths, each at 100% and 200% root font size with reduced motion. We checked local overflow and target heights, and inspected the linked renders for collisions. Tab and Enter selected the long screen name and focused the conversation heading. The transcript and inset composer sit apart, while the indented status and selection edge keep the person recognizable without an icon. Space saved “Ready” to the local draft. The status text appeared and returning to the same person retained the value. The narrow example stacks the windows. A saved draft lives only until reload. Screen reader speech was not tested.
+
+In the directory, Enter and Space opened separate rooms. Closing the second left the first room’s key instructions visible. Even at doubled type, each label cleared its chevron. A fine stem branches twice below each tapered heading and stops before the next, so the two sets of instructions remain distinct. The marker, text cue and outline distinguish state from focus without relying on color.
+
+Two findings in the supplementary implementation were resolved before recording these renders.
+
+1. The selected buddy initially had a pressed state but lacked the visible word “Selected”. Corrected the text insertion and checked both signals.
+2. The translucent tip extended past the heading’s box. Brought the tip inside the horizontal bounds, then checked local fit and marker clearance again.
+
+## Rollback and checks
+
+Word counts split the complete installed Markdown on whitespace. For independent rollback, restore just the affected entry from b901257, retaining the trial record. Repository checks were separate from editorial decisions. `make check` passed, including strict validation, generated artifact freshness and 218 tests in the initial pilot. The review run passed 223 tests and explicitly required strict v1 validation for both revised profiles. `skills add . -l --full-depth` found all three public skills.

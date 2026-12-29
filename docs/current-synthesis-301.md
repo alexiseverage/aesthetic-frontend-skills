@@ -42,11 +42,18 @@ the samples. No reference files, generated art or thumbnails were published.
 
 ## Checks
 
-Compared `2fc38cd` with `1234aa2`. For each revision export `skills/`
-with `git archive` and pass the separate exports to
-`sh tests/workflow-pilot/prepare.sh EXPORT NEW_PROJECT`. The installed
-`.agents/skills` directories matched byte for byte, including lookup
-metadata. The evidence revision makes no claim of a change in agent behavior.
+Compared `2fc38cd` with `1234aa2`. Export `skills/` with `git archive`,
+adding a `:(exclude)skills/aesthetic-literacy/aesthetics/SLUG.md` pathspec
+for each slug in `validation_common.RESEARCH_EXEMPTIONS`. Run
+`sh tests/workflow-pilot/prepare.sh EXPORT NEW_PROJECT` for each export.
+Under installed Literacy, omit exempt stems before reading `aesthetics/*.md`.
+In `references/`, filter manifest `entries` by slug and retain index lines
+starting with `| ` only when their lowercase text contains no exempt slug.
+Compare the remaining file names and bytes, ordered JSON records and ordered
+table lines. Skip catalog totals. All 498 canonical files and three redirects
+matched, as did the records and table lines. This check measures installed
+content and lookup, with no claim of a change in agent behavior.
+
 The inventory reports a documented limitation and a reopening condition
 for each pilot. Explicit strict v1 validation passed for all three.
 Local discovery found Application, Audit and Literacy. The repository
