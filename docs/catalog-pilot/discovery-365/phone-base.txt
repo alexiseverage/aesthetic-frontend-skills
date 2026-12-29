@@ -1,0 +1,17 @@
+**A. Logic Waveform Viewers** (`logic-waveform-viewers`)
+Both traces share one time ruler, with square edges and a cursor spanning every lane. Stepping moves the cursor and updates both state readouts together, leaving captured traces fixed. Analog Test Instruments emphasize measurement magnitude and would miss the precise coincidence of digital states.
+
+**B. Three-Way Merge Editors** (`three-way-merge-editors`)
+Align the original clause, both proposals and the assembled result using shared line anchors and distinct change markers. Accepting a proposal updates the document and remaining conflict count together, keeping both alternatives inspectable. A two-way comparison loses the common ancestor that explains the dispute.
+
+**C. 1970s Recipe Card Libraries** (`1970s-recipe-card-libraries`)
+A cream printed card pairs a photographic front with a practical recipe reverse. Keep the Desserts tab, title and serial number visible. Tapping changes the face while preserving the exact filing position. Generic skeuomorphism can imitate paper and tabs without providing the numbered retrieval system.
+
+**D. Character-Cell Spreadsheets** (`character-cell-spreadsheets`)
+Fixed-width figures, labeled axes and an inverse-highlighted cell connect coordinates to calculations. Selecting C8 exposes its stored formula in a separate entry line while the grid displays its result. Editing ticket count recalculates dependent takings. A monochrome financial terminal may look similar but lacks that address-to-formula relationship.
+
+**E. B2B Quick-Order Grid** (`b2b-quick-order-grid`)
+Each compact line groups product code, editable quantity and pack rule. Preserve the invalid quantity, outline its field and explain the permitted increment beside it. Correction updates that line while valid lines remain ready to purchase. A convenience-store back-office grid instead reconciles counted stock against expected inventory.
+
+**F. CPU Flame Graphs** (`cpu-flame-graphs`)
+Stack labeled rectangles upward by call depth, nesting each child within its parent. Width represents inclusive sample count, so the wider of Shadows and Water under Rendering dominates. Tapping expands that subtree to reveal smaller calls. A logic waveform viewer would falsely imply chronological order through horizontal position.

@@ -1,0 +1,17 @@
+**A. Character-Cell Spreadsheets** (`character-cell-spreadsheets`)
+The essential relationship is between an addressed cell, its stored formula and its displayed value. Arrow onto $96 and the entry line reveals `=B4*C4` while the grid retains the amount. Correct the roll price and dependent totals recalculate. A monochrome financial terminal shares the dense, fixed-width appearance but lacks that auditable formula relationship.
+
+**B. Logic Waveform Viewers** (`logic-waveform-viewers`)
+Every signal shares one time axis. Move the hairline to a clock edge and all lane readouts update together while the recorded traces remain fixed. Horizontal runs show held states and vertical edges show transitions. An analog test instrument emphasizes measured magnitude, whereas this task depends on knowing which discrete states coincided.
+
+**C. CPU Flame Graphs** (`cpu-flame-graphs`)
+Stack depth runs upward, and each child rectangle fits within its caller. Width represents inclusive sample count, so the wider export branch accounts for more snapshots. Select it to expand its subtree and investigate expensive descendants. A chronological flame chart would imply timing and execution order that these snapshots cannot establish.
+
+**D. Three-Way Merge Editors** (`three-way-merge-editors`)
+Align the shared original, both translations and the assembled result by subtitle line. Accepting either translation updates the shipping proof and decreases the unresolved count together, while both alternatives remain inspectable. A two-way diff reveals differences but lacks the common ancestor needed to distinguish competing edits from independent changes.
+
+**E. 1970s Recipe Card Libraries** (`1970s-recipe-card-libraries`)
+Course dividers and serial numbers give every printed card a permanent filing address. Choose a plated photograph, turn the card over for ingredients and instructions, then return it to its numbered slot. Generic skeuomorphism could reproduce the paper, tabs and box, but the defining relationship here is between photographic selection, practical cooking information and systematic retrieval.
+
+**F. Desktop Publishing / Early Mac Aesthetic** (`desktop-publishing`)
+The bitmap workspace exists to produce a printed page. Drag the picture box against a column guide and the layout changes accordingly. Switch to the laser proof and the guides disappear, preserving placement with clean typography and printable imagery. An 8-bit pixel aesthetic shares the low-resolution vocabulary but lacks this authoring-to-print relationship.

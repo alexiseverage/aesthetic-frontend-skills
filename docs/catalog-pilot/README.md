@@ -55,3 +55,8 @@ Across the six Markdown files, a whitespace-delimited count including frontmatte
 | Curated same-content study | **Adopt this comparison.** Both editions give the same three sessions on 12 June 2027. To find the 13:30 Sound workshop, the reader follows a time column in the Swiss edition or a stacked event block in the Risograph edition. Each reveals Studio B and the 14:45 end time. Browser checks opened and closed sessions by keyboard, jumped to each edition at 320px without page overflow, reached the design notes by Tab on desktop, and returned to the filtered gallery. Broader demand for further studies remains unmeasured. |
 
 The package passed strict validation, generated-file freshness and 106 tests. The compiled gallery passed 28 browser checks covering discovery, navigation, comparison and link contrast. These checks establish what a visitor can reach and operate. Observing people use the study would answer the separate question of whether it helps them choose.
+
+## Follow-up on unaided discovery
+
+[Three computing assignments tested without a category hint](discovery-365/README.md)
+tied the released choices on both desktop and phone briefs. Existing assignments stayed in place.
