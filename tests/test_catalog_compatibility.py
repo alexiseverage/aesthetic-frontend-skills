@@ -216,6 +216,17 @@ def test_a_heading_edit_that_keeps_the_public_fragment_is_compatible(catalog, tm
     assert result.returncode == 0, result.stdout + result.stderr
 
 
+def test_removing_a_combining_mark_breaks_the_released_fragment(catalog, tmp_path):
+    _, compare = catalog
+    readme = tmp_path / "README.md"
+    readme.write_text("## Рабо\u0301р\n")
+    git(tmp_path, "commit", "-am", "Publish accented heading")
+    readme.write_text("## Рабор\n")
+    result = compare()
+    assert result.returncode == 1
+    assert "README.md lost section #рабо\u0301р" in result.stdout
+
+
 def test_list_example_cannot_hide_or_replace_a_released_section(catalog, tmp_path):
     _, compare = catalog
     readme = tmp_path / "README.md"
@@ -275,6 +286,16 @@ def shallow(catalog, tmp_path, monkeypatch):
         "tag_name": "catalog-2026-12-29-3", "prerelease": False, "draft": False,
     }))
     return checkout
+
+
+def test_latest_preserves_the_candidate_fetched_before_comparison(shallow):
+    git(shallow, "fetch", "--depth=1", "--no-tags", "origin", "HEAD")
+    candidate = git(shallow, "rev-parse", "FETCH_HEAD")
+    result = subprocess.run([*COMMAND, "--latest", "--revision", "FETCH_HEAD"], cwd=shallow,
+                            text=True, capture_output=True)
+    assert result.returncode == 1, result.stdout + result.stderr
+    assert f"Candidate {candidate}" in result.stdout
+    assert "README.md lost section #new-handoff" in result.stdout
 
 
 def test_latest_catches_a_lost_section_added_after_the_historical_release(shallow, tmp_path, monkeypatch):

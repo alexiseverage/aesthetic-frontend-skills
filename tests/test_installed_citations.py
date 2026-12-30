@@ -26,6 +26,20 @@ def installed(tmp_path):
     return shutil.copytree(ROOT / "skills", tmp_path / "skills")
 
 
+def test_shallow_checkout_instructions_fetch_every_installed_pin(installed):
+    prefix = "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/"
+    pins = {
+        target.removeprefix(prefix).split("/", 1)[0]
+        for path in installed.rglob("*.md") if path.stem not in RESEARCH_EXEMPTIONS
+        for target in markdown_targets(path.read_text()).destinations()
+        if target.startswith(prefix)
+    }
+    for source in ("docs/citations/README.md", ".github/workflows/check.yml"):
+        commands = {line.strip() for line in (ROOT / source).read_text().splitlines()}
+        for pin in pins:
+            assert f"git fetch --no-tags --depth=1 origin {pin}" in commands, source
+
+
 def test_merge_editor_proposal_preserves_both_research_records(installed):
     entry = (installed / "aesthetic-literacy/aesthetics/three-way-merge-editors.md").read_text()
     targets = set(markdown_targets(entry).links)
@@ -380,6 +394,21 @@ def test_accented_citations_at_the_pinned_revision_decode_once(tmp_path):
     assert result.returncode == 1
     assert "missing research file" in result.stdout and "%2562elle" in result.stdout
     assert "broken research anchor" in result.stdout and "%25C3%25A9" in result.stdout
+
+
+def test_pinned_github_anchor_preserves_the_combining_acute(tmp_path):
+    # GitHub's rendered permalink for DS05 at the review revision includes U+0301.
+    guide = tmp_path / "SKILL.md"
+    target = f"{REVIEW_BLOB}dungeon-synth.md#ds05--зорюшка--рабо"
+    guide.write_text(f"[Literal]({target}\u0301р) and [encoded]({target}%CC%81р)\n")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert f"2 citations at {REVIEW}" in result.stdout
+
+    guide.write_text(f"[Missing accent]({target}р)\n")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "broken research anchor" in result.stdout and "#ds05--" in result.stdout
 
 
 def test_list_example_does_not_hide_headings_or_citations(tmp_path):
