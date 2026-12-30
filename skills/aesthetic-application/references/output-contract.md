@@ -30,7 +30,7 @@ Include all four sections in a full handoff.
 3. Component Notes
    - Buttons, cards, inputs, navigation, hero/header, headings, dividers, links, badges/tags, modals/overlays, alerts/notifications, and icons.
 4. Flags
-   - WCAG contrast risks, reduced-motion risks, dark-mode gaps, aesthetic fatigue risk, and unresolved blend/user-decision conflicts.
+   - WCAG contrast risks, reduced-motion risks, dark-mode gaps, aesthetic fatigue risk, and decisions awaiting user input.
 
 ## Quality bar
 
@@ -38,3 +38,9 @@ Include all four sections in a full handoff.
 - Every dimension should map back to the canonical entry's 7-dimension profile.
 - CSS and token suggestions should preserve non-negotiables before decorative variants.
 - Cultural markers should explain what to include and what to avoid so the output does not collapse into a generic theme.
+
+## Format and coverage
+
+Use the [token table](token-template.md) and [component coverage](component-notes-contract.md) for a full handoff. Translate values into the requested system. For DTCG JSON use the [2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) and the [typed Y2K example](../EXAMPLES.md). Keep JSON free of prose and Markdown fences.
+
+For text contrast, check actual foreground and backing pairs against the applicable AA threshold (4.5:1 normal, 3:1 large). Give checked alternatives where needed. Identify uncertain backing, missing dark-mode treatments and reduced-motion fallbacks.

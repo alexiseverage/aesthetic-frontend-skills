@@ -5,7 +5,7 @@
 Tasks that should activate this skill:
 
 1. "I want my app to have a Y2K vibe. What does that actually mean in design terms?"
-2. "Give our product a 60s psychedelic aesthetic."
+2. "Which cues distinguish 60s psychedelia from Op Art?"
 3. "What's the difference between vaporwave and synthwave?"
 4. "We want something retro but not old-fashioned. Kind of futuristic retro."
 5. "Describe dark academia as a design aesthetic. What are its defining visual properties?"
@@ -73,3 +73,7 @@ Why it fails: Art Deco is formally premium, but its connotation includes 1920s G
 > User: "Make it feel kind of retro." Agent: "Here's your retro color palette: warm oranges, browns, and avocado green..."
 
 Why it fails: "Retro" spans at least 5 distinct aesthetics (70s Americana, 80s pop, Y2K, early internet, skeuomorphic hardware). The agent must ask one targeted disambiguation question before producing any design decisions.
+
+## Choosing versus editing
+
+“Give our product a 60s psychedelic aesthetic” requests an edit. Hand the direction and product scope to Apply once the intended style is clear. For “Which Bauhaus fonts suit the navigation?” explain type and legibility at label size. Skip an unrelated palette breakdown.

@@ -32,6 +32,8 @@ direction can come straight here.
    alone, refer to visible regions and states. If the user has supplied neither
    project access nor visual evidence, request the relevant files or screenshot.
 
+For a requested deeper recognition review, compare the same state with and without identifying artwork and names. Isolate a working group and its result. Name a cue that could transfer to another task and distinguish it from a close neighbor. Restore the original view. Mark unavailable comparisons unverified.
+
 ## Return the report
 
 Give the report in chat. Keep it brief enough for the user to select a finding by number.
@@ -45,7 +47,7 @@ Give the report in chat. Keep it brief enough for the user to select a finding b
   describe the observed trait, identify the relevant cue from the canonical entry,
   and give a specific action. Explain uncertainty where it affects the recommendation.
   If the evidence supports the implementation, say there are zero recommended fixes.
-- **On a repeat audit**, keep the original numbers and mark each finding resolved,
+- **On a repeat audit**, retrieve the original report first. Ask for it if unavailable before assigning statuses. Keep the original numbers and mark each finding resolved,
   still present, partly resolved, or unverified with current evidence. Give any new
   finding a new number.
 
@@ -55,3 +57,12 @@ same report with its numbering at the requested path or a sensible project-local
 A follow-up request to implement selected findings belongs to `aesthetic-application`;
 carry their numbers, locations, target aesthetic, chosen variant or emphasis, and
 original scope to Apply. Use the original report as the reference on a repeat review.
+
+## Outrun station selector example
+
+A screenshot shows Synthwave’s converging road grid under the station names. No playback or keyboard behavior was inspected.
+
+1. The active station uses color alone. Add a persistent lane marker beside its name.
+2. Bright lines cross the small frequency labels. Stop the lines at the label backing.
+
+“Fix only 2” goes to Apply. On a new screenshot showing clear backing but no active station, report **1 unverified** and **2 resolved**. Leave the first finding open. A later screenshot of the selected state can settle it.

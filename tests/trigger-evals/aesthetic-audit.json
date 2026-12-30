@@ -1,6 +1,7 @@
 {
   "skill": "aesthetic-audit",
   "should_trigger": [
+    {"request": "Recheck issues 1 and 2 on the Outrun selector from this new screenshot.", "reason": "Recover the report and mark unseen states unverified."},
     {
       "request": "How faithfully does this settings page express Y2K?",
       "reason": "Reviews an existing page against a chosen aesthetic."
