@@ -19,78 +19,79 @@ subsets: []
 
 # Lotto Scratcher Commerce
 
-Lotto Scratcher Commerce is a ticket-first vernacular commerce aesthetic built from printed scratch-off objects, high-saturation prize hierarchy, concealed reveal fields, retail-counter optimism, validation artifacts, and specimen/no-cash-value safety framing. It is not casino glam; it is paper-first chance ephemera.
+A scratch ticket sells a game at a glance, then tells the reader how to check a result. Start with the comparison the reader will make. Which part stays visible, which part opens and which prize or score belongs to it?
 
 ## Scope
 
-Use it for demo scratch-card interfaces, drag-to-reveal moments, instant-win-inspired onboarding, prize-grid layouts, fictional promotion artifacts, and state-lottery ephemera studies. Avoid it for real-money gambling UX, casino interiors, sportsbook odds boards, table games, or luxury nightlife branding.
+Use this direction for fictional scratch cards, puzzle reveals and studies of retail ephemera. Keep any demo clearly non-redeemable. Avoid real-money gambling flows.
 
-The [reviewed sample](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/800565f4c85101e2fc3de12558a278ead9d4244e/knowledge/aesthetics/lotto.md#direct-media-audit) contains four stills of two Wisconsin ticket designs, each covered and revealed. The inherited count of 20 and the standard rating remain unverified.
+The [independent review](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/9f87ced0569fb17257ca99a0e2a31146b9b50a26/knowledge/aesthetics/lotto.md#independent-review-2026-12-29) supports **standard** for 35 designs across 50 stills from Wisconsin, South Carolina and Ohio. It includes the [earlier comparison](https://github.com/alexiseverage/aesthetic-frontend-skills/blob/800565f4c85101e2fc3de12558a278ead9d4244e/knowledge/aesthetics/lotto.md#direct-media-audit) of four stills showing two Wisconsin games covered and revealed. June’s original count of 20 remains unverified.
 
 ## 7-Dimension Profile
 
-**Palette**: High-saturation retail brights: red, orange, yellow, cyan, electric blue, lime, magenta, purple, prize-led contrast, and metallic gold/silver cues for premium tickets. Muted archival paper-lottery tones are secondary.
+**Palette**: Choose a bright accent for the offer and a separate high-contrast field for checking results. In Lion’s Share, gold marks on purple give way to black numbers on pale green.
 
-**Type**: Oversized block or script display type, thick black outlines, bevel/inline highlights, drop shadows, prize-first headline hierarchy, compact utility microcopy, validation labels, and instruction text.
+**Type**: Set the short title in bold outlined lettering or script. Give game numbers, prize labels and instructions a compact, consistent reading order. The title can stay large even when the prize line disappears.
 
-**Texture**: Printed-paper substrate, paper grain, foil shine, halftone/security print, matte grey/silver latex scratch fields, chipped scratch edges, residue, debris, currency swirls, radial bursts, faux chrome/gem shine, and dense legal labeling.
+**Texture**: A solid illustration can cover the field. Veggie Cash uses green peas on black. Gold Vault Extra Play suggests metal with highlights and shadows. Paper grain, grey/silver latex, residue and debris are optional simulations. The images cannot identify the coating.
 
-**Shape**: Rectangular ticket frames, dense play grids, reveal circles/medallions, dotted separators, price badges, lottery/specimen badges, prize labels, barcode strips, void markers, validation boxes, and laddered bonus compartments.
+**Shape**: Frame each game or number its play spots. Reindeer Countdown numbers scattered figures. Bonus Cash Wheel points from a central grid to labeled wedges.
 
 **Motion**: The stills show no gesture or timing. In the proposed interaction, dragging uncovers only the brush path. A single brush click leaves a small mark. Require substantial coverage for the brush to finish. Offer a separate Reveal button that works by keyboard or pointer without dragging.
 
-**Spatial**: Mini-poster at top plus mini-form below, dense compartment stacks, low whitespace, denomination/title/top-prize/instructions/winning-numbers/your-numbers/prize/bonus/legal-footer sequencing.
+**Spatial**: Pair the retail headline with a compact form. On Hot Hand Blackjack the headline sits left of four hands. Alternating bands give way to rules that keep each hand, dealer total and amount together.
 
-**Cultural markers**: Scratch zones, winning numbers/your numbers, multiplier badges, top-prize bursts, dollar signs/cash/gold bars/coins, serials/barcodes, validation text, void/specimen markers, state-lottery framing, convenience-store optimism, fictional disclaimers.
+**Cultural markers**: A price badge, issuer name, multiplier instruction and validation area recall a printed counter sale. Invent a clearly fictional issuer and use an unmistakable specimen mark in place of a genuine validation code.
 
 ## Non-Negotiables
 
 **Non-negotiables**:
 
-- Ticket object model with printed-paper and validation artifacts.
-- Concealed/reveal scratch mechanics or clear scratch-zone quotation.
-- Prize-first dense hierarchy and retail-counter context.
-- Fictional, non-redeemable, no-cash-value framing for demos.
+- A compact ticket with a prominent offer and smaller play instructions.
+- An identifiable covered field and a rule for checking its contents against a target, key or other revealed values.
+- A result that stays attached to its own hand, row or puzzle.
+- Visible fictional, non-redeemable, no-cash-value framing for demos.
 
 ## Connotation
 
-**Mode:** nostalgic quotation or authentic retail ephemera mode.
-
-It quotes the optimism and tactile density of scratch-off tickets while avoiding real-money gambling UX. Preserve clearly fictional/specimen copy.
+**Mode:** nostalgic quotation or a study of retail ephemera. The bright promise attracts attention. The small print earns its space by explaining what to check.
 
 ## Related / Subsets
 
-- `casino` is a sister gambling/chance-commerce aesthetic, but lotto is ticket-first, paper-first, reveal-first, and retail-counter oriented rather than table/room oriented.
-- `convenience-store-backoffice` shares lottery/counter context, but lotto is consumer-facing printed chance commerce.
-- `b2b-quick-order-grid` only overlaps in grid density; lotto grids are play/reveal compartments, not procurement rows.
+[Casino Neon Tableplay](casino.md) might organize a blackjack exercise around seats and stakes. Hot Hand Blackjack instead asks readers to compare four printed hands with their respective dealer totals. A chip can even be a scratch ticket’s multiplier symbol, as in Fish & Chips.
 
-Crossword scratchers, bingo scratchers, and premium foil tickets are internal modes, not separate canonical subsets yet.
+For the same shop, a [back-office grid](convenience-store-backoffice.md) reconciles stock against a count and a [quick-order grid](b2b-quick-order-grid.md) pairs a supplier variant with an editable quantity. Neither job needs a prize reveal. Crossword and bingo tickets are variations within Lotto.
 
 ## Frontend / UI Guidance
 
-Build a ticket frame with discrete scratch compartments, brush-path reveal, progress threshold, keyboard/button fallback, validation/specimen markings, and clear no-cash-value text. Keep essential instructions on solid high-contrast plaques.
+Read the instructions before moving small labels into a validation strip. On South Carolina’s Junior Jumbo Bucks, **Serial Number** is the target. The revealed 9 matches a 9 in the lower right. Keep that target with the comparison even on a narrow screen.
+
+## Information Structure / Interaction
+
+**Source observation**: Wild Cherry Crossword shows two readable grids beneath covered letters. Its first key sits to the left of its puzzle and the second to the right. Both keys stay visible after the letters appear.
+
+**Proposed adaptation**: For a spelling challenge, keep both grids legible while the reader uncovers a letter. Mark each match and show a word count beside the appropriate key. Let “Reveal letter” produce the same result with the keyboard or a tap. Announce the letter and updated counts. At narrow widths put each key directly below its puzzle. If a reader must scroll past the next puzzle to find the first score, the grouping has failed.
 
 ## CSS Translation
 
-- Color roles: `--bg-ticket`, `--accent-prize`, `--accent-burst`, `--foil-gold`, `--latex-scratch`, `--ink-legal`, and `--line-validation`.
-- Borders/dividers: perforations, dotted separators, compartment frames, barcode blocks, and validation boxes.
-- Radius language: mostly square ticket geometry with occasional medallions/badges.
-- Effects: halftone, foil gradients, paper grain, scratch residue, and reveal masks away from essential copy.
-- Layout: top prize poster, central play grid, bonus compartments, and legal footer.
-- Motion: pointer/touch scratch reveal plus accessible non-pointer controls.
+- Give the ticket and the revealed field separate fills. Keep the key on a solid surface with a distinct focus outline for its controls.
+- Start with a square frame and a 2px rule around each puzzle and its key. Use a smaller dotted divider between the score bands.
+- Reserve foil gradients, paper grain and scratch residue for nonessential artwork. Keep a clear margin around the specimen notice.
+- Use a grid for the headline and play area. Stack them when space runs short. Keep each key in the same group as its puzzle.
+- Apply the mask to the covered field alone. Skip animated clearing and particles under reduced motion.
 
 ## Typography / Fonts
 
-Use display type for ticket title and prize claims; use condensed/tabular utility type for instructions, numbers, serials, barcodes, and legal/specimen copy.
+Try a heavy sans or script for a short title. Use a readable system sans for instructions and `font-variant-numeric: tabular-nums` for aligned scores. Let “Letters revealed” wrap before its count gets pushed into the next group.
 
 ## Cultural / Ethical Notes
 
-Do not create deceptive gambling flows. Mark demos and promotions as fictional or non-redeemable when appropriate, avoid real-money conversion pressure, and provide accessible alternatives to drag-only mechanics.
+Do not create deceptive gambling flows. Keep the specimen notice visible after reveal. Avoid real-money conversion pressure and never require dragging.
 
 ## Anti-Patterns
 
-- Casino chips, felt, roulette, dealers, or sportsbook odds boards.
-- A single click on the scratch field that clears the entire coating.
+- A table scene that displaces the numbered ticket fields or their instructions.
+- A brush that clears every field on first contact, or a gesture with no equivalent button.
 - Real-money urgency or manipulative gambling copy.
 - Metallic effects behind critical instructions.
 - Coupon/flyer design without conceal/reveal ticket logic.
