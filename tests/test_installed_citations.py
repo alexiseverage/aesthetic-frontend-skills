@@ -362,3 +362,58 @@ def test_unused_pins_are_checked_without_counting_as_reader_citations(tmp_path):
     assert result.returncode == 1
     assert "missing research file" in result.stdout
     assert f"2 citations at {REVISION}" in result.stdout
+
+
+def test_accented_citations_at_the_pinned_revision_decode_once(tmp_path):
+    guide = tmp_path / "SKILL.md"
+    guide.write_text(f"""[Literal]({REVIEW_BLOB}belle-epoque-posters.md#belle-époque-posters)
+[Encoded]({REVIEW_BLOB}%62elle-epoque-posters.md#belle-%C3%A9poque-posters)
+""")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert f"2 citations at {REVIEW}" in result.stdout
+
+    guide.write_text(f"""[Path]({REVIEW_BLOB}%2562elle-epoque-posters.md#belle-époque-posters)
+[Fragment]({REVIEW_BLOB}belle-epoque-posters.md#belle-%25C3%25A9poque-posters)
+""")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "missing research file" in result.stdout and "%2562elle" in result.stdout
+    assert "broken research anchor" in result.stdout and "%25C3%25A9" in result.stdout
+
+
+def test_list_example_does_not_hide_headings_or_citations(tmp_path):
+    guide = tmp_path / "SKILL.md"
+    guide.write_text(f"""- ```md
+  ## Real
+  [Example]({REVIEW_BLOB}missing.md)
+  ```
+
+## Real
+## Real
+
+[First](#real) and [second](#real-1)
+[Study]({REVIEW_BLOB}belle-epoque-posters.md#belle-époque-posters)
+[Audit]({REVIEW_BLOB}belle-epoque-posters.md#direct-media-audit)
+""")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert f"2 citations at {REVIEW}" in result.stdout
+
+    guide.write_text(guide.read_text() + "\n[Third](#real-2)\n")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "broken local anchor" in result.stdout and "#real-2" in result.stdout
+
+
+def test_local_accented_heading_excludes_frontmatter(tmp_path):
+    (tmp_path / "Café#1.md").write_text("---\nname: Guide\n---\n# Café\n")
+    guide = tmp_path / "SKILL.md"
+    guide.write_text("[Guide](Caf%C3%A9%231.md#café)\n")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+
+    guide.write_text("[Metadata](Café%231.md#name-guide)\n")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "broken local anchor" in result.stdout and "#name-guide" in result.stdout
