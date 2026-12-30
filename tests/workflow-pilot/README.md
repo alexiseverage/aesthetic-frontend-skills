@@ -8,6 +8,8 @@ The [Y2K and Early Internet comparison](y2k-early-internet.md) checks which cues
 
 The [DTCG JSON export trial](tokens.md) checks the worked example and a machine-readable handoff for this page.
 
+The [radio guide trial](radio/README.md) follows two independent readings from a choice between Risograph and Punk Zine through a three-surface handoff and repeat review of the working settings form.
+
 The [scope checks](results/scope/README.md) compare partial and full handoffs, a selective repair, a repeat review and project-specific connotation choices.
 
 The [Classic Ray-Traced CGI label-backing trial](raytrace-label.md) compares fixed-view material studies and checks the 320 px version with scripts and GPU rendering disabled.

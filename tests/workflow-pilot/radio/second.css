@@ -1,0 +1,51 @@
+
+:root {
+  --canvas: #fff7e5;
+  --panel: var(--canvas);
+  --ink: #152769;
+  --accent: #ed2866;
+  --edge: var(--ink);
+}
+
+.settings-panel {
+  border: 0;
+  border-block: .2rem solid var(--edge);
+  padding-inline: 0;
+}
+
+h1 {
+  isolation: isolate;
+  position: relative;
+  padding-top: 3.5rem;
+  background: var(--canvas);
+}
+
+h1::before, h1::after {
+  content: "";
+  display: block;
+  height: 1.75rem;
+  width: 58%;
+  mix-blend-mode: multiply;
+  position: absolute;
+  top: 0;
+}
+
+h1::before {
+  background: var(--ink);
+}
+
+h1::after {
+  background: var(--accent);
+  top: .75rem;
+  left: 42%;
+}
+
+.setting { flex-wrap: wrap; }
+select { background: var(--panel); border: 1px solid; color: inherit; }
+input { accent-color: var(--ink); }
+.save-button {
+  color: var(--panel);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+:focus-visible { outline: .2rem solid var(--ink); outline-offset: .2rem; }
