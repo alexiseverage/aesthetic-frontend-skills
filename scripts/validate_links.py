@@ -3,8 +3,8 @@
 
 from __future__ import annotations
 
-import re
 import sys
+import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import unquote, urlparse
@@ -51,7 +51,11 @@ def markdown_anchors(text: str) -> set[str]:
         inline = next(blocks)
         heading = "".join(token.content for token in inline.children
                           if token.type in {"text", "code_inline"})
-        base = re.sub(r"[^\w -]", "", heading.strip().lower()).replace(" ", "-")
+        # GitHub preserves combining marks, which Python's \w excludes.
+        base = "".join(
+            char for char in heading.strip().lower()
+            if char.isalnum() or char in "_ -" or unicodedata.category(char).startswith("M")
+        ).replace(" ", "-")
         anchor = base
         number = 0
         while anchor in anchors:

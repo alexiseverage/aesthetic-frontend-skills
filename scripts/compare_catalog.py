@@ -129,13 +129,14 @@ def main():
     baseline.add_argument("--latest", action="store_true", help="fetch the latest stable release via gh")
     parser.add_argument("--revision", help="candidate revision (default: working tree)")
     args = parser.parse_args()
+    # Fetching the latest stable tag replaces FETCH_HEAD, a valid candidate ref.
+    revision = commit(args.revision) if args.revision else None
     try:
         base = latest_release() if args.latest else commit(args.baseline)
     except ValueError as exc:
         parser.error(f"unavailable latest baseline, {exc}")
     except subprocess.CalledProcessError:
         parser.error(f"unavailable baseline {args.baseline!r}, fetch the release commit first")
-    revision = commit(args.revision) if args.revision else None
     print(f"Release {base}")
     print("Candidate", revision or f"working tree at {commit('HEAD')}")
     try:

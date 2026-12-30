@@ -25,6 +25,10 @@ def test_wisconsin_ticket_states_are_distinct_from_web_behavior():
     demo = next(line for line in evidence.splitlines() if "`demo`" in line)
     assert "`cherry-covered`" in demo and "`cherry-open`" in demo
     assert "· Proposed" in demo and "keyboard" in demo
+    editions = next(line for line in evidence.splitlines() if "`editions`" in line)
+    assert "· Documented" in editions and "`wi-2768-rules`" in editions
+    confidence = editions.split("|")[3]
+    assert "High" in confidence and "issuer" in confidence and "only the pea" in confidence.lower()
 
 
 def test_lotto_counts_distinct_issuer_designs_and_preserves_the_june_gap():
