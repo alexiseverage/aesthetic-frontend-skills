@@ -210,3 +210,17 @@ def test_a_heading_edit_that_keeps_the_public_fragment_is_compatible(catalog, tm
     path.write_text(path.read_text().replace("## Scope", "## Scope!"))
     result = compare()
     assert result.returncode == 0, result.stdout + result.stderr
+
+
+def test_list_example_cannot_hide_or_replace_a_released_section(catalog, tmp_path):
+    _, compare = catalog
+    readme = tmp_path / "README.md"
+    example = "- ```md\n  ## Quick install\n  ```\n\n"
+    readme.write_text(example + "Quick [install](#quick-install)\n---\n")
+    result = compare()
+    assert result.returncode == 0, result.stdout + result.stderr
+
+    readme.write_text(example)
+    result = compare()
+    assert result.returncode == 1
+    assert "README.md lost section #quick-install" in result.stdout
