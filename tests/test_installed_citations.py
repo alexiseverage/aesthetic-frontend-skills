@@ -39,7 +39,15 @@ def test_merge_editor_proposal_preserves_both_research_records(installed):
 def test_lotto_reader_can_separate_the_sample_from_the_proposed_brush(installed):
     entry = (installed / "aesthetic-literacy/aesthetics/lotto.md").read_text()
     assert f"{REVIEW_BLOB}lotto.md#direct-media-audit" in markdown_targets(entry).links
+    updated = "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/9f87ced0569fb17257ca99a0e2a31146b9b50a26/"
+    assert f"{updated}knowledge/aesthetics/lotto.md#independent-review-2026-12-29" in markdown_targets(entry).links
     scope = entry.split("## Scope")[1].split("## 7-Dimension Profile")[0].lower()
+    for detail in ("35 designs", "50 stills", "south carolina", "ohio"):
+        assert detail in scope
+    assert "casino.md" in markdown_targets(entry).links
+    guidance = entry.split("## Frontend / UI Guidance")[1].split("## CSS Translation")[0]
+    assert "Serial Number" in guidance and "Junior Jumbo Bucks" in guidance
+    assert "Reveal" in guidance and "key" in guidance
     for detail in ("four stills", "two wisconsin", "covered", "revealed", "20", "standard", "unverified"):
         assert detail in scope
     motion = entry.split("**Motion**:")[1].split("**Spatial**")[0].lower()
