@@ -1,6 +1,7 @@
 {
   "skill": "aesthetic-application",
   "should_trigger": [
+    {"request": "Return only two notes for my Outrun station selector.", "reason": "Partial handoff without edits or a full token table."},
     {
       "request": "Fix only finding 2 from the settings page review. Keep the other finding for later.",
       "reason": "Requests a scoped edit identified by an existing audit finding."

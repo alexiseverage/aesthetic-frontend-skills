@@ -48,6 +48,8 @@ metadata:
 
 ## Summary
 
+### Choose the requested output
+
 Use the named aesthetic directly or carry forward the canonical slug, variant or emphasis, and project scope from Choose. Translate the entry into decisions about the requested surface.
 
 - **Project edit.** For “make this page look Y2K” with write access, inspect the page, its components and theme conventions. Apply the defining cues within that scope, reuse existing components and tokens, and preserve working controls and content. Check the diff and exercise the affected behavior. Inspect a render when available. Summarize the actual edits and checks, including any visual uncertainty.
@@ -88,7 +90,7 @@ Before producing tokens or component notes, load the canonical dictionary entry 
 
 - Discover the slug with `aesthetic-literacy/references/aesthetic-index.md` when needed.
 - Load `aesthetic-literacy/aesthetics/<slug>.md` as the normal app-design source.
-- Load `references/output-contract.md` before drafting the final handoff.
+- For a full specification, load the [handoff contract](references/output-contract.md). For partial requests consult only the relevant section.
 
 Do not load root research logs for normal app-design workflows. Root `knowledge/aesthetics/` profiles and append-only logs are provenance, maintenance, or research resources; load them only when the user explicitly asks for provenance, maintenance, or research detail, or when the canonical entry flags uncertainty that must be source-checked.
 
@@ -134,9 +136,13 @@ Use the brief and available project evidence to establish relevant constraints:
 
 ### Step 4 — Make concrete per-dimension decisions
 
-Work through all 7 dimensions. Every decision must be an implementable value:
+Map the entry’s defining relationships to working parts of the requested surface. What stays fixed, what changes after an action, and what can someone read or do as a result? Check whether the relationship could work with ordinary copy on another task. Keep this reasoning internal for a restricted output.
 
-| Dimension | Required output |
+For an Outrun station selector, carry Synthwave’s racing emphasis into converging lane rules under the choices. Move a marker between lanes on selection. Keep station labels and the checked state steady and readable.
+
+Consider all seven dimensions. Supply concrete values for the requested decisions only.
+
+| Dimension | Implementation choices |
 |---|---|
 | **Palette** | Hex values with role assignment (background, surface, primary, secondary, accent) |
 | **Typography** | Family and fallback stack, weight, size, line height, tracking and casing for each text role the surface uses |
@@ -148,70 +154,41 @@ Work through all 7 dimensions. Every decision must be an implementable value:
 
 ### Step 5 — Resolve conflicts
 
-If the aesthetic blend creates conflicts, resolve them explicitly:
-
-- Name both parent aesthetics
-- Identify the specific dimension where they conflict
-- State the resolution per-dimension:
-  - Which parent wins?
-  - Or: a synthesis value that serves both?
-  - Or: the conflict is user-resolved (flag it, don't guess)
-
-Do not produce an unresolved blend. Unresolved blends produce incoherent output.
+For blends, name each conflicting dimension and choose the parent or combined treatment that serves the brief. If the constraints make a decision impossible, preserve the working treatment and identify the precise user decision needed before delivering that part. Continue independent work. Keep proposed values separate from observed measurements.
 
 ### Step 6 — Deliver the requested result
 
-For an edit, implement the decisions on the requested surface and report the result as described above. For a full developer handoff, use all four sections below. For a partial handoff, limit coverage to the requested sections, tokens or controls. Keep the defining cues in the decisions you supply.
+For edits and repairs, compare the default and changed states, including focus, long labels and reduced motion where relevant. Check whether the defining cue survives without a decorative image. Verify the actual task, including persistence if relevant. Report observed results and any limits. Keep repairs scoped to the requested finding numbers.
 
----
+For handoffs, use only the requested format. Check derived values independently, including color blends, contrast and the position of time labels against the full interval. Parse raw JSON before returning it. For a full specification use the [four-section contract](references/output-contract.md). For notes alone, see the [two-control example](references/component-notes-contract.md).
 
 ## Developer Handoff Format
 
+Use this directory for a full specification. For partial requests follow only the requested links.
+
 ### 1. Token Specification
 
-A flat, system-agnostic table of all token values covering Color (7 tokens), Typography (by text role), Shape (3), Motion (3), Spacing (6), and Layout (4 optional). Translate into your project's token system (CSS custom properties, Tailwind config, DTCG JSON, Sass variables, Swift/Android tokens, etc.).
-
-Load [references/token-template.md](references/token-template.md) for the full blank template with all token names, categories, and notes.
-
-> **Output format note**: The token table is the primary, format-agnostic output. If the developer explicitly requests DTCG JSON, CSS custom properties, or Tailwind config, translate into the requested format. For DTCG JSON, use the [2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) and the [Y2K export](EXAMPLES.md).
+Use the [token table](references/token-template.md) or the requested export format.
 
 ### 2. Cultural Markers
 
-**Include (3–5 signals)**:
-- Signal 1
-- Signal 2
-- Signal 3
-
-**Avoid (2–3 signals)**:
-- Anti-signal 1
-- Anti-signal 2
+Use the [signal counts](references/output-contract.md) for full specifications.
 
 ### 3. Component Notes
 
-Brief, implementable notes for 12 key UI components: Buttons, Cards, Inputs, Navigation, Hero/header, Headings, Dividers, Links, Badges/tags, Modals/overlays, Alerts/notifications, Icons.
-
-Load [references/component-notes-contract.md](references/component-notes-contract.md) for the full component coverage contract.
+See [scoped and full coverage](references/component-notes-contract.md).
 
 ### 4. Flags
 
-Flag decisions for the developer.
+Use the [quality checks](references/output-contract.md) to distinguish verified constraints from open decisions.
 
-- **WCAG conflicts**: Report the affected roles and checked alternatives from Step 3 (4.5:1 for normal text, 3:1 for large text).
-- **Reduced-motion**: Note if the aesthetic is motion-dependent (effects that disappear under `prefers-reduced-motion`)
-- **Dark mode gaps**: If a dark mode variant was not produced, note it
-- **Aesthetic fatigue risk**: If the aesthetic is in "peak saturation" stage, note it for timing awareness
-- **Blend conflicts unresolved**: Any conflicts from Step 5 that were flagged for user decision
+## Gotchas
+
+Never infer that a whole aesthetic fails contrast. Check actual pairs. A request for component notes alone needs no token table.
 
 ## Examples
 
 Load [EXAMPLES.md](EXAMPLES.md) when uncertain about output format, token table structure, or how to handle blend conflicts. Contains a complete Y2K spec, brutalist+WCAG resolution, and Art Deco blend example.
-
-## Gotchas
-
-- **Never output prose descriptions instead of tokens.** The developer needs `#C0C0C0`, not "metallic surfaces". Every output must be an implementable value.
-- **Don't declare an aesthetic incompatible with WCAG AA without checking.** Raw brutalism (black on white, white on black) trivially meets AA. Identify the actual conflicting color pairs — don't make blanket incompatibility claims.
-- **Never leave a blend unresolved.** "Combining the elegance of X with the clean lines of Y" is a brief, not a spec. Name the conflict dimension and produce explicit per-dimension decisions.
-- **Include Cultural Markers in every full handoff.** Explain which signals to include and avoid so a developer can preserve the direction.
 
 ## References
 

@@ -1,6 +1,7 @@
 {
   "skill": "aesthetic-literacy",
   "should_trigger": [
+    {"request": "Which direction fits a night driving station selector with converging road lines?", "reason": "Choose a direction and preserve the Outrun emphasis."},
     {
       "request": "What design direction fits a listening room inspired by the translucent portable music players I grew up with?",
       "reason": "Asks to choose an aesthetic from material and era cues."

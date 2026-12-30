@@ -76,7 +76,7 @@ Do NOT apply when the request is purely about component implementation, layout s
 
 ## The 7-Dimension Framework
 
-Every aesthetic is a system expressible along 7 formal dimensions. Always characterize all 7. Never reduce an aesthetic to one dimension alone (typically palette).
+Every aesthetic is a system expressible along 7 formal dimensions. Consider all seven when reasoning. Match the answer to the question. For a font question, explain the relevant type roles and give the distinguishing cue. Reserve a full breakdown for a full characterization. Never reduce an aesthetic to one dimension alone (typically palette).
 
 | # | Dimension | What it covers |
 |---|---|---|
@@ -90,7 +90,7 @@ Every aesthetic is a system expressible along 7 formal dimensions. Always charac
 
 ### Non-Negotiables
 
-Each aesthetic has 2–4 non-negotiable dimensions or properties. Removing them destroys the aesthetic identity even if other dimensions are correct. Always identify non-negotiables explicitly.
+Each aesthetic has 2–4 non-negotiable dimensions or properties. Removing them destroys the aesthetic identity even if other dimensions are correct. Identify the defining relationships relevant to the question. Separate what the source depicts from how it organizes attention. Explain how that relationship could guide a different task, marking proposals as such.
 
 Y2K makes imagined technology legible through construction. Give the control an inset face, a raised edge, or a housing that organizes the task. Rounded chrome capsules and angular consoles with flat-color bevels can both express this relationship. [Y2K entry](aesthetics/y2k.md)
 
@@ -114,7 +114,7 @@ Dictionary entries are co-located with this skill in the `aesthetics/` subdirect
 
 **Lookup by slug**: `aesthetics/<slug>.md` (relative to this SKILL.md)
 
-For installed users, start with the skill-local index at `references/aesthetic-index.md`. An exact canonical label or slug selects its own entry, including a subset with a canonical slug. An alias selects its owning entry, and a redirect points to its successor. A named variant selects its parent and supplies an emphasis to carry into the application brief. Load `aesthetics/<slug>.md` for the selected entry.
+For a known slug, open its file directly and follow any redirect. Otherwise search the matching rows in `references/aesthetic-index.md`. An exact canonical label or slug selects its own entry, including a subset with a canonical slug. An alias selects its owning entry, and a redirect points to its successor. A named variant selects its parent and supplies an emphasis to carry into the application brief. Load `aesthetics/<slug>.md` for the selected entry.
 
 Do not load root research logs for normal app-design workflows. Root `knowledge/aesthetics/` resources are provenance, maintenance, or research materials; use them only when the user explicitly asks for provenance, maintenance, or research detail, or when a canonical entry flags uncertainty that must be source-checked.
 
@@ -166,7 +166,7 @@ Load [EXAMPLES.md](EXAMPLES.md) when uncertain about output format, ideal respon
 
 - **Consider all seven dimensions.** For Y2K, explain how shape, surface or lighting, and type work together to make the imagined device legible.
 - **Don't conflate neighboring aesthetics.** Vaporwave and synthwave share palette adjacency but differ in origin, cultural loading, and formal properties. Conflating them produces a hybrid with neither aesthetic coherence nor cultural clarity.
-- **Keep the requested variant in the brief.** An Outrun request selects Synthwave with its racing and grid-road emphasis. A request for the broader Synthwave aesthetic leaves the choice of scene open. Use the entry's Related / Subsets section for comparison when the requested name has no indexed match.
+- **Keep the requested variant in the brief.** An Outrun station selector selects Synthwave (`synthwave`) with the racing and grid-road emphasis. Carry the station selector and variant into Apply or Audit. A request for the broader Synthwave aesthetic leaves the choice of scene open. Use the entry's Related / Subsets section for comparison when the requested name has no indexed match.
 - **Don't skip disambiguation for vague descriptors.** "Retro" spans at least 5 distinct aesthetics. Ask one targeted question before producing any design decisions.
 - **Always run a connotation audit before confirming a historical aesthetic.** Art Deco may read as "timeless luxury" or "Gilded Age excess" depending on execution context. Surface the ambiguity first.
 
