@@ -188,3 +188,14 @@ def test_public_markdown_uses_portable_examples():
                 failures.append(f"{path.relative_to(REPO_ROOT)}:{line_number}: {line}")
 
     assert not failures
+
+
+def test_pr_and_main_check_the_latest_release_with_read_only_access():
+    import yaml
+
+    workflow = yaml.load((REPO_ROOT / ".github/workflows/check.yml").read_text(), Loader=yaml.BaseLoader)
+    assert "pull_request" in workflow["on"] and "main" in workflow["on"]["push"]["branches"]
+    assert workflow["permissions"] == {"contents": "read"}
+    steps = workflow["jobs"]["validate"]["steps"]
+    assert any("python3 scripts/compare_catalog.py --latest" in step.get("run", "")
+               and "if" not in step and "continue-on-error" not in step for step in steps)

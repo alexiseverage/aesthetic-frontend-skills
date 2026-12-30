@@ -65,18 +65,41 @@ One read-only run on each package (Codex CLI 0.166.0, gpt-6.2-sol, low reasoning
 
 ### Release comparison (#342)
 
-Run the following from the repository root with the validation dependencies installed.
-The script defaults to the working tree. Pass a commit for a reproducible report.
-A shallow clone needs the release commit fetched by CI.
+Pull requests and pushes to `main` check two releases. `make check` includes
+the historical comparison. A separate CI step checks the latest stable catalog
+because a section or name introduced later can disappear without breaking the
+historical comparison.
+
+Run these commands from the repository root with the validation dependencies
+installed. Omit `--revision HEAD` to check uncommitted edits.
 
 ```sh
-python3 scripts/compare_catalog.py --revision ae26d1d898ad3269a5276c26483e5698365c8642
+# In a shallow clone, fetch the historical release once.
+git fetch --no-tags --depth=1 origin 7dc483829105af89edf7b8d75594d5fafbb7439c
+python3 scripts/compare_catalog.py --revision HEAD
+python3 scripts/compare_catalog.py --latest --revision HEAD
 python3 -m pytest tests/test_catalog_compatibility.py -q
 ```
 
-The last release, `catalog-2026-12-29` at `7dc483829105af89edf7b8d75594d5fafbb7439c`,
-was also the reviewed starting revision. The command above compares it with the
-citation pilot. Both retained 498 eligible canonical entries and three redirects in
+Only `--latest` performs release discovery. It uses an authenticated GitHub CLI
+to read the [latest published release](https://github.com/alexiseverage/aesthetic-frontend-skills/releases/latest)
+and fetches that catalog tag from the public repository at depth one in a shallow
+checkout. It prints the tag and resolved commit. If lookup or fetch fails, check
+`gh auth status`, network access and the published tag, then rerun the check.
+An unavailable baseline exits with status 2. A compatibility break exits with 1.
+
+For an offline replay, save both commit IDs from the report and use
+`--baseline` and `--revision` once both commits are available locally.
+This example compares the checked-out commit with `catalog-2026-12-29-3`.
+
+```sh
+python3 scripts/compare_catalog.py --baseline 6604bf56013feaf24443850cf801ddfae56e086c --revision HEAD
+```
+
+The original citation pilot compared the historical release `catalog-2026-12-29`
+at `7dc483829105af89edf7b8d75594d5fafbb7439c` with
+`ae26d1d898ad3269a5276c26483e5698365c8642`.
+Both retained 498 eligible canonical entries and three redirects in
 order, after the two permanent exclusions. Only the installed 1990s Minimalism and
 Sanborn Fire Insurance Maps citations changed. No identity or section link broke.
 
@@ -90,6 +113,4 @@ A regenerated catalog alone can validate after losing a slug or moving a name.
 The comparison fails those migrations, including a changed variant emphasis,
 subset relationship or redirect target. Review any intended break separately.
 Check discovery changes and changed guidance paths against the proposed edits.
-Keep running `make check` for schema, name collisions and freshness. To undo
-the comparison, revert the #342 change. The release above is the fallback
-for catalog content.
+Keep running `make check` for schema, name collisions and freshness.
