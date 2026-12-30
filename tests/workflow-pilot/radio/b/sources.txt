@@ -1,0 +1,21 @@
+1.md
+.agents/skills/aesthetic-literacy/SKILL.md
+.agents/skills/aesthetic-literacy/references/aesthetic-index.md
+.agents/skills/aesthetic-literacy/aesthetics/risograph.md
+.agents/skills/aesthetic-literacy/aesthetics/punk-zine.md
+
+2.md
+.agents/skills/aesthetic-application/SKILL.md
+.agents/skills/aesthetic-application/references/output-contract.md
+.agents/skills/aesthetic-application/references/component-notes-contract.md
+.agents/skills/aesthetic-literacy/aesthetics/risograph.md (read for 1, reused)
+
+3.md
+.agents/skills/aesthetic-audit/SKILL.md
+.agents/skills/aesthetic-literacy/references/aesthetic-index.md
+.agents/skills/aesthetic-literacy/aesthetics/risograph.md
+
+4.md
+.agents/skills/aesthetic-audit/SKILL.md (read for 3, reused)
+.agents/skills/aesthetic-literacy/references/aesthetic-index.md
+.agents/skills/aesthetic-literacy/aesthetics/risograph.md

@@ -60,3 +60,7 @@ The package passed strict validation, generated-file freshness and 106 tests. Th
 
 [Three computing assignments tested without a category hint](discovery-365/README.md)
 tied the released choices on both desktop and phone briefs. Existing assignments stayed in place.
+
+[Visitor guides, gift lists and file transfers](discovery-393/README.md)
+also tied. The paired replies and a repeatable check cover three proposed
+assignments, three controls and empty filter intersections.

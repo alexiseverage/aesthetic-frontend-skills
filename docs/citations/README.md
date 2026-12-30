@@ -29,6 +29,7 @@ Install the [validation dependencies](../../requirements.txt) with `python3 -m p
 git fetch --no-tags --depth=1 origin 7dc483829105af89edf7b8d75594d5fafbb7439c
 git fetch --no-tags --depth=1 origin c5216bea34aa84bb7ae864aebdcff985cd7b3e26
 git fetch --no-tags --depth=1 origin 800565f4c85101e2fc3de12558a278ead9d4244e
+git fetch --no-tags --depth=1 origin 9f87ced0569fb17257ca99a0e2a31146b9b50a26
 python3 scripts/installed_citations.py
 python3 scripts/installed_citations.py /path/to/installed/skills
 python3 -m pytest tests/test_installed_citations.py -q

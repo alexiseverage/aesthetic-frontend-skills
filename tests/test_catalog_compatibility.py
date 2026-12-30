@@ -1,6 +1,7 @@
 """Compare the released public contract with a candidate installation."""
 
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -14,6 +15,10 @@ ROOT = Path(__file__).resolve().parents[1]
 COMMAND = [sys.executable, ROOT / "scripts/compare_catalog.py"]
 RELEASE = "7dc483829105af89edf7b8d75594d5fafbb7439c"
 MANIFEST = Path("skills/aesthetic-literacy/references/aesthetic-manifest.json")
+
+
+def git(cwd, *args):
+    return subprocess.check_output(["git", *args], cwd=cwd, text=True).strip()
 
 
 @pytest.fixture
@@ -38,12 +43,11 @@ def catalog(tmp_path):
     entries.mkdir()
     (entries / "dawn.md").write_text("---\nsubsets: [dusk]\n---\n## Scope\nDark\n")
 
-    def git(*args):
-        subprocess.run(["git", *args], cwd=tmp_path, check=True, capture_output=True)
-
-    git("init", "--quiet")
-    git("add", ".")
-    git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-m", "Release")
+    git(tmp_path, "init", "--quiet")
+    git(tmp_path, "config", "user.name", "Test")
+    git(tmp_path, "config", "user.email", "test@example.org")
+    git(tmp_path, "add", ".")
+    git(tmp_path, "commit", "-m", "Release")
 
     def compare():
         manifest.write_text(json.dumps(data))
@@ -210,3 +214,126 @@ def test_a_heading_edit_that_keeps_the_public_fragment_is_compatible(catalog, tm
     path.write_text(path.read_text().replace("## Scope", "## Scope!"))
     result = compare()
     assert result.returncode == 0, result.stdout + result.stderr
+
+
+def test_removing_a_combining_mark_breaks_the_released_fragment(catalog, tmp_path):
+    _, compare = catalog
+    readme = tmp_path / "README.md"
+    readme.write_text("## Рабо\u0301р\n")
+    git(tmp_path, "commit", "-am", "Publish accented heading")
+    readme.write_text("## Рабор\n")
+    result = compare()
+    assert result.returncode == 1
+    assert "README.md lost section #рабо\u0301р" in result.stdout
+
+
+def test_list_example_cannot_hide_or_replace_a_released_section(catalog, tmp_path):
+    _, compare = catalog
+    readme = tmp_path / "README.md"
+    example = "- ```md\n  ## Quick install\n  ```\n\n"
+    readme.write_text(example + "Quick [install](#quick-install)\n---\n")
+    result = compare()
+    assert result.returncode == 0, result.stdout + result.stderr
+
+    readme.write_text(example)
+    result = compare()
+    assert result.returncode == 1
+    assert "README.md lost section #quick-install" in result.stdout
+
+
+def test_unavailable_local_baseline_names_the_revision(catalog, tmp_path):
+    result = subprocess.run([*COMMAND, "--baseline", "unfetched-release"],
+                            cwd=tmp_path, text=True, capture_output=True)
+    assert result.returncode == 2
+    assert "unavailable baseline 'unfetched-release'" in result.stderr
+    assert "Traceback" not in result.stderr
+
+
+def test_release_without_catalog_is_an_unavailable_baseline(catalog, tmp_path):
+    git(tmp_path, "rm", str(MANIFEST))
+    git(tmp_path, "commit", "-m", "Missing catalog")
+    result = subprocess.run([*COMMAND, "--baseline", "HEAD"],
+                            cwd=tmp_path, text=True, capture_output=True)
+    assert result.returncode == 2
+    assert "unavailable baseline" in result.stderr and str(MANIFEST) in result.stderr
+    assert "Traceback" not in result.stderr
+
+
+@pytest.fixture
+def shallow(catalog, tmp_path, monkeypatch):
+    readme = tmp_path / "README.md"
+    readme.write_text("## Quick install\n\n## New handoff\n")
+    git(tmp_path, "commit", "-am", "Publish handoff")
+    git(tmp_path, "tag", "-a", "catalog-2026-12-29-3", "-m", "Stable release")
+    readme.write_text("## Quick install\n\nNew instructions\n")
+    git(tmp_path, "commit", "-am", "Drop handoff")
+
+    checkout = tmp_path / "checkout"
+    git(tmp_path, "clone", "--depth=1", "--no-tags", tmp_path.as_uri(), checkout)
+    github = "https://github.com/alexiseverage/aesthetic-frontend-skills.git"
+    git(checkout, "config", f"url.{tmp_path.as_uri()}.insteadOf", github)
+    monkeypatch.setenv("GIT_ALLOW_PROTOCOL", "file")
+
+    gh = tmp_path / "gh"
+    gh.write_text(
+        "#!/bin/sh\n"
+        '[ "$1 $2" = "api repos/alexiseverage/aesthetic-frontend-skills/releases/latest" ] || exit 1\n'
+        'echo "${TEST_RELEASE:?release endpoint unavailable}"\n'
+    )
+    gh.chmod(0o755)
+    monkeypatch.setenv("PATH", f"{tmp_path}{os.pathsep}{os.environ['PATH']}")
+    monkeypatch.setenv("TEST_RELEASE", json.dumps({
+        "tag_name": "catalog-2026-12-29-3", "prerelease": False, "draft": False,
+    }))
+    return checkout
+
+
+def test_latest_preserves_the_candidate_fetched_before_comparison(shallow):
+    git(shallow, "fetch", "--depth=1", "--no-tags", "origin", "HEAD")
+    candidate = git(shallow, "rev-parse", "FETCH_HEAD")
+    result = subprocess.run([*COMMAND, "--latest", "--revision", "FETCH_HEAD"], cwd=shallow,
+                            text=True, capture_output=True)
+    assert result.returncode == 1, result.stdout + result.stderr
+    assert f"Candidate {candidate}" in result.stdout
+    assert "README.md lost section #new-handoff" in result.stdout
+
+
+def test_latest_catches_a_lost_section_added_after_the_historical_release(shallow, tmp_path, monkeypatch):
+    original = git(tmp_path, "rev-parse", "HEAD~2")
+    published = git(tmp_path, "rev-parse", "HEAD~1")
+    git(shallow, "fetch", "--depth=1", "--no-tags", "origin", original)
+    historical = subprocess.run([*COMMAND, "--baseline", original, "--revision", "HEAD"], cwd=shallow,
+                                text=True, capture_output=True)
+    assert historical.returncode == 0, historical.stderr
+    latest = subprocess.run([*COMMAND, "--latest", "--revision", "HEAD"], cwd=shallow,
+                            text=True, capture_output=True)
+    assert latest.returncode == 1, latest.stderr
+    assert f"Release {published}" in latest.stdout
+    assert "README.md lost section #new-handoff" in latest.stdout
+    assert git(shallow, "rev-parse", "--is-shallow-repository") == "true"
+    assert git(shallow, "rev-list", "--count", published) == "1"
+    assert git(shallow, "tag", "--list") == ""
+
+    monkeypatch.setenv("TEST_RELEASE", "")
+    monkeypatch.setenv("GIT_ALLOW_PROTOCOL", "")
+    replay = subprocess.run([*COMMAND, "--baseline", published, "--revision", "HEAD"],
+                            cwd=shallow, text=True, capture_output=True)
+    assert replay.returncode == 1 and not replay.stderr
+    assert replay.stdout == latest.stdout.removeprefix("Latest stable release catalog-2026-12-29-3\n")
+
+
+@pytest.mark.parametrize(("release", "reason"), [
+    ("", "GitHub"),
+    ("{}", "stable catalog tag"),
+    ('{"tag_name":"catalog-2026-12-29-3","draft":true,"prerelease":false}', "stable catalog tag"),
+    ('{"tag_name":"other","draft":false,"prerelease":false}', "stable catalog tag"),
+    ('{"tag_name":"catalog-2026-12-29-3","draft":false,"prerelease":true}', "stable catalog tag"),
+    ('{"tag_name":"catalog-2026-12-29-4","draft":false,"prerelease":false}', "catalog-2026-12-29-4"),
+])
+def test_unavailable_latest_never_falls_back_to_a_local_baseline(shallow, monkeypatch, release, reason):
+    monkeypatch.setenv("TEST_RELEASE", release)
+    result = subprocess.run([*COMMAND, "--latest"], cwd=shallow, text=True, capture_output=True)
+    assert result.returncode == 2
+    assert "unavailable latest baseline" in result.stderr and reason in result.stderr
+    assert "Traceback" not in result.stderr
+    assert "No compatibility breaks" not in result.stdout

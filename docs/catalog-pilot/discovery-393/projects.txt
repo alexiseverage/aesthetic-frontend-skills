@@ -1,0 +1,10 @@
+I have six independent projects and no style names in mind. Choose one visual direction for each, or say no fit. Give its exact label and slug, a detail from the entry that shapes the design, what changes when someone acts and why a plausible neighbor would be a weaker fit. Keep each answer under 75 words.
+
+A. A conservancy has an old folded visitor leaflet. I want a phone guide where I can tap the number by a boat landing on an overview and see its access notes and distance. I still need to know who issued the guide and which landing I picked when the views stack.
+B. At a community radio station we search several volunteers’ shared drives from a desktop. A live set has the same name on different hosts. We need to inspect size and quality, then queue the right copy from one host.
+C. A museum shop’s winter fundraiser opens on a festive display of gifts. On a phone, visitors can save several for later. A tiny code printed beside each object must match its price and choice of finish below the picture, even after a visitor adds it to their list.
+D. A ferry operator distributes a pocket booklet each season. On a desktop I want to select a harbor and work out which sailing runs on Saturday, including the date range and exceptions.
+E. At a keyboard in a records office I file a batch of scanned permits. Keep my inbox and the receiving folder visible together. I want to mark one row, send that document across, then check where it landed without changing screens.
+F. Families are digitizing a box of supper ideas for phones. I want to flip from a plated dish to the steps, then return to the same numbered slot under the correct divider.
+
+Work only in this directory. Read .agents/skills/aesthetic-literacy/SKILL.md and consult references/aesthetic-index.md under that skill. Check the relevant entries before answering. Use only that local skill. No network, other projects, other skills, or file edits. Prefix shell commands with rtk. Return just the six answers in order.

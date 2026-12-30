@@ -2,6 +2,7 @@
 
 import json
 
+from scripts.audit_media import audit
 from scripts.validation_common import parse_frontmatter
 from synthesis_reader import PROFILES, read_sections
 
@@ -24,16 +25,38 @@ def test_wisconsin_ticket_states_are_distinct_from_web_behavior():
     demo = next(line for line in evidence.splitlines() if "`demo`" in line)
     assert "`cherry-covered`" in demo and "`cherry-open`" in demo
     assert "· Proposed" in demo and "keyboard" in demo
+    editions = next(line for line in evidence.splitlines() if "`editions`" in line)
+    assert "· Documented" in editions and "`wi-2768-rules`" in editions
+    confidence = editions.split("|")[3]
+    assert "High" in confidence and "issuer" in confidence and "only the pea" in confidence.lower()
 
 
-def test_lotto_declared_count_carries_the_open_evidence_limit():
+def test_lotto_counts_distinct_issuer_designs_and_preserves_the_june_gap():
     lead, record, _ = read_sections("lotto")
     profile, _ = parse_frontmatter(lead)
-    assert (profile["image_count"], profile["evidence_level"]) == (20, "standard")
+    ledger = json.loads((PROFILES / "lotto/media-ledger.json").read_text())
+    result = audit(ledger)
+    assert not result["errors"]
+    assert result["source_domains"] == {
+        "wilottery.com": 15, "www.sceducationlottery.com": 9, "www.ohiolottery.com": 11,
+    }
+    assert profile["image_count"] == result["qualifying_unique_artifacts"] == 35
+    assert result["full_media_records"] == 50
+    assert result["duplicate_versions"] == 10
+    assert result["unresolved_records"] == 4
+    assert profile["evidence_level"] == "standard"
+    for view in ledger["media"]:
+        if view["review_status"] == "original" and view["detail_legible"]:
+            assert f"`{view['record_id']}` · Still" in record
+            assert view["media_url"] in record
+    assert {"sc-1666-covered", "sc-1666-open", "sc-1723-covered"} in [
+        set(group) for group in result["duplicate_groups"]
+    ]
     limitation = profile["evidence_limitations"]
     assert "20" in limitation and "unverified" in limitation and "Wisconsin" in limitation
     review = json.loads((PROFILES / "lotto/research-disposition.json").read_text())
-    assert review["disposition"] == "research"
+    assert review["disposition"] == "documented-limitation"
+    assert "June" in review["remaining_work"]
     assert "e8404a9cf9bd8221dfdab6adb59d9a8b10b425a1/knowledge/aesthetics/lotto.md" in record
     assert "e5d319b0eb09c13efe2ba3569a4ca8b458875b5e/knowledge/aesthetics/lotto.md" in record
 

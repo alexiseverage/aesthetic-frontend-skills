@@ -1,0 +1,13 @@
+:root {
+  --canvas: #fff7e5;
+  --ink: #152769;
+  --accent: #ed2866;
+}
+.settings-panel {
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 .25rem 1rem #15276945;
+  background: radial-gradient(#15276936 .7px, transparent 1px) 0 0 / 4px 4px, white;
+}
+h1, .setting, .save-button { text-shadow: 2px 1px var(--accent); }
+.save-button { background: var(--ink); }

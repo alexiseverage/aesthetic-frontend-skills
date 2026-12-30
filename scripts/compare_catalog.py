@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Compare a public AFS catalog with the last reviewed release."""
+"""Compare a public AFS catalog with a historical or current release."""
 
 import argparse
 import io
 import json
+import re
 import subprocess
 import tarfile
 from pathlib import Path
@@ -12,6 +13,7 @@ from validate_links import markdown_anchors
 from validation_common import RESEARCH_EXEMPTIONS, parse_frontmatter
 
 RELEASE = "7dc483829105af89edf7b8d75594d5fafbb7439c"
+REPOSITORY = "alexiseverage/aesthetic-frontend-skills"
 MANIFEST = "skills/aesthetic-literacy/references/aesthetic-manifest.json"
 ENTRIES = "skills/aesthetic-literacy/aesthetics"
 EXCLUDED = {f"{ENTRIES}/{slug}.md" for slug in RESEARCH_EXEMPTIONS}
@@ -23,6 +25,24 @@ def git(*args):
 
 def commit(revision):
     return git("rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}").decode().strip()
+
+
+def latest_release():
+    try:
+        release = json.loads(subprocess.check_output(["gh", "api", f"repos/{REPOSITORY}/releases/latest"]))
+    except (OSError, subprocess.CalledProcessError, ValueError) as exc:
+        raise ValueError("check GitHub access and gh authentication") from exc
+    tag = release.get("tag_name") if isinstance(release, dict) else None
+    if (not isinstance(tag, str) or not re.fullmatch(r"catalog-\d{4}-\d{2}-\d{2}(-\d+)?", tag)
+            or release.get("draft") is not False or release.get("prerelease") is not False):
+        raise ValueError("expected a stable catalog tag from GitHub")
+    print(f"Latest stable release {tag}")
+    try:
+        depth = ["--depth=1"] if git("rev-parse", "--is-shallow-repository").strip() == b"true" else []
+        git("fetch", "--no-tags", *depth, f"https://github.com/{REPOSITORY}.git", f"refs/tags/{tag}")
+        return commit("FETCH_HEAD")
+    except subprocess.CalledProcessError as exc:
+        raise ValueError(f"cannot fetch or resolve {tag}") from exc
 
 
 def files(revision):
@@ -104,14 +124,28 @@ def markdown_changes(original, current):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--baseline", default=RELEASE, help="released revision")
+    baseline = parser.add_mutually_exclusive_group()
+    baseline.add_argument("--baseline", default=RELEASE, help="local revision (default: historical release)")
+    baseline.add_argument("--latest", action="store_true", help="fetch the latest stable release via gh")
     parser.add_argument("--revision", help="candidate revision (default: working tree)")
     args = parser.parse_args()
-    base = commit(args.baseline)
+    # Fetching the latest stable tag replaces FETCH_HEAD, a valid candidate ref.
     revision = commit(args.revision) if args.revision else None
+    try:
+        base = latest_release() if args.latest else commit(args.baseline)
+    except ValueError as exc:
+        parser.error(f"unavailable latest baseline, {exc}")
+    except subprocess.CalledProcessError:
+        parser.error(f"unavailable baseline {args.baseline!r}, fetch the release commit first")
     print(f"Release {base}")
     print("Candidate", revision or f"working tree at {commit('HEAD')}")
-    original, current = files(base), files(revision)
+    try:
+        original = files(base)
+    except subprocess.CalledProcessError:
+        parser.error(f"unavailable baseline {base}, cannot read the released tree")
+    if MANIFEST not in original:
+        parser.error(f"unavailable baseline {base}, missing {MANIFEST}")
+    current = files(revision)
     breaks = manifest_changes(original, current) + markdown_changes(original, current)
     if breaks:
         print("Separate migration review required")

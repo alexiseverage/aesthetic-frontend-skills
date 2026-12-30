@@ -1,0 +1,1524 @@
+{
+  "media": [
+    {
+      "record_id": "cherry-covered",
+      "artifact_id": "wi-2758",
+      "title": "Wild Cherry Crossword",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/wild-cherry-crossword-2758",
+      "media_url": "https://wilottery.com/sites/default/files/2026-04/WI%202758%20Wild%20Cherry%20Crossword%20FRONT%20C%20V6.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×1160",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "A red key hugs each peach crossword on alternating sides. Two rows of cherries sit above words already legible in the grid."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "d6ba093af160f3b62aae27c3817e96261d795d2a447f3a9cfff2d7ffc07d8d9f"
+    },
+    {
+      "record_id": "cherry-open",
+      "artifact_id": "wi-2758",
+      "title": "Wild Cherry Crossword",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/wild-cherry-crossword-2758",
+      "media_url": "https://wilottery.com/sites/default/files/2026-04/WI%202758%20Wild%20Cherry%20Crossword%20FRONT%20U%20V6.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×1160",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "The words stay as the peach tint clears. Eighteen letters appear above the grids and a barcode occupies the former prize banner."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "5b73550ca1c5a57b6b902dfc213c22f35bda56a46327b3bb850aaa4f8ae1032e",
+      "duplicate_of": "cherry-covered"
+    },
+    {
+      "record_id": "wi-2764-covered",
+      "artifact_id": "wi-2764",
+      "title": "Robo Bingo",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/robo-bingo-2764",
+      "media_url": "https://wilottery.com/sites/default/files/2026-07/2764FRONT.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1201×2400",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Four orange bingo cards each have a sideways prize key. An outlined dollar array lies over a toy robot on the left."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "0af5eefca1efd0d308e1c1fcef1b863d439bd415dd6fe7d638b07637c7737317"
+    },
+    {
+      "record_id": "wi-2764-open",
+      "artifact_id": "wi-2764",
+      "title": "Robo Bingo",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/robo-bingo-2764",
+      "media_url": "https://wilottery.com/sites/default/files/2026-07/WI-2764%20Robo%20Bingo%20unc.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1201×2400",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "The first card’s 31 and 28 remain at the same coordinates but shrink above gear symbols. The keys stay in place and the caller area turns pink."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "d8b41aef18dba058063b25d42fa24bb2ef2c5af4134e2ab55edc0aa161a571d9",
+      "duplicate_of": "wi-2764-covered"
+    },
+    {
+      "record_id": "wi-2768-covered",
+      "artifact_id": "wi-2768",
+      "title": "Veggie Cash (Peas Be a Winner)",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/veggie-cash-2768",
+      "media_url": "https://wilottery.com/sites/default/files/2026-06/WI%202768%20Veggie%20Cash%20FRONT%20S1%20C%20V4%28580px%29.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×363",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Bright peas form a single file of six beside prize labels at right. The matching dollar sign sits to their left on black beneath the title."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "645e8e574fec91162707de07348121af676aea5311609d84d29ddc723981e9ce"
+    },
+    {
+      "record_id": "wi-2768-open",
+      "artifact_id": "wi-2768",
+      "title": "Veggie Cash (Peas Be a Winner)",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/veggie-cash-2768",
+      "media_url": "https://wilottery.com/sites/default/files/2026-06/WI%202768%20Veggie%20Cash%20FRONT%20S1%20U%20V4%28580px%29.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×363",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "One grey field joins the six number and amount pairs, a boxed matching number and the lower barcode. The green prize headline disappears."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "14b90e25275ae749eb96a6d187341e921100c2079907db2b142d4c5586c8ad9c",
+      "duplicate_of": "wi-2768-covered"
+    },
+    {
+      "record_id": "wi-2769-covered",
+      "artifact_id": "wi-2769",
+      "title": "Hot Hand Blackjack",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/hot-hand-blackjack-2769",
+      "media_url": "https://wilottery.com/sites/default/files/2026-11/WI%202769%20Hot%20Hand%20Blackjack%20FRONT%20V7%20OL%20c.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1800×1126",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Four hands each pair separated card backs with a dealer pair and a prize label. Alternating yellow bands lead across the rows."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "ecd83be41d1b4dc5d244520f18974d712165a27c596fcdb4683790c2647c2442"
+    },
+    {
+      "record_id": "wi-2769-open",
+      "artifact_id": "wi-2769",
+      "title": "Hot Hand Blackjack",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/hot-hand-blackjack-2769",
+      "media_url": "https://wilottery.com/sites/default/files/2026-11/WI%202769%20Hot%20Hand%20Blackjack%20FRONT%20V7%20OL%20unc.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1800×1126",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "Solid rules now divide four blue rows. The first hand reads 10 + 6, the single dealer total 17 and the printed amount $2.00."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "14d71c5fb85cbc6edbe512979cdd304264eda10b2c77de1b68528970fb8a6f06",
+      "duplicate_of": "wi-2769-covered"
+    },
+    {
+      "record_id": "wi-2772-covered",
+      "artifact_id": "wi-2772",
+      "title": "Lion’s Share",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/lions-share-2772",
+      "media_url": "https://wilottery.com/sites/default/files/2026-06/2772FRONT.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1201×3001",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "Five pentagons above twenty gold dollar marks echo the facets of the lion. The main prize sits below the grid on purple."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "49e20d6e9541bd1909822ef5421ebbd8d53e78c76419ecff87f5021ea0156a6b"
+    },
+    {
+      "record_id": "wi-2772-open",
+      "artifact_id": "wi-2772",
+      "title": "Lion’s Share",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/lions-share-2772",
+      "media_url": "https://wilottery.com/sites/default/files/2026-06/2772SCRATCHED.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1201×3001",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "Black dashed lines split a pale green field into twenty cells. A white code band takes the place of the bottom prize line."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "05d96cfde2ed09284266059f0fabc4c0a7cbe68942f21c808732c731c2dd1115",
+      "duplicate_of": "wi-2772-covered"
+    },
+    {
+      "record_id": "dollars-covered",
+      "artifact_id": "wi-2776",
+      "title": "Double Triple Dollars",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/double-triple-dollars-2776",
+      "media_url": "https://wilottery.com/sites/default/files/2026-06/WI%202776%20Double%20Triple%20Dollars%20FRONT%20V9%20OL.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1200×2401",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Five pink dollar discs sit above 15 black-framed games on blue. Each game contains three stars and a prize label."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "f59a54dea6ab4ed62ba9799fa375d7a866e77b42f83ae58939138d3d6b687af8"
+    },
+    {
+      "record_id": "dollars-open",
+      "artifact_id": "wi-2776",
+      "title": "Double Triple Dollars",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/double-triple-dollars-2776",
+      "media_url": "https://wilottery.com/sites/default/files/2026-06/WI%202776%20Double%20Triple%20Dollars%20FRONT%20V9%20OL%20unc.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1200×2401",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Black rules replace the frames. Each trio of numbers still has its own amount. A code strip takes the place of the lower headline."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "1c7795c6cd6149028d8e5a33051760bc131a1bb7a6d561c296e4f1d8037fedb2",
+      "duplicate_of": "dollars-covered"
+    },
+    {
+      "record_id": "wi-2777-covered",
+      "artifact_id": "wi-2777",
+      "title": "Cherry Twist",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/cherry-twist-2777",
+      "media_url": "https://wilottery.com/sites/default/files/2026-12/2777FRONT_0.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×580",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Ten narrow black bands pair trios of fruit and other symbols with right-aligned prize labels. Each band carries its own game number turned sideways."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "5f76c8af1a9d5f8b32ac45090c80c669f6b0ff81a921a4e1fd938ca32e0dc485"
+    },
+    {
+      "record_id": "wi-2778-covered",
+      "artifact_id": "wi-2778",
+      "title": "$500s Galore",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/500s-galore-2778",
+      "media_url": "https://wilottery.com/sites/default/files/2026-12/WI%202778%20500s%20Galore%20FRONT%20C%20V10%28580px%29.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×1160",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "texture"
+          ],
+          "observation": "Two arrows point away from each other toward differently valued circular bonus marks above a field of twenty bundles on blue."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "a783954d946a1ac0dc1d25ff6ee8e36950787f06c9ee422ea71f9595ec5dd3b7"
+    },
+    {
+      "record_id": "wi-2786-covered",
+      "artifact_id": "wi-2786",
+      "title": "Fast Doubler",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/fast-doubler-2786",
+      "media_url": "https://wilottery.com/sites/default/files/2026-09/2786FRONT.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×580",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "A grey burst and purple field divide the title from two rows of dollar marks. Each mark carries a curved prize ribbon."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "f68908626393406b0f2dd4232074fb46134b98aed6b7a4ee0318e2098f231841"
+    },
+    {
+      "record_id": "wi-2792-covered",
+      "artifact_id": "wi-2792",
+      "title": "Sunken Treasures",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/sunken-treasures-2792",
+      "media_url": "https://wilottery.com/sites/default/files/2026-09/WI%20Sunken%20Treasures%202792%20comp%20covered.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×870",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Two rows of fish span a blue coordinate panel above a treasure scene ruled into lettered rows and numbered columns. A pictorial legend lists amounts beside the grid."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "881c6ce89c6092e21d9e229b255298220dbff7f6086744e660c6aa6f1268e810"
+    },
+    {
+      "record_id": "wi-2793-covered",
+      "artifact_id": "wi-2793",
+      "title": "Pickleball Bucks",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/pickleball-bucks-2793",
+      "media_url": "https://wilottery.com/sites/default/files/2026-08/WI%20Pickleball%20Bucks%202793%20comp.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×580",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Yellow and green balls distinguish two score columns. A prize label at the end of each row shares its game number."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "8ca51d6b2e08a5e85cb32562d191189eb33845d143111c9fdd710d0e7c7b4827"
+    },
+    {
+      "record_id": "wi-2805-covered",
+      "artifact_id": "wi-2805",
+      "title": "Reindeer Countdown",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/reindeer-countdown-2805",
+      "media_url": "https://wilottery.com/sites/default/files/2026-09/WI-Reindeer-Countdown-2805-comp-covered.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×725",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "The numbered figures run from 1 to 31 in loose staggered rows beneath white script. A bonus label sits on the gifts at the lower right."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "6d2188a6af934924af02070b4bdb5d931bfeb488b7006c45e17df3ae35358b24"
+    },
+    {
+      "record_id": "wi-2807-covered",
+      "artifact_id": "wi-2807",
+      "title": "Extend Your Cash",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/extend-your-cash-2807",
+      "media_url": "https://wilottery.com/sites/default/files/2026-09/WI%20Extend%20Your%20Cash%202807%20comp.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "580×1160",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "Vertical and horizontal light lines link twenty gold coins on orange. The final instruction distinguishes columns from rows."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "5d19b84ca59f81a9821c4ae6a05f33f630708ab5c690e171021e9584b43fee1b"
+    },
+    {
+      "record_id": "wi-2808-covered",
+      "artifact_id": "wi-2808",
+      "title": "Fish & Chips",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/fish-chips-2808",
+      "media_url": "https://wilottery.com/sites/default/files/2026-09/WI-2808%20FISH%20%26%20CHIPS%20V8%20MECH%20c.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "1200×2400",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Stacks of chips on a green table sit above five stars and twenty dollar signs. The bottom instruction repeats the chip as a multiplier symbol."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "ccd338297db9d447df6be41330f13944578fdbafc7dfa95f8f460c5ab1044269"
+    },
+    {
+      "record_id": "wi-2817-covered",
+      "artifact_id": "wi-2817",
+      "title": "2 for the Money",
+      "creator": "Wisconsin Lottery (publisher)",
+      "source_url": "https://wilottery.com/games/instant-games/2-money-2817",
+      "media_url": "https://wilottery.com/sites/default/files/2026-12/2817%202%20for%20the%20Money%20C.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "614×384",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Six dollar symbols at left each have a prize label. At right a single prize sits above nine cells. Tiny triangular pointers connect instructions to these separate games."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "061c50e094b6a0d7e0c844176cc306f6cfe01bcc525b8ef515b93f3eb41ea9db"
+    },
+    {
+      "record_id": "sc-1666-covered",
+      "artifact_id": "sc-1666",
+      "title": "Junior Jumbo Bucks",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1666",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1666.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×409",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "A serrated SERIAL NUMBER seal separates the instructions from six dollar discs in two columns on banknote engraving."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "90b78a8a4c1138f8c8ae1eb836517e37a59e60a439b69a5e26a1cc3fcec1a8a4"
+    },
+    {
+      "record_id": "sc-1666-open",
+      "artifact_id": "sc-1666",
+      "title": "Junior Jumbo Bucks",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1666",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1666_u.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×409",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "A boxed 9 under SERIAL NUMBER matches the bottom right 9. A much longer digit string and barcode sit on the lower band."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "efc0a83e569019f59b4fc1f8b290dca6efab93edf4a42ecc36eeeae6027f8f8b",
+      "duplicate_of": "sc-1666-covered"
+    },
+    {
+      "record_id": "sc-1667-covered",
+      "artifact_id": "sc-1667",
+      "title": "3 Times Lucky",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1667",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1667.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×409",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Three-by-three dollar grid at right, separate clover prize box at its lower left. The oversized green numeral occupies almost half the width."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "794a38c36a80667f864ebac4110341d57d98f0a42b0ff1cb6941d7fe18f1a9a4"
+    },
+    {
+      "record_id": "sc-1674-covered",
+      "artifact_id": "sc-1674",
+      "title": "Gold Vault Extra Play",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1674",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1674.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×1200",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "A gold arrow on the front points to extra play on the back. The issuer montage shows ten more prize marks on the partly hidden reverse."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "735ad4de22c5ef9a4aafe58a5ffb598ca223702f484364b65e2a6c1e594411ee"
+    },
+    {
+      "record_id": "sc-1674-open",
+      "artifact_id": "sc-1674",
+      "title": "Gold Vault Extra Play",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1674",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1674_u.png",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×1200",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type",
+            "texture"
+          ],
+          "observation": "The front grid pairs numbers and amounts. The visible part of the reverse pairs pictograms and amounts beneath the same ribbon."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "c0aeb3e36c71df25531305c373a7eddb26f258122330e2189ed885e5d28a069d",
+      "duplicate_of": "sc-1674-covered"
+    },
+    {
+      "record_id": "sc-1685-covered",
+      "artifact_id": "sc-1685",
+      "title": "Hit $50",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1685",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1685.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×409",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "A blue outlined amount fills the left of a yellow burst. Six cash stacks form two columns to its right above a script slogan."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "2e94c3a8ea82dddd77f27ab83ee5fc18f4b778dd57f0ad08d44438679b8bb247"
+    },
+    {
+      "record_id": "sc-1685-open",
+      "artifact_id": "sc-1685",
+      "title": "Hit $50",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1685",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1685_u.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×409",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Dashes separate three rows of paired numbers and amounts. The script slogan becomes a code area while the left headline stays."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "39f0ed716e2a03486e138bd3e9deb730d6cbea77dc439602b6db00e8055b93a6",
+      "duplicate_of": "sc-1685-covered"
+    },
+    {
+      "record_id": "sc-1700-covered",
+      "artifact_id": "sc-1700",
+      "title": "Hit $500",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1700",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1700.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×1090",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Pink block numerals dominate a burst above five dollar signs and four rows of cash stacks, a tall relative of 1685."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "2ea1a102798260eedaffd9a168acffee577c113dbc4f97980ee34aa112c9eae9"
+    },
+    {
+      "record_id": "sc-1702-covered",
+      "artifact_id": "sc-1702",
+      "title": "Hit $250",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1702",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1702.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×818",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Green outlined headline on a burst above four dollar signs and three rows of cash stacks. Same stacked arrangement as 1700."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "6886d8490579d2b4c67842fe205dc32e871d06e63cc56b5a77ffbf5e01150608"
+    },
+    {
+      "record_id": "sc-1704-covered",
+      "artifact_id": "sc-1704",
+      "title": "Cookie Dough",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1704",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1704.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×409",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "A narrow gift inscription runs over the title. A red mitt marks the winning number and six blue cutouts interrupt a brown strip of dough."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "592ad0bf5144937429e422c158df6e0aaa47bc8a028c3b3b837979e0f46f4a2e"
+    },
+    {
+      "record_id": "sc-1708-covered",
+      "artifact_id": "sc-1708",
+      "title": "SUPER LOTERIA™",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1708",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1708.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×818",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "Prize arrows around the four-by-four picture board point into its lines. Two rows of tilted caller cards sit below it beside a bonus label."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "43ef3b5e5d336d7d98baeec03bac26ecd8c655ce0e729e9966fd7859fc274da5"
+    },
+    {
+      "record_id": "sc-1712-covered",
+      "artifact_id": "sc-1712",
+      "title": "5 Times Lucky",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1712",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1712.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×818",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Four coins sit above three rows of bundled notes against blue. A horseshoe field surrounds the tilted heading."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "2a78e2e27c846455450243db198713f2aa433b28bdc8cb384ae07ccd63cd8210"
+    },
+    {
+      "record_id": "sc-1713-covered",
+      "artifact_id": "sc-1713",
+      "title": "10 Times Lucky",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1713",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1713.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×1090",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Six coins and four rows of bundles repeat the type and icon treatment of 1712, with stars in place of horseshoes and a red ground."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "721783d8655b9ea5b69356464c78e369872d94fd5e7a1af9043dd10d23d92e64"
+    },
+    {
+      "record_id": "sc-1716-covered",
+      "artifact_id": "sc-1716",
+      "title": "Power Spot Bingo",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1716",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1716.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×818",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "Four yellow numbered cards each have a different adjacent purple prize scale. A single group of battery icons fills the caller panel at left."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "ddc71ee0fbf22f9adca2db869f4218dbd86db0c0e83aad78bf1342d7946413cf"
+    },
+    {
+      "record_id": "sc-1722-covered",
+      "artifact_id": "sc-1722",
+      "title": "Lady Jumbo Bucks Crossword",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1722",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1722.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×818",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "One black key borders a pink crossword. Eighteen dollar discs occupy the lower right. A separate black bonus box sits beside them."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "2458f622e222b17a29ce677318b9ac6ad329790d3e51b5a4f3cf00c76df7875c"
+    },
+    {
+      "record_id": "sc-1723-covered",
+      "artifact_id": "sc-1666",
+      "title": "Junior Jumbo Bucks",
+      "creator": "South Carolina Education Lottery (publisher)",
+      "source_url": "https://www.sceducationlottery.com/Games/InstantGame?gameId=1723",
+      "media_url": "https://www.sceducationlottery.com/images/games/instantgames/1723.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "545×409",
+      "inspection": "full-size",
+      "review_status": "duplicate",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "type"
+          ],
+          "observation": "The banknote, serial seal, six discs and bottom headline repeat 1666. Minor spacing changes in the upper left price do not form a new design."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "ab5af3af231a7204a80ddd45e3a056b328925fd16c074f8423d9527ee0d9b693",
+      "duplicate_of": "sc-1666-covered"
+    },
+    {
+      "record_id": "oh-1020-covered",
+      "artifact_id": "oh-1020",
+      "title": "Hot 7s",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$1-games/hot-7s-1",
+      "media_url": "https://www.ohiolottery.com/getattachment/446e4e20-5a5f-4bd0-aeed-278ab0b5f01c/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "720×450",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "cultural-markers"
+          ],
+          "observation": "The legend on the left maps counts of sevens to amounts. Nine flame icons form a square at right under the instructions, with a white VOID box below the legend."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "45c29302b574bf941186169d9be35d89b4dfbe0cc23a9d48ea82ec45eb733f23"
+    },
+    {
+      "record_id": "oh-1050-covered",
+      "artifact_id": "oh-1050",
+      "title": "$25, $50 or $250",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$5-games/25-50-250-2",
+      "media_url": "https://www.ohiolottery.com/getattachment/e96967b2-15ec-4ab6-bd23-1e737b903fca/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "480×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Three headline amounts in outlines above four matching tokens and fifteen circular cash marks on an orange geometric ground."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "a7fb7d6340d9036be943a3a755c58b185abad1173603f0e01bb3209930f16364"
+    },
+    {
+      "record_id": "oh-1076-covered",
+      "artifact_id": "oh-1076",
+      "title": "Electric 8s",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$1-games/electric-8s-1076",
+      "media_url": "https://www.ohiolottery.com/getattachment/103f7cdd-dc94-44db-8426-a3d3ca23d022/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "720×450",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "A pink border fences off two rectangular winning fields and five dollar discs against a lightning streak. Rules sit under the title at left."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "b82d07162655c1f13db71feb0751d18844440e28973157767d0576a3ca5724e1"
+    },
+    {
+      "record_id": "oh-1077-covered",
+      "artifact_id": "oh-1077",
+      "title": "Aces And 8s",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$5-games/aces-and-8s-1077",
+      "media_url": "https://www.ohiolottery.com/getattachment/7d75fbb6-3485-437c-a821-9e887a966f17/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "480×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Four red and blue squares share a line with the rules. A grid of fifteen suits with separate prize captions sits below."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "69f3a198f3e4278525d0d1212fdaecda768074656516463d7ca279187ba34599"
+    },
+    {
+      "record_id": "oh-1078-covered",
+      "artifact_id": "oh-1078",
+      "title": "Cross Match Bingo",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$10-games/cross-match-bingo-1078",
+      "media_url": "https://www.ohiolottery.com/getattachment/a5d40acb-0b05-4b79-96bb-478ca9e8ebd7/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "562×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette"
+          ],
+          "observation": "Two green crosswords face nine blue bingo cards. Flowers mark call letters and dollar signs mark the caller’s card along the bottom."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "1f5e0b0b3095bdbc8384508a944d7acba6f5db0577a841f540347d83a55ba741"
+    },
+    {
+      "record_id": "oh-1082-covered",
+      "artifact_id": "oh-1082",
+      "title": "Fun 5s",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$5-games/fun-5s-1082",
+      "media_url": "https://www.ohiolottery.com/getattachment/f7b75ed5-2f17-47ff-a303-19c6c5303a3e/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "480×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Four numbered instruction bands lead to different panels. The first aligns prizes against five rows. A separate 5X box sits below the second panel’s nine stars."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "2d6a05f6f05392ed97ac554929be827c44d88a6dd239441384c01fc484a9c6f6"
+    },
+    {
+      "record_id": "oh-1086-covered",
+      "artifact_id": "oh-1086",
+      "title": "Special Edition Cashword",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$5-games/special-edition-cashword-1086",
+      "media_url": "https://www.ohiolottery.com/getattachment/eae30bd2-8679-4f4b-95d1-eeaf4aeb7243/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "360×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Yellow crosswords share a green field. The larger puzzle’s key is at its right, the smaller one’s below it. The call letters sit far below the title."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "5a33630d31499f5a545b45866d0d12409a2f6103c9ee367a749daa7d8c18f2f1"
+    },
+    {
+      "record_id": "oh-1087-covered",
+      "artifact_id": "oh-1087",
+      "title": "$25, $50 or $250",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$5-games/25-50-or-250-1087",
+      "media_url": "https://www.ohiolottery.com/getattachment/2e14fb24-9307-4359-91bd-72206eea575e/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "480×720",
+      "inspection": "full-size",
+      "review_status": "unresolved",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture"
+          ],
+          "observation": "The four-over-fifteen layout and headline amounts of 1050 recur. Stacks replace circular cash marks and a pink outline crosses a blue ground."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "4265151b8636a09ffaeda6b84a5e9a0d010ccea18b9ee34c67baf37929a3de5e"
+    },
+    {
+      "record_id": "oh-1089-covered",
+      "artifact_id": "oh-1089",
+      "title": "Bonus Cash Wheel",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$5-games/bonus-cash-wheel-1089",
+      "media_url": "https://www.ohiolottery.com/getattachment/9c7fa39a-ff6b-4eec-92ce-d5efc738f5a6/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "360×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Arrows radiate from a three-by-three dollar grid to colored wedges marked PRIZE. Bonus labels flank the circle at four corners."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "91f496baabd74309f92ea5e4f8c7017eef8bf83273bf8e5a44a66cee0884d564"
+    },
+    {
+      "record_id": "oh-1090-covered",
+      "artifact_id": "oh-1090",
+      "title": "Instant Jackpot",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$10-games/instant-jackpot-1090",
+      "media_url": "https://www.ohiolottery.com/getattachment/3bd835d1-6100-4dc3-bd3b-fc9dfec64848/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "360×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "A yellow title arcs above a thin instruction band. Six dollar marks sit above a four-by-five grid of money bundles with purple PRIZE tabs."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "4901c764b2245fdd40de887f86b9e5d7d107c749a2a9eae070b70ff441c45589"
+    },
+    {
+      "record_id": "oh-1099-covered",
+      "artifact_id": "oh-1099",
+      "title": "Lucky Streak",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$5-games/lucky-streak-1099",
+      "media_url": "https://www.ohiolottery.com/getattachment/c1faff04-7041-4958-8903-21288b73de5b/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "480×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "cultural-markers"
+          ],
+          "observation": "A roulette wheel spans the background behind the matching area. The four winning suits sit above fifteen tilted playing cards inside a gold frame."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "225424d0bf50b4c820fe9d850b800fc3108434d36f59613d77533b9d6b68a6ca"
+    },
+    {
+      "record_id": "oh-1101-covered",
+      "artifact_id": "oh-1101",
+      "title": "Casino Cash",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$10-games/casino-cash-1101",
+      "media_url": "https://www.ohiolottery.com/getattachment/c1a3d86a-279d-433e-a7da-ac739be3bdbb/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "360×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": true,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type",
+            "texture",
+            "cultural-markers"
+          ],
+          "observation": "A chip and fanned cards sit behind faceted lettering. Dice mark the winning row above twenty suit marks labeled YOUR NUMBERS on green."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "80a88a70287acac9297e2734a20feec01b76604694d142b017a9a1caa1866dd5"
+    },
+    {
+      "record_id": "oh-762-covered",
+      "artifact_id": "oh-762",
+      "title": "Billion",
+      "creator": "Ohio Lottery (publisher)",
+      "source_url": "https://www.ohiolottery.com/games/scratch-offs/$50-games/billion",
+      "media_url": "https://www.ohiolottery.com/getattachment/78f0ec70-adc8-4574-97d2-45d15336efde/ticket.jpg",
+      "accessed_at": "2026-12-29",
+      "media_type": "still",
+      "resolution": "240×720",
+      "inspection": "full-size",
+      "review_status": "original",
+      "source_verified": true,
+      "detail_legible": false,
+      "observations": [
+        {
+          "dimensions": [
+            "shape",
+            "spatial",
+            "palette",
+            "type"
+          ],
+          "observation": "Three purple bonus ovals separate large gold lettering from the number field. Repeated bundles below carry prize captions. Fine print is hard to resolve."
+        }
+      ],
+      "handling": "Temporary analysis only. Link to issuer. Reproduction rights unverified.",
+      "downloaded": true,
+      "generated": false,
+      "sha256": "7cf49e48de3feb0cc344013b937f6d9e69882395ee780a87380ed0e9e9f27f3e"
+    }
+  ]
+}

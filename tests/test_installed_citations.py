@@ -26,6 +26,20 @@ def installed(tmp_path):
     return shutil.copytree(ROOT / "skills", tmp_path / "skills")
 
 
+def test_shallow_checkout_instructions_fetch_every_installed_pin(installed):
+    prefix = "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/"
+    pins = {
+        target.removeprefix(prefix).split("/", 1)[0]
+        for path in installed.rglob("*.md") if path.stem not in RESEARCH_EXEMPTIONS
+        for target in markdown_targets(path.read_text()).destinations()
+        if target.startswith(prefix)
+    }
+    for source in ("docs/citations/README.md", ".github/workflows/check.yml"):
+        commands = {line.strip() for line in (ROOT / source).read_text().splitlines()}
+        for pin in pins:
+            assert f"git fetch --no-tags --depth=1 origin {pin}" in commands, source
+
+
 def test_merge_editor_proposal_preserves_both_research_records(installed):
     entry = (installed / "aesthetic-literacy/aesthetics/three-way-merge-editors.md").read_text()
     targets = set(markdown_targets(entry).links)
@@ -39,7 +53,15 @@ def test_merge_editor_proposal_preserves_both_research_records(installed):
 def test_lotto_reader_can_separate_the_sample_from_the_proposed_brush(installed):
     entry = (installed / "aesthetic-literacy/aesthetics/lotto.md").read_text()
     assert f"{REVIEW_BLOB}lotto.md#direct-media-audit" in markdown_targets(entry).links
+    updated = "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/9f87ced0569fb17257ca99a0e2a31146b9b50a26/"
+    assert f"{updated}knowledge/aesthetics/lotto.md#independent-review-2026-12-29" in markdown_targets(entry).links
     scope = entry.split("## Scope")[1].split("## 7-Dimension Profile")[0].lower()
+    for detail in ("35 designs", "50 stills", "south carolina", "ohio"):
+        assert detail in scope
+    assert "casino.md" in markdown_targets(entry).links
+    guidance = entry.split("## Frontend / UI Guidance")[1].split("## CSS Translation")[0]
+    assert "Serial Number" in guidance and "Junior Jumbo Bucks" in guidance
+    assert "Reveal" in guidance and "key" in guidance
     for detail in ("four stills", "two wisconsin", "covered", "revealed", "20", "standard", "unverified"):
         assert detail in scope
     motion = entry.split("**Motion**:")[1].split("**Spatial**")[0].lower()
@@ -354,3 +376,73 @@ def test_unused_pins_are_checked_without_counting_as_reader_citations(tmp_path):
     assert result.returncode == 1
     assert "missing research file" in result.stdout
     assert f"2 citations at {REVISION}" in result.stdout
+
+
+def test_accented_citations_at_the_pinned_revision_decode_once(tmp_path):
+    guide = tmp_path / "SKILL.md"
+    guide.write_text(f"""[Literal]({REVIEW_BLOB}belle-epoque-posters.md#belle-époque-posters)
+[Encoded]({REVIEW_BLOB}%62elle-epoque-posters.md#belle-%C3%A9poque-posters)
+""")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert f"2 citations at {REVIEW}" in result.stdout
+
+    guide.write_text(f"""[Path]({REVIEW_BLOB}%2562elle-epoque-posters.md#belle-époque-posters)
+[Fragment]({REVIEW_BLOB}belle-epoque-posters.md#belle-%25C3%25A9poque-posters)
+""")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "missing research file" in result.stdout and "%2562elle" in result.stdout
+    assert "broken research anchor" in result.stdout and "%25C3%25A9" in result.stdout
+
+
+def test_pinned_github_anchor_preserves_the_combining_acute(tmp_path):
+    # GitHub's rendered permalink for DS05 at the review revision includes U+0301.
+    guide = tmp_path / "SKILL.md"
+    target = f"{REVIEW_BLOB}dungeon-synth.md#ds05--зорюшка--рабо"
+    guide.write_text(f"[Literal]({target}\u0301р) and [encoded]({target}%CC%81р)\n")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert f"2 citations at {REVIEW}" in result.stdout
+
+    guide.write_text(f"[Missing accent]({target}р)\n")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "broken research anchor" in result.stdout and "#ds05--" in result.stdout
+
+
+def test_list_example_does_not_hide_headings_or_citations(tmp_path):
+    guide = tmp_path / "SKILL.md"
+    guide.write_text(f"""- ```md
+  ## Real
+  [Example]({REVIEW_BLOB}missing.md)
+  ```
+
+## Real
+## Real
+
+[First](#real) and [second](#real-1)
+[Study]({REVIEW_BLOB}belle-epoque-posters.md#belle-époque-posters)
+[Audit]({REVIEW_BLOB}belle-epoque-posters.md#direct-media-audit)
+""")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert f"2 citations at {REVIEW}" in result.stdout
+
+    guide.write_text(guide.read_text() + "\n[Third](#real-2)\n")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "broken local anchor" in result.stdout and "#real-2" in result.stdout
+
+
+def test_local_accented_heading_excludes_frontmatter(tmp_path):
+    (tmp_path / "Café#1.md").write_text("---\nname: Guide\n---\n# Café\n")
+    guide = tmp_path / "SKILL.md"
+    guide.write_text("[Guide](Caf%C3%A9%231.md#café)\n")
+    result = check(tmp_path)
+    assert result.returncode == 0, result.stdout + result.stderr
+
+    guide.write_text("[Metadata](Café%231.md#name-guide)\n")
+    result = check(tmp_path)
+    assert result.returncode == 1
+    assert "broken local anchor" in result.stdout and "#name-guide" in result.stdout
