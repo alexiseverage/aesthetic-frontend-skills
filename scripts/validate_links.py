@@ -14,25 +14,7 @@ from markdown_it import MarkdownIt
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 MARKDOWN = MarkdownIt("commonmark", {"inline_definitions": True}).enable("table")
-FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 SKIP_DIRS = {".git", ".pytest_cache", "__pycache__", ".ruff_cache", ".worktrees"}
-
-
-def outside_fences(text: str) -> str:
-    """Ignore examples delimited by backticks or tildes, including longer outer fences."""
-    lines = []
-    fence = ""
-    for line in text.splitlines():
-        marker = FENCE_RE.match(line)
-        if fence:
-            if marker and marker[1].startswith(fence) and not marker[2].strip():
-                fence = ""
-        elif marker and not (marker[1].startswith("`") and "`" in marker[2]):
-            fence = marker[1]
-            lines.append("")
-        else:
-            lines.append(line)
-    return "\n".join(lines)
 
 
 @dataclass
@@ -60,9 +42,15 @@ def markdown_targets(text: str) -> MarkdownTargets:
 
 
 def markdown_anchors(text: str) -> set[str]:
-    """GitHub section IDs for the plain ATX headings used in the research profiles."""
+    """Build section IDs in document order, ignoring examples inside code blocks."""
     anchors = set()
-    for heading in re.findall(r"^#{1,6}[ \t]+(.+)$", outside_fences(text), re.MULTILINE):
+    blocks = iter(MARKDOWN.parse(text))
+    for block in blocks:
+        if block.type != "heading_open":
+            continue
+        inline = next(blocks)
+        heading = "".join(token.content for token in inline.children
+                          if token.type in {"text", "code_inline"})
         base = re.sub(r"[^\w -]", "", heading.strip().lower()).replace(" ", "-")
         anchor = base
         number = 0

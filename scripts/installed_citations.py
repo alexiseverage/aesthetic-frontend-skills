@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from validate_links import REPO_ROOT, markdown_anchors, markdown_paths, markdown_targets, should_check, target_error
-from validation_common import RESEARCH_EXEMPTIONS
+from validation_common import FRONTMATTER_RE, RESEARCH_EXEMPTIONS
 
 BLOB = "https://github.com/alexiseverage/aesthetic-frontend-skills/blob/"
 
@@ -18,21 +18,32 @@ def git(*args):
     return subprocess.check_output(["git", *args], cwd=REPO_ROOT, text=True)
 
 
+def decoded_destination(target):
+    """Split first so an encoded # remains part of the filename."""
+    path, _, fragment = target.partition("#")
+    return unquote(path), unquote(fragment)
+
+
+def has_section(text, fragment):
+    # The closing YAML delimiter would otherwise create a Setext heading.
+    return fragment in markdown_anchors(FRONTMATTER_RE.sub("", text, count=1))
+
+
 def destination_errors(revision, citations):
     """Check the cited commit, even if the checkout has newer research."""
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
         yield f"expected a pinned revision: {BLOB}{revision}/{citations[0]}"
         return
     try:
-        files = set(git("ls-tree", "-r", "--name-only", revision).splitlines())
+        files = set(git("ls-tree", "-r", "-z", "--name-only", revision).rstrip("\0").split("\0"))
     except subprocess.CalledProcessError:
         yield f"cannot verify citations without commit {revision}. Fetch the cited revision first."
         return
     for target in citations:
-        path, _, fragment = target.partition("#")
+        path, fragment = decoded_destination(target)
         if path not in files:
             yield f"missing research file at {revision}: {target}"
-        elif fragment and fragment not in markdown_anchors(git("show", f"{revision}:{path}")):
+        elif fragment and not has_section(git("show", f"{revision}:{path}"), fragment):
             yield f"broken research anchor at {revision}: {target}"
 
 
@@ -40,9 +51,9 @@ def local_error(source, target, skill):
     error = target_error(source, target, skill)
     if error:
         return error
-    path, _, fragment = target.partition("#")
-    destination = source.parent / unquote(path) if path else source
-    if fragment and destination.suffix == ".md" and unquote(fragment) not in markdown_anchors(destination.read_text()):
+    path, fragment = decoded_destination(target)
+    destination = source.parent / path if path else source
+    if fragment and destination.suffix == ".md" and not has_section(destination.read_text(), fragment):
         return f"broken local anchor in {source}: {target}"
 
 
